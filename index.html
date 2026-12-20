@@ -3281,7 +3281,7 @@
           let secs = sectionsOf(test);
           if (SKILLS.includes(kind)) secs = [kind];
           else if (kind === 'route') secs = [...secs].sort((a, b) => weakOrder.indexOf(a) - weakOrder.indexOf(b));
-          const isNew = meta.status === 'new';
+          const isNew = meta.status === 'new' || (Date.now() - new Date(meta.added + 'T00:00:00').getTime()) < 7 * 86400000;
           return `<div class="test-card">
             <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
               <h4>${esc(meta.title)}</h4>
