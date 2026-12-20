@@ -867,7 +867,7 @@
       </nav>
 
       <div class="sidebar-footer">
-        <button class="btn btn-soft btn-sm" style="width:100%;" data-open-diag="true">Chẩn đoán trình độ</button>
+        <button class="btn btn-soft btn-sm" style="width:100%;" data-open-diag="true">🎯 Đo trình độ &amp; mục tiêu</button>
         <button class="user-chip" id="side-user-chip" type="button" title="Hồ sơ & tài khoản">
           <div class="user-avatar" id="side-avatar">C1</div>
           <div class="user-meta">
@@ -909,10 +909,10 @@
                 <p id="focus-sub">Ưu tiên số 1 cho kỹ năng yếu nhất của bạn — bấm 1 chạm để bắt đầu ngay.</p>
               </div>
               <div class="focus-pills">
-                <button class="focus-chip" data-jump="practice" data-sub="speaking">🎙 Nói Cue Card 2p</button>
-                <button class="focus-chip" data-jump="practice" data-sub="flashcards">🗂 Ôn 5 Flashcard</button>
-                <button class="focus-chip" data-jump="practice" data-sub="workshop">✍ Nâng cấp 1 câu C1</button>
-                <button class="focus-chip" id="focus-placement-btn">⚡ Kiểm tra 4 kỹ năng</button>
+                <button class="focus-chip" data-jump="practice" data-sub="bank">📝 Làm 1 phần đề đúng chặng</button>
+                <button class="focus-chip" data-jump="practice" data-sub="studio">🎙 Studio Nói &amp; Viết</button>
+                <button class="focus-chip" data-jump="practice" data-sub="quick">🗂 Ôn nhanh</button>
+                <button class="focus-chip" data-open-diag="true">🎯 Đo trình độ</button>
                 <button class="focus-chip" data-jump="simulator">🎭 Đóng vai giảng dạy</button>
               </div>
             </div>
@@ -926,7 +926,7 @@
                     <h3 class="card-title" id="cd-title">IELTS Academic 7.5</h3>
                     <p class="card-sub">Ngày thi: <strong id="cd-date-label">01/06/2027</strong> · <span id="cd-hours-budget">≈ 0 giờ ôn</span></p>
                   </div>
-                  <button class="btn btn-outline btn-sm" data-open-diag="true">Chỉnh mục tiêu</button>
+                  <button class="btn btn-outline btn-sm" data-open-diag="true">🎯 Đo trình độ &amp; mục tiêu</button>
                 </div>
 
                 <div class="goal-top">
@@ -959,8 +959,8 @@
               <article class="card">
                 <div class="card-header">
                   <div>
-                    <div class="card-eyebrow">Sư phạm Đảo ngược</div>
-                    <h3 class="card-title">Phiên học 4 bước</h3>
+                    <div class="card-eyebrow">Học theo 4 bước</div>
+                    <h3 class="card-title">Đồng hồ phiên học</h3>
                   </div>
                   <div class="mode-switch">
                     <button class="mode-btn" data-timer-mode="20">20p</button>
@@ -969,14 +969,14 @@
                   </div>
                 </div>
                 <div class="step-row">
-                  <button class="step-pill active" data-step="0">1. Observe</button>
-                  <button class="step-pill" data-step="1">2. Decode</button>
-                  <button class="step-pill" data-step="2">3. Teach</button>
-                  <button class="step-pill" data-step="3">4. Upgrade</button>
+                  <button class="step-pill active" data-step="0">1. Lý thuyết</button>
+                  <button class="step-pill" data-step="1">2. Luyện đề</button>
+                  <button class="step-pill" data-step="2">3. Chữa lỗi</button>
+                  <button class="step-pill" data-step="3">4. Nói/viết lại</button>
                 </div>
                 <div class="timer-display">
                   <div class="timer-clock" id="timer-clock">15:00</div>
-                  <div class="timer-desc" id="timer-desc">Quan sát đoạn mẫu để tự phát hiện cấu trúc hay.</div>
+                  <div class="timer-desc" id="timer-desc">Đọc lý thuyết một dạng bài (Ôn luyện › Lý thuyết).</div>
                 </div>
                 <div style="display:flex; gap:8px; margin-top:auto;">
                   <button class="btn btn-primary btn-sm" id="timer-toggle" style="flex:1;">Bắt đầu</button>
@@ -989,7 +989,7 @@
             <!-- Row 2: 3-Phase Adaptive Roadmap -->
             <div>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
-                <h2 style="font-size:18px;">Lộ trình 3 Chặng Cá nhân hóa (Adaptive Roadmap)</h2>
+                <h2 style="font-size:18px;">Lộ trình 3 chặng của bạn</h2>
                 <span class="badge badge-jade" id="diag-feasibility-badge">Lộ trình lý tưởng</span>
               </div>
               <div class="grid-3" id="roadmap-grid"></div>
@@ -1004,22 +1004,40 @@
           <div class="sub-tabs" data-group="practice">
             <button class="sub-tab active" data-sub="theory">📘 Lý thuyết &amp; dạng bài</button>
             <button class="sub-tab" data-sub="bank">📝 Bộ đề theo lộ trình</button>
-            <button class="sub-tab" data-sub="speaking">🎙 Speaking Studio</button>
-            <button class="sub-tab" data-sub="workshop">✍ Xưởng câu C1</button>
-            <button class="sub-tab" data-sub="flashcards">🗂 Flashcard (SM-2)</button>
-            <button class="sub-tab" data-sub="quiz">🏆 Đấu trường 12 câu</button>
+            <button class="sub-tab" data-sub="studio">🎙 Studio Nói &amp; Viết</button>
+            <button class="sub-tab" data-sub="quick">🗂 Ôn nhanh</button>
           </div>
 
           <div class="sub-pane active" id="sub-theory"><div id="theory-root"></div></div>
           <div class="sub-pane" id="sub-bank"><div id="bank-root"></div></div>
 
-          <!-- SUB: SPEAKING STUDIO -->
-          <div class="sub-pane" id="sub-speaking">
-            <div class="pill-bar" id="spk-modes">
-              <button class="filter-pill active" data-smode="p1">Part 1 · Phản xạ nhanh</button>
-              <button class="filter-pill" data-smode="p2">Part 2 · Cue Card (1p + 2p)</button>
-              <button class="filter-pill" data-smode="teach">Teach-back · Giảng bài 2p</button>
+          <!-- SUB: STUDIO NÓI & VIẾT (gộp Xưởng câu + Speaking Studio) -->
+          <div class="sub-pane" id="sub-studio">
+            <div class="pill-bar" id="studio-modes">
+              <button class="filter-pill active" data-studio="write">✍ Nâng cấp câu (viết)</button>
+              <button class="filter-pill" data-studio="p1">🎙 Nói · Part 1</button>
+              <button class="filter-pill" data-studio="p2">🎙 Nói · Part 2 Cue Card</button>
             </div>
+            <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">Cách luyện: viết bản nâng cấp của bạn → xem đáp án C1 → bấm <strong>🎙 Nói câu này</strong> để đọc to và ghi âm, biến cấu trúc viết thành phản xạ nói. Phần giảng lại kiến thức (Teach-back) nằm ở <strong>Phòng giả lập</strong>.</div>
+            <div id="studio-write">
+            <article class="card" style="max-width:780px; margin:0 auto;">
+              <div class="card-header">
+                <div>
+                  <div class="card-eyebrow">Viết · nâng cấp câu</div>
+                  <h3 class="card-title">Xưởng Nâng cấp câu (Band 6.0 → 7.5+)</h3>
+                </div>
+                <span class="badge badge-jade" id="ws-counter">Câu 1 / 5</span>
+              </div>
+              <div id="ws-body" style="display:flex; flex-direction:column; gap:10px;"></div>
+              <div style="display:flex; justify-content:space-between; gap:8px; margin-top:16px; flex-wrap:wrap;">
+                <button class="btn btn-outline btn-sm" id="ws-prev">← Trước</button>
+                <button class="btn btn-soft btn-sm" id="ws-hint-btn">Hiện gợi ý &amp; Đáp án C1</button>
+                <button class="btn btn-amber btn-sm" id="ws-speak-btn">🎙 Nói câu này</button>
+                <button class="btn btn-primary btn-sm" id="ws-next">Tiếp →</button>
+              </div>
+            </article>
+            </div>
+            <div id="studio-speak" style="display:none;">
             <div class="grid-asym">
               <div class="stack-gap">
                 <article class="card">
@@ -1095,29 +1113,16 @@
                 <button class="btn btn-primary" id="spk-submit-btn" style="width:100%; margin-top:14px;">Hoàn thành &amp; Nhận +20 XP</button>
               </article>
             </div>
+            </div>
           </div>
 
-          <!-- SUB: WORKSHOP -->
-          <div class="sub-pane" id="sub-workshop">
-            <article class="card" style="max-width:780px; margin:0 auto;">
-              <div class="card-header">
-                <div>
-                  <div class="card-eyebrow">Diagnostic Workshop</div>
-                  <h3 class="card-title">Xưởng Nâng cấp câu (Band 6.0 → 7.5+)</h3>
-                </div>
-                <span class="badge badge-jade" id="ws-counter">Câu 1 / 5</span>
-              </div>
-              <div id="ws-body" style="display:flex; flex-direction:column; gap:10px;"></div>
-              <div style="display:flex; justify-content:space-between; gap:10px; margin-top:16px;">
-                <button class="btn btn-outline btn-sm" id="ws-prev">← Trước</button>
-                <button class="btn btn-soft btn-sm" id="ws-hint-btn">Hiện gợi ý &amp; Đáp án C1</button>
-                <button class="btn btn-primary btn-sm" id="ws-next">Tiếp →</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- SUB: FLASHCARDS (SM-2 LITE) -->
-          <div class="sub-pane" id="sub-flashcards">
+          <!-- SUB: ÔN NHANH (gộp Flashcard + Đấu trường) -->
+          <div class="sub-pane" id="sub-quick">
+            <div class="pill-bar" id="quick-modes" style="justify-content:center;">
+              <button class="filter-pill active" data-quick="sub-flashcards">🗂 Lật thẻ (20 thẻ)</button>
+              <button class="filter-pill" data-quick="sub-quiz">🏆 Kiểm tra nhanh 12 câu</button>
+            </div>
+          <div class="quick-mode active" id="sub-flashcards">
             <div style="max-width:650px; margin:0 auto 14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
               <div class="pill-bar" style="margin-bottom:0;" id="fc-filters">
                 <button class="filter-pill active" data-ff="all">Tất cả (20)</button>
@@ -1165,8 +1170,7 @@
             </div>
           </div>
 
-          <!-- SUB: QUIZ -->
-          <div class="sub-pane" id="sub-quiz">
+          <div class="quick-mode" id="sub-quiz" style="display:none;">
             <div style="max-width:760px; margin:0 auto;">
               <article class="card" id="quiz-card">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
@@ -1193,6 +1197,7 @@
               </article>
             </div>
           </div>
+          </div>
         </section>
 
         <!-- =============================================================
@@ -1207,57 +1212,18 @@
              ============================================================= -->
         <section class="tab-pane" id="tab-exam">
           <div class="stack-gap">
-            <article class="card">
-              <div class="card-eyebrow" style="align-self:flex-start;">Bước 1 · Chọn định dạng kỳ thi</div>
-              <div class="grid-2" style="margin-bottom:18px;">
-                <button type="button" class="format-card active ielts" id="fmt-ielts">
-                  <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <strong style="font-family:var(--font-head); font-size:16.5px; color:#1D4ED8;">IELTS on Computer</strong>
-                    <span class="badge badge-slate">IDP / BC Style</span>
-                  </div>
-                  <span style="font-size:12.5px; color:var(--muted);">Split-pane kéo giãn, Highlight vàng, 3 chế độ tương phản, Review Flag &amp; <strong>Writing C1 Auto-Check</strong>.</span>
-                </button>
-                <button type="button" class="format-card cambridge" id="fmt-cambridge">
-                  <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <strong style="font-family:var(--font-head); font-size:16.5px; color:#003B5C;">Cambridge Digital (CAE / C1)</strong>
-                    <span class="badge badge-jade">Official Feel</span>
-                  </div>
-                  <span style="font-size:12.5px; color:var(--muted);">Header xanh Teal, tab từng Part (1, 2, 4), Hide Screen tạm ẩn &amp; giải thích sư phạm chi tiết.</span>
-                </button>
-              </div>
-              <div class="card-eyebrow" style="align-self:flex-start;">Bước 2 · Chọn bài thi &amp; Thời lượng</div>
-              <div class="paper-pill-group" id="paper-selector" style="margin-bottom:16px;"></div>
-              <div class="grid-3">
-                <div>
-                  <label class="field-label" for="mock-candidate">Họ tên thí sinh</label>
-                  <input class="field-input" id="mock-candidate" type="text" placeholder="Nhập họ tên" />
-                </div>
-                <div>
-                  <label class="field-label" for="mock-duration">Thời gian làm bài</label>
-                  <select class="field-select" id="mock-duration">
-                    <option value="20" selected>20 phút (Mini-mock)</option>
-                    <option value="60">60 phút (Chuẩn phòng thi)</option>
-                  </select>
-                </div>
-                <div style="display:flex; align-items:flex-end;">
-                  <button type="button" class="btn btn-primary" id="start-mock-btn" style="width:100%;">Bắt đầu làm bài →</button>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" id="mock-review-card" style="display:none;"></article>
-
+            <div id="mock-root"></div>
             <article class="card">
               <div class="card-header">
                 <div>
                   <div class="card-eyebrow">Lịch sử thi thử</div>
-                  <h3 class="card-title">Bảng kết quả gần đây</h3>
+                  <h3 class="card-title">Kết quả các lần thi trọn đề</h3>
                 </div>
                 <button class="btn btn-outline btn-sm" id="clear-mock-history">Xóa lịch sử</button>
               </div>
               <div style="overflow-x:auto;">
                 <table class="history-table">
-                  <thead><tr><th>Ngày thi</th><th>Định dạng</th><th>Bài thi</th><th>Thí sinh</th><th>Kết quả</th></tr></thead>
+                  <thead><tr><th>Ngày</th><th>Kỳ thi</th><th>Đề</th><th>Kết quả từng phần</th><th>Tổng</th></tr></thead>
                   <tbody id="mock-history-body"></tbody>
                 </table>
               </div>
@@ -1273,6 +1239,32 @@
             <span style="font-size:18px; line-height:1;">🎭</span>
             <div><strong>Cách luyện:</strong> chọn cấp học → đọc tình huống → gõ hoặc nói nguyên văn lời giảng → bấm chấm. Điểm hiện là <strong>chấm sơ bộ theo từ khóa sư phạm</strong>, chỉ để tự luyện, không thay cho nhận xét của giảng viên hướng dẫn.</div>
           </div>
+          <!-- TEACH-BACK (chuyển từ Speaking Studio) -->
+          <article class="card" style="height:auto; margin-bottom:16px;">
+            <div class="card-header">
+              <div>
+                <div class="card-eyebrow">Teach-back · 2 phút</div>
+                <h3 class="card-title">Giảng lại một khái niệm như đang đứng lớp</h3>
+              </div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                <button class="btn btn-soft btn-sm" id="tb-tts">🔊 Đọc đề</button>
+                <button class="btn btn-outline btn-sm" id="tb-next">Đổi đề</button>
+              </div>
+            </div>
+            <div class="card-soft" id="tb-prompt" style="font-size:14px;"></div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:12px;">
+              <button class="btn btn-primary btn-sm" id="tb-rec">● Ghi âm (2 phút)</button>
+              <span class="badge badge-jade" id="tb-clock">02:00</span>
+              <audio id="tb-audio" controls style="display:none; max-width:100%;"></audio>
+            </div>
+            <div class="check-list" style="margin-top:12px;">
+              <label class="check-item"><input type="checkbox"/><span>Mở đầu bằng ví dụ quen thuộc với học sinh</span></label>
+              <label class="check-item"><input type="checkbox"/><span>Giải thích ngắn, dùng ngôn ngữ phù hợp trình độ</span></label>
+              <label class="check-item"><input type="checkbox"/><span>Có câu hỏi kiểm tra hiểu (CCQ)</span></label>
+              <label class="check-item"><input type="checkbox"/><span>Kết bằng một câu tóm tắt</span></label>
+            </div>
+          </article>
+
           <!-- MICRO-TEACHING SIMULATION ROOM -->
           <div id="sim-root">
             <div class="pill-bar" id="mt-level-pills">
@@ -1374,8 +1366,7 @@
           <div class="sub-tabs" data-group="profile">
             <button class="sub-tab active" data-sub="perf">Học lực</button>
             <button class="sub-tab" data-sub="progress">Tiến độ</button>
-            <button class="sub-tab" data-sub="errors">Sổ lỗi</button>
-            <button class="sub-tab" data-sub="notes">Sổ tay</button>
+            <button class="sub-tab" data-sub="notes">Sổ ghi chép</button>
             <button class="sub-tab" data-sub="account">Tài khoản</button>
           </div>
 
@@ -1387,7 +1378,7 @@
                     <div class="card-eyebrow">Phân tích chẩn đoán</div>
                     <h3 class="card-title">Overall &amp; 4 kỹ năng vs Mục tiêu</h3>
                   </div>
-                  <button class="btn btn-soft btn-sm" data-open-diag="true">Cập nhật</button>
+                  <button class="btn btn-soft btn-sm" data-open-diag="true">🎯 Đo trình độ</button>
                 </div>
                 <div id="dash-overall"></div>
                 <div class="skill-bars" id="dash-skill-bars"></div>
@@ -1425,7 +1416,7 @@
                     <h3 class="card-title">IELTS Overall qua các lần đo</h3>
                     <p class="card-sub">Mỗi lần làm Kiểm tra đầu vào hoặc tự cập nhật điểm được lưu lại một mốc.</p>
                   </div>
-                  <button class="btn btn-soft btn-sm" id="pg-new-test">⚡ Đo lại trình độ</button>
+                  <button class="btn btn-soft btn-sm" data-open-diag="true">🎯 Đo lại trình độ</button>
                 </div>
                 <div class="chart-wrap" id="pg-chart"></div>
               </article>
@@ -1441,12 +1432,13 @@
             </div>
           </div>
 
-          <div class="sub-pane" id="sub-errors">
+          <div class="sub-pane" id="sub-notes">
+            <div class="stack-gap">
             <article class="card">
               <div class="card-header">
                 <div>
                   <div class="card-eyebrow">Sổ theo dõi lỗi cá nhân</div>
-                  <h3 class="card-title">Nhật ký soi lỗi &amp; sửa bản chất</h3>
+                  <h3 class="card-title">Sổ lỗi</h3><p class="card-sub">Câu làm sai trong đề luyện được ghi tự động; bạn có thể thêm lỗi tự phát hiện.</p>
                 </div>
                 <div class="pill-bar" style="margin-bottom:0;" id="err-filters">
                   <button class="filter-pill active" data-ef="all">Tất cả</button>
@@ -1454,6 +1446,7 @@
                   <button class="filter-pill" data-ef="Speaking">Speaking</button>
                   <button class="filter-pill" data-ef="Grammar">Grammar</button>
                   <button class="filter-pill" data-ef="Listening">Listening</button>
+                  <button class="filter-pill" data-ef="Reading">Reading</button>
                 </div>
               </div>
               <form id="err-form" class="form-grid">
@@ -1462,6 +1455,7 @@
                   <option value="Speaking">Speaking</option>
                   <option value="Grammar">Grammar</option>
                   <option value="Listening">Listening</option>
+                  <option value="Reading">Reading</option>
                 </select>
                 <input class="field-input" id="err-orig" type="text" placeholder="Lỗi gốc..." required />
                 <input class="field-input" id="err-fix" type="text" placeholder="Bản sửa C1..." required />
@@ -1470,14 +1464,13 @@
                   <option value="Ngữ pháp B2">Ngữ pháp B2</option>
                   <option value="Collocation">Collocation</option>
                   <option value="Connected Speech">Connected Speech</option>
+                  <option value="Từ đề luyện">Từ đề luyện</option>
                 </select>
                 <button class="btn btn-primary btn-sm" type="submit">+ Lưu</button>
               </form>
               <div id="err-list" style="display:flex; flex-direction:column; gap:10px;"></div>
             </article>
-          </div>
 
-          <div class="sub-pane" id="sub-notes">
             <article class="card">
               <div class="card-header">
                 <div>
@@ -1492,6 +1485,7 @@
                 <button class="btn btn-primary btn-sm" id="note-export">Xuất file .txt</button>
               </div>
             </article>
+            </div>
           </div>
 
           <div class="sub-pane" id="sub-account">
@@ -1546,74 +1540,20 @@
     </button>
   </nav>
 
-  <!-- =================================================================
-       FULL-VIEWPORT EXAM SIMULATOR OVERLAY
-       ================================================================= -->
-  <div class="exam-shell ielts-bw font-std" id="exam-shell" role="dialog" aria-modal="true">
-    <div class="exam-topbar" id="exam-topbar">
-      <div style="display:flex; align-items:center; gap:10px;">
-        <button class="ex-btn" id="ex-exit-btn">← Thoát</button>
-        <div style="font-size:12px; line-height:1.2;">
-          <strong id="ex-cand-display">Thí sinh</strong>
-          <div style="opacity:0.75; font-size:10.5px;">ID: C1-2027-088</div>
-        </div>
-      </div>
-      <div style="display:flex; align-items:center; gap:8px;">
-        <div class="exam-timer" id="ex-timer">20:00</div>
-        <button class="ex-btn" id="ex-hide-timer">Hide</button>
-      </div>
-      <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;" id="ex-controls"></div>
-    </div>
-    <div class="cam-parts" id="cam-parts" style="display:none;">
-      <button class="cam-part-tab active" data-cpart="p1">Part 1: Cloze</button>
-      <button class="cam-part-tab" data-cpart="p2">Part 2: Open Cloze</button>
-      <button class="cam-part-tab" data-cpart="p4">Part 4: KWT</button>
-    </div>
-    <div class="exam-body" id="ex-body">
-      <div class="exam-pane serif" id="ex-left-pane"></div>
-      <div class="split-handle" id="ex-split-handle"></div>
-      <div class="exam-pane" id="ex-right-pane"></div>
-    </div>
-    <div class="exam-pause-overlay" id="ex-pause-overlay">
-      <h2 style="font-family:var(--font-head);">Màn hình đang tạm ẩn</h2>
-      <button class="ex-btn cam-submit" id="ex-resume-screen" style="padding:10px 22px;">Tiếp tục làm bài</button>
-    </div>
-    <div class="exam-bottom">
-      <label style="display:inline-flex; align-items:center; gap:5px; font-size:12px; font-weight:600; cursor:pointer;"><input type="checkbox" id="ex-review-chk" /> Review</label>
-      <div class="palette-row" id="ex-palette"></div>
-      <div style="display:flex; gap:6px;">
-        <button class="ex-btn" id="ex-prev-btn">← Prev</button>
-        <button class="ex-btn" id="ex-next-btn">Next →</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Submit Confirm Modal -->
-  <div class="modal-backdrop" id="ex-submit-modal" style="z-index:120;">
-    <div class="modal-box narrow">
-      <h3 class="card-title" style="margin-bottom:8px;">Xác nhận nộp bài?</h3>
-      <p id="ex-submit-summary" style="font-size:13.5px; color:var(--muted); margin-bottom:16px;"></p>
-      <div style="display:flex; justify-content:flex-end; gap:10px;">
-        <button class="btn btn-outline btn-sm" id="ex-cancel-submit">Quay lại</button>
-        <button class="btn btn-primary btn-sm" id="ex-confirm-submit">Nộp bài &amp; Chấm điểm</button>
-      </div>
-    </div>
-  </div>
-
   <!-- Diagnostic Modal -->
   <div class="modal-backdrop" id="diag-modal" role="dialog" aria-modal="true">
     <div class="modal-box">
       <div class="card-header" style="margin-bottom:8px;">
         <div>
-          <div class="card-eyebrow">Chẩn đoán trình độ</div>
-          <h2 class="card-title">Khai trình độ &amp; Tạo lộ trình cá nhân hóa</h2>
+          <div class="card-eyebrow">Đo trình độ</div>
+          <h2 class="card-title">Đo trình độ &amp; đặt mục tiêu</h2>
         </div>
         <button class="btn btn-outline btn-sm" id="diag-close">Đóng</button>
       </div>
       <div class="card-soft" style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:12px; background:var(--primary-soft); border-color:var(--border-strong);">
         <div>
-          <strong style="font-size:13px; color:var(--primary);">Chưa rõ trình độ hiện tại?</strong>
-          <div style="font-size:12px; color:var(--muted);">Làm bài kiểm tra đầu vào thực chiến 4 kỹ năng (Nghe, Đọc, Viết, Nói) để ước tính Band chuẩn hơn.</div>
+          <strong style="font-size:13px; color:var(--primary);">Cách chính xác nhất: làm bài kiểm tra</strong>
+          <div style="font-size:12px; color:var(--muted);">Bài kiểm tra nhanh 4 kỹ năng (~15 phút) để xếp lộ trình. Muốn đo kỹ hơn, làm một đề trong Ôn luyện › Bộ đề — điểm tự cập nhật vào hồ sơ.</div>
         </div>
         <button class="btn btn-primary btn-sm" type="button" id="open-placement-btn">⚡ Kiểm tra 4 kỹ năng</button>
       </div>
@@ -1629,6 +1569,7 @@
           <select class="field-select" id="d-daily-min"><option value="20">20 phút</option><option value="60" selected>60 phút</option><option value="90">90 phút</option></select>
         </div>
       </div>
+      <details class="lesson" style="margin-top:6px;"><summary><span>Đã có điểm thi thật? Tự nhập điểm 4 kỹ năng</span><span class="badge badge-slate">tùy chọn</span></summary><div class="lesson-body">
       <div class="slider-grid">
         <div class="slider-item"><label><span>Listening</span><strong id="sv-l">6.0</strong></label><input type="range" id="s-l" min="4" max="8.5" step="0.5" value="6.0" /></div>
         <div class="slider-item"><label><span>Reading</span><strong id="sv-r">6.5</strong></label><input type="range" id="s-r" min="4" max="8.5" step="0.5" value="6.5" /></div>
@@ -1637,9 +1578,10 @@
       </div>
       <div class="field-label">Điểm yếu ưu tiên</div>
       <div class="weak-chips" id="weak-chips"></div>
+      </div></details>
       <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
         <button class="btn btn-outline btn-sm" id="diag-reset-btn">Mặc định</button>
-        <button class="btn btn-primary btn-sm" id="diag-apply-btn">Áp dụng lộ trình</button>
+        <button class="btn btn-primary btn-sm" id="diag-apply-btn">Lưu &amp; cập nhật lộ trình</button>
       </div>
     </div>
   </div>
@@ -1798,10 +1740,10 @@
     const WEAKNESSES = ['Nghe nuốt/nối âm', 'Thiếu từ vựng học thuật', 'Ngữ pháp & Danh từ hóa', 'Viết Task 2 rời rạc', 'Phản xạ Speaking chậm', 'Nhanh chán'];
     const TAB_META = {
       dashboard: ['Tổng quan & Lộ trình', 'Trung tâm điều phối ngày học và tiến độ mục tiêu C1.'],
+      exam:      ['Phòng thi thử', 'Thi trọn đề tính giờ như thi thật, lấy đề từ ngân hàng IELTS và Cambridge.'],
       practice:  ['Ôn luyện 4 kỹ năng', 'Học lý thuyết từng dạng bài, luyện theo dạng và làm đề IELTS · Cambridge theo lộ trình.'],
       courses:   ['Học phần chuyên ngành', 'Tài liệu song ngữ các học phần Sư phạm tiếng Anh, có câu ôn và nguồn chuẩn.'],
       simulator: ['Phòng giả lập giảng dạy', 'Đóng vai giáo viên trước tình huống lớp học thật và nhận phản hồi sư phạm.'],
-      exam:      ['Phòng thi thử (Exam Lab)', 'Mô phỏng chuẩn IELTS on Computer & Cambridge Digital.'],
       profile:   ['Hồ sơ của tôi', 'Học lực, đường tiến độ, sổ lỗi và tài khoản đồng bộ.']
     };
 
@@ -1945,9 +1887,18 @@
       const w = Math.max(3, Math.round(daysLeft / 7));
       const w1 = Math.max(1, Math.round(w * 0.35)), w2 = Math.max(1, Math.round(w * 0.35)), w3 = Math.max(1, w - w1 - w2);
       const phases = [
-        { tag: 'Chặng 1', title: `Xây móng (${skills[0].name})`, weeks: `~${w1} tuần`, tasks: [{ id: 'ar1', text: `Ưu tiên ${skills[0].mod}` }, { id: 'ar2', text: 'Ghi chép 5 lỗi gốc đầu tiên vào Sổ lỗi' }, { id: 'ar3', text: 'Luyện 10 thẻ Flashcard SM-2/ngày' }] },
-        { tag: 'Chặng 2', title: `Bứt phá (${skills[1].name})`, weeks: `~${w2} tuần`, tasks: [{ id: 'ar4', text: `Nâng cấp ${skills[1].mod}` }, { id: 'ar5', text: 'Hoàn thành 5 câu Xưởng Nâng cấp C1' }, { id: 'ar6', text: 'Thu âm 3 bài Cue Card tại Speaking Studio' }] },
-        { tag: 'Chặng 3', title: `Về đích ${target.toFixed(1)}`, weeks: `~${w3} tuần`, tasks: [{ id: 'ar7', text: 'Đạt 10/12 tại Đấu trường C1' }, { id: 'ar8', text: 'Thi thử IELTS & Cambridge Digital' }, { id: 'ar9', text: 'Tổng duyệt Checklist Band 7.5+' }] }
+        { stage: 1, tag: 'Chặng 1', title: `Xây nền (${skills[0].name})`, weeks: `~${w1} tuần`, tasks: [
+          { id: 'ar1', text: `Học lý thuyết các dạng bài ${skills[0].name}`, jump: 'practice', sub: 'theory' },
+          { id: 'ar2', text: 'Làm 2 phần đề gắn nhãn Chặng 1', jump: 'practice', sub: 'bank' },
+          { id: 'ar3', text: 'Học 2 chương học phần chuyên ngành', jump: 'courses' }] },
+        { stage: 2, tag: 'Chặng 2', title: `Bứt phá (${skills[1].name})`, weeks: `~${w2} tuần`, tasks: [
+          { id: 'ar4', text: 'Luyện riêng các dạng bài hay sai (xem Sổ lỗi)', jump: 'profile', sub: 'notes' },
+          { id: 'ar5', text: 'Làm 1 đề trọn bộ gắn nhãn Chặng 2', jump: 'practice', sub: 'bank' },
+          { id: 'ar6', text: 'Studio Nói & Viết: 3 bài mỗi tuần', jump: 'practice', sub: 'studio' }] },
+        { stage: 3, tag: 'Chặng 3', title: `Về đích ${target.toFixed(1)}`, weeks: `~${w3} tuần`, tasks: [
+          { id: 'ar7', text: 'Thi thử trọn đề tính giờ (Phòng thi thử)', jump: 'exam' },
+          { id: 'ar8', text: 'Đo lại trình độ, so với lần đầu', diag: true },
+          { id: 'ar9', text: 'Ôn nhanh: thuộc đủ 20 flashcard', jump: 'practice', sub: 'quick' }] }
       ];
       return { avg, target, daysLeft, totalHours, fText, fTone, weakest: skills[0], phases };
     }
@@ -2022,7 +1973,9 @@
       document.getElementById('kpi-mocks').textContent = `${(state.mockHistory || []).length} bài`;
 
       const rg = document.getElementById('roadmap-grid');
-      rg.innerHTML = a.phases.map(ph => `<article class="card"><div style="display:flex; justify-content:space-between; margin-bottom:6px;"><span class="badge badge-jade">${ph.tag}</span><span style="font-size:11.5px; color:var(--muted);">${ph.weeks}</span></div><h3 class="card-title" style="font-size:16.5px;">${ph.title}</h3><div class="check-list">${ph.tasks.map(t => { const c = !!state.checkedTasks[t.id]; return `<label class="check-item ${c ? 'checked' : ''}"><input type="checkbox" data-task="${t.id}" ${c ? 'checked' : ''}/><span>${t.text}</span></label>`; }).join('')}</div></article>`).join('');
+      const curStage = (() => { const g = a.target - a.avg; return g > 1.5 ? 1 : g > 0.5 ? 2 : 3; })();
+      rg.innerHTML = a.phases.map(ph => `<article class="card" style="${ph.stage === curStage ? 'border:2px solid var(--primary);' : ''}"><div style="display:flex; justify-content:space-between; margin-bottom:6px; gap:6px; flex-wrap:wrap;"><span class="badge badge-jade">${ph.tag}</span>${ph.stage === curStage ? '<span class="badge badge-amber">Bạn đang ở đây</span>' : ''}<span style="font-size:11.5px; color:var(--muted);">${ph.weeks}</span></div><h3 class="card-title" style="font-size:16.5px;">${ph.title}</h3><div class="check-list">${ph.tasks.map(t => { const c = !!state.checkedTasks[t.id]; return `<div class="check-item ${c ? 'checked' : ''}" style="align-items:center;"><input type="checkbox" data-task="${t.id}" ${c ? 'checked' : ''} aria-label="Đánh dấu hoàn thành"/><span style="flex:1;">${t.text}</span><button type="button" class="btn btn-soft btn-sm" style="padding:3px 9px;" data-go="${t.id}" title="Đi tới">→</button></div>`; }).join('')}</div></article>`).join('');
+      rg.querySelectorAll('[data-go]').forEach(btn => btn.addEventListener('click', () => { const t = a.phases.flatMap(x => x.tasks).find(x => x.id === btn.dataset.go); if (t.diag) document.querySelector('[data-open-diag]').click(); else { switchTab(t.jump, t.sub); if (t.jump === 'practice' && typeof initLearningSub === 'function') initLearningSub(t.sub); if (t.jump === 'courses') renderCourses(); if (t.jump === 'exam') renderMock(); } }));
       rg.querySelectorAll('input').forEach(cb => cb.addEventListener('change', e => { state.checkedTasks[e.target.dataset.task] = e.target.checked; saveState(); if (e.target.checked) addXP(10, 'Xong 1 nhiệm vụ!'); else renderAllSummary(); }));
     }
 
@@ -2046,11 +1999,14 @@
     document.getElementById('diag-reset-btn').addEventListener('click', () => { state.profile = structuredClone(defaultProfile); saveState(); renderAllSummary(); updateCountdown(); diagModal.classList.remove('open'); toast('Đã đặt lại mặc định.'); });
     document.getElementById('diag-apply-btn').addEventListener('click', () => {
       state.profile = { ...state.profile, name: document.getElementById('d-name').value.trim(), targetBand: Number(document.getElementById('d-target').value), examDate: document.getElementById('d-exam-date').value, dailyMin: Number(document.getElementById('d-daily-min').value), skills: { L: +document.getElementById('s-l').value, R: +document.getElementById('s-r').value, W: +document.getElementById('s-w').value, S: +document.getElementById('s-s').value }, weaknesses: draftWeak };
-      recordBands('Tự cập nhật'); saveState(); updateCountdown(); renderAllSummary(); diagModal.classList.remove('open'); toast('Đã cập nhật lộ trình cá nhân hóa!');
+      const prevSk = (state.bandHistory || []).slice(-1)[0];
+      const k = state.profile.skills;
+      if (!prevSk || prevSk.L !== k.L || prevSk.R !== k.R || prevSk.W !== k.W || prevSk.S !== k.S) recordBands('Tự nhập điểm');
+      saveState(); updateCountdown(); renderAllSummary(); diagModal.classList.remove('open'); toast('Đã lưu mục tiêu và cập nhật lộ trình!');
     });
 
     /* 4-STEP TIMER */
-    const stepDescs = ['Quan sát đoạn mẫu để tự phát hiện cấu trúc hay.', 'Giải mã quy tắc ngôn ngữ học đằng sau hiện tượng.', 'Tự giảng lại thành tiếng như đang đứng lớp.', 'Nâng cấp câu Band 6.0 lên 7.5+.'];
+    const stepDescs = ['Đọc lý thuyết một dạng bài (Ôn luyện › Lý thuyết).', 'Làm bài luyện dạng đó hoặc một phần đề đúng chặng.', 'Đọc giải thích, xem lại Sổ lỗi (câu sai được tự động ghi).', 'Nói hoặc viết lại kiến thức vừa học trong Studio Nói & Viết.'];
     let tMode = 60, tStep = 0, tSec = 15 * 60, tInt = null;
     function renderTimer() {
       document.getElementById('timer-clock').textContent = `${String(Math.floor(tSec / 60)).padStart(2, '0')}:${String(tSec % 60).padStart(2, '0')}`;
@@ -2091,19 +2047,22 @@
     let mediaRec = null, audioChunks = [], speechRec = null, fullTranscript = '';
 
     function renderSpkPrompt() {
-      const lbl = spkMode === 'p1' ? 'IELTS Speaking · Part 1' : spkMode === 'p2' ? 'IELTS Speaking · Part 2 (Cue Card)' : 'Teach-back Studio · Sư phạm 2p';
+      const lbl = spkMode === 'p1' ? 'IELTS Speaking · Part 1' : spkMode === 'p2' ? 'IELTS Speaking · Part 2 (Cue Card)' : 'Nói lại câu C1 vừa nâng cấp';
       document.getElementById('spk-eyebrow').textContent = lbl;
       document.getElementById('spk-prompt-body').innerHTML = SPK_PROMPTS[spkMode][spkIdx % SPK_PROMPTS[spkMode].length];
-      const isP1 = spkMode === 'p1';
+      const isP1 = spkMode !== 'p2';
       document.getElementById('spk-prep-box').style.display = isP1 ? 'none' : '';
       document.getElementById('spk-prep-btn').style.display = isP1 ? 'none' : '';
       document.querySelector('#spk-talk-box span').textContent = isP1 ? 'Trả lời (2p cho 3 câu)' : 'Nói (2p)';
     }
-    document.querySelectorAll('[data-smode]').forEach(b => b.addEventListener('click', () => {
-      spkMode = b.dataset.smode; spkIdx = 0;
-      document.querySelectorAll('[data-smode]').forEach(x => x.classList.toggle('active', x === b));
-      renderSpkPrompt();
-    }));
+    function setStudioMode(mode) {
+      document.querySelectorAll('#studio-modes [data-studio]').forEach(x => x.classList.toggle('active', x.dataset.studio === mode || (mode === 'custom' && false)));
+      const w = mode === 'write';
+      document.getElementById('studio-write').style.display = w ? '' : 'none';
+      document.getElementById('studio-speak').style.display = w ? 'none' : '';
+      if (!w) { spkMode = mode; if (mode !== 'custom') spkIdx = 0; renderSpkPrompt(); }
+    }
+    document.querySelectorAll('#studio-modes [data-studio]').forEach(b => b.addEventListener('click', () => setStudioMode(b.dataset.studio)));
     document.getElementById('spk-next-btn').addEventListener('click', () => { spkIdx++; renderSpkPrompt(); });
     document.getElementById('spk-tts-btn').addEventListener('click', () => speakAuto(document.getElementById('spk-prompt-body').innerText));
 
@@ -2212,14 +2171,20 @@
       { tag: 'Theme–Rheme', b2: 'Cities have traffic jams. Moreover, people feel stressed.', hint: 'Dùng “This gridlock” ở đầu câu 2.', c1: 'Major cities face severe traffic congestion. This gridlock elevates commuter stress.' },
       { tag: 'Register', b2: 'A lot of kids get bad effects from phones.', hint: 'Dùng “substantial proportion of adolescents”.', c1: 'A substantial proportion of adolescents suffer adverse consequences from excessive smartphone use.' }
     ];
-    let wsIdx = 0, wsShow = false;
+    let wsIdx = 0, wsShow = false; const wsTry = {};
+    document.addEventListener('input', e => { if (e.target && e.target.id === 'ws-try') wsTry[wsIdx] = e.target.value; });
     function renderWs() {
       const it = wsItems[wsIdx]; document.getElementById('ws-counter').textContent = `Câu ${wsIdx + 1} / ${wsItems.length}`;
-      document.getElementById('ws-body').innerHTML = `<span class="badge badge-slate" style="align-self:flex-start;">${it.tag}</span><div class="compare-box compare-b2"><strong>Band 6.0:</strong><br>${it.b2}</div>${wsShow ? `<div class="card-soft" style="background:var(--amber-soft);"><strong>Gợi ý:</strong> ${it.hint}</div><div class="compare-box compare-c1"><strong>Band 7.5+:</strong><br>${it.c1}</div>` : ''}`;
+      document.getElementById('ws-body').innerHTML = `<span class="badge badge-slate" style="align-self:flex-start;">${it.tag}</span><div class="compare-box compare-b2"><strong>Band 6.0:</strong><br>${it.b2}</div><textarea class="field-textarea" id="ws-try" rows="2" placeholder="Viết bản nâng cấp của bạn trước khi xem đáp án…">${esc(wsTry[wsIdx] || '')}</textarea>${wsShow ? `<div class="card-soft" style="background:var(--amber-soft);"><strong>Gợi ý:</strong> ${it.hint}</div><div class="compare-box compare-c1"><strong>Band 7.5+:</strong><br>${it.c1}</div>` : ''}`;
     }
     document.getElementById('ws-prev').addEventListener('click', () => { wsIdx = (wsIdx - 1 + wsItems.length) % wsItems.length; wsShow = false; renderWs(); });
     document.getElementById('ws-next').addEventListener('click', () => { wsIdx = (wsIdx + 1) % wsItems.length; wsShow = false; renderWs(); });
     document.getElementById('ws-hint-btn').addEventListener('click', () => { wsShow = !wsShow; renderWs(); });
+    document.getElementById('ws-speak-btn').addEventListener('click', () => {
+      const it = wsItems[wsIdx];
+      SPK_PROMPTS.custom = [`Đọc to câu C1, rồi tự nói lại ý đó bằng lời của bạn (dùng cấu trúc <strong>${it.tag}</strong>):<br><br><strong>${it.c1}</strong>`];
+      spkIdx = 0; setStudioMode('custom'); speakEn(it.c1);
+    });
 
     const flashcards = [
       { id: 'f1', cat: 'academic', b: 'Học thuật C1', w: 'Nominalization', m: 'Danh từ hóa', ex: 'Increased investment facilitates learning.', t: 'Nâng rõ Band 6.0 → 7.5+.' },
@@ -2271,11 +2236,15 @@
     document.getElementById('fc-prev').addEventListener('click', () => { const d = getDeck(); fcIdx = (fcIdx - 1 + d.length) % d.length; renderFlashcards(); });
     document.getElementById('fc-next').addEventListener('click', () => { fcIdx = (fcIdx + 1) % getDeck().length; renderFlashcards(); });
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { document.querySelectorAll('.modal-backdrop.open').forEach(m => { if (m.id !== 'ex-submit-modal') m.classList.remove('open'); }); document.getElementById('ex-submit-modal').classList.remove('open'); return; }
+      if (e.key === 'Escape') { document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open')); return; }
       if (e.code !== 'Space' || /INPUT|TEXTAREA|SELECT|BUTTON/.test(e.target.tagName)) return;
-      if (!document.getElementById('sub-flashcards').classList.contains('active') || !document.getElementById('tab-practice').classList.contains('active')) return;
+      if (!document.getElementById('sub-flashcards').classList.contains('active') || !document.getElementById('sub-quick').classList.contains('active') || !document.getElementById('tab-practice').classList.contains('active')) return;
       e.preventDefault(); document.getElementById('flash-card').classList.toggle('flipped');
     });
+    document.querySelectorAll('#quick-modes [data-quick]').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('#quick-modes [data-quick]').forEach(x => x.classList.toggle('active', x === b));
+      document.querySelectorAll('#sub-quick .quick-mode').forEach(m => { const on = m.id === b.dataset.quick; m.classList.toggle('active', on); m.style.display = on ? '' : 'none'; });
+    }));
     document.getElementById('fc-review').addEventListener('click', () => setSrs(1, false));
     document.getElementById('fc-good').addEventListener('click', () => setSrs(3, false));
     document.getElementById('fc-master').addEventListener('click', () => setSrs(7, true));
@@ -2361,155 +2330,6 @@
       state.errorLogs.unshift({ id: Date.now(), skill: document.getElementById('err-skill').value, orig: document.getElementById('err-orig').value.trim(), fix: document.getElementById('err-fix').value.trim(), cause: document.getElementById('err-cause').value, resolved: false });
       saveState(); e.target.reset(); renderErrors(); toast('Đã lưu lỗi!');
     });
-
-    /* EXAM SIMULATOR + WRITING C1 SELF-CHECK HIGHLIGHTER */
-    const IELTS_READING_PASSAGE = `<h2 style="font-family:var(--font-head); font-size:20px; margin-bottom:10px;">Flipped Pedagogy and Cognitive Retention</h2><p style="margin-bottom:10px;">Rather than reserving classroom hours solely for grammar lectures, educators adopt <strong>flipped pedagogy</strong>: learners encounter core concepts prior to class, while live sessions focus on diagnostic discussion and peer teaching.</p><p>Researchers attribute its effectiveness to the <em>testing effect</em>. Explaining a rule in your own words actively reconstructs the concept. However, it tends to falter when learners lack clear scaffolding or arrive unprepared, inadvertently widening the gap between strong and struggling students.</p>`;
-    const IELTS_READING_QS = [
-      { id: 'q1', type: 'tfng', prompt: '1. Classroom time in flipped pedagogy is mainly passive grammar lectures.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], ans: 'FALSE', exp: 'Giờ trên lớp dành cho diagnostic discussion & peer teaching.' },
-      { id: 'q2', type: 'tfng', prompt: '2. Explaining a rule helps reconstruct memory actively.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], ans: 'TRUE', exp: 'Nêu rõ ở đoạn 2.' },
-      { id: 'q3', type: 'gap', prompt: '3. ONE word: Flipped learning can widen the ________ between strong and struggling students.', ans: ['gap'], exp: '“inadvertently widening the gap”.' }
-    ];
-    const CAMBRIDGE_QS = [
-      { id: 'c1', part: 'p1', type: 'mcq', prompt: 'Part 1: Regular teach-back can ________ a profound improvement.', opts: ['A. bring about', 'B. make up', 'C. turn down', 'D. look after'], ans: 'A', exp: 'bring about an improvement.' },
-      { id: 'c2', part: 'p2', type: 'gap', prompt: 'Part 2 (1 word): Not ________ learners review actively do they retain it.', ans: ['until'], exp: 'Not until + clause + do/did + S + V.' },
-      { id: 'c3', part: 'p4', type: 'gap', prompt: 'Part 4 (HAD): If authorities had intervened earlier... → __________________________ earlier.', ans: ['had authorities intervened', 'had authorities intervened earlier'], exp: 'Đảo ngữ điều kiện loại 3.' }
-    ];
-    let mockFormat = 'ielts', mockPaper = 'reading', exSecLeft = 1200, exTimerInt = null, exCurrentIdx = 0, exAnswers = {}, exFlags = {}, exWritingText = '', exCamPart = 'p1', exHl = false;
-    const examShell = document.getElementById('exam-shell');
-
-    function renderPaperPills() {
-      const w = document.getElementById('paper-selector');
-      if (mockFormat === 'ielts') {
-        if (mockPaper === 'uoe') mockPaper = 'reading';
-        w.innerHTML = `<button type="button" class="paper-pill ${mockPaper === 'reading' ? 'active' : ''}" data-paper="reading">Reading (Passage + T/F/NG &amp; Gap-fill)</button><button type="button" class="paper-pill ${mockPaper === 'writing' ? 'active' : ''}" data-paper="writing">Writing Task 2 (+ Auto-Check C1)</button>`;
-      } else { mockPaper = 'uoe'; w.innerHTML = `<button type="button" class="paper-pill active" data-paper="uoe">Use of English (Part 1, 2 &amp; 4)</button>`; }
-      w.querySelectorAll('.paper-pill').forEach(b => b.addEventListener('click', () => { mockPaper = b.dataset.paper; renderPaperPills(); }));
-    }
-    document.getElementById('fmt-ielts').addEventListener('click', () => { mockFormat = 'ielts'; document.getElementById('fmt-ielts').classList.add('active'); document.getElementById('fmt-cambridge').classList.remove('active'); renderPaperPills(); });
-    document.getElementById('fmt-cambridge').addEventListener('click', () => { mockFormat = 'cambridge'; document.getElementById('fmt-cambridge').classList.add('active'); document.getElementById('fmt-ielts').classList.remove('active'); renderPaperPills(); });
-
-    function renderMockHistory() {
-      const tb = document.getElementById('mock-history-body'), h = state.mockHistory || [];
-      tb.innerHTML = h.length ? h.map(x => `<tr><td>${x.date}</td><td><span class="badge ${x.format === 'IELTS' ? 'badge-slate' : 'badge-jade'}">${x.format}</span></td><td><strong>${esc(x.paper)}</strong></td><td>${esc(x.candidate)}</td><td><strong style="color:var(--primary);">${x.result}</strong></td></tr>`).join('') : `<tr><td colspan="5" style="text-align:center; color:var(--muted);">Chưa có bài thi thử nào.</td></tr>`;
-    }
-    document.getElementById('clear-mock-history').addEventListener('click', () => { state.mockHistory = []; saveState(); renderMockHistory(); renderAllSummary(); });
-
-    const getExQs = () => mockFormat === 'cambridge' ? CAMBRIDGE_QS : mockPaper === 'reading' ? IELTS_READING_QS : [];
-    function renderExControls() {
-      const bar = document.getElementById('exam-topbar'), ctrl = document.getElementById('ex-controls'), cp = document.getElementById('cam-parts');
-      if (mockFormat === 'ielts') {
-        bar.classList.remove('cambridge'); cp.style.display = 'none';
-        ctrl.innerHTML = `<select class="ex-btn" id="ex-contrast"><option value="ielts-bw">Black/White</option><option value="ielts-wb">White/Black</option><option value="ielts-yb">Yellow/Black</option></select><button class="ex-btn" id="ex-hl-btn">Highlight</button><button class="ex-btn primary" id="ex-submit-btn">Submit</button>`;
-        document.getElementById('ex-contrast').addEventListener('change', e => { examShell.classList.remove('ielts-bw', 'ielts-wb', 'ielts-yb'); examShell.classList.add(e.target.value); });
-        document.getElementById('ex-hl-btn').addEventListener('click', e => { exHl = !exHl; e.target.classList.toggle('active', exHl); });
-      } else {
-        bar.classList.add('cambridge'); cp.style.display = 'flex';
-        ctrl.innerHTML = `<button class="ex-btn cam-btn" id="ex-cam-hide">Hide</button><button class="ex-btn cam-submit" id="ex-submit-btn">Submit</button>`;
-        document.getElementById('ex-cam-hide').addEventListener('click', () => document.getElementById('ex-pause-overlay').classList.add('show'));
-      }
-      document.getElementById('ex-submit-btn').addEventListener('click', () => {
-        document.getElementById('ex-submit-summary').textContent = 'Bạn có chắc muốn nộp bài để chấm điểm và nhận phân tích C1?';
-        document.getElementById('ex-submit-modal').classList.add('open');
-      });
-    }
-    function renderExPanes() {
-      const left = document.getElementById('ex-left-pane'), right = document.getElementById('ex-right-pane'), handle = document.getElementById('ex-split-handle'), qs = getExQs();
-      if (mockFormat === 'ielts' && mockPaper === 'writing') {
-        left.style.display = 'block'; handle.style.display = 'block';
-        left.innerHTML = `<div style="padding:14px; border:2px solid var(--ex-border); border-radius:10px;"><strong>WRITING TASK 2</strong><p style="margin-top:8px;">Some argue universities should prioritize practical job-ready skills, while others believe theoretical foundations remain equally important. Discuss both views and give your opinion. (≥250 words)</p></div>`;
-        const wc = exWritingText.trim() ? exWritingText.trim().split(/\s+/).length : 0;
-        right.innerHTML = `<div style="display:flex; justify-content:space-between; margin-bottom:8px;"><strong>Your Essay</strong><span class="badge ${wc >= 250 ? 'badge-jade' : 'badge-amber'}" id="ex-wc">Words: ${wc} / 250</span></div><textarea class="ex-textarea" id="ex-wa" placeholder="Write your essay here...">${exWritingText}</textarea>`;
-        document.getElementById('ex-wa').addEventListener('input', e => { exWritingText = e.target.value; const c = exWritingText.trim() ? exWritingText.trim().split(/\s+/).length : 0; document.getElementById('ex-wc').textContent = `Words: ${c} / 250`; });
-        document.getElementById('ex-palette').innerHTML = ''; return;
-      }
-      if (mockFormat === 'ielts') { left.style.display = 'block'; handle.style.display = 'block'; left.innerHTML = IELTS_READING_PASSAGE; }
-      else { left.style.display = 'none'; handle.style.display = 'none'; }
-      const dQs = mockFormat === 'cambridge' ? qs.filter(q => q.part === exCamPart) : qs;
-      document.querySelectorAll('.cam-part-tab').forEach(x => x.classList.toggle('active', x.dataset.cpart === exCamPart));
-      const curQ = qs[exCurrentIdx];
-      document.getElementById('ex-review-chk').checked = !!(curQ && exFlags[curQ.id]);
-      right.innerHTML = dQs.map(q => {
-        const val = exAnswers[q.id] || '';
-        const body = q.type === 'gap' ? `<input class="ex-input" data-qid="${q.id}" value="${val}" placeholder="Đáp án..." />` : q.opts.map(o => `<label class="ex-opt-lbl"><input type="radio" name="${q.id}" value="${q.type === 'mcq' ? o[0] : o}" ${val === (q.type === 'mcq' ? o[0] : o) ? 'checked' : ''}/><span>${o}</span></label>`).join('');
-        return `<div class="ex-q-block ${curQ && q.id === curQ.id ? 'active-q' : ''}" data-qid="${q.id}"><strong>${q.prompt}</strong>${body}</div>`;
-      }).join('');
-      right.querySelectorAll('.ex-q-block').forEach(b => b.addEventListener('focusin', () => { const i = qs.findIndex(q => q.id === b.dataset.qid); if (i !== exCurrentIdx) { exCurrentIdx = i; right.querySelectorAll('.ex-q-block').forEach(x => x.classList.toggle('active-q', x === b)); document.getElementById('ex-review-chk').checked = !!exFlags[qs[i].id]; renderExPal(); } }));
-      const act = right.querySelector('.active-q'); if (act) act.scrollIntoView({ block: 'nearest' });
-      right.querySelectorAll('input[type="radio"]').forEach(r => r.addEventListener('change', e => { exAnswers[e.target.name] = e.target.value; renderExPal(); }));
-      right.querySelectorAll('input.ex-input').forEach(i => i.addEventListener('input', e => { exAnswers[e.target.dataset.qid] = e.target.value; renderExPal(); }));
-      renderExPal();
-    }
-    function renderExPal() {
-      const qs = getExQs(); if (!qs.length) return;
-      document.getElementById('ex-palette').innerHTML = qs.map((q, i) => `<button class="pal-btn ${mockFormat === 'cambridge' ? 'cam' : ''} ${(exAnswers[q.id] || '').trim() ? 'answered' : ''} ${i === exCurrentIdx ? 'current' : ''} ${exFlags[q.id] ? 'flagged' : ''}" data-pi="${i}">${i + 1}</button>`).join('');
-      document.querySelectorAll('.pal-btn').forEach(b => b.addEventListener('click', () => { exCurrentIdx = +b.dataset.pi; if (mockFormat === 'cambridge') exCamPart = qs[exCurrentIdx].part; renderExPanes(); }));
-    }
-    document.getElementById('ex-left-pane').addEventListener('mouseup', () => {
-      if (!exHl) return; const sel = window.getSelection(); if (!sel || sel.isCollapsed) return;
-      try { const m = document.createElement('mark'); m.className = 'ex-hl'; sel.getRangeAt(0).surroundContents(m); sel.removeAllRanges(); } catch {}
-    });
-    document.getElementById('start-mock-btn').addEventListener('click', () => {
-      exSecLeft = (+document.getElementById('mock-duration').value || 20) * 60; exAnswers = {}; exFlags = {}; exWritingText = ''; exCurrentIdx = 0; exCamPart = 'p1';
-      document.getElementById('ex-cand-display').textContent = document.getElementById('mock-candidate').value.trim() || state.profile.name || 'Thí sinh';
-      document.getElementById('ex-timer').style.visibility = 'visible'; document.getElementById('ex-hide-timer').textContent = 'Hide';
-      document.getElementById('ex-timer').textContent = `${String(Math.floor(exSecLeft / 60)).padStart(2, '0')}:00`;
-      document.getElementById('ex-left-pane').style.flex = '';
-      renderExControls(); renderExPanes(); examShell.classList.add('open');
-      clearInterval(exTimerInt); exTimerInt = setInterval(() => {
-        if (exSecLeft > 0) { exSecLeft--; document.getElementById('ex-timer').textContent = `${String(Math.floor(exSecLeft / 60)).padStart(2, '0')}:${String(exSecLeft % 60).padStart(2, '0')}`; }
-        else { clearInterval(exTimerInt); finishExam(); }
-      }, 1000);
-    });
-    document.getElementById('ex-exit-btn').addEventListener('click', () => { if (!confirm('Thoát bây giờ sẽ mất bài đang làm. Bạn chắc chắn thoát?')) return; clearInterval(exTimerInt); examShell.classList.remove('open'); });
-    document.getElementById('ex-resume-screen').addEventListener('click', () => document.getElementById('ex-pause-overlay').classList.remove('show'));
-    document.getElementById('ex-cancel-submit').addEventListener('click', () => document.getElementById('ex-submit-modal').classList.remove('open'));
-    document.getElementById('ex-confirm-submit').addEventListener('click', () => { document.getElementById('ex-submit-modal').classList.remove('open'); finishExam(); });
-    document.querySelectorAll('.cam-part-tab').forEach(t => t.addEventListener('click', () => { exCamPart = t.dataset.cpart; exCurrentIdx = Math.max(0, CAMBRIDGE_QS.findIndex(q => q.part === exCamPart)); renderExPanes(); }));
-    function exGo(delta) {
-      const qs = getExQs(); if (!qs.length) return;
-      exCurrentIdx = Math.min(qs.length - 1, Math.max(0, exCurrentIdx + delta));
-      if (mockFormat === 'cambridge') exCamPart = qs[exCurrentIdx].part;
-      renderExPanes();
-    }
-    document.getElementById('ex-prev-btn').addEventListener('click', () => exGo(-1));
-    document.getElementById('ex-next-btn').addEventListener('click', () => exGo(1));
-    document.getElementById('ex-review-chk').addEventListener('change', e => { const q = getExQs()[exCurrentIdx]; if (!q) { e.target.checked = false; return; } exFlags[q.id] = e.target.checked; renderExPal(); });
-    document.getElementById('ex-hide-timer').addEventListener('click', e => { const t = document.getElementById('ex-timer'); const hidden = t.style.visibility === 'hidden'; t.style.visibility = hidden ? 'visible' : 'hidden'; e.target.textContent = hidden ? 'Hide' : 'Show'; });
-    (() => {
-      const h = document.getElementById('ex-split-handle'), body = document.getElementById('ex-body'), left = document.getElementById('ex-left-pane');
-      let drag = false;
-      h.addEventListener('pointerdown', e => { drag = true; h.setPointerCapture(e.pointerId); });
-      h.addEventListener('pointermove', e => { if (!drag) return; const r = body.getBoundingClientRect(); const pct = Math.min(75, Math.max(25, ((e.clientX - r.left) / r.width) * 100)); left.style.flex = `0 0 ${pct}%`; });
-      h.addEventListener('pointerup', () => { drag = false; });
-    })();
-
-    function finishExam() {
-      clearInterval(exTimerInt); examShell.classList.remove('open');
-      const rev = document.getElementById('mock-review-card'); let res = '';
-      if (mockFormat === 'ielts' && mockPaper === 'writing') {
-        const wc = exWritingText.trim() ? exWritingText.trim().split(/\s+/).length : 0;
-        const extremes = (exWritingText.match(/\b(always|never|definitely|everyone|nobody)\b/gi) || []);
-        const basicLinkers = (exWritingText.match(/\b(moreover|furthermore|in addition|besides)\b/gi) || []);
-        res = `${wc} từ (Auto-Check C1)`;
-        rev.innerHTML = `<div class="card-header"><div><div class="card-eyebrow">Writing C1 Auto-Check</div><h3 class="card-title">Phân tích nhanh bài viết (${wc} từ)</h3></div></div>
-          <div class="card-soft" style="margin-bottom:8px;"><strong>Từ cực đoan cần thay bằng Hedging:</strong> ${extremes.length ? `<span style="color:var(--rose-ink);">${extremes.join(', ')}</span>` : '<span style="color:var(--primary);">Không có (Rất tốt!)</span>'}</div>
-          <div class="card-soft"><strong>Từ nối cơ học (Moreover, Furthermore…):</strong> ${basicLinkers.length >= 3 ? `<span style="color:var(--gold);">${basicLinkers.length} lần (${basicLinkers.join(', ')}) — nên thay bớt bằng nối ý Theme–Rheme.</span>` : `<span style="color:var(--primary);">${basicLinkers.length} lần — không lạm dụng.</span>`}</div>
-          <div class="card-soft" style="margin-top:8px; font-size:12px; color:var(--muted);">Đây là kiểm tra tự động theo từ khóa, chưa chấm Task Response, Coherence, Lexical, Grammar như giám khảo IELTS.</div>`;
-      } else {
-        const qs = getExQs(); let ok = 0;
-        const rows = qs.map(q => {
-          const norm = v => String(v).toLowerCase().replace(/[.,!?;:]+$/, '').replace(/\s+/g, ' ').trim();
-          const ua = norm(exAnswers[q.id] || ''), isOk = Array.isArray(q.ans) ? q.ans.map(norm).includes(ua) : ua === norm(q.ans);
-          if (isOk) ok++;
-          return `<div class="card-soft" style="margin-bottom:8px; border-left:4px solid ${isOk ? 'var(--primary)' : 'var(--rose)'};"><strong>${q.prompt}</strong><br><span style="font-size:12.5px;">Chọn: ${esc(ua) || '(trống)'} · Đúng: ${Array.isArray(q.ans) ? q.ans[0] : q.ans} — ${q.exp}</span></div>`;
-        }).join('');
-        res = `${ok}/${qs.length} (${Math.round((ok / qs.length) * 100)}%)`;
-        rev.innerHTML = `<div class="card-header"><h3 class="card-title">Kết quả: ${res}</h3></div>${rows}`;
-      }
-      rev.style.display = 'flex';
-      state.mockHistory.unshift({ id: Date.now(), date: new Date().toLocaleDateString('vi-VN'), format: mockFormat === 'ielts' ? 'IELTS' : 'Cambridge', paper: mockPaper.toUpperCase(), candidate: document.getElementById('ex-cand-display').textContent, result: res });
-      saveState(); renderMockHistory(); addXP(30, 'Hoàn thành bài thi thử!'); burstConfetti();
-    }
 
     /* 4-SKILLS DIAGNOSTIC TEST (LISTENING, READING, WRITING, SPEAKING) */
     const PT_LISTEN_AUDIO = "Good morning everyone. Today's lecture focuses on connected speech. Many learners miss the word 'to' in fast English because it shrinks to a weak form, 'tuh'. Also, when a word ends in 't' between two consonants, like in 'must go', native speakers often drop the 't' completely. Understanding this rhythm helps improve listening comprehension far more than memorizing isolated words.";
@@ -2666,7 +2486,6 @@
     }
 
     document.getElementById('open-placement-btn').addEventListener('click', openPlacementTest);
-    document.getElementById('focus-placement-btn').addEventListener('click', openPlacementTest);
     document.getElementById('pt-close').addEventListener('click', () => { clearInterval(ptSpkInt); try { if (ptSpkRec) ptSpkRec.stop(); } catch {} ptModal.classList.remove('open'); });
     document.getElementById('pt-prev').addEventListener('click', () => { if (ptStage > 0) setPtStage(ptStage - 1); });
     document.getElementById('pt-next').addEventListener('click', () => {
@@ -2683,6 +2502,34 @@
       addXP(25, `Hoàn thành kiểm tra 4 kỹ năng! Ước tính ~${ptCalculated.overall.toFixed(1)}`);
       burstConfetti();
     });
+
+    /* TEACH-BACK */
+    const TB_PROMPTS = [
+      'Giải thích <strong>Connected Speech</strong> (nuốt âm /t/, dạng yếu của "to") trong 2 phút cho học sinh lớp 10.',
+      'Hướng dẫn học sinh biến câu Band 6.0 thành Band 7.5+ bằng <strong>danh hóa (nominalization)</strong>.',
+      'Vì sao giáo viên không nên cắt ngang học sinh trong bài luyện nói trôi chảy? Giải thích cho một đồng nghiệp mới.',
+      'Giải thích sự khác nhau giữa <strong>âm vị và tha âm</strong> bằng ví dụ <em>pin – spin</em> cho sinh viên năm nhất.',
+      'Giải thích <strong>tác động ngược (washback)</strong> của bài thi cho phụ huynh, kèm một ví dụ trong trường phổ thông.',
+      'Phân biệt <strong>diễn dịch và quy nạp</strong> khi dạy ngữ pháp, minh họa bằng cấu trúc so sánh hơn.',
+      'Giải thích cho học sinh lớp 8 vì sao trong tiếng Anh nói <em>"Thank you"</em> khi được khen là lịch sự.'
+    ];
+    let tbIdx = 0, tbRec = null, tbInt = null;
+    const tbRender = () => { document.getElementById('tb-prompt').innerHTML = TB_PROMPTS[tbIdx % TB_PROMPTS.length]; };
+    document.getElementById('tb-next').addEventListener('click', () => { tbIdx++; tbRender(); });
+    document.getElementById('tb-tts').addEventListener('click', () => speakAuto(document.getElementById('tb-prompt').innerText));
+    document.getElementById('tb-rec').addEventListener('click', async e => {
+      const btn = e.currentTarget, clock = document.getElementById('tb-clock');
+      if (tbRec && tbRec.state === 'recording') { tbRec.stop(); return; }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const chunks = []; tbRec = new MediaRecorder(stream); let sec = 120;
+        tbRec.ondataavailable = ev => chunks.push(ev.data);
+        tbRec.onstop = () => { clearInterval(tbInt); stream.getTracks().forEach(t => t.stop()); const a = document.getElementById('tb-audio'); a.src = URL.createObjectURL(new Blob(chunks, { type: 'audio/webm' })); a.style.display = 'block'; btn.textContent = '● Ghi âm lại'; addXP(15, 'Hoàn thành Teach-back'); };
+        tbRec.start(); btn.textContent = '■ Dừng';
+        tbInt = setInterval(() => { sec--; clock.textContent = `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`; if (sec <= 0) tbRec.stop(); }, 1000);
+      } catch { toast('Không truy cập được micro. Hãy cho phép micro trên trình duyệt.'); }
+    });
+    tbRender();
 
     /* MICRO-TEACHING SIMULATION ROOM */
     const MT_SCENARIOS = {
@@ -3147,7 +2994,6 @@
     document.getElementById('side-user-chip').addEventListener('click', goAccount);
     document.getElementById('top-sync-chip').addEventListener('click', () => switchTab('profile', 'account'));
     document.getElementById('pf-sync-chip').addEventListener('click', () => switchTab('profile', 'account'));
-    document.getElementById('pg-new-test').addEventListener('click', openPlacementTest);
 
     /* =====================================================================
        ÔN LUYỆN 4 KỸ NĂNG · TRÌNH LÀM ĐỀ · HỌC PHẦN CHUYÊN NGÀNH
@@ -3321,6 +3167,7 @@
       try { speechSynthesis.cancel(); } catch {}
       if (TP && TP.timer) clearInterval(TP.timer);
       if (TP && TP.stopRec) TP.stopRec();
+      if (!window.__mockAdvance) MOCK = null;
       TP = null; tpShell.classList.remove('open'); document.body.style.overflow = '';
     }
     document.getElementById('tp-close').onclick = () => closeTP(false);
@@ -3486,13 +3333,14 @@
       if (TP.skill === 'speaking') return finishSpeaking();
       TP.submitted = true;
       if (TP.stopAudio) TP.stopAudio();
-      let marks = 0, max = 0;
+      let marks = 0, max = 0; const wrong = [];
       const inner = document.getElementById('tp-inner');
       TP.blocks.forEach((blk, bi) => {
         (blk.groups || []).forEach(g => g.items.forEach(it => {
           const k = itemKey(it), ans = readAnswer(k, g), r = gradeItem(it, g, ans);
           marks += Math.max(0, r.marks); max += r.max;
           const box = inner.querySelector(`[data-item="${CSS.escape(k)}"]`);
+          if (r.marks < r.max) wrong.push({ k, shown: r.shown, ans: Array.isArray(ans) ? ans.join(', ') : String(ans ?? '').trim(), q: box ? (box.innerText || '').trim().split('\n')[0].slice(0, 160) : `Câu ${it.n || ''}` });
           if (box) {
             box.classList.add(r.marks === r.max ? 'ok' : 'bad');
             box.querySelector(`[data-feed="${CSS.escape(k)}"]`).innerHTML = `${r.marks === r.max ? '✔ Đúng' : `✘ Đáp án: <strong>${esc(r.shown)}</strong>`}${it.explain ? `<br>${md(it.explain)}` : ''}`;
@@ -3505,7 +3353,9 @@
       const isIelts = TP.exam === 'ielts' && !TP.typePractice;
       const band = isIelts ? bandFrom(TP.skill === 'listening' ? IELTS_L : IELTS_R, marks, max) : null;
       const pct = max ? Math.round(marks / max * 100) : 0;
+      const logged = logWrongAnswers(wrong);
       saveResult({ score: marks, total: max, band, pct });
+      if (logged) toast(`Đã ghi ${logged} câu sai vào Sổ ghi chép.`);
       const sum = document.createElement('div');
       sum.className = 'tp-block';
       sum.innerHTML = `<h3 style="font-size:18px;">Kết quả: ${marks}/${max} (${pct}%)${band != null ? ` · Band ước tính <span style="color:var(--primary);">${band.toFixed(1)}</span>` : ''}</h3>
@@ -3524,6 +3374,7 @@
       state.dailyMinutesDone += Math.round((Date.now() - TP.start) / 60000);
       saveState(); renderAllSummary();
       if (document.getElementById('sub-bank').classList.contains('active')) renderBank();
+      mockAfterSection(r);
     }
 
     /* Writing */
@@ -3718,18 +3569,123 @@
       };
     }
 
+    /* ---------------- Phòng thi thử: thi trọn đề từ ngân hàng ---------------- */
+    var MOCK = null;
+    function initLearningSub(sub) { if (sub === 'theory') renderTheory(); if (sub === 'bank') renderBank(); }
+    async function renderMock() {
+      const root = document.getElementById('mock-root'); if (!root) return;
+      root.innerHTML = '<div class="card-soft">Đang tải danh sách đề…</div>';
+      try {
+        const man = await getJSON('manifest.json');
+        const stage = currentStage();
+        const full = (man.tests || []).filter(t => t.kind === 'full');
+        const card = ex => {
+          const list = full.filter(t => t.exam === ex);
+          return `<article class="card" style="height:auto;">
+            <div class="card-eyebrow" style="align-self:flex-start;">${EXAM_VI[ex]}</div>
+            <h3 class="card-title" style="margin-bottom:6px;">${ex === 'ielts' ? 'IELTS Academic · 4 phần liên tục' : 'C1 Advanced · 4 bài thi liên tục'}</h3>
+            <p class="card-sub" style="margin-bottom:10px;">${ex === 'ielts' ? 'Listening 30p → Reading 60p → Writing 60p → Speaking 11–14p. Nghe chỉ phát 1 lần.' : 'Reading &amp; Use of English 90p → Writing 90p → Listening ~40p (nghe 2 lần) → Speaking 15p.'} Hết giờ tự nộp; xong phần này mới sang phần sau.</p>
+            <div style="display:flex; flex-direction:column; gap:8px;">${list.length ? list.map(t => `<div class="check-item" style="align-items:center; gap:10px; flex-wrap:wrap;"><div style="flex:1; min-width:160px;"><strong>${esc(t.title)}</strong><div style="font-size:12px; color:var(--muted);">${esc(t.level || '')} · Chặng ${t.stage}${t.stage === stage ? ' · <span style="color:var(--primary); font-weight:600;">đúng chặng của bạn</span>' : ''}</div></div><button class="btn btn-primary btn-sm" data-mock="${esc(t.id)}">Bắt đầu thi</button></div>`).join('') : '<div class="card-soft">Chưa có đề trọn bộ.</div>'}</div>
+          </article>`;
+        };
+        root.innerHTML = `<div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">Phòng thi thử dùng chính các đề trong <strong>Ôn luyện › Bộ đề</strong>, nhưng chạy liên tục như ngày thi thật. Muốn luyện riêng một kỹ năng hoặc một dạng bài, hãy vào Ôn luyện 4 kỹ năng.</div><div class="grid-2">${card('ielts')}${card('cambridge')}</div>`;
+        root.querySelectorAll('[data-mock]').forEach(b => b.onclick = () => startMock(full.find(t => t.id === b.dataset.mock)));
+      } catch (e) { root.innerHTML = loadErr(e); }
+    }
+    async function startMock(meta) {
+      if (!meta) return;
+      const test = await getJSON(meta.file);
+      const order = meta.exam === 'cambridge' ? ['reading', 'writing', 'listening', 'speaking'] : ['listening', 'reading', 'writing', 'speaking'];
+      const skills = order.filter(k => test[k]);
+      if (!confirm(`Bắt đầu thi trọn đề "${meta.title}" (${skills.length} phần liên tục)? Nên chuẩn bị tai nghe và khoảng ${meta.exam === 'ielts' ? '3' : '4'} giờ.`)) return;
+      MOCK = { meta, test, skills, idx: 0, results: [] };
+      openSection(meta, test, skills[0]);
+      mockBanner();
+    }
+    function mockBanner() {
+      if (!MOCK || !TP) return;
+      const t = document.getElementById('tp-title');
+      t.textContent = `Thi thử ${MOCK.idx + 1}/${MOCK.skills.length} · ` + t.textContent;
+    }
+    function mockAfterSection(r) {
+      if (!MOCK || !TP || TP.typePractice || TP.testId !== MOCK.meta.id) return;
+      MOCK.results[MOCK.idx] = { skill: TP.skill, ...r };
+      setTimeout(() => {
+        const last = MOCK.idx >= MOCK.skills.length - 1;
+        const bar = document.createElement('div');
+        bar.className = 'tp-block';
+        bar.style.cssText = 'border:2px solid var(--primary);';
+        bar.innerHTML = `<strong>Thi thử: xong phần ${MOCK.idx + 1}/${MOCK.skills.length}.</strong> ${last ? 'Đây là phần cuối.' : 'Xem lại kết quả bên dưới rồi sang phần tiếp theo.'}<br><button class="btn btn-primary btn-sm" style="margin-top:8px;" id="mock-next">${last ? 'Xem tổng kết bài thi →' : `Sang phần ${skillLabel(MOCK.meta.exam, MOCK.skills[MOCK.idx + 1])} →`}</button>`;
+        document.getElementById('tp-inner').prepend(bar);
+        document.querySelector('.tp-body').scrollTop = 0;
+        document.getElementById('mock-next').onclick = () => {
+          window.__mockAdvance = true; closeTP(true); window.__mockAdvance = false;
+          if (last) return finishMock();
+          MOCK.idx++; openSection(MOCK.meta, MOCK.test, MOCK.skills[MOCK.idx]); mockBanner();
+        };
+      }, 0);
+    }
+    function finishMock() {
+      const m = MOCK; MOCK = null; if (!m) return;
+      const parts = m.skills.map((k, i) => { const r = m.results[i] || {}; return { skill: k, band: r.band ?? null, pct: r.pct ?? null, score: r.score ?? null, total: r.total ?? null }; });
+      let total = '—';
+      if (m.meta.exam === 'ielts') {
+        const bs = parts.map(p => p.band).filter(b => typeof b === 'number');
+        if (bs.length === 4) total = 'Band ' + (Math.round(bs.reduce((a, b) => a + b, 0) / 4 * 2) / 2).toFixed(1);
+        else if (bs.length) total = `Band ~${(Math.round(bs.reduce((a, b) => a + b, 0) / bs.length * 2) / 2).toFixed(1)} (${bs.length}/4 phần)`;
+      } else {
+        const ps = parts.map(p => p.pct).filter(x => typeof x === 'number');
+        if (ps.length) total = `≈ ${Math.round(ps.reduce((a, b) => a + b, 0) / ps.length)}%`;
+      }
+      state.mockHistory = state.mockHistory || [];
+      state.mockHistory.unshift({ id: Date.now(), date: new Date().toLocaleDateString('vi-VN'), exam: EXAM_VI[m.meta.exam], title: m.meta.title, parts, total });
+      saveState(); renderMockHistory(); renderAllSummary();
+      switchTab('exam'); renderMock();
+      toast(`Đã lưu kết quả thi thử: ${total}`);
+    }
+    function mockPartText(p) {
+      const v = p.band != null ? Number(p.band).toFixed(1) : p.pct != null ? p.pct + '%' : '—';
+      return `${{ listening: 'L', reading: 'R', writing: 'W', speaking: 'S' }[p.skill] || p.skill} ${v}`;
+    }
+    function renderMockHistory() {
+      const tb = document.getElementById('mock-history-body'); if (!tb) return;
+      const h = state.mockHistory || [];
+      tb.innerHTML = h.length ? h.map(x => `<tr><td>${esc(x.date)}</td><td>${esc(x.exam || x.format || '')}</td><td>${esc(x.title || x.paper || '')}</td><td>${x.parts ? x.parts.map(mockPartText).join(' · ') : esc(x.result || '')}</td><td><strong>${esc(x.total || x.score || '')}</strong></td></tr>`).join('')
+        : '<tr><td colspan="5" style="color:var(--muted);">Chưa có lần thi trọn đề nào.</td></tr>';
+    }
+    function logWrongAnswers(list) {
+      if (!list.length || !TP) return;
+      state.errorLogs = state.errorLogs || [];
+      const have = new Set(state.errorLogs.map(e => e.src).filter(Boolean));
+      const skill = TP.skill === 'listening' ? 'Listening' : 'Reading';
+      let n = 0;
+      list.forEach(w => {
+        const src = `${TP.testId}:${TP.skill}:${w.k}`; if (have.has(src)) return;
+        state.errorLogs.unshift({ id: Date.now() + n, src, skill, orig: `${w.q}${w.ans ? ` — bạn chọn: "${w.ans}"` : ' — bỏ trống'}`, fix: `Đáp án: ${w.shown}`, cause: 'Từ đề luyện', resolved: false });
+        n++;
+      });
+      const auto = state.errorLogs.filter(e => e.src);
+      if (auto.length > 200) { const drop = new Set(auto.slice(200).map(e => e.id)); state.errorLogs = state.errorLogs.filter(e => !drop.has(e.id)); }
+      if (n) { saveState(); renderErrors(); }
+      return n;
+    }
+
     function initLearning() {
-      const runFor = sub => { if (sub === 'theory') renderTheory(); if (sub === 'bank') renderBank(); };
+      const runFor = sub => initLearningSub(sub);
       document.querySelectorAll('.sub-tabs[data-group="practice"] .sub-tab').forEach(b => b.addEventListener('click', () => runFor(b.dataset.sub)));
       document.querySelectorAll('[data-tab="practice"]').forEach(b => b.addEventListener('click', () => { const a = document.querySelector('.sub-tabs[data-group="practice"] .sub-tab.active'); runFor(a ? a.dataset.sub : 'theory'); }));
       document.querySelectorAll('[data-tab="courses"]').forEach(b => b.addEventListener('click', () => renderCourses()));
+      document.querySelectorAll('[data-tab="exam"]').forEach(b => b.addEventListener('click', () => renderMock()));
+      document.querySelectorAll('[data-jump="practice"]').forEach(b => b.addEventListener('click', () => initLearningSub(b.dataset.sub)));
+      document.getElementById('clear-mock-history').addEventListener('click', () => { if (!confirm('Xóa toàn bộ lịch sử thi thử?')) return; state.mockHistory = []; saveState(); renderMockHistory(); renderAllSummary(); });
+      renderMockHistory();
       renderTheory(); renderCourses();
     }
 
     /* BOOT */
     applyTheme(); updateCountdown(); setInterval(updateCountdown, 1000);
     renderAllSummary(); renderTimer(); renderSpkPrompt(); renderModules(); renderWs();
-    renderFlashcards(); renderQuiz(); renderLibrary(); renderErrors(); renderPaperPills(); renderMockHistory();
+    renderFlashcards(); renderQuiz(); renderLibrary(); renderErrors(); renderMockHistory();
     initCloud(); initLearning();
   </script>
 </body>
