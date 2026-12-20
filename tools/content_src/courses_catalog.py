@@ -21,7 +21,7 @@ courses = [
  {"id": "morphology", "group": "linguistics", "title_en": "English Morphology and Lexicology", "title_vi": "Hình thái học và Từ vựng học tiếng Anh",
   "desc_en": "The internal structure of English words, word-formation processes and the organisation of the vocabulary.",
   "desc_vi": "Cấu trúc bên trong của từ tiếng Anh, các phương thức cấu tạo từ và cách tổ chức vốn từ vựng.",
-  "sources": ["Katamba, F. (2006). *Morphology* (2nd ed.). Palgrave Macmillan.", "Plag, I. (2003). *Word-formation in English*. Cambridge University Press.",
+  "sources": ["Katamba, F., & Stonham, J. (2006). *Morphology* (2nd ed.). Palgrave Macmillan.", "Plag, I. (2003). *Word-formation in English*. Cambridge University Press.",
               "Jackson, H., & Zé Amvela, E. (2007). *Words, meaning and vocabulary: An introduction to modern English lexicology* (2nd ed.). Continuum."],
   "chapters": [ch("ch01", "Words and morphemes", "Từ và hình vị"), ch("ch02", "Inflection and derivation", "Biến tố và phái sinh"), ch("ch03", "Affixation", "Phương thức phụ tố"),
                ch("ch04", "Compounding, conversion and other processes", "Ghép từ, chuyển loại và các phương thức khác"), ch("ch05", "Lexical relations: synonymy, antonymy, hyponymy", "Quan hệ từ vựng: đồng nghĩa, trái nghĩa, bao hàm"),

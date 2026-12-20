@@ -1,0 +1,320 @@
+{
+ "title_en": "Words and morphemes",
+ "title_vi": "Từ và hình vị",
+ "objectives": [
+  {
+   "en": "Explain why 'word' is an ambiguous term, and distinguish word-forms from lexemes.",
+   "vi": "Giải thích vì sao 'từ' là thuật ngữ đa nghĩa, và phân biệt dạng từ (word-form) với từ vị (lexeme)."
+  },
+  {
+   "en": "Define the morpheme and classify morphemes as free or bound, roots or affixes, lexical or grammatical.",
+   "vi": "Định nghĩa hình vị và phân loại hình vị: tự do hay ràng buộc, căn tố hay phụ tố, từ vựng hay ngữ pháp."
+  },
+  {
+   "en": "Identify allomorphs and explain phonological conditioning, lexical conditioning and suppletion.",
+   "vi": "Nhận diện tha hình vị và giải thích sự quy định về ngữ âm, quy định về từ vựng và hiện tượng thay thế căn tố (suppletion)."
+  },
+  {
+   "en": "Segment English words into morphemes and use this skill to support Vietnamese learners' vocabulary development.",
+   "vi": "Phân tách từ tiếng Anh thành hình vị và vận dụng kỹ năng này để hỗ trợ người học Việt Nam phát triển vốn từ."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. What is a word?",
+   "h_vi": "1. Từ là gì?",
+   "en": "Everyone 'knows' what a word is, yet linguists use the term in several different senses. An **orthographic word** is simply a sequence of letters between spaces, so *ice cream* is two orthographic words but *icebox* is one, even though both are single units of meaning. A **word-form** is a particular physical shape that occurs in speech or writing: *sing*, *sings*, *sang*, *sung* and *singing* are five different word-forms. Yet we also feel that these five are 'the same word', the one listed in a dictionary under SING. This abstract vocabulary item is called a **lexeme**, conventionally written in small capitals. Finally, a **grammatical word** is a word-form described by its grammatical properties: *put* can be the present tense, the past tense or the past participle of PUT, so one word-form represents three grammatical words. Keeping these senses apart matters in practice. When we say that a learner 'knows 2,000 words', we usually mean lexemes (or word families), not word-forms; when a corpus counts 'words', it usually counts word-forms. For teachers, the distinction explains why knowing the lexeme GO does not guarantee that a learner can produce *went* or *gone* when needed.",
+   "vi": "Ai cũng 'biết' từ là gì, nhưng các nhà ngôn ngữ học dùng thuật ngữ này theo nhiều nghĩa khác nhau. **Từ chính tả** (orthographic word) đơn giản là một chuỗi chữ cái nằm giữa hai khoảng trắng; vì vậy *ice cream* là hai từ chính tả còn *icebox* là một, dù cả hai đều là một đơn vị nghĩa. **Dạng từ** (word-form) là một hình thức vật chất cụ thể xuất hiện trong lời nói hay chữ viết: *sing*, *sings*, *sang*, *sung* và *singing* là năm dạng từ khác nhau. Tuy vậy, ta vẫn cảm thấy năm dạng này là 'cùng một từ' — từ được ghi trong từ điển dưới mục SING. Đơn vị từ vựng trừu tượng ấy gọi là **từ vị** (lexeme), theo quy ước viết bằng chữ in hoa nhỏ. Cuối cùng, **từ ngữ pháp** (grammatical word) là một dạng từ được mô tả theo đặc điểm ngữ pháp của nó: *put* có thể là thì hiện tại, thì quá khứ hoặc quá khứ phân từ của PUT, nên một dạng từ biểu thị ba từ ngữ pháp. Tách bạch các nghĩa này có ý nghĩa thực tiễn. Khi nói một người học 'biết 2.000 từ', ta thường muốn nói từ vị (hoặc họ từ), không phải dạng từ; còn khi một kho ngữ liệu đếm 'từ', nó thường đếm dạng từ. Với giáo viên, sự phân biệt này giải thích vì sao biết từ vị GO không bảo đảm người học tạo ra được *went* hay *gone* khi cần.",
+   "examples": [
+    "*ice cream* (2 orthographic words) vs *icebox* (1) — one unit of meaning each",
+    "SING (lexeme) → *sing, sings, sang, sung, singing* (word-forms)",
+    "*put* → present / past / past participle of PUT (three grammatical words)"
+   ]
+  },
+  {
+   "h_en": "2. The morpheme",
+   "h_vi": "2. Hình vị",
+   "en": "A **morpheme** is the smallest unit of language that carries meaning or grammatical function. *Unhappiness* contains three morphemes: *un-* ('not'), *happy* and *-ness* (which turns an adjective into a noun). Morphemes are identified by finding **recurring partials**: parts that appear in many words with a constant meaning, as *un-* does in *unkind*, *unfair* and *unusual*. A morpheme that can stand alone as a word, like *happy* or *book*, is **free**; one that must attach to something else, like *un-*, *-ness* or plural *-s*, is **bound**. The core of a word that carries its main lexical meaning is the **root**. Most English roots are free, but some are bound: *-ceive* in *receive*, *deceive* and *perceive* recurs but never occurs alone, and *cran-* in *cranberry* has no meaning except to distinguish this berry from others (hence the term **cranberry morpheme**). Morphemes that are added to roots are **affixes**: **prefixes** come before the root (*re-write*), **suffixes** after it (*write-r*). English has very few true infixes. Note that morphemes are not syllables: *elephant* has three syllables but only one morpheme, while *dogs* has one syllable but two morphemes.",
+   "vi": "**Hình vị** (morpheme) là đơn vị nhỏ nhất của ngôn ngữ mang nghĩa hoặc chức năng ngữ pháp. *Unhappiness* gồm ba hình vị: *un-* ('không'), *happy* và *-ness* (biến tính từ thành danh từ). Hình vị được nhận diện bằng cách tìm **các phần lặp lại** (recurring partials): những bộ phận xuất hiện trong nhiều từ với nghĩa không đổi, như *un-* trong *unkind*, *unfair* và *unusual*. Hình vị có thể đứng một mình làm từ, như *happy* hay *book*, là hình vị **tự do**; hình vị buộc phải gắn vào yếu tố khác, như *un-*, *-ness* hay *-s* số nhiều, là hình vị **ràng buộc**. Phần cốt lõi của từ, mang nghĩa từ vựng chính, là **căn tố** (root). Phần lớn căn tố tiếng Anh là tự do, nhưng có những căn tố ràng buộc: *-ceive* trong *receive*, *deceive* và *perceive* lặp lại nhưng không bao giờ đứng riêng, còn *cran-* trong *cranberry* không có nghĩa gì ngoài việc phân biệt loại quả này với các loại quả mọng khác (vì thế có thuật ngữ **hình vị kiểu cranberry**). Hình vị được thêm vào căn tố gọi là **phụ tố** (affix): **tiền tố** đứng trước căn tố (*re-write*), **hậu tố** đứng sau (*write-r*). Tiếng Anh hầu như không có trung tố thực sự. Lưu ý rằng hình vị không phải là âm tiết: *elephant* có ba âm tiết nhưng chỉ một hình vị, còn *dogs* có một âm tiết nhưng hai hình vị.",
+   "examples": [
+    "*un- + happy + -ness* → 3 morphemes (bound + free + bound)",
+    "*re-ceive*, *de-ceive*, *per-ceive* → bound root *-ceive*",
+    "*elephant*: 3 syllables, 1 morpheme · *dogs*: 1 syllable, 2 morphemes"
+   ]
+  },
+  {
+   "h_en": "3. Morphs and allomorphs",
+   "h_vi": "3. Hình tố và tha hình vị",
+   "en": "A morpheme is an abstract unit; the actual sound or spelling that realises it is a **morph**. When one morpheme has several morphs, these are its **allomorphs**. The regular English plural is a classic example. It is pronounced /ɪz/ after sibilants (*buses, roses, churches*), /s/ after other voiceless sounds (*cats, books*) and /z/ after other voiced sounds, including vowels (*dogs, days*). The same three-way pattern applies to the third-person *-s* and the possessive *'s*, and the past tense *-ed* behaves in a similar way: /ɪd/ after /t/ or /d/ (*wanted*), /t/ after other voiceless sounds (*walked*) and /d/ elsewhere (*played*). Because the choice depends on the neighbouring sound, these allomorphs are **phonologically conditioned**. The negative prefix *in-* shows similar conditioning in its spelling and pronunciation: *im-possible*, *il-legal*, *ir-regular*, *in-active*. Other allomorphs are **lexically conditioned**: nothing in the sound of *ox* or *child* predicts the plurals *oxen* and *children*; they must simply be learned. In the extreme case, **suppletion**, the forms of a lexeme are completely unrelated in shape: *go – went*, *good – better*, *bad – worse*.",
+   "vi": "Hình vị là đơn vị trừu tượng; âm thanh hay chữ viết cụ thể thể hiện nó là **hình tố** (morph). Khi một hình vị có nhiều hình tố, các hình tố ấy là **tha hình vị** (allomorph) của nó. Hình vị số nhiều có quy tắc trong tiếng Anh là ví dụ kinh điển. Nó được phát âm /ɪz/ sau các âm xuýt (*buses, roses, churches*), /s/ sau các âm vô thanh khác (*cats, books*) và /z/ sau các âm hữu thanh khác, kể cả nguyên âm (*dogs, days*). Mô hình ba nhánh này cũng áp dụng cho *-s* ngôi thứ ba và *'s* sở hữu; hậu tố quá khứ *-ed* cũng hoạt động tương tự: /ɪd/ sau /t/ hoặc /d/ (*wanted*), /t/ sau các âm vô thanh khác (*walked*) và /d/ trong các trường hợp còn lại (*played*). Vì việc lựa chọn phụ thuộc vào âm đứng cạnh, các tha hình vị này **bị quy định về ngữ âm**. Tiền tố phủ định *in-* cũng biến đổi tương tự cả về chữ viết lẫn cách đọc: *im-possible*, *il-legal*, *ir-regular*, *in-active*. Một số tha hình vị khác **bị quy định về từ vựng**: không có gì trong âm của *ox* hay *child* cho phép đoán trước dạng số nhiều *oxen* và *children*; người học chỉ có thể học thuộc. Ở trường hợp cực đoan, **thay thế căn tố** (suppletion), các dạng của một từ vị hoàn toàn không giống nhau về hình thức: *go – went*, *good – better*, *bad – worse*.",
+   "examples": [
+    "plural: /ɪz/ *buses* · /s/ *cats* · /z/ *dogs* (phonologically conditioned)",
+    "*-ed*: /ɪd/ *wanted* · /t/ *walked* · /d/ *played*",
+    "*oxen, children* (lexically conditioned) · *go – went* (suppletion)"
+   ]
+  },
+  {
+   "h_en": "4. Lexical and grammatical morphemes",
+   "h_vi": "4. Hình vị từ vựng và hình vị ngữ pháp",
+   "en": "Morphemes can also be classified by the kind of meaning they carry. **Lexical** (content) morphemes express concepts — things, actions, qualities — and include the roots of nouns, verbs, adjectives and most adverbs: *tree*, *run*, *green*. They form an **open class**: new ones are added all the time, as *blog* and *selfie* show. **Grammatical** (functional) morphemes express relationships and grammatical categories. Some are free words, such as articles, prepositions, pronouns and auxiliaries (*the, of, she, will*); others are bound affixes. Grammatical morphemes form **closed classes**: English rarely acquires a new preposition or a new tense ending. Bound affixes are further divided into **derivational** affixes, which create new lexemes (*teach → teacher*, *kind → unkind*), and **inflectional** affixes, which produce different grammatical forms of the same lexeme (*teacher → teachers*). This distinction is the subject of the next chapter. The lexical–grammatical division also helps explain learner language. Learners, like young children acquiring their first language, tend to acquire and use content morphemes before grammatical ones, so early interlanguage often sounds 'telegraphic': *Yesterday I go market buy two fish*.",
+   "vi": "Hình vị còn được phân loại theo loại nghĩa chúng mang. Hình vị **từ vựng** (hình vị nội dung) biểu đạt khái niệm — sự vật, hành động, tính chất — và bao gồm căn tố của danh từ, động từ, tính từ và phần lớn trạng từ: *tree*, *run*, *green*. Chúng tạo thành **lớp mở**: hình vị mới liên tục được bổ sung, như *blog* và *selfie*. Hình vị **ngữ pháp** (hình vị chức năng) biểu đạt quan hệ và phạm trù ngữ pháp. Một số là từ tự do như mạo từ, giới từ, đại từ và trợ động từ (*the, of, she, will*); số khác là phụ tố ràng buộc. Hình vị ngữ pháp tạo thành **lớp đóng**: tiếng Anh hiếm khi có thêm một giới từ mới hay một đuôi thì mới. Phụ tố ràng buộc lại chia thành phụ tố **phái sinh**, tạo ra từ vị mới (*teach → teacher*, *kind → unkind*), và phụ tố **biến tố**, tạo ra các dạng ngữ pháp khác nhau của cùng một từ vị (*teacher → teachers*). Sự phân biệt này là nội dung của chương sau. Cách chia hình vị từ vựng – ngữ pháp còn giúp lý giải ngôn ngữ người học. Người học, cũng như trẻ nhỏ thụ đắc tiếng mẹ đẻ, thường tiếp thu và sử dụng hình vị nội dung trước hình vị ngữ pháp, nên ngôn ngữ trung gian giai đoạn đầu thường nghe như 'điện tín': *Yesterday I go market buy two fish*.",
+   "examples": [
+    "open class: *tree, run, green, selfie* · closed class: *the, of, she, will, -s, -ed*",
+    "derivational: *teach → teacher* · inflectional: *teacher → teachers*"
+   ]
+  },
+  {
+   "h_en": "5. Analysing word structure",
+   "h_vi": "5. Phân tích cấu trúc từ",
+   "en": "Segmenting a word means dividing it into morphemes and showing how they are combined. Take *unbelievable*. We cannot simply list its parts as *un- + believe + -able*; we must also ask in which order they were combined. *Un-* attaches to adjectives (*unkind, unfair*), not to verbs in the sense of 'not' (there is no **unbelieve*), so the structure must be [un-[[believe]-able]]: *-able* first turns the verb *believe* into the adjective *believable*, and *un-* then negates it. Such analyses are often drawn as tree diagrams. Some words are **structurally ambiguous**: *unlockable* can mean 'able to be unlocked' [[un-lock]-able] or 'not able to be locked' [un-[lock-able]]. Segmentation also requires care with history. *Understand* is not 'stand under' in meaning, and speakers no longer analyse *hamburger* as *Hamburg + -er*, even though that is where the word came from; the reanalysed *-burger* has since produced *cheeseburger* and *veggie burger*. A good working test is whether a proposed morpheme recurs in other words with a recognisably similar meaning. For teachers, the practical value is clear: learners who can break *unbelievable* or *disagreement* into familiar parts can often work out the meaning of words they have never seen.",
+   "vi": "Phân tách một từ nghĩa là chia nó thành các hình vị và chỉ ra cách chúng được kết hợp. Lấy ví dụ *unbelievable*. Ta không thể chỉ liệt kê *un- + believe + -able*; ta còn phải hỏi chúng được ghép theo thứ tự nào. Với nghĩa 'không', *un-* gắn vào tính từ (*unkind, unfair*), không gắn vào động từ (không có từ **unbelieve*), nên cấu trúc phải là [un-[[believe]-able]]: *-able* trước hết biến động từ *believe* thành tính từ *believable*, sau đó *un-* phủ định tính từ ấy. Kiểu phân tích này thường được biểu diễn bằng sơ đồ cây. Một số từ **mơ hồ về cấu trúc**: *unlockable* có thể nghĩa là 'có thể mở khóa được' [[un-lock]-able] hoặc 'không thể khóa được' [un-[lock-able]]. Việc phân tách cũng cần thận trọng với yếu tố lịch sử. Về nghĩa, *understand* không phải là 'đứng bên dưới', và người nói ngày nay không còn phân tích *hamburger* thành *Hamburg + -er*, dù từ này bắt nguồn như vậy; yếu tố *-burger* được phân tích lại đã sinh ra *cheeseburger* và *veggie burger*. Một phép thử hữu ích là xem hình vị giả định có lặp lại trong các từ khác với nghĩa tương tự dễ nhận ra hay không. Với giáo viên, giá trị thực tiễn rất rõ: người học biết tách *unbelievable* hay *disagreement* thành các bộ phận quen thuộc thường có thể tự suy ra nghĩa của những từ chưa từng gặp.",
+   "examples": [
+    "[un-[[believe]-able]] — *-able* first, then *un-*",
+    "*unlockable*: [[un-lock]-able] 'can be unlocked' vs [un-[lock-able]] 'cannot be locked'",
+    "*hamburger* → reanalysed *-burger* → *cheeseburger*"
+   ]
+  }
+ ],
+ "table": {
+  "caption": "Classifying morphemes · Phân loại hình vị",
+  "head": [
+   "Word",
+   "Morphemes",
+   "Free / bound",
+   "Root / affix",
+   "Lexical / grammatical"
+  ],
+  "rows": [
+   [
+    "*books*",
+    "book + -s",
+    "free + bound",
+    "root + suffix",
+    "lexical + grammatical (inflection)"
+   ],
+   [
+    "*rewrite*",
+    "re- + write",
+    "bound + free",
+    "prefix + root",
+    "derivational prefix + lexical"
+   ],
+   [
+    "*kindness*",
+    "kind + -ness",
+    "free + bound",
+    "root + suffix",
+    "lexical + derivational suffix"
+   ],
+   [
+    "*receive*",
+    "re- + -ceive",
+    "bound + bound",
+    "prefix + bound root",
+    "both carry little transparent meaning today"
+   ],
+   [
+    "*the*",
+    "the",
+    "free",
+    "—",
+    "grammatical (function word)"
+   ],
+   [
+    "*elephant*",
+    "elephant",
+    "free",
+    "root",
+    "lexical (one morpheme, three syllables)"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "Vietnamese is an **isolating** language: in most cases one syllable (*tiếng*) corresponds to one morpheme, and words do not change form. Vietnamese learners therefore tend to equate morphemes with syllables. Activities that contrast *elephant* (one morpheme) with *dogs* (two) make the difference visible.",
+   "vi": "Tiếng Việt là ngôn ngữ **đơn lập**: trong đa số trường hợp, một âm tiết (*tiếng*) tương ứng với một hình vị, và từ không biến đổi hình thức. Vì vậy người học Việt Nam hay đồng nhất hình vị với âm tiết. Các hoạt động so sánh *elephant* (một hình vị) với *dogs* (hai hình vị) giúp làm rõ sự khác biệt này."
+  },
+  {
+   "en": "Because Vietnamese has no inflectional endings and allows only a few final consonants, learners often fail to hear or pronounce bound grammatical morphemes such as *-s* and *-ed*. Teaching the three allomorphs (/s/, /z/, /ɪz/; /t/, /d/, /ɪd/) explicitly, with listening practice, supports both pronunciation and grammatical accuracy.",
+   "vi": "Vì tiếng Việt không có đuôi biến tố và chỉ cho phép một số ít phụ âm cuối, người học thường không nghe ra hoặc không phát âm các hình vị ngữ pháp ràng buộc như *-s* và *-ed*. Dạy tường minh ba tha hình vị (/s/, /z/, /ɪz/; /t/, /d/, /ɪd/) kèm luyện nghe giúp cải thiện cả phát âm lẫn độ chính xác ngữ pháp."
+  },
+  {
+   "en": "Sino-Vietnamese elements offer a useful analogy. Just as *học* recurs in *học sinh*, *khoa học* and *học viện*, Latin and Greek elements such as *bio-*, *-logy* and *-ceive* recur across English words. Pointing out this parallel helps high-school students see why learning roots and affixes pays off.",
+   "vi": "Yếu tố Hán Việt là một phép so sánh hữu ích. Giống như *học* lặp lại trong *học sinh*, *khoa học* và *học viện*, các yếu tố gốc Latin và Hy Lạp như *bio-*, *-logy* và *-ceive* lặp lại trong nhiều từ tiếng Anh. Chỉ ra sự tương đồng này giúp học sinh phổ thông thấy vì sao học căn tố và phụ tố là đáng công."
+  },
+  {
+   "en": "The 'word form' questions common in Vietnamese school tests ask students to change *success* into *successful* or *successfully*. Students who understand morpheme structure handle these better than those who only memorise lists. Short segmentation tasks (e.g. *dis-agree-ment*) make good warm-ups.",
+   "vi": "Dạng bài 'cho dạng đúng của từ' phổ biến trong các bài kiểm tra ở trường phổ thông Việt Nam yêu cầu học sinh đổi *success* thành *successful* hoặc *successfully*. Học sinh hiểu cấu trúc hình vị làm dạng bài này tốt hơn học sinh chỉ học thuộc danh sách. Các bài tập phân tách ngắn (ví dụ *dis-agree-ment*) rất phù hợp để khởi động."
+  }
+ ],
+ "terms": [
+  {
+   "en": "morpheme",
+   "vi": "hình vị",
+   "def": "the smallest unit that carries meaning or grammatical function"
+  },
+  {
+   "en": "lexeme",
+   "vi": "từ vị",
+   "def": "an abstract vocabulary item that includes all its inflected forms (SING: sing, sang, sung…)"
+  },
+  {
+   "en": "word-form",
+   "vi": "dạng từ",
+   "def": "a particular physical realisation of a lexeme in speech or writing"
+  },
+  {
+   "en": "free / bound morpheme",
+   "vi": "hình vị tự do / ràng buộc",
+   "def": "a morpheme that can / cannot stand alone as a word"
+  },
+  {
+   "en": "root",
+   "vi": "căn tố",
+   "def": "the core morpheme that carries the main lexical meaning of a word"
+  },
+  {
+   "en": "affix (prefix, suffix)",
+   "vi": "phụ tố (tiền tố, hậu tố)",
+   "def": "a bound morpheme attached before or after a root or stem"
+  },
+  {
+   "en": "allomorph",
+   "vi": "tha hình vị",
+   "def": "one of the alternative forms of a morpheme, e.g. /s/, /z/, /ɪz/ for the plural"
+  },
+  {
+   "en": "suppletion",
+   "vi": "thay thế căn tố",
+   "def": "use of an unrelated form for a grammatical form of a lexeme (go – went)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many morphemes are there in *unhelpfulness*?",
+   "options": [
+    "Four",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "*un- + help + -ful + -ness* = four morphemes.",
+    "vi": "*un- + help + -ful + -ness* = bốn hình vị."
+   },
+   "q_vi": "Từ *unhelpfulness* có bao nhiêu hình vị?"
+  },
+  {
+   "q": "*Sing, sang* and *sung* are best described as",
+   "options": [
+    "three lexemes",
+    "three free roots",
+    "three word-forms of one lexeme",
+    "three allomorphs of one affix"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "They are different forms of the dictionary item SING.",
+    "vi": "Đây là các dạng khác nhau của cùng một mục từ điển SING."
+   },
+   "q_vi": "*Sing, sang* và *sung* nên được mô tả là"
+  },
+  {
+   "q": "Which word contains a bound root?",
+   "options": [
+    "*replay*",
+    "*unkind*",
+    "*receive*",
+    "*teacher*"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "*-ceive* recurs (*deceive, perceive*) but never stands alone; the other roots (*play, kind, teach*) are free.",
+    "vi": "*-ceive* lặp lại (*deceive, perceive*) nhưng không bao giờ đứng riêng; căn tố của các từ còn lại (*play, kind, teach*) đều tự do."
+   },
+   "q_vi": "Từ nào chứa căn tố ràng buộc?"
+  },
+  {
+   "q": "The plural ending is pronounced /ɪz/ in",
+   "options": [
+    "*churches*",
+    "*cats*",
+    "*dogs*",
+    "*days*"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "/ɪz/ occurs after sibilants such as /tʃ/.",
+    "vi": "/ɪz/ xuất hiện sau các âm xuýt như /tʃ/."
+   },
+   "q_vi": "Đuôi số nhiều được phát âm /ɪz/ trong từ"
+  },
+  {
+   "q": "The plurals *oxen* and *children* illustrate",
+   "options": [
+    "phonological conditioning",
+    "suppletion",
+    "derivation",
+    "lexical conditioning"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Nothing in the sound of the root predicts these forms; they belong to particular words.",
+    "vi": "Không có gì trong âm của căn tố cho phép đoán trước các dạng này; chúng gắn với từng từ cụ thể."
+   },
+   "q_vi": "Số nhiều *oxen* và *children* minh họa cho"
+  },
+  {
+   "q": "Which pair shows suppletion?",
+   "options": [
+    "*walk – walked*",
+    "*good – better*",
+    "*child – children*",
+    "*happy – unhappy*"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "*Better* has no formal link with *good*.",
+    "vi": "*Better* không có liên hệ hình thức nào với *good*."
+   },
+   "q_vi": "Cặp nào thể hiện hiện tượng thay thế căn tố?"
+  },
+  {
+   "q": "Why is *unbelievable* analysed as [un-[believable]] rather than [[unbelieve]-able]?",
+   "options": [
+    "*un-* meaning 'not' attaches to adjectives, and **unbelieve* does not exist",
+    "*un-* is a suffix",
+    "*-able* attaches only to nouns",
+    "*believe* is a bound root"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "*-able* first creates the adjective *believable*, which *un-* then negates.",
+    "vi": "*-able* trước hết tạo tính từ *believable*, sau đó *un-* phủ định tính từ này."
+   },
+   "q_vi": "Vì sao *unbelievable* được phân tích là [un-[believable]] chứ không phải [[unbelieve]-able]?"
+  },
+  {
+   "q": "Which statement about Vietnamese learners is most accurate?",
+   "options": [
+    "They easily hear final *-s* because Vietnamese has many final consonants.",
+    "They overuse inflectional endings because Vietnamese has many.",
+    "They tend to treat each syllable as a morpheme, because Vietnamese is largely isolating.",
+    "They never confuse syllables with morphemes."
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "In Vietnamese, one syllable usually equals one morpheme, and there is no inflection.",
+    "vi": "Trong tiếng Việt, một âm tiết thường tương ứng một hình vị, và không có biến tố."
+   },
+   "q_vi": "Nhận định nào về người học Việt Nam là chính xác nhất?"
+  }
+ ],
+ "refs": [
+  "Katamba, F., & Stonham, J. (2006). *Morphology* (2nd ed.). Palgrave Macmillan.",
+  "Plag, I. (2003). *Word-formation in English*. Cambridge University Press.",
+  "Jackson, H., & Zé Amvela, E. (2007). *Words, meaning and vocabulary: An introduction to modern English lexicology* (2nd ed.). Continuum.",
+  "Carstairs-McCarthy, A. (2002). *An introduction to English morphology: Words and their structure*. Edinburgh University Press."
+ ]
+}
