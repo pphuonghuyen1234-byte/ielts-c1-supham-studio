@@ -1,0 +1,865 @@
+{
+ "groups": [
+  {
+   "id": "linguistics",
+   "name": "Ngôn ngữ học"
+  },
+  {
+   "id": "methods",
+   "name": "Phương pháp & thụ đắc"
+  },
+  {
+   "id": "assessment",
+   "name": "Kiểm tra đánh giá & chương trình"
+  },
+  {
+   "id": "culture",
+   "name": "Văn hóa – văn học Anh Mỹ"
+  }
+ ],
+ "courses": [
+  {
+   "id": "phonetics",
+   "group": "linguistics",
+   "title_en": "English Phonetics and Phonology",
+   "title_vi": "Ngữ âm – Âm vị học tiếng Anh",
+   "desc_en": "How English sounds are produced, organised into a system and taught — from phonemes to intonation — with particular attention to Vietnamese learners.",
+   "desc_vi": "Cách âm tiếng Anh được tạo ra, tổ chức thành hệ thống và được dạy — từ âm vị đến ngữ điệu — chú trọng đặc điểm của người học Việt Nam.",
+   "sources": [
+    "Roach, P. (2009). *English phonetics and phonology: A practical course* (4th ed.). Cambridge University Press.",
+    "Ladefoged, P., & Johnson, K. (2015). *A course in phonetics* (7th ed.). Cengage Learning.",
+    "Celce-Murcia, M., Brinton, D. M., Goodwin, J. M., & Griner, B. (2010). *Teaching pronunciation: A course book and reference guide* (2nd ed.). Cambridge University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Speech production, phonemes and allophones",
+     "title_vi": "Cơ chế phát âm, âm vị và tha âm",
+     "status": "new"
+    },
+    {
+     "id": "ch02",
+     "title_en": "English vowels and diphthongs",
+     "title_vi": "Nguyên âm và nguyên âm đôi tiếng Anh",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "English consonants",
+     "title_vi": "Phụ âm tiếng Anh",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "The syllable and phonotactics",
+     "title_vi": "Âm tiết và quy tắc kết hợp âm",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Word stress",
+     "title_vi": "Trọng âm từ",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Connected speech: weak forms, elision, assimilation, linking",
+     "title_vi": "Lời nói liên tục: dạng yếu, nuốt âm, đồng hóa, nối âm",
+     "status": "planned"
+    },
+    {
+     "id": "ch07",
+     "title_en": "Intonation",
+     "title_vi": "Ngữ điệu",
+     "status": "planned"
+    },
+    {
+     "id": "ch08",
+     "title_en": "Teaching pronunciation to Vietnamese learners",
+     "title_vi": "Dạy phát âm cho người học Việt Nam",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "morphology",
+   "group": "linguistics",
+   "title_en": "English Morphology and Lexicology",
+   "title_vi": "Hình thái học và Từ vựng học tiếng Anh",
+   "desc_en": "The internal structure of English words, word-formation processes and the organisation of the vocabulary.",
+   "desc_vi": "Cấu trúc bên trong của từ tiếng Anh, các phương thức cấu tạo từ và cách tổ chức vốn từ vựng.",
+   "sources": [
+    "Katamba, F. (2006). *Morphology* (2nd ed.). Palgrave Macmillan.",
+    "Plag, I. (2003). *Word-formation in English*. Cambridge University Press.",
+    "Jackson, H., & Zé Amvela, E. (2007). *Words, meaning and vocabulary: An introduction to modern English lexicology* (2nd ed.). Continuum."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Words and morphemes",
+     "title_vi": "Từ và hình vị",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Inflection and derivation",
+     "title_vi": "Biến tố và phái sinh",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Affixation",
+     "title_vi": "Phương thức phụ tố",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Compounding, conversion and other processes",
+     "title_vi": "Ghép từ, chuyển loại và các phương thức khác",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Lexical relations: synonymy, antonymy, hyponymy",
+     "title_vi": "Quan hệ từ vựng: đồng nghĩa, trái nghĩa, bao hàm",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Collocation and idioms",
+     "title_vi": "Kết hợp từ và thành ngữ",
+     "status": "planned"
+    },
+    {
+     "id": "ch07",
+     "title_en": "Teaching vocabulary through morphology",
+     "title_vi": "Dạy từ vựng qua hình thái học",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "syntax",
+   "group": "linguistics",
+   "title_en": "English Syntax",
+   "title_vi": "Cú pháp học tiếng Anh",
+   "desc_en": "Word classes, phrases, clause structure and sentence types in English, analysed for teaching grammar.",
+   "desc_vi": "Từ loại, cụm từ, cấu trúc mệnh đề và các kiểu câu tiếng Anh, phân tích phục vụ dạy ngữ pháp.",
+   "sources": [
+    "Huddleston, R., & Pullum, G. K. (2005). *A student's introduction to English grammar*. Cambridge University Press.",
+    "Greenbaum, S., & Nelson, G. (2009). *An introduction to English grammar* (3rd ed.). Pearson Longman."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Word classes",
+     "title_vi": "Từ loại",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Phrase structure",
+     "title_vi": "Cấu trúc cụm từ",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Clause elements and verb patterns",
+     "title_vi": "Thành phần mệnh đề và mô hình động từ",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Tense, aspect and modality",
+     "title_vi": "Thì, thể và tình thái",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Subordination and complex sentences",
+     "title_vi": "Mệnh đề phụ và câu phức",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Information structure: passive, cleft and inversion",
+     "title_vi": "Cấu trúc thông tin: bị động, câu chẻ, đảo ngữ",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "semantics-pragmatics",
+   "group": "linguistics",
+   "title_en": "Semantics and Pragmatics",
+   "title_vi": "Ngữ nghĩa học và Ngữ dụng học",
+   "desc_en": "Meaning in words and sentences, and meaning in context: reference, speech acts, implicature and politeness.",
+   "desc_vi": "Nghĩa của từ, của câu và nghĩa trong ngữ cảnh: quy chiếu, hành động ngôn từ, hàm ngôn và lịch sự.",
+   "sources": [
+    "Hurford, J. R., Heasley, B., & Smith, M. B. (2007). *Semantics: A coursebook* (2nd ed.). Cambridge University Press.",
+    "Yule, G. (1996). *Pragmatics*. Oxford University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Sense, reference and denotation",
+     "title_vi": "Nghĩa, quy chiếu và biểu vật",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Sense relations and componential analysis",
+     "title_vi": "Quan hệ nghĩa và phân tích thành tố nghĩa",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Deixis and reference",
+     "title_vi": "Chỉ xuất và quy chiếu",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Speech acts",
+     "title_vi": "Hành động ngôn từ",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Cooperative principle and implicature",
+     "title_vi": "Nguyên tắc cộng tác và hàm ngôn",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Politeness and face",
+     "title_vi": "Lịch sự và thể diện",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "discourse",
+   "group": "linguistics",
+   "title_en": "Discourse Analysis",
+   "title_vi": "Phân tích diễn ngôn",
+   "desc_en": "How texts and conversations hang together: cohesion, coherence, genre and spoken interaction, with applications to teaching.",
+   "desc_vi": "Văn bản và hội thoại liên kết với nhau như thế nào: liên kết, mạch lạc, thể loại và tương tác nói, ứng dụng vào giảng dạy.",
+   "sources": [
+    "Brown, G., & Yule, G. (1983). *Discourse analysis*. Cambridge University Press.",
+    "Halliday, M. A. K., & Hasan, R. (1976). *Cohesion in English*. Longman.",
+    "McCarthy, M. (1991). *Discourse analysis for language teachers*. Cambridge University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Text, discourse and context",
+     "title_vi": "Văn bản, diễn ngôn và ngữ cảnh",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Cohesion",
+     "title_vi": "Liên kết",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Coherence and theme–rheme",
+     "title_vi": "Mạch lạc và đề–thuyết",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Genre",
+     "title_vi": "Thể loại",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Spoken discourse and turn-taking",
+     "title_vi": "Diễn ngôn nói và luân phiên lượt lời",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "contrastive",
+   "group": "linguistics",
+   "title_en": "English–Vietnamese Contrastive Linguistics",
+   "title_vi": "Ngôn ngữ học đối chiếu Anh – Việt",
+   "desc_en": "Systematic comparison of English and Vietnamese sound systems, grammar and vocabulary, and its use in predicting and explaining learner errors.",
+   "desc_vi": "So sánh có hệ thống ngữ âm, ngữ pháp và từ vựng tiếng Anh với tiếng Việt, và ứng dụng để dự báo, giải thích lỗi của người học.",
+   "sources": [
+    "James, C. (1980). *Contrastive analysis*. Longman.",
+    "Odlin, T. (1989). *Language transfer: Cross-linguistic influence in language learning*. Cambridge University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Contrastive analysis and language transfer",
+     "title_vi": "Phân tích đối chiếu và chuyển di ngôn ngữ",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Sound systems compared",
+     "title_vi": "Đối chiếu hệ thống âm",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Morphology: inflecting vs isolating languages",
+     "title_vi": "Hình thái: ngôn ngữ biến hình và đơn lập",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Noun phrases, articles and classifiers",
+     "title_vi": "Cụm danh từ, mạo từ và loại từ",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Tense and time expression",
+     "title_vi": "Thì và cách biểu đạt thời gian",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Error analysis in Vietnamese classrooms",
+     "title_vi": "Phân tích lỗi trong lớp học Việt Nam",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "sla",
+   "group": "methods",
+   "title_en": "Second Language Acquisition",
+   "title_vi": "Thụ đắc ngôn ngữ thứ hai",
+   "desc_en": "Theories and research on how people learn additional languages, and what they mean for teaching.",
+   "desc_vi": "Các lý thuyết và nghiên cứu về cách con người học thêm ngôn ngữ, và ý nghĩa của chúng đối với giảng dạy.",
+   "sources": [
+    "Lightbown, P. M., & Spada, N. (2013). *How languages are learned* (4th ed.). Oxford University Press.",
+    "Ellis, R. (2015). *Understanding second language acquisition* (2nd ed.). Oxford University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "First and second language acquisition",
+     "title_vi": "Thụ đắc ngôn ngữ thứ nhất và thứ hai",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Learner language and interlanguage",
+     "title_vi": "Ngôn ngữ người học và liên ngôn",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Behaviourist and innatist perspectives",
+     "title_vi": "Quan điểm hành vi và quan điểm bẩm sinh",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Input, interaction and output",
+     "title_vi": "Đầu vào, tương tác và đầu ra",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Individual differences: age, aptitude, motivation",
+     "title_vi": "Khác biệt cá nhân: tuổi, năng khiếu, động cơ",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Corrective feedback",
+     "title_vi": "Phản hồi sửa lỗi",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "elt-methods",
+   "group": "methods",
+   "title_en": "ELT Methodology 1: Approaches and Methods",
+   "title_vi": "Phương pháp giảng dạy tiếng Anh 1: Đường hướng và phương pháp",
+   "desc_en": "The major approaches and methods in the history of language teaching, the principles behind them, and how to choose among them.",
+   "desc_vi": "Các đường hướng và phương pháp lớn trong lịch sử dạy ngoại ngữ, nguyên lý của chúng và cách lựa chọn.",
+   "sources": [
+    "Richards, J. C., & Rodgers, T. S. (2014). *Approaches and methods in language teaching* (3rd ed.). Cambridge University Press.",
+    "Larsen-Freeman, D., & Anderson, M. (2011). *Techniques and principles in language teaching* (3rd ed.). Oxford University Press.",
+    "Kumaravadivelu, B. (2006). *Understanding language teaching: From method to postmethod*. Lawrence Erlbaum."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "From Grammar-Translation to Communicative Language Teaching",
+     "title_vi": "Từ phương pháp Ngữ pháp – Dịch đến Đường hướng giao tiếp",
+     "status": "new"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Communicative Language Teaching in practice",
+     "title_vi": "Đường hướng giao tiếp trong thực tiễn",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Task-Based Language Teaching",
+     "title_vi": "Dạy học dựa trên nhiệm vụ",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Content and Language Integrated Learning",
+     "title_vi": "Học tích hợp nội dung và ngôn ngữ (CLIL)",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "The postmethod condition",
+     "title_vi": "Thời kỳ hậu phương pháp",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "elt-skills",
+   "group": "methods",
+   "title_en": "ELT Methodology 2: Teaching Skills and Language Systems",
+   "title_vi": "Phương pháp giảng dạy tiếng Anh 2: Dạy kỹ năng và hệ thống ngôn ngữ",
+   "desc_en": "Practical techniques for teaching listening, speaking, reading and writing, and for teaching grammar, vocabulary and pronunciation.",
+   "desc_vi": "Kỹ thuật thực hành dạy nghe, nói, đọc, viết và dạy ngữ pháp, từ vựng, phát âm.",
+   "sources": [
+    "Harmer, J. (2015). *The practice of English language teaching* (5th ed.). Pearson.",
+    "Scrivener, J. (2011). *Learning teaching* (3rd ed.). Macmillan.",
+    "Ur, P. (2012). *A course in English language teaching* (2nd ed.). Cambridge University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Teaching receptive skills",
+     "title_vi": "Dạy kỹ năng tiếp nhận",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Teaching speaking",
+     "title_vi": "Dạy nói",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Teaching writing",
+     "title_vi": "Dạy viết",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Teaching grammar: PPP, guided discovery, TBL",
+     "title_vi": "Dạy ngữ pháp: PPP, khám phá có hướng dẫn, TBL",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Teaching vocabulary",
+     "title_vi": "Dạy từ vựng",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Error correction and feedback",
+     "title_vi": "Sửa lỗi và phản hồi",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "young-learners",
+   "group": "methods",
+   "title_en": "Teaching English to Young Learners",
+   "title_vi": "Dạy tiếng Anh cho trẻ em",
+   "desc_en": "Child development, learning through activity, stories and songs, and classroom management for primary English.",
+   "desc_vi": "Đặc điểm phát triển của trẻ, học qua hoạt động, truyện và bài hát, quản lý lớp học tiếng Anh tiểu học.",
+   "sources": [
+    "Cameron, L. (2001). *Teaching languages to young learners*. Cambridge University Press.",
+    "Pinter, A. (2017). *Teaching young language learners* (2nd ed.). Oxford University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "How children learn",
+     "title_vi": "Trẻ em học như thế nào",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Learning through activities and tasks",
+     "title_vi": "Học qua hoạt động và nhiệm vụ",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Stories, songs and chants",
+     "title_vi": "Truyện, bài hát và vè",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Assessing young learners",
+     "title_vi": "Đánh giá người học nhỏ tuổi",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "lesson-planning",
+   "group": "methods",
+   "title_en": "Lesson Planning and Classroom Management (GDPT 2018)",
+   "title_vi": "Thiết kế bài dạy và quản lý lớp học (Chương trình GDPT 2018)",
+   "desc_en": "Planning lessons for the 2018 general education English curriculum, writing objectives, staging activities and managing classes.",
+   "desc_vi": "Thiết kế bài dạy theo Chương trình GDPT 2018 môn Tiếng Anh, viết mục tiêu, tổ chức các bước hoạt động và quản lý lớp.",
+   "sources": [
+    "Bộ Giáo dục và Đào tạo. (2018). *Chương trình giáo dục phổ thông môn Tiếng Anh* (ban hành kèm Thông tư 32/2018/TT-BGDĐT).",
+    "Bộ Giáo dục và Đào tạo. (2020). *Công văn 5512/BGDĐT-GDTrH về xây dựng và tổ chức thực hiện kế hoạch giáo dục của nhà trường*.",
+    "Harmer, J. (2015). *The practice of English language teaching* (5th ed.). Pearson."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "The 2018 English curriculum",
+     "title_vi": "Chương trình Tiếng Anh 2018",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Writing learning objectives",
+     "title_vi": "Viết mục tiêu bài học",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Lesson plan structure (Official Letter 5512)",
+     "title_vi": "Cấu trúc kế hoạch bài dạy theo Công văn 5512",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Classroom management",
+     "title_vi": "Quản lý lớp học",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Large and mixed-ability classes",
+     "title_vi": "Lớp đông và lớp nhiều trình độ",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "testing",
+   "group": "assessment",
+   "title_en": "Language Testing and Assessment",
+   "title_vi": "Kiểm tra và đánh giá ngôn ngữ",
+   "desc_en": "Principles of assessment, test design for each skill, scoring and the use of assessment to support learning.",
+   "desc_vi": "Các nguyên tắc đánh giá, thiết kế bài kiểm tra cho từng kỹ năng, chấm điểm và dùng đánh giá để hỗ trợ việc học.",
+   "sources": [
+    "Brown, H. D., & Abeywickrama, P. (2019). *Language assessment: Principles and classroom practices* (3rd ed.). Pearson.",
+    "Hughes, A. (2003). *Testing for language teachers* (2nd ed.). Cambridge University Press.",
+    "Bachman, L. F., & Palmer, A. S. (2010). *Language assessment in practice*. Oxford University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Principles of language assessment",
+     "title_vi": "Các nguyên tắc đánh giá ngôn ngữ",
+     "status": "new"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Types and purposes of assessment",
+     "title_vi": "Loại hình và mục đích đánh giá",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Writing test items",
+     "title_vi": "Viết câu hỏi kiểm tra",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Assessing speaking and writing with rubrics",
+     "title_vi": "Đánh giá nói và viết bằng tiêu chí (rubric)",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Basic test statistics",
+     "title_vi": "Thống kê cơ bản trong kiểm tra",
+     "status": "planned"
+    },
+    {
+     "id": "ch06",
+     "title_en": "Formative assessment in Vietnamese schools",
+     "title_vi": "Đánh giá thường xuyên trong trường phổ thông Việt Nam",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "curriculum",
+   "group": "assessment",
+   "title_en": "Curriculum and Materials Development",
+   "title_vi": "Phát triển chương trình và tài liệu",
+   "desc_en": "Needs analysis, course design, and evaluating, adapting and writing teaching materials.",
+   "desc_vi": "Phân tích nhu cầu, thiết kế khóa học, đánh giá, điều chỉnh và biên soạn tài liệu giảng dạy.",
+   "sources": [
+    "Richards, J. C. (2001). *Curriculum development in language teaching*. Cambridge University Press.",
+    "Graves, K. (2000). *Designing language courses: A guide for teachers*. Heinle & Heinle.",
+    "Tomlinson, B. (Ed.). (2011). *Materials development in language teaching* (2nd ed.). Cambridge University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Needs analysis",
+     "title_vi": "Phân tích nhu cầu",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Goals, objectives and syllabus types",
+     "title_vi": "Mục đích, mục tiêu và các loại đề cương",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Evaluating and adapting coursebooks",
+     "title_vi": "Đánh giá và điều chỉnh giáo trình",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Writing supplementary materials",
+     "title_vi": "Biên soạn tài liệu bổ trợ",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "group": "assessment",
+   "title_en": "Research Methods in Language Education",
+   "title_vi": "Phương pháp nghiên cứu trong giáo dục ngôn ngữ",
+   "desc_en": "Designing small-scale studies and action research for a graduation thesis.",
+   "desc_vi": "Thiết kế nghiên cứu quy mô nhỏ và nghiên cứu hành động phục vụ khóa luận tốt nghiệp.",
+   "sources": [
+    "Dörnyei, Z. (2007). *Research methods in applied linguistics*. Oxford University Press.",
+    "Burns, A. (2010). *Doing action research in English language teaching: A guide for practitioners*. Routledge."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Research questions and design",
+     "title_vi": "Câu hỏi và thiết kế nghiên cứu",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Questionnaires and interviews",
+     "title_vi": "Bảng hỏi và phỏng vấn",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Classroom observation and action research",
+     "title_vi": "Quan sát lớp học và nghiên cứu hành động",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Writing the thesis",
+     "title_vi": "Viết khóa luận",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "intercultural",
+   "group": "culture",
+   "title_en": "Intercultural Communication",
+   "title_vi": "Giao tiếp liên văn hóa",
+   "desc_en": "Culture, language and communication across cultures, and how to develop intercultural competence in the English classroom.",
+   "desc_vi": "Văn hóa, ngôn ngữ và giao tiếp giữa các nền văn hóa; cách phát triển năng lực liên văn hóa trong lớp học tiếng Anh.",
+   "sources": [
+    "Byram, M. (1997). *Teaching and assessing intercultural communicative competence*. Multilingual Matters.",
+    "Kramsch, C. (1998). *Language and culture*. Oxford University Press.",
+    "Hofstede, G., Hofstede, G. J., & Minkov, M. (2010). *Cultures and organizations: Software of the mind* (3rd ed.). McGraw-Hill.",
+    "Hall, E. T. (1976). *Beyond culture*. Anchor Books."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Culture, language and intercultural competence",
+     "title_vi": "Văn hóa, ngôn ngữ và năng lực liên văn hóa",
+     "status": "new"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Verbal and non-verbal communication across cultures",
+     "title_vi": "Giao tiếp lời nói và phi lời nói giữa các nền văn hóa",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Stereotypes and culture shock",
+     "title_vi": "Định kiến và sốc văn hóa",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Teaching culture in the English classroom",
+     "title_vi": "Dạy văn hóa trong lớp học tiếng Anh",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "british-studies",
+   "group": "culture",
+   "title_en": "British Studies",
+   "title_vi": "Đất nước học Anh",
+   "desc_en": "Geography, history, political system, education and contemporary society of the United Kingdom.",
+   "desc_vi": "Địa lý, lịch sử, thể chế chính trị, giáo dục và xã hội đương đại Vương quốc Anh.",
+   "sources": [
+    "O'Driscoll, J. (2009). *Britain for learners of English* (2nd ed.). Oxford University Press.",
+    "McDowall, D. (1989). *An illustrated history of Britain*. Longman."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "The country and its nations",
+     "title_vi": "Đất nước và các xứ",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "A brief history",
+     "title_vi": "Lược sử",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "Monarchy, Parliament and government",
+     "title_vi": "Quân chủ, Nghị viện và chính phủ",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Education",
+     "title_vi": "Giáo dục",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Contemporary society",
+     "title_vi": "Xã hội đương đại",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "american-studies",
+   "group": "culture",
+   "title_en": "American Studies",
+   "title_vi": "Đất nước học Mỹ",
+   "desc_en": "Geography, history, government, values and everyday culture of the United States.",
+   "desc_vi": "Địa lý, lịch sử, chính quyền, hệ giá trị và văn hóa thường ngày của Hoa Kỳ.",
+   "sources": [
+    "Datesman, M. K., Crandall, J., & Kearny, E. N. (2014). *American ways: An introduction to American culture* (4th ed.). Pearson."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Land and people",
+     "title_vi": "Đất nước và con người",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "From colonies to nation",
+     "title_vi": "Từ thuộc địa đến quốc gia",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "The federal system",
+     "title_vi": "Hệ thống liên bang",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Traditional values",
+     "title_vi": "Các giá trị truyền thống",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Education and religion",
+     "title_vi": "Giáo dục và tôn giáo",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "literature",
+   "group": "culture",
+   "title_en": "British and American Literature",
+   "title_vi": "Văn học Anh – Mỹ",
+   "desc_en": "Major periods, genres and writers in British and American literature, and the use of literature in language teaching.",
+   "desc_vi": "Các thời kỳ, thể loại và tác giả tiêu biểu của văn học Anh – Mỹ, và việc dùng văn học trong dạy ngôn ngữ.",
+   "sources": [
+    "Abrams, M. H., & Harpham, G. G. (2015). *A glossary of literary terms* (11th ed.). Cengage Learning.",
+    "Lazar, G. (1993). *Literature and language teaching: A guide for teachers and trainers*. Cambridge University Press."
+   ],
+   "chapters": [
+    {
+     "id": "ch01",
+     "title_en": "Reading literature: key terms",
+     "title_vi": "Đọc văn học: thuật ngữ cơ bản",
+     "status": "planned"
+    },
+    {
+     "id": "ch02",
+     "title_en": "Poetry",
+     "title_vi": "Thơ ca",
+     "status": "planned"
+    },
+    {
+     "id": "ch03",
+     "title_en": "The novel",
+     "title_vi": "Tiểu thuyết",
+     "status": "planned"
+    },
+    {
+     "id": "ch04",
+     "title_en": "Drama",
+     "title_vi": "Kịch",
+     "status": "planned"
+    },
+    {
+     "id": "ch05",
+     "title_en": "Literature in the language classroom",
+     "title_vi": "Văn học trong lớp học ngôn ngữ",
+     "status": "planned"
+    }
+   ]
+  }
+ ]
+}

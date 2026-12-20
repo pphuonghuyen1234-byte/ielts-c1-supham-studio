@@ -1,0 +1,1485 @@
+{
+ "id": "ielts-full-01",
+ "exam": "ielts",
+ "title": "IELTS Academic Test 1",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a community centre to enrol in an evening course.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Good morning, Riverside Community Centre. How can I help?"
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Hello. I'm calling about your evening courses. I'd like to sign up for one, if there are still places."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Certainly. I'll just fill in an enrolment form for you. Could I start with your name?"
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Yes, it's Laura Pembridge."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Could you spell your surname for me?"
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Of course. P, E, M, B, R, I, D, G, E. Pembridge."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Thank you, Ms Pembridge. And what's your address?"
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "It's 42 Holloway Road. That's H, O, double L, O, W, A, Y. Holloway."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "And the postcode?"
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "BR7 4QT."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Lovely. Now, which course were you interested in?"
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Well, I was hoping to do the watercolour painting class, but a friend told me it's already full."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "I'm afraid she's right. There's a waiting list for that one."
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "In that case I'll go for pottery for beginners. I've always wanted to try it."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Good choice. Pottery runs on two evenings. The Tuesday group is fully booked, but there's space on Wednesday."
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Wednesday suits me fine."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "The course starts on the fourteenth of January and runs for ten weeks."
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "That's perfect. I'm away until the end of December anyway."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Now, the fee. The standard price is £95 for the ten sessions, but local residents get a discount, so for you it would be £85."
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "That's very reasonable. Does that include materials?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Yes, clay and glazes are provided. The only thing you need to bring is an apron, because it can get quite messy."
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Fine, I've got one at home."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "One more question for our records. How did you hear about the course? Was it our website?"
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Actually, no. I saw an advertisement in the local newspaper."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Thanks, that's helpful to know. Oh, and one practical thing: our own car park is being resurfaced this month, so please use the one behind the library instead. It's free after six o'clock."
+     },
+     {
+      "sp": "Laura",
+      "v": "f1",
+      "text": "Behind the library. Got it. Thanks very much."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Riverside Community Centre — Course enrolment form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Laura ________",
+        "answer": [
+         "Pembridge"
+        ],
+        "explain": "The surname is spelled out letter by letter: P-E-M-B-R-I-D-G-E."
+       },
+       {
+        "n": 2,
+        "q": "Address: 42 ________ Road",
+        "answer": [
+         "Holloway"
+        ],
+        "explain": "'H, O, double L, O, W, A, Y' — note *double L*."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "BR7 4QT",
+         "BR74QT"
+        ],
+        "explain": "Postcodes are given once; write letters and numbers exactly."
+       },
+       {
+        "n": 4,
+        "q": "Course: ________ for beginners",
+        "answer": [
+         "pottery"
+        ],
+        "explain": "Watercolour painting is mentioned first but it is full (distractor)."
+       },
+       {
+        "n": 5,
+        "q": "Day: ________",
+        "answer": [
+         "Wednesday"
+        ],
+        "explain": "Tuesday is fully booked; there is space on Wednesday."
+       },
+       {
+        "n": 6,
+        "q": "Start date: 14th ________",
+        "answer": [
+         "January"
+        ],
+        "explain": "'starts on the fourteenth of January'. December is when she is away (distractor)."
+       },
+       {
+        "n": 7,
+        "q": "Fee (resident's price): £________",
+        "answer": [
+         "85"
+        ],
+        "explain": "£95 is the standard price; residents pay £85."
+       },
+       {
+        "n": 8,
+        "q": "Students must bring: an ________",
+        "answer": [
+         "apron"
+        ],
+        "explain": "Clay and glazes are provided; only an apron is needed."
+       },
+       {
+        "n": 9,
+        "q": "Heard about the course from: the local ________",
+        "answer": [
+         "newspaper"
+        ],
+        "explain": "The website is suggested by the receptionist but rejected."
+       },
+       {
+        "n": 10,
+        "q": "Parking: use the car park behind the ________",
+        "answer": [
+         "library"
+        ],
+        "explain": "The centre's own car park is being resurfaced."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A guide welcomes a group of visitors to Ashcombe Wetland Reserve.",
+    "script": [
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Welcome to Ashcombe Wetland Reserve. Before you set off, I'll tell you a little about the site and where everything is."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Many visitors assume the lakes are natural, or that the land was once farmland. In fact, until 1987 this whole site was a gravel quarry, and the lakes formed when the old pits filled with water. Since then the reserve has been planted and managed for wildlife."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "We rely on about sixty volunteers. People often think they're all retired, but actually we have lots of students too. The main thing is that nobody needs any previous experience — we train everyone on the job. And they work right through the week, not just at weekends."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "A few rules. Dogs aren't allowed on the reserve at all, I'm afraid, except assistance dogs. Photography is very welcome, so do bring your cameras. What we do ask is that everyone stays on the marked paths, because ground-nesting birds are easily disturbed."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Many people come at dawn hoping to see otters, and it's certainly lovely then, but our cameras show the otters are most active just before dark, so the evening is your best chance."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Now, let me take you round the map. Here at the visitor centre you'll find information and a small shop, where you can buy bird food and field guides. The café used to be here too, but it has moved into the Old Pumphouse, which has wonderful views across the water."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Kingfisher Hide was rebuilt last year with a ramp, so it now has a viewing platform that is fully accessible to wheelchair users. If you'd like to join a bat walk, they leave from the start of the Reed Walk on Friday evenings."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "West Meadow is where you'll find picnic tables, so that's the place to eat your sandwiches — please take your litter home. There's no play area there; the children's play area is next to the car park. And on the bridge at Heron Lake there's an exhibition telling the story of the quarry and how the site was restored. Finally, the only toilets are by the car park, so do plan ahead."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Before it became a reserve, the site was",
+        "options": [
+         "a farm.",
+         "a gravel quarry.",
+         "a reservoir."
+        ],
+        "answer": "B",
+        "explain": "'until 1987 this whole site was a gravel quarry'. Farmland is what visitors wrongly assume."
+       },
+       {
+        "n": 12,
+        "q": "What does the guide say about the volunteers?",
+        "options": [
+         "They need no previous experience.",
+         "Most of them are retired.",
+         "They mainly work at weekends."
+        ],
+        "answer": "A",
+        "explain": "'nobody needs any previous experience'. The other two ideas are explicitly rejected."
+       },
+       {
+        "n": 13,
+        "q": "Visitors are asked to",
+        "options": [
+         "stay on the marked paths.",
+         "keep dogs on a lead.",
+         "avoid using cameras."
+        ],
+        "answer": "A",
+        "explain": "Dogs are not allowed at all, and photography is welcome."
+       },
+       {
+        "n": 14,
+        "q": "The best time to see otters is",
+        "options": [
+         "early in the morning.",
+         "around midday.",
+         "in the evening."
+        ],
+        "answer": "C",
+        "explain": "'most active just before dark, so the evening is your best chance'. Dawn is a distractor."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature is found at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a café"
+       },
+       {
+        "key": "B",
+        "text": "a children's play area"
+       },
+       {
+        "key": "C",
+        "text": "a wheelchair-accessible viewing platform"
+       },
+       {
+        "key": "D",
+        "text": "an exhibition about the site's history"
+       },
+       {
+        "key": "E",
+        "text": "the starting point for bat walks"
+       },
+       {
+        "key": "F",
+        "text": "picnic tables"
+       },
+       {
+        "key": "G",
+        "text": "a shop selling bird food"
+       },
+       {
+        "key": "H",
+        "text": "toilets"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Visitor centre",
+        "answer": "G",
+        "explain": "'information and a small shop, where you can buy bird food'. The café has moved."
+       },
+       {
+        "n": 16,
+        "q": "Kingfisher Hide",
+        "answer": "C",
+        "explain": "Rebuilt with a ramp; 'fully accessible to wheelchair users'."
+       },
+       {
+        "n": 17,
+        "q": "Reed Walk",
+        "answer": "E",
+        "explain": "Bat walks 'leave from the start of the Reed Walk'."
+       },
+       {
+        "n": 18,
+        "q": "Old Pumphouse",
+        "answer": "A",
+        "explain": "The café 'has moved into the Old Pumphouse'."
+       },
+       {
+        "n": 19,
+        "q": "West Meadow",
+        "answer": "F",
+        "explain": "'picnic tables'. The play area is next to the car park, not here."
+       },
+       {
+        "n": 20,
+        "q": "Heron Lake bridge",
+        "answer": "D",
+        "explain": "'an exhibition telling the story of the quarry'. Toilets are only by the car park."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two students, Maya and Tom, discuss their research project with their tutor, Dr Evans.",
+    "script": [
+     {
+      "sp": "Dr Evans",
+      "v": "m2",
+      "text": "So, Maya, Tom, how is the library survey going?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Quite well overall. We chose the topic because, to be honest, we both struggled to find anything in the library in our first term. The librarian did say a study like this would be useful, but that wasn't really why we picked it."
+     },
+     {
+      "sp": "Dr Evans",
+      "v": "m2",
+      "text": "And the questionnaire?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "The biggest issue was the response rate. We sent it to three hundred first-years and only got sixty-two back."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "And some questions were confusing. Several people asked us what we meant by 'digital resources'."
+     },
+     {
+      "sp": "Dr Evans",
+      "v": "m2",
+      "text": "Was the length a problem?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Not really. It only took about five minutes, and everyone said the topics were relevant to them."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Luckily, the online form worked fine, too."
+     },
+     {
+      "sp": "Dr Evans",
+      "v": "m2",
+      "text": "What did the results show?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "We expected borrowing of printed books to be low, so that wasn't a shock. What really surprised us was how many people were in the library after ten at night. The group study rooms were popular, but we'd predicted that."
+     },
+     {
+      "sp": "Dr Evans",
+      "v": "m2",
+      "text": "Interesting. Comparing with another university would be fascinating, but it's too big a job at this stage, and repeating the survey next year won't help you meet this deadline. What I'd recommend is interviewing five or six students, so they can explain the numbers."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "That makes sense. How should we divide the work?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "I'm hopeless with spreadsheets, so Maya's going to produce the charts. I'll do the interviews. We haven't decided about the introduction yet."
+     },
+     {
+      "sp": "Dr Evans",
+      "v": "m2",
+      "text": "Make sure the analysis is written by one person, so the style is consistent."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Then I'll write it."
+     },
+     {
+      "sp": "Dr Evans",
+      "v": "m2",
+      "text": "Good. Now, some comments on your draft. Your introduction is far too long — two pages before you get to the point. Cut it in half. In the method, you need to say how you chose who to send the questionnaire to; at the moment there isn't enough detail. I'd usually suggest mentioning limitations, but you've already done that in the method, so that's fine. The results section is fine as it is — I wouldn't change a thing. And in the conclusion, remind the reader of your original aims and say whether you met them. The title is clear, by the way."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did the students have with their questionnaire?",
+        "options": [
+         "It had too many questions.",
+         "Few people returned it.",
+         "Some questions were unclear.",
+         "The topics were not relevant to students.",
+         "The online form stopped working."
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "Low response rate (62 out of 300) and confusing wording ('digital resources'). Length, relevance and the online form were not problems."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students choose this topic?",
+        "options": [
+         "The librarian suggested it.",
+         "The library had recently changed its opening hours.",
+         "They had found the library difficult to use."
+        ],
+        "answer": "C",
+        "explain": "'we both struggled to find anything'. The librarian's comment 'wasn't really why we picked it'."
+       },
+       {
+        "n": 24,
+        "q": "What surprised the students most?",
+        "options": [
+         "how many students used the library late at night",
+         "how few students borrowed printed books",
+         "how popular the group study rooms were"
+        ],
+        "answer": "A",
+        "explain": "'What really surprised us was how many people were in the library after ten at night.'"
+       },
+       {
+        "n": 25,
+        "q": "Dr Evans recommends that the students should",
+        "options": [
+         "interview a small number of students.",
+         "repeat the survey next year.",
+         "compare their results with another university."
+        ],
+        "answer": "A",
+        "explain": "'interviewing five or six students'. The other options are rejected."
+       },
+       {
+        "n": 26,
+        "q": "How have the students divided the work so far?",
+        "options": [
+         "Tom will write the introduction.",
+         "Maya will produce the charts.",
+         "They will write the analysis together."
+        ],
+        "answer": "B",
+        "explain": "The introduction is undecided; Tom will write the analysis alone."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Evans say about each section of the report? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "needs more detail"
+       },
+       {
+        "key": "B",
+        "text": "is too long"
+       },
+       {
+        "key": "C",
+        "text": "should mention limitations"
+       },
+       {
+        "key": "D",
+        "text": "needs a clearer title"
+       },
+       {
+        "key": "E",
+        "text": "needs no changes"
+       },
+       {
+        "key": "F",
+        "text": "should refer back to the aims"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Introduction",
+        "answer": "B",
+        "explain": "'far too long… Cut it in half.'"
+       },
+       {
+        "n": 28,
+        "q": "Method",
+        "answer": "A",
+        "explain": "'there isn't enough detail' about sampling. Limitations are already there (C is a distractor)."
+       },
+       {
+        "n": 29,
+        "q": "Results",
+        "answer": "E",
+        "explain": "'I wouldn't change a thing.'"
+       },
+       {
+        "n": 30,
+        "q": "Conclusion",
+        "answer": "F",
+        "explain": "'remind the reader of your original aims'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on light pollution and its effects.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good afternoon. Today's topic is light pollution — artificial light at night that is excessive or poorly directed. We tend to think of it as an astronomer's problem, because it hides the stars, but its effects on living things are much wider."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Let's begin with wildlife. Sea turtle hatchlings emerge from their nests at night and naturally head towards the brightest horizon, which for millions of years was the moonlit sea. Beach-front lighting draws them inland instead, where many die."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Migrating birds are affected too. Many species that fly at night use the stars to navigate, and brightly lit buildings can confuse them, leading to collisions. Insects are drawn to street lamps in huge numbers; many circle the light until they die of exhaustion or are eaten. Fireflies have an additional problem: artificial light hides the flashes they use to attract a mate."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Turning now to humans. Exposure to bright light at night reduces the body's production of melatonin, a hormone that helps to regulate our daily rhythms. Researchers have linked this to poorer sleep, although the long-term health consequences are still being studied."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "So, what can be done? The good news is that light pollution is one of the easiest forms of pollution to reverse. First, fit lamps with shields so that light is directed downwards, where it is needed, rather than into the sky. Second, choose warmer, amber light rather than blue-white light, which scatters more in the atmosphere and has a stronger effect on many animals. Third, fit motion sensors so that lights switch on only when someone is actually there."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Finally, some communities have gone further and been certified as dark-sky reserves. Interestingly, this has brought economic benefits: these places now attract tourism from people who simply want to see a truly dark sky."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Light pollution",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Sea turtles: hatchlings move towards the brightest ________.",
+        "answer": [
+         "horizon"
+        ],
+        "explain": "'naturally head towards the brightest horizon'."
+       },
+       {
+        "n": 32,
+        "q": "Birds: many night-flying species use the ________ to navigate.",
+        "answer": [
+         "stars"
+        ],
+        "explain": "'use the stars to navigate'."
+       },
+       {
+        "n": 33,
+        "q": "Insects: many die of ________ while circling lamps.",
+        "answer": [
+         "exhaustion"
+        ],
+        "explain": "'circle the light until they die of exhaustion'."
+       },
+       {
+        "n": 34,
+        "q": "Fireflies: light hides the flashes they use to attract a ________.",
+        "answer": [
+         "mate"
+        ],
+        "explain": "'to attract a mate'."
+       },
+       {
+        "n": 35,
+        "q": "Humans: light at night reduces production of the hormone ________.",
+        "answer": [
+         "melatonin"
+        ],
+        "explain": "'reduces the body's production of melatonin'."
+       },
+       {
+        "n": 36,
+        "q": "This has been linked to poorer ________.",
+        "answer": [
+         "sleep"
+        ],
+        "explain": "'linked this to poorer sleep'."
+       },
+       {
+        "n": 37,
+        "q": "Solutions: fit lamps with ________ to direct light downwards.",
+        "answer": [
+         "shields"
+        ],
+        "explain": "'fit lamps with shields'."
+       },
+       {
+        "n": 38,
+        "q": "Use warmer, ________ light instead of blue-white light.",
+        "answer": [
+         "amber"
+        ],
+        "explain": "'choose warmer, amber light'."
+       },
+       {
+        "n": 39,
+        "q": "Install motion ________ so lights are on only when needed.",
+        "answer": [
+         "sensors"
+        ],
+        "explain": "'fit motion sensors'."
+       },
+       {
+        "n": 40,
+        "q": "Dark-sky reserves now attract ________.",
+        "answer": [
+         "tourism"
+        ],
+        "explain": "'these places now attract tourism'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Bees on the rooftops",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Walk past certain office blocks in London, Paris or New York and you may never guess that tens of thousands of insects are living above your head. Over the past two decades, beehives have appeared on the roofs of hotels, banks and even opera houses, and the number of people keeping bees in cities has grown considerably. For many of these new beekeepers the attraction is partly practical — a few jars of honey — and partly symbolic: a hive on the roof suggests that a company cares about the environment."
+     },
+     {
+      "label": "",
+      "text": "City bees can be surprisingly productive. Urban gardens, parks, railway embankments and tree-lined streets offer a wide range of flowering plants, and because these plants bloom at different times, the season of available food is often longer than in the countryside, where large fields may contain a single crop. Bees also benefit from the slightly higher temperatures of cities, which allow them to begin foraging earlier in spring. Some urban beekeepers report harvests that compare well with those of rural hives, although yields vary greatly from year to year."
+     },
+     {
+      "label": "",
+      "text": "However, enthusiasm for rooftop hives has raised concerns among ecologists. The honeybee is only one of many bee species: Britain alone has around 270, and most of them are solitary bees that do not live in colonies or make honey. Wild bees are often more effective than honeybees at pollinating certain plants, and they depend on the same flowers. When hives are concentrated in a small area, honeybees may take a large share of the available nectar and pollen. One study carried out in Paris found that wild pollinators were seen less often in places with a high density of hives, and its authors suggested that some parts of the city had more colonies than the local flowers could support."
+     },
+     {
+      "label": "",
+      "text": "Disease is a second worry. Honeybees can carry viruses and parasites, and there is evidence that some of these can pass to wild bumblebees when the two visit the same flowers. Beekeepers in cities, many of whom are beginners, may not notice the early signs of infection in their colonies. For this reason, beekeeping associations strongly recommend that newcomers complete a training course and register their hives, so that outbreaks of disease can be tracked."
+     },
+     {
+      "label": "",
+      "text": "Some cities have responded by changing the message. Rather than encouraging more hives, local authorities and conservation groups increasingly promote planting: wildflower verges, green roofs covered with native plants, and 'bee hotels' — bundles of hollow stems in which solitary bees can lay their eggs. The aim is to increase the food supply for all pollinators, not just the honeybee. As one urban ecologist put it, 'If you want to help bees, start with flowers, not with a hive.'"
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Rooftop beehives in cities are found only on office buildings.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: hives are on 'hotels, banks and even opera houses'."
+       },
+       {
+        "n": 2,
+        "q": "Some companies keep bees partly to show that they care about the environment.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'a hive on the roof suggests that a company cares about the environment'."
+       },
+       {
+        "n": 3,
+        "q": "Food for bees is often available for a longer season in cities than in some rural areas.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'the season of available food is often longer than in the countryside'."
+       },
+       {
+        "n": 4,
+        "q": "Honey produced in cities has a stronger flavour than rural honey.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses harvest size, never flavour."
+       },
+       {
+        "n": 5,
+        "q": "Most bee species in Britain live in colonies.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'most of them are solitary bees that do not live in colonies'."
+       },
+       {
+        "n": 6,
+        "q": "Honeybees are the most effective pollinators of all plants.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: wild bees are 'more effective than honeybees at pollinating certain plants'."
+       },
+       {
+        "n": 7,
+        "q": "Beekeeping associations advise beginners to take a training course.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: they 'strongly recommend that newcomers complete a training course'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Higher city temperatures allow bees to start foraging earlier in ________.",
+        "answer": [
+         "spring"
+        ],
+        "explain": "Paragraph 2: 'begin foraging earlier in spring'."
+       },
+       {
+        "n": 9,
+        "q": "Honey yields from city hives differ greatly from one ________ to the next.",
+        "answer": [
+         "year"
+        ],
+        "explain": "Paragraph 2: 'yields vary greatly from year to year'."
+       },
+       {
+        "n": 10,
+        "q": "Where hives are crowded together, honeybees may take a large ________ of the nectar and pollen.",
+        "answer": [
+         "share"
+        ],
+        "explain": "Paragraph 3: 'take a large share of the available nectar and pollen'."
+       },
+       {
+        "n": 11,
+        "q": "Viruses and ________ may pass from honeybees to wild bumblebees.",
+        "answer": [
+         "parasites"
+        ],
+        "explain": "Paragraph 4: 'viruses and parasites'."
+       },
+       {
+        "n": 12,
+        "q": "Registering hives makes it possible to track ________ of disease.",
+        "answer": [
+         "outbreaks"
+        ],
+        "explain": "Paragraph 4: 'so that outbreaks of disease can be tracked'."
+       },
+       {
+        "n": 13,
+        "q": "Bee hotels consist of bundles of ________ where solitary bees lay eggs.",
+        "answer": [
+         "hollow stems"
+        ],
+        "explain": "Paragraph 5: 'bundles of hollow stems'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Is earlier always better? Age and second language learning",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "'Children are like sponges' is one of the most familiar claims in language education. Parents pay for English classes for children who can barely read, and many governments have moved the start of compulsory English into primary school; in Vietnam, for example, the 2018 general education curriculum makes English compulsory from Grade 3. Behind these decisions lies a simple belief: the earlier, the better."
+     },
+     {
+      "label": "B",
+      "text": "The belief has a respectable scientific history. In 1967 the neurologist Eric Lenneberg proposed that there is a 'critical period' for language, a biologically determined window that closes around puberty. Some of the strongest evidence concerns pronunciation. People who move to a new country in early childhood very often end up sounding like native speakers, while those who arrive as adults usually keep a noticeable accent, however long they stay."
+     },
+     {
+      "label": "C",
+      "text": "Yet age affects the speed of learning and the final level reached in different ways. A well-known study of English speakers learning Dutch after moving to the Netherlands in the 1970s found that adolescents and adults actually made faster progress than young children during the first months. Older learners bring developed reading skills, memory strategies and knowledge of how languages work. Young children were slower at first and only caught up later."
+     },
+     {
+      "label": "D",
+      "text": "The classroom is also very different from life in a new country. An immigrant child may hear the new language for many hours every day; a pupil in a primary school may receive two or three short lessons a week. A large research project in Barcelona, led by Carmen Muñoz, compared students who had started English at different ages in school. After the same number of hours of instruction, those who started later generally did as well as, or better than, the early starters. The amount and quality of input, it seems, matter more than the starting age alone."
+     },
+     {
+      "label": "E",
+      "text": "This does not mean that teaching young children is pointless, but it does mean that it must be done well. Young learners respond best to lessons built around songs, stories, games and physical activity, and they need teachers whose own English is fluent enough to provide a rich model. Where primary teachers have been asked to teach English with little training or low proficiency, results have been disappointing."
+     },
+     {
+      "label": "F",
+      "text": "What, then, should policy makers conclude? An early start can bring real benefits, particularly for pronunciation and for attitudes: children who enjoy their first English lessons are more likely to stay motivated later. But these benefits appear only under certain conditions — enough hours of meaningful exposure, well-trained teachers, and continuity between primary and secondary school. Without them, starting early may simply mean spending more years making the same slow progress."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A widely shared assumption"
+       },
+       {
+        "key": "ii",
+        "text": "A biological window for language?"
+       },
+       {
+        "key": "iii",
+        "text": "Older beginners make a faster start"
+       },
+       {
+        "key": "iv",
+        "text": "Why school learning is a special case"
+       },
+       {
+        "key": "v",
+        "text": "What makes lessons for young learners work"
+       },
+       {
+        "key": "vi",
+        "text": "The conditions under which an early start pays off"
+       },
+       {
+        "key": "vii",
+        "text": "The financial cost of primary English"
+       },
+       {
+        "key": "viii",
+        "text": "Why adults are better at grammar"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "It describes the popular belief 'the earlier, the better' and the policies based on it."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Lenneberg's critical period — 'a biologically determined window'."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Adolescents and adults 'made faster progress… during the first months'. Heading viii is a trap: grammar is not discussed."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Contrasts classroom exposure with immigration and reports the Barcelona project."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Songs, stories, games and fluent, trained teachers."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "'these benefits appear only under certain conditions'. Cost (vii) is never mentioned."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph B, what is some of the strongest evidence for an age effect?",
+        "options": [
+         "The accents of people who move abroad at different ages",
+         "Children's scores in grammar tests",
+         "The size of children's vocabulary",
+         "Brain scans of adult learners"
+        ],
+        "answer": "A",
+        "explain": "'Some of the strongest evidence concerns pronunciation… noticeable accent'."
+       },
+       {
+        "n": 21,
+        "q": "The study of English speakers learning Dutch found that",
+        "options": [
+         "young children learned faster from the beginning.",
+         "none of the learners reached a high level.",
+         "adolescents and adults progressed faster at first.",
+         "adults lost their advantage after a few weeks."
+        ],
+        "answer": "C",
+        "explain": "Older learners 'made faster progress than young children during the first months'."
+       },
+       {
+        "n": 22,
+        "q": "The Barcelona project suggests that in schools",
+        "options": [
+         "early starters keep a clear advantage.",
+         "the quantity and quality of input matter more than starting age.",
+         "later starters lose motivation.",
+         "two lessons a week are enough for young children."
+        ],
+        "answer": "B",
+        "explain": "'The amount and quality of input… matter more than the starting age alone.'"
+       },
+       {
+        "n": 23,
+        "q": "What is the writer's main purpose in the passage?",
+        "options": [
+         "To argue that children should not learn English",
+         "To compare English teaching in Vietnam and Spain",
+         "To recommend a particular teaching method",
+         "To show that the effect of age is more complex than many people believe"
+        ],
+        "answer": "D",
+        "explain": "The passage qualifies 'the earlier, the better' without rejecting early teaching."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Starting English at primary school is most likely to be worthwhile when children receive a large **(24)** of meaningful input, when their teachers are properly **(25)**, and when the experience gives them positive **(26)** towards the language.",
+      "options": [
+       {
+        "key": "A",
+        "text": "amount"
+       },
+       {
+        "key": "B",
+        "text": "trained"
+       },
+       {
+        "key": "C",
+        "text": "attitudes"
+       },
+       {
+        "key": "D",
+        "text": "grammar"
+       },
+       {
+        "key": "E",
+        "text": "cost"
+       },
+       {
+        "key": "F",
+        "text": "paid"
+       },
+       {
+        "key": "G",
+        "text": "accents"
+       },
+       {
+        "key": "H",
+        "text": "tests"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph F: 'enough hours of meaningful exposure'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph F: 'well-trained teachers'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph F: benefits 'for attitudes… more likely to stay motivated'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Remembering to forget",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In 1885 the German psychologist Hermann Ebbinghaus published the results of an unusual experiment in which he was both scientist and subject. Over many months he memorised lists of nonsense syllables such as 'DAX' and 'BOK', chosen precisely because they had no existing meaning or associations, and then tested how many he could still recall after different intervals. The pattern he found has become known as the forgetting curve: memory falls steeply in the first hours and days after learning, and then declines much more slowly. It would be easy to dismiss a study with a single participant, but his findings have been confirmed many times since, and I believe they remain among the most useful results in psychology."
+     },
+     {
+      "label": "",
+      "text": "Ebbinghaus also noticed something that students have been ignoring ever since. Spreading his practice over several days allowed him to learn the same list with less total effort than repeating it many times in one session. This 'spacing effect' is one of the most reliable findings in the science of learning. Cramming — intensive study immediately before a test — can produce good short-term results, but much of what is learned this way disappears quickly. Students continue to cram, I suspect, because it creates a feeling of fluency: material that has just been reread looks familiar, and familiarity is easily mistaken for knowledge. Crammers are usually more confident than their results justify."
+     },
+     {
+      "label": "",
+      "text": "Turning the spacing effect into a practical method took almost a century. In the 1970s the German science journalist Sebastian Leitner described a simple system of flashcard boxes. Cards that a learner answers correctly move to a box that is reviewed less often; cards answered wrongly go back to the first box and are reviewed again soon. In this way, effort is concentrated on the items that are hardest to remember. In the late 1980s the Polish researcher Piotr Wozniak went a step further, writing a computer program, SuperMemo, that calculates a separate review date for every single item, scheduling it just before it is likely to be forgotten. Many of today's language-learning apps are based on similar principles."
+     },
+     {
+      "label": "",
+      "text": "Research has also shown that the type of review matters. In a widely cited experiment published in 2006, Henry Roediger and Jeffrey Karpicke asked students to read a short text and then either reread it or take recall tests on it. A week later, the students who had practised recalling the material remembered considerably more. Strikingly, the students who had simply reread the text predicted that they would remember more. Retrieval, not repetition, seems to strengthen memory."
+     },
+     {
+      "label": "",
+      "text": "The psychologist Robert Bjork has called such conditions 'desirable difficulties'. Spacing, testing and mixing different types of problem all make learning feel slower and harder, yet they tend to produce better long-term retention. This is why learners' own judgements of what works are often unreliable."
+     },
+     {
+      "label": "",
+      "text": "These findings have clear implications for teachers. In my view, regular low-stakes quizzes, which count for little or nothing towards a final grade, should be a normal part of every course, and reviews of earlier material should be built into lesson plans rather than left to the week before an examination. Technology can certainly help by scheduling reviews automatically. But no algorithm can make a learner open the app every day. Software can manage the timing of practice; it cannot supply the motivation to practise."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Because Ebbinghaus studied only himself, his findings are of little value.",
+        "answer": "NO",
+        "explain": "The writer says the findings 'have been confirmed many times' and 'remain among the most useful results'."
+       },
+       {
+        "n": 28,
+        "q": "Students who cram tend to overestimate how well they will perform.",
+        "answer": "YES",
+        "explain": "'Crammers are usually more confident than their results justify.'"
+       },
+       {
+        "n": 29,
+        "q": "Most language learners today use spaced-repetition apps.",
+        "answer": "NOT GIVEN",
+        "explain": "The writer says many apps use these principles, but says nothing about how many learners use them."
+       },
+       {
+        "n": 30,
+        "q": "Low-stakes quizzes should be a regular part of courses.",
+        "answer": "YES",
+        "explain": "'regular low-stakes quizzes… should be a normal part of every course'."
+       },
+       {
+        "n": 31,
+        "q": "Well-designed software can make up for a lack of motivation.",
+        "answer": "NO",
+        "explain": "'it cannot supply the motivation to practise'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct person, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Hermann Ebbinghaus"
+       },
+       {
+        "key": "B",
+        "text": "Sebastian Leitner"
+       },
+       {
+        "key": "C",
+        "text": "Piotr Wozniak"
+       },
+       {
+        "key": "D",
+        "text": "Henry Roediger and Jeffrey Karpicke"
+       },
+       {
+        "key": "E",
+        "text": "Robert Bjork"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "designed a physical system for organising flashcards",
+        "answer": "B",
+        "explain": "Leitner 'described a simple system of flashcard boxes'."
+       },
+       {
+        "n": 33,
+        "q": "showed that memory loss is fastest soon after learning",
+        "answer": "A",
+        "explain": "The forgetting curve 'falls steeply in the first hours and days'."
+       },
+       {
+        "n": 34,
+        "q": "argued that some difficulties during learning can be beneficial",
+        "answer": "E",
+        "explain": "Bjork's 'desirable difficulties'."
+       },
+       {
+        "n": 35,
+        "q": "created software that schedules each review separately",
+        "answer": "C",
+        "explain": "SuperMemo 'calculates a separate review date for every single item'."
+       },
+       {
+        "n": 36,
+        "q": "found that practising recall produces better retention than rereading",
+        "answer": "D",
+        "explain": "Students who practised recall 'remembered considerably more' a week later."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why did Ebbinghaus use nonsense syllables?",
+        "options": [
+         "They were quick to write down.",
+         "They had no existing meaning or associations.",
+         "They were commonly used in schools.",
+         "They were easier to pronounce than real words."
+        ],
+        "answer": "B",
+        "explain": "'chosen precisely because they had no existing meaning or associations'."
+       },
+       {
+        "n": 38,
+        "q": "In the 2006 experiment, the students who reread the text",
+        "options": [
+         "remembered more after a week.",
+         "spent less time studying.",
+         "found the text more interesting.",
+         "believed they would remember more."
+        ],
+        "answer": "D",
+        "explain": "'the students who had simply reread the text predicted that they would remember more'."
+       },
+       {
+        "n": 39,
+        "q": "According to the writer, cramming remains popular because",
+        "options": [
+         "it produces a misleading sense of knowing the material.",
+         "examinations require it.",
+         "teachers recommend it.",
+         "it is the most efficient method for long-term learning."
+        ],
+        "answer": "A",
+        "explain": "'it creates a feeling of fluency… familiarity is easily mistaken for knowledge'."
+       },
+       {
+        "n": 40,
+        "q": "Which is the best title for the passage?",
+        "options": [
+         "A short history of psychology",
+         "The decline of traditional examinations",
+         "Why we forget, and how to remember for longer",
+         "How computers changed language teaching"
+        ],
+        "answer": "C",
+        "explain": "The passage covers forgetting, spacing, retrieval and their applications."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The graph below shows the percentage of adults who read e-books in three countries between 2012 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Adults who read e-books (%), 2012–2022",
+     "unit": "%",
+     "labels": [
+      "2012",
+      "2014",
+      "2016",
+      "2018",
+      "2020",
+      "2022"
+     ],
+     "series": [
+      {
+       "name": "Country A",
+       "values": [
+        8,
+        15,
+        24,
+        30,
+        33,
+        35
+       ]
+      },
+      {
+       "name": "Country B",
+       "values": [
+        5,
+        9,
+        12,
+        20,
+        28,
+        38
+       ]
+      },
+      {
+       "name": "Country C",
+       "values": [
+        12,
+        13,
+        15,
+        14,
+        13,
+        12
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the title.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề."
+     },
+     {
+      "en": "Overview: A and B rose strongly, B overtook A at the end; C stayed almost flat.",
+      "vi": "Tổng quan: A và B tăng mạnh, cuối kỳ B vượt A; C gần như đi ngang."
+     },
+     {
+      "en": "Body 1: Countries A and B — figures and the crossing point.",
+      "vi": "Thân bài 1: nước A và B — số liệu và điểm giao nhau."
+     },
+     {
+      "en": "Body 2: Country C — highest at the start, lowest at the end.",
+      "vi": "Thân bài 2: nước C — cao nhất lúc đầu, thấp nhất lúc cuối."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The line graph compares the proportion of adults in three countries who read electronic books over a ten-year period from 2012 to 2022.\n\nOverall, e-book reading became considerably more common in Countries A and B, with B overtaking A by the end of the period. In contrast, the figure for Country C remained relatively stable throughout.\n\nIn 2012, only 8% of adults in Country A and 5% in Country B read e-books. Country A saw rapid growth over the following six years, reaching 30% in 2018, after which the increase slowed to finish at 35%. Country B grew more gradually at first, to 12% in 2016, but then accelerated sharply, more than tripling to 38% in 2022 and becoming the country with the highest rate.\n\nCountry C began the period with the highest figure, at 12%. However, it changed very little, peaking at 15% in 2016 before declining slightly to return to 12% in 2022. As a result, it ended the decade with the lowest proportion of the three countries.",
+    "notes": {
+     "en": "Clear overview with no numbers; data grouped by trend; accurate comparisons (*overtaking, more than tripling*); varied trend vocabulary; about 175 words.",
+     "vi": "Có đoạn tổng quan rõ, không nhồi số liệu; số liệu được nhóm theo xu hướng; so sánh chính xác (*overtaking, more than tripling*); từ vựng xu hướng đa dạng; khoảng 175 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that children should begin learning a foreign language at primary school. Others think it is better to wait until secondary school.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both views + your position (early start is useful only under certain conditions).",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm + lập trường (bắt đầu sớm chỉ có ích khi đủ điều kiện)."
+     },
+     {
+      "en": "Body 1: arguments for primary — pronunciation, positive attitudes, more total years.",
+      "vi": "Thân bài 1: lý lẽ ủng hộ học từ tiểu học — phát âm, thái độ tích cực, nhiều năm học hơn."
+     },
+     {
+      "en": "Body 2: arguments for waiting — older learners learn faster, limited hours, untrained teachers.",
+      "vi": "Thân bài 2: lý lẽ ủng hộ chờ đến THCS — người lớn tuổi học nhanh hơn, ít giờ học, giáo viên thiếu đào tạo."
+     },
+     {
+      "en": "Conclusion: early start + trained teachers + enough exposure.",
+      "vi": "Kết bài: bắt đầu sớm + giáo viên được đào tạo + đủ thời lượng tiếp xúc."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "In many countries, the age at which children begin learning a foreign language has become a subject of debate. While some argue that this process should start in primary school, others believe that it is more effective to wait until secondary school. In my opinion, an early start is beneficial, but only if it is supported by sufficient teaching time and well-trained teachers.\n\nThose who favour an early start point to several advantages. Young children are often less self-conscious than teenagers, so they are more willing to imitate new sounds, which can lead to better pronunciation. Early lessons based on songs and games can also create positive attitudes towards the language, and these attitudes may sustain motivation in later years. Furthermore, starting at the age of eight rather than eleven simply gives learners more years of contact with the language.\n\nOn the other hand, there are convincing reasons to wait. Research suggests that older learners progress faster at first because they can already read well and use learning strategies. In addition, many primary schools can offer only two or three lessons a week, which may not be enough to make a real difference. If these lessons are taught by teachers who are not confident in the language themselves, children may develop poor habits that are difficult to correct later.\n\nOverall, I believe that the question is less about age than about the quality of provision. A primary-school programme is worthwhile when teachers are properly trained and pupils have enough meaningful exposure to the language; otherwise, resources might be better spent on strengthening secondary-school teaching.",
+    "notes": {
+     "en": "Addresses both views in separate paragraphs and gives a clear, consistent opinion; each paragraph has one central idea; cohesive devices are varied and natural; precise vocabulary (*self-conscious, provision, meaningful exposure*); a range of complex sentences with few errors; about 290 words.",
+     "vi": "Bàn đủ hai quan điểm trong hai đoạn riêng, nêu ý kiến rõ và nhất quán; mỗi đoạn một ý trung tâm; phương tiện liên kết đa dạng, tự nhiên; từ vựng chính xác (*self-conscious, provision, meaningful exposure*); nhiều câu phức, ít lỗi; khoảng 290 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you work or are you a student?",
+      "model": "I'm a student. I'm in my second year of an English teacher-training programme, so most of my week is spent in lectures and, recently, observing classes in a local secondary school."
+     },
+     {
+      "q": "What do you enjoy most about your studies?",
+      "model": "Probably the practical side. Planning a lesson and then seeing whether it actually works with real teenagers is far more interesting than reading about methodology."
+     },
+     {
+      "q": "Do you read much in your free time?",
+      "model": "Not as much as I'd like. During term I mostly read for my course, but in the holidays I try to get through a couple of novels, usually in English, to keep my vocabulary fresh."
+     },
+     {
+      "q": "Did you enjoy reading when you were a child?",
+      "model": "Yes, a lot. My grandmother used to take me to a small library near her house every weekend, and I think that's where my love of stories started."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a teacher who taught you something important.",
+     "points": [
+      "who this teacher was",
+      "what subject he or she taught",
+      "what he or she taught you"
+     ],
+     "final": "and explain why it was important to you.",
+     "model": "I'd like to talk about Ms Hoa, who taught me English in Year 10. She was quite young at the time, and she had a very calm, patient way of teaching.\n\nOfficially she taught us English, of course, but the most important thing she taught me wasn't really grammar. It was that making mistakes is part of learning. Before her class I was terrified of speaking, because I was afraid of being laughed at. Ms Hoa had a simple rule: anyone who tried to answer got a point, right or wrong. She also corrected us in a very gentle way — she would repeat what we said correctly, without making a big fuss.\n\nWhy was it important? Well, by the end of that year I was volunteering to speak, and I think that change in attitude is the reason I chose to become an English teacher myself. Now that I'm training, I try to use the same approach with my own students, because I know from experience how much fear can stop people from learning."
+    },
+    "questions": [
+     {
+      "q": "Do you think you will be a teacher like her?",
+      "model": "I hope so, at least in the way I treat mistakes. Of course, every class is different, so I'll need to adapt."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "What qualities make a good language teacher?",
+      "model": "I'd say patience is essential, because learners need to feel safe enough to make mistakes. A good teacher also needs strong language skills, of course, but knowing a language well is not the same as being able to explain it, so the ability to break things down clearly is just as important."
+     },
+     {
+      "q": "Will technology ever replace teachers?",
+      "model": "I doubt it, at least not completely. Apps are excellent for practising vocabulary or getting instant feedback on pronunciation, but they can't really motivate a student who's struggling, or notice that someone is having a bad day. I'd imagine the teacher's role will shift more towards guiding and encouraging rather than simply presenting information."
+     },
+     {
+      "q": "Is it better to learn in large classes or small groups?",
+      "model": "It depends on the purpose. For speaking skills, small groups are clearly better because everyone gets more time to talk. But large classes can still work well for things like lectures, as long as teachers find ways to involve students, for example through pair work."
+     }
+    ]
+   }
+  ]
+ }
+}

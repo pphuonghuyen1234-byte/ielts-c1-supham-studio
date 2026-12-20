@@ -1,0 +1,9 @@
+{
+ "updated": "2026-12-20",
+ "note": "Danh mục nội dung. Thêm đề: tạo file trong tests/ rồi khai báo ở đây. status: new (mới, chờ duyệt) | reviewed (đã soát).",
+ "tests": [
+  {"id": "ielts-full-01", "exam": "ielts", "kind": "full", "title": "IELTS Academic Test 1", "level": "Band 5.5–7.0", "stage": 1, "file": "tests/ielts-full-01.json", "added": "2026-12-20", "status": "reviewed"},
+  {"id": "cam-full-01", "exam": "cambridge", "kind": "full", "title": "C1 Advanced Practice Test 1", "level": "B2+ → C1", "stage": 2, "file": "tests/cam-full-01.json", "added": "2026-12-20", "status": "reviewed"}
+ ],
+ "targets": {"ielts_full": 20, "cambridge_full": 20, "per_skill_each_exam": 10}
+}

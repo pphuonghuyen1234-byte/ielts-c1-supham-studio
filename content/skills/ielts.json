@@ -1,0 +1,601 @@
+{
+ "exam": "ielts",
+ "skills": {
+  "listening": {
+   "title": "IELTS Listening — format, question types and strategies",
+   "overview": {
+    "en": "IELTS Listening has **4 parts and 40 questions**, about **30 minutes** of recording. You hear each recording **once only**. Parts 1–2 are set in everyday social contexts (Part 1: a conversation, e.g. a booking; Part 2: a monologue, e.g. a tour guide). Parts 3–4 are academic (Part 3: a discussion between students and/or a tutor; Part 4: a lecture). Difficulty rises from Part 1 to Part 4. Every question is worth 1 mark; spelling and word limits are strictly applied.",
+    "vi": "IELTS Listening gồm **4 phần, 40 câu**, bản ghi khoảng **30 phút** và chỉ được nghe **một lần**. Phần 1–2 thuộc bối cảnh đời sống (Phần 1: hội thoại, ví dụ đặt chỗ; Phần 2: độc thoại, ví dụ hướng dẫn viên). Phần 3–4 thuộc bối cảnh học thuật (Phần 3: sinh viên trao đổi với nhau hoặc với giảng viên; Phần 4: bài giảng). Độ khó tăng dần từ Phần 1 đến Phần 4. Mỗi câu 1 điểm; chính tả và giới hạn số từ được chấm rất chặt."
+   },
+   "format": {
+    "head": [
+     "Part",
+     "Context",
+     "Speakers",
+     "Typical tasks"
+    ],
+    "rows": [
+     [
+      "1",
+      "Everyday transaction (booking, enquiry, registration)",
+      "2",
+      "Form / note / table completion"
+     ],
+     [
+      "2",
+      "Everyday monologue (tour, announcement, talk)",
+      "1",
+      "Multiple choice, matching, map/plan labelling"
+     ],
+     [
+      "3",
+      "Academic discussion (project, assignment feedback)",
+      "2–4",
+      "Multiple choice, matching, choose TWO"
+     ],
+     [
+      "4",
+      "Academic lecture",
+      "1",
+      "Note / summary / sentence completion"
+     ]
+    ]
+   },
+   "types": [
+    {
+     "name": "Form, note & table completion",
+     "practice": "form",
+     "what": {
+      "en": "You complete a form, notes or a table with words you hear. The instruction gives a **word limit** (e.g. *ONE WORD AND/OR A NUMBER*). Answers are factual details: names (often spelled out), numbers, dates, prices, addresses.",
+      "vi": "Bạn điền vào biểu mẫu, ghi chú hoặc bảng bằng từ nghe được. Đề cho **giới hạn số từ** (ví dụ *ONE WORD AND/OR A NUMBER*). Đáp án là chi tiết cụ thể: tên riêng (thường được đánh vần), số, ngày tháng, giá tiền, địa chỉ."
+     },
+     "steps": [
+      {
+       "en": "Read the word limit first and circle it.",
+       "vi": "Đọc giới hạn số từ trước tiên và khoanh lại."
+      },
+      {
+       "en": "Predict the *type* of answer for each gap (number? name? noun?).",
+       "vi": "Dự đoán *loại* đáp án cho từng chỗ trống (số? tên? danh từ?)."
+      },
+      {
+       "en": "Listen for corrections: speakers often change details (*'Tuesday — oh no, sorry, Wednesday'*).",
+       "vi": "Nghe kỹ chỗ người nói tự sửa: chi tiết thường bị đổi (*'Thứ Ba — à không, xin lỗi, Thứ Tư'*)."
+      },
+      {
+       "en": "Check spelling, plurals and capital letters for names at the end.",
+       "vi": "Cuối phần, kiểm tra chính tả, số nhiều và viết hoa tên riêng."
+      }
+     ],
+     "traps": [
+      {
+       "en": "**Distractors**: the first number or day mentioned is often not the final answer.",
+       "vi": "**Bẫy gây nhiễu**: con số hoặc ngày được nhắc đầu tiên thường không phải đáp án cuối cùng."
+      },
+      {
+       "en": "Exceeding the word limit makes the answer wrong even if the content is right.",
+       "vi": "Viết quá số từ cho phép là sai, dù nội dung đúng."
+      },
+      {
+       "en": "Letters that Vietnamese learners often confuse when spelled aloud: **G/J**, **E/I**, **A/R**, **W** ('double-u').",
+       "vi": "Các chữ cái người Việt hay nhầm khi đánh vần: **G/J**, **E/I**, **A/R**, **W** ('double-u')."
+      }
+     ],
+     "example": {
+      "en": "Gap: *Cost of course: £____*. You hear: *'The standard fee is £95, but as you live in the borough it's £85.'* → Answer **85**. The first figure is a distractor.",
+      "vi": "Chỗ trống: *Cost of course: £____*. Bạn nghe: *'Phí thường là 95 bảng, nhưng vì chị sống trong quận nên chỉ 85.'* → Đáp án **85**. Con số đầu là bẫy."
+     }
+    },
+    {
+     "name": "Multiple choice (one answer)",
+     "practice": "mcq",
+     "what": {
+      "en": "Choose A, B or C. All three options are usually mentioned; only one matches what the speaker actually means.",
+      "vi": "Chọn A, B hoặc C. Thường cả ba phương án đều được nhắc tới, nhưng chỉ một phương án khớp với ý thật của người nói."
+     },
+     "steps": [
+      {
+       "en": "Underline the key idea of the question stem, not every word.",
+       "vi": "Gạch chân ý chính của câu hỏi, không cần gạch mọi từ."
+      },
+      {
+       "en": "Paraphrase each option in your head — the recording will rarely use the same words.",
+       "vi": "Tự diễn đạt lại từng phương án trong đầu — bản ghi hiếm khi dùng đúng từ trong đề."
+      },
+      {
+       "en": "Wait for the speaker's final position; listen for *but, actually, in fact, however*.",
+       "vi": "Chờ ý kết luận của người nói; chú ý *but, actually, in fact, however*."
+      }
+     ],
+     "traps": [
+      {
+       "en": "Choosing an option because you *heard the word* in it (word-matching).",
+       "vi": "Chọn phương án vì *nghe thấy từ* có trong đó (bắt từ)."
+      },
+      {
+       "en": "An option that was true in the past or for another person.",
+       "vi": "Phương án đúng trong quá khứ hoặc đúng với người khác."
+      }
+     ]
+    },
+    {
+     "name": "Matching",
+     "practice": "matching",
+     "what": {
+      "en": "Match a list of items (places, people, features) with options in a box. There are usually more options than items, and options may be used once only.",
+      "vi": "Nối danh sách mục (địa điểm, người, đặc điểm) với các lựa chọn trong khung. Thường số lựa chọn nhiều hơn số mục và mỗi lựa chọn chỉ dùng một lần."
+     },
+     "steps": [
+      {
+       "en": "Read the options box first and group similar options.",
+       "vi": "Đọc khung lựa chọn trước và nhóm các lựa chọn giống nhau."
+      },
+      {
+       "en": "Items come in the order of the list; options do not.",
+       "vi": "Các mục xuất hiện theo thứ tự danh sách; các lựa chọn thì không."
+      },
+      {
+       "en": "Note a letter as soon as you are sure, then move on.",
+       "vi": "Chắc chắn đến đâu ghi chữ cái đến đó rồi chuyển tiếp."
+      }
+     ],
+     "traps": [
+      {
+       "en": "Two options are mentioned for one item; one is rejected (*'we thought about…, but…'*).",
+       "vi": "Một mục được nhắc tới hai lựa chọn, một trong số đó bị loại (*'chúng tôi từng nghĩ tới…, nhưng…'*)."
+      }
+     ]
+    },
+    {
+     "name": "Choose TWO letters",
+     "practice": "multi",
+     "what": {
+      "en": "Select two correct options from five. Each correct letter scores one mark; order does not matter.",
+      "vi": "Chọn hai phương án đúng trong năm phương án. Mỗi chữ cái đúng được 1 điểm, không cần đúng thứ tự."
+     },
+     "steps": [
+      {
+       "en": "Cross out options as the speakers reject them.",
+       "vi": "Gạch bỏ phương án ngay khi người nói bác bỏ."
+      },
+      {
+       "en": "Never write more than two letters.",
+       "vi": "Không bao giờ chọn quá hai chữ cái."
+      }
+     ]
+    },
+    {
+     "name": "Note / sentence completion in lectures (Part 4)",
+     "practice": "notes",
+     "what": {
+      "en": "Part 4 is a lecture with no break. Notes follow the lecture's structure, and answers are usually **one word** — often a noun that carries the key idea.",
+      "vi": "Phần 4 là bài giảng liền mạch, không nghỉ giữa chừng. Phần ghi chú đi theo cấu trúc bài giảng; đáp án thường là **một từ**, thường là danh từ mang ý chính."
+     },
+     "steps": [
+      {
+       "en": "Use headings in the notes as a map: when the lecturer moves to a new heading, move with them.",
+       "vi": "Dùng tiêu đề trong phần ghi chú làm bản đồ: giảng viên chuyển sang ý mới thì bạn chuyển theo."
+      },
+      {
+       "en": "Listen for signposting: *Firstly, Turning now to, Another reason, To sum up*.",
+       "vi": "Nghe các từ chuyển ý: *Firstly, Turning now to, Another reason, To sum up*."
+      },
+      {
+       "en": "Check grammar: the word must fit the sentence (singular/plural, noun/adjective).",
+       "vi": "Kiểm tra ngữ pháp: từ điền phải hợp câu (số ít/số nhiều, danh từ/tính từ)."
+      }
+     ],
+     "traps": [
+      {
+       "en": "Losing your place — if you miss one answer, jump to the next heading instead of waiting.",
+       "vi": "Lạc chỗ — lỡ một câu thì nhảy sang tiêu đề kế tiếp, đừng đứng chờ."
+      }
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "title": "IELTS Academic Reading — format, question types and strategies",
+   "overview": {
+    "en": "Academic Reading has **3 passages, 40 questions, 60 minutes**, and no extra time for transferring answers. Passages (about 2,150–2,750 words in total) come from books, journals, magazines and newspapers written for a non-specialist audience. Passages get longer and more argumentative from 1 to 3. A good pace is about **17–20 minutes per passage**.",
+    "vi": "Reading Academic gồm **3 bài đọc, 40 câu, 60 phút**, không có thêm thời gian chép đáp án. Các bài (tổng khoảng 2.150–2.750 từ) lấy từ sách, tạp chí, báo viết cho người đọc không chuyên. Bài sau dài hơn và nhiều lập luận hơn bài trước. Nên phân bổ khoảng **17–20 phút cho mỗi bài**."
+   },
+   "format": {
+    "head": [
+     "Question type",
+     "What it tests",
+     "Order follows text?"
+    ],
+    "rows": [
+     [
+      "True / False / Not Given",
+      "Factual information",
+      "Yes"
+     ],
+     [
+      "Yes / No / Not Given",
+      "Writer's views or claims",
+      "Yes"
+     ],
+     [
+      "Matching headings",
+      "Main idea of each paragraph",
+      "No"
+     ],
+     [
+      "Matching information / features",
+      "Locating details; linking ideas to people",
+      "No"
+     ],
+     [
+      "Sentence / summary completion",
+      "Detail and paraphrase",
+      "Usually yes"
+     ],
+     [
+      "Multiple choice",
+      "Detail or overall meaning",
+      "Yes"
+     ]
+    ]
+   },
+   "types": [
+    {
+     "name": "True / False / Not Given",
+     "practice": "tfng",
+     "what": {
+      "en": "Decide whether a statement **agrees with** the information (TRUE), **contradicts** it (FALSE), or whether the passage **does not say** (NOT GIVEN). The test is about *what the text states*, not what you know.",
+      "vi": "Xác định câu nhận định **khớp với** thông tin trong bài (TRUE), **mâu thuẫn** với thông tin (FALSE), hay bài **không đề cập** (NOT GIVEN). Chỉ căn cứ vào *nội dung bài viết*, không dựa vào hiểu biết riêng."
+     },
+     "steps": [
+      {
+       "en": "Find a precise keyword (name, number, date) in the statement and scan for it.",
+       "vi": "Tìm từ khóa rõ ràng (tên, số, năm) trong câu nhận định rồi quét tìm trong bài."
+      },
+      {
+       "en": "Read the whole sentence around it, plus one sentence before and after.",
+       "vi": "Đọc trọn câu chứa từ khóa, cộng thêm một câu trước và một câu sau."
+      },
+      {
+       "en": "Compare **qualifiers**: *all/some, always/often, the first/one of the first, increased/doubled*.",
+       "vi": "So sánh các **từ hạn định**: *all/some, always/often, the first/one of the first, increased/doubled*."
+      },
+      {
+       "en": "FALSE needs a clear contradiction; if the text is simply silent, choose NOT GIVEN.",
+       "vi": "Chọn FALSE khi bài nói ngược lại rõ ràng; nếu bài không nói gì thì chọn NOT GIVEN."
+      }
+     ],
+     "traps": [
+      {
+       "en": "A statement can share many words with the text and still be NOT GIVEN.",
+       "vi": "Câu nhận định có thể trùng nhiều từ với bài mà vẫn là NOT GIVEN."
+      },
+      {
+       "en": "Comparisons (*more popular than*) are often NOT GIVEN if the text only describes one side.",
+       "vi": "Câu so sánh (*phổ biến hơn*) thường là NOT GIVEN nếu bài chỉ nói về một vế."
+      }
+     ],
+     "example": {
+      "en": "Text: *Bees were first kept on city rooftops in the 1990s.* Statement: *Urban beekeeping began in the 1990s.* → **NOT GIVEN** if the text does not rule out earlier city hives elsewhere; **FALSE** only if the text says it began earlier.",
+      "vi": "Bài: *Ong lần đầu được nuôi trên mái nhà thành phố vào thập niên 1990.* Nhận định: *Nuôi ong đô thị bắt đầu từ thập niên 1990.* → **NOT GIVEN** nếu bài không loại trừ việc có tổ ong thành phố sớm hơn ở nơi khác; chỉ là **FALSE** khi bài nói rõ nó bắt đầu sớm hơn."
+     }
+    },
+    {
+     "name": "Yes / No / Not Given",
+     "practice": "ynng",
+     "what": {
+      "en": "Same logic as T/F/NG, but about the **writer's opinions or claims**. Look for evaluative language: *should, it is clear that, unfortunately, overestimated*.",
+      "vi": "Cùng cách làm với T/F/NG nhưng hỏi về **quan điểm, nhận định của tác giả**. Tìm ngôn ngữ đánh giá: *should, it is clear that, unfortunately, overestimated*."
+     },
+     "steps": [
+      {
+       "en": "Separate the writer's voice from reported views (*some researchers argue…*).",
+       "vi": "Tách giọng tác giả khỏi quan điểm được dẫn lại (*một số nhà nghiên cứu cho rằng…*)."
+      },
+      {
+       "en": "YES = the writer agrees; NO = the writer disagrees; NOT GIVEN = the writer's view is not stated.",
+       "vi": "YES = tác giả đồng ý; NO = tác giả phản đối; NOT GIVEN = tác giả không nêu quan điểm."
+      }
+     ],
+     "traps": [
+      {
+       "en": "Choosing YES because *someone in the passage* holds the view, not the writer.",
+       "vi": "Chọn YES vì *một người trong bài* có quan điểm đó, trong khi tác giả thì không."
+      }
+     ]
+    },
+    {
+     "name": "Matching headings",
+     "practice": "headings",
+     "what": {
+      "en": "Choose the heading that best summarises the **main idea of a whole paragraph**. There are more headings than paragraphs.",
+      "vi": "Chọn tiêu đề tóm tắt đúng nhất **ý chính của cả đoạn**. Số tiêu đề nhiều hơn số đoạn."
+     },
+     "steps": [
+      {
+       "en": "Do this task first: it gives you an overview of the whole passage.",
+       "vi": "Làm dạng này trước tiên vì nó giúp nắm khái quát toàn bài."
+      },
+      {
+       "en": "Read the first two sentences and the last sentence of each paragraph.",
+       "vi": "Đọc hai câu đầu và câu cuối của mỗi đoạn."
+      },
+      {
+       "en": "Ask: *what is the paragraph mainly doing?* (describing a problem, comparing, giving a solution, explaining a cause).",
+       "vi": "Tự hỏi: *đoạn này chủ yếu làm gì?* (mô tả vấn đề, so sánh, đưa giải pháp, giải thích nguyên nhân)."
+      },
+      {
+       "en": "Eliminate headings that only match one detail.",
+       "vi": "Loại các tiêu đề chỉ khớp với một chi tiết nhỏ."
+      }
+     ],
+     "traps": [
+      {
+       "en": "Headings that repeat a word from the paragraph but describe a minor point.",
+       "vi": "Tiêu đề lặp lại một từ trong đoạn nhưng chỉ nói về ý phụ."
+      }
+     ]
+    },
+    {
+     "name": "Matching features (people / theories)",
+     "practice": "matching-features",
+     "what": {
+      "en": "Match statements to people, theories, places or dates in a list. Statements are paraphrases of what each person said or found.",
+      "vi": "Nối các nhận định với người, học thuyết, địa điểm hoặc năm trong danh sách. Các nhận định là cách diễn đạt lại điều người đó nói hoặc phát hiện."
+     },
+     "steps": [
+      {
+       "en": "Scan the passage and highlight every occurrence of each name first.",
+       "vi": "Quét bài và đánh dấu mọi chỗ có tên từng người trước."
+      },
+      {
+       "en": "Read the ideas around each name, then match the statements.",
+       "vi": "Đọc ý xung quanh mỗi cái tên rồi mới nối với nhận định."
+      },
+      {
+       "en": "Some options may be used more than once, or not at all — read the instruction.",
+       "vi": "Có lựa chọn được dùng nhiều lần hoặc không dùng — đọc kỹ hướng dẫn."
+      }
+     ]
+    },
+    {
+     "name": "Sentence & summary completion",
+     "practice": "sentence-completion",
+     "what": {
+      "en": "Complete sentences or a summary with words **taken from the passage** (or from a box). Word limits apply, and the words must be copied exactly.",
+      "vi": "Hoàn thành câu hoặc đoạn tóm tắt bằng từ **lấy nguyên văn từ bài** (hoặc từ khung cho sẵn). Có giới hạn số từ và phải chép chính xác."
+     },
+     "steps": [
+      {
+       "en": "Predict the word class from grammar (article *a/an* → singular noun; *are* → plural).",
+       "vi": "Dự đoán từ loại qua ngữ pháp (mạo từ *a/an* → danh từ số ít; *are* → số nhiều)."
+      },
+      {
+       "en": "Find the paraphrased part of the passage; summaries usually cover one or two paragraphs in order.",
+       "vi": "Tìm đoạn văn được diễn đạt lại; phần tóm tắt thường bám theo một, hai đoạn và đúng thứ tự."
+      },
+      {
+       "en": "Copy spelling exactly; do not change the word form.",
+       "vi": "Chép đúng chính tả; không đổi dạng từ."
+      }
+     ]
+    },
+    {
+     "name": "Summary completion (from a box)",
+     "practice": "summary",
+     "what": {
+      "en": "Choose words from a box to complete a summary. The box words are often **synonyms** of the passage, not copies.",
+      "vi": "Chọn từ trong khung để hoàn thành bản tóm tắt. Từ trong khung thường là **từ đồng nghĩa** với bài, không phải chép lại."
+     },
+     "steps": [
+      {
+       "en": "Decide the word class needed for each gap before looking at the box.",
+       "vi": "Xác định từ loại cần cho mỗi chỗ trống trước khi nhìn khung."
+      },
+      {
+       "en": "Confirm meaning in the passage — grammatically possible options may still be wrong.",
+       "vi": "Đối chiếu nghĩa với bài — có phương án hợp ngữ pháp nhưng vẫn sai nghĩa."
+      }
+     ]
+    },
+    {
+     "name": "Multiple choice",
+     "practice": "mcq",
+     "what": {
+      "en": "Choose the best answer. Questions follow the order of the passage; the last question may test the whole text (*the writer's main purpose*).",
+      "vi": "Chọn đáp án đúng nhất. Câu hỏi đi theo thứ tự bài; câu cuối có thể hỏi về toàn bài (*mục đích chính của tác giả*)."
+     },
+     "steps": [
+      {
+       "en": "Locate the relevant part using the stem, then test each option against it.",
+       "vi": "Dùng câu hỏi để định vị đoạn liên quan rồi đối chiếu từng phương án."
+      },
+      {
+       "en": "Wrong options are often true but do not answer *this* question.",
+       "vi": "Phương án sai thường vẫn đúng sự thật nhưng không trả lời *câu hỏi này*."
+      }
+     ]
+    }
+   ]
+  },
+  "writing": {
+   "title": "IELTS Academic Writing — Task 1 and Task 2",
+   "overview": {
+    "en": "Writing lasts **60 minutes**. **Task 1** (at least **150 words**, about 20 minutes): describe and summarise visual information — a graph, table, chart, process or map. **Task 2** (at least **250 words**, about 40 minutes): write an argumentative essay in response to a point of view or problem. Task 2 carries **twice the weight** of Task 1 in the Writing band.",
+    "vi": "Phần Viết kéo dài **60 phút**. **Task 1** (tối thiểu **150 từ**, khoảng 20 phút): mô tả và tóm tắt thông tin hình ảnh — biểu đồ, bảng, quy trình hoặc bản đồ. **Task 2** (tối thiểu **250 từ**, khoảng 40 phút): viết bài luận lập luận về một quan điểm hoặc vấn đề. Điểm Task 2 được tính **gấp đôi** Task 1 trong band Writing."
+   },
+   "criteria": [
+    {
+     "name": "Task Achievement (Task 1) / Task Response (Task 2) — 25%",
+     "en": "Task 1: select and report the main features, include a clear **overview**, support with data. Task 2: answer **all parts** of the question, present a clear position throughout, develop ideas with relevant support.",
+     "vi": "Task 1: chọn và nêu các đặc điểm chính, có **câu tổng quan** rõ ràng, dẫn số liệu minh họa. Task 2: trả lời **đủ mọi ý** của đề, giữ lập trường rõ xuyên suốt, phát triển ý bằng dẫn chứng phù hợp."
+    },
+    {
+     "name": "Coherence & Cohesion — 25%",
+     "en": "Logical organisation, clear paragraphing (one central idea per paragraph), a range of linking devices used naturally, accurate referencing (*this trend, such measures*).",
+     "vi": "Sắp xếp logic, chia đoạn rõ (mỗi đoạn một ý trung tâm), dùng đa dạng phương tiện liên kết một cách tự nhiên, quy chiếu chính xác (*this trend, such measures*)."
+    },
+    {
+     "name": "Lexical Resource — 25%",
+     "en": "Range and precision of vocabulary, natural collocations, appropriate style, few errors in word choice, spelling and word formation.",
+     "vi": "Vốn từ đa dạng và chính xác, kết hợp từ tự nhiên, văn phong phù hợp, ít lỗi chọn từ, chính tả và cấu tạo từ."
+    },
+    {
+     "name": "Grammatical Range & Accuracy — 25%",
+     "en": "A mix of simple and complex structures, with a majority of error-free sentences at higher bands; punctuation is part of accuracy.",
+     "vi": "Kết hợp câu đơn và câu phức; ở band cao, phần lớn câu không có lỗi; dấu câu cũng được tính vào độ chính xác."
+    }
+   ],
+   "types": [
+    {
+     "name": "Task 1 — line graphs and bar charts",
+     "what": {
+      "en": "Report trends over time or comparisons. Structure: **introduction** (paraphrase the title) → **overview** (2 main features, no numbers needed) → **2 body paragraphs** grouping the data logically.",
+      "vi": "Mô tả xu hướng theo thời gian hoặc so sánh. Cấu trúc: **mở bài** (diễn đạt lại tiêu đề) → **tổng quan** (2 đặc điểm chính, không cần số) → **2 đoạn thân bài** nhóm số liệu hợp lý."
+     },
+     "steps": [
+      {
+       "en": "Spend 3 minutes finding the biggest changes, highest/lowest values and any crossing points.",
+       "vi": "Dành 3 phút tìm thay đổi lớn nhất, giá trị cao/thấp nhất và các điểm giao nhau."
+      },
+      {
+       "en": "Group, don't list: compare categories that behave similarly.",
+       "vi": "Nhóm số liệu, đừng liệt kê từng số: so sánh các hạng mục có xu hướng giống nhau."
+      },
+      {
+       "en": "Vary trend language: *rose steadily, peaked at, levelled off, fell sharply, a threefold increase*.",
+       "vi": "Đa dạng ngôn ngữ xu hướng: *rose steadily, peaked at, levelled off, fell sharply, a threefold increase*."
+      }
+     ],
+     "traps": [
+      {
+       "en": "No overview → Task Achievement is usually capped at band 5.",
+       "vi": "Thiếu đoạn tổng quan → Task Achievement thường không quá band 5."
+      },
+      {
+       "en": "Giving reasons or opinions that are not in the chart.",
+       "vi": "Đưa ra lý do hoặc ý kiến không có trong biểu đồ."
+      }
+     ]
+    },
+    {
+     "name": "Task 1 — tables, pie charts, processes and maps",
+     "what": {
+      "en": "Tables and pie charts: compare proportions and rank items. Processes: describe stages in order using the **passive** and sequencers. Maps: describe changes over time (*was replaced by, was extended to the north*).",
+      "vi": "Bảng và biểu đồ tròn: so sánh tỉ lệ và xếp hạng. Quy trình: mô tả các bước theo thứ tự bằng **câu bị động** và từ chỉ trình tự. Bản đồ: mô tả thay đổi theo thời gian (*was replaced by, was extended to the north*)."
+     }
+    },
+    {
+     "name": "Task 2 — opinion (agree/disagree) essays",
+     "what": {
+      "en": "State your position in the introduction and keep it consistent. A common plan: intro + position → 2 body paragraphs with reasons and examples → conclusion restating the position.",
+      "vi": "Nêu lập trường ngay mở bài và giữ nhất quán. Dàn ý phổ biến: mở bài + lập trường → 2 đoạn thân bài có lý do và ví dụ → kết bài nhắc lại lập trường."
+     },
+     "steps": [
+      {
+       "en": "Plan for 5 minutes: one clear idea per body paragraph.",
+       "vi": "Lập dàn ý 5 phút: mỗi đoạn thân bài một ý rõ ràng."
+      },
+      {
+       "en": "Use the PEEL pattern: Point → Explain → Example → Link back.",
+       "vi": "Dùng mô hình PEEL: Luận điểm → Giải thích → Ví dụ → Liên hệ lại đề."
+      },
+      {
+       "en": "Leave 3 minutes to check articles, plurals, subject–verb agreement.",
+       "vi": "Chừa 3 phút kiểm tra mạo từ, số nhiều, hòa hợp chủ–vị."
+      }
+     ]
+    },
+    {
+     "name": "Task 2 — discussion, problem/solution, advantages/disadvantages, two-part questions",
+     "what": {
+      "en": "**Discuss both views**: one paragraph per view, plus your own opinion. **Problem/solution**: match each solution to a problem. **Two-part questions**: answer both questions directly — missing one limits Task Response.",
+      "vi": "**Bàn cả hai quan điểm**: mỗi quan điểm một đoạn, kèm ý kiến riêng. **Vấn đề/giải pháp**: mỗi giải pháp gắn với một vấn đề. **Đề hai câu hỏi**: trả lời trực tiếp cả hai — bỏ sót một câu sẽ bị giới hạn điểm Task Response."
+     }
+    }
+   ]
+  },
+  "speaking": {
+   "title": "IELTS Speaking — the three parts",
+   "overview": {
+    "en": "Speaking is a face-to-face interview of **11–14 minutes**, recorded. **Part 1** (4–5 min): questions on familiar topics. **Part 2** (3–4 min): a long turn — 1 minute to prepare, then speak for **up to 2 minutes** on a cue card. **Part 3** (4–5 min): abstract discussion linked to the Part 2 topic.",
+    "vi": "Speaking là phỏng vấn trực tiếp **11–14 phút**, có ghi âm. **Phần 1** (4–5 phút): câu hỏi về chủ đề quen thuộc. **Phần 2** (3–4 phút): nói dài — 1 phút chuẩn bị, rồi nói **tối đa 2 phút** theo thẻ đề. **Phần 3** (4–5 phút): thảo luận trừu tượng gắn với chủ đề Phần 2."
+   },
+   "criteria": [
+    {
+     "name": "Fluency & Coherence",
+     "en": "Speak at length without noticeable effort, with few hesitations caused by searching for language; ideas are linked logically.",
+     "vi": "Nói dài mà không gượng ép, ít ngập ngừng vì tìm từ; các ý liên kết hợp lý."
+    },
+    {
+     "name": "Lexical Resource",
+     "en": "Vocabulary is flexible enough to discuss topics in detail; idiomatic language is used naturally; paraphrase when a word is missing.",
+     "vi": "Vốn từ đủ linh hoạt để bàn sâu chủ đề; dùng thành ngữ tự nhiên; biết diễn đạt vòng khi thiếu từ."
+    },
+    {
+     "name": "Grammatical Range & Accuracy",
+     "en": "A range of structures, including complex sentences, with errors that rarely reduce clarity.",
+     "vi": "Cấu trúc đa dạng, có câu phức; lỗi hiếm khi làm khó hiểu."
+    },
+    {
+     "name": "Pronunciation",
+     "en": "Individual sounds, word stress, sentence stress, intonation and connected speech make the speaker easy to understand.",
+     "vi": "Âm riêng lẻ, trọng âm từ, trọng âm câu, ngữ điệu và nối âm giúp người nghe dễ hiểu."
+    }
+   ],
+   "types": [
+    {
+     "name": "Part 1 — short answers on familiar topics",
+     "what": {
+      "en": "Answer in **2–3 sentences**: direct answer → reason → short example. Avoid one-word answers and memorised speeches.",
+      "vi": "Trả lời **2–3 câu**: trả lời thẳng → lý do → ví dụ ngắn. Tránh trả lời một từ và tránh bài nói học thuộc."
+     },
+     "steps": [
+      {
+       "en": "Answer the exact question first (*Yes, I do / Not really*).",
+       "vi": "Trả lời đúng câu hỏi trước (*Yes, I do / Not really*)."
+      },
+      {
+       "en": "Add *because…* and one personal detail.",
+       "vi": "Thêm *because…* và một chi tiết cá nhân."
+      }
+     ]
+    },
+    {
+     "name": "Part 2 — the long turn",
+     "what": {
+      "en": "Use the 1-minute preparation to write **keywords**, not sentences, for each bullet point. Aim to speak for the full 2 minutes; a short story with past tenses usually works well.",
+      "vi": "Dùng 1 phút chuẩn bị ghi **từ khóa**, không viết câu, cho từng gạch đầu dòng. Cố nói đủ 2 phút; kể một câu chuyện ngắn dùng thì quá khứ thường hiệu quả."
+     },
+     "steps": [
+      {
+       "en": "Cover every bullet, then spend extra time on the final 'explain why' point.",
+       "vi": "Nói đủ các gạch đầu dòng, rồi dành nhiều thời gian hơn cho ý cuối 'giải thích vì sao'."
+      },
+      {
+       "en": "Signpost: *Let me start with… / What I remember most is… / The reason it mattered…*",
+       "vi": "Dùng từ dẫn dắt: *Let me start with… / What I remember most is… / The reason it mattered…*"
+      }
+     ]
+    },
+    {
+     "name": "Part 3 — discussion",
+     "what": {
+      "en": "Questions ask you to compare, speculate, evaluate and generalise about society, not just yourself. Give a position, explain it, and consider another side.",
+      "vi": "Câu hỏi yêu cầu so sánh, suy đoán, đánh giá và khái quát về xã hội, không chỉ về bản thân. Nêu quan điểm, giải thích và xét thêm mặt khác."
+     },
+     "steps": [
+      {
+       "en": "Use hedging: *It depends on…, To some extent…, I'd imagine that…*",
+       "vi": "Dùng ngôn ngữ rào đón: *It depends on…, To some extent…, I'd imagine that…*"
+      },
+      {
+       "en": "Extend with consequences and examples from Vietnam or other countries.",
+       "vi": "Mở rộng bằng hệ quả và ví dụ ở Việt Nam hay nước khác."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
