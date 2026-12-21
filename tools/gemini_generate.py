@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Tự tạo nội dung mới bằng Gemini (chạy hằng ngày trên GitHub Actions).
+"""Tự tạo nội dung mới bằng Gemini, dự phòng OpenRouter (chạy hằng ngày trên GitHub Actions).
 
 Mỗi lần chạy: 1 đề IELTS + 1 đề Cambridge + 2 chương học phần (đổi được bằng biến môi trường).
 Mọi bài phải qua tools/validate_content.py với 0 lỗi; bài nào không qua sau MAX_TRIES lần sửa thì bỏ,
 không đụng vào nội dung cũ. Chỉ dùng thư viện chuẩn của Python.
 
 Biến môi trường:
-  GEMINI_API_KEY   (bắt buộc) khóa Google AI Studio — để trong GitHub Secrets, không ghi vào mã
-  GEMINI_MODEL     (tùy chọn) tên model; bỏ trống thì tự chọn model mới nhất có trong tài khoản
+  GEMINI_API_KEY      khóa Google AI Studio (GitHub Secrets)        — cần ít nhất một trong hai khóa
+  OPENROUTER_API_KEY  khóa openrouter.ai (GitHub Secrets)           — dùng khi Gemini hết lượt/lỗi
+  GEMINI_MODEL        (tùy chọn) ép một model Gemini; bỏ trống thì tự chọn bản mới nhất
+  OPENROUTER_MODELS   (tùy chọn) danh sách model OpenRouter, cách nhau bằng dấu phẩy;
+                      bỏ trống thì tự chọn các model MIỄN PHÍ (":free") có ngữ cảnh lớn
   TESTS_PER_EXAM   mặc định 1        CHAPTERS   mặc định 2        MAX_TRIES  mặc định 3
 """
 import json, os, re, subprocess, sys, time, datetime, urllib.request, urllib.error
@@ -16,6 +19,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 C = os.path.join(ROOT, 'content')
 API = 'https://generativelanguage.googleapis.com/v1beta'
 KEY = os.environ.get('GEMINI_API_KEY', '').strip()
+OR_KEY = os.environ.get('OPENROUTER_API_KEY', '').strip()
+OR_API = 'https://openrouter.ai/api/v1'
 TESTS_PER_EXAM = int(os.environ.get('TESTS_PER_EXAM', '1'))
 CHAPTERS = int(os.environ.get('CHAPTERS', '2'))
 MAX_TRIES = int(os.environ.get('MAX_TRIES', '3'))
@@ -32,12 +37,14 @@ def raw(rel):
     with open(os.path.join(ROOT, rel), encoding='utf-8') as f: return f.read()
 
 # ---------------- Gemini ----------------
-def http(method, url, body=None, timeout=900):
+def http(method, url, body=None, timeout=900, headers=None):
+    h = headers or {'x-goog-api-key': KEY}
     req = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body else None,
-                                 headers={'Content-Type': 'application/json', 'x-goog-api-key': KEY})
+                                 headers={'Content-Type': 'application/json', **h})
     with urllib.request.urlopen(req, timeout=timeout) as r: return json.loads(r.read())
 
 def candidates():
+    if not KEY: return []
     if os.environ.get('GEMINI_MODEL'): return [os.environ['GEMINI_MODEL'].strip()]
     names = []
     tok = ''
@@ -58,32 +65,69 @@ def candidates():
     # ưu tiên bản ổn định mới nhất; giữ thêm vài lựa chọn dự phòng khi gặp giới hạn gói miễn phí
     return names[:6]
 
+OR_HDR = lambda: {'Authorization': f'Bearer {OR_KEY}', 'HTTP-Referer': 'https://ielts-c1-supham-studio.vercel.app', 'X-Title': 'IELTS C1 Supham Studio'}
+def or_candidates():
+    if not OR_KEY: return []
+    if os.environ.get('OPENROUTER_MODELS', '').strip():
+        return ['or:' + m.strip() for m in os.environ['OPENROUTER_MODELS'].split(',') if m.strip()]
+    d = http('GET', f'{OR_API}/models', headers=OR_HDR(), timeout=60)
+    free = []
+    for m in d.get('data', []):
+        pr = m.get('pricing') or {}
+        if not m['id'].endswith(':free') or str(pr.get('prompt', '1')) not in ('0', '0.0'): continue
+        if (m.get('context_length') or 0) < 100000: continue
+        if re.search(r'vision|-vl|coder|embed|guard|audio|image', m['id']): continue
+        size = re.search(r'(\d+)b', m['id'].lower()); size = int(size.group(1)) if size else 0
+        fav = bool(re.search(r'deepseek|qwen|gemini|llama-4|gpt-oss|kimi|glm', m['id']))
+        free.append((fav, size, m.get('context_length') or 0, m['id']))
+    free.sort(reverse=True)
+    return ['or:' + x[3] for x in free[:5]]
+
+def call(model, system, user):
+    if model.startswith('or:'):
+        d = http('POST', f'{OR_API}/chat/completions', {
+            'model': model[3:], 'temperature': 0.7, 'max_tokens': 60000,
+            'response_format': {'type': 'json_object'},
+            'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]}, headers=OR_HDR())
+        if 'error' in d: raise urllib.error.HTTPError(model, int(d['error'].get('code') or 500) if str(d['error'].get('code', '')).isdigit() else 500, str(d['error'])[:300], {}, None)
+        return d['choices'][0]['message']['content'] or ''
+    d = http('POST', f'{API}/models/{model}:generateContent', {
+        'systemInstruction': {'parts': [{'text': system}]},
+        'contents': [{'role': 'user', 'parts': [{'text': user}]}],
+        'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.7, 'maxOutputTokens': 65536}})
+    parts = d['candidates'][0]['content']['parts']
+    return ''.join(p.get('text', '') for p in parts if not p.get('thought'))
+
+def parse_json(txt):
+    txt = re.sub(r'^```(?:json)?\s*|\s*```$', '', txt.strip())
+    try: return json.loads(txt)
+    except json.JSONDecodeError:
+        i, j = txt.find('{'), txt.rfind('}')
+        return json.loads(txt[i:j + 1])
+
 MODELS = []
+USED = set()
 def ask(system, user):
     global MODELS
     last = None
     for model in list(MODELS):
         for attempt in range(3):
             try:
-                d = http('POST', f'{API}/models/{model}:generateContent', {
-                    'systemInstruction': {'parts': [{'text': system}]},
-                    'contents': [{'role': 'user', 'parts': [{'text': user}]}],
-                    'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.7, 'maxOutputTokens': 65536}})
-                parts = d['candidates'][0]['content']['parts']
-                txt = ''.join(p.get('text', '') for p in parts if not p.get('thought'))
-                txt = re.sub(r'^```(?:json)?\s*|\s*```$', '', txt.strip())
+                txt = call(model, system, user)
                 print(f'    model {model}: {len(txt)} ký tự')
-                return json.loads(txt)
+                obj = parse_json(txt); USED.add(model); return obj
             except urllib.error.HTTPError as e:
-                msg = e.read().decode(errors='ignore')[:300]; last = f'{model} HTTP {e.code}: {msg}'
-                print('   ', last)
-                if e.code in (400, 403, 404): MODELS = [m for m in MODELS if m != model]; break  # model không dùng được
+                try: msg = e.read().decode(errors='ignore')[:300]
+                except Exception: msg = str(e.msg)[:300]
+                last = f'{model} HTTP {e.code}: {msg}'; print('   ', last)
+                if e.code in (400, 401, 402, 403, 404): MODELS = [m for m in MODELS if m != model]; break  # không dùng được / hết tiền
+                if e.code == 429 and attempt == 2: MODELS = [m for m in MODELS if m != model]  # hết lượt hôm nay → sang model sau
                 time.sleep(30 * (attempt + 1))
-            except (json.JSONDecodeError, KeyError, IndexError) as e:
+            except (json.JSONDecodeError, KeyError, IndexError, TypeError, ValueError) as e:
                 last = f'{model}: trả về không phải JSON hợp lệ ({e})'; print('   ', last); break
             except Exception as e:
                 last = f'{model}: {e}'; print('   ', last); time.sleep(20)
-    raise RuntimeError(last or 'Không gọi được Gemini')
+    raise RuntimeError(last or 'Không gọi được model nào')
 
 # ---------------- kiểm tra ----------------
 def validate():
@@ -229,11 +273,14 @@ VALIDATOR SOURCE (must produce zero errors and zero warnings for this chapter):
 
 def main():
     global MODELS
-    if not KEY: sys.exit('Thiếu GEMINI_API_KEY (thêm trong Settings › Secrets and variables › Actions của kho GitHub).')
+    if not KEY and not OR_KEY: sys.exit('Thiếu khóa: thêm GEMINI_API_KEY và/hoặc OPENROUTER_API_KEY trong Settings › Secrets and variables › Actions của kho GitHub.')
     errs, _ = validate()
     if errs: print('\n'.join(errs)); sys.exit('Nội dung hiện có đang lỗi — dừng để không chồng thêm lỗi.')
-    MODELS = candidates()
-    if not MODELS: sys.exit('Không tìm thấy model Gemini phù hợp với khóa này.')
+    MODELS = []
+    for f in (candidates, or_candidates):
+        try: MODELS += f()
+        except Exception as e: print('Không lấy được danh sách model:', f.__name__, e)
+    if not MODELS: sys.exit('Không tìm thấy model phù hợp với các khóa đã cấu hình.')
     print('Model dự kiến:', ', '.join(MODELS))
     done = []
     for exam in ('ielts', 'cambridge'):
@@ -246,6 +293,7 @@ def main():
         t = make_chapter(skip)
         if t: done.append(f'Chương {t}')
     summary = '\n'.join(f'- {x}' for x in done) or '- (hôm nay không có bài nào qua kiểm tra)'
+    if USED: summary += '\n- Model đã dùng: ' + ', '.join(sorted(USED))
     print('\nĐÃ THÊM:\n' + summary)
     with open(os.path.join(ROOT, '.gemini_summary.txt'), 'w', encoding='utf-8') as f: f.write(summary)
 

@@ -1,4 +1,4 @@
-name: Gemini tạo đề hằng ngày
+name: Gemini + OpenRouter tạo đề hằng ngày
 
 on:
   schedule:
@@ -28,10 +28,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Tạo nội dung bằng Gemini
+      - name: Tạo nội dung (Gemini, dự phòng OpenRouter)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODELS: ${{ vars.OPENROUTER_MODELS }}
           TESTS_PER_EXAM: ${{ github.event.inputs.tests_per_exam || '1' }}
           CHAPTERS: ${{ github.event.inputs.chapters || '2' }}
         run: python3 tools/gemini_generate.py
