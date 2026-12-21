@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""Tự tạo nội dung mới bằng Gemini (chạy hằng ngày trên GitHub Actions).
+
+Mỗi lần chạy: 1 đề IELTS + 1 đề Cambridge + 2 chương học phần (đổi được bằng biến môi trường).
+Mọi bài phải qua tools/validate_content.py với 0 lỗi; bài nào không qua sau MAX_TRIES lần sửa thì bỏ,
+không đụng vào nội dung cũ. Chỉ dùng thư viện chuẩn của Python.
+
+Biến môi trường:
+  GEMINI_API_KEY   (bắt buộc) khóa Google AI Studio — để trong GitHub Secrets, không ghi vào mã
+  GEMINI_MODEL     (tùy chọn) tên model; bỏ trống thì tự chọn model mới nhất có trong tài khoản
+  TESTS_PER_EXAM   mặc định 1        CHAPTERS   mặc định 2        MAX_TRIES  mặc định 3
+"""
+import json, os, re, subprocess, sys, time, datetime, urllib.request, urllib.error
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+C = os.path.join(ROOT, 'content')
+API = 'https://generativelanguage.googleapis.com/v1beta'
+KEY = os.environ.get('GEMINI_API_KEY', '').strip()
+TESTS_PER_EXAM = int(os.environ.get('TESTS_PER_EXAM', '1'))
+CHAPTERS = int(os.environ.get('CHAPTERS', '2'))
+MAX_TRIES = int(os.environ.get('MAX_TRIES', '3'))
+TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime('%Y-%m-%d')
+TARGET = {'full': 20, 'listening': 10, 'reading': 10, 'writing': 10, 'speaking': 10}
+KIND_VI = {'full': 'trọn bộ', 'listening': 'Listening', 'reading': 'Reading', 'writing': 'Writing', 'speaking': 'Speaking'}
+
+def rd(rel):
+    with open(os.path.join(C, rel), encoding='utf-8') as f: return json.load(f)
+def wr(rel, obj):
+    p = os.path.join(C, rel); os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8') as f: json.dump(obj, f, ensure_ascii=False, indent=1)
+def raw(rel):
+    with open(os.path.join(ROOT, rel), encoding='utf-8') as f: return f.read()
+
+# ---------------- Gemini ----------------
+def http(method, url, body=None, timeout=900):
+    req = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body else None,
+                                 headers={'Content-Type': 'application/json', 'x-goog-api-key': KEY})
+    with urllib.request.urlopen(req, timeout=timeout) as r: return json.loads(r.read())
+
+def candidates():
+    if os.environ.get('GEMINI_MODEL'): return [os.environ['GEMINI_MODEL'].strip()]
+    names = []
+    tok = ''
+    while True:
+        d = http('GET', f'{API}/models?pageSize=200' + (f'&pageToken={tok}' if tok else ''))
+        for m in d.get('models', []):
+            n = m['name'].split('/')[-1]
+            if 'generateContent' not in m.get('supportedGenerationMethods', []): continue
+            if not n.startswith('gemini-') or re.search(r'lite|tts|image|live|embed|audio|banana|vision|learnlm|robotics|computer', n): continue
+            if m.get('outputTokenLimit', 0) < 30000: continue
+            names.append(n)
+        tok = d.get('nextPageToken')
+        if not tok: break
+    def score(n):
+        v = re.search(r'gemini-(\d+(?:\.\d+)?)', n); v = float(v.group(1)) if v else 0
+        return (v, 'pro' in n, 'preview' not in n and 'exp' not in n, -len(n))
+    names = sorted(set(names), key=score, reverse=True)
+    # ưu tiên bản ổn định mới nhất; giữ thêm vài lựa chọn dự phòng khi gặp giới hạn gói miễn phí
+    return names[:6]
+
+MODELS = []
+def ask(system, user):
+    global MODELS
+    last = None
+    for model in list(MODELS):
+        for attempt in range(3):
+            try:
+                d = http('POST', f'{API}/models/{model}:generateContent', {
+                    'systemInstruction': {'parts': [{'text': system}]},
+                    'contents': [{'role': 'user', 'parts': [{'text': user}]}],
+                    'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.7, 'maxOutputTokens': 65536}})
+                parts = d['candidates'][0]['content']['parts']
+                txt = ''.join(p.get('text', '') for p in parts if not p.get('thought'))
+                txt = re.sub(r'^```(?:json)?\s*|\s*```$', '', txt.strip())
+                print(f'    model {model}: {len(txt)} ký tự')
+                return json.loads(txt)
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors='ignore')[:300]; last = f'{model} HTTP {e.code}: {msg}'
+                print('   ', last)
+                if e.code in (400, 403, 404): MODELS = [m for m in MODELS if m != model]; break  # model không dùng được
+                time.sleep(30 * (attempt + 1))
+            except (json.JSONDecodeError, KeyError, IndexError) as e:
+                last = f'{model}: trả về không phải JSON hợp lệ ({e})'; print('   ', last); break
+            except Exception as e:
+                last = f'{model}: {e}'; print('   ', last); time.sleep(20)
+    raise RuntimeError(last or 'Không gọi được Gemini')
+
+# ---------------- kiểm tra ----------------
+def validate():
+    r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'validate_content.py')], capture_output=True, text=True)
+    lines = r.stdout.splitlines()
+    return [l for l in lines if l.startswith('LỖI:')], [l for l in lines if l.startswith('CẢNH BÁO:')]
+
+def mine(lines, needle): return [l for l in lines if needle in l]
+
+SYSTEM = """You are a senior item writer for IELTS Academic and Cambridge C1 Advanced, and a university lecturer in English Language Teacher Education in Vietnam.
+You write ORIGINAL exam-quality material (never copy published tests), with accurate answer keys and clear explanations.
+Output ONLY one JSON object, exactly following the schema of the example you are given (same keys, same nesting, same item types).
+All content must pass the validator source code you are given: continuous question numbering, valid answers for each item type,
+gap-fill answers that appear verbatim in the script/passage and respect the word limit, Cambridge Part 4 key-word answers of 3–6 words
+containing the key word, writing models above minWords, balanced answer letters (no letter used for more than half of a group),
+explanations for every item. Bilingual fields must have full Vietnamese, not summaries."""
+
+def used_titles(exam):
+    out = []
+    for m in rd('manifest.json')['tests']:
+        if m['exam'] != exam: continue
+        try: t = rd(m['file'])
+        except Exception: continue
+        for k in ('listening', 'reading'):
+            for blk in (t.get(k, {}).get('parts') or t.get(k, {}).get('passages') or []):
+                if blk.get('title'): out.append(blk['title'])
+        for task in t.get('writing', {}).get('tasks', []):
+            out.append(re.sub(r'\s+', ' ', str(task.get('prompt', '')))[:90])
+    return out
+
+def next_test(exam, taken):
+    man = rd('manifest.json')['tests']
+    have = {k: sum(1 for m in man if m['exam'] == exam and m['kind'] == k) for k in TARGET}
+    for k in taken: have[k] += 1
+    kind = min(TARGET, key=lambda k: (have[k] / TARGET[k], list(TARGET).index(k)))
+    prefix = 'ielts' if exam == 'ielts' else 'cam'
+    n = 1
+    ids = {m['id'] for m in man}
+    while f'{prefix}-{kind}-{n:02d}' in ids or os.path.exists(os.path.join(C, 'tests', f'{prefix}-{kind}-{n:02d}.json')): n += 1
+    tid = f'{prefix}-{kind}-{n:02d}'
+    ex = next((m for m in man if m['exam'] == exam and m['kind'] == kind), None) or next(m for m in man if m['exam'] == exam and m['kind'] == 'full')
+    stages = [m['stage'] for m in man if m['exam'] == exam]
+    stage = min((1, 2, 3), key=lambda s: stages.count(s))
+    return kind, tid, ex, stage
+
+def make_test(exam, taken):
+    kind, tid, ex, stage = next_test(exam, taken)
+    example = rd(ex['file'])
+    if ex['kind'] != kind:  # chưa có mẫu riêng cho kỹ năng này: lấy phần tương ứng của đề trọn bộ
+        example = {'id': example['id'], 'exam': example['exam'], 'title': example['title'], kind: example[kind]}
+    exam_name = 'IELTS Academic' if exam == 'ielts' else 'Cambridge C1 Advanced'
+    title = f"{'IELTS' if exam == 'ielts' else 'C1 Advanced'} {KIND_VI[kind] if kind != 'full' else 'Practice'} Test {tid[-2:]}".replace('trọn bộ ', '')
+    level = {1: 'Band 5.5–6.5' if exam == 'ielts' else 'B2 → B2+', 2: 'Band 6.5–7.0' if exam == 'ielts' else 'B2+ → C1', 3: 'Band 7.0–8.0' if exam == 'ielts' else 'C1'}[stage]
+    meta = {'id': tid, 'exam': exam, 'kind': kind, 'title': title, 'level': level, 'stage': stage,
+            'file': f'tests/{tid}.json', 'added': TODAY, 'status': 'new', 'source': 'gemini'}
+    print(f'- {tid} ({exam_name}, {kind}, chặng {stage})')
+    user = f"""Write a NEW {exam_name} {'full test (all four papers)' if kind == 'full' else kind + ' test (only the "' + kind + '" section)'}.
+Difficulty: roadmap stage {stage} ({level}). Set "id": "{tid}", "exam": "{exam}", "title": "{title}".
+Use fresh topics; do NOT reuse these existing topics/titles: {json.dumps(used_titles(exam), ensure_ascii=False)}
+
+EXAMPLE (schema and quality reference — copy the structure, never the content):
+{json.dumps(example, ensure_ascii=False)}
+
+VALIDATOR SOURCE (your JSON must produce zero errors and zero warnings):
+{raw('tools/validate_content.py')}"""
+    prev_bad = None
+    for attempt in range(1, MAX_TRIES + 1):
+        msg = user if not prev_bad else user + f"\n\nYour previous attempt failed these checks; return the corrected FULL JSON:\n" + '\n'.join(prev_bad[:40])
+        try: obj = ask(SYSTEM, msg)
+        except Exception as e: print('    bỏ:', e); return None
+        obj['id'], obj['exam'], obj['title'] = tid, exam, title
+        wr(meta['file'], obj)
+        man = rd('manifest.json'); man['tests'] = [m for m in man['tests'] if m['id'] != tid] + [meta]; man['updated'] = TODAY; wr('manifest.json', man)
+        errs, warns = validate()
+        bad = mine(errs, tid) + mine(warns, tid)
+        other = [e for e in errs if tid not in e]
+        if not bad and not other:
+            print(f'    ĐẠT (lần {attempt})'); return meta
+        prev_bad = bad + other; print(f'    lần {attempt}: {len(prev_bad)} lỗi/cảnh báo, ví dụ: {prev_bad[0][:150]}')
+    # không đạt: gỡ hẳn
+    man = rd('manifest.json'); man['tests'] = [m for m in man['tests'] if m['id'] != tid]; wr('manifest.json', man)
+    os.remove(os.path.join(C, meta['file'])); print('    BỎ (không qua kiểm tra)'); return None
+
+def next_chapter(skip):
+    cat = rd('courses/catalog.json')
+    best = None
+    for c in cat['courses']:
+        done = sum(1 for ch in c['chapters'] if ch.get('status') != 'planned')
+        pend = [ch for ch in c['chapters'] if ch.get('status') == 'planned' and (c['id'], ch['id']) not in skip]
+        if pend and (best is None or done < best[0]): best = (done, c, pend[0])
+    return best and (best[1], best[2])
+
+def make_chapter(skip):
+    nx = next_chapter(skip)
+    if not nx: return None
+    course, chm = nx
+    skip.add((course['id'], chm['id']))
+    cat = rd('courses/catalog.json')
+    ex_c = next(c for c in cat['courses'] for ch in c['chapters'] if ch.get('status') != 'planned')
+    ex_ch = next(ch for ch in ex_c['chapters'] if ch.get('status') != 'planned')
+    example = rd(f"courses/{ex_c['id']}/{ex_ch['id']}.json")
+    outline = [f"{ch['id']}: {ch['title_en']}" for ch in course['chapters']]
+    rel = f"courses/{course['id']}/{chm['id']}.json"
+    print(f"- {course['id']}/{chm['id']} {chm['title_en']}")
+    user = f"""Write chapter "{chm['id']}" of the university course "{course['title_en']}" ({course['title_vi']}) for Vietnamese pre-service English teachers.
+Chapter title: "{chm['title_en']}" / "{chm['title_vi']}". Full course outline (stay within this chapter's scope): {json.dumps(outline, ensure_ascii=False)}
+Course sources (cite only real, verifiable works; you may add other standard textbooks you are certain exist): {json.dumps(course.get('sources', []), ensure_ascii=False)}
+Fully bilingual: every section has complete English AND complete Vietnamese (Vietnamese at least as detailed as English).
+Include classroom applications for Vietnamese schools (vn_notes), key terms, at least 8 quiz questions with EN+VI explanations, balanced answer positions.
+Set "title_en": "{chm['title_en']}", "title_vi": "{chm['title_vi']}".
+
+EXAMPLE CHAPTER (schema and quality reference — copy the structure, never the content):
+{json.dumps(example, ensure_ascii=False)}
+
+VALIDATOR SOURCE (must produce zero errors and zero warnings for this chapter):
+{raw('tools/validate_content.py')}"""
+    prev_bad = None
+    for attempt in range(1, MAX_TRIES + 1):
+        msg = user if not prev_bad else user + "\n\nYour previous attempt failed these checks; return the corrected FULL JSON:\n" + '\n'.join(prev_bad[:40])
+        try: obj = ask(SYSTEM, msg)
+        except Exception as e: print('    bỏ:', e); return None
+        obj['title_en'], obj['title_vi'] = chm['title_en'], chm['title_vi']
+        wr(rel, obj)
+        cat = rd('courses/catalog.json')
+        for c in cat['courses']:
+            if c['id'] == course['id']:
+                for ch in c['chapters']:
+                    if ch['id'] == chm['id']: ch['status'] = 'new'; ch['added'] = TODAY; ch['source'] = 'gemini'
+        wr('courses/catalog.json', cat)
+        errs, warns = validate()
+        bad = mine(errs, rel) + mine(warns, rel)
+        other = [e for e in errs if rel not in e]
+        if not bad and not other:
+            print(f'    ĐẠT (lần {attempt})'); return f"{course['title_vi']} – {chm['title_vi']}"
+        prev_bad = bad + other; print(f'    lần {attempt}: {len(prev_bad)} lỗi/cảnh báo, ví dụ: {prev_bad[0][:150]}')
+    cat = rd('courses/catalog.json')
+    for c in cat['courses']:
+        for ch in c['chapters']:
+            if c['id'] == course['id'] and ch['id'] == chm['id']:
+                ch['status'] = 'planned'; ch.pop('added', None); ch.pop('source', None)
+    wr('courses/catalog.json', cat)
+    os.remove(os.path.join(C, rel)); print('    BỎ (không qua kiểm tra)'); return None
+
+def main():
+    global MODELS
+    if not KEY: sys.exit('Thiếu GEMINI_API_KEY (thêm trong Settings › Secrets and variables › Actions của kho GitHub).')
+    errs, _ = validate()
+    if errs: print('\n'.join(errs)); sys.exit('Nội dung hiện có đang lỗi — dừng để không chồng thêm lỗi.')
+    MODELS = candidates()
+    if not MODELS: sys.exit('Không tìm thấy model Gemini phù hợp với khóa này.')
+    print('Model dự kiến:', ', '.join(MODELS))
+    done = []
+    for exam in ('ielts', 'cambridge'):
+        taken = []
+        for _ in range(TESTS_PER_EXAM):
+            m = make_test(exam, taken)
+            if m: taken.append(m['kind']); done.append(f"Đề {m['title']} ({KIND_VI[m['kind']]}, chặng {m['stage']})")
+    skip = set()
+    for _ in range(CHAPTERS):
+        t = make_chapter(skip)
+        if t: done.append(f'Chương {t}')
+    summary = '\n'.join(f'- {x}' for x in done) or '- (hôm nay không có bài nào qua kiểm tra)'
+    print('\nĐÃ THÊM:\n' + summary)
+    with open(os.path.join(ROOT, '.gemini_summary.txt'), 'w', encoding='utf-8') as f: f.write(summary)
+
+if __name__ == '__main__':
+    main()

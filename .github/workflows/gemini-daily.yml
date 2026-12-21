@@ -1,0 +1,50 @@
+name: Gemini tạo đề hằng ngày
+
+on:
+  schedule:
+    - cron: '47 21 * * *'   # 04:47 sáng giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      tests_per_exam:
+        description: 'Số đề mỗi kỳ thi (IELTS, Cambridge)'
+        default: '1'
+      chapters:
+        description: 'Số chương học phần'
+        default: '2'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gemini-daily
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tạo nội dung bằng Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TESTS_PER_EXAM: ${{ github.event.inputs.tests_per_exam || '1' }}
+          CHAPTERS: ${{ github.event.inputs.chapters || '2' }}
+        run: python3 tools/gemini_generate.py
+      - name: Kiểm tra lần cuối
+        run: python3 tools/validate_content.py
+      - name: Đẩy lên GitHub (Vercel tự cập nhật)
+        run: |
+          git config user.name "gemini-content-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content
+          if git diff --cached --quiet; then echo "Không có nội dung mới."; exit 0; fi
+          { echo "Gemini: thêm nội dung $(TZ=Asia/Ho_Chi_Minh date +%F)"; echo; cat .gemini_summary.txt; } > /tmp/msg.txt
+          git commit -q -F /tmp/msg.txt
+          git pull --rebase -q origin main
+          git push origin HEAD:main
+          { echo "### Đã thêm"; cat .gemini_summary.txt; } >> "$GITHUB_STEP_SUMMARY"
