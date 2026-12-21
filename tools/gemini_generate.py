@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Tự tạo nội dung mới bằng Gemini, dự phòng OpenRouter (chạy hằng ngày trên GitHub Actions).
 
-Mỗi lần chạy: 1 đề IELTS + 1 đề Cambridge + 2 chương học phần (đổi được bằng biến môi trường).
+Mỗi lần chạy: 1 bộ đề tổng (trọn 4 kỹ năng) + 1 đề lẻ một kỹ năng + 2 chương học phần.
+Kỳ thi xoay vòng theo ngày: hôm nay bộ tổng IELTS + đề lẻ Cambridge, hôm sau ngược lại.
+Đề lẻ xoay Nghe → Đọc → Viết → Nói theo loại đang thiếu nhiều nhất.
 Mọi bài phải qua tools/validate_content.py với 0 lỗi; bài nào không qua sau MAX_TRIES lần sửa thì bỏ,
 không đụng vào nội dung cũ. Chỉ dùng thư viện chuẩn của Python.
 
@@ -11,7 +13,7 @@ Biến môi trường:
   GEMINI_MODEL        (tùy chọn) ép một model Gemini; bỏ trống thì tự chọn bản mới nhất
   OPENROUTER_MODELS   (tùy chọn) danh sách model OpenRouter, cách nhau bằng dấu phẩy;
                       bỏ trống thì tự chọn các model MIỄN PHÍ (":free") có ngữ cảnh lớn
-  TESTS_PER_EXAM   mặc định 1        CHAPTERS   mặc định 2        MAX_TRIES  mặc định 3
+  FULL_SETS  mặc định 1   SINGLE_TESTS  mặc định 1   CHAPTERS  mặc định 2   MAX_TRIES  mặc định 3
 """
 import json, os, re, subprocess, sys, time, datetime, urllib.request, urllib.error
 
@@ -21,8 +23,9 @@ API = 'https://generativelanguage.googleapis.com/v1beta'
 KEY = os.environ.get('GEMINI_API_KEY', '').strip()
 OR_KEY = os.environ.get('OPENROUTER_API_KEY', '').strip()
 OR_API = 'https://openrouter.ai/api/v1'
-TESTS_PER_EXAM = int(os.environ.get('TESTS_PER_EXAM', '1'))
-CHAPTERS = int(os.environ.get('CHAPTERS', '2'))
+FULL_SETS = int(os.environ.get('FULL_SETS') or '1')
+SINGLE_TESTS = int(os.environ.get('SINGLE_TESTS') or '1')
+CHAPTERS = int(os.environ.get('CHAPTERS') or '2')
 MAX_TRIES = int(os.environ.get('MAX_TRIES', '3'))
 TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime('%Y-%m-%d')
 TARGET = {'full': 20, 'listening': 10, 'reading': 10, 'writing': 10, 'speaking': 10}
@@ -158,11 +161,11 @@ def used_titles(exam):
             out.append(re.sub(r'\s+', ' ', str(task.get('prompt', '')))[:90])
     return out
 
-def next_test(exam, taken):
+def next_test(exam, taken, kinds):
     man = rd('manifest.json')['tests']
     have = {k: sum(1 for m in man if m['exam'] == exam and m['kind'] == k) for k in TARGET}
     for k in taken: have[k] += 1
-    kind = min(TARGET, key=lambda k: (have[k] / TARGET[k], list(TARGET).index(k)))
+    kind = min(kinds, key=lambda k: (have[k] / TARGET[k], list(TARGET).index(k)))
     prefix = 'ielts' if exam == 'ielts' else 'cam'
     n = 1
     ids = {m['id'] for m in man}
@@ -173,8 +176,8 @@ def next_test(exam, taken):
     stage = min((1, 2, 3), key=lambda s: stages.count(s))
     return kind, tid, ex, stage
 
-def make_test(exam, taken):
-    kind, tid, ex, stage = next_test(exam, taken)
+def make_test(exam, taken, kinds):
+    kind, tid, ex, stage = next_test(exam, taken, kinds)
     example = rd(ex['file'])
     if ex['kind'] != kind:  # chưa có mẫu riêng cho kỹ năng này: lấy phần tương ứng của đề trọn bộ
         example = {'id': example['id'], 'exam': example['exam'], 'title': example['title'], kind: example[kind]}
@@ -283,11 +286,16 @@ def main():
     if not MODELS: sys.exit('Không tìm thấy model phù hợp với các khóa đã cấu hình.')
     print('Model dự kiến:', ', '.join(MODELS))
     done = []
-    for exam in ('ielts', 'cambridge'):
-        taken = []
-        for _ in range(TESTS_PER_EXAM):
-            m = make_test(exam, taken)
-            if m: taken.append(m['kind']); done.append(f"Đề {m['title']} ({KIND_VI[m['kind']]}, chặng {m['stage']})")
+    day = datetime.date.fromisoformat(TODAY).toordinal()
+    full_exam = ('ielts', 'cambridge')[day % 2]
+    single_exam = ('cambridge', 'ielts')[day % 2]
+    plan = [(full_exam, ['full'])] * FULL_SETS + [(single_exam, ['listening', 'reading', 'writing', 'speaking'])] * SINGLE_TESTS
+    taken = {'ielts': [], 'cambridge': []}
+    for exam, kinds in plan:
+        m = make_test(exam, taken[exam], kinds)
+        if m:
+            taken[exam].append(m['kind'])
+            done.append(f"{'Bộ đề tổng' if m['kind'] == 'full' else 'Đề lẻ'} {m['title']} (chặng {m['stage']})")
     skip = set()
     for _ in range(CHAPTERS):
         t = make_chapter(skip)

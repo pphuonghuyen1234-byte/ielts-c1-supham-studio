@@ -3026,7 +3026,7 @@
     const SKILL_VI = { listening: 'Listening · Nghe', reading: 'Reading · Đọc', writing: 'Writing · Viết', speaking: 'Speaking · Nói' };
     const EXAM_VI = { ielts: 'IELTS Academic', cambridge: 'Cambridge C1 Advanced' };
     const skillLabel = (exam, k) => exam === 'cambridge' && k === 'reading' ? 'Reading & Use of English' : SKILL_VI[k];
-    var learn = { exam: 'ielts', skill: 'reading', bankKind: 'route', lang: 'bi' };
+    var learn = { exam: 'ielts', skill: 'reading', bankKind: 'full', lang: 'bi' };
 
     function currentStage() {
       const a = analyze(); const gap = a.target - a.avg;
@@ -3106,51 +3106,62 @@
     async function renderBank() {
       const root = document.getElementById('bank-root');
       const stage = currentStage();
+      if (!['full', ...SKILLS].includes(learn.bankKind)) learn.bankKind = 'full';
+      root.innerHTML = '<div class="card-soft">Đang tải bộ đề…</div>';
+      let all;
+      try { all = await loadBank(learn.exam); } catch (e) { root.innerHTML = loadErr(e); return; }
+      const kind = learn.bankKind;
+      const count = k => all.filter(x => x.meta.kind === k).length;
       root.innerHTML = `<div class="bar-row">
           <div class="seg" data-bar="bk-exam">${['ielts', 'cambridge'].map(x => `<button type="button" data-v="${x}" class="${learn.exam === x ? 'active' : ''}">${EXAM_VI[x]}</button>`).join('')}</div>
-          <div class="seg" data-bar="bk-kind">${[['route', 'Theo lộ trình'], ['full', 'Đề trọn bộ'], ...SKILLS.map(k => [k, SKILL_VI[k].split(' · ')[0]])].map(([v, l]) => `<button type="button" data-v="${v}" class="${learn.bankKind === v ? 'active' : ''}">${l}</button>`).join('')}</div>
+          <div class="seg" data-bar="bk-kind">${[['full', 'Bộ đề tổng'], ...SKILLS.map(k => [k, SKILL_VI[k].split(' · ')[0]])].map(([v, l]) => `<button type="button" data-v="${v}" class="${kind === v ? 'active' : ''}">${l} (${count(v)})</button>`).join('')}</div>
         </div>
-        <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">Bạn đang ở <strong>Chặng ${stage}</strong> của lộ trình (theo khoảng cách giữa điểm hiện tại và mục tiêu). Đề đúng chặng và đúng kỹ năng yếu nhất được xếp lên đầu. Mọi đề do nhóm biên soạn viết mới theo đúng định dạng kỳ thi, không phải đề thi thật.</div>
-        <div id="bank-list"><div class="card-soft">Đang tải bộ đề…</div></div>`;
+        <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">${kind === 'full' ? 'Bộ đề tổng: mỗi bộ đủ 4 kỹ năng. Làm từng phần ở đây, hoặc bấm <strong>Thi cả bộ liên tục</strong> để thi như ngày thi thật.' : `Đề lẻ ${SKILL_VI[kind]}: mỗi đề là một bài ${skillLabel(learn.exam, kind).split(' · ')[0]} hoàn chỉnh.`} Bạn đang ở <strong>Chặng ${stage}</strong>; đề đúng chặng được xếp lên đầu.</div>
+        <div id="bank-list"></div>`;
       root.querySelectorAll('[data-bar="bk-exam"] button').forEach(b => b.onclick = () => { learn.exam = b.dataset.v; renderBank(); });
       root.querySelectorAll('[data-bar="bk-kind"] button').forEach(b => b.onclick = () => { learn.bankKind = b.dataset.v; renderBank(); });
       const listEl = document.getElementById('bank-list');
-      try {
-        let bank = await loadBank(learn.exam);
-        const kind = learn.bankKind;
-        const weakOrder = [['listening', state.profile.skills.L], ['reading', state.profile.skills.R], ['writing', state.profile.skills.W], ['speaking', state.profile.skills.S]].sort((a, b) => a[1] - b[1]).map(x => x[0]);
-        if (kind === 'full') bank = bank.filter(x => x.meta.kind === 'full');
-        else if (SKILLS.includes(kind)) bank = bank.filter(x => x.test[kind]);
-        else bank.sort((a, b) => (Math.abs(a.meta.stage - stage) - Math.abs(b.meta.stage - stage)) || (a.meta.added < b.meta.added ? 1 : -1));
-        if (!bank.length) { listEl.innerHTML = '<div class="card-soft">Chưa có đề cho mục này. Đề mới được bổ sung hằng ngày.</div>'; return; }
+      const bank = all.filter(x => x.meta.kind === kind)
+        .sort((a, b) => (Math.abs(a.meta.stage - stage) - Math.abs(b.meta.stage - stage)) || (a.meta.added < b.meta.added ? 1 : a.meta.added > b.meta.added ? -1 : 0));
+      if (!bank.length) { listEl.innerHTML = '<div class="card-soft">Chưa có đề cho mục này. Đề mới được bổ sung hằng ngày.</div>'; return; }
+      const isNewOf = meta => meta.status === 'new' || (Date.now() - new Date(meta.added + 'T00:00:00').getTime()) < 7 * 86400000;
+      const badges = meta => `<span class="badge badge-amber">${esc(meta.level)}</span><span class="badge ${meta.stage === stage ? 'badge-jade' : 'badge-slate'}">Chặng ${meta.stage}</span>${isNewOf(meta) ? '<span class="badge badge-rose">Mới</span>' : ''}`;
+      const resultTxt = r => r ? `${r.band != null ? 'Band ' + Number(r.band).toFixed(1) : ''}${r.total ? ` ${r.score}/${r.total}` : ''}${r.band == null && !r.total && r.pct != null ? r.pct + '%' : ''}` : '';
+      if (kind === 'full') {
         listEl.innerHTML = `<div class="grid-2">${bank.map(({ meta, test }) => {
-          let secs = sectionsOf(test);
-          if (SKILLS.includes(kind)) secs = [kind];
-          else if (kind === 'route') secs = [...secs].sort((a, b) => weakOrder.indexOf(a) - weakOrder.indexOf(b));
-          const isNew = meta.status === 'new' || (Date.now() - new Date(meta.added + 'T00:00:00').getTime()) < 7 * 86400000;
+          const secs = sectionsOf(test);
+          const done = secs.filter(k => state.testResults[`${meta.id}:${k}`]).length;
           return `<div class="test-card">
-            <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
-              <h4>${esc(meta.title)}</h4>
-              <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                <span class="badge badge-amber">${esc(meta.level)}</span>
-                <span class="badge ${meta.stage === stage ? 'badge-jade' : 'badge-slate'}">Chặng ${meta.stage}</span>
-                ${isNew ? '<span class="badge badge-rose">Mới</span>' : ''}
-              </div>
-            </div>
-            <div style="font-size:12px; color:var(--muted);">${meta.kind === 'full' ? 'Đề trọn bộ 4 kỹ năng' : 'Đề riêng ' + SKILL_VI[meta.kind]} · thêm ngày ${fmtVNDate(meta.added)}</div>
+            <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;"><h4>${esc(meta.title)}</h4><div style="display:flex; gap:6px; flex-wrap:wrap;">${badges(meta)}</div></div>
+            <div style="font-size:12px; color:var(--muted);">Trọn bộ ${secs.length} kỹ năng · tiến độ ${done}/${secs.length} · thêm ngày ${fmtVNDate(meta.added)}</div>
             <div style="display:flex; flex-direction:column; gap:6px;">${secs.map(k => {
               const r = state.testResults[`${meta.id}:${k}`];
               return `<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding:7px 10px; background:var(--surface); border-radius:10px; font-size:13px;">
-                <span><strong>${skillLabel(meta.exam, k)}</strong>${r ? ` <span style="color:var(--primary);">· ${r.band != null ? 'Band ' + r.band.toFixed(1) : ''}${r.total ? ` ${r.score}/${r.total}` : ''}</span>` : ''}</span>
+                <span><strong>${skillLabel(meta.exam, k)}</strong>${r ? ` <span style="color:var(--primary);">· ${resultTxt(r)}</span>` : ''}</span>
                 <button class="btn ${r ? 'btn-outline' : 'btn-primary'} btn-sm" data-open="${esc(meta.id)}" data-sec="${k}">${r ? 'Làm lại' : 'Bắt đầu'}</button></div>`;
             }).join('')}</div>
+            <button class="btn btn-outline btn-sm" data-full="${esc(meta.id)}">⏱ Thi cả bộ liên tục</button>
           </div>`;
         }).join('')}</div>`;
-        listEl.querySelectorAll('[data-open]').forEach(b => b.onclick = () => {
-          const item = bank.find(x => x.meta.id === b.dataset.open);
-          openSection(item.meta, item.test, b.dataset.sec);
-        });
-      } catch (e) { listEl.innerHTML = loadErr(e); }
+      } else {
+        listEl.innerHTML = `<div style="display:flex; flex-direction:column; gap:8px;">${bank.map(({ meta, test }) => {
+          const r = state.testResults[`${meta.id}:${kind}`];
+          const sec = test[kind] || {};
+          const blocks = sec.parts || sec.passages || sec.tasks || [];
+          const nq = blocks.reduce((n, blk) => n + (blk.groups || []).reduce((m, g) => m + g.items.reduce((c, it) => c + (Array.isArray(it.n) ? it.n.length : 1), 0), 0), 0);
+          const info = [blocks.length ? `${blocks.length} ${kind === 'writing' ? 'bài viết' : 'phần'}` : '', nq ? `${nq} câu` : ''].filter(Boolean).join(', ');
+          return `<div class="test-card" style="flex-direction:row; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+            <div style="flex:1; min-width:180px;"><h4 style="margin-bottom:4px;">${esc(meta.title)}</h4>
+              <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">${badges(meta)}<span style="font-size:12px; color:var(--muted);">${info}${r ? ` · <span style="color:var(--primary);">${resultTxt(r)}</span>` : ''}</span></div></div>
+            <button class="btn ${r ? 'btn-outline' : 'btn-primary'} btn-sm" data-open="${esc(meta.id)}" data-sec="${kind}">${r ? 'Làm lại' : 'Bắt đầu'}</button>
+          </div>`;
+        }).join('')}</div>`;
+      }
+      listEl.querySelectorAll('[data-open]').forEach(b => b.onclick = () => {
+        const item = bank.find(x => x.meta.id === b.dataset.open);
+        openSection(item.meta, item.test, b.dataset.sec);
+      });
+      listEl.querySelectorAll('[data-full]').forEach(b => b.onclick = () => startMock(bank.find(x => x.meta.id === b.dataset.full).meta));
     }
 
     /* ---------------- Trình làm đề ---------------- */

@@ -5,8 +5,11 @@ on:
     - cron: '47 21 * * *'   # 04:47 sáng giờ Việt Nam
   workflow_dispatch:
     inputs:
-      tests_per_exam:
-        description: 'Số đề mỗi kỳ thi (IELTS, Cambridge)'
+      full_sets:
+        description: 'Số bộ đề tổng (trọn 4 kỹ năng)'
+        default: '1'
+      single_tests:
+        description: 'Số đề lẻ (một kỹ năng)'
         default: '1'
       chapters:
         description: 'Số chương học phần'
@@ -34,7 +37,8 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODELS: ${{ vars.OPENROUTER_MODELS }}
-          TESTS_PER_EXAM: ${{ github.event.inputs.tests_per_exam || '1' }}
+          FULL_SETS: ${{ github.event.inputs.full_sets || '1' }}
+          SINGLE_TESTS: ${{ github.event.inputs.single_tests || '1' }}
           CHAPTERS: ${{ github.event.inputs.chapters || '2' }}
         run: python3 tools/gemini_generate.py
       - name: Kiểm tra lần cuối
