@@ -1,0 +1,110 @@
+{
+ "id": "ielts-writing-01",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 01",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the average number of minutes per day that people in three age groups spent on four leisure activities in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Average daily time spent on leisure activities by age group (minutes), 2023",
+     "unit": "minutes",
+     "labels": [
+      "Watching TV",
+      "Using social media",
+      "Reading books",
+      "Playing sports"
+     ],
+     "series": [
+      {
+       "name": "18–29",
+       "values": [
+        65,
+        95,
+        20,
+        45
+       ]
+      },
+      {
+       "name": "30–49",
+       "values": [
+        80,
+        55,
+        30,
+        35
+       ]
+      },
+      {
+       "name": "50+",
+       "values": [
+        125,
+        25,
+        50,
+        20
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the title and mention the three age groups and four activities.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ ba nhóm tuổi và bốn hoạt động giải trí."
+     },
+     {
+      "en": "Overview: TV and reading rose with age, while social media and sports fell; note the top activity for each group.",
+      "vi": "Tổng quan: xem TV và đọc sách tăng theo độ tuổi, trong khi mạng xã hội và chơi thể thao giảm; nêu hoạt động phổ biến nhất của từng nhóm."
+     },
+     {
+      "en": "Body 1: activities that increased with age — watching TV and reading books, with exact figures and comparisons.",
+      "vi": "Thân bài 1: các hoạt động tăng theo độ tuổi — xem TV và đọc sách, kèm số liệu chính xác và so sánh."
+     },
+     {
+      "en": "Body 2: activities that decreased with age — using social media and playing sports, with clear comparisons across groups.",
+      "vi": "Thân bài 2: các hoạt động giảm theo độ tuổi — dùng mạng xã hội và chơi thể thao, so sánh rõ giữa các nhóm tuổi."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The bar chart compares the average amount of time, measured in minutes per day, that people in three different age groups spent on four free-time activities in 2023.\n\nOverall, older people spent more time watching TV and reading books, whereas younger adults spent more time on social media and playing sports. In addition, watching TV was the most popular activity for the 30–49 and 50+ groups, while social media came first among 18–29-year-olds.\n\nLooking at activities that increased with age, people aged 50 and over watched TV for an average of 125 minutes per day, which was almost twice as long as the 18–29 group (65 minutes) and well above the 30–49 group (80 minutes). A similar pattern appeared for reading books. The oldest group read for 50 minutes daily, compared with 30 minutes for middle-aged adults and just 20 minutes for the youngest group.\n\nIn contrast, social media use and sports fell steadily with age. Young adults aged 18–29 spent 95 minutes a day on social media, nearly four times the figure for those aged 50+ (25 minutes), while the 30–49 group spent 55 minutes. Likewise, playing sports declined from 45 minutes in the youngest group to 35 minutes among 30–49-year-olds and 20 minutes in the oldest group.",
+    "notes": {
+     "en": "Clear overview without numbers; activities grouped logically by trend (rising vs falling with age); accurate comparisons (*almost twice as long, nearly four times*); clear, accessible vocabulary for Band 6–6.5; about 210 words.",
+     "vi": "Có đoạn tổng quan rõ ràng, không đưa số liệu; các hoạt động được nhóm hợp lý theo xu hướng (tăng và giảm theo độ tuổi); so sánh chính xác (*almost twice as long, nearly four times*); từ vựng rõ ràng, dễ tiếp cận ở mức Band 6–6.5; khoảng 210 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many large cities, traffic congestion has become a serious problem. Some people suggest that governments should make public transport free for everyone in order to reduce the number of private cars on the road.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the issue and proposal + state your position (partly agree — free fares help, but service quality also matters).",
+      "vi": "Mở bài: diễn đạt lại vấn đề và đề xuất + nêu rõ lập trường (đồng ý một phần — miễn vé có ích nhưng chất lượng dịch vụ cũng rất quan trọng)."
+     },
+     {
+      "en": "Body 1: benefits of free public transport — lowers costs for families and students, encourages fewer short car trips, reduces congestion and pollution.",
+      "vi": "Thân bài 1: lợi ích của giao thông công cộng miễn phí — giảm chi phí cho gia đình và sinh viên, hạn chế các chuyến xe ngắn bằng ô tô, giảm ùn tắc và ô nhiễm."
+     },
+     {
+      "en": "Body 2: limitations — high cost to governments, risk of higher taxes or cuts to other services, and drivers care more about speed and comfort (with an example).",
+      "vi": "Thân bài 2: hạn chế — tốn kém cho ngân sách, nguy cơ tăng thuế hoặc cắt giảm dịch vụ công khác, và người lái xe quan tâm đến tốc độ, sự thoải mái hơn giá vé (kèm ví dụ)."
+     },
+     {
+      "en": "Conclusion: summarise both points and recommend affordable fares combined with faster, more reliable services.",
+      "vi": "Kết bài: tóm tắt hai ý chính và đề xuất giữ giá vé phải chăng kết hợp cải thiện tốc độ, độ tin cậy của dịch vụ."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "Traffic jams have become a major issue in many big cities around the world. To solve this problem, some people argue that public transport should be completely free so that fewer people drive private cars. I partly agree with this suggestion: free fares could attract more passengers, but governments also need to improve the quality and reliability of the transport system.\n\nOn the one hand, removing ticket prices offers clear benefits. For many families and students, daily bus or train fares are a significant expense, so making them free would save people money. In addition, when public transport costs nothing, drivers may be more willing to leave their cars at home for short trips, such as going to work or shopping in the city centre. If enough residents make this change, there will be fewer cars on the roads, which could lead to less congestion and cleaner air.\n\nOn the other hand, free public transport is unlikely to solve traffic problems on its own. Running buses and trains requires a large amount of money for fuel, electricity, maintenance, and staff salaries. If governments stop collecting fares, they may have to raise taxes or reduce spending on other public services such as healthcare and education. Furthermore, many car owners care more about speed and comfort than price. If buses are slow, crowded, or frequently late, drivers will continue using their private vehicles. For example, an office worker who has to wait twenty minutes for a crowded bus in bad weather will probably choose to drive, even if the ticket costs nothing.\n\nIn conclusion, while free public transport could encourage some people to drive less and lower living costs, it is not a complete solution. In my view, governments should keep ticket prices affordable and focus mainly on making buses and trains faster, more comfortable, and more widely available.",
+    "notes": {
+     "en": "Clear position stated in the introduction and maintained in the conclusion; well-balanced paragraphs with clear topic sentences; concrete everyday example in Body 2; accurate linking words (*on the one hand, in addition, furthermore, while*); natural Band 6–6.5 grammar and vocabulary; about 310 words.",
+     "vi": "Lập trường rõ ràng ở mở bài và nhất quán đến kết bài; bố cục các đoạn cân đối với câu chủ đề mạch lạc; có ví dụ thực tế gần gũi ở thân bài 2; từ nối dùng chính xác (*on the one hand, in addition, furthermore, while*); ngữ pháp và từ vựng tự nhiên ở mức Band 6–6.5; khoảng 310 từ."
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-01",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 01",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Where are you from?",
+      "model": "I'm originally from a medium-sized coastal city in central Vietnam, though I've been living in a much bigger city for the past few years to study. My hometown is known for its calm beaches and relaxed pace of life, which I really miss whenever exam season arrives."
+     },
+     {
+      "q": "What do you like most about the neighbourhood where you currently live?",
+      "model": "Probably how convenient everything is. Within a five-minute walk of my flat there's a local market, a couple of quiet cafés, and a bus stop that takes me straight to campus, so I hardly ever need to travel far for daily errands."
+     },
+     {
+      "q": "Has your neighbourhood changed much in recent years?",
+      "model": "Quite a bit, actually. Several older low-rise houses have been replaced by modern apartment blocks and convenience stores. It looks tidier and brighter now, although I do think it has lost a little bit of its traditional charm."
+     },
+     {
+      "q": "Do you enjoy cooking at home?",
+      "model": "I do, as long as I'm not in a rush. Cooking gives me a chance to switch off from my laptop for an hour, and it's also much healthier and cheaper than ordering takeaway every night."
+     },
+     {
+      "q": "What kind of food do you like to eat when you go out with friends?",
+      "model": "Usually something we can share in the middle of the table, like hotpot or grilled dishes. It feels much more sociable than everyone ordering a separate plate, and we always end up staying longer and chatting."
+     },
+     {
+      "q": "Do you think people eat more healthily now than they did in the past?",
+      "model": "It's a bit of a mixed picture. On the one hand, younger people seem more aware of nutrition and often avoid sugary drinks. On the other hand, busy schedules mean a lot of us still rely on fast food and quick snacks during the week."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a public park or garden that you like to visit.",
+     "points": [
+      "where it is",
+      "what it looks like",
+      "what you usually do there"
+     ],
+     "final": "and explain why you enjoy spending time there.",
+     "model": "I'd like to talk about a riverside park in the city where I live, about fifteen minutes by bus from my accommodation. It sits between a busy main road and the water, so once you step inside, it feels surprisingly calm.\n\nIt isn't a huge park, but it's really well laid out. There's a wide paved path lined with tall shade trees running along the river, a couple of open grassy lawns, and simple wooden benches facing the water. Near one corner, there's also a small pond with a stone bridge, which is especially lovely around sunset.\n\nI usually head there late on Sunday afternoons. Sometimes I meet a friend and we walk a few laps while catching up, and other times I go alone to listen to a podcast. If the weather is cool, I'll grab a drink from a stall outside and sit watching families fly kites or older residents doing gentle exercise.\n\nThe main reason I enjoy it is that it helps me clear my head. Since I spend most of the week indoors staring at screens, being around trees and open sky feels like a real break. It's also one of the few free places in the city where people of all ages share the same space, which gives it a warm, welcoming atmosphere. Whenever I've had a stressful week, an hour there is usually enough to put me in a much better mood."
+    },
+    "questions": [
+     {
+      "q": "Do you think you'll continue visiting this park in the future?",
+      "model": "Yes, definitely, as long as I'm living in this area. Even if I move somewhere else one day, I'll always look for a similar green space nearby because it's become such an important part of my weekly routine."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why are public parks important for people living in big cities?",
+      "model": "First of all, they play a big role in both physical and mental health. When people live in small apartments and spend long hours working indoors, having somewhere free to walk, exercise, or simply get some fresh air makes a real difference. On top of that, parks bring communities together, since they are one of the few spaces where neighbours from different backgrounds and age groups actually cross paths."
+     },
+     {
+      "q": "Should local governments spend more money on creating green spaces or on housing and infrastructure?",
+      "model": "It's a difficult balance, because obviously cities need affordable housing and reliable public transport to function. That said, I think green spaces shouldn't be treated as an optional luxury that gets pushed to the bottom of the budget. If authorities only focus on concrete buildings and roads, cities can quickly become overcrowded and uncomfortably hot, so ideally new housing developments should include small parks or tree-lined walkways from the very start."
+     },
+     {
+      "q": "How has the way people use outdoor spaces changed compared with the past?",
+      "model": "I'd say the biggest shift is that people tend to spend less spontaneous time outside than previous generations did. Years ago, children played in the streets or local fields every evening, whereas nowadays they're often busy with extra classes or glued to screens at home. At the same time, though, parks seem to have become more popular with adults as places for organised fitness activities, like jogging clubs or outdoor yoga sessions."
+     },
+     {
+      "q": "Who should be responsible for keeping public parks clean and safe — the government or local residents?",
+      "model": "In my view, it really has to be a shared responsibility. The local council clearly needs to provide enough rubbish bins, proper lighting, and regular maintenance, because individuals can't handle those practical things on their own. However, even the best-funded park will quickly look run-down if visitors don't pick up their litter or respect the facilities, so public awareness and community pride matter just as much."
+     }
+    ]
+   }
+  ]
+ }
+}

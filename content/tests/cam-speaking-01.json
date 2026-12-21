@@ -1,0 +1,90 @@
+{
+ "id": "cam-speaking-01",
+ "exam": "cambridge",
+ "title": "C1 Advanced Speaking Test 01",
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "Where are you living at the moment, and what do you enjoy most about your neighbourhood?",
+      "model": "I'm currently based in Da Nang, on the central coast. What appeals to me most about my neighbourhood is the balance between energy and calm — I can walk down to the beach before work when it's still quiet, yet there are plenty of lively street-food stalls and independent cafés right around the corner."
+     },
+     {
+      "q": "How do you usually like to unwind after a demanding week?",
+      "model": "To be honest, I try to switch off from screens as much as possible. I'll often meet a couple of friends for a long dinner, or go for a brisk walk along the river with a podcast. Doing something low-key like cooking from scratch also helps clear my head."
+     },
+     {
+      "q": "Do you prefer keeping up with the news through traditional media or online platforms?",
+      "model": "A mixture of both, really. Online platforms are undeniably faster for breaking stories, though I'm wary of how sensationalist social media feeds can be. Whenever I want proper context rather than just headlines, I still turn to long-form journalism from established newspapers or radio programmes."
+     },
+     {
+      "q": "Is there a practical skill you have always wanted to learn, and why?",
+      "model": "I'd love to learn basic carpentry. So much of modern life revolves around abstract tasks on a laptop, and I think it would be deeply satisfying to design something tangible and actually build it with my own hands — even if it were just a sturdy bookshelf."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a craftsperson carefully restoring an old wooden chair in a sunlit workshop; (2) a group of neighbours fixing broken bicycles and small appliances together in a community hall; (3) a potter shaping a clay bowl on a wheel while visitors watch at an outdoor craft market.",
+     "points": [
+      "Compare **two** of the situations.",
+      "What might the people be enjoying about these activities?",
+      "How important are skills like these in today's world?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "I'd like to compare the first and second pictures. Both show people working with their hands to bring worn-out objects back to life, rather than simply throwing them away and buying replacements. However, the atmosphere appears quite different. The craftsperson in the workshop is working solo, probably taking quiet pride in the precision and patience required to restore a piece of furniture to its original condition. In contrast, the people in the community hall seem to be thriving on teamwork — they're likely sharing tools, swapping tips, and enjoying the sense of camaraderie that comes from solving practical problems together. As for how important these skills are today, I'd say they matter more than ever. In a throwaway consumer culture, knowing how to repair and maintain what we own not only reduces waste, but also gives people a much-needed feeling of self-reliance and connection to the physical world."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these activities would you find the most rewarding to try? Why?",
+      "model": "I think I'd be drawn to the repair session in the community hall. I'm not particularly artistic, so pottery might frustrate me, whereas picking up practical troubleshooting skills alongside other people sounds both useful and sociable."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some factors that can make a workplace a rewarding place to work.** Talk together about how important these factors might be: *flexible working hours · opportunities for further training · a supportive management culture · modern office facilities · fair recognition and promotion*.",
+      "model": "Shall we kick things off with flexible working hours? For me, that's become a huge priority since people increasingly juggle caring responsibilities and long commutes. — I'd go along with that, though flexibility doesn't mean much if your manager still expects constant availability. That's why I'd argue a supportive management culture underpins everything else; when people feel trusted and listened to, morale stays high even during stressful deadlines. — Good point. What about further training and fair promotion? I think they go hand in hand, because talented employees soon lose motivation if they can't see a clear path for growth. — Absolutely. Compared with those, modern office facilities feel more like a bonus than a necessity. A stylish workspace is pleasant, of course, but it won't compensate for poor leadership or feeling undervalued. — Fair enough, I'd agree facilities probably matter least on their own."
+     },
+     {
+      "q": "Now you have a minute to decide **which two factors are the most important for keeping talented staff in the long term**.",
+      "model": "So, if we have to narrow it down to two, I'd definitely put fair recognition and promotion on the list. People need to know their effort genuinely leads somewhere, otherwise they'll eventually look elsewhere. — I completely agree. And for the second one, I'm torn between flexible hours and a supportive management culture, although actually, supportive managers are usually the ones who grant flexibility in the first place. — That's a clever way of looking at it. Shall we settle on supportive management culture and fair recognition and promotion then? — Sounds like a solid choice to me."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think job satisfaction is more important than a high salary? Why or why not?",
+      "model": "Up to a point, yes, though it depends heavily on your financial circumstances. Once someone earns enough to live comfortably and cover their essentials, enjoying their daily work tends to have a far greater impact on overall well-being than an extra pay rise. Having said that, it's easy to underestimate money when you already have security — for people supporting a family, a competitive salary is often the deciding factor."
+     },
+     {
+      "q": "How has digital technology changed the relationship between employees and employers in recent years?",
+      "model": "It's really a double-edged sword. On the positive side, collaboration tools and cloud platforms have made remote and hybrid work viable, flattening hierarchies and giving staff much more autonomy. On the downside, constant connectivity has blurred the boundary between work and personal life, and in some industries digital monitoring makes employees feel micromanaged rather than trusted."
+     },
+     {
+      "q": "Some experts predict that people will have to retrain several times during their careers. Do you see this as an opportunity or a burden?",
+      "model": "Probably a bit of both. For curious people who enjoy variety and learning, the chance to pivot into a new field every decade can keep working life stimulating and prevent burnout. At the same time, it places significant pressure on workers who already have limited time or money to study — which is why governments and employers need to share the cost of lifelong training."
+     },
+     {
+      "q": "Should companies be legally prevented from contacting staff outside working hours?",
+      "model": "I'm quite sympathetic to the idea of a 'right to disconnect'. Cultural norms are notoriously hard to shift through goodwill alone, because ambitious staff often feel obliged to reply immediately to late-night emails. While genuine emergencies in certain professions obviously require exceptions, clear legislation would send a healthy signal that rest is essential for sustainable productivity."
+     },
+     {
+      "q": "Do you think young people today have different expectations of work compared with their parents' generation?",
+      "model": "In many respects, definitely. Earlier generations often prized stability and the security of staying with a single employer for decades, sometimes putting up with rigid environments to achieve it. Younger workers today tend to be more outspoken about mental health, ethical values, and work-life balance, and they're generally more willing to change jobs if a workplace doesn't align with their principles."
+     }
+    ]
+   }
+  ]
+ }
+}

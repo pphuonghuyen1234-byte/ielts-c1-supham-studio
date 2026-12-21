@@ -1,0 +1,333 @@
+{
+ "title_en": "Sense, reference and denotation",
+ "title_vi": "Nghĩa, quy chiếu và biểu vật",
+ "objectives": [
+  {
+   "en": "Distinguish semantics from pragmatics, and differentiate utterances, sentences, and propositions.",
+   "vi": "Phân biệt ngữ nghĩa học với ngữ dụng học, đồng thời phân biệt phát ngôn, câu và mệnh đề."
+  },
+  {
+   "en": "Explain the core contrasts among sense, reference, denotation, and connotation using standard linguistic examples.",
+   "vi": "Giải thích sự khác biệt cốt lõi giữa nghĩa, quy chiếu, biểu vật và biểu thái thông qua các ví dụ ngôn ngữ học chuẩn mực."
+  },
+  {
+   "en": "Identify referring and non-referring expressions, as well as variable versus constant reference, in English sentences.",
+   "vi": "Nhận diện biểu thức quy chiếu và biểu thức không quy chiếu, cũng như quy chiếu biến đổi và quy chiếu cố định trong câu tiếng Anh."
+  },
+  {
+   "en": "Apply the distinctions between sense, reference, denotation, and connotation to vocabulary, article, and reading instruction in Vietnamese schools.",
+   "vi": "Vận dụng sự phân biệt giữa nghĩa, quy chiếu, biểu vật và biểu thái vào việc dạy từ vựng, mạo từ và đọc hiểu trong trường phổ thông Việt Nam."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. Meaning in semantics and pragmatics: utterances, sentences and propositions",
+   "h_vi": "1. Nghĩa trong ngữ nghĩa học và ngữ dụng học: phát ngôn, câu và mệnh đề",
+   "en": "In linguistics, two closely related fields study meaning. **Semantics** studies the conventional, context-independent meaning encoded in words and grammatical structures of a language. **Pragmatics**, as Yule (1996) defines it, studies *speaker meaning* — what a speaker intends to communicate by an expression in a specific situation and how the listener interprets it. For instance, semantically the sentence *It is cold in here* describes the temperature of a room; pragmatically, a teacher saying it near an open window may be asking a student to close it.\n\nTo talk precisely about meaning, Hurford, Heasley, and Smith (2007) distinguish three levels of analysis:\n\n- An **utterance** is a physical event: any stretch of talk spoken by a particular person, at a particular time and place, in a particular accent or tone of voice. Utterances are written inside quotation marks, such as *\"Lan opened the door.\"* Saying the same words twice produces two different utterances.\n- A **sentence** is an abstract grammatical string of words put together by the rules of a language. Sentences are neither physical nor tied to a single speaker or moment; they are written in italics (*Lan opened the door.*). The same sentence can be realised in countless utterances.\n- A **proposition** is the part of the meaning of a declarative sentence that describes a state of affairs and can be judged true or false. Two different sentences can express the very same proposition — for example, the active sentence *Lan opened the door* and the passive sentence *The door was opened by Lan* describe the exact same event and share the same truth conditions.",
+   "vi": "Trong ngôn ngữ học, có hai phân ngành gắn bó chặt chẽ cùng nghiên cứu về nghĩa. **Ngữ nghĩa học** nghiên cứu nghĩa quy ước, độc lập với ngữ cảnh, được mã hóa trong từ vựng và cấu trúc ngữ pháp của một ngôn ngữ. **Ngữ dụng học**, theo định nghĩa của Yule (1996), nghiên cứu *nghĩa của người nói* — điều người nói có ý định truyền đạt bằng một biểu thức trong một tình huống cụ thể và cách người nghe giải mã điều đó. Ví dụ, về mặt ngữ nghĩa, câu *It is cold in here* mô tả nhiệt độ trong phòng; nhưng về mặt ngữ dụng, khi giáo viên nói câu đó cạnh một cửa sổ đang mở, họ có thể đang yêu cầu học sinh đóng cửa sổ lại.\n\nĐể phân tích nghĩa một cách chính xác, Hurford, Heasley và Smith (2007) phân biệt ba cấp độ:\n\n- **Phát ngôn** (*utterance*) là một sự kiện vật lý: một chuỗi lời nói do một người cụ thể tạo ra, tại một thời điểm và địa điểm cụ thể, với giọng điệu và ngữ điệu cụ thể. Phát ngôn được đặt trong ngoặc kép, ví dụ *\"Lan opened the door.\"* Nói lại cùng những từ đó hai lần sẽ tạo ra hai phát ngôn khác nhau.\n- **Câu** (*sentence*) là một chuỗi từ trừu tượng được cấu tạo theo các quy tắc ngữ pháp của một ngôn ngữ. Câu không mang tính vật lý và không gắn với một người nói hay khoảnh khắc duy nhất nào; câu thường được viết in nghiêng (*Lan opened the door.*). Cùng một câu có thể được hiện thực hóa thành vô số phát ngôn.\n- **Mệnh đề** (*proposition*) là phần nghĩa của một câu trần thuật mô tả một trạng thái sự việc và có thể được đánh giá là đúng hoặc sai. Hai câu khác nhau vẫn có thể biểu đạt cùng một mệnh đề — ví dụ, câu chủ động *Lan opened the door* và câu bị động *The door was opened by Lan* mô tả cùng một sự việc và có cùng điều kiện chân trị.",
+   "examples": [
+    "\"I am tired\" (spoken by Minh at 8 a.m.) vs \"I am tired\" (spoken by Hoa at 5 p.m.) → two utterances of one sentence, expressing different propositions because the speakers and times differ",
+    "*Minh bought the book.* vs *The book was bought by Minh.* → two different sentences expressing the same proposition",
+    "\"Hello!\" → an utterance (not a full grammatical sentence expressing a proposition)"
+   ]
+  },
+  {
+   "h_en": "2. Reference and referring expressions",
+   "h_vi": "2. Quy chiếu và biểu thức quy chiếu",
+   "en": "**Reference** is the relationship between an expression used in an utterance and a specific entity — called the **referent** — in the real or imagined world (the **universe of discourse**). Notice that words do not refer all by themselves; *speakers* refer by using linguistic expressions on particular occasions (Yule, 1996). When you say *My bicycle has a flat tyre*, the phrase *my bicycle* connects language to one concrete object in your life.\n\nA **referring expression** is any expression used in an utterance to pick out a particular entity in the speaker's mind. Typical referring expressions include proper names (*Hanoi*, *Isaac Newton*), definite noun phrases (*the student by the door*, *this textbook*), and personal or demonstrative pronouns (*she*, *they*, *that*). However, the same grammatical form does not always function referentially. Compare *Mai saw **a doctor** yesterday* (referring to a specific person, or at least introducing one) with *Mai is **a doctor*** (where *a doctor* assigns a property to Mai rather than picking out a second person). Dummy pronouns such as *it* in *It is raining* and indefinite noun phrases in non-specific contexts such as *Nam wants to buy **a puppy*** (any puppy, not a particular one) are likewise **non-referential**.\n\nSemantics also distinguishes **variable reference** from **constant reference**. An expression like *the class monitor*, *my mother*, or *this city* has variable reference because it picks out different referents depending on who speaks, when, and where. By contrast, expressions such as *the Sun*, *Vietnam*, or *the Pacific Ocean* normally have constant reference in everyday communication because speakers consistently use them to pick out the same unique entity.",
+   "vi": "**Quy chiếu** (*reference*) là mối quan hệ giữa một biểu thức được dùng trong phát ngôn với một thực thể cụ thể — gọi là **đối tượng quy chiếu** (*referent*) — trong thế giới thực hoặc thế giới tưởng tượng (**thế giới diễn ngôn**, *universe of discourse*). Cần lưu ý rằng từ ngữ không tự mình quy chiếu một cách cơ học; chính *người nói* thực hiện hành động quy chiếu khi dùng biểu thức ngôn ngữ trong một hoàn cảnh cụ thể (Yule, 1996). Khi bạn nói *My bicycle has a flat tyre*, cụm từ *my bicycle* kết nối ngôn ngữ với một chiếc xe đạp cụ thể trong đời thực của bạn.\n\n**Biểu thức quy chiếu** (*referring expression*) là bất kỳ biểu thức nào được dùng trong phát ngôn để chỉ ra một thực thể cụ thể trong tâm trí người nói. Các biểu thức quy chiếu điển hình gồm tên riêng (*Hanoi*, *Isaac Newton*), cụm danh từ xác định (*the student by the door*, *this textbook*), và đại từ nhân xưng hoặc đại từ chỉ định (*she*, *they*, *that*). Tuy nhiên, cùng một hình thức ngữ pháp không phải lúc nào cũng mang chức năng quy chiếu. Hãy so sánh *Mai saw **a doctor** yesterday* (có thể chỉ một người cụ thể, hoặc giới thiệu một nhân vật cụ thể) với *Mai is **a doctor*** (trong đó *a doctor* gán một thuộc tính nghề nghiệp cho Mai chứ không chỉ một người thứ hai nào khác). Đại từ giả như *it* trong *It is raining* và cụm danh từ bất định mang nghĩa không cụ thể như *Nam wants to buy **a puppy*** (bất kỳ chú chó con nào, chưa phải một con xác định) cũng **không mang tính quy chiếu**.\n\nNgữ nghĩa học còn phân biệt **quy chiếu biến đổi** (*variable reference*) với **quy chiếu cố định** (*constant reference*). Một biểu thức như *the class monitor*, *my mother*, hay *this city* có quy chiếu biến đổi vì nó trỏ tới những đối tượng khác nhau tùy vào người nói, thời điểm và địa điểm phát ngôn. Ngược lại, những biểu thức như *the Sun*, *Vietnam*, hay *the Pacific Ocean* thường có quy chiếu cố định trong giao tiếp hằng ngày vì người nói luôn dùng chúng để chỉ cùng một thực thể duy nhất.",
+   "examples": [
+    "Variable reference: *the Prime Minister* picks out different individuals in different countries and eras",
+    "Constant reference (everyday usage): *Mount Everest*, *the Moon*, *Japan*",
+    "Non-referential use: *it* in *It is snowing*; *a teacher* in *Mr Hung is a teacher*"
+   ]
+  },
+  {
+   "h_en": "3. Sense",
+   "h_vi": "3. Nghĩa (nghĩa nội tại)",
+   "en": "If reference links language outward to the world, **sense** looks inward to the language system itself. Hurford, Heasley, and Smith (2007) define the sense of an expression as its place in a system of semantic relationships with other expressions in the same language. Knowing the sense of *bachelor* means knowing that it is systematically related to *unmarried*, *adult*, and *male*, and contrasts with *husband* or *spinster*.\n\nThe German philosopher and logician Gottlob Frege (1892) showed why we cannot reduce meaning to reference alone. His classic example compares *the morning star* and *the evening star*. In astronomy, both expressions have the exact same **referent**: the planet Venus. Yet they clearly differ in **sense** — one presents the planet as the bright object visible in the east before sunrise, while the other presents it as visible in the west after sunset. That is why the statement *The morning star is the evening star* was once an exciting scientific discovery rather than a pointless repetition like *Venus is Venus*.\n\nAnother proof that sense is independent of reference is that many meaningful expressions have **sense without any real-world referent**. Words like *unicorn*, *dragon*, and *mermaid* are clearly understood by speakers, even though they pick out nothing in physical reality. Likewise, grammatical function words such as *and*, *if*, *because*, and *almost* carry essential sense but do not refer to objects in the world. Finally, sense should not be confused with a **mental image**: two English speakers may picture completely different breeds when hearing *dog*, or have no clear picture at all for *freedom*, yet they still share the same conventional linguistic sense of those words.",
+   "vi": "Nếu quy chiếu kết nối ngôn ngữ hướng ra thế giới bên ngoài, thì **nghĩa** (*sense*) hướng vào bên trong chính hệ thống ngôn ngữ. Hurford, Heasley và Smith (2007) định nghĩa nghĩa của một biểu thức là vị trí của nó trong hệ thống các mối quan hệ ngữ nghĩa với những biểu thức khác trong cùng một ngôn ngữ. Biết nghĩa của từ *bachelor* đồng nghĩa với việc biết nó có quan hệ hệ thống với *unmarried*, *adult* và *male*, đồng thời đối lập với *husband* hay *spinster*.\n\nNhà triết học và logic học người Đức Gottlob Frege (1892) đã chứng minh vì sao ta không thể quy giản toàn bộ nghĩa thành quy chiếu. Ví dụ kinh điển của ông so sánh *the morning star* (sao Hôm/sao Mai — ở đây là *sao Mai*, ngôi sao sáng buổi sáng) và *the evening star* (*sao Hôm*, ngôi sao sáng buổi tối). Trong thiên văn học, cả hai biểu thức có cùng một **đối tượng quy chiếu**: sao Kim (Venus). Tuy vậy, chúng rõ ràng khác nhau về **nghĩa** — một biểu thức trình bày hành tinh đó là thiên thể sáng ở phía đông trước bình minh, còn biểu thức kia trình bày nó sáng ở phía tây sau hoàng hôn. Chính vì thế, phát biểu *The morning star is the evening star* từng là một phát hiện khoa học quan trọng chứ không phải một câu lặp lại vô nghĩa như *Venus is Venus*.\n\nMột bằng chứng khác cho thấy nghĩa độc lập với quy chiếu là nhiều biểu thức có nghĩa rất rõ ràng nhưng **không có đối tượng quy chiếu trong thế giới thực**. Những từ như *unicorn* (kỳ lân), *dragon* (rồng) hay *mermaid* (nàng tiên cá) vẫn được người nói hiểu dễ dàng dù chúng không trỏ tới vật thể có thật nào. Tương tự, các hư từ ngữ pháp như *and*, *if*, *because* và *almost* mang nghĩa thiết yếu nhưng không quy chiếu tới đồ vật ngoài đời. Cuối cùng, không nên đánh đồng nghĩa với **hình ảnh tâm lý** (*mental image*): hai người nói tiếng Anh có thể hình dung ra hai giống chó hoàn toàn khác nhau khi nghe từ *dog*, hoặc không có hình ảnh rõ ràng nào cho từ *freedom*, nhưng họ vẫn chia sẻ cùng một nghĩa ngôn ngữ quy ước của các từ đó.",
+   "examples": [
+    "Same referent, different senses: *the morning star* and *the evening star* (both refer to Venus); *the author of Truyen Kieu* and *Nguyen Du*",
+    "Sense without real-world referent: *unicorn*, *the current king of France*, *hobbit*",
+    "Sense in function words: *although*, *unless*, *nevertheless* (no physical referent, crucial logical meaning)"
+   ]
+  },
+  {
+   "h_en": "4. Denotation and connotation",
+   "h_vi": "4. Biểu vật và biểu thái (hàm nghĩa liên tưởng)",
+   "en": "Students reading more than one textbook often notice a third key term: **denotation**. Following Lyons (1977), **denotation** is the stable, context-independent relationship between a **lexeme** (a vocabulary item such as *dog* or *teacher*) and the entire class of entities, events, or properties in the world to which it can be correctly applied. By contrast, **reference** belongs to a specific utterance: it picks out one particular member of a class on a given occasion. Thus, the lexeme *dog* *denotes* the whole set of dogs, whereas the phrase *that dog next door* in an utterance *refers* to one individual animal. Note that textbooks vary slightly in terminology: Saeed (2016) aligns denotation closely with *extension* (the set of entities an expression applies to) and sense with *intension* (the concepts or criteria defining it), whereas Hurford et al. (2007) build their introductory framework primarily around *reference* and *sense*. Understanding how these terms map onto each other prevents confusion when reading across sources.\n\nAlongside its stable denotation, a word often carries **connotation** — the emotive, evaluative, cultural, or stylistic associations that speakers attach to it. Two words can share virtually the same denotation (and therefore pick out the same entities) while differing sharply in connotation. For example, *slim* and *skinny* both denote having a thin body, but *slim* is generally positive or admiring, whereas *skinny* often sounds critical. Similarly, *house* and *home* can denote the same building, yet *home* evokes warmth, family, and belonging. In English language teaching, ignoring connotation leads learners to choose words that are technically understandable but socially awkward.",
+   "vi": "Sinh viên khi đọc nhiều giáo trình thường gặp thêm một thuật ngữ quan trọng thứ ba: **biểu vật** (*denotation*). Theo Lyons (1977), **biểu vật** là mối quan hệ ổn định, độc lập với ngữ cảnh giữa một **từ vị** (*lexeme*, tức một đơn vị từ vựng như *dog* hay *teacher*) với toàn bộ lớp thực thể, sự kiện hoặc thuộc tính trong thế giới mà từ đó có thể áp dụng đúng. Ngược lại, **quy chiếu** thuộc về một phát ngôn cụ thể: nó tách ra một cá thể xác định trong một tình huống nhất định. Vì vậy, từ vị *dog* *biểu vật* toàn bộ tập hợp loài chó, còn cụm từ *that dog next door* trong một phát ngôn cụ thể *quy chiếu* tới duy nhất một con chó. Cần lưu ý rằng các giáo trình có cách dùng thuật ngữ hơi khác nhau: Saeed (2016) gắn biểu vật gần với *ngoại diên* (*extension* — tập hợp thực thể mà biểu thức áp dụng) và nghĩa với *nội hàm* (*intension* — các khái niệm hay tiêu chí xác định nó), trong khi Hurford và cộng sự (2007) xây dựng khung nhập môn chủ yếu quanh hai khái niệm *quy chiếu* và *nghĩa*. Hiểu được sự tương ứng này giúp người đọc tránh nhầm lẫn khi đối chiếu tài liệu.\n\nBên cạnh nghĩa biểu vật ổn định, một từ thường mang theo **biểu thái** (*connotation*) — những liên tưởng về cảm xúc, thái độ đánh giá, văn hóa hoặc phong cách mà người nói gắn với từ đó. Hai từ có thể có nghĩa biểu vật gần như giống nhau (và do đó áp dụng cho cùng một đối tượng) nhưng khác biệt rõ rệt về biểu thái. Chẳng hạn, *slim* và *skinny* đều biểu vật một vóc dáng gầy, nhưng *slim* thường mang sắc thái tích cực, khen ngợi, trong khi *skinny* hay nghe như lời chê. Tương tự, *house* và *home* có thể biểu vật cùng một ngôi nhà, nhưng *home* gợi lên sự ấm áp, gia đình và cảm giác thuộc về. Trong giảng dạy tiếng Anh, nếu bỏ qua biểu thái, người học sẽ dễ chọn những từ đúng nghĩa từ điển nhưng lại vụng về hoặc thiếu lịch sự trong giao tiếp xã hội.",
+   "examples": [
+    "Denotation vs reference: the lexeme *teacher* denotes the entire profession/class of teachers; *our English teacher* in *Our English teacher is absent today* refers to one specific person",
+    "Connotation pairs: *slim* (positive) vs *skinny* (negative); *confident* (positive) vs *arrogant* (negative); *home* (warm, personal) vs *house* (physical building)"
+   ]
+  },
+  {
+   "h_en": "5. Implications for teaching English",
+   "h_vi": "5. Ý nghĩa đối với việc giảng dạy tiếng Anh",
+   "en": "The distinctions introduced in this chapter are not merely theoretical — they directly inform everyday decisions in the English classroom. First, teachers should avoid reducing vocabulary teaching to **ostensive definition** (pointing at an object or flashing a picture). Pictures work well for concrete nouns with clear denotations (*apple*, *bicycle*), because learners quickly link the word to a class of objects. However, relying only on pictures breaks down for abstract words (*patience*, *democracy*), function words (*unless*, *despite*), and expressions whose **sense** depends on contrasts with neighbouring words (*borrow* vs *lend*). Combining visuals with clear verbal definitions, examples in context, and word contrasts helps learners build a richer sense network.\n\nSecond, understanding **reference** clarifies why English articles (*a/an*, *the*, zero article) and pronouns are so challenging. Choosing *the* typically signals that the speaker assumes the listener can identify a specific referent in the universe of discourse (*Open the window*, when there is one obvious window). Teaching articles purely as mechanical grammar rules without reference to shared context hides their real communicative purpose.\n\nThird, distinguishing **denotation** from **connotation** trains learners to select vocabulary appropriately for register and attitude, especially in speaking and writing tasks. Finally, keeping **sentence meaning** distinct from **utterance meaning** reminds teachers that reading and listening comprehension cannot stop at word-for-word translation: students must eventually connect literal propositions to the speaker's context and purpose — a theme explored further in Chapters 3 to 6 of this course.",
+   "vi": "Những phân biệt được giới thiệu trong chương này không chỉ mang tính lý thuyết mà còn chi phối trực tiếp các quyết định hằng ngày trên lớp học tiếng Anh. Trước hết, giáo viên không nên thu hẹp việc dạy từ vựng vào **định nghĩa trực quan** (chỉ tay vào đồ vật hoặc đưa tranh ảnh). Tranh ảnh rất hiệu quả với danh từ cụ thể có nghĩa biểu vật rõ ràng (*apple*, *bicycle*), vì người học nhanh chóng nối từ với một lớp sự vật. Tuy nhiên, nếu chỉ dựa vào tranh ảnh thì cách này sẽ thất bại với từ trừu tượng (*patience*, *democracy*), hư từ (*unless*, *despite*), và những biểu thức mà **nghĩa** phụ thuộc vào sự đối lập với từ lân cận (*borrow* đối lập *lend*). Kết hợp hình ảnh với định nghĩa ngắn gọn, ví dụ trong ngữ cảnh và so sánh từ giúp người học xây dựng mạng lưới nghĩa bền vững hơn.\n\nThứ hai, hiểu về **quy chiếu** giúp lý giải vì sao mạo từ tiếng Anh (*a/an*, *the*, mạo từ rỗng) và đại từ lại khó với học sinh đến vậy. Việc chọn *the* thường báo hiệu rằng người nói giả định người nghe có thể xác định được một đối tượng quy chiếu cụ thể trong thế giới diễn ngôn (*Open the window*, khi có một cửa sổ hiển nhiên trong phòng). Nếu chỉ dạy mạo từ như quy tắc ngữ pháp máy móc mà tách rời ngữ cảnh chia sẻ, học sinh sẽ không nắm được mục đích giao tiếp thực sự của chúng.\n\nThứ ba, phân biệt **biểu vật** với **biểu thái** rèn luyện cho người học cách chọn từ phù hợp với phong cách và thái độ, đặc biệt trong kỹ năng nói và viết. Cuối cùng, giữ rạch ròi giữa **nghĩa câu** và **nghĩa phát ngôn** nhắc nhở giáo viên rằng dạy đọc hiểu và nghe hiểu không thể dừng ở dịch từng từ một: về lâu dài, học sinh phải biết kết nối mệnh đề nghĩa đen với ngữ cảnh và mục đích của người nói — chủ đề sẽ được mở rộng ở các Chương 3 đến 6 của học phần này."
+  }
+ ],
+ "table": {
+  "caption": "Comparing core concepts of meaning · So sánh các khái niệm cốt lõi về nghĩa",
+  "head": [
+   "Concept",
+   "Core question",
+   "Context-dependent?",
+   "Example"
+  ],
+  "rows": [
+   [
+    "Sense (Nghĩa)",
+    "How does this expression relate to other expressions in the language?",
+    "No (system-level)",
+    "*the morning star* ≠ *the evening star* in sense; *bachelor* links to *unmarried*, *adult*, *male*"
+   ],
+   [
+    "Reference (Quy chiếu)",
+    "Which specific entity does the speaker pick out right now?",
+    "Yes (utterance-level)",
+    "*my dog* in *My dog is barking* picks out one particular dog"
+   ],
+   [
+    "Denotation (Biểu vật)",
+    "Which class of entities can this lexeme apply to?",
+    "No (lexeme-level)",
+    "The lexeme *dog* denotes the entire class of dogs"
+   ],
+   [
+    "Connotation (Biểu thái)",
+    "What emotive or cultural associations accompany the word?",
+    "Partially (culture/register)",
+    "*slim* (positive) vs *skinny* (negative); *house* vs *home*"
+   ],
+   [
+    "Proposition (Mệnh đề)",
+    "What truth-evaluable thought does a declarative sentence express?",
+    "No (core truth content)",
+    "*Lan opened the door* and *The door was opened by Lan* share one proposition"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "In Vietnamese primary and lower-secondary textbooks, new concrete words are often introduced solely through flashcards or pointing (linking word to referent/denotation). Pre-service teachers should remember that this technique does not transfer well to abstract nouns (*opportunity*, *responsibility*) or grammatical words (*although*, *however*), which require teaching **sense** through concise definitions, contrasts, and example sentences.",
+   "vi": "Trong sách giáo khoa tiểu học và THCS tại Việt Nam, từ mới cụ thể thường được giới thiệu chỉ qua thẻ tranh hoặc chỉ vào đồ vật (gắn từ với đối tượng quy chiếu/biểu vật). Sinh viên sư phạm cần lưu ý rằng kỹ thuật này không hiệu quả với danh từ trừu tượng (*opportunity*, *responsibility*) hay hư từ ngữ pháp (*although*, *however*), vốn đòi hỏi phải dạy **nghĩa** thông qua định nghĩa ngắn gọn, đối chiếu và câu ví dụ trong ngữ cảnh."
+  },
+  {
+   "en": "Vietnamese does not have obligatory definite and indefinite articles equivalent to *the* and *a/an*; instead, it signals definiteness and specificity through classifiers (*cái, con, chiếc*), demonstratives (*này, đó, kia*), and word order. Explicitly showing learners how *the* tracks an identifiable **referent** in the universe of discourse (*Pass me the pen*) while *a* often introduces a new or non-specific one (*I need a pen*) reduces random guessing in grammar exercises and writing.",
+   "vi": "Tiếng Việt không có mạo từ xác định và bất định bắt buộc tương đương với *the* và *a/an*; thay vào đó, tính xác định và tính cụ thể được thể hiện qua loại từ (*cái, con, chiếc*), từ chỉ định (*này, đó, kia*) và trật tự từ. Khi giáo viên chỉ rõ cách *the* dùng để theo dõi một **đối tượng quy chiếu** xác định trong thế giới diễn ngôn (*Pass me the pen*) còn *a* thường giới thiệu một thực thể mới hoặc không cụ thể (*I need a pen*), học sinh sẽ giảm tình trạng đoán mò trong bài tập ngữ pháp và khi viết."
+  },
+  {
+   "en": "Bilingual word lists often give one Vietnamese equivalent for several English words (e.g. *slim* and *skinny* both glossed as *gầy*; *cheap* and *inexpensive* both glossed as *rẻ*; *house* and *home* both glossed as *nhà*). This encourages students to assume shared **denotation** means total interchangeability. Highlighting **connotation** helps Vietnamese upper-secondary students avoid unintentionally rude or unnatural word choices in essays and conversations.",
+   "vi": "Bảng từ vựng song ngữ thường đưa ra cùng một nghĩa tiếng Việt cho nhiều từ tiếng Anh (ví dụ *slim* và *skinny* đều dịch là *gầy*; *cheap* và *inexpensive* đều dịch là *rẻ*; *house* và *home* đều dịch là *nhà*). Điều này khiến học sinh lầm tưởng chung nghĩa **biểu vật** nghĩa là có thể thay thế hoàn toàn cho nhau. Việc nhấn mạnh nghĩa **biểu thái** giúp học sinh THPT Việt Nam tránh dùng từ vô tình thiếu lịch sự hoặc kém tự nhiên trong bài luận và giao tiếp."
+  },
+  {
+   "en": "Many Vietnamese learners treat pronouns and definite noun phrases in reading passages as having fixed meanings like proper names, which causes confusion when answering reference questions (e.g. *\"What does 'it' / 'this issue' refer to in paragraph 2?\"*). Training students to trace **variable reference** across sentences strengthens both reading comprehension for national exams and coherence in their own writing.",
+   "vi": "Nhiều người học Việt Nam xem đại từ và cụm danh từ xác định trong bài đọc như có nghĩa cố định giống tên riêng, dẫn tới lúng túng khi trả lời câu hỏi quy chiếu (ví dụ *\"Từ 'it' / 'this issue' ở đoạn 2 quy chiếu tới điều gì?\"*). Rèn cho học sinh kỹ năng lần theo **quy chiếu biến đổi** xuyên suốt các câu giúp nâng cao cả năng lực đọc hiểu trong các kỳ thi lẫn tính mạch lạc trong bài viết của chính các em."
+  }
+ ],
+ "terms": [
+  {
+   "en": "utterance",
+   "vi": "phát ngôn",
+   "def": "a physical stretch of speech produced by a particular speaker at a specific time and place"
+  },
+  {
+   "en": "sentence",
+   "vi": "câu",
+   "def": "an abstract grammatical string of words formed according to the rules of a language"
+  },
+  {
+   "en": "proposition",
+   "vi": "mệnh đề",
+   "def": "the truth-evaluable core meaning expressed by a declarative sentence"
+  },
+  {
+   "en": "reference",
+   "vi": "quy chiếu",
+   "def": "the relationship by which a speaker uses an expression in an utterance to pick out a particular entity"
+  },
+  {
+   "en": "referent",
+   "vi": "đối tượng quy chiếu",
+   "def": "the specific entity in the real or imagined world picked out by a referring expression"
+  },
+  {
+   "en": "referring expression",
+   "vi": "biểu thức quy chiếu",
+   "def": "any expression used in an utterance to refer to a specific entity in the speaker's mind"
+  },
+  {
+   "en": "sense",
+   "vi": "nghĩa (nghĩa nội tại)",
+   "def": "an expression's place in a system of semantic relationships with other expressions in the language"
+  },
+  {
+   "en": "denotation",
+   "vi": "biểu vật",
+   "def": "the context-independent relationship between a lexeme and the class of entities it can apply to"
+  },
+  {
+   "en": "connotation",
+   "vi": "biểu thái (hàm nghĩa liên tưởng)",
+   "def": "the emotive, evaluative, cultural, or stylistic associations attached to a word beyond its denotation"
+  },
+  {
+   "en": "universe of discourse",
+   "vi": "thế giới diễn ngôn",
+   "def": "the real or imagined world assumed by speaker and listener when using referring expressions"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which statement accurately describes *Lan closed the window.* and *The window was closed by Lan.*?",
+   "options": [
+    "They are two utterances of the exact same sentence.",
+    "They are two different propositions expressed by one sentence.",
+    "They are two different sentences expressing the same proposition.",
+    "They share the same grammatical structure and connotation."
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Active and passive paraphrases are distinct grammatical sentences, yet they describe the same truth-evaluable state of affairs (the same proposition).",
+    "vi": "Câu chủ động và câu bị động tương đương là hai câu khác nhau về ngữ pháp, nhưng cùng mô tả một trạng thái sự việc có điều kiện chân trị như nhau (cùng một mệnh đề)."
+   }
+  },
+  {
+   "q": "What does Frege's classic comparison of *the morning star* and *the evening star* demonstrate?",
+   "options": [
+    "Two expressions can share the same referent yet have different senses.",
+    "Two expressions with the same referent must always have identical senses.",
+    "Proper names never carry any sense in natural language.",
+    "Words can only be meaningful if they have a real-world physical referent."
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Both expressions pick out the planet Venus (same referent), but each presents it differently (different senses).",
+    "vi": "Cả hai biểu thức đều trỏ tới sao Kim (cùng đối tượng quy chiếu), nhưng mỗi biểu thức thể hiện cách nhận diện khác nhau (khác nghĩa)."
+   }
+  },
+  {
+   "q": "In which sentence is the italicised expression NOT used as a referring expression?",
+   "options": [
+    "*Hanoi* is the capital of Vietnam.",
+    "I borrowed *your dictionary* yesterday.",
+    "*The boy in the red shirt* won the race.",
+    "Mai is *a teacher*."
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "In *Mai is a teacher*, the phrase *a teacher* acts as a predicate assigning a role/property to Mai rather than picking out a separate individual.",
+    "vi": "Trong *Mai is a teacher*, cụm *a teacher* đóng vai trò vị ngữ gán một nghề nghiệp/thuộc tính cho Mai chứ không trỏ tới một cá thể khác biệt nào."
+   }
+  },
+  {
+   "q": "Following Lyons (1977), how does *denotation* differ from *reference*?",
+   "options": [
+    "Denotation depends entirely on the speaker's tone of voice, while reference does not.",
+    "Denotation links a lexeme to a whole class of entities independently of context, whereas reference picks out a specific entity in an utterance.",
+    "Denotation applies only to proper names, while reference applies only to function words.",
+    "Denotation refers to emotional associations, while reference refers to dictionary definitions."
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "The lexeme *dog* denotes the entire class of dogs (stable, lexeme-level), whereas *that dog* in an utterance refers to one particular dog (context-dependent).",
+    "vi": "Từ vị *dog* biểu vật toàn bộ lớp loài chó (ổn định ở cấp từ vị), trong khi *that dog* trong một phát ngôn quy chiếu tới một con chó cụ thể (phụ thuộc ngữ cảnh)."
+   }
+  },
+  {
+   "q": "Which expression has sense in English but no real-world referent?",
+   "options": [
+    "*unicorn*",
+    "*the Pacific Ocean*",
+    "*Ho Chi Minh City*",
+    "*Charles Darwin*"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Speakers understand the sense of *unicorn* (a mythical horse-like creature with one horn), even though no real unicorn exists to refer to.",
+    "vi": "Người nói hiểu nghĩa của từ *unicorn* (sinh vật thần thoại giống ngựa có một sừng), dù không có kỳ lân nào tồn tại ngoài đời thực để quy chiếu."
+   }
+  },
+  {
+   "q": "Which expression clearly has **variable reference** across different utterances?",
+   "options": [
+    "*Mount Everest*",
+    "*Vietnam*",
+    "*the Sun*",
+    "*the class monitor*"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "*The class monitor* picks out different students depending on which school, class, and year the utterance is made in.",
+    "vi": "*The class monitor* (lớp trưởng) sẽ chỉ những học sinh khác nhau tùy theo trường, lớp và thời điểm phát ngôn."
+   }
+  },
+  {
+   "q": "A Vietnamese student calls a thin friend *skinny* instead of *slim*, thinking both simply mean *gầy*. Which aspect of meaning did the student overlook?",
+   "options": [
+    "proposition",
+    "variable reference",
+    "connotation",
+    "truth conditions"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "*Slim* and *skinny* have similar denotation, but differ in connotation: *slim* is usually positive while *skinny* can sound negative or critical.",
+    "vi": "*Slim* và *skinny* có nghĩa biểu vật tương tự, nhưng khác nhau về biểu thái: *slim* thường mang sắc thái tích cực còn *skinny* dễ nghe như lời chê."
+   }
+  },
+  {
+   "q": "Why is equating a word's **sense** with a **mental image** inadequate?",
+   "options": [
+    "Mental images only exist for function words like *and* and *if*.",
+    "Two speakers can picture different images for *bird* yet share the same sense, and many abstract words lack clear images.",
+    "Every English word corresponds to one universal photograph in all speakers' minds.",
+    "Mental images determine whether a sentence is active or passive."
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Mental pictures are subjective and vary between individuals, while linguistic sense is shared across the speech community and covers abstract and grammatical words.",
+    "vi": "Hình ảnh tâm lý mang tính chủ quan và khác nhau ở mỗi người, còn nghĩa ngôn ngữ được chia sẻ trong cộng đồng và bao gồm cả từ trừu tượng lẫn hư từ."
+   }
+  },
+  {
+   "q": "Which phenomenon belongs primarily to **pragmatics** rather than pure **semantics**?",
+   "options": [
+    "Inferring that a teacher saying *\"It is cold in here\"* intends for a student to close the window",
+    "Knowing that *bachelor* implies *unmarried*",
+    "Recognising that *The dog chased the cat* and *The cat was chased by the dog* share one proposition",
+    "Explaining that *dog* denotes the class of canine animals"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Pragmatics focuses on speaker meaning in context — interpreting the request behind a literal description of temperature.",
+    "vi": "Ngữ dụng học tập trung vào nghĩa của người nói trong ngữ cảnh — nhận ra lời yêu cầu ẩn sau câu mô tả nhiệt độ theo nghĩa đen."
+   }
+  },
+  {
+   "q": "Why is ostensive definition (pointing at a picture or object) unsuitable for teaching *although*, *because*, and *unless*?",
+   "options": [
+    "They are proper names with constant reference.",
+    "They have negative connotations in academic English.",
+    "They express logical relations (sense) and do not denote physical objects in the world.",
+    "They only appear in spoken utterances, never in written sentences."
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Function words have no physical referents to point at; teachers need contextualised examples and sense-based explanations to show how they link clauses.",
+    "vi": "Hư từ không có đối tượng vật lý nào để chỉ vào; giáo viên cần dùng ví dụ trong ngữ cảnh và giải thích dựa trên nghĩa để cho thấy cách chúng nối mệnh đề."
+   }
+  }
+ ],
+ "refs": [
+  "Hurford, J. R., Heasley, B., & Smith, M. B. (2007). *Semantics: A coursebook* (2nd ed.). Cambridge University Press. — Units 2–4.",
+  "Yule, G. (1996). *Pragmatics*. Oxford University Press. — Chapters 1 and 3.",
+  "Lyons, J. (1977). *Semantics* (Vol. 1). Cambridge University Press. — Chapter 7.",
+  "Saeed, J. I. (2016). *Semantics* (4th ed.). Wiley-Blackwell. — Chapter 2.",
+  "Frege, G. (1892). Über Sinn und Bedeutung [On sense and reference]. *Zeitschrift für Philosophie und philosophische Kritik*, 100, 25–50."
+ ]
+}

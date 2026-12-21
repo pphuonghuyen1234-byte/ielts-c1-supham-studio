@@ -1,0 +1,391 @@
+{
+ "title_en": "Word classes",
+ "title_vi": "Từ loại",
+ "objectives": [
+  {
+   "en": "Explain why semantic definitions alone are inadequate for identifying English word classes and apply morphological and syntactic (distributional) criteria instead.",
+   "vi": "Giải thích vì sao chỉ dựa vào định nghĩa ngữ nghĩa là không đủ để xác định từ loại tiếng Anh và biết vận dụng các tiêu chí hình thái học cùng tiêu chí cú pháp (phân bố)."
+  },
+  {
+   "en": "Distinguish open-class (lexical) words from closed-class (function) words, and classify major English word classes accurately in context.",
+   "vi": "Phân biệt lớp từ mở (thực từ) với lớp từ đóng (hư từ), và xác định chính xác các từ loại chính trong tiếng Anh khi đặt trong ngữ cảnh cụ thể."
+  },
+  {
+   "en": "Recognise word-class overlap, conversion, and major terminological differences between standard reference grammars such as Greenbaum & Nelson (2009) and Huddleston & Pullum (2005).",
+   "vi": "Nhận diện hiện tượng giao thoa từ loại, chuyển loại và các điểm khác biệt thuật ngữ quan trọng giữa các giáo trình chuẩn như Greenbaum & Nelson (2009) và Huddleston & Pullum (2005)."
+  },
+  {
+   "en": "Anticipate common word-class errors among Vietnamese learners and design context-rich classroom activities for secondary schools.",
+   "vi": "Dự đoán các lỗi từ loại phổ biến của người học Việt Nam và thiết kế hoạt động dạy học giàu ngữ cảnh cho trường phổ thông."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. Three criteria for identifying word classes",
+   "h_vi": "1. Ba tiêu chí xác định từ loại",
+   "en": "Traditional schoolbooks often define word classes by **meaning** alone: a noun is 'a person, place, or thing', a verb is 'an action word', and an adjective is 'a describing word'. This **semantic criterion** works for prototypical examples (*teacher*, *kick*, *red*), yet it quickly breaks down in real English. Words such as *arrival*, *happiness*, and *earthquake* are nouns even though they name events, states, or processes rather than physical things. Likewise, *seem* and *exist* are verbs without visible action, and *destruction* expresses the same event meaning as *destroy* while belonging to a different class.\n\nModern syntax therefore combines three criteria, treating **form** and **position** as far more reliable than meaning alone:\n- **Morphological criterion**: the **inflectional** endings a word can take (e.g., plural *-s* for nouns, past *-ed* for verbs, comparative *-er* for many adjectives) and typical **derivational** affixes (e.g., *-tion, -ness, -ify, -ous, -ly*).\n- **Syntactic (distributional) criterion**: the positions a word can occupy and the other words it can combine with inside a phrase or sentence. For example, *a very ___ room* accepts adjectives (*bright, quiet*), while *She will ___ soon* accepts base-form verbs (*leave, arrive*).\n- **Semantic criterion**: useful as a rough starting clue for learners, but never the decisive test when form and position point elsewhere.\n\nNotice why distributional tests beat spelling or meaning: in *He is a friendly neighbour*, *friendly* ends in *-ly* (looking superficially like an adverb), yet it sits between a determiner (*a*) and a noun (*neighbour*) and can be modified by *very* — proving syntactically that it is an adjective.",
+   "vi": "Sách giáo khoa truyền thống thường định nghĩa từ loại chỉ dựa vào **nghĩa**: danh từ là 'từ chỉ người, nơi chốn hoặc đồ vật', động từ là 'từ chỉ hành động', và tính từ là 'từ miêu tả'. **Tiêu chí ngữ nghĩa** này hiệu quả với các ví dụ điển hình (*teacher*, *kick*, *red*), nhưng nhanh chóng bộc lộ hạn chế trong tiếng Anh thực tế. Những từ như *arrival* (sự đến), *happiness* (niềm hạnh phúc) và *earthquake* (trận động đất) đều là danh từ dù chúng gọi tên sự kiện, trạng thái hay quá trình chứ không phải đồ vật hữu hình. Tương tự, *seem* và *exist* là động từ nhưng không biểu thị hành động nhìn thấy được, còn *destruction* (sự phá hủy) diễn tả cùng một sự kiện như *destroy* (phá hủy) nhưng lại thuộc từ loại khác.\n\nVì vậy, cú pháp học hiện đại kết hợp ba tiêu chí và coi **hình thái** cùng **vị trí phân bố** đáng tin cậy hơn nhiều so với nghĩa đơn thuần:\n- **Tiêu chí hình thái**: các hậu tố **biến tố** mà từ có thể mang (ví dụ: *-s* số nhiều cho danh từ, *-ed* quá khứ cho động từ, *-er* so sánh hơn cho nhiều tính từ) và các phụ tố **phái sinh** đặc trưng (ví dụ: *-tion, -ness, -ify, -ous, -ly*).\n- **Tiêu chí cú pháp (phân bố)**: những vị trí mà từ có thể đứng và các từ khác mà nó có thể kết hợp trong cụm từ hoặc câu. Chẳng hạn, khung *a very ___ room* nhận tính từ (*bright, quiet*), còn khung *She will ___ soon* nhận động từ nguyên mẫu (*leave, arrive*).\n- **Tiêu chí ngữ nghĩa**: hữu ích như gợi ý ban đầu cho người học, nhưng không bao giờ là phép thử quyết định khi hình thái và vị trí chỉ ra kết quả khác.\n\nHãy xem vì sao phép thử phân bố vượt trội hơn chính tả hay nghĩa: trong câu *He is a friendly neighbour*, từ *friendly* tận cùng bằng *-ly* (thoạt nhìn giống trạng từ), nhưng nó lại đứng giữa từ hạn định (*a*) và danh từ (*neighbour*) và có thể đi với *very* — chứng minh về mặt cú pháp rằng nó là tính từ.",
+   "examples": [
+    "Semantic failure: *destroy* (verb) vs. *destruction* (noun) — same event meaning, different word classes.",
+    "Morphological clue: *modernise* accepts *-s, -ed, -ing* (*modernises, modernised, modernising*) → verb.",
+    "Syntactic frame: *The ___ was unexpected* → noun slot (*delay, reaction, news*)."
+   ]
+  },
+  {
+   "h_en": "2. Open classes and closed classes",
+   "h_vi": "2. Lớp từ mở và lớp từ đóng",
+   "en": "One of the most useful divisions in English grammar is between **open classes** and **closed classes** (Greenbaum & Nelson, 2009). **Open classes** — **nouns, lexical verbs, adjectives, and adverbs** — are also called **content words** or **lexical words**. They carry the main dictionary meaning of a message, contain thousands of members, and readily welcome new words created through technology, culture, and borrowing (such as *podcast*, *to google*, or *sustainable*).\n\n**Closed classes** — **determiners (determinatives), pronouns, prepositions, coordinators, subordinators, and auxiliary verbs** — are also called **function words** or **grammatical words**. Each class has a relatively small, fixed membership, and speakers rarely invent new ones (for example, English has not added a new basic preposition in centuries). Function words act like grammatical glue: they signal relationships between content words, show definiteness, link clauses, or mark grammatical distinctions.\n\nFor teachers, this distinction explains two key classroom phenomena. First, **sentence stress** in natural spoken English falls mainly on content words, while function words are typically unstressed and reduced (e.g., *to* /tə/, *of* /əv/, *and* /ən/). Second, **language change and vocabulary growth** happen almost exclusively in open classes, whereas learners must master the small, high-frequency set of closed classes thoroughly because errors in function words disrupt the grammar of the whole sentence.",
+   "vi": "Một trong những cách phân chia hữu ích nhất trong ngữ pháp tiếng Anh là giữa **lớp từ mở** và **lớp từ đóng** (Greenbaum & Nelson, 2009). **Lớp từ mở** — gồm **danh từ, động từ thường (động từ thực từ), tính từ và trạng từ** — còn được gọi là **từ nội dung** hoặc **thực từ**. Chúng mang nghĩa từ điển cốt lõi của thông điệp, có hàng nghìn thành viên và luôn sẵn sàng đón nhận từ mới ra đời từ công nghệ, văn hóa và vay mượn (như *podcast*, *to google* hay *sustainable*).\n\n**Lớp từ đóng** — gồm **từ hạn định, đại từ, giới từ, liên từ đẳng lập, liên từ phụ thuộc và trợ động từ** — còn được gọi là **từ chức năng** hoặc **hư từ**. Mỗi lớp có số lượng thành viên tương đối nhỏ, ổn định, và người nói hầu như không tạo thêm từ mới (chẳng hạn, hàng thế kỷ qua tiếng Anh không thêm giới từ cơ bản mới nào). Hư từ hoạt động như chất kết dính ngữ pháp: chúng chỉ quan hệ giữa các thực từ, đánh dấu tính xác định, nối mệnh đề hoặc biểu thị các phạm trù ngữ pháp.\n\nĐối với giáo viên, sự phân biệt này lý giải hai hiện tượng quan trọng trên lớp. Thứ nhất, **trọng âm câu** trong tiếng Anh giao tiếp tự nhiên chủ yếu rơi vào thực từ, trong khi hư từ thường không nhận trọng âm và bị đọc lướt (ví dụ: *to* /tə/, *of* /əv/, *and* /ən/). Thứ hai, **sự biến đổi ngôn ngữ và mở rộng vốn từ** diễn ra hầu như chỉ trong lớp từ mở, còn người học buộc phải nắm chắc tập hợp nhỏ nhưng tần suất cực cao của lớp từ đóng vì sai hư từ sẽ làm hỏng cấu trúc ngữ pháp của cả câu.",
+   "examples": [
+    "Content words carry core meaning: ***Doctors* *treat* *patients* *carefully*.** (still interpretable without function words)",
+    "Function words build grammatical structure: ***The*** *doctors* ***will*** *treat* ***their*** *patients* ***with*** *care.*"
+   ]
+  },
+  {
+   "h_en": "3. The four major open classes",
+   "h_vi": "3. Bốn lớp từ mở chính",
+   "en": "**Nouns (N)** typically inflect for number (*book/books, child/children*) and can take genitive *'s* (*the student's essay*). Syntactically, they follow determiners (*the idea, every problem*) and adjectives (*a difficult question*). Major subclasses include **common vs. proper nouns** (*city* vs. *Hanoi*), **countable vs. uncountable nouns** (*chair* vs. *furniture*), and **concrete vs. abstract nouns** (*bridge* vs. *freedom*).\n\n**Lexical verbs (V)** are the most richly inflected English word class, typically showing up to five forms: base (*write*), third-person singular present (*writes*), past tense (*wrote*), past participle (*written*), and *-ing* participle (*writing*). Note that regular verbs collapse the past tense and past participle into *-ed* (*walked*). Verbs combine with auxiliary verbs (*is writing, have walked*) and express actions, processes, or states (*know, remain, build*).\n\n**Adjectives (Adj)** describe qualities or properties and are often **gradable** (taking *more/most*, *-er/-est*, or degree modifiers like *very, rather, quite*): *tall, taller, tallest; very interesting*. Syntactically, central adjectives appear in two key positions: **attributive** (before a noun: *a **quiet** library*) and **predicative** (after a linking verb such as *be, seem, become*: *the library seems **quiet***). Peripheral adjectives occur in only one slot: *the **main** reason* (attributive only) vs. *the child is **asleep*** (predicative only).\n\n**Adverbs (Adv)** form the most diverse open class. Many derive from adjectives via *-ly* (*quickly, honestly*), yet many high-frequency adverbs have no *-ly* (*here, now, often, very, too, fast, well*). Adverbs can modify verbs (*spoke **softly***), adjectives (**extremely** *cold*), other adverbs (**quite** *quickly*), or entire clauses (**Fortunately**, *everyone arrived safely*). A crucial trap for learners is that *-ly* does not guarantee an adverb: *friendly, lovely, lonely*, and *silly* are adjectives, while *hard, late, early*, and *fast* can function as either adjectives or adverbs depending on position.",
+   "vi": "**Danh từ (N)** thường biến đổi theo số lượng (*book/books, child/children*) và có thể mang sở hữu cách *'s* (*the student's essay*). Về cú pháp, danh từ đứng sau từ hạn định (*the idea, every problem*) và tính từ (*a difficult question*). Các tiểu loại chính gồm **danh từ chung và danh từ riêng** (*city* so với *Hanoi*), **danh từ đếm được và không đếm được** (*chair* so với *furniture*), và **danh từ cụ thể và trừu tượng** (*bridge* so với *freedom*).\n\n**Động từ thường (V)** là từ loại có hệ thống biến tố phong phú nhất trong tiếng Anh, thường có tối đa năm dạng: nguyên mẫu (*write*), ngôi thứ ba số ít hiện tại (*writes*), quá khứ (*wrote*), quá khứ phân từ (*written*) và phân từ *-ing* (*writing*). Lưu ý rằng động từ có quy tắc dùng chung đuôi *-ed* cho cả thì quá khứ lẫn quá khứ phân từ (*walked*). Động từ kết hợp với trợ động từ (*is writing, have walked*) và biểu thị hành động, quá trình hoặc trạng thái (*know, remain, build*).\n\n**Tính từ (Adj)** miêu tả phẩm chất hoặc đặc tính và thường **có thể phân cấp** (đi với *more/most*, *-er/-est* hoặc phó từ chỉ mức độ như *very, rather, quite*): *tall, taller, tallest; very interesting*. Về cú pháp, tính từ trung tâm xuất hiện ở hai vị trí then chốt: **định ngữ** (trước danh từ: *a **quiet** library*) và **vị ngữ** (sau động từ nối như *be, seem, become*: *the library seems **quiet***). Một số tính từ ngoại biên chỉ đứng được ở một vị trí: *the **main** reason* (chỉ làm định ngữ) so với *the child is **asleep*** (chỉ làm vị ngữ).\n\n**Trạng từ (Adv)** là lớp từ mở đa dạng nhất. Nhiều trạng từ được phái sinh từ tính từ bằng hậu tố *-ly* (*quickly, honestly*), song nhiều trạng từ tần suất cao lại không có *-ly* (*here, now, often, very, too, fast, well*). Trạng từ có thể bổ nghĩa cho động từ (*spoke **softly***), tính từ (**extremely** *cold*), trạng từ khác (**quite** *quickly*) hoặc cả mệnh đề (**Fortunately**, *everyone arrived safely*). Một cái bẫy lớn đối với người học là đuôi *-ly* không đảm bảo từ đó là trạng từ: *friendly, lovely, lonely* và *silly* là tính từ, trong khi *hard, late, early* và *fast* có thể là tính từ hoặc trạng từ tùy vị trí trong câu.",
+   "examples": [
+    "Attributive vs. predicative: *a **cold** wind* (attributive) vs. *the wind felt **cold*** (predicative).",
+    "Adjective ending in *-ly*: *She gave a **friendly** smile* (Adj), NOT **She smiled friendly*.",
+    "Same form, two classes: *a **hard** exam* (Adj) vs. *She worked **hard*** (Adv) — note that *hardly* means 'almost not'!"
+   ]
+  },
+  {
+   "h_en": "4. Closed classes and reference-grammar terminology",
+   "h_vi": "4. Các lớp từ đóng và thuật ngữ trong giáo trình chuẩn",
+   "en": "The main closed classes organise how phrases and clauses fit together:\n- **Determiners / Determinatives (D)** precede nouns and restrict their reference: articles (*a/an, the*), demonstratives (*this, that, these, those*), possessives (*my, your, their*), and quantifiers (*some, any, many, each, every*). In Greenbaum & Nelson (2009), the class is called **determiner**. In Huddleston & Pullum (2005), **determinative** names the *word class*, while **determiner** names the *syntactic function* inside a noun phrase — a distinction that helps explain why *my* or *the student's* can share the same slot.\n- **Pronouns (Pron)** substitute for or act like noun phrases: personal (*I, you, them*), possessive (*mine, yours*), reflexive (*myself*), demonstrative (*this, those* when standing alone), interrogative (*who, what*), relative (*who, which*), and indefinite (*someone, nothing*).\n- **Prepositions (P)** express spatial, temporal, or logical relations and typically precede a noun phrase (*in the room, on Monday, because of rain*). Common simple prepositions include *at, by, for, from, in, of, on, to, with*.\n- **Coordinators (coordinating conjunctions)** link elements of equal grammatical status: primarily *and, but, or* (and correlatives like *both ... and, either ... or*).\n- **Subordinators (subordinating conjunctions)** introduce dependent clauses (*that, whether, if, because, although, unless*). Note an important difference between our course textbooks: Greenbaum & Nelson (2009) treat words like *before, after, since, because* as **subordinating conjunctions** before clauses and as **prepositions** before noun phrases; Huddleston & Pullum (2005) simplify the inventory by treating most of them (*before, after, since, because, although*) as **prepositions** that can take either a noun phrase or a clause, reserving **subordinator** strictly for clause markers like *that, whether*, and conditional *if*.\n- **Auxiliary verbs (Aux)** accompany lexical verbs (*be, have, do*, and modal auxiliaries such as *can, may, must, will, should*). We examine their grammatical roles in detail in Chapter 4 (Tense, aspect and modality).\n- **Minor classes** such as **interjections** (*oh, ouch, hey*) and **numerals** (*two, fifth*) are also often listed separately depending on the grammar.",
+   "vi": "Các lớp từ đóng chính giúp tổ chức cách kết hợp giữa các cụm từ và mệnh đề:\n- **Từ hạn định (D)** đứng trước danh từ để giới hạn phạm vi quy chiếu của nó: mạo từ (*a/an, the*), chỉ định từ (*this, that, these, those*), từ sở hữu (*my, your, their*) và lượng từ (*some, any, many, each, every*). Trong Greenbaum & Nelson (2009), lớp từ này được gọi là **determiner**. Trong Huddleston & Pullum (2005), **determinative** chỉ *từ loại*, còn **determiner** chỉ *chức năng cú pháp* trong cụm danh từ — sự phân biệt này giúp giải thích vì sao *my* hay *the student's* có thể cùng đứng chung một vị trí.\n- **Đại từ (Pron)** thay thế hoặc hoạt động như cụm danh từ: đại từ nhân xưng (*I, you, them*), sở hữu (*mine, yours*), phản thân (*myself*), chỉ định (*this, those* khi đứng độc lập), nghi vấn (*who, what*), quan hệ (*who, which*) và bất định (*someone, nothing*).\n- **Giới từ (P)** biểu thị quan hệ không gian, thời gian hoặc logic và thường đứng trước cụm danh từ (*in the room, on Monday, because of rain*). Các giới từ đơn phổ biến gồm *at, by, for, from, in, of, on, to, with*.\n- **Liên từ đẳng lập (coordinators)** nối các thành phần bình đẳng về mặt ngữ pháp: chủ yếu là *and, but, or* (và các cặp tương liên như *both ... and, either ... or*).\n- **Liên từ phụ thuộc (subordinators)** mở đầu mệnh đề phụ thuộc (*that, whether, if, because, although, unless*). Cần lưu ý một khác biệt quan trọng giữa hai giáo trình của môn học: Greenbaum & Nelson (2009) xếp các từ như *before, after, since, because* là **liên từ phụ thuộc** khi đứng trước mệnh đề và là **giới từ** khi đứng trước cụm danh từ; còn Huddleston & Pullum (2005) tinh giản hệ thống bằng cách coi hầu hết chúng (*before, after, since, because, although*) là **giới từ** có thể nhận cả cụm danh từ lẫn mệnh đề, chỉ giữ nhãn **subordinator** cho các từ đánh dấu mệnh đề như *that, whether* và *if* (khi nghĩa là 'liệu').\n- **Trợ động từ (Aux)** đi kèm động từ thường (*be, have, do*, và các trợ động từ khuyết thiếu như *can, may, must, will, should*). Ta sẽ tìm hiểu sâu vai trò ngữ pháp của chúng ở Chương 4 (Thì, thể và tình thái).\n- **Các lớp từ nhỏ** như **thán từ** (*oh, ouch, hey*) và **số từ** (*two, fifth*) cũng thường được tách riêng tùy từng hệ thống ngữ pháp.",
+   "examples": [
+    "Same word, different slot: ***This** book is useful* (determiner/determinative) vs. ***This** is useful* (pronoun).",
+    "Two textbooks on *before*: *before the exam* (preposition in both); *before the exam started* (subordinating conjunction in Greenbaum & Nelson; preposition taking a clausal complement in Huddleston & Pullum)."
+   ]
+  },
+  {
+   "h_en": "5. Word-class overlap and conversion",
+   "h_vi": "5. Giao thoa từ loại và hiện tượng chuyển loại",
+   "en": "Learners often assume that every English word carries one permanent dictionary label. In reality, English relies heavily on **multifunctionality** and **conversion** (also called **zero-derivation**): the process of using a word in a new word class without adding any derivational affix. For instance, *round* can appear as an adjective (*a **round** table*), a noun (*the final **round***), a verb (*They **rounded** the corner*), a preposition (*walk **round** the park*), and an adverb (*Turn **round***).\n\nHigh-frequency closed-class items overlap too, which creates genuine parsing challenges for learners. The word *that* can function as a **determiner** (*Read **that** article*), a **pronoun** (**That** *looks clear*), a **subordinator** (*I think **that** she agreed*), a **relative pronoun/subordinator** (*the book **that** I bought*), and even an informal **degree adverb** (*It isn't **that** far*). Likewise, *back*, *work*, *email*, *Google*, and *light* regularly shift between classes.\n\nA reliable habit for pre-service teachers — and a crucial skill to model for students — is to **never label a word in isolation**. Always check the neighbouring words (morphological endings, determiners, auxiliaries, modifiers) and ask: *What job is this word doing in this particular sentence?* This also prepares students for Chapter 2 (Phrase structure), where words combine into larger phrases based on their category.",
+   "vi": "Người học thường giả định rằng mỗi từ tiếng Anh chỉ mang một nhãn từ loại cố định trong từ điển. Trên thực tế, tiếng Anh sử dụng rất mạnh hiện tượng **đa chức năng** và **chuyển loại** (còn gọi là **phái sinh không phụ tố**): quá trình dùng một từ ở một từ loại mới mà không thêm bất kỳ phụ tố phái sinh nào. Chẳng hạn, *round* có thể là tính từ (*a **round** table*), danh từ (*the final **round***), động từ (*They **rounded** the corner*), giới từ (*walk **round** the park*) và trạng từ (*Turn **round***).\n\nCác hư từ tần suất cao cũng thường giao thoa từ loại, gây khó khăn thực sự khi người học phân tích câu. Từ *that* có thể là **từ hạn định** (*Read **that** article*), **đại từ** (**That** *looks clear*), **liên từ phụ thuộc** (*I think **that** she agreed*), **đại từ/từ đánh dấu quan hệ** (*the book **that** I bought*) và thậm chí là **trạng từ chỉ mức độ** trong văn nói (*It isn't **that** far*). Tương tự, các từ *back*, *work*, *email*, *Google* và *light* thường xuyên chuyển đổi qua lại giữa các từ loại.\n\nMột thói quen đáng tin cậy đối với giáo sinh — và là kỹ năng cần làm mẫu cho học sinh — là **không bao giờ dán nhãn từ loại cho một từ đứng cô lập**. Hãy luôn quan sát các từ xung quanh (đuôi biến tố, từ hạn định, trợ động từ, từ bổ nghĩa) và đặt câu hỏi: *Từ này đang làm nhiệm vụ gì trong chính câu này?* Cách làm này cũng chuẩn bị nền tảng vững chắc cho Chương 2 (Cấu trúc cụm từ), nơi các từ kết hợp thành các cụm lớn hơn dựa trên từ loại của chúng.",
+   "examples": [
+    "Noun → Verb conversion: *a **text*** → *Please **text** me*; *a **host*** → *Vietnam **hosted** the summit*.",
+    "Adjective → Verb conversion: *an **empty** box* → ***Empty** the box*; ***clean** hands* → ***Clean** the board*.",
+    "Five roles of *fast* / *light*: ***fast** food* (Adj) vs. *run **fast*** (Adv) vs. *break a **fast*** (N) vs. *Muslims **fast*** (V)."
+   ]
+  },
+  {
+   "h_en": "6. Teaching word classes in context",
+   "h_vi": "6. Dạy từ loại trong ngữ cảnh",
+   "en": "How should pre-service teachers turn syntactic knowledge of word classes into effective lessons for Vietnamese secondary students? Simply memorising definitions or lists of suffixes leads to brittle knowledge: students may underline nouns in a textbook drill yet still write **She is very beauty* or **He drives careful*. Instead, effective instruction links **form, position, and meaning** inside authentic sentences.\n\nThree practical techniques work well in mixed-ability classrooms:\n1. **Slot-and-substitution frames**: Take a sentence from the reading text, blank out one word, and ask learners to brainstorm other words that fit the exact same slot (e.g., *The ___ students finished early*). This builds intuitive awareness of distributional categories without heavy jargon.\n2. **Word-family matrices**: Rather than teaching *decide*, *decision*, *decisive*, and *decisively* separately, display them in a four-column matrix (N / V / Adj / Adv) and ask learners to complete short mini-dialogues showing each word's natural grammatical neighbours.\n3. **Guided contrast with counterexamples**: Whenever you introduce a helpful rule of thumb (such as 'adverbs often end in *-ly*'), immediately pair it with a memorable counterexample (*friendly, daily, fast*) so students learn to test positions rather than guess from spelling alone.\n\nKeep metalanguage purposeful: introduce terms such as *noun, verb, adjective, adverb, determiner*, and *preposition* only when they help learners notice patterns, use learner dictionaries more independently, and edit their own writing.",
+   "vi": "Giáo sinh nên chuyển hóa kiến thức cú pháp về từ loại thành bài dạy hiệu quả cho học sinh phổ thông Việt Nam như thế nào? Chỉ học thuộc định nghĩa hay danh sách hậu tố sẽ dẫn đến kiến thức rời rạc: học sinh có thể gạch chân đúng danh từ trong bài tập máy móc nhưng khi viết vẫn mắc lỗi **She is very beauty* hay **He drives careful*. Thay vào đó, dạy học hiệu quả cần kết nối **hình thái, vị trí phân bố và ý nghĩa** bên trong những câu giao tiếp chân thực.\n\nBa kỹ thuật thực tế phát huy tác dụng tốt ở các lớp có trình độ không đồng đều:\n1. **Khung thay thế vị trí (slot-and-substitution frames)**: Lấy một câu từ bài đọc, đục lỗ một từ và yêu cầu học sinh động não tìm các từ khác điền vừa khít vào cùng vị trí đó (ví dụ: *The ___ students finished early*). Cách này xây dựng trực giác về phạm trù phân bố mà không cần lạm dụng thuật ngữ khó.\n2. **Bảng họ từ (word-family matrices)**: Thay vì dạy rời rạc *decide*, *decision*, *decisive* và *decisively*, hãy trình bày chúng trong bảng bốn cột (N / V / Adj / Adv) và cho học sinh hoàn thành các đoạn hội thoại ngắn để thấy rõ những từ thường đứng cạnh từng từ loại.\n3. **So sánh có định hướng với phản ví dụ**: Bất cứ khi nào giới thiệu một mẹo ghi nhớ hữu ích (chẳng hạn 'trạng từ thường tận cùng bằng *-ly*'), hãy ghép ngay với một phản ví dụ dễ nhớ (*friendly, daily, fast*) để học sinh tập thói quen kiểm tra vị trí cú pháp thay vì đoán mò theo chính tả.\n\nHãy dùng thuật ngữ ngữ pháp một cách có mục đích: chỉ đưa vào các khái niệm như *danh từ, động từ, tính từ, trạng từ, từ hạn định* và *giới từ* khi chúng thực sự giúp học sinh nhận ra quy luật, tra từ điển học thuật chủ động hơn và tự sửa lỗi bài viết của mình.",
+   "examples": [
+    "Slot test for class: *They spoke ___ during the meeting.* → *calmly, clearly, politely* (Adv), ruling out *calm* or *polite*.",
+    "Word-family task: *success* (N) / *succeed* (V) / *successful* (Adj) / *successfully* (Adv) paired in four realistic sentences."
+   ]
+  }
+ ],
+ "table": {
+  "caption": "English word classes: morphological and syntactic cues · Từ loại tiếng Anh: dấu hiệu hình thái và cú pháp",
+  "head": [
+   "Word class",
+   "Open / Closed",
+   "Typical morphology",
+   "Key syntactic test / position",
+   "Examples"
+  ],
+  "rows": [
+   [
+    "Noun (N)",
+    "Open",
+    "plural *-s*, genitive *'s*; *-tion, -ness, -ment*",
+    "follows determiners/adjectives (*the new ___*)",
+    "teacher, arrival, freedom"
+   ],
+   [
+    "Lexical verb (V)",
+    "Open",
+    "*-s, -ed, -ing*; *-ise/-ize, -ify, -ate*",
+    "follows auxiliaries/subjects (*will ___, she ___*)",
+    "write, seem, organise"
+   ],
+   [
+    "Adjective (Adj)",
+    "Open",
+    "*-er/-est*; *-ous, -ful, -able, -ive*",
+    "before N or after *be/seem* (*very ___*)",
+    "quiet, friendly, asleep"
+   ],
+   [
+    "Adverb (Adv)",
+    "Open",
+    "often *-ly* (but many lack it)",
+    "modifies V, Adj, Adv, or clause",
+    "quickly, fast, very, fortunately"
+   ],
+   [
+    "Determiner / Determinative (D)",
+    "Closed",
+    "no inflection (except *this/these, that/those*)",
+    "opens a noun phrase before Adj/N (*___ old book*)",
+    "the, a, some, every, my"
+   ],
+   [
+    "Pronoun (Pron)",
+    "Closed",
+    "person/case forms (*I/me, he/him*)",
+    "stands alone as subject or object (*___ left*)",
+    "she, them, mine, someone"
+   ],
+   [
+    "Preposition (P)",
+    "Closed",
+    "no inflection",
+    "typically followed by an NP (*___ the desk*)",
+    "in, on, at, between, for"
+   ],
+   [
+    "Coordinator",
+    "Closed",
+    "no inflection",
+    "joins elements of equal status (*X ___ Y*)",
+    "and, but, or"
+   ],
+   [
+    "Subordinator",
+    "Closed",
+    "no inflection",
+    "introduces a dependent clause (*___ she left*)",
+    "that, whether, although, if"
+   ],
+   [
+    "Auxiliary verb (Aux)",
+    "Closed",
+    "tense/person (*is/was*); modals invariant",
+    "precedes lexical verb; inverts in questions",
+    "be, have, do, can, must, will"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "Vietnamese is an **isolating (analytic) language**: words do not inflect for plural, tense, or degree, and do not carry derivational suffixes like *-tion, -ment, -ous,* or *-ly*. As a result, Vietnamese learners frequently overlook English word-form clues and produce errors such as *She sings very beautiful* or *We must protect the natural* (confusing noun and adjective forms).",
+   "vi": "Tiếng Việt là **ngôn ngữ đơn lập (phân tích tính)**: từ không biến đổi hình thái theo số nhiều, thì hay cấp độ, và không có phụ tố phái sinh như *-tion, -ment, -ous* hay *-ly*. Hệ quả là người học Việt Nam thường bỏ qua dấu hiệu hình thái tiếng Anh và mắc các lỗi như *She sings very beautiful* hoặc *We must protect the natural* (nhầm lẫn giữa danh từ và tính từ)."
+  },
+  {
+   "en": "In Vietnamese, adjectives can act directly as predicates without a linking verb (e.g., *Cô ấy rất tốt bụng* — literally 'She very kind'). Learners therefore routinely omit *be* in English predicative-adjective sentences (**She very kind*, **This exercise very difficult*). Highlighting the structural difference between Vietnamese predicative adjectives and English *be + Adj* directly prevents this error.",
+   "vi": "Trong tiếng Việt, tính từ có thể làm trực tiếp vị ngữ mà không cần động từ nối (ví dụ: *Cô ấy rất tốt bụng*). Do đó, người học thường xuyên bỏ động từ *be* trong các câu tính từ làm vị ngữ tiếng Anh (**She very kind*, **This exercise very difficult*). Việc chỉ rõ khác biệt cấu trúc giữa tính từ vị ngữ tiếng Việt và mô hình *be + Adj* tiếng Anh sẽ giúp ngăn ngừa trực tiếp lỗi này."
+  },
+  {
+   "en": "Vietnamese has no articles equivalent to *a/an/the*; instead it uses **classifiers** (*con, cái, chiếc, quyển*) and **post-nominal demonstratives** (*cuốn sách này*). Pre-service teachers should avoid oversimplifying *a/an* as 'one' and instead teach determiners as a required pre-nominal slot tied to countability and definiteness (e.g., *a book* vs. *the book* vs. *books*).",
+   "vi": "Tiếng Việt không có mạo từ tương đương với *a/an/the*; thay vào đó tiếng Việt dùng **loại từ** (*con, cái, chiếc, quyển*) và **chỉ định từ đứng sau danh từ** (*cuốn sách này*). Giáo sinh không nên đơn giản hóa quá mức rằng *a/an* chỉ nghĩa là 'một', mà nên dạy từ hạn định như một vị trí bắt buộc trước danh từ gắn liền với tính đếm được và tính xác định (ví dụ: *a book* so với *the book* và *books*)."
+  },
+  {
+   "en": "Transfer from Vietnamese correlative connectors such as *Mặc dù ... nhưng ...* or *Vì ... nên ...* causes learners to pair two English subordinators/coordinators in one sentence (**Although it rained, but we went out*). Explicitly teaching English clause-linking rules — one subordinator **or** one coordinator, never both — helps resolve this fossilised pattern.",
+   "vi": "Hiện tượng chuyển di từ các cặp quan hệ từ tương liên tiếng Việt như *Mặc dù ... nhưng ...* hay *Vì ... nên ...* khiến người học ghép đôi hai liên từ trong cùng một câu tiếng Anh (**Although it rained, but we went out*). Việc dạy tường minh quy tắc nối mệnh đề tiếng Anh — dùng một liên từ phụ thuộc **hoặc** một liên từ đẳng lập, không dùng cả hai cùng lúc — giúp khắc phục hiệu quả lỗi hóa thạch này."
+  },
+  {
+   "en": "In Vietnamese secondary-school exams (such as word-formation items), students often memorise mechanical shortcuts like 'after *to be* is always an adjective' or 'before a noun is an adjective'. These rules fail on common counterexamples (*She is a **teacher***, *a **gold** ring*, *something **important***, *feel **good*** vs. *do **well***). Encourage students to verify the whole phrase and meaning rather than blindly following two-word formulas.",
+   "vi": "Trong các bài thi phổ thông tại Việt Nam (như bài tập chia từ loại), học sinh hay học vẹt những mẹo máy móc như 'sau *to be* luôn là tính từ' hay 'trước danh từ luôn là tính từ'. Những mẹo này sai ngay trước các phản ví dụ rất phổ biến (*She is a **teacher***, *a **gold** ring*, *something **important***, *feel **good*** so với *do **well***). Hãy khuyến khích học sinh kiểm tra toàn bộ cụm từ và ý nghĩa câu thay vì áp dụng mù quáng công thức hai từ."
+  }
+ ],
+ "terms": [
+  {
+   "en": "word class (part of speech)",
+   "vi": "từ loại",
+   "def": "a grammatical category of words sharing similar morphological and syntactic behaviour"
+  },
+  {
+   "en": "open class (lexical word)",
+   "vi": "lớp từ mở (thực từ)",
+   "def": "a large, expandable class carrying core dictionary meaning (N, V, Adj, Adv)"
+  },
+  {
+   "en": "closed class (function word)",
+   "vi": "lớp từ đóng (hư từ)",
+   "def": "a small, stable class signalling grammatical structure and relationships"
+  },
+  {
+   "en": "distributional criterion",
+   "vi": "tiêu chí phân bố",
+   "def": "identifying a word's class by the positions and neighbours it allows in a sentence"
+  },
+  {
+   "en": "morphological criterion",
+   "vi": "tiêu chí hình thái",
+   "def": "identifying a word's class by its inflectional endings and derivational affixes"
+  },
+  {
+   "en": "inflection",
+   "vi": "biến tố",
+   "def": "adding grammatical endings (e.g., *-s, -ed, -er*) without creating a new word class"
+  },
+  {
+   "en": "derivation",
+   "vi": "phái sinh",
+   "def": "forming a new word (often a new word class) by adding affixes such as *-ness* or *-ify*"
+  },
+  {
+   "en": "conversion",
+   "vi": "chuyển loại",
+   "def": "using a word in a different word class without adding any affix (e.g., *email* N → V)"
+  },
+  {
+   "en": "determiner / determinative",
+   "vi": "từ hạn định",
+   "def": "a closed-class word preceding a noun to mark definiteness, possession, or quantity"
+  },
+  {
+   "en": "coordinator / subordinator",
+   "vi": "liên từ đẳng lập / liên từ phụ thuộc",
+   "def": "a word linking equal elements (*and, but, or*) vs. introducing a dependent clause (*that, whether, although*)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is a purely semantic definition (e.g., 'a noun is the name of a person, place, or thing') inadequate for identifying English word classes?",
+   "options": [
+    "Nouns cannot refer to people or places in English.",
+    "Abstract nouns like *arrival* and *happiness* name events or states rather than physical things, and other classes can express the same event meaning.",
+    "Semantic definitions apply only to closed word classes.",
+    "English words never change their word class across contexts."
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Meaning alone misses abstract nouns (*arrival, happiness*) and cannot separate *destroy* (verb) from *destruction* (noun), so morphological and distributional tests are essential.",
+    "vi": "Chỉ dựa vào nghĩa sẽ bỏ sót các danh từ trừu tượng (*arrival, happiness*) và không phân biệt được *destroy* (động từ) với *destruction* (danh từ), nên phải kết hợp tiêu chí hình thái và phân bố."
+   }
+  },
+  {
+   "q": "Which group consists **only** of closed-class (function) words?",
+   "options": [
+    "*quickly, table, run, blue*",
+    "*book, under, very, happiness*",
+    "*although, green, write, she*",
+    "*the, between, might, although*"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "*the* (determiner), *between* (preposition), *might* (modal auxiliary), and *although* (subordinator) are all closed-class function words.",
+    "vi": "*the* (từ hạn định), *between* (giới từ), *might* (trợ động từ khuyết thiếu) và *although* (liên từ phụ thuộc) đều thuộc lớp từ đóng (hư từ)."
+   }
+  },
+  {
+   "q": "What is the word class of *fast* in the sentence *She drove too fast on the wet road*?",
+   "options": [
+    "Adverb",
+    "Adjective",
+    "Verb",
+    "Preposition"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Here *fast* modifies the verb *drove* and is itself modified by *too*; it is an adverb without *-ly*.",
+    "vi": "Ở đây *fast* bổ nghĩa cho động từ *drove* và đứng sau phó từ chỉ mức độ *too*; nó là trạng từ không mang đuôi *-ly*."
+   }
+  },
+  {
+   "q": "Which word ends in *-ly* yet functions as an **adjective** rather than an adverb in standard English?",
+   "options": [
+    "*carefully*",
+    "*rapidly*",
+    "*friendly*",
+    "*quietly*"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "*friendly* fills adjective positions (*a friendly smile; She is very friendly*) and cannot directly modify a verb (**She greeted us friendly*).",
+    "vi": "*friendly* xuất hiện ở vị trí tính từ (*a friendly smile; She is very friendly*) và không thể trực tiếp bổ nghĩa cho động từ (**She greeted us friendly*)."
+   }
+  },
+  {
+   "q": "In the sentence *That book belongs to my sister*, the word *that* is a",
+   "options": [
+    "determiner (determinative)",
+    "pronoun",
+    "subordinator",
+    "preposition"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Because *that* precedes and specifies the noun *book*, it functions as a determiner/determinative (compare *That belongs to my sister*, where it is a pronoun).",
+    "vi": "Vì *that* đứng trước và xác định cho danh từ *book*, nó là từ hạn định (so sánh với *That belongs to my sister*, nơi *that* là đại từ)."
+   }
+  },
+  {
+   "q": "The sentence *We need to **email** the parents before Friday* illustrates **conversion** because",
+   "options": [
+    "the prefix *e-* is dropped to form a verb.",
+    "the word takes an irregular past-tense form.",
+    "a preposition turns into an adjective.",
+    "a noun is used as a verb without adding any derivational affix."
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Conversion (zero-derivation) shifts a word from one class to another (*email* N → *email* V) with no affix added.",
+    "vi": "Chuyển loại (phái sinh không phụ tố) chuyển từ từ loại này sang từ loại khác (*email* danh từ → *email* động từ) mà không thêm phụ tố."
+   }
+  },
+  {
+   "q": "In *They left **after** the ceremony*, how is *after* classified in both Greenbaum & Nelson (2009) and Huddleston & Pullum (2005)?",
+   "options": [
+    "Coordinator",
+    "Preposition",
+    "Adjective",
+    "Auxiliary verb"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "When followed by a noun phrase (*the ceremony*), both textbooks classify *after* as a preposition. They only diverge when it takes a clausal complement (*after the ceremony ended*).",
+    "vi": "Khi theo sau là một cụm danh từ (*the ceremony*), cả hai giáo trình đều xếp *after* là giới từ. Hai sách chỉ khác nhau khi sau nó là một mệnh đề (*after the ceremony ended*)."
+   }
+  },
+  {
+   "q": "A Vietnamese secondary student writes: **My teacher very patient.* Which cross-linguistic factor best explains this error?",
+   "options": [
+    "English adjectives never appear after *be*.",
+    "Vietnamese has no adjectives to describe personality.",
+    "In Vietnamese, adjectives can function directly as predicates without a linking verb equivalent to *be*.",
+    "The student confused *patient* (adjective) with *patient* (noun)."
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Vietnamese allows *Cô giáo em rất kiên nhẫn* with no copula, so learners often omit English *be* before predicative adjectives.",
+    "vi": "Tiếng Việt cho phép cấu trúc *Cô giáo em rất kiên nhẫn* không cần động từ nối, nên người học dễ bỏ động từ *be* trước tính từ làm vị ngữ trong tiếng Anh."
+   }
+  },
+  {
+   "q": "Which sentence provides the strongest **syntactic (distributional)** evidence that *reading* is functioning as a **noun**?",
+   "options": [
+    "*She is reading a novel right now.*",
+    "*Her careful reading of the report impressed everyone.*",
+    "*Reading the report, she noticed two errors.*",
+    "*She stopped reading early.*"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "In *Her careful reading of the report*, *reading* is preceded by a possessive determiner (*her*) and an adjective (*careful*) and followed by an *of*-phrase — classic distributional cues for a noun.",
+    "vi": "Trong *Her careful reading of the report*, *reading* đứng sau từ sở hữu (*her*) và tính từ (*careful*), đồng thời đi kèm cụm giới từ *of* — những dấu hiệu phân bố điển hình của danh từ."
+   }
+  },
+  {
+   "q": "Compare *Some students stayed* and *Some stayed*. In traditional school grammar and Greenbaum & Nelson (2009), *some* is analysed as",
+   "options": [
+    "an adjective in both sentences.",
+    "a pronoun in the first; a determiner in the second.",
+    "an adverb in the first; a pronoun in the second.",
+    "a determiner in the first; a pronoun in the second."
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "In *Some students stayed*, *some* precedes a noun as a determiner; in *Some stayed*, it stands alone as a pronoun. (Note: Huddleston & Pullum 2005 label it a determinative in both sentences, functioning differently in each.)",
+    "vi": "Trong *Some students stayed*, *some* đứng trước danh từ làm từ hạn định; trong *Some stayed*, nó đứng độc lập làm đại từ. (Lưu ý: Huddleston & Pullum 2005 gọi *some* là determinative ở cả hai câu, đảm nhiệm hai chức năng khác nhau.)"
+   }
+  }
+ ],
+ "refs": [
+  "Huddleston, R., & Pullum, G. K. (2005). *A student's introduction to English grammar*. Cambridge University Press.",
+  "Greenbaum, S., & Nelson, G. (2009). *An introduction to English grammar* (3rd ed.). Pearson Longman.",
+  "Biber, D., Conrad, S., & Leech, G. (2002). *Longman student grammar of spoken and written English*. Pearson Education.",
+  "Quirk, R., Greenbaum, S., Leech, G., & Svartvik, J. (1985). *A comprehensive grammar of the English language*. Longman."
+ ]
+}
