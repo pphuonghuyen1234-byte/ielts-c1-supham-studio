@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-01",
+ "exam": "ielts",
+ "title": "IELTS Academic Reading Test 1",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Thinking inside the box: the rise of the shipping container",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For most of history, loading a ship was slow, exhausting and expensive work. Goods travelled as 'break-bulk' cargo: sacks of coffee, barrels of oil, crates of machinery and bundles of timber, each of which had to be lifted individually from a lorry or railway wagon, carried into a warehouse on the quay, and then hoisted into the hold of a vessel, where it was stacked by hand. A large cargo ship could easily spend as long in port being loaded and unloaded as it spent at sea. Teams of dockworkers were needed at every stage, and theft was so common that some shippers simply accepted that a proportion of any valuable cargo would disappear on the way."
+     },
+     {
+      "label": "",
+      "text": "The idea of packing goods into standard boxes was not new. Railways in Britain and elsewhere had experimented with removable containers in the early twentieth century, and military forces experimented with them during and after the Second World War. What these early schemes lacked was a system: the boxes came in many different sizes, the ships and trains that carried them were not designed around them, and ports had no special equipment to handle them."
+     },
+     {
+      "label": "",
+      "text": "The person usually credited with creating that system is Malcolm McLean, an American who had built up a large trucking company in the 1930s and 1940s. McLean had never worked at sea, and his interest in ships was essentially that of a businessman looking for a cheaper way to move freight along the crowded east coast of the United States. His insight was that the most efficient approach was not to unload the contents of a lorry onto a ship, but to load the body of the lorry itself, detached from its wheels. In April 1956 a converted tanker called the Ideal X sailed from Newark, New Jersey, to Houston, Texas, carrying fifty-eight such containers on its deck."
+     },
+     {
+      "label": "",
+      "text": "The voyage is often described as the beginning of the container age, but McLean's real achievement was what followed. He understood that the savings would come only if every part of the journey was redesigned at once. Ships were rebuilt with cells into which containers could be lowered by crane and held in place without lashing; cranes were developed that could lift a box from a ship and place it directly onto a waiting trailer; and the containers themselves were strengthened so that they could be stacked several high. Cargo that had once taken days to load could now be handled in hours."
+     },
+     {
+      "label": "",
+      "text": "Not everyone welcomed the change. Dockworkers' unions saw, correctly, that containerisation would greatly reduce the number of jobs in ports, and in many cities there were long and bitter disputes. The geography of shipping also changed. Container ships needed deep water, large areas of flat land for storing boxes, and good road and rail connections, which old city-centre docks often could not provide. In New York, for example, much of the traffic moved from the piers of Manhattan and Brooklyn to new terminals across the harbour in New Jersey; in London, the historic docks along the Thames declined while a container port grew at Tilbury, further downstream."
+     },
+     {
+      "label": "",
+      "text": "A further obstacle was the lack of agreement on size. In the early years, different shipping lines used boxes of different lengths, which meant that a container belonging to one company could not easily be carried on another company's ship. In the late 1960s, after long negotiations, international standards were agreed for container dimensions and for the corner fittings by which containers are lifted and locked together. Today, the capacity of a ship is measured in 'twenty-foot equivalent units', or TEU, a unit based on a box twenty feet long, and the largest modern vessels can carry more than twenty thousand of them."
+     },
+     {
+      "label": "",
+      "text": "The economic consequences were enormous, though they took time to appear. Because the cost of moving goods by sea fell so sharply, it became practical for companies to manufacture products far from the markets where they were sold, and to obtain components from many different countries. Economists still debate how much of the growth in world trade since the 1960s should be attributed to the container rather than to other factors, such as lower tariffs, but few doubt that it played a central role. The humble steel box, which has no moving parts and involves no advanced technology, may have done as much to shape the modern world economy as many far more celebrated inventions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Before containers were introduced, a cargo ship might spend as much time in port as at sea.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'A large cargo ship could easily spend as long in port being loaded and unloaded as it spent at sea.' (Tàu có thể nằm ở cảng lâu ngang thời gian đi biển.)"
+       },
+       {
+        "n": 2,
+        "q": "Under the break-bulk system, theft from cargo was rare.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: 'theft was so common that some shippers simply accepted that a proportion… would disappear'. The passage says the opposite."
+       },
+       {
+        "n": 3,
+        "q": "McLean's trucking company was the largest in the United States.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 says only that he built up 'a large trucking company'. Nothing compares it with other companies."
+       },
+       {
+        "n": 4,
+        "q": "McLean had worked at sea before he entered the trucking business.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'McLean had never worked at sea'; his background was in trucking."
+       },
+       {
+        "n": 5,
+        "q": "McLean's interest in shipping was mainly commercial.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: his interest was 'essentially that of a businessman looking for a cheaper way to move freight'."
+       },
+       {
+        "n": 6,
+        "q": "Dockworkers' unions were wrong about the effect that containers would have on employment.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5: the unions 'saw, correctly, that containerisation would greatly reduce the number of jobs'."
+       },
+       {
+        "n": 7,
+        "q": "The first international container standards were proposed by American shipping lines.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 6 says standards were agreed 'after long negotiations' but does not say who proposed them."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Redesigning the journey: ships were rebuilt with ________ into which containers were lowered by crane.",
+        "answer": [
+         "cells"
+        ],
+        "explain": "Paragraph 4: 'Ships were rebuilt with cells into which containers could be lowered by crane'."
+       },
+       {
+        "n": 9,
+        "q": "Containers were held in place without the need for ________.",
+        "answer": [
+         "lashing"
+        ],
+        "explain": "Paragraph 4: 'held in place without lashing'."
+       },
+       {
+        "n": 10,
+        "q": "Containers were strengthened so that they could be ________ several high.",
+        "answer": [
+         "stacked"
+        ],
+        "explain": "Paragraph 4: 'strengthened so that they could be stacked several high'."
+       },
+       {
+        "n": 11,
+        "q": "New ports needed deep water, flat land and good road and rail ________.",
+        "answer": [
+         "connections"
+        ],
+        "explain": "Paragraph 5: 'good road and rail connections, which old city-centre docks often could not provide'."
+       },
+       {
+        "n": 12,
+        "q": "In London, a container port developed at ________.",
+        "answer": [
+         "Tilbury"
+        ],
+        "explain": "Paragraph 5: 'a container port grew at Tilbury, further downstream'."
+       },
+       {
+        "n": 13,
+        "q": "International standards covered container dimensions and the corner ________ used for lifting and locking.",
+        "answer": [
+         "fittings"
+        ],
+        "explain": "Paragraph 6: 'the corner fittings by which containers are lifted and locked together'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Forests between land and sea",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Along many tropical and subtropical coastlines, where rivers meet the sea and the ground is flooded by salt water with every high tide, grows a type of forest unlike any other. 'Mangrove' is not the name of a single plant. It describes several dozen species of trees and shrubs, belonging to a number of unrelated plant families, which have independently developed the ability to survive in this harsh environment. What unites them is not their ancestry but the place where they live: the narrow and constantly shifting zone between land and sea."
+     },
+     {
+      "label": "B",
+      "text": "That zone presents two serious problems for a plant. The first is salt, which in high concentrations is poisonous to most vegetation. Mangroves deal with it in different ways: some species filter much of the salt out at their roots, others get rid of it through special glands on their leaves, and some concentrate it in older leaves which are then shed. The second problem is the mud itself, which is waterlogged and contains very little oxygen. Many mangroves overcome this with roots that grow partly above the surface. Some develop arching 'prop' roots that support the trunk like the legs of a stool; others send up pencil-like roots from the mud, which take in air when the tide is low. Several species also have an unusual way of reproducing: their seeds begin to grow while still attached to the parent tree, and drop off as young plants that can float for long periods before taking root."
+     },
+     {
+      "label": "C",
+      "text": "For the people who live beside them, mangroves are far more than a botanical curiosity. The tangle of roots below the waterline provides shelter for young fish, crabs and shrimps, many of which later move out to sea, so that mangroves support fisheries well beyond the forest itself. The roots also slow the movement of water, causing sediment to settle and helping to build up the shoreline. Studies of coastal defence have found that a wide belt of mangroves can substantially reduce the height of waves driven by the wind, offering villages behind them a degree of protection that would otherwise require expensive sea walls."
+     },
+     {
+      "label": "D",
+      "text": "Less visible, but increasingly important in discussions of climate change, is what happens beneath the trees. Because mangrove soils are waterlogged and low in oxygen, dead leaves, roots and wood decompose extremely slowly, and the carbon they contain can remain locked in the sediment for centuries. As a result, mangroves are among the most carbon-rich forests in the tropics, with much of that carbon stored below ground rather than in the trees. The other side of this is that when mangroves are cleared and the soil is exposed or dug up, a large part of the stored carbon can be released into the atmosphere."
+     },
+     {
+      "label": "E",
+      "text": "Despite these benefits, large areas of mangrove forest were lost during the second half of the twentieth century. The most important cause in many countries was conversion to aquaculture, particularly ponds for farming shrimp, but forests were also cleared for rice fields, salt production, ports, tourist resorts and housing. Because mangroves grow on land that is often regarded as worthless swamp, their destruction attracted little attention for many years. Recent monitoring suggests that the rate of loss has slowed in many regions, partly because the value of the forests is now more widely understood."
+     },
+     {
+      "label": "F",
+      "text": "Vietnam offers an example of recovery on a large scale. During the war, herbicides sprayed from the air destroyed large areas of forest in the south of the country, including the mangroves of Can Gio, near Ho Chi Minh City, which were left almost bare. After the war, the forest was gradually replanted, and natural regeneration filled many of the remaining gaps. Today Can Gio is once again a large mangrove forest, and in 2000 it was recognised by UNESCO as a biosphere reserve. It is now valued both as a habitat for wildlife and as a green buffer for the nearby city."
+     },
+     {
+      "label": "G",
+      "text": "Not every attempt at restoration has been so successful. Planting mangrove seedlings is a popular activity for governments, companies and volunteers, partly because it produces impressive photographs and easily counted results. Yet many plantings have failed, often because the seedlings were placed on mudflats that lie lower than the level at which mangroves naturally grow, where they are covered by the tide for too long and soon die. Others have consisted of a single species planted in neat rows, producing a forest with little of the variety of a natural one. Specialists increasingly argue that the most effective approach is to understand why the forest disappeared in the first place and, where possible, to restore the natural flow of the tide, allowing seeds carried by the water to establish themselves. In such cases, nature often does much of the planting."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A group defined by habitat rather than by family"
+       },
+       {
+        "key": "ii",
+        "text": "Solutions to the problems of salt and airless mud"
+       },
+       {
+        "key": "iii",
+        "text": "Benefits that extend to fisheries and coastlines"
+       },
+       {
+        "key": "iv",
+        "text": "A hidden store beneath the surface"
+       },
+       {
+        "key": "v",
+        "text": "The reasons for a long period of decline"
+       },
+       {
+        "key": "vi",
+        "text": "A forest that returned after wartime damage"
+       },
+       {
+        "key": "vii",
+        "text": "Why putting trees in the ground is not always enough"
+       },
+       {
+        "key": "viii",
+        "text": "The commercial value of mangrove timber"
+       },
+       {
+        "key": "ix",
+        "text": "The threat posed by rising sea levels"
+       },
+       {
+        "key": "x",
+        "text": "Mangroves as a destination for tourists"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Mangroves belong to 'unrelated plant families'; 'What unites them is not their ancestry but the place where they live'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "The paragraph explains how mangroves deal with salt and with mud that 'contains very little oxygen'."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Young fish shelter in the roots, 'so that mangroves support fisheries well beyond the forest', and the belt reduces wave height."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "'what happens beneath the trees': carbon 'locked in the sediment'. Heading ix is a trap: sea levels are not discussed."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "The paragraph lists the causes of loss: aquaculture, rice fields, salt production, ports, resorts and housing. Resorts are only one cause, so x does not fit."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Can Gio was destroyed by herbicides during the war and later replanted."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "vii",
+        "explain": "'Not every attempt at restoration has been so successful… many plantings have failed'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What does the writer say about the seeds of several mangrove species?",
+        "options": [
+         "They can only take root in fresh water.",
+         "They start to grow before they leave the parent tree.",
+         "They are carried away from the coast by birds.",
+         "They remain inactive in the mud for several years."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B: 'their seeds begin to grow while still attached to the parent tree, and drop off as young plants'."
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph D, carbon remains in mangrove soils for a long time because",
+        "options": [
+         "the trees grow unusually fast.",
+         "the roots absorb it from sea water.",
+         "the sediment is regularly dug up and buried again.",
+         "organic material breaks down very slowly in the wet, low-oxygen soil."
+        ],
+        "answer": "D",
+        "explain": "Paragraph D: 'Because mangrove soils are waterlogged and low in oxygen, dead leaves, roots and wood decompose extremely slowly'. Digging the soil up actually releases the carbon rather than storing it."
+       },
+       {
+        "n": 23,
+        "q": "What, according to the writer, is a common reason for the failure of mangrove planting projects?",
+        "options": [
+         "Seedlings are planted in places that are flooded for too long.",
+         "Volunteers lose interest after the photographs are taken.",
+         "Too many different species are planted together.",
+         "Local people remove the young trees for firewood."
+        ],
+        "answer": "A",
+        "explain": "Paragraph G: seedlings are placed on mudflats 'lower than the level at which mangroves naturally grow, where they are covered by the tide for too long'. Planting too many species is the opposite of the problem described (single-species planting)."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "The mangroves of Can Gio were almost entirely destroyed by **(24)** during the war. Replanting and natural regeneration brought the forest back, and it was later recognised by **(25)** as a biosphere reserve. Elsewhere, specialists argue that the best results often come from restoring the natural flow of the **(26)** so that seeds can establish themselves.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "herbicides"
+        ],
+        "explain": "Paragraph F: 'herbicides sprayed from the air destroyed large areas of forest… including the mangroves of Can Gio'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "UNESCO"
+        ],
+        "explain": "Paragraph F: 'in 2000 it was recognised by UNESCO as a biosphere reserve'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "tide"
+        ],
+        "explain": "Paragraph G: 'to restore the natural flow of the tide, allowing seeds carried by the water to establish themselves'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The trouble with open-plan offices",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few changes to working life have been sold with as much optimism as the open-plan office. Remove the walls, the argument went, and information would flow freely: junior staff would learn by overhearing their seniors, managers would become more approachable, and chance conversations by the coffee machine would spark new ideas. That the same change also allowed companies to fit more employees into less floor space was mentioned, if at all, as a pleasant side effect. I want to suggest that the side effect was, in many cases, the real point, and that the promised benefits were assumed far more often than they were tested."
+     },
+     {
+      "label": "",
+      "text": "The open office is not a recent invention. In the early twentieth century, large companies arranged their clerks in long rows of identical desks under the watchful eye of a supervisor, a layout modelled quite consciously on the factory floor. In the late 1950s, a team of German consultants proposed a very different idea, which became known as Bürolandschaft, or 'office landscape'. Desks were grouped in irregular clusters, separated by plants and low screens, in an attempt to reflect the way people in an organisation actually communicated. Even the cubicle, introduced in the United States in the 1960s as a flexible system of movable panels, was originally intended to give workers more control over their surroundings, although it is now remembered mainly as a symbol of corporate monotony."
+     },
+     {
+      "label": "",
+      "text": "The research carried out since then makes uncomfortable reading for enthusiasts. Surveys of office workers consistently find that noise and lack of privacy are among their most common complaints, and that these complaints are more frequent in open-plan spaces than in private offices. More striking is a study published in 2018, which used electronic sensors to track employees at two large companies before and after they moved into open-plan offices. Far from increasing, face-to-face interaction fell sharply, while the volume of email and instant messages rose. Employees, it seems, responded to the loss of privacy by withdrawing: wearing headphones, avoiding eye contact and moving their conversations onto screens, where they could not be overheard."
+     },
+     {
+      "label": "",
+      "text": "It would be wrong to conclude from this that the walls should simply be rebuilt. A single study, however carefully designed, describes particular organisations at a particular time, and some kinds of work genuinely benefit from people being close together. A newsroom approaching a deadline, or a team of engineers dealing with an urgent fault, may need exactly the constant, informal exchange that an open room allows. The difficulty is that most jobs consist of a mixture of activities. Writing a report, analysing data or reading a complex document requires sustained concentration, and every interruption carries a cost, since it can take a considerable time to return to a demanding task after being distracted."
+     },
+     {
+      "label": "",
+      "text": "Many organisations have responded by adopting what is often called activity-based working, in which employees have no fixed desk but choose between quiet rooms, open areas and meeting spaces according to the task in hand. In principle, this is an elegant solution. In practice, it often fails for a mundane reason: there are too few quiet rooms. When the scheme is introduced partly to reduce costs, the number of workstations is frequently set below the number of employees, on the assumption that some will always be absent. On busy days, those who arrive late find only the noisiest desks left, and the choice that the system promised turns out to be an illusion."
+     },
+     {
+      "label": "",
+      "text": "What, then, should employers do? My own view is that the shape of an office should follow from an honest analysis of the work that is done in it, rather than from fashion or from the price of property. That means asking employees how they actually spend their time, and believing the answers, even when they are inconvenient. It also means accepting that the most expensive resource in most offices is not the floor space but the attention of the people who work there. A design that saves money on rent while wasting concentration is not, in the end, a saving at all. The spread of remote working, which many employees now combine with days in the office, has made the question more urgent rather than less: if people are asked to travel to a workplace, it should offer them something that their kitchen table cannot."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The financial advantages of open-plan offices were openly presented as the main reason for introducing them.",
+        "answer": "NO",
+        "explain": "Paragraph 1: the saving on floor space 'was mentioned, if at all, as a pleasant side effect'. The writer believes it was the real reason, but says it was not presented that way."
+       },
+       {
+        "n": 28,
+        "q": "The office cubicle was originally designed to give workers more control over their working environment.",
+        "answer": "YES",
+        "explain": "Paragraph 2: the cubicle 'was originally intended to give workers more control over their surroundings'."
+       },
+       {
+        "n": 29,
+        "q": "Open-plan offices are cheaper to heat than buildings divided into private offices.",
+        "answer": "NOT GIVEN",
+        "explain": "The writer discusses floor space and rent, but never mentions heating costs."
+       },
+       {
+        "n": 30,
+        "q": "The results of the 2018 study show that companies should return to private offices.",
+        "answer": "NO",
+        "explain": "Paragraph 4: 'It would be wrong to conclude from this that the walls should simply be rebuilt.'"
+       },
+       {
+        "n": 31,
+        "q": "Employers should take employees' descriptions of their working day seriously.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'asking employees how they actually spend their time, and believing the answers, even when they are inconvenient'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "reflect the way people in an organisation actually communicated."
+       },
+       {
+        "key": "B",
+        "text": "hold more of their conversations on screens."
+       },
+       {
+        "key": "C",
+        "text": "suffer each time a person is interrupted."
+       },
+       {
+        "key": "D",
+        "text": "provide enough quiet places to work."
+       },
+       {
+        "key": "E",
+        "text": "encourage chance conversations by the coffee machine."
+       },
+       {
+        "key": "F",
+        "text": "benefit from everyone sitting close together."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "The designers of Bürolandschaft wanted the layout of desks to",
+        "answer": "A",
+        "explain": "Paragraph 2: desks were grouped 'in an attempt to reflect the way people in an organisation actually communicated'."
+       },
+       {
+        "n": 33,
+        "q": "In the 2018 study, employees who lost their privacy began to",
+        "answer": "B",
+        "explain": "Paragraph 3: they responded by 'moving their conversations onto screens, where they could not be overheard'."
+       },
+       {
+        "n": 34,
+        "q": "Work that requires sustained concentration is likely to",
+        "answer": "C",
+        "explain": "Paragraph 4: 'every interruption carries a cost'. Closeness (F) is said to help other kinds of work, such as a newsroom, not work needing sustained concentration."
+       },
+       {
+        "n": 35,
+        "q": "Activity-based working often fails to",
+        "answer": "D",
+        "explain": "Paragraph 5: 'it often fails for a mundane reason: there are too few quiet rooms'. Chance conversations (E) are one of the promises of open-plan offices in paragraph 1, not something activity-based working is said to fail at."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "In the first paragraph, the writer suggests that the benefits claimed for open-plan offices",
+        "options": [
+         "have been exaggerated by office workers.",
+         "were first described by architects.",
+         "were rarely checked against evidence.",
+         "are greatest for junior members of staff."
+        ],
+        "answer": "C",
+        "explain": "'the promised benefits were assumed far more often than they were tested'."
+       },
+       {
+        "n": 37,
+        "q": "Why does the writer describe offices of the early twentieth century?",
+        "options": [
+         "to show that supervisors preferred open layouts",
+         "to explain why factories were redesigned",
+         "to show that open layouts are not a new idea",
+         "to explain where the cubicle came from"
+        ],
+        "answer": "C",
+        "explain": "The paragraph opens: 'The open office is not a recent invention.'"
+       },
+       {
+        "n": 38,
+        "q": "What does the writer say about the 2018 study?",
+        "options": [
+         "Its findings cannot automatically be applied to every organisation.",
+         "It confirmed the findings of earlier surveys of noise.",
+         "It was based mainly on questionnaires completed by employees.",
+         "It found that employees sent fewer emails after the move."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'A single study… describes particular organisations at a particular time'. The study used electronic sensors, not questionnaires, and email increased rather than fell."
+       },
+       {
+        "n": 39,
+        "q": "The writer mentions a newsroom as an example of",
+        "options": [
+         "an organisation that has adopted activity-based working.",
+         "a job that requires long periods of concentration.",
+         "a place where interruptions are especially costly.",
+         "a workplace where an open layout can be useful."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4: some work 'genuinely benefit[s] from people being close together', such as 'a newsroom approaching a deadline'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion?",
+        "options": [
+         "Remote working will soon make offices unnecessary.",
+         "Office design should be based on the work people actually do.",
+         "The cost of property should be the main factor in office design.",
+         "Activity-based working is the best solution for most companies."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6: 'the shape of an office should follow from an honest analysis of the work that is done in it'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
