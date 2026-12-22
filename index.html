@@ -877,6 +877,12 @@
     .weak-chip.active { background: var(--rose-soft); border-color: var(--rose); color: var(--rose-ink); }
 
     .toast-wrap { position: fixed; right: 18px; bottom: 24px; z-index: 150; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+    .gap-line { display: inline-block; min-width: 72px; border-bottom: 2px solid currentColor; opacity: 0.55; margin: 0 3px; vertical-align: -2px; }
+    @media (max-width: 820px) {
+      /* (7) thông báo nổi nằm trên thanh menu dưới, không che menu */
+      .toast-wrap { left: 12px; right: 12px; bottom: calc(92px + env(safe-area-inset-bottom, 0px)); align-items: center; }
+      .toast-wrap .toast { max-width: 100%; }
+    }
     .toast { background: var(--toast-bg); color: #fff; padding: 10px 15px; border-radius: var(--radius-pill); font-size: 12.5px; font-weight: 600; box-shadow: var(--shadow-lg); }
     .confetti-piece { position: fixed; top: -12px; width: 9px; height: 14px; border-radius: 2px; z-index: 160; pointer-events: none; animation: confettiFall 2s linear forwards; }
     @keyframes confettiFall { to { transform: translateY(105vh) rotate(560deg); opacity: 0; } }
@@ -2039,8 +2045,11 @@
       const daysLeft = Math.max(1, Math.ceil((new Date(`${p.examDate}T08:00:00`) - new Date()) / 86400000));
       const totalHours = Math.round((daysLeft * Number(p.dailyMin)) / 60);
       const recHours = Math.max(40, Math.round(gap * 150));
-      const fText = totalHours < recHours * 0.7 ? 'Cảnh báo áp lực cao' : totalHours < recHours ? 'Cần tăng tốc kỷ luật' : 'Lộ trình lý tưởng';
-      const fTone = totalHours < recHours * 0.7 ? 'rose' : totalHours < recHours ? 'amber' : 'jade';
+      const measured = (state.bandHistory || []).length > 0;
+      const recMin = Math.min(240, Math.ceil(recHours * 60 / daysLeft / 5) * 5);
+      // Nhãn trung tính, có gợi ý cụ thể thay vì phán xét
+      const fText = !measured ? 'Chưa đo trình độ' : totalHours < recHours ? `Gợi ý: ~${recMin} phút/ngày` : 'Đủ thời gian ôn';
+      const fTone = !measured ? 'slate' : totalHours < recHours * 0.7 ? 'amber' : totalHours < recHours ? 'amber' : 'jade';
       const skills = [
         { name: 'Listening', v: p.skills.L, mod: 'Ôn luyện › Listening (lý thuyết dạng bài + đề)' },
         { name: 'Reading', v: p.skills.R, mod: 'Ôn luyện › Reading (T/F/NG, Matching headings…)' },
@@ -2050,11 +2059,11 @@
       const w = Math.max(3, Math.round(daysLeft / 7));
       const w1 = Math.max(1, Math.round(w * 0.35)), w2 = Math.max(1, Math.round(w * 0.35)), w3 = Math.max(1, w - w1 - w2);
       const phases = [
-        { stage: 1, tag: 'Chặng 1', title: `Xây nền (${skills[0].name})`, weeks: `~${w1} tuần`, tasks: [
-          { id: 'ar1', text: `Học lý thuyết các dạng bài ${skills[0].name}`, jump: 'practice', sub: 'theory' },
+        { stage: 1, tag: 'Chặng 1', title: measured ? `Xây nền (${skills[0].name})` : 'Xây nền', weeks: `~${w1} tuần`, tasks: [
+          { id: 'ar1', text: measured ? `Học lý thuyết các dạng bài ${skills[0].name}` : 'Học lý thuyết các dạng bài của kỹ năng yếu nhất', jump: 'practice', sub: 'theory' },
           { id: 'ar2', text: 'Làm 2 phần đề gắn nhãn Chặng 1', jump: 'practice', sub: 'bank' },
           { id: 'ar3', text: 'Học 2 chương học phần chuyên ngành', jump: 'courses' }] },
-        { stage: 2, tag: 'Chặng 2', title: `Bứt phá (${skills[1].name})`, weeks: `~${w2} tuần`, tasks: [
+        { stage: 2, tag: 'Chặng 2', title: measured ? `Bứt phá (${skills[1].name})` : 'Bứt phá', weeks: `~${w2} tuần`, tasks: [
           { id: 'ar4', text: 'Luyện riêng các dạng bài hay sai (xem Sổ lỗi)', jump: 'profile', sub: 'notes' },
           { id: 'ar5', text: 'Làm 1 đề trọn bộ gắn nhãn Chặng 2', jump: 'practice', sub: 'bank' },
           { id: 'ar6', text: 'Studio Nói & Viết: 3 bài mỗi tuần', jump: 'practice', sub: 'studio' }] },
@@ -2063,7 +2072,7 @@
           { id: 'ar8', text: 'Đo lại trình độ, so với lần đầu', diag: true },
           { id: 'ar9', text: 'Ôn nhanh: thuộc đủ 20 flashcard', jump: 'practice', sub: 'quick' }] }
       ];
-      return { avg, target, daysLeft, totalHours, fText, fTone, weakest: skills[0], phases };
+      return { avg, target, daysLeft, totalHours, fText, fTone, weakest: skills[0], phases, measured, recMin };
     }
 
     function updateCountdown() {
@@ -2082,7 +2091,7 @@
 
     function renderAllSummary() {
       const p = state.profile, a = analyze();
-      document.getElementById('header-band-pill').textContent = (typeof currentCefr === 'function' && state.profile.goalExam && state.profile.goalExam !== 'ielts') ? `${currentCefr()} → ${goalLabel()}` : `IELTS ${a.avg.toFixed(1)} → ${a.target.toFixed(1)}`;
+      document.getElementById('header-band-pill').textContent = !a.measured ? `Chưa đo → ${typeof goalLabel === 'function' && state.profile.goalExam ? goalLabel() : 'IELTS ' + a.target.toFixed(1)}` : (typeof currentCefr === 'function' && state.profile.goalExam && state.profile.goalExam !== 'ielts') ? `${currentCefr()} → ${goalLabel()}` : `IELTS ${a.avg.toFixed(1)} → ${a.target.toFixed(1)}`;
       document.getElementById('header-xp').textContent = `★ ${state.xp} XP · ${state.streak} ngày`;
       document.getElementById('side-name').textContent = p.name || 'Ứng viên C1';
       const lvl = Math.floor(state.xp / 100) + 1;
@@ -2101,7 +2110,8 @@
 
       const fb = document.getElementById('diag-feasibility-badge');
       fb.textContent = a.fText; fb.className = `badge badge-${a.fTone}`;
-      document.getElementById('focus-sub').textContent = `Ưu tiên số 1 hôm nay: ${a.weakest.name} (${a.weakest.v.toFixed(1)}) · ${a.weakest.mod}.`;
+      fb.title = a.measured ? `Còn ${a.daysLeft} ngày, khoảng ${a.totalHours} giờ ôn với ${p.dailyMin} phút/ngày.` : 'Hãy đo trình độ để web tính thời gian ôn phù hợp.';
+      document.getElementById('focus-sub').textContent = a.measured ? `Ưu tiên số 1 hôm nay: ${a.weakest.name} (${a.weakest.v.toFixed(1)}) · ${a.weakest.mod}.` : 'Bạn chưa đo trình độ. Bấm 🎯 Đo trình độ (khoảng 15 phút) để web xếp kỹ năng ưu tiên và chặng phù hợp cho bạn.';
 
       document.getElementById('dash-skill-bars').innerHTML = [['Listening', p.skills.L], ['Reading', p.skills.R], ['Writing', p.skills.W], ['Speaking', p.skills.S]].map(([lbl, val]) => {
         const cls = val < a.target - 1.5 ? 'rose' : val < a.target - 0.5 ? 'amber' : '';
@@ -2129,14 +2139,14 @@
             <span style="color:var(--muted); font-size:11.5px;">Quy đổi theo bảng chính thức của Cambridge, chỉ có từ band 5.0 đến 7.5 (dấu — là ngoài bảng). Đây là điểm tương đương để tham khảo, không phải điểm thi Cambridge thật.</span>
           </div>
         </div></div>`;
-      document.getElementById('dash-priority-note').innerHTML = `Ưu tiên cải thiện: <strong>${a.weakest.name} (${a.weakest.v.toFixed(1)})</strong> · Nên tập trung <strong>${a.weakest.mod}</strong>.`;
+      document.getElementById('dash-priority-note').innerHTML = !a.measured ? 'Các thanh trên đang là <strong>giá trị mặc định</strong>, chưa phải trình độ của bạn. Làm bài kiểm tra 4 kỹ năng hoặc nhập chứng chỉ ở <strong>🎯 Đo trình độ</strong> để có số liệu thật.' : `Ưu tiên cải thiện: <strong>${a.weakest.name} (${a.weakest.v.toFixed(1)})</strong> · Nên tập trung <strong>${a.weakest.mod}</strong>.`;
       document.getElementById('kpi-fc').textContent = `${fDone}/20`;
       document.getElementById('kpi-quiz').textContent = `${state.quizBest}/12`;
       document.getElementById('kpi-tests').textContent = Object.keys(state.testResults || {}).length;
       document.getElementById('kpi-mocks').textContent = `${(state.mockHistory || []).length} bài`;
 
       const rg = document.getElementById('roadmap-grid');
-      const curStage = (() => { const g = a.target - a.avg; return g > 1.5 ? 1 : g > 0.5 ? 2 : 3; })();
+      const curStage = !a.measured ? 0 : (() => { const g = a.target - a.avg; return g > 1.5 ? 1 : g > 0.5 ? 2 : 3; })();
       rg.innerHTML = a.phases.map(ph => `<article class="card" style="${ph.stage === curStage ? 'border:2px solid var(--primary);' : ''}"><div style="display:flex; justify-content:space-between; margin-bottom:6px; gap:6px; flex-wrap:wrap;"><span class="badge badge-jade">${ph.tag}</span>${ph.stage === curStage ? '<span class="badge badge-amber">Bạn đang ở đây</span>' : ''}<span style="font-size:11.5px; color:var(--muted);">${ph.weeks}</span></div><h3 class="card-title" style="font-size:16.5px;">${ph.title}</h3><div class="check-list">${ph.tasks.map(t => { const c = !!state.checkedTasks[t.id]; return `<div class="check-item ${c ? 'checked' : ''}" style="align-items:center;"><input type="checkbox" data-task="${t.id}" ${c ? 'checked' : ''} aria-label="Đánh dấu hoàn thành"/><span style="flex:1;">${t.text}</span><button type="button" class="btn btn-soft btn-sm" style="padding:3px 9px;" data-go="${t.id}" title="Đi tới">→</button></div>`; }).join('')}</div></article>`).join('');
       rg.querySelectorAll('[data-go]').forEach(btn => btn.addEventListener('click', () => { const t = a.phases.flatMap(x => x.tasks).find(x => x.id === btn.dataset.go); if (t.diag) document.querySelector('[data-open-diag]').click(); else { switchTab(t.jump, t.sub); if (t.jump === 'practice' && typeof initLearningSub === 'function') initLearningSub(t.sub); if (t.jump === 'courses') renderCourses(); if (t.jump === 'exam') renderMock(); } }));
       rg.querySelectorAll('input').forEach(cb => cb.addEventListener('change', e => { state.checkedTasks[e.target.dataset.task] = e.target.checked; saveState(); if (e.target.checked) addXP(10, 'Xong 1 nhiệm vụ!'); else renderAllSummary(); }));
@@ -3179,11 +3189,13 @@
     }
     function md(t) {
       return esc(t == null ? '' : t)
+        .replace(/_{3,}/g, '\u0001')
         .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
         .replace(/__(.+?)__/g, '<u>$1</u>')
         .replace(/\*(\S(?:.*?\S)?)\*/g, '<em>$1</em>')
         .replace(/`(.+?)`/g, '<code>$1</code>')
-        .replace(/\n/g, '<br>');
+        .replace(/\n/g, '<br>')
+        .replace(/\u0001/g, '<span class="gap-line" aria-label="chỗ trống"></span>');
     }
     function loadErr(e) {
       const local = location.protocol === 'file:';
@@ -3339,7 +3351,7 @@
       if (!TP) return;
       const sec = TP.limit ? Math.max(0, TP.limit - Math.floor((Date.now() - TP.start) / 1000)) : Math.floor((Date.now() - TP.start) / 1000);
       document.getElementById('tp-timer').textContent = `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
-      if (TP.limit && sec === 0 && !TP.submitted) { toast('Hết giờ — hệ thống tự nộp bài.'); submitTP(); }
+      if (TP.limit && sec === 0 && !TP.submitted) { toast('Hết giờ — hệ thống tự nộp bài.'); submitTP(true); }
     }
     function closeTP(force) {
       if (TP && !TP.submitted && !force && !confirm('Thoát bây giờ sẽ không lưu bài đang làm. Thoát?')) return;
@@ -3506,10 +3518,24 @@
     const IELTS_R = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [0, 2.5]];
     const bandFrom = (tbl, raw, total) => { const scaled = total === 40 ? raw : Math.round(raw * 40 / total); return tbl.find(([min]) => scaled >= min)[1]; };
 
-    function submitTP() {
+    function answeredStats() {
+      let answered = 0, total = 0;
+      TP.blocks.forEach(blk => (blk.groups || []).forEach(g => g.items.forEach(it => {
+        const n = Array.isArray(it.n) ? it.n.length : 1, a = readAnswer(itemKey(it), g);
+        total += n;
+        if (Array.isArray(a)) answered += Math.min(n, a.length); else if (String(a ?? '').trim()) answered += n;
+      })));
+      return { answered, total };
+    }
+    function submitTP(force) {
       if (!TP || TP.submitted) return;
       if (TP.skill === 'writing') return finishWriting();
       if (TP.skill === 'speaking') return finishSpeaking();
+      const st = answeredStats();
+      if (!force) {
+        if (st.answered === 0 && !confirm('Bạn chưa trả lời câu nào. Vẫn nộp để xem đáp án và giải thích?\n(Bài trống không được cộng XP, không ghi vào Sổ lỗi và không cập nhật band.)')) return;
+        if (st.answered > 0 && st.answered < st.total && !confirm(`Bạn đã trả lời ${st.answered}/${st.total} câu, còn ${st.total - st.answered} câu bỏ trống. Nộp bài bây giờ?`)) return;
+      }
       TP.submitted = true;
       if (TP.stopAudio) TP.stopAudio();
       let marks = 0, max = 0; const wrong = [];
@@ -3519,7 +3545,8 @@
           const k = itemKey(it), ans = readAnswer(k, g), r = gradeItem(it, g, ans);
           marks += Math.max(0, r.marks); max += r.max;
           const box = inner.querySelector(`[data-item="${CSS.escape(k)}"]`);
-          if (r.marks < r.max) wrong.push({ k, shown: r.shown, ans: Array.isArray(ans) ? ans.join(', ') : String(ans ?? '').trim(), q: box ? (box.innerText || '').trim().split('\n')[0].slice(0, 160) : `Câu ${it.n || ''}` });
+          const blank = Array.isArray(ans) ? !ans.length : !String(ans ?? '').trim();
+          if (r.marks < r.max && !blank) wrong.push({ k, shown: r.shown, ans: Array.isArray(ans) ? ans.join(', ') : String(ans ?? '').trim(), q: box ? (box.innerText || '').trim().split('\n')[0].slice(0, 160) : `Câu ${it.n || ''}` });
           if (box) {
             box.classList.add(r.marks === r.max ? 'ok' : 'bad');
             box.querySelector(`[data-feed="${CSS.escape(k)}"]`).innerHTML = `${r.marks === r.max ? '✔ Đúng' : `✘ Đáp án: <strong>${esc(r.shown)}</strong>`}${it.explain ? `<br>${md(it.explain)}` : ''}`;
@@ -3533,19 +3560,23 @@
       const band = isIelts ? bandFrom(TP.skill === 'listening' ? IELTS_L : IELTS_R, marks, max) : null;
       const pct = max ? Math.round(marks / max * 100) : 0;
       const logged = logWrongAnswers(wrong);
-      saveResult({ score: marks, total: max, band, pct });
+      const enough = st.answered >= Math.ceil(st.total * 0.7);
+      const bandShown = enough ? band : null;
+      saveResult({ score: marks, total: max, band: bandShown, pct, answered: st.answered });
       if (logged) toast(`Đã ghi ${logged} câu sai vào Sổ ghi chép.`);
       const sum = document.createElement('div');
       sum.className = 'tp-block';
-      sum.innerHTML = `<h3 style="font-size:18px;">Kết quả: ${marks}/${max} (${pct}%)${band != null ? ` · Band ước tính <span style="color:var(--primary);">${band.toFixed(1)}</span>` : ''}</h3>
+      sum.innerHTML = `<h3 style="font-size:18px;">Kết quả: ${marks}/${max} (${pct}%)${bandShown != null ? ` · Band ước tính <span style="color:var(--primary);">${band.toFixed(1)}</span>` : ''}</h3>
         <p style="font-size:12.5px; color:var(--muted); margin-top:4px;">${band != null ? 'Quy đổi theo bảng điểm thô → band thường dùng cho IELTS Academic; mỗi kỳ thi thật có bảng riêng nên chỉ để tham khảo.' : TP.exam === 'cambridge' ? 'Cambridge quy đổi điểm theo thang Cambridge English Scale riêng cho từng kỳ; ở đây hiển thị tỉ lệ đúng để theo dõi tiến bộ.' : 'Kết quả luyện theo dạng được lưu vào hồ sơ.'} Xem giải thích từng câu bên dưới.</p>
-        ${band != null ? `<button class="btn btn-soft btn-sm" style="margin-top:10px;" id="tp-push">Cập nhật band ${TP.skill === 'listening' ? 'Listening' : 'Reading'} vào hồ sơ</button>` : ''}`;
+        ${st.answered < st.total ? `<p style="font-size:12.5px; margin-top:6px;">Bạn đã trả lời <strong>${st.answered}/${st.total}</strong> câu; ${st.total - st.answered} câu bỏ trống được tính sai nhưng <strong>không</strong> ghi vào Sổ lỗi.</p>` : ''}
+        ${band != null && !enough ? `<p style="font-size:12.5px; margin-top:6px; color:var(--muted);">Cần trả lời ít nhất 70% số câu thì kết quả mới đủ tin cậy để cập nhật band vào hồ sơ.</p>` : ''}
+        ${band != null && enough ? `<button class="btn btn-soft btn-sm" style="margin-top:10px;" id="tp-push">Cập nhật band ${TP.skill === 'listening' ? 'Listening' : 'Reading'} vào hồ sơ</button>` : ''}`;
       inner.prepend(sum);
       const pushBtn = document.getElementById('tp-push');
       if (pushBtn) pushBtn.onclick = () => { state.profile.skills[TP.skill === 'listening' ? 'L' : 'R'] = band; recordBands('Ôn luyện: ' + document.getElementById('tp-title').textContent); saveState(); updateCountdown(); renderAllSummary(); toast('Đã cập nhật hồ sơ!'); pushBtn.disabled = true; };
       document.getElementById('tp-submit').style.display = 'none';
       document.querySelector('.tp-body').scrollTop = 0;
-      addXP(TP.typePractice ? 15 : 30, 'Hoàn thành ' + (TP.typePractice ? 'bài luyện dạng' : 'phần thi'));
+      if (st.answered > 0) addXP(Math.max(3, Math.round((TP.typePractice ? 15 : 30) * st.answered / st.total)), 'Hoàn thành ' + (TP.typePractice ? 'bài luyện dạng' : 'phần thi'));
     }
     function saveResult(r) {
       const key = TP.typePractice ? TP.testId : `${TP.testId}:${TP.skill}`;
