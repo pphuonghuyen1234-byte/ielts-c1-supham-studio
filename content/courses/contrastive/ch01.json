@@ -1,0 +1,344 @@
+{
+ "title_en": "Contrastive analysis and language transfer",
+ "title_vi": "Phân tích đối chiếu và chuyển di ngôn ngữ",
+ "objectives": [
+  {
+   "en": "Define contrastive linguistics, distinguish it from historical-comparative linguistics and typology, and explain the role of the tertium comparationis.",
+   "vi": "Định nghĩa ngôn ngữ học đối chiếu, phân biệt với ngôn ngữ học so sánh – lịch sử và loại hình học, đồng thời giải thích vai trò của cơ sở so sánh chung (tertium comparationis)."
+  },
+  {
+   "en": "Compare the strong and weak versions of the Contrastive Analysis Hypothesis (CAH) and identify their historical roots and limitations.",
+   "vi": "So sánh phiên bản mạnh và phiên bản yếu của Giả thuyết Phân tích đối chiếu (CAH), đồng thời chỉ ra nguồn gốc lịch sử và những hạn chế của từng phiên bản."
+  },
+  {
+   "en": "Classify types of cross-linguistic influence — positive transfer, negative transfer, avoidance, and overproduction — using authentic English–Vietnamese examples.",
+   "vi": "Phân loại các dạng ảnh hưởng liên ngôn ngữ — chuyển di tích cực, chuyển di tiêu cực, né tránh và sản sinh quá mức — thông qua các ví dụ Anh – Việt thực tế."
+  },
+  {
+   "en": "Apply a four-step contrastive comparison procedure responsibly in lesson planning and classroom feedback for Vietnamese learners of English.",
+   "vi": "Vận dụng quy trình bốn bước của phân tích đối chiếu một cách có chọn lọc vào việc soạn bài và phản hồi trên lớp cho người học tiếng Anh tại Việt Nam."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. What is contrastive linguistics?",
+   "h_vi": "1. Ngôn ngữ học đối chiếu là gì?",
+   "en": "**Contrastive linguistics** (often called **contrastive analysis**, or **CA**) is the systematic, **synchronic** comparison of two or more languages to describe their similarities and differences at a given point in time (James, 1980). Unlike **historical-comparative linguistics**, which compares related languages *diachronically* to trace shared ancestry, contrastive analysis works even when two languages belong to completely different families — such as **English** (Indo-European, Germanic) and **Vietnamese** (Austroasiatic). It also differs from **linguistic typology**, which surveys dozens or hundreds of languages to establish universal structural types, whereas CA usually focuses closely on a specific language pair.\n\nJames (1980) distinguishes **theoretical** CA from **applied** CA. Theoretical CA develops neutral frameworks to state *how* and *why* two languages align or diverge. Applied CA draws on those findings to address real-world tasks — most importantly second-language teaching, syllabus design, materials development, and translation. Both branches depend on a crucial methodological principle known as the **tertium comparationis** (literally, 'the third element of comparison'): a shared, language-neutral basis — such as meaning, communicative function, or a semantic category — that ensures we are comparing genuinely equivalent items rather than superficial forms.",
+   "vi": "**Ngôn ngữ học đối chiếu** (thường gọi là **phân tích đối chiếu**, viết tắt **CA**) là việc so sánh một cách có hệ thống và mang tính **đồng đại** hai hay nhiều ngôn ngữ nhằm mô tả những điểm tương đồng và khác biệt của chúng tại một thời điểm xác định (James, 1980). Khác với **ngôn ngữ học so sánh – lịch sử**, vốn so sánh các ngôn ngữ cùng họ theo trục *lịch đại* để truy tìm nguồn gốc chung, phân tích đối chiếu hoàn toàn có thể áp dụng cho hai ngôn ngữ thuộc những ngữ hệ khác hẳn nhau — như **tiếng Anh** (ngữ hệ Ấn – Âu, nhánh Giéc-manh) và **tiếng Việt** (ngữ hệ Nam Á). Nó cũng khác với **loại hình học ngôn ngữ**, vốn khảo sát hàng chục đến hàng trăm ngôn ngữ để thiết lập các kiểu loại cấu trúc phổ quát, trong khi CA thường tập trung sâu vào một cặp ngôn ngữ cụ thể.\n\nJames (1980) phân biệt CA **lý thuyết** và CA **ứng dụng**. CA lý thuyết xây dựng các khung phân tích trung lập để chỉ ra hai ngôn ngữ giống và khác nhau *như thế nào* và *vì sao*. CA ứng dụng khai thác những kết quả đó cho các nhiệm vụ thực tiễn — quan trọng nhất là giảng dạy ngoại ngữ, thiết kế chương trình, biên soạn giáo trình và dịch thuật. Cả hai nhánh đều dựa trên một nguyên tắc phương pháp luận cốt lõi gọi là **tertium comparationis** (**cơ sở so sánh chung**, nghĩa đen là 'yếu tố so sánh thứ ba'): một nền tảng trung lập dùng chung cho cả hai ngôn ngữ — chẳng hạn nghĩa biểu đạt, chức năng giao tiếp hoặc phạm trù ngữ nghĩa — nhằm bảo đảm ta đang đối chiếu những hiện tượng thực sự tương đương chứ không phải các hình thức bề mặt giống nhau ngẫu nhiên.",
+   "examples": [
+    "Using *making a polite request* as the tertium comparationis lets us compare English modal patterns (*Could you open the window?*) with Vietnamese particle patterns (*Bạn mở cửa sổ giúp mình nhé?*).",
+    "Using *expressing a state* lets us compare English copula + adjective (*The room is cold*) with Vietnamese stative predicate (*Căn phòng lạnh*).",
+    "Comparing English and Vietnamese purely on surface form (e.g., searching for a Vietnamese equivalent of auxiliary *do* in questions) fails because Vietnamese does not use *do*-support."
+   ]
+  },
+  {
+   "h_en": "2. The Contrastive Analysis Hypothesis: strong and weak versions",
+   "h_vi": "2. Giả thuyết Phân tích đối chiếu: phiên bản mạnh và yếu",
+   "en": "Contrastive analysis rose to prominence in language teaching through the work of Robert Lado (1957), who argued in *Linguistics Across Cultures* that learners tend to transfer the forms and meanings of their native language (L1) into the foreign language (L2). Rooted in structural linguistics and behaviourist psychology (which viewed language learning as habit formation), the **Contrastive Analysis Hypothesis (CAH)** claimed that elements similar to a learner's native language would be easy to learn, whereas elements that differed would be difficult and prone to error.\n\nEmpirical classroom research soon revealed that this claim was too absolute: some major L1–L2 differences caused surprisingly few errors, while many actual learner mistakes did not come from the L1 at all. Reviewing the debate, Ronald Wardhaugh (1970) distinguished two versions of the CAH. The **strong version** (predictive) claims that a linguist can predict *in advance* which areas will be easy or difficult simply by comparing L1 and L2 descriptions. The **weak version** (diagnostic or explanatory) makes a more modest and realistic claim: CA cannot reliably forecast every learner error before teaching begins, but it provides a valuable tool for explaining *observed* errors after the fact by checking whether L1 knowledge has influenced the learner's output.",
+   "vi": "Phân tích đối chiếu vươn lên giữ vị trí nổi bật trong giảng dạy ngoại ngữ nhờ công trình *Linguistics Across Cultures* của Robert Lado (1957). Ông lập luận rằng người học có xu hướng chuyển di hình thức và ý nghĩa của tiếng mẹ đẻ (L1) sang ngôn ngữ đích (L2). Bắt nguồn từ ngôn ngữ học cấu trúc và tâm lý học hành vi (vốn xem việc học ngôn ngữ là quá trình hình thành thói quen), **Giả thuyết Phân tích đối chiếu (CAH)** khẳng định rằng những yếu tố tương đồng với tiếng mẹ đẻ sẽ dễ học, còn những yếu tố khác biệt sẽ gây khó khăn và dễ dẫn đến lỗi.\n\nTuy nhiên, các nghiên cứu thực nghiệm trong lớp học nhanh chóng cho thấy khẳng định đó quá tuyệt đối: một số khác biệt lớn giữa L1 và L2 lại gây rất ít lỗi, trong khi nhiều lỗi thực tế của người học hoàn toàn không bắt nguồn từ tiếng mẹ đẻ. Khi xem xét lại cuộc tranh luận này, Ronald Wardhaugh (1970) đã phân biệt hai phiên bản của CAH. **Phiên bản mạnh** (có tính dự báo) cho rằng nhà ngôn ngữ có thể dự đoán *trước* những điểm dễ hay khó chỉ bằng cách so sánh mô tả hai hệ thống L1 và L2. **Phiên bản yếu** (có tính chẩn đoán hay giải thích) đưa ra nhận định khiêm tốn và thực tế hơn: CA không thể dự báo chắc chắn mọi lỗi trước khi giảng dạy, nhưng lại là công cụ hữu ích để giải thích các lỗi *đã quan sát được* sau khi người học sản sinh ngôn ngữ, bằng cách kiểm tra xem kiến thức L1 có chi phối đầu ra của họ hay không.",
+   "examples": [
+    "Strong-version prediction (often too rigid): Because Vietnamese has no articles (*a/an/the*), every Vietnamese learner should fail to acquire English articles equally — yet learners progress at different rates and make distinct overgeneralisation errors as well.",
+    "Weak-version explanation (useful in practice): When a learner repeatedly writes *She very tired*, the teacher recognises a likely L1 link to Vietnamese *Cô ấy rất mệt*, where adjectives act as predicates without a copula verb."
+   ]
+  },
+  {
+   "h_en": "3. Language transfer and cross-linguistic influence",
+   "h_vi": "3. Chuyển di ngôn ngữ và ảnh hưởng liên ngôn ngữ",
+   "en": "In his landmark synthesis, Terence Odlin (1989) defines **language transfer** as \"the influence resulting from similarities and differences between the target language and any other language that has been previously (and perhaps imperfectly) acquired.\" Notice two important ideas in this definition: transfer is not merely negative, and it can involve *any* previously known language (for example, an ethnic-minority student in Vietnam who learns Vietnamese as L2 and English as L3, or a university student who also knows French or Japanese). Many researchers today prefer the broader term **cross-linguistic influence (CLI)** because it avoids behaviourist assumptions of mechanical habit copying and captures subtler effects — including **avoidance**, **overproduction**, and even **reverse transfer** (when L2 habits start affecting a speaker's L1).\n\nFor classroom teachers, four patterns of CLI are especially important:\n\n- **Positive transfer**: When L1 and L2 share a pattern, prior knowledge accelerates learning (for instance, basic Subject–Verb–Object word order in simple declarative clauses).\n- **Negative transfer (interference)**: When an L1 pattern diverges from the L2 target and leads to non-target forms or misinterpretation (for instance, transferring Vietnamese topic–comment phrasing or lexical collocations word for word).\n- **Avoidance (underproduction)**: When learners sense that an L2 structure is unfamiliar or risky and deliberately use a simpler substitute instead, making an error invisible on the surface.\n- **Overproduction**: When learners lean too heavily on a familiar or easy pattern, causing their speech or writing to sound repetitive or unnatural even when each sentence is grammatically accurate.",
+   "vi": "Trong công trình tổng hợp kinh điển của mình, Terence Odlin (1989) định nghĩa **chuyển di ngôn ngữ** là \"ảnh hưởng nảy sinh từ những điểm tương đồng và khác biệt giữa ngôn ngữ đích và bất kỳ ngôn ngữ nào khác đã được tiếp thu trước đó (có thể chưa hoàn chỉnh).\" Cần lưu ý hai ý quan trọng trong định nghĩa này: chuyển di không chỉ mang nghĩa tiêu cực, và nó có thể liên quan đến *bất kỳ* ngôn ngữ nào người học đã biết trước đó (ví dụ, một học sinh dân tộc thiểu số ở Việt Nam học tiếng Việt như L2 và tiếng Anh như L3, hoặc một sinh viên biết thêm tiếng Pháp hay tiếng Nhật). Nhiều nhà nghiên cứu ngày nay ưa chuộng thuật ngữ rộng hơn là **ảnh hưởng liên ngôn ngữ (CLI)** vì nó thoát khỏi giả định hành vi luận về việc sao chép thói quen một cách máy móc và bao quát được các hiện tượng tinh vi hơn — bao gồm **né tránh**, **sản sinh quá mức**, thậm chí **chuyển di ngược** (khi thói quen L2 bắt đầu tác động trở lại L1).\n\nĐối với giáo viên đứng lớp, có bốn mô thức CLI đặc biệt quan trọng:\n\n- **Chuyển di tích cực**: Khi L1 và L2 chia sẻ một cấu trúc tương đồng, kiến thức sẵn có giúp đẩy nhanh quá trình học (chẳng hạn trật tự từ Chủ ngữ – Vị ngữ – Tân ngữ [SVO] cơ bản trong câu trần thuật đơn giản).\n- **Chuyển di tiêu cực (giao thoa)**: Khi cấu trúc L1 khác với chuẩn L2 và dẫn đến hình thức lệch chuẩn hoặc hiểu sai (chẳng hạn chuyển nguyên xi lối diễn đạt chủ đề – thuyết minh hoặc kết hợp từ tiếng Việt sang tiếng Anh).\n- **Né tránh (sản sinh ít)**: Khi người học cảm nhận một cấu trúc L2 là xa lạ hoặc rủi ro nên chủ động dùng cấu trúc đơn giản hơn để thay thế, khiến khó khăn không hiện rõ dưới dạng lỗi sai.\n- **Sản sinh quá mức**: Khi người học bám quá chặt vào một mẫu câu quen thuộc hoặc dễ nhớ, khiến bài nói hay bài viết trở nên lặp lại và kém tự nhiên dù từng câu riêng lẻ đều đúng ngữ pháp.",
+   "examples": [
+    "Positive transfer: *My sister likes coffee.* / *Chị tôi thích cà phê.* (parallel SVO order)",
+    "Negative transfer (lexical): *I want to **open** the light.* ← *Tôi muốn **mở** đèn.* (target: *turn on the light*)",
+    "Avoidance: A student consistently writes two short sentences (*I met a woman. She teaches English.*) instead of a relative clause (*I met a woman who teaches English.*)."
+   ]
+  },
+  {
+   "h_en": "4. Factors shaping transfer and the limits of CA",
+   "h_vi": "4. Các yếu tố chi phối chuyển di và giới hạn của phân tích đối chiếu",
+   "en": "Contrastive differences create *potential* for transfer, not a guarantee of error. Odlin (1989) and subsequent second-language acquisition research (e.g., Gass & Selinker, 2008) show that whether transfer actually happens depends on several interacting factors:\n\n- **Perceived language distance (psychotypology)**: English and Vietnamese differ markedly in phonology, morphology, and writing heritage. Large typological distance can make learners cautious about copying obvious grammatical endings, yet lexical, semantic, and pragmatic transfer still occurs readily whenever learners mentally translate meanings.\n- **Proficiency level**: Overt grammatical and lexical transfer is usually most frequent at beginner and lower-intermediate levels, when learners still rely on L1 resources to fill gaps. However, subtle pragmatic, collocational, and discourse transfer can persist into advanced proficiency.\n- **Markedness and universal patterns**: Simpler, widely attested (**unmarked**) structures tend to be transferred more readily and acquired earlier than complex, language-specific (**marked**) structures.\n- **Input and learning environment**: In foreign-language (EFL) contexts like Vietnam, learners have limited daily English input outside class and often share the same L1 with classmates and teachers. This shared environment can reinforce collective classroom transfer unless learners receive rich, varied input and meaningful practice.\n\nThis reminds pre-service teachers of the central **limit** of classical CA: comparing two languages on paper cannot capture learner motivation, processing constraints, developmental sequences, or teaching-induced habits. Errors that originate inside the L2 itself (such as *buyed* for *bought*) are **intralingual** or developmental, not L1 transfer — a distinction you will explore in depth in Chapter 6.",
+   "vi": "Sự khác biệt đối chiếu chỉ tạo ra *tiềm năng* chuyển di chứ không chắc chắn dẫn tới lỗi. Odlin (1989) cùng các nghiên cứu tiếp thu ngôn ngữ thứ hai sau này (chẳng hạn Gass & Selinker, 2008) cho thấy việc chuyển di có thực sự xảy ra hay không phụ thuộc vào nhiều yếu tố tương tác lẫn nhau:\n\n- **Khoảng cách ngôn ngữ cảm nhận (loại hình học tâm lý)**: Tiếng Anh và tiếng Việt khác biệt rõ rệt về ngữ âm, hình thái học và truyền thống chữ viết. Khoảng cách loại hình lớn có thể khiến người học dè dặt khi sao chép các phụ tố ngữ pháp hiển nhiên, nhưng chuyển di từ vựng, ngữ nghĩa và dụng học vẫn diễn ra rất mạnh mỗi khi người học dịch nghĩa trong đầu.\n- **Trình độ năng lực**: Chuyển di ngữ pháp và từ vựng dễ nhận thấy nhất ở trình độ sơ cấp và trung cấp thấp, khi người học còn dựa nhiều vào nguồn lực L1 để bù đắp khoảng trống kiến thức. Tuy vậy, những dạng chuyển di tinh vi ở bình diện dụng học, kết hợp từ và diễn ngôn vẫn có thể kéo dài tới trình độ cao.\n- **Tính đánh dấu và các xu hướng phổ quát**: Những cấu trúc đơn giản, phổ biến rộng rãi (**không đánh dấu**) thường được chuyển di dễ hơn và tiếp thu sớm hơn những cấu trúc phức tạp, đặc thù của riêng một ngôn ngữ (**có đánh dấu**).\n- **Ngữ liệu đầu vào và môi trường học tập**: Trong bối cảnh học tiếng Anh như ngoại ngữ (EFL) tại Việt Nam, người học ít cơ hội tiếp xúc tiếng Anh tự nhiên ngoài lớp học và thường dùng chung tiếng mẹ đẻ với bạn học lẫn giáo viên. Môi trường đồng nhất này có thể vô tình củng cố những thói quen chuyển di tập thể nếu thiếu đầu vào phong phú và giao tiếp thực chất.\n\nĐiều này nhắc nhở sinh viên sư phạm về **giới hạn** cốt lõi của CA cổ điển: việc đặt hai ngôn ngữ cạnh nhau trên giấy không thể nắm bắt được động cơ học tập, giới hạn xử lý nhận thức, trình tự phát triển tự nhiên hay thói quen phát sinh từ chính cách dạy. Những lỗi bắt nguồn từ nội tại hệ thống tiếng Anh (như *buyed* thay vì *bought*) là lỗi **nội ngôn ngữ** hay lỗi phát triển, không phải chuyển di từ L1 — sự phân biệt này sẽ được khảo sát chuyên sâu ở Chương 6."
+  },
+  {
+   "h_en": "5. The four steps of a contrastive comparison",
+   "h_vi": "5. Bốn bước trong một nghiên cứu đối chiếu",
+   "en": "How do you conduct a clear, disciplined contrastive comparison between English and Vietnamese without falling into vague impressions? Adapting the classical procedure outlined in James (1980), we follow four steps:\n\n1. **Selection**: Choose a specific, pedagogically useful linguistic feature — such as expressing states, forming yes/no questions, making apologies, or using a particular verb pattern. Keep the scope narrow enough to compare accurately.\n2. **Description**: Describe the feature separately in English and in Vietnamese using consistent grammatical terminology and reliable examples. Neither language should be judged as 'simpler', 'more logical', or 'lacking' what the other has.\n3. **Comparison (juxtaposition)**: Align the two descriptions against a shared *tertium comparationis* (meaning or function) to classify what is equivalent, what overlaps partially, and what is present in one language but absent in the other.\n4. **Prediction and pedagogical verification**: State reasonable hypotheses about potential positive transfer, negative transfer, or avoidance — then *verify* those hypotheses against real samples of Vietnamese learners' speaking and writing before turning them into teaching priorities.\n\nApplying these steps briefly to **expressing a state with an adjective**: English requires a linking verb (*be*) between subject and adjective (*She **is** busy*), whereas Vietnamese allows the adjective to function directly as a stative predicate without a copula (*Cô ấy bận*; inserting *là* here would be ungrammatical). Step 4 therefore predicts omission of *be* in early learner writing (**She busy**), which classroom data in Vietnam frequently confirms.",
+   "vi": "Làm thế nào để tiến hành một đối chiếu Anh – Việt rõ ràng, chặt chẽ mà không sa vào những nhận xét cảm tính? Dựa trên quy trình cổ điển được trình bày trong James (1980), ta thực hiện theo bốn bước:\n\n1. **Lựa chọn**: Chọn một hiện tượng ngôn ngữ cụ thể và có giá trị sư phạm — chẳng hạn cách diễn đạt trạng thái, cấu tạo câu hỏi có/không, lời xin lỗi hoặc một mẫu động từ nhất định. Giới hạn phạm vi vừa đủ hẹp để có thể so sánh chính xác.\n2. **Mô tả**: Mô tả hiện tượng đó riêng biệt ở tiếng Anh và tiếng Việt bằng cùng một hệ thuật ngữ ngữ pháp nhất quán và ví dụ đáng tin cậy. Không nên đánh giá ngôn ngữ nào 'đơn giản hơn', 'lô-gíc hơn' hay 'thiếu thốn' khi so với ngôn ngữ kia.\n3. **So sánh (đặt đối chiếu)**: Đặt hai bản mô tả cạnh nhau dựa trên *tertium comparationis* dùng chung (nghĩa hoặc chức năng) để phân loại điểm tương đương hoàn toàn, điểm giao thoa một phần và điểm chỉ có ở một ngôn ngữ.\n4. **Dự đoán và kiểm chứng sư phạm**: Đưa ra những giả thuyết hợp lý về khả năng chuyển di tích cực, chuyển di tiêu cực hoặc né tránh — sau đó *kiểm chứng* chúng trên dữ liệu nói và viết thực tế của học sinh Việt Nam trước khi biến thành trọng tâm giảng dạy.\n\nÁp dụng nhanh bốn bước này cho chức năng **diễn đạt trạng thái bằng tính từ**: tiếng Anh bắt buộc có hệ từ (*be*) giữa chủ ngữ và tính từ (*She **is** busy*), trong khi tiếng Việt cho phép tính từ đảm nhiệm trực tiếp vai trò vị ngữ trạng thái mà không cần hệ từ (*Cô ấy bận*; chêm *là* vào đây sẽ sai ngữ pháp). Vì vậy Bước 4 dự đoán người học sơ cấp dễ lược bỏ *be* (**She busy**), điều thường xuyên được xác nhận qua bài viết thực tế trên lớp tại Việt Nam."
+  },
+  {
+   "h_en": "6. Contrastive awareness for English teachers in Vietnam",
+   "h_vi": "6. Nhận thức đối chiếu dành cho giáo viên tiếng Anh ở Việt Nam",
+   "en": "Most English teachers in Vietnamese schools share Vietnamese as their L1 with their students. Rather than viewing this shared background purely as an obstacle, **contrastive awareness** turns it into a distinct pedagogical strength. Teachers who understand both systems can diagnose *why* a mistake occurs, design targeted noticing prompts instead of vague corrections, and recognise when an apparent 'error' reflects an intelligent strategy of drawing on prior linguistic knowledge.\n\nAt the same time, contrastive awareness must stay balanced. It should **support** communicative teaching — not turn every lesson back into word-for-word grammar translation. In practice, a teacher might highlight a key contrast for two minutes at the moment learners actually need it, celebrate positive transfer to build confidence, and then return immediately to meaningful English practice. Throughout the rest of this course, you will apply the concepts from this chapter across core domains of English and Vietnamese: **sound systems** (Chapter 2), **morphology** (Chapter 3), **noun phrases, articles, and classifiers** (Chapter 4), **tense and time expression** (Chapter 5), and **systematic error analysis in Vietnamese classrooms** (Chapter 6).",
+   "vi": "Đa số giáo viên tiếng Anh trong các trường phổ thông Việt Nam dùng chung tiếng mẹ đẻ là tiếng Việt với học sinh của mình. Thay vì chỉ coi nền tảng chung này là rào cản, **nhận thức đối chiếu** sẽ biến nó thành một lợi thế sư phạm rõ rệt. Giáo viên hiểu vững cả hai hệ thống ngôn ngữ có thể chẩn đoán *vì sao* một lỗi xuất hiện, thiết kế gợi ý giúp học sinh tự nhận ra quy luật thay vì sửa lỗi mơ hồ, và nhận thấy khi nào một 'lỗi' bề mặt thực chất phản ánh chiến lược chủ động vận dụng vốn ngôn ngữ sẵn có của người học.\n\nĐồng thời, nhận thức đối chiếu cần được giữ ở mức cân bằng. Nó phải **hỗ trợ** đường hướng giao tiếp — chứ không biến mọi tiết học quay về lối dịch từng từ của phương pháp ngữ pháp – dịch. Trên thực tế, giáo viên có thể chỉ ra một điểm đối chiếu then chốt trong khoảng hai phút đúng vào lúc học sinh thực sự cần, ghi nhận chuyển di tích cực để củng cố sự tự tin, rồi quay lại ngay với các hoạt động thực hành tiếng Anh có ý nghĩa. Trong phần còn lại của học phần này, bạn sẽ vận dụng các khái niệm nền tảng của chương này vào những lĩnh vực trọng tâm giữa tiếng Anh và tiếng Việt: **hệ thống âm thanh** (Chương 2), **hình thái học** (Chương 3), **cụm danh từ, mạo từ và loại từ** (Chương 4), **thì và biểu đạt thời gian** (Chương 5), và **phân tích lỗi có hệ thống trong lớp học Việt Nam** (Chương 6)."
+  }
+ ],
+ "table": {
+  "caption": "Types of cross-linguistic influence · Các dạng ảnh hưởng liên ngôn ngữ",
+  "head": [
+   "Type / Dạng",
+   "What happens / Bản chất",
+   "English–Vietnamese example / Ví dụ Anh – Việt",
+   "Teaching response / Gợi ý sư phạm"
+  ],
+  "rows": [
+   [
+    "Positive transfer (chuyển di tích cực)",
+    "Shared L1–L2 pattern facilitates comprehension or production",
+    "*Lan bought a book.* ↔ *Lan đã mua một quyển sách.* (SVO word order)",
+    "Point out the parallel explicitly to build early confidence"
+   ],
+   [
+    "Negative transfer — syntax (chuyển di tiêu cực – cú pháp)",
+    "Divergent L1 structure leads to non-target grammar",
+    "*She very tall.* ← *Cô ấy rất cao.* (missing copula *be*); *I very like music.* ← *Tôi rất thích nhạc.*",
+    "Use brief side-by-side noticing before controlled and free practice"
+   ],
+   [
+    "Negative transfer — lexis (chuyển di tiêu cực – từ vựng)",
+    "Literal L1–L2 translation creates odd collocations",
+    "*open the light* ← *mở đèn*; *drink medicine* ← *uống thuốc* (target: *turn on*, *take*)",
+    "Teach verbs in full collocations/chunks rather than isolated word lists"
+   ],
+   [
+    "Pragmatic transfer (chuyển di dụng học)",
+    "L1 politeness, greeting, or refusal norms are carried into L2",
+    "Greeting a friend with *Have you eaten yet?* ← *Ăn cơm chưa?*; deflecting praise with *No, my English is bad*",
+    "Discuss cultural intent without judging L1 norms as incorrect"
+   ],
+   [
+    "Avoidance (né tránh)",
+    "Unfamiliar L2 structure is replaced by a simpler safe form",
+    "Avoiding relative clauses or passives in essays, writing chains of short SVO sentences instead",
+    "Provide low-risk scaffolding and model the target structure in context"
+   ],
+   [
+    "Overproduction (sản sinh quá mức)",
+    "Over-reliance on a familiar form makes output repetitive",
+    "Overusing *very*, *and then*, or *According to me,…* across an entire speaking or writing task",
+    "Introduce compact sets of natural alternatives and peer noticing"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "In exam-focused secondary classrooms in Vietnam, students often compose English sentences by translating word for word from Vietnamese, producing forms such as *open the TV*, *I am agree*, or *I very like English*. Instead of simply marking them wrong in red ink, ask the class: 'Which Vietnamese expression inspired this sentence, and how does English package that idea differently?' A 60-second noticing question builds lasting awareness.",
+   "vi": "Trong các lớp học phổ thông định hướng thi cử ở Việt Nam, học sinh thường tạo câu tiếng Anh bằng cách dịch từng từ từ tiếng Việt, sinh ra những cách nói như *open the TV*, *I am agree* hoặc *I very like English*. Thay vì chỉ gạch đỏ báo sai, hãy hỏi nhanh cả lớp: 'Cách nói tiếng Việt nào đã dẫn tới câu này, và tiếng Anh gói gọn ý đó khác đi thế nào?' Một câu hỏi gợi mở dài khoảng 60 giây giúp xây dựng nhận thức bền vững hơn nhiều."
+  },
+  {
+   "en": "Explicitly celebrate **positive transfer** with primary and lower-secondary learners. Basic SVO order, question-word meanings (*who/what/where*), and everyday loanwords borrowed into Vietnamese (*ti vi, cà phê, sô cô la, buýt*) lower anxiety — though teachers should gently highlight changes in pronunciation, spelling, or meaning so learners do not treat loanwords as exact copies.",
+   "vi": "Hãy chủ động khai thác và ghi nhận **chuyển di tích cực** với học sinh tiểu học và THCS. Trật tự câu SVO cơ bản, ý nghĩa các từ để hỏi (*who/what/where*) và các từ mượn quen thuộc trong tiếng Việt (*ti vi, cà phê, sô cô la, buýt*) giúp giảm lo âu ban đầu — dù giáo viên vẫn nên lưu ý nhẹ nhàng sự khác biệt về phát âm, chính tả hoặc nghĩa để học sinh không xem từ mượn là bản sao tuyệt đối."
+  },
+  {
+   "en": "High-school and university learners frequently transfer Vietnamese **pragmatic norms**: answering compliments with strong self-denial (*No, I'm terrible at English* ← *Không, tiếng Anh em tệ lắm*), or asking personal questions (*How old are you? Are you married?*) to show warmth. Frame these as *cultural differences in showing friendliness and modesty*, not as 'bad manners' or poor grammar.",
+   "vi": "Học sinh THPT và sinh viên thường xuyên chuyển di **chuẩn mực dụng học** tiếng Việt: đáp lại lời khen bằng sự tự khiêm quá mức (*No, I'm terrible at English* ← *Không, tiếng Anh em tệ lắm*), hoặc hỏi chuyện cá nhân (*How old are you? Are you married?*) để bày tỏ sự thân thiện. Hãy giải thích đó là *khác biệt văn hóa trong cách thể hiện sự thân mật và khiêm tốn*, chứ không phải 'thất lễ' hay yếu ngữ pháp."
+  },
+  {
+   "en": "Resist the temptation to blame *every* student error on Vietnamese. Forms like *Yesterday I buyed a phone* or *She can swims* come from learners overgeneralising English rules, not copying Vietnamese grammar. Combine contrastive awareness with open-minded observation (covered in Chapter 6) so your feedback targets the real cause.",
+   "vi": "Tránh thói quen đổ *mọi* lỗi của học sinh cho ảnh hưởng tiếng Việt. Những hình thức như *Yesterday I buyed a phone* hay *She can swims* bắt nguồn từ việc người học khái quát hóa quá mức quy tắc bên trong tiếng Anh, chứ không phải sao chép ngữ pháp tiếng Việt. Hãy kết hợp nhận thức đối chiếu với sự quan sát khách quan (sẽ học ở Chương 6) để phản hồi trúng đúng nguyên nhân."
+  },
+  {
+   "en": "In large Vietnamese classes (35–45 students) with mixed proficiency, brief, principled use of Vietnamese for contrastive signposting saves valuable time for communicative L2 practice. Compare the two patterns concisely on the board, check understanding with one quick concept question, and then shift students immediately into pair or group speaking.",
+   "vi": "Trong những lớp học đông ở Việt Nam (35–45 học sinh) có trình độ không đồng đều, việc sử dụng tiếng Việt ngắn gọn, có chủ đích để chỉ dẫn đối chiếu giúp tiết kiệm thời gian quý báu cho hoạt động giao tiếp bằng tiếng Anh. Hãy đặt hai cấu trúc cạnh nhau trên bảng thật súc tích, kiểm tra mức độ hiểu bằng một câu hỏi nhanh, rồi chuyển học sinh ngay sang thực hành nói theo cặp hoặc nhóm."
+  }
+ ],
+ "terms": [
+  {
+   "en": "contrastive analysis (CA)",
+   "vi": "phân tích đối chiếu",
+   "def": "systematic synchronic comparison of two or more languages to identify similarities and differences"
+  },
+  {
+   "en": "tertium comparationis",
+   "vi": "cơ sở so sánh chung",
+   "def": "a shared, language-neutral basis (such as meaning or communicative function) used to compare items across languages"
+  },
+  {
+   "en": "Contrastive Analysis Hypothesis (CAH)",
+   "vi": "Giả thuyết Phân tích đối chiếu",
+   "def": "the proposal that L1–L2 similarities ease learning while differences create difficulty and error"
+  },
+  {
+   "en": "language transfer",
+   "vi": "chuyển di ngôn ngữ",
+   "def": "influence resulting from similarities and differences between the target language and any previously acquired language"
+  },
+  {
+   "en": "cross-linguistic influence (CLI)",
+   "vi": "ảnh hưởng liên ngôn ngữ",
+   "def": "a broad umbrella term covering positive transfer, negative transfer, avoidance, overproduction, and reverse transfer"
+  },
+  {
+   "en": "positive transfer",
+   "vi": "chuyển di tích cực",
+   "def": "facilitation of L2 learning or use when an L1 pattern matches a target L2 pattern"
+  },
+  {
+   "en": "negative transfer (interference)",
+   "vi": "chuyển di tiêu cực (giao thoa)",
+   "def": "disruption or non-target L2 production caused by applying a divergent L1 pattern"
+  },
+  {
+   "en": "avoidance",
+   "vi": "né tránh",
+   "def": "deliberately underusing an unfamiliar or difficult L2 structure in favour of a simpler substitute"
+  },
+  {
+   "en": "psychotypology",
+   "vi": "loại hình học tâm lý (khoảng cách ngôn ngữ cảm nhận)",
+   "def": "a learner's own perception of how similar or distant two languages are"
+  },
+  {
+   "en": "pragmatic transfer",
+   "vi": "chuyển di dụng học",
+   "def": "carrying L1 social and communicative norms (e.g., greetings, compliments, refusals) into L2 interaction"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How does contrastive linguistics differ from historical-comparative linguistics?",
+   "options": [
+    "It studies only spoken dialects within a single country",
+    "It compares languages synchronically to identify similarities and differences, even across unrelated families",
+    "It classifies hundreds of languages to prove they all share one ancient ancestor",
+    "It examines only literary texts written in different centuries"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Contrastive linguistics is synchronic and works with unrelated language pairs such as English and Vietnamese; historical-comparative linguistics is diachronic and traces genetic relatedness.",
+    "vi": "Ngôn ngữ học đối chiếu mang tính đồng đại và áp dụng được cho cả các cặp ngôn ngữ không cùng họ như Anh – Việt; còn ngôn ngữ học so sánh – lịch sử mang tính lịch đại nhằm truy tìm quan hệ thân thuộc."
+   }
+  },
+  {
+   "q": "What is the role of the *tertium comparationis* in a contrastive study?",
+   "options": [
+    "It lists all borrowed words between two languages",
+    "It ranks one language as structurally superior to the other",
+    "It replaces the need to collect examples from native speakers",
+    "It provides a shared, neutral basis — such as meaning or function — so genuinely equivalent items are compared"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Without a shared basis of comparison (tertium comparationis), analysts risk comparing unrelated surface forms instead of functional equivalents.",
+    "vi": "Nếu không có cơ sở so sánh chung (tertium comparationis), người phân tích dễ so sánh nhầm các hình thức bề mặt không tương ứng về chức năng."
+   }
+  },
+  {
+   "q": "What does the **strong version** of the Contrastive Analysis Hypothesis claim?",
+   "options": [
+    "A comparison of L1 and L2 systems can predict learner difficulties and errors in advance",
+    "Contrastive analysis can explain observed errors after the fact but cannot predict them reliably",
+    "Language transfer happens only in pronunciation and never in grammar or pragmatics",
+    "Every learner error comes from overgeneralising target-language rules"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "The strong version is predictive, asserting that contrasting L1 and L2 beforehand reveals where errors will occur.",
+    "vi": "Phiên bản mạnh mang tính dự báo, cho rằng chỉ cần đối chiếu trước L1 và L2 là có thể biết được người học sẽ gặp khó khăn và mắc lỗi ở đâu."
+   }
+  },
+  {
+   "q": "Who famously distinguished the strong (predictive) and weak (diagnostic) versions of the Contrastive Analysis Hypothesis in 1970?",
+   "options": [
+    "Robert Lado",
+    "Terence Odlin",
+    "Ronald Wardhaugh",
+    "Carl James"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Ronald Wardhaugh (1970) introduced the distinction between the strong and weak versions in *TESOL Quarterly*.",
+    "vi": "Ronald Wardhaugh (1970) là người đưa ra sự phân biệt giữa phiên bản mạnh và phiên bản yếu trên tạp chí *TESOL Quarterly*."
+   }
+  },
+  {
+   "q": "Which of the following is an example of **positive transfer** for Vietnamese learners of English?",
+   "options": [
+    "Writing *She very happy* because Vietnamese adjectives do not take a copula",
+    "Using basic Subject–Verb–Object word order correctly in *Lan reads books*",
+    "Saying *open the TV* by translating *mở ti vi* word for word",
+    "Avoiding relative clauses in an essay by writing only simple sentences"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Because both English and Vietnamese follow basic SVO order in simple declarative clauses, L1 knowledge supports accurate L2 production here.",
+    "vi": "Vì cả tiếng Anh và tiếng Việt đều dùng trật tự SVO cơ bản trong câu trần thuật đơn giản, kiến thức L1 hỗ trợ tích cực cho việc tạo câu L2 đúng chuẩn."
+   }
+  },
+  {
+   "q": "A Vietnamese student says, *\"Can you help me open the light?\"* instead of *\"turn on the light.\"*. This is best classified as",
+   "options": [
+    "reverse transfer",
+    "avoidance",
+    "overproduction",
+    "negative lexical transfer"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "The learner translates the Vietnamese collocation *mở đèn* directly into English, transferring a lexical meaning boundary that does not match English *turn on*.",
+    "vi": "Người học dịch trực tiếp cụm kết hợp từ *mở đèn* của tiếng Việt sang tiếng Anh, chuyển di phạm vi nghĩa của động từ *open* không khớp với *turn on*."
+   }
+  },
+  {
+   "q": "Why do Odlin (1989) and many contemporary scholars prefer the term **cross-linguistic influence (CLI)**?",
+   "options": [
+    "It captures a broader range of phenomena — such as avoidance, overproduction, and reverse transfer — without assuming mechanical habit copying",
+    "It applies exclusively to adult beginners who share the same classroom",
+    "It proves that first-language knowledge plays no role in second-language acquisition",
+    "It refers only to errors caused by English spelling rules"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "CLI is a more flexible umbrella term that moves beyond behaviourist notions of habit transfer to include indirect effects and L2-to-L1 influence.",
+    "vi": "CLI là thuật ngữ bao quát linh hoạt hơn, vượt khỏi quan niệm hành vi luận về sao chép thói quen để bao hàm cả các tác động gián tiếp và ảnh hưởng ngược từ L2 sang L1."
+   }
+  },
+  {
+   "q": "A university student from Vietnam greets an international lecturer with *\"Have you eaten lunch yet?\"* to show warmth. This illustrates",
+   "options": [
+    "positive transfer",
+    "morphological transfer",
+    "pragmatic transfer",
+    "intralingual overgeneralisation"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "The sentence is grammatically accurate, but the greeting function comes from Vietnamese cultural norms (*Ăn cơm chưa?*), making it pragmatic transfer.",
+    "vi": "Câu này đúng ngữ pháp tiếng Anh, nhưng chức năng chào hỏi được chuyển từ chuẩn mực văn hóa giao tiếp Việt Nam (*Ăn cơm chưa?*), nên đây là chuyển di dụng học."
+   }
+  },
+  {
+   "q": "What is the correct sequence of the four steps in a contrastive comparison?",
+   "options": [
+    "Prediction → selection → description → comparison",
+    "Selection → description → comparison → prediction and pedagogical verification",
+    "Comparison → translation → grading → error correction",
+    "Description → avoidance → comparison → memorisation"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "A disciplined contrastive comparison selects a feature, describes each language neutrally, aligns them on a shared basis, and verifies predictions against real learner data.",
+    "vi": "Một nghiên cứu đối chiếu chặt chẽ luôn chọn hiện tượng, mô tả riêng từng ngôn ngữ một cách khách quan, đặt đối chiếu trên cơ sở chung rồi kiểm chứng dự đoán bằng dữ liệu thực tế."
+   }
+  },
+  {
+   "q": "A Vietnamese learner writes *\"Yesterday I buyed a new notebook.\"*. Why should a teacher be cautious before labelling this negative L1 transfer?",
+   "options": [
+    "Because Vietnamese always marks past tense with *-ed*",
+    "Because spelling errors can never happen in the past tense",
+    "Because learners at beginner level cannot transfer anything from Vietnamese",
+    "Because it overgeneralises the regular English *-ed* rule — an intralingual error rather than a direct copy of Vietnamese"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Vietnamese does not inflect verbs for past tense, so adding *-ed* to *buy* comes from overapplying an English pattern rather than copying Vietnamese grammar.",
+    "vi": "Tiếng Việt không biến đổi hình thái động từ để chỉ quá khứ, nên việc thêm *-ed* vào *buy* bắt nguồn từ khái quát hóa quá mức quy tắc nội tại tiếng Anh chứ không phải sao chép ngữ pháp tiếng Việt."
+   }
+  }
+ ],
+ "refs": [
+  "James, C. (1980). *Contrastive analysis*. Longman.",
+  "Odlin, T. (1989). *Language transfer: Cross-linguistic influence in language learning*. Cambridge University Press.",
+  "Lado, R. (1957). *Linguistics across cultures: Applied linguistics for language teachers*. University of Michigan Press.",
+  "Wardhaugh, R. (1970). The contrastive analysis hypothesis. *TESOL Quarterly*, 4(2), 123–130.",
+  "Gass, S. M., & Selinker, L. (2008). *Second language acquisition: An introductory course* (3rd ed.). Routledge."
+ ]
+}

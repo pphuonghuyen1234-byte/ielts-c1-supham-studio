@@ -1,0 +1,381 @@
+{
+ "title_en": "Text, discourse and context",
+ "title_vi": "Văn bản, diễn ngôn và ngữ cảnh",
+ "objectives": [
+  {
+   "en": "Explain why discourse analysis moves beyond the isolated sentence to study language in use.",
+   "vi": "Giải thích vì sao phân tích diễn ngôn vượt ra khỏi phạm vi câu đơn lẻ để nghiên cứu ngôn ngữ trong sử dụng."
+  },
+  {
+   "en": "Distinguish key uses of the terms *text* and *discourse*, including the product–process contrast and Halliday and Hasan's view of text as a semantic unit.",
+   "vi": "Phân biệt các cách hiểu chính về hai thuật ngữ *văn bản* và *diễn ngôn*, bao gồm cặp đối lập sản phẩm–quá trình và quan điểm của Halliday & Hasan coi văn bản là một đơn vị ngữ nghĩa."
+  },
+  {
+   "en": "Contrast transactional and interactional functions of language and recognise how they combine in everyday communication.",
+   "vi": "Đối chiếu chức năng giao dịch và chức năng tương tác của ngôn ngữ, đồng thời nhận diện cách chúng kết hợp trong giao tiếp hằng ngày."
+  },
+  {
+   "en": "Differentiate *co-text*, *context of situation* (field, tenor, mode), and cultural background knowledge, and explain how deixis, reference, presupposition, implicature, and inference support interpretation.",
+   "vi": "Phân biệt *đồng văn*, *ngữ cảnh tình huống* (trường, quan hệ, phương thức) và tri thức văn hóa nền tảng; giải thích cách chỉ xuất, quy chiếu, tiền giả định, hàm ngôn và suy diễn hỗ trợ việc hiểu nghĩa."
+  },
+  {
+   "en": "Apply these concepts to classroom teaching, lesson lead-ins, and materials evaluation in Vietnamese EFL contexts.",
+   "vi": "Vận dụng các khái niệm này vào việc giảng dạy trên lớp, xây dựng hoạt động dẫn nhập và đánh giá học liệu trong bối cảnh dạy tiếng Anh tại Việt Nam."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. From sentence to discourse",
+   "h_vi": "1. Từ câu đến diễn ngôn",
+   "en": "Traditional linguistics and much school grammar stop at the **sentence**: they ask whether a single sentence is well-formed in terms of syntax and vocabulary. Yet people rarely communicate in isolated, textbook sentences. As McCarthy (1991) defines it, **discourse analysis** is the study of the relationship between language and the contexts in which it is used — examining stretches of spoken and written language that function as real communication.\n\nMoving beyond the sentence reveals two striking facts. First, grammatically perfect sentences placed together do not automatically make sense: *My brother lives in Da Nang. The square root of nine is three. Please pass the salt.* Each sentence is accurate on its own, yet together they fail to form a meaningful message. Second, incomplete or 'ungrammatical' fragments work effortlessly when the situation is clear: a sign reading *No entry*, or a café exchange such as *A: Latte? / B: Oat milk, please.* In real life, communicative unity matters more than full clause structure.\n\nThis chapter builds the foundation for the whole course: once we understand what counts as text, discourse, and context, later chapters will examine how texts hold together (**cohesion**), how readers create mental unity (**coherence and theme–rheme**), how texts follow social purposes (**genre**), and how speakers organise **turn-taking** in talk.",
+   "vi": "Ngôn ngữ học truyền thống và phần lớn ngữ pháp học đường thường dừng lại ở cấp độ **câu**: chúng xem xét một câu đơn lẻ có đúng cấu trúc cú pháp và từ vựng hay không. Tuy nhiên, trong đời sống thực, con người hiếm khi giao tiếp bằng những câu rời rạc kiểu sách giáo khoa. Theo định nghĩa của McCarthy (1991), **phân tích diễn ngôn** là ngành nghiên cứu mối quan hệ giữa ngôn ngữ và các ngữ cảnh mà ngôn ngữ được sử dụng — xem xét những chuỗi lời nói và văn bản viết vận hành như giao tiếp thực tế.\n\nBước ra khỏi ranh giới câu cho thấy hai sự thật đáng chú ý. Thứ nhất, các câu đúng ngữ pháp tuyệt đối khi đặt cạnh nhau chưa chắc đã tạo thành thông điệp có nghĩa: *Anh tôi sống ở Đà Nẵng. Căn bậc hai của chín là ba. Làm ơn đưa lọ muối.* Từng câu riêng lẻ đều chuẩn xác, nhưng ghép lại thì không tạo nên ý nghĩa thống nhất. Thứ hai, những mảnh ngôn ngữ chưa trọn vẹn hoặc 'không chuẩn ngữ pháp' lại hoạt động rất hiệu quả khi tình huống rõ ràng: một biển báo ghi *Cấm vào*, hay đoạn trao đổi ngắn ở quán cà phê như *A: Latte nhé? / B: Sữa yến mạch ạ.* Trong giao tiếp thực, sự thống nhất về mục đích truyền đạt quan trọng hơn việc câu có đủ chủ–vị hay không.\n\nChương này đặt nền móng cho toàn bộ học phần: sau khi nắm rõ thế nào là văn bản, diễn ngôn và ngữ cảnh, các chương tiếp theo sẽ lần lượt khảo sát cách các yếu tố ngôn ngữ liên kết bề mặt (**liên kết hình thức**), cách người đọc tạo lập sự thống nhất về nghĩa (**mạch lạc và đề–thuyết**), cách văn bản phục vụ mục đích xã hội (**thể loại**), và cách người nói tổ chức **lượt lời** trong hội thoại.",
+   "examples": [
+    "*Wet paint.* — a two-word fragment that functions as a complete warning in context.",
+    "*A: Coffee? / B: Just had one.* — neither turn is a full clause, yet the refusal is completely clear.",
+    "*Gone to lunch. Back at 1.* — an office door note whose meaning depends on time and place."
+   ]
+  },
+  {
+   "h_en": "2. Text and discourse: product and process",
+   "h_vi": "2. Văn bản và diễn ngôn: sản phẩm và quá trình",
+   "en": "In linguistics, the terms **text** and **discourse** are closely related and sometimes overlap, so scholars are careful to state how they distinguish them. One influential distinction comes from Brown and Yule (1983), who treat **text as product** and **discourse as process**. In this view, a **text** is the observable verbal record of a communicative act — the printed words of an article, a handwritten note, or the written transcript of a conversation. **Discourse**, by contrast, is the dynamic *process* through which speakers and writers use language in a particular situation to communicate meaning, and through which listeners and readers interpret that language.\n\nAnother common distinction highlights **form versus use**. Following Halliday and Hasan (1976), a text is *not* merely a grammatical unit larger than a sentence; it is a **semantic unit** — a unit of *language in use*, defined by meaning and unity rather than by length. A novel is a text, but so is a road sign (*Stop*) or a proverb. Meanwhile, writers such as Cook (1989) use *discourse* to emphasize stretches of language perceived as meaningful, unified, and purposive by participants in a specific context. (Some textbooks also informally reserve *text* for written language and *discourse* for spoken language, though modern applied linguistics generally allows both written and spoken texts.)",
+   "vi": "Trong ngôn ngữ học, hai thuật ngữ **văn bản** (*text*) và **diễn ngôn** (*discourse*) có quan hệ chặt chẽ và đôi khi giao thoa, vì vậy các học giả luôn nói rõ cách mình phân biệt chúng. Một cách phân biệt rất có ảnh hưởng xuất phát từ Brown và Yule (1983), khi hai tác giả xem **văn bản là sản phẩm** và **diễn ngôn là quá trình**. Theo góc nhìn này, **văn bản** là bản ghi ngôn từ quan sát được của một hành động giao tiếp — những dòng chữ in trên mặt báo, mảnh giấy ghi chú viết tay, hoặc bản gỡ băng một cuộc hội thoại. Ngược lại, **diễn ngôn** là *quá trình* năng động mà qua đó người nói và người viết sử dụng ngôn ngữ trong một tình huống cụ thể để truyền đạt ý nghĩa, đồng thời người nghe và người đọc tiếp nhận, giải mã ngôn ngữ đó.\n\nMột cách phân biệt phổ biến khác nhấn mạnh cặp đối lập **hình thức so với sử dụng**. Theo Halliday và Hasan (1976), văn bản *không* đơn thuần là một đơn vị ngữ pháp lớn hơn câu; nó là một **đơn vị ngữ nghĩa** — đơn vị của *ngôn ngữ đang hành chức*, được xác định bởi ý nghĩa và tính thống nhất chứ không phải bởi độ dài. Một cuốn tiểu thuyết là văn bản, nhưng một biển báo giao thông (*Dừng lại*) hay một câu tục ngữ cũng là văn bản. Trong khi đó, các tác giả như Cook (1989) dùng *diễn ngôn* để nhấn mạnh những chuỗi ngôn ngữ được người tham gia cảm nhận là có nghĩa, thống nhất và có mục đích trong một ngữ cảnh cụ thể. (Một số tài liệu cũ cũng quen gọi tài liệu viết là *văn bản* và lời nói là *diễn ngôn*, nhưng ngôn ngữ học ứng dụng hiện đại nhìn chung đều chấp nhận cả văn bản viết lẫn văn bản nói.)",
+   "examples": [
+    "Text-as-product: the printed transcript of a job interview stored in a corpus.",
+    "Discourse-as-process: what the interviewer and candidate actively accomplish while asking, hedging, smiling, and judging suitability in real time.",
+    "A single word as text: *Exit* above a cinema doorway — minimal form, complete communicative meaning."
+   ]
+  },
+  {
+   "h_en": "3. Transactional and interactional functions",
+   "h_vi": "3. Chức năng giao dịch và chức năng tương tác",
+   "en": "Why do people produce discourse at all? Brown and Yule (1983) divide the broad purposes of language into two macro-functions. The **transactional function** is focused on the efficient transfer of *content* — factual or propositional information. When a nurse reads out dosage instructions, a lecturer explains a theory, or a sign lists bus departure times, accuracy and clarity are essential because the receiver must understand or act on the message. Failure in transactional communication usually has practical consequences, such as taking the wrong medicine or missing a train.\n\nThe **interactional function**, on the other hand, is focused on *social relations* and personal attitudes. When neighbours remark *Hot again today, isn't it?* or colleagues share a quick laugh in the corridor, the factual novelty of the message hardly matters; the goal is to maintain friendliness, show politeness, signal belonging, and smooth the social atmosphere.\n\nCrucially, Brown and Yule note that everyday discourse rarely belongs purely to one category. Most real interactions blend both functions: a shop assistant greeting a customer builds rapport first (interactional) before quoting prices and taking payment (transactional), and a teacher opening an English lesson often asks about students' weekends before introducing the day's task.",
+   "vi": "Vì sao con người tạo ra diễn ngôn? Brown và Yule (1983) chia mục đích bao quát của ngôn ngữ thành hai siêu chức năng. **Chức năng giao dịch** (*transactional function*) hướng vào việc truyền tải hiệu quả *nội dung thông tin* — những sự kiện hoặc mệnh đề khách quan. Khi y tá đọc hướng dẫn liều dùng thuốc, giảng viên giải thích một lý thuyết, hay bảng điện tử thông báo giờ xe buýt khởi hành, sự chính xác và rõ ràng là yếu tố sống còn vì người tiếp nhận phải hiểu đúng hoặc hành động dựa trên thông điệp. Giao tiếp giao dịch thất bại thường dẫn đến hậu quả thực tế, chẳng hạn uống sai thuốc hoặc lỡ chuyến tàu.\n\nNgược lại, **chức năng tương tác** (*interactional function*) hướng vào việc duy trì *quan hệ xã hội* và biểu lộ thái độ cá nhân. Khi hàng xóm bắt chuyện *Hôm nay lại nóng nữa nhỉ?* hay đồng nghiệp cười đùa vài câu ở hành lang, giá trị thông tin mới của lời nói hầu như không quan trọng; mục tiêu thực sự là giữ sự thân thiện, thể hiện phép lịch sự, tạo cảm giác gắn kết và làm dịu bầu không khí giao tiếp.\n\nĐiều quan trọng là Brown và Yule lưu ý rằng diễn ngôn đời thường hiếm khi chỉ thuộc thuần túy một nhóm. Hầu hết tình huống thực tế đều pha trộn cả hai chức năng: nhân viên cửa hàng chào hỏi khách để tạo thiện cảm trước (tương tác), rồi mới báo giá và tính tiền (giao dịch); tương tự, giáo viên mở đầu tiết tiếng Anh thường hỏi thăm cuối tuần của học sinh trước khi chuyển sang nhiệm vụ học tập chính.",
+   "examples": [
+    "Mainly transactional: *Take the first left after the bridge; the post office is opposite the pharmacy.*",
+    "Mainly interactional: *Good to see you! How's your family doing?*",
+    "Mixed (service encounter): *Morning! Lovely scarf — what can I get for you today?*"
+   ]
+  },
+  {
+   "h_en": "4. Context and co-text",
+   "h_vi": "4. Ngữ cảnh và đồng văn",
+   "en": "Words do not carry their complete communicative meaning inside a dictionary. Receivers interpret every utterance using two distinct layers of surrounding information. The first is **co-text** (sometimes called *linguistic context*): the words, clauses, and sentences that immediately surround an expression within the same text. Compare *She sat by the bank watching the ducks* with *She walked into the bank to open an account*. Nothing about the spelling of *bank* changes; the co-text alone tells us which meaning applies. Co-text also clarifies pronouns and verb tense sequences across nearby sentences.\n\nThe second layer is **context of situation** — the physical, social, and institutional setting outside the language itself. Building on Malinowski and Firth, Halliday and Hasan (1976) capture this through three variables that together shape **register** (systematic language variation according to use): **field** (what is happening and the topic of communication), **tenor** (who is taking part and their social roles, status, and distance), and **mode** (the channel and role of language — e.g. spontaneous spoken chat, email, formal essay). Broader **cultural context** adds shared community norms, history, and background knowledge.\n\nOne vivid bridge between language and situation is **deixis** — expressions such as *I, you, here, there, this, now, tomorrow* whose exact referent shifts depending on who is speaking, where, and when. Notice also the difference between **endophoric** reference (pointing inside the co-text, covered in detail in Chapter 2) and **exophoric** reference (pointing outward to the physical world, e.g. *Look at that!*).",
+   "vi": "Từ ngữ không mang trọn vẹn ý nghĩa giao tiếp khi đứng cô lập trong từ điển. Người tiếp nhận luôn giải mã mọi phát ngôn dựa trên hai tầng thông tin bao quanh. Tầng thứ nhất là **đồng văn** (*co-text*, đôi khi gọi là *ngữ cảnh ngôn ngữ*): các từ, mệnh đề và câu nằm liền kề xung quanh một yếu tố ngôn ngữ ngay trong chính văn bản đó. Hãy so sánh *She sat by the bank watching the ducks* (Cô ngồi bên bờ sông ngắm đàn vịt) với *She walked into the bank to open an account* (Cô bước vào ngân hàng để mở tài khoản). Chính tả của từ *bank* không đổi; chính đồng văn quyết định nghĩa nào được kích hoạt. Đồng văn cũng làm rõ nghĩa của đại từ và chuỗi thì động từ ở các câu lân cận.\n\nTầng thứ hai là **ngữ cảnh tình huống** (*context of situation*) — môi trường vật lý, xã hội và thiết chế nằm ngoài bản thân ngôn ngữ. Kế thừa Malinowski và Firth, Halliday và Hasan (1976) khái quát hóa tầng này qua ba biến số cùng tạo nên **phong cách chức năng** (*register* — sự biến thiên có hệ thống của ngôn ngữ theo hoàn cảnh sử dụng): **trường** (*field* — chuyện gì đang diễn ra và chủ đề giao tiếp), **quan hệ** (*tenor* — ai đang tham gia, vai trò, vị thế và khoảng cách xã hội giữa họ), và **phương thức** (*mode* — kênh truyền đạt và vai trò của ngôn ngữ, ví dụ trò chuyện nói tự phát, email hay bài luận trang trọng). Xa hơn nữa, **ngữ cảnh văn hóa** bổ sung các chuẩn mực cộng đồng, lịch sử và tri thức nền chung.\n\nMột cầu nối rõ nét giữa ngôn ngữ và tình huống là **chỉ xuất** (*deixis*) — những biểu thức như *I, you, here, there, this, now, tomorrow* có đối tượng quy chiếu thay đổi tùy theo ai đang nói, ở đâu và vào lúc nào. Cũng cần phân biệt quy chiếu **nội chỉ** (*endophoric* — trỏ vào bên trong đồng văn, sẽ học kỹ ở Chương 2) với quy chiếu **ngoại chỉ** (*exophoric* — trỏ ra thế giới thực bên ngoài, ví dụ *Nhìn kìa!*).",
+   "examples": [
+    "Same sentence, different context: *\"It's cold in here.\"* → a simple observation between hikers outside, or an indirect request to close the window in a classroom.",
+    "Field / Tenor / Mode in action: discussing a fever (field) between patient and doctor (tenor) face to face (mode) differs sharply from reporting it in a sick-leave email to a manager.",
+    "Deixis without context: finding a sticky note reading *\"I'll meet you here tomorrow\"* leaves identity, location, and date completely unresolvable."
+   ]
+  },
+  {
+   "h_en": "5. How readers and listeners make sense of discourse",
+   "h_vi": "5. Cách người đọc và người nghe hiểu diễn ngôn",
+   "en": "If discourse analysis looked only at literal dictionary meaning, much everyday communication would seem puzzling. Brown and Yule (1983) emphasise that listeners and readers are *active interpreters*: they rely on **shared knowledge** and reasoning to work out what a speaker or writer *means* by a given utterance. Four interrelated concepts help teachers describe this process clearly.\n\nFirst, **reference** is best seen as an *action* performed by a speaker or writer to enable a listener to identify something in the world or in the discourse (for instance, referring to the same person as *our headteacher*, *Ms Lan*, or *she*). Second, **presupposition** is a background assumption a speaker treats as already true or mutually accepted — asking *Have you stopped commuting by bus?* presupposes that the listener previously travelled by bus. Third, **implicature** is an additional meaning conveyed indirectly beyond the literal words: when someone invited to dinner answers *I have an early exam tomorrow*, the literal fact implies a polite refusal. Fourth, **inference** is the mental step taken by the *listener or reader* to supply missing links using context and world knowledge — reading *We rented a flat. The balcony faces the river.* lets us infer effortlessly that the balcony belongs to that flat.\n\nNotice how strongly human minds expect relevance and connection: even without explicit linking words, people actively search for a sensible relationship between adjacent utterances. This drive toward meaningful interpretation prepares the ground for **coherence**, which we examine in Chapter 3.",
+   "vi": "Nếu phân tích diễn ngôn chỉ dừng ở nghĩa đen trong từ điển, rất nhiều lời giao tiếp thường nhật sẽ trở nên khó hiểu. Brown và Yule (1983) nhấn mạnh rằng người nghe và người đọc là những *người diễn giải tích cực*: họ dựa vào **tri thức chung** và khả năng suy luận để nắm bắt điều người nói hoặc người viết *muốn hàm ý* qua một phát ngôn cụ thể. Bốn khái niệm có liên hệ chặt chẽ sau giúp giáo viên mô tả rõ quá trình này.\n\nThứ nhất, **quy chiếu** (*reference*) nên được hiểu như một *hành động* của người nói hoặc người viết nhằm giúp người nghe nhận diện đúng đối tượng trong thực tế hay trong diễn ngôn (chẳng hạn gọi cùng một người là *cô hiệu trưởng*, *cô Lan*, hoặc *cô ấy*). Thứ hai, **tiền giả định** (*presupposition*) là giả định nền tảng mà người nói mặc nhiên coi là đã đúng hoặc đôi bên cùng biết — câu hỏi *Cậu đã nghỉ đi xe buýt rồi à?* tiền giả định rằng người nghe trước đây từng đi xe buýt. Thứ ba, **hàm ngôn** (*implicature*) là ý nghĩa bổ sung được truyền đạt gián tiếp vượt ra ngoài nghĩa đen: khi được rủ đi ăn tối và đáp *Mai tớ có bài kiểm tra sớm*, sự kiện nêu ra hàm ý một lời từ chối lịch sự. Thứ tư, **suy diễn** (*inference*) là bước tư duy của chính *người nghe hoặc người đọc* để lấp đầy các mắt xích còn thiếu dựa vào ngữ cảnh và vốn sống — đọc *Chúng tôi thuê một căn hộ. Ban công nhìn ra sông.* giúp ta dễ dàng suy diễn rằng ban công đó thuộc về căn hộ vừa nhắc tới.\n\nCó thể thấy tâm trí con người luôn mặc định tìm kiếm tính liên quan và sự gắn kết: ngay cả khi không có từ nối tường minh, ta vẫn chủ động tìm mối quan hệ hợp lý giữa các phát ngôn kế cận. Khuynh hướng kiến tạo nghĩa này chính là nền tảng dẫn đến khái niệm **mạch lạc** sẽ được nghiên cứu kỹ ở Chương 3.",
+   "examples": [
+    "Presupposition: *My sister's guitar is broken* presupposes that the speaker has a sister who owns a guitar.",
+    "Implicature: *A: Did you like the film? / B: The popcorn was great.* → B politely implies disappointment with the film.",
+    "Inference: *There was a loud crash. A minute later, the siren started.* → readers infer an accident happened and emergency services are responding."
+   ]
+  },
+  {
+   "h_en": "6. Implications for English language teaching",
+   "h_vi": "6. Ý nghĩa đối với giảng dạy tiếng Anh",
+   "en": "Why should pre-service English teachers study text, discourse, and context before teaching grammar or vocabulary? As McCarthy (1991) argues, learners who only practise isolated, decontextualised sentences may master accurate forms yet still sound abrupt, unnatural, or confused in authentic situations. Knowing *that* a sentence is grammatical is very different from knowing *when, to whom, and why* to use it.\n\nThis chapter offers four practical habits for the classroom. First, **always anchor language in context**: before starting a reading, listening, or role-play, ask learners to identify who is speaking, to whom, where, through what medium, and for what purpose (field, tenor, mode). Second, **balance transactional and interactional tasks**: do not limit speaking classes to exchanging facts or ticking boxes — include short greetings, polite refusals, reactions, and small talk so learners build social fluency. Third, **use authentic or semi-authentic text types** — notices, text messages, announcements, emails — rather than only textbook sentences, showing how fragments and register shifts work naturally. Finally, **teach comprehension as active inferencing**: encourage students to read surrounding co-text, notice presuppositions and implied meanings, and draw on world knowledge instead of translating word by word.",
+   "vi": "Vì sao giáo sinh tiếng Anh cần học về văn bản, diễn ngôn và ngữ cảnh trước khi dạy ngữ pháp hay từ vựng? Như McCarthy (1991) lập luận, người học chỉ luyện tập những câu đơn lẻ tách khỏi ngữ cảnh có thể nắm vững hình thức đúng nhưng vẫn nói năng cộc lốc, thiếu tự nhiên hoặc lúng túng trong tình huống thực tế. Biết một câu *đúng ngữ pháp* khác xa với việc biết *khi nào, với ai và vì sao* nên dùng câu đó.\n\nChương này gợi ý bốn thói quen thực hành hữu ích trên lớp. Thứ nhất, **luôn gắn ngôn ngữ vào ngữ cảnh**: trước khi bắt đầu bài đọc, bài nghe hoặc hoạt động đóng vai, hãy giúp học sinh xác định ai đang giao tiếp, với ai, ở đâu, qua kênh nào và nhằm mục đích gì (trường, quan hệ, phương thức). Thứ hai, **cân bằng nhiệm vụ giao dịch và tương tác**: đừng giới hạn giờ nói ở việc trao đổi thông tin hay điền đáp án — hãy lồng ghép chào hỏi ngắn, từ chối lịch sự, bày tỏ phản hồi và trò chuyện xã giao để học sinh hình thành sự trôi chảy xã hội. Thứ ba, **đa dạng hóa kiểu văn bản thực tế hoặc bán thực tế** — biển báo, tin nhắn, thông báo, email — thay vì chỉ dùng câu mẫu sách giáo khoa, nhằm giúp học sinh thấy cách câu tỉnh lược và sự chuyển đổi phong cách chức năng vận hành tự nhiên. Cuối cùng, **dạy hiểu văn bản như quá trình suy diễn tích cực**: khuyến khích học sinh dựa vào đồng văn xung quanh, nhận diện tiền giả định và hàm ngôn, đồng thời huy động vốn hiểu biết thực tế thay vì dịch từng từ một.",
+   "examples": [
+    "Register awareness task: ask students to rewrite *\"Send me the slides ASAP\"* as a polite email to a university lecturer.",
+    "Lead-in questions before listening: *Where are these two speakers? Are they close friends or strangers? What does the caller want?*"
+   ]
+  }
+ ],
+ "table": {
+  "caption": "Text vs Discourse at a glance · So sánh nhanh Văn bản và Diễn ngôn",
+  "head": [
+   "Dimension",
+   "Text (Văn bản)",
+   "Discourse (Diễn ngôn)",
+   "Example in ELT"
+  ],
+  "rows": [
+   [
+    "Core focus",
+    "The linguistic record and its internal semantic unity",
+    "Language in use as purposeful social communication",
+    "Reading a dialogue script vs analysing how students negotiate meaning"
+   ],
+   [
+    "Status (Brown & Yule, 1983)",
+    "Product (static artefact, written or transcribed)",
+    "Process (dynamic production and interpretation)",
+    "An audio transcript vs the live conversation taking place"
+   ],
+   [
+    "Role of context",
+    "Can be examined with primary attention to co-text and texture",
+    "Always tied to participants, setting, purpose, and culture",
+    "Studying pronoun links in a paragraph vs role-playing a job interview"
+   ],
+   [
+    "Key question asked",
+    "What linguistic features make this stretch a unified whole?",
+    "What are participants doing with language here, and how is it understood?",
+    "Identifying key expressions vs inferring a polite refusal"
+   ],
+   [
+    "Form / length",
+    "Anything from a single word (*Exit*) to a full book",
+    "Any stretch perceived as meaningful and purposeful in context",
+    "Interpreting a school notice vs giving a class presentation"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "**Moving past isolated-sentence test prep**: Entrance exams (Grade 9→10) and the national high-school graduation exam in Vietnam rely heavily on short, multiple-choice grammar items. Students trained mainly on isolated sentences often struggle with appropriateness in real exchanges — for instance, answering *\"Would you like a hand with those books?\"* with *\"Yes, I would like a hand.\"* Teachers can embed grammar practice inside short contextualised mini-dialogues or notices so learners see *why* a form fits the situation.",
+   "vi": "**Vượt khỏi thói quen luyện đề câu đơn lẻ**: Các kỳ thi tuyển sinh vào lớp 10 và thi tốt nghiệp THPT tại Việt Nam vẫn sử dụng nhiều câu hỏi trắc nghiệm ngữ pháp ngắn. Học sinh quen luyện câu rời rạc thường gặp khó khăn về tính phù hợp trong giao tiếp thật — ví dụ, trả lời câu mời *\"Would you like a hand with those books?\"* bằng *\"Yes, I would like a hand.\"* thay vì cách đáp tự nhiên. Giáo viên nên đặt bài tập ngữ pháp trong các đoạn hội thoại ngắn hoặc thông báo có ngữ cảnh rõ ràng để học sinh thấy *vì sao* cấu trúc đó phù hợp với tình huống."
+  },
+  {
+   "en": "**Protecting the lead-in stage under GDPT 2018**: Current Vietnamese secondary textbooks (*Global Success*, *i-Learn Smart World*, *Friends Global*, etc.) are designed around communicative situations. However, in large classes with tight pacing, teachers sometimes skip the context-setting lead-in and jump straight to reading aloud or gap-filling. Taking even two minutes to establish *field, tenor, and mode* (*Who? Where? Why?*) turns a mechanical textbook page into meaningful discourse comprehension.",
+   "vi": "**Giữ vững bước dẫn nhập tạo ngữ cảnh theo Chương trình GDPT 2018**: Các bộ sách giáo khoa tiếng Anh phổ thông hiện nay (*Global Success*, *i-Learn Smart World*, *Friends Global*...) đều thiết kế bài học theo tình huống giao tiếp. Tuy nhiên, trong lớp đông và áp lực thời lượng, giáo viên đôi khi bỏ qua bước dẫn nhập và đi thẳng vào đọc thành tiếng hoặc điền chỗ trống. Chỉ cần dành hai phút xác định *trường, quan hệ và phương thức* (*Ai? Ở đâu? Để làm gì?*), giáo viên có thể biến một trang sách khô khan thành hoạt động hiểu diễn ngôn thực thụ."
+  },
+  {
+   "en": "**Tenor and Vietnamese pronoun transfer**: Vietnamese encodes age, status, and intimacy directly through pronouns (*em, anh, chị, thầy, cô, bác, bạn*). English uses *I* and *you* for everyone, so Vietnamese learners sometimes sound overly direct or overly stiff when writing to teachers or elders. Teachers should explicitly show that English marks **tenor** through titles (*Ms., Dr.*), politeness markers (*please, excuse me*), modal verbs (*Could you…*, *Would you mind…*), and indirectness (implicature) rather than pronoun shifts.",
+   "vi": "**Quan hệ giao tiếp (*tenor*) và sự chuyển di đại từ tiếng Việt**: Tiếng Việt mã hóa trực tiếp tuổi tác, địa vị và mức độ thân mật bằng hệ thống đại từ xưng hô (*em, anh, chị, thầy, cô, bác, bạn*). Tiếng Anh chỉ dùng *I* và *you* cho mọi đối tượng, nên người học Việt Nam dễ nói hoặc viết quá thẳng hoặc quá cứng nhắc khi giao tiếp với thầy cô, người lớn tuổi. Giáo viên cần chỉ rõ rằng tiếng Anh thể hiện **quan hệ giao tiếp** qua danh xưng (*Ms., Dr.*), dấu hiệu lịch sự (*please, excuse me*), động từ khuyết thiếu (*Could you…*, *Would you mind…*) và lối nói gián tiếp (hàm ngôn), chứ không dựa vào đại từ."
+  },
+  {
+   "en": "**Modelling interactional English in teacher talk**: Classroom talk in Vietnam is often strongly transactional — giving commands, checking answers, correcting errors. Yet teacher talk is the richest source of live English many students hear. Adding small interactional moments (*How was your weekend?*, *Oh, interesting point!*, *Take your time.*) demonstrates how natural English balances social warmth with classroom business.",
+   "vi": "**Làm mẫu tiếng Anh tương tác trong lời nói của giáo viên**: Ngôn ngữ trên lớp ở Việt Nam thường nghiêng mạnh về chức năng giao dịch — ra lệnh, kiểm tra đáp án, sửa lỗi. Tuy nhiên, lời nói của giáo viên lại là nguồn tiếng Anh sống động nhất mà nhiều học sinh được nghe. Việc xen kẽ những khoảnh khắc tương tác ngắn (*Cuối tuần của các em thế nào?*, *Ồ, ý kiến rất hay!*, *Cứ từ từ suy nghĩ nhé.*) sẽ cho học sinh thấy cách tiếng Anh tự nhiên cân bằng giữa sự ấm áp xã hội và mục tiêu bài học."
+  },
+  {
+   "en": "**Pre-teaching cultural schema for inferencing**: Reading passages in English textbooks frequently assume familiarity with contexts outside students' daily lives (e.g. Western part-time teen jobs, tipping etiquette, seasonal school proms, or British weather small talk). Students may know every single word yet still miss the presupposition or implicature. Brief visual prompts and cultural comparisons help learners activate the background knowledge needed to make accurate inferences.",
+   "vi": "**Chuẩn bị nền tri thức văn hóa để hỗ trợ suy diễn**: Các bài đọc tiếng Anh thường mặc định người đọc quen thuộc với những bối cảnh xa lạ với đời sống học sinh Việt Nam (như việc làm thêm của học sinh phương Tây, văn hóa tiền boa, tiệc cuối năm hay chuyện thời tiết xã giao kiểu Anh). Học sinh có thể biết nghĩa từng từ nhưng vẫn không nhận ra tiền giả định hay hàm ngôn. Hình ảnh minh họa ngắn gọn và câu hỏi so sánh văn hóa sẽ giúp các em kích hoạt tri thức nền cần thiết để suy diễn chính xác."
+  }
+ ],
+ "terms": [
+  {
+   "en": "text",
+   "vi": "văn bản",
+   "def": "a unified spoken or written stretch of language viewed as a semantic unit or verbal product"
+  },
+  {
+   "en": "discourse",
+   "vi": "diễn ngôn",
+   "def": "language in use; the dynamic process of producing and interpreting meaning in context"
+  },
+  {
+   "en": "discourse analysis",
+   "vi": "phân tích diễn ngôn",
+   "def": "the study of how language functions beyond the sentence in real social and situational contexts"
+  },
+  {
+   "en": "co-text",
+   "vi": "đồng văn (ngữ cảnh ngôn ngữ)",
+   "def": "the surrounding words, clauses, and sentences inside the same text that help specify meaning"
+  },
+  {
+   "en": "context of situation",
+   "vi": "ngữ cảnh tình huống",
+   "def": "the immediate non-linguistic environment (participants, setting, channel, purpose) shaping an utterance"
+  },
+  {
+   "en": "register",
+   "vi": "phong cách chức năng",
+   "def": "systematic variation in language according to context, described via field, tenor, and mode"
+  },
+  {
+   "en": "field",
+   "vi": "trường (chủ đề giao tiếp)",
+   "def": "what is happening and the subject matter of the communicative activity"
+  },
+  {
+   "en": "tenor",
+   "vi": "quan hệ (giao tiếp)",
+   "def": "who is taking part and the social roles, status, and distance between participants"
+  },
+  {
+   "en": "mode",
+   "vi": "phương thức (kênh giao tiếp)",
+   "def": "the channel of communication and the role language plays (e.g. spoken chat, formal essay, email)"
+  },
+  {
+   "en": "transactional function",
+   "vi": "chức năng giao dịch",
+   "def": "the use of language to transmit factual or propositional information accurately"
+  },
+  {
+   "en": "interactional function",
+   "vi": "chức năng tương tác",
+   "def": "the use of language to build or maintain social relationships, politeness, and rapport"
+  },
+  {
+   "en": "deixis",
+   "vi": "chỉ xuất",
+   "def": "expressions (e.g. I, here, now, that) whose referent depends directly on the speaker's situation"
+  },
+  {
+   "en": "presupposition",
+   "vi": "tiền giả định",
+   "def": "a background assumption a speaker treats as already true or mutually accepted"
+  },
+  {
+   "en": "implicature",
+   "vi": "hàm ngôn",
+   "def": "an additional meaning communicated indirectly beyond the literal words spoken"
+  },
+  {
+   "en": "inference",
+   "vi": "suy diễn",
+   "def": "the interpretive step a listener or reader makes using context and world knowledge to connect meaning"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does discourse analysis primarily investigate that traditional sentence-level grammar leaves out?",
+   "options": [
+    "The spelling rules of irregular English verbs",
+    "The physical articulation of vowel sounds",
+    "How language is structured and interpreted beyond the sentence in real contexts",
+    "The exact number of phonemes in British English"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Discourse analysis moves beyond isolated sentences to examine language in use within social and situational contexts.",
+    "vi": "Phân tích diễn ngôn vượt ra khỏi phạm vi câu đơn lẻ để nghiên cứu ngôn ngữ đang được sử dụng trong các ngữ cảnh xã hội và tình huống thực tế."
+   }
+  },
+  {
+   "q": "In Brown and Yule's (1983) distinction, viewing **text as product** and **discourse as process** means that",
+   "options": [
+    "*text* is the verbal record of a communicative event, while *discourse* is the dynamic use and interpretation of language in context",
+    "*text* only refers to spoken conversations, while *discourse* only refers to printed books",
+    "*text* must contain at least five full sentences, while *discourse* can be a single word",
+    "*text* is studied by teachers, while *discourse* is only studied by sociologists"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Brown and Yule treat the text as the observable verbal record (product) and discourse as the ongoing process of communicating and interpreting meaning in context.",
+    "vi": "Brown và Yule xem văn bản là bản ghi ngôn từ quan sát được (sản phẩm), còn diễn ngôn là quá trình năng động tạo lập và diễn giải nghĩa trong ngữ cảnh."
+   }
+  },
+  {
+   "q": "Which remark best illustrates the **interactional** function of language?",
+   "options": [
+    "\"Turn left at the traffic lights, then walk 200 metres.\"",
+    "\"Boil the water for three minutes before adding the noodles.\"",
+    "\"The train to Hai Phong departs from Platform 4 at 07:15.\"",
+    "\"Lovely weather today, isn't it? How are the kids?\""
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Small talk about the weather and family focuses on warmth and social relationships rather than transferring essential factual instructions.",
+    "vi": "Câu chuyện xã giao về thời tiết và gia đình nhằm duy trì sự thân thiện và quan hệ xã hội, thay vì truyền đạt thông tin chỉ dẫn bắt buộc."
+   }
+  },
+  {
+   "q": "A student reads *\"She sat by the **bank** and watched the boats pass.\"* Knowing what *bank* means because of *boats* relies on",
+   "options": [
+    "implicature",
+    "co-text",
+    "interactional function",
+    "presupposition"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Co-text refers to the surrounding words inside the same text that clarify the meaning of a word or expression.",
+    "vi": "Đồng văn là các từ ngữ xung quanh ngay trong cùng văn bản giúp xác định nghĩa chính xác của một từ hay biểu thức."
+   }
+  },
+  {
+   "q": "In Halliday and Hasan's (1976) framework of context of situation, which variable refers to the **participants and their social relationship**?",
+   "options": [
+    "Tenor",
+    "Field",
+    "Mode",
+    "Co-text"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Tenor captures who is taking part and their social roles, status, and distance; field is the topic/activity, and mode is the channel.",
+    "vi": "Quan hệ (*tenor*) phản ánh ai đang tham gia cùng vai trò, vị thế và khoảng cách xã hội; trường (*field*) là chủ đề/hoạt động, còn phương thức (*mode*) là kênh giao tiếp."
+   }
+  },
+  {
+   "q": "Which set contains **deictic** expressions whose reference depends on the speaker's identity, location, or time?",
+   "options": [
+    "*table, green, quietly*",
+    "*run, happy, grammar*",
+    "*I, here, yesterday*",
+    "*because, although, however*"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Deictic expressions like *I*, *here*, and *yesterday* point directly to the immediate context of utterance and change reference whenever the speaker, place, or time shifts.",
+    "vi": "Các yếu tố chỉ xuất như *I*, *here*, *yesterday* trỏ trực tiếp vào ngữ cảnh phát ngôn và đổi đối tượng quy chiếu mỗi khi người nói, nơi chốn hay thời điểm thay đổi."
+   }
+  },
+  {
+   "q": "A colleague asks *\"When did you sell your motorbike?\"* This question carries the **presupposition** that",
+   "options": [
+    "the listener wants to buy a new car",
+    "the listener used to own a motorbike",
+    "the motorbike was very expensive",
+    "the colleague is offering a ride"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "A presupposition is a background assumption treated as already true; asking when someone sold their motorbike takes for granted that they owned one.",
+    "vi": "Tiền giả định là giả định nền tảng được mặc nhiên coi là đúng; câu hỏi về thời điểm bán xe máy mặc định rằng người nghe từng sở hữu chiếc xe đó."
+   }
+  },
+  {
+   "q": "In the exchange *A: \"Are you coming to the study group tonight?\" — B: \"I have a 7 a.m. shift tomorrow.\"*, B's reply works as a polite refusal through",
+   "options": [
+    "register shift",
+    "transactional accuracy",
+    "co-text deletion",
+    "implicature"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Implicature is what a speaker conveys indirectly beyond the literal statement; stating an early shift implies B cannot stay out late for the study group.",
+    "vi": "Hàm ngôn là ý nghĩa người nói truyền đạt gián tiếp vượt ra ngoài nghĩa đen; việc nêu ca làm sớm hàm ý rằng B không thể tham gia nhóm học buổi tối."
+   }
+  },
+  {
+   "q": "Reading *\"We booked a hotel near the beach. The balcony was huge.\"*, a reader understands that *the balcony* belongs to the hotel room. This mental link is an example of",
+   "options": [
+    "deixis",
+    "transcription",
+    "inference",
+    "tenor"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Inference is the reasoning step taken by the reader or listener to supply unstated links using world knowledge about hotels and rooms.",
+    "vi": "Suy diễn là bước suy luận của người đọc hoặc người nghe nhằm bổ sung mối liên kết không nói ra dựa vào vốn hiểu biết về khách sạn và phòng nghỉ."
+   }
+  },
+  {
+   "q": "Because English does not encode social hierarchy through pronouns the way Vietnamese does (*em, anh, cô, thầy*), Vietnamese learners mainly need to adjust **tenor** in English through",
+   "options": [
+    "titles, politeness markers, modal verbs, and level of formality",
+    "vowel length and consonant clusters",
+    "using different first-person pronouns for elders",
+    "avoiding transactional language altogether"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "English relies on *I* and *you* for all speakers, so social distance and politeness (tenor) are signalled through titles, vocabulary, modality (*Could you…*), and indirectness.",
+    "vi": "Tiếng Anh chỉ dùng *I* và *you* cho mọi đối tượng, nên khoảng cách xã hội và sự lịch sự (*tenor*) được thể hiện qua danh xưng, từ vựng, động từ khuyết thiếu (*Could you…*) và lối diễn đạt gián tiếp."
+   }
+  }
+ ],
+ "refs": [
+  "Brown, G., & Yule, G. (1983). *Discourse analysis*. Cambridge University Press. — Chapters 1–2.",
+  "Halliday, M. A. K., & Hasan, R. (1976). *Cohesion in English*. Longman. — Chapter 1.",
+  "McCarthy, M. (1991). *Discourse analysis for language teachers*. Cambridge University Press. — Chapter 1.",
+  "Cook, G. (1989). *Discourse*. Oxford University Press. — Chapter 1."
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "id": "cam-listening-02",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 02",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One (Questions 1–2)",
+    "context": "You hear two friends talking about a pottery class they have both recently started.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Are you still coming along to the ceramics studio on Thursday? You looked a bit disheartened when we were clearing up last week."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Oh, I'm coming, don't worry — though I did nearly bottle it after that first session. Not because of the tutor; she's brilliantly patient, even when I flattened my bowl twice. It was just looking down the bench and seeing everyone else turning out these sleek, symmetrical mugs while mine resembled an ashtray a toddler had sat on."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Half of them took the autumn course before this one, you know. Plus there's plenty of spare clay and wheels to go round, so nobody's rushing you."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "That's true, I hadn't realised they weren't total beginners. Anyway, what keeps you hooked? You've barely missed a week."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Honestly, it's the only two hours in my week when my brain shuts up about spreadsheets and deadlines. If you stop concentrating on the wheel for ten seconds, the whole thing collapses, so work doesn't get a look-in. We haven't even got anything decent to put in the kitchen yet, and the group's nice enough, but switching off is the real prize."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What made the man feel unsure about returning after the first session?",
+        "options": [
+         "The tutor seemed impatient with complete beginners.",
+         "His work compared badly with the other students' pieces.",
+         "There was not enough equipment for everyone in the room."
+        ],
+        "answer": "B",
+        "explain": "He says he nearly gave up after 'looking down the bench and seeing everyone else turning out these sleek, symmetrical mugs while mine resembled an ashtray'. He describes the tutor as 'brilliantly patient', and the woman notes there are 'plenty of spare clay and wheels'."
+       },
+       {
+        "n": 2,
+        "q": "What does the woman value most about the class?",
+        "options": [
+         "It prevents her from dwelling on her job.",
+         "It allows her to make practical items for her home.",
+         "It gives her a chance to socialise with friendly people."
+        ],
+        "answer": "A",
+        "explain": "She says 'it's the only two hours in my week when my brain shuts up about spreadsheets and deadlines… switching off is the real prize'. She notes they 'haven't even got anything decent to put in the kitchen yet'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two (Questions 3–4)",
+    "context": "You hear two colleagues discussing their company's trial of a four-day working week.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "So we're six weeks into the four-day trial. How's it landing in your department?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Better than I predicted, actually. Energy levels on Monday morning are way up, so I don't buy the line that morale will dip once the novelty wears off. Clients haven't kicked up a fuss either, since we staggered the days off. What's your take?"
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "I'm mostly positive, though I do have a nagging worry. When you compress five days of output into four, it's the unglamorous bits — filing, double-checking figures, updating records — that get squeezed. I've spotted a couple of minor slips already because people are racing the clock."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Fair point. Still, one undeniable win is how much sharper the weekly briefings have become. People used to waffle for an hour; now we get straight to decisions."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Oh, completely. That alone has saved us hours. Whether management should extend the pilot beyond March is another question — I'd want to see the full error logs first, even though tracking output hasn't been the nightmare some feared."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What concern does the man express about the four-day schedule?",
+        "options": [
+         "Clients may grow dissatisfied with slower response times.",
+         "Staff enthusiasm is likely to fade over the coming months.",
+         "Routine administrative work might be done carelessly."
+        ],
+        "answer": "C",
+        "explain": "He worries that 'the unglamorous bits — filing, double-checking figures, updating records — get squeezed' and mentions 'minor slips already because people are racing the clock'. The woman dismisses concerns about clients and morale."
+       },
+       {
+        "n": 4,
+        "q": "What do the speakers agree about the trial so far?",
+        "options": [
+         "It should definitely be extended past March.",
+         "Meetings have become noticeably more focused.",
+         "Managers have found it difficult to measure productivity."
+        ],
+        "answer": "B",
+        "explain": "The woman highlights 'how much sharper the weekly briefings have become', and the man replies 'Oh, completely. That alone has saved us hours.' He is hesitant about extending the pilot and says tracking output 'hasn't been the nightmare some feared'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three (Questions 5–6)",
+    "context": "You hear part of a radio interview with an architectural historian discussing post-war concrete buildings.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Nora, whenever a council proposes demolishing a 1960s concrete library or town hall, public reaction tends to be relief rather than outrage. Why do these buildings provoke such hostility?"
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Because very few people have actually seen them looking their best. Exposed concrete gets unfairly blamed for being grim and cold, when in reality decades of neglected gutters, damp staining and grime are what turn it depressing. They're often cheap to run structurally and sit very comfortably next to green spaces, yet nobody budgets to clean them properly, so the public assumes they were eyesores from day one."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And if architects are brought in to give one a new lease of life, what should come first?"
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Not wrapping the whole exterior in shiny glass panels, which just erases the character. And obsessing over the exact paint shade from 1964 misses the point, too. The top priority has to be rethinking entrances, seating and lighting in the shared areas so that visitors actually feel invited in rather than intimidated by a cavernous lobby."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "According to Nora, why do people frequently dislike post-war concrete buildings?",
+        "options": [
+         "They are unusually costly to heat during winter.",
+         "They look out of place beside surrounding greenery.",
+         "They have suffered from long-term lack of upkeep."
+        ],
+        "answer": "C",
+        "explain": "She explains that 'decades of neglected gutters, damp staining and grime are what turn it depressing' and 'nobody budgets to clean them properly'. She explicitly notes they 'sit very comfortably next to green spaces'."
+       },
+       {
+        "n": 6,
+        "q": "What should architects focus on first when renovating these buildings?",
+        "options": [
+         "Making communal areas feel more approachable.",
+         "Covering the concrete walls with glass facades.",
+         "Restoring every interior surface to its original colour."
+        ],
+        "answer": "A",
+        "explain": "She says 'The top priority has to be rethinking entrances, seating and lighting in the shared areas so that visitors actually feel invited in'. She rejects wrapping exteriors in glass and calls original paint shades 'missing the point'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 7–14",
+    "context": "You hear a rare-map conservator called Claire Benson talking about her work at a national archive.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Good evening, everyone. My name's Claire Benson, and for the past nine years I've worked as a conservator looking after historic maps at the national archive. Visitors usually assume I must have trained in history or geography, because of the subject matter. In fact, I actually did a degree in geology, which sounds oddly unrelated until you realise how much of conservation comes down to understanding rocks, minerals and the pigments made from them."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Our collection spans more than seven centuries, so the materials vary enormously. By the eighteenth century most maps were engraved onto linen-based paper, which holds up remarkably well. The very oldest charts in our strongroom, however, are hand-drawn on vellum — treated calfskin — which expands and shrinks dramatically whenever the room temperature shifts."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "People always ask whether sunlight is the biggest threat to old maps. Direct light certainly fades delicate watercolours, yet we can control that quite easily with blinds and dark boxes. For paper archives, the real enemy is humidity. Too much moisture invites mould and softens historic glues, while air that's too dry turns sheets so brittle they snap if you turn a corner."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Many items arrive tightly rolled in tubes, having sat untouched in someone's attic for generations. If you try to force them flat, you crack the ink straight down the middle. Instead, we relax the fibres gently by sealing the map inside a humidification chamber overnight. By morning, it unrolls almost effortlessly and can be pressed between weighted boards."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "One ethical rule I take very seriously is knowing what not to remove. Dust and modern sticky tape obviously have to go, because tape stains permanently. What I never touch are pencil notes scribbled in the margins by sailors, surveyors or former owners. Those markings tell us how the map was genuinely used, which is often just as fascinating as the printing itself."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Every now and then a sheet reveals a genuine surprise once the grime lifts away. Last winter I spent three weeks cleaning a blackened nineteenth-century street plan of our city. Underneath a layer of soot, faded blue ink reappeared showing the path of an underground river that local planners had practically forgotten existed until engineers started surveying for a new tram line."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "When tears run through a fragile chart, people picture me applying strips of clear plastic. Nothing could be further from the truth. We mend splits using ultra-thin Japanese tissue and reversible wheat paste, matching each grain under a magnifying lamp. It feels almost like surgery on a miniature scale — one clumsy move can undo hours of patience."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Finally, colleagues occasionally wonder whether high-resolution digitisation will put people like me out of a job. Online scans are wonderful for reading tiny place names without risking damage. Still, staring at a glowing screen only gives you half the story — you lose the texture of the original, the indentations left by the printing press and the subtle weight of each fold. As long as historians want that physical encounter, archives will need conservators."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Claire originally studied ________ at university before training as a conservator.",
+        "answer": [
+         "geology"
+        ],
+        "explain": "She says 'I actually did a degree in geology'. History and geography are what visitors wrongly assume she studied."
+       },
+       {
+        "n": 8,
+        "q": "The oldest charts kept in the archive are drawn on ________.",
+        "answer": [
+         "vellum"
+        ],
+        "explain": "'The very oldest charts in our strongroom, however, are hand-drawn on vellum'. Eighteenth-century maps used linen-based paper."
+       },
+       {
+        "n": 9,
+        "q": "According to Claire, ________ poses the greatest danger to historic paper maps.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "'For paper archives, the real enemy is humidity.' Sunlight fades colours, but she says it can be controlled easily."
+       },
+       {
+        "n": 10,
+        "q": "To flatten a tightly rolled map safely, Claire puts it inside a ________ overnight.",
+        "answer": [
+         "humidification chamber"
+        ],
+        "explain": "'we relax the fibres gently by sealing the map inside a humidification chamber overnight'."
+       },
+       {
+        "n": 11,
+        "q": "Claire refuses to remove handwritten ________ added in the margins by earlier owners.",
+        "answer": [
+         "notes"
+        ],
+        "explain": "'What I never touch are pencil notes scribbled in the margins by sailors, surveyors or former owners.'"
+       },
+       {
+        "n": 12,
+        "q": "Cleaning a blackened street map revealed the route of an ________ beneath the city.",
+        "answer": [
+         "underground river"
+        ],
+        "explain": "'faded blue ink reappeared showing the path of an underground river'."
+       },
+       {
+        "n": 13,
+        "q": "She compares mending delicate tears under a lamp to performing ________.",
+        "answer": [
+         "surgery"
+        ],
+        "explain": "'It feels almost like surgery on a miniature scale — one clumsy move can undo hours of patience.'"
+       },
+       {
+        "n": 14,
+        "q": "Claire believes digital scans cannot capture the ________ of a real historic map.",
+        "answer": [
+         "texture"
+        ],
+        "explain": "'you lose the texture of the original, the indentations left by the printing press and the subtle weight of each fold'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 15–20",
+    "context": "You hear an interview with Dr Samira Haddad, a textile historian who researches natural plant dyes.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "My guest today is textile historian Dr Samira Haddad, who has spent the last decade uncovering the secrets of pre-industrial plant dyes. Samira, what drew you into such a specialised corner of history?"
+     },
+     {
+      "sp": "Samira",
+      "v": "f1",
+      "text": "People imagine I stumbled across some dusty medieval recipe book or met a master weaver abroad. Really, it was far less romantic. During my PhD I was called in to advise on a seventeenth-century tapestry that had suffered water damage. The front looked muddy and drab, but when we lifted a patch of thread on the reverse, it was blazing crimson and deep indigo. Seeing how fiercely vibrant those colours originally were completely hooked me."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Most of us tend to view synthetic chemical dyes as a straightforward upgrade over plant-based ones. Is that fair?"
+     },
+     {
+      "sp": "Samira",
+      "v": "f1",
+      "text": "In terms of price and ease of production, yes — factories embraced them instantly in the nineteenth century, and you can generate almost any neon shade imaginable. Where the assumption breaks down is durability. People take it for granted that chemical colours never fade, yet many early synthetic purples and greens vanished after a handful of washes, whereas wool properly dyed with madder root or indigo can hold its depth for centuries."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "You actually cultivate your own dye garden now rather than ordering dried extracts. Why go to all that trouble?"
+     },
+     {
+      "sp": "Samira",
+      "v": "f1",
+      "text": "Cost wasn't the issue — dried weld and woad are reasonably affordable, and specialist growers are generally happy to supply small batches and tell you where everything came from. What frustrated me about bought powders was that I couldn't control the growing conditions. By planting the same species in chalky soil versus acidic soil, and tracking rainfall carefully, I can finally measure how the local environment shifts the exact tint inside the dye vat."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "With fast fashion under scrutiny, natural dyes are often held up as the green alternative. Do you share that optimism?"
+     },
+     {
+      "sp": "Samira",
+      "v": "f1",
+      "text": "Only up to a point. There's a comforting myth that if something comes out of a garden, the entire process is harmless. In practice, getting dye to bond permanently to cloth often requires metal-based mordants, some of which are toxic if poured down drains. On top of that, simmering vats for hours consumes serious energy and vast amounts of water, even for small runs. Shoppers are actually starting to pay a premium for responsibly made pieces — and major labels are funding trials — yet 'natural' is no automatic green badge."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Speaking of major labels, you've been quite outspoken about brands launching 'botanical' collections."
+     },
+     {
+      "sp": "Samira",
+      "v": "f1",
+      "text": "I have, yes. Most do run basic wash tests, and I don't mind companies guarding their own recipes — that's just business. What drives me mad is the creative labelling. You'll see a T-shirt splashed with words like 'earth-dyed' when in truth ninety per cent of the pigment is conventional synthetic colour, or the cotton was bleached with chlorine first. It leaves conscientious buyers paying extra for a marketing story."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Finally, you've got a book coming out next spring. Is it aimed at people wanting to experiment at home?"
+     },
+     {
+      "sp": "Samira",
+      "v": "f1",
+      "text": "There are already dozens of superb how-to manuals on the shelves, so I didn't see the point of adding another, nor do I think global industry will ever abandon synthetics entirely. My focus is much wider: tracing how the hunt for red insects, blue leaves and yellow bark drove maritime empires, sparked trade wars and redrew political maps. Colour has never been merely decorative — it's been big geopolitics."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What first sparked Samira's fascination with historic natural dyes?",
+        "options": [
+         "a recipe she uncovered inside a medieval manuscript",
+         "a damaged tapestry whose back retained bright colours",
+         "a textile display she visited while at university",
+         "a meeting with a traditional weaver overseas"
+        ],
+        "answer": "B",
+        "explain": "'I was called in to advise on a seventeenth-century tapestry that had suffered water damage… when we lifted a patch of thread on the reverse, it was blazing crimson and deep indigo.' She rejects the medieval book and weaver ideas."
+       },
+       {
+        "n": 16,
+        "q": "Which common belief about synthetic dyes does Samira question?",
+        "options": [
+         "that they cost less to manufacture than plant dyes",
+         "that they can achieve a broad spectrum of bright colours",
+         "that they inevitably resist fading better than natural ones",
+         "that nineteenth-century manufacturers were slow to adopt them"
+        ],
+        "answer": "C",
+        "explain": "'Where the assumption breaks down is durability. People take it for granted that chemical colours never fade, yet many early synthetic purples and greens vanished after a handful of washes'."
+       },
+       {
+        "n": 17,
+        "q": "Why did Samira begin growing her own dye plants?",
+        "options": [
+         "Suppliers could not confirm where their crops originated.",
+         "She wanted to observe how soil and weather alter shades.",
+         "Farms were unwilling to sell small quantities of dried leaves.",
+         "Buying imported powders had become far too costly."
+        ],
+        "answer": "B",
+        "explain": "'By planting the same species in chalky soil versus acidic soil, and tracking rainfall carefully, I can finally measure how the local environment shifts the exact tint'. She explicitly rules out cost, origin and small-batch supply problems."
+       },
+       {
+        "n": 18,
+        "q": "What point does Samira make about the environmental impact of natural dyes?",
+        "options": [
+         "Plant-based ingredients do not automatically guarantee sustainability.",
+         "Major clothing firms refuse to invest in researching alternatives.",
+         "Water usage is only problematic for industrial-scale factories.",
+         "Consumers remain unwilling to pay more for eco-friendly clothing."
+        ],
+        "answer": "A",
+        "explain": "'There's a comforting myth that if something comes out of a garden, the entire process is harmless… \"natural\" is no automatic green badge.' She mentions toxic mordants, high energy use, and heavy water demand even for small runs."
+       },
+       {
+        "n": 19,
+        "q": "What annoys Samira most about brands selling 'botanical' clothing lines?",
+        "options": [
+         "They borrow historical research without crediting academics.",
+         "They skip essential wash testing before selling items.",
+         "They use deceptive descriptions as a sales tactic.",
+         "They conceal their exact production methods from the public."
+        ],
+        "answer": "C",
+        "explain": "'What drives me mad is the creative labelling… ninety per cent of the pigment is conventional synthetic colour… paying extra for a marketing story.' She says basic wash tests are done and accepts secret recipes as normal business."
+       },
+       {
+        "n": 20,
+        "q": "What is Samira's main aim in her forthcoming book?",
+        "options": [
+         "to convince factories to give up synthetic pigments altogether",
+         "to guide hobbyists step by step through dyeing at home",
+         "to archive endangered dyeing skills before they vanish",
+         "to show how the trade in colour influenced global politics"
+        ],
+        "answer": "D",
+        "explain": "'My focus is much wider: tracing how the hunt for red insects, blue leaves and yellow bark drove maritime empires, sparked trade wars and redrew political maps.' She says how-to manuals already exist."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 21–30",
+    "context": "You hear five short extracts in which people talk about running a stall at a local weekend market for the first time.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I'd been making scented candles in my spare room for two years and half-dreaming of handing in my notice to launch a proper online brand. Before ploughing my savings into bulk wax and packaging, though, I wanted hard proof that actual strangers — not just polite colleagues — would part with real cash for them. So I booked a pitch for one Saturday. Morning footfall was brisk enough, and the stallholder next door kept telling me how fast things moved. What genuinely caught me off guard was how useful people's casual remarks were. One woman asked for an unscented version; three more wanted travel-sized tins. That single afternoon handed me a far sharper product plan than months of market research."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "When we bought our house, the back garden came with two ancient plum trees that suddenly produced crates and crates of fruit last August. I hate seeing food go to waste, and even after giving jars of jam to every neighbour on the street, my pantry was still overflowing with chutney. Renting a market table seemed the sensible way to clear the glut — I certainly wasn't trying to start a career in retail. I braced myself for icy stares from regular traders worried about losing business. Instead, it couldn't have been warmer. The baker opposite lent me heavy weights for my gazebo frame, showed me how to tilt my labels toward the light, and even brought me tea."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "Our local library's roof sprung a serious leak last spring, and the committee was about six hundred pounds short of the repair quote. Someone suggested a market stall selling donated paperbacks and lemon drizzle cakes, and because I had a free weekend, I volunteered to run it. I'd pictured a gentle morning chatting to book lovers. In reality, dragging damp cardboard boxes from the car park at half past five, wrestling with stubborn metal poles and laying everything out before opening left me completely shattered. By the time the first customer wandered over at eight, my arms felt like lead — though happily we still hit our target by lunchtime."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "After twelve years at an editorial agency, I was made redundant just before winter. While I waited for interviews to come through, I needed something honest to keep the mortgage covered, so I dusted off my hobby of rewiring vintage desk lamps and dragged six of them to the Sunday market. Honestly, I felt sick tying the price tags on — I kept imagining shoppers scoffing and haggling me down to pennies. Instead, two buyers paid the exact sticker price without blinking, and a third told me I was charging half what a city boutique would ask. It gave my confidence a tremendous lift during a pretty bleak stretch."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "My grandmother sold hand-knitted scarves on the corner of that exact square for nearly forty years. She passed away last spring, and when the council advertised a single vacant Saturday slot near her old spot, I felt a sudden pull to take it — selling my own block-printed tote bags rather than wool, just to keep a family link going. Even the drizzle in the afternoon couldn't dampen my mood. What astonished me most over the following months wasn't initial sales, which were modest, but seeing the same smiling faces reappear week after week with cousins, partners or flatmates in tow specifically to introduce them to my stall."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for running a stall.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to make use of surplus produce from home"
+       },
+       {
+        "key": "B",
+        "text": "to test demand before launching a business"
+       },
+       {
+        "key": "C",
+        "text": "to replace an income they had recently lost"
+       },
+       {
+        "key": "D",
+        "text": "to raise funds for a community project"
+       },
+       {
+        "key": "E",
+        "text": "to gain experience in dealing with customers"
+       },
+       {
+        "key": "F",
+        "text": "to clear out unwanted personal possessions"
+       },
+       {
+        "key": "G",
+        "text": "to honour a family tradition"
+       },
+       {
+        "key": "H",
+        "text": "to build a reputation after moving area"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "Before leaving her job and investing her savings in an online candle brand, 'I wanted hard proof that actual strangers… would part with real cash for them.'"
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "Two garden plum trees produced 'crates and crates of fruit' and his pantry was 'overflowing with chutney', so a market stall was 'the sensible way to clear the glut'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "She ran the stall because the local library roof needed repairs and 'the committee was about six hundred pounds short of the repair quote'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "After being 'made redundant', he 'needed something honest to keep the mortgage covered' while waiting for job interviews."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "G",
+        "explain": "Her grandmother had traded on the same square for nearly forty years, so she took the slot 'to keep a family link going'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most about the experience. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how quickly a rival's product outsold theirs"
+       },
+       {
+        "key": "B",
+        "text": "how physically demanding setting up was"
+       },
+       {
+        "key": "C",
+        "text": "how supportive other stallholders were"
+       },
+       {
+        "key": "D",
+        "text": "how willing buyers were to pay higher prices"
+       },
+       {
+        "key": "E",
+        "text": "how strongly weather affected trade"
+       },
+       {
+        "key": "F",
+        "text": "how valuable shoppers' casual feedback was"
+       },
+       {
+        "key": "G",
+        "text": "how few items sold during the morning"
+       },
+       {
+        "key": "H",
+        "text": "how often regulars returned with friends"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "F",
+        "explain": "'What genuinely caught me off guard was how useful people's casual remarks were' — customers' requests reshaped her product plan."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "He expected 'icy stares' from experienced traders, but 'the baker opposite lent me heavy weights… showed me how to tilt my labels… and even brought me tea'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "B",
+        "explain": "Dragging boxes, erecting poles and laying out stock at 5:30 a.m. 'left me completely shattered… by the time the first customer wandered over… my arms felt like lead'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "Expecting shoppers to scoff and haggle, he found 'two buyers paid the exact sticker price without blinking, and a third told me I was charging half what a city boutique would ask'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "H",
+        "explain": "'What astonished me most… was seeing the same smiling faces reappear week after week with cousins, partners or flatmates in tow'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

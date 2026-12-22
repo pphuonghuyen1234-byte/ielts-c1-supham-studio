@@ -1,0 +1,1481 @@
+{
+ "id": "ielts-full-02",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 02",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A university administrator phones a conference centre to arrange a one-day research seminar.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Good afternoon, Alderbrook Conference Centre, events desk. Martin speaking. How can I help you?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hello. I'm calling from the Department of Urban Studies at the university. We'd like to book a venue for a one-day seminar next autumn, and I wondered whether you have availability."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "I'd be happy to check. Could I take your details for an enquiry form first?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Of course. My name is Hannah Ashworth."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes, it's A, S, H, W, O, R, T, H. Ashworth."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Thank you, Ms Ashworth. And the department address for invoicing?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's 18 Westbrook Terrace. That's W, E, S, T, B, R, O, O, K. Westbrook."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Got it. And the postcode?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "OX4 9DL."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Thank you. Now, which of our seminar rooms were you thinking of? We have the Oak Hall for large conferences, the Cedar Room for medium groups, and the Glass Pavilion."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "We looked at the Glass Pavilion on your website because of the natural light, but I understand it doesn't have blackout blinds for slide presentations."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "That's right, it's better suited to receptions than talks. The Cedar Room has full projection facilities and seats up to sixty comfortably."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Then let's provisionally hold the Cedar Room, please."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Certainly. And what date were you hoping for?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Originally we planned for the 11th of October, but our keynote speaker is abroad that week, so we've moved it to the 18th of October."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Let me check the calendar... yes, the 18th of October is completely free. Roughly how many delegates are you expecting?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "We sent out invitations to 55 colleagues, though realistically we're expecting 45 attendees on the day."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Fine. Now, regarding the cost, our standard commercial rate for the Cedar Room is £160 per hour, but universities qualify for our academic rate, which brings it down to £125 per hour."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "That fits our budget well. Could we also arrange catering? We'd like morning coffee, afternoon tea, and a working lunch. Actually, to keep things simple and accommodate everyone's dietary needs, we'd prefer a purely vegetarian menu."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "No problem at all, our kitchen does an excellent seasonal spread. Do you need any extra audiovisual equipment? A ceiling projector and lectern are already included."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Just two wireless microphones, please, for the panel discussion and the question-and-answer session."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "I'll add those to the booking. One last thing — several guests usually arrive by public transport. We run a complimentary shuttle bus straight from the ferry terminal every twenty minutes, starting at eight in the morning."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "From the ferry terminal — that's very convenient for our visitors coming across the bay. I'll include that in the joining instructions."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "m1",
+      "text": "Wonderful. I'll email you the written quotation this afternoon."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Alderbrook Conference Centre — Venue enquiry form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Contact name: Hannah ________",
+        "answer": [
+         "Ashworth"
+        ],
+        "explain": "The surname is spelled out: A-S-H-W-O-R-T-H."
+       },
+       {
+        "n": 2,
+        "q": "Invoice address: 18 ________ Terrace",
+        "answer": [
+         "Westbrook"
+        ],
+        "explain": "Spelled out letter by letter: W-E-S-T-B-R-O-O-K."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "OX4 9DL",
+         "OX49DL"
+        ],
+        "explain": "Given clearly once as OX4 9DL."
+       },
+       {
+        "n": 4,
+        "q": "Preferred room: the ________ Room",
+        "answer": [
+         "Cedar"
+        ],
+        "explain": "The Glass Pavilion lacks blackout blinds, so Hannah chooses the Cedar Room."
+       },
+       {
+        "n": 5,
+        "q": "Date of seminar: 18th ________",
+        "answer": [
+         "October"
+        ],
+        "explain": "The event was moved from the 11th to the 18th of October."
+       },
+       {
+        "n": 6,
+        "q": "Expected number of attendees: ________",
+        "answer": [
+         "45"
+        ],
+        "explain": "55 invitations were sent, but only 45 attendees are expected (distractor: 55)."
+       },
+       {
+        "n": 7,
+        "q": "Hourly hire rate (academic discount): £________",
+        "answer": [
+         "125"
+        ],
+        "explain": "£160 is the commercial rate; universities pay £125 per hour."
+       },
+       {
+        "n": 8,
+        "q": "Lunch menu: ________",
+        "answer": [
+         "vegetarian"
+        ],
+        "explain": "Hannah requests 'a purely vegetarian menu'."
+       },
+       {
+        "n": 9,
+        "q": "Extra equipment needed: two wireless ________",
+        "answer": [
+         "microphones"
+        ],
+        "explain": "The projector and lectern are included; she adds 'two wireless microphones'."
+       },
+       {
+        "n": 10,
+        "q": "Transport: shuttle bus from the ________ terminal",
+        "answer": [
+         "ferry"
+        ],
+        "explain": "The complimentary shuttle departs from 'the ferry terminal'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A manager welcomes new members to the Fix-It Collective, an urban tool library and community repair workshop.",
+    "script": [
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Welcome, everyone, to the Fix-It Collective's induction evening. I'm Graham, the workshop coordinator. Before I show you around the bays, let me explain how the library operates and what you can expect as a member."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "First, a quick note about our origins. People sometimes imagine we were founded by the city council as part of a recycling initiative, or funded by a hardware retailer. In reality, the idea started five years ago with a group of neighbours who were frustrated that expensive power tools sat unused in cupboards for most of the year. We only started receiving modest municipal grants last winter."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "How does borrowing work? Unlike a commercial hire shop, we don't charge a daily rental fee per tool. Your annual membership covers standard loans for up to seven days. What we do enforce strictly is our late-return rule: if you hold onto a high-demand item beyond your return slot without renewing, you're paused from borrowing for two weeks rather than fined, because our priority is fairness rather than raising money."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Safety is naturally our top concern. You're welcome to use most hand tools straight away, and you don't need prior trade qualifications to join. However, before booking any of the heavy woodworking machinery or the welding equipment, every member must complete a short supervised induction session. Please don't skip this even if you've used similar machines at work — each workshop has its own dust-extraction and shut-off procedures."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "We also host public repair cafés every Saturday morning. A common misconception is that our volunteers fix items while owners grab a coffee. Actually, the whole point is skill-sharing: you sit alongside a volunteer mentor and do as much of the repair as possible yourself, so you leave knowing how to troubleshoot the next fault."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Right, let's walk through the floor plan so you know where everything is kept. Just inside the front entrance is the North Alcove — that's our quick-collection counter where you check out reserved tools and return clean items. Moving clockwise, Bay One is dedicated to textile repairs; we've got four industrial sewing machines and overlocker stations set up along the window."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Next door, Bay Two handles bicycles. We've installed three hydraulic repair stands there, plus torque wrenches and puncture kits. Across the corridor in the East Wing is our electronics bench, fitted with soldering irons, multimeters and anti-static mats for diagnosing small appliances and circuit boards."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Out at the rear, the Courtyard Shed is where we keep the larger garden machinery — lawnmowers, hedge trimmers and pressure washers — because they're easier to rinse down outside before storage. Finally, upstairs on the Mezzanine is our reference library and study area, stocked with workshop manuals, wiring diagrams and quiet tables if you need to plan a build before you cut a single piece of timber."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "How did the Fix-It Collective originally begin?",
+        "options": [
+         "It was launched by the city council.",
+         "It was started by local residents.",
+         "It was sponsored by a hardware chain."
+        ],
+        "answer": "B",
+        "explain": "Graham says it started 'with a group of neighbours'; council grants only came last winter."
+       },
+       {
+        "n": 12,
+        "q": "What happens when a member returns a popular tool late without renewing?",
+        "options": [
+         "They pay a daily fine.",
+         "Their membership is permanently cancelled.",
+         "Their borrowing rights are temporarily suspended."
+        ],
+        "answer": "C",
+        "explain": "'you're paused from borrowing for two weeks rather than fined'."
+       },
+       {
+        "n": 13,
+        "q": "Before using heavy workshop machinery, members must",
+        "options": [
+         "attend a supervised safety induction.",
+         "show proof of formal qualifications.",
+         "arrange an experienced partner to assist them."
+        ],
+        "answer": "A",
+        "explain": "'every member must complete a short supervised induction session', even if experienced."
+       },
+       {
+        "n": 14,
+        "q": "What is distinctive about the Saturday repair cafés?",
+        "options": [
+         "Items are left overnight for specialists to fix.",
+         "Owners take an active part in repairing their own items.",
+         "Members receive free replacement components."
+        ],
+        "answer": "B",
+        "explain": "'you sit alongside a volunteer mentor and do as much of the repair as possible yourself'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which facility is located in each area of the workshop? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "bike maintenance stands"
+       },
+       {
+        "key": "B",
+        "text": "paint-spraying booth"
+       },
+       {
+        "key": "C",
+        "text": "soldering and diagnostics bench"
+       },
+       {
+        "key": "D",
+        "text": "technical manuals and planning tables"
+       },
+       {
+        "key": "E",
+        "text": "storage for outdoor garden tools"
+       },
+       {
+        "key": "F",
+        "text": "collection and returns desk"
+       },
+       {
+        "key": "G",
+        "text": "industrial sewing stations"
+       },
+       {
+        "key": "H",
+        "text": "timber-drying rack"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "North Alcove",
+        "answer": "F",
+        "explain": "'quick-collection counter where you check out reserved tools and return clean items'."
+       },
+       {
+        "n": 16,
+        "q": "Bay One",
+        "answer": "G",
+        "explain": "'dedicated to textile repairs; we've got four industrial sewing machines'."
+       },
+       {
+        "n": 17,
+        "q": "Bay Two",
+        "answer": "A",
+        "explain": "'handles bicycles... three hydraulic repair stands'."
+       },
+       {
+        "n": 18,
+        "q": "East Wing",
+        "answer": "C",
+        "explain": "'electronics bench, fitted with soldering irons, multimeters'."
+       },
+       {
+        "n": 19,
+        "q": "Courtyard Shed",
+        "answer": "E",
+        "explain": "'keep the larger garden machinery — lawnmowers, hedge trimmers and pressure washers'."
+       },
+       {
+        "n": 20,
+        "q": "Mezzanine",
+        "answer": "D",
+        "explain": "'reference library and study area, stocked with workshop manuals, wiring diagrams'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two postgraduate students, Priya and Ben, discuss their field study on urban noise with their supervisor, Professor Hall.",
+    "script": [
+     {
+      "sp": "Professor Hall",
+      "v": "f2",
+      "text": "Come in, Priya, Ben. You've collected the first batch of acoustic readings from the city centre. How did the fieldwork go?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Mixed, honestly. The decibel meters themselves performed reliably, and we didn't have any battery trouble either, even during the cold evenings."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "The real headache was getting access to private balconies along the main boulevard. Several building managers revoked permission at the last minute once they saw we needed to mount tripods."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "And heavy rain on two of the weekday mornings ruined half our rush-hour recordings — raindrops hitting the foam windshields produced constant spikes that masked the traffic noise."
+     },
+     {
+      "sp": "Professor Hall",
+      "v": "f2",
+      "text": "At least the pedestrian counts stayed usable?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, our volunteers turned up on time and the city council data downloaded smoothly."
+     },
+     {
+      "sp": "Professor Hall",
+      "v": "f2",
+      "text": "Good. Now, what prompted you to include the two side-street parks in the sample? Most urban noise studies focus solely on arterial roads."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Well, a colleague in geography did mention that green spaces lower stress, though that wasn't our main angle. What really intrigued us was checking whether dense tree belts actually reduce low-frequency bus and lorry rumble, or whether they just create a psychological sense of quiet."
+     },
+     {
+      "sp": "Professor Hall",
+      "v": "f2",
+      "text": "And did the readings back up your initial expectation?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "We assumed the daytime average near the market square would be the highest, and it was. What caught us off guard was the sharp drop between midnight and two a.m. only fifty metres off the main road — sound levels fell almost to rural background levels."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "We'd also predicted that tram brakes would dominate the peaks, and sure enough they did."
+     },
+     {
+      "sp": "Professor Hall",
+      "v": "f2",
+      "text": "Fascinating. Before you move to the write-up, I think you should narrow down how you handle the night-time data. Expanding the study to a second city is far beyond a master's timeline, and recruiting another cohort of volunteers isn't realistic before next month's deadline. Instead, try recalibrating your baseline measurements using the calmest hour in each park, so your comparisons hold up statistically."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "That's much more manageable. Priya and I have started drafting the slides for the departmental symposium, too."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Ben's taking care of the statistical modelling, since he knows the scripting software far better than I do. I've left the literature review open for now until we see the new baseline figures."
+     },
+     {
+      "sp": "Professor Hall",
+      "v": "f2",
+      "text": "Let me give you quick feedback on the four dataset summaries you emailed over. Your bus-route recordings are well structured, though you need to run an extra filter to remove the tram-bell spikes before averaging. The pedestrian questionnaire dataset is surprisingly small, so you should flag its limitations clearly when presenting."
+     },
+     {
+      "sp": "Professor Hall",
+      "v": "f2",
+      "text": "As for the historical council archive from 2010, I'd drop it altogether — the measurement standards changed in 2015, so comparing it directly with your data would mislead the audience. Finally, the park sound-walk interviews are rich and insightful; I'd highlight them prominently as a strength of your mixed-methods design."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems disrupted the students' fieldwork?",
+        "options": [
+         "The decibel meters gave inaccurate readings.",
+         "Permission to use several locations was withdrawn.",
+         "Wet weather distorted some of the recordings.",
+         "Some student volunteers failed to attend.",
+         "The batteries ran out during evening sessions."
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "Building managers revoked balcony access (B) and heavy rain produced spikes that masked traffic noise (C). Meters, batteries and volunteers were all fine."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did Priya and Ben include side-street parks in their sample?",
+        "options": [
+         "to measure visitors' stress levels",
+         "to follow a common convention in previous studies",
+         "to test whether trees physically block low-frequency traffic noise"
+        ],
+        "answer": "C",
+        "explain": "Priya says they wanted to check 'whether dense tree belts actually reduce low-frequency bus and lorry rumble'."
+       },
+       {
+        "n": 24,
+        "q": "What finding surprised the students?",
+        "options": [
+         "how quietly side streets registered after midnight",
+         "how loud the market square was during the day",
+         "how strongly tram brakes affected peak levels"
+        ],
+        "answer": "A",
+        "explain": "'What caught us off guard was the sharp drop between midnight and two a.m. only fifty metres off the main road'."
+       },
+       {
+        "n": 25,
+        "q": "What does Professor Hall recommend they do next?",
+        "options": [
+         "collect data from a comparable city",
+         "recalibrate their park baselines using the quietest hour",
+         "hire more volunteers before the deadline"
+        ],
+        "answer": "B",
+        "explain": "She dismisses a second city and more volunteers, advising them to recalibrate baseline measurements 'using the calmest hour in each park'."
+       },
+       {
+        "n": 26,
+        "q": "How have Priya and Ben organised the remaining work?",
+        "options": [
+         "Priya is finishing the literature review.",
+         "Ben is designing the symposium poster.",
+         "Ben is handling the statistical modelling."
+        ],
+        "answer": "C",
+        "explain": "'Ben's taking care of the statistical modelling'; the literature review is still on hold."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What advice does Professor Hall give about each data source? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "remove it from the presentation"
+       },
+       {
+        "key": "B",
+        "text": "collect twice as many entries"
+       },
+       {
+        "key": "C",
+        "text": "emphasise it as a key strength"
+       },
+       {
+        "key": "D",
+        "text": "check it against weather logs"
+       },
+       {
+        "key": "E",
+        "text": "apply additional noise filtering"
+       },
+       {
+        "key": "F",
+        "text": "explicitly note its small sample size"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Bus-route recordings",
+        "answer": "E",
+        "explain": "'run an extra filter to remove the tram-bell spikes before averaging'."
+       },
+       {
+        "n": 28,
+        "q": "Pedestrian questionnaire",
+        "answer": "F",
+        "explain": "'surprisingly small, so you should flag its limitations clearly'."
+       },
+       {
+        "n": 29,
+        "q": "2010 council archive",
+        "answer": "A",
+        "explain": "'I'd drop it altogether — the measurement standards changed in 2015'."
+       },
+       {
+        "n": 30,
+        "q": "Park sound-walk interviews",
+        "answer": "C",
+        "explain": "'highlight them prominently as a strength of your mixed-methods design'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A university lecture on bioacoustics and how scientists use sound to monitor ecosystems.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning, everyone. Today we're examining bioacoustics — specifically, passive acoustic monitoring, a method that lets ecologists assess the health of an ecosystem simply by listening to it over long periods."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Traditionally, biodiversity surveys relied on human observers walking fixed transects with binoculars and clipboards. While effective, those surveys are expensive, physically demanding, and limited to the brief window when researchers are on site. Moreover, the presence of people often alters animal behaviour. Modern autonomous sound recorders overcome many of these constraints: they are housed in weatherproof casings built to withstand extreme changes in humidity and temperature, and they can run unattended for months."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "A major advantage of acoustic monitoring is its effectiveness for species that are hard to spot visually. Take frogs and other amphibians, for example. Many are tiny, camouflaged, and active mostly after dusk, yet during the breeding season their calls dominate wetland soundscapes. The same applies inside dense rainforest, where thick foliage blocks camera traps and obscures sightlines across the forest floor."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "One intriguing concept guiding this field is the acoustic niche hypothesis. It proposes that in mature, undisturbed habitats, different vocal species evolve to occupy distinct frequencies and times of day, much like radio stations avoiding interference. When a habitat is degraded or invaded by an unfamiliar species, that neat division breaks down — giving researchers an early warning sign of ecological stress."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Deploying recorders properly requires careful planning. If you're studying woodland songbirds, microphones are often hoisted high in the canopy rather than strapped to a trunk near the ground, because leaves absorb sound differently at varying heights. Practical challenges remain, too. Even with protective foam, recordings can be distorted by wind or storms, masking fainter wildlife calls for hours at a time."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Another bottleneck is sheer data volume. A single network of twenty recorders running continuously for a year generates terabytes of audio, demanding vast amounts of data storage as well as reliable power supplies. No human team could ever listen to all those hours manually. Fortunately, machine learning has transformed the workflow: researchers now use trained algorithms to scan recordings automatically and flag target calls with remarkable speed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The conservation payoffs are already substantial. In protected forests across Southeast Asia and South America, acoustic sensors help rangers detect illegal logging by picking up the sound of chainsaws in real time and sending alerts via satellite or mobile networks. Along major flyways, coastal stations also track seasonal migrations across coastlines at night, revealing shifts in timing linked to warming climates."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Passive acoustic monitoring in ecology",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Weatherproof casings protect recorders from sudden shifts in ________ and temperature.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "'built to withstand extreme changes in humidity and temperature'."
+       },
+       {
+        "n": 32,
+        "q": "Acoustic surveys are especially useful for secretive ________ such as frogs.",
+        "answer": [
+         "amphibians"
+        ],
+        "explain": "'frogs and other amphibians... active mostly after dusk'."
+       },
+       {
+        "n": 33,
+        "q": "Sound works better than camera traps inside dense ________.",
+        "answer": [
+         "rainforest"
+        ],
+        "explain": "'inside dense rainforest, where thick foliage blocks camera traps'."
+       },
+       {
+        "n": 34,
+        "q": "Acoustic niche hypothesis: species in healthy habitats use distinct ________.",
+        "answer": [
+         "frequencies"
+        ],
+        "explain": "'evolve to occupy distinct frequencies and times of day'."
+       },
+       {
+        "n": 35,
+        "q": "For songbird studies, microphones are placed high in the ________.",
+        "answer": [
+         "canopy"
+        ],
+        "explain": "'microphones are often hoisted high in the canopy'."
+       },
+       {
+        "n": 36,
+        "q": "Background noise such as wind or ________ can distort recordings.",
+        "answer": [
+         "storms"
+        ],
+        "explain": "'recordings can be distorted by wind or storms'."
+       },
+       {
+        "n": 37,
+        "q": "Continuous audio networks require large amounts of data ________.",
+        "answer": [
+         "storage"
+        ],
+        "explain": "'demanding vast amounts of data storage'."
+       },
+       {
+        "n": 38,
+        "q": "Trained ________ automatically scan audio to identify target calls.",
+        "answer": [
+         "algorithms"
+        ],
+        "explain": "'researchers now use trained algorithms to scan recordings automatically'."
+       },
+       {
+        "n": 39,
+        "q": "In protected forests, sensors alert rangers to illegal logging by detecting ________.",
+        "answer": [
+         "chainsaws"
+        ],
+        "explain": "'picking up the sound of chainsaws in real time'."
+       },
+       {
+        "n": 40,
+        "q": "Coastal recorders help scientists monitor seasonal ________ at night.",
+        "answer": [
+         "migrations"
+        ],
+        "explain": "'coastal stations also track seasonal migrations across coastlines at night'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The silent clocks of the sea: reading time in clam shells",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Dendrochronology — the science of reading environmental history from tree rings — has transformed our understanding of past climates on land. Yet roughly seventy per cent of the Earth's surface is covered by water, where trees obviously do not grow. For decades, marine scientists searching for comparably precise, year-by-year records of ocean change faced a frustrating scarcity of reliable archives. Coral skeletons helped fill the gap in warm tropical seas, but colder temperate and polar waters offered far fewer options. Over the past thirty years, however, a quieter discipline known as sclerochronology has turned to an unlikely historian: the ocean quahog, a thick-shelled clam living on the seabed of the North Atlantic."
+     },
+     {
+      "label": "",
+      "text": "Known to biologists as Arctica islandica, the ocean quahog is the longest-lived non-colonial animal ever discovered. One specimen dredged off the coast of Iceland in 2006 turned out to be 507 years old, meaning it had settled on the seafloor during the reign of Henry VII. Unlike animals that grow unpredictably, the quahog adds a fresh layer of calcium carbonate to the outer edge of its shell every year. During the warmer, food-rich months of spring and summer, growth accelerates and the deposit is light and wide; as winter slows the clam's metabolism, it forms a narrow, dark line. Viewed under a microscope after the shell is sliced and polished, these layers resemble tree rings, forming distinct annual bands that can be counted with remarkable accuracy."
+     },
+     {
+      "label": "",
+      "text": "Simply counting the rings reveals whether a given year was favourable for growth, which depends largely on water temperature and food supply. Far richer information is locked inside the chemistry of the shell itself. Because the clam builds calcium carbonate directly from the surrounding seawater, the shell acts as an involuntary diary of ocean chemistry. By drilling microscopic powder samples along individual growth bands, scientists can measure ratios of oxygen isotopes, which shift predictably with sea temperature. Other trace elements embedded in the shell reflect nutrient levels, salinity, and even the sudden fallout from major volcanic eruptions whose ash altered ocean circulation and cooled surface waters."
+     },
+     {
+      "label": "",
+      "text": "Because the lifespans of different clams overlap, researchers can match shared sequences of unusually wide or narrow bands across dozens of shells — a technique borrowed directly from tree-ring science called cross-dating. Comparing modern specimens with fossil shells buried in seabed sediment has allowed teams in northern Europe and Iceland to construct continuous marine chronologies stretching back more than a thousand years. These records have confirmed that certain historical cold spells recorded in European diaries coincided with sharp declines in plankton, starving the clams and leaving paper-thin rings behind."
+     },
+     {
+      "label": "",
+      "text": "Such deep baselines are proving indispensable as scientists assess contemporary climate change. Direct instrumental measurements of North Atlantic sea temperatures go back barely a century and a half, making it difficult to tell whether a regional fluctuation is part of a natural long-term cycle or an unprecedented shift. Shell archives show that in recent decades, warming in several shelf seas has moved outside the range of variability seen over the previous millennium. Furthermore, subtle changes in the microstructure and carbon composition of the newest bands are capturing early signs of ocean acidification, which threatens to weaken the shells of commercial bivalves such as oysters and mussels."
+     },
+     {
+      "label": "",
+      "text": "Sclerochronology is not without practical hurdles. Collecting intact specimens from deep, silty seabeds is expensive, and matching faint bands in extremely slow-growing polar clams demands painstaking laboratory preparation. Moreover, scientists must distinguish environmental signals from the animal's own biology, since older clams naturally lay down narrower increments than juveniles regardless of water conditions. Even so, as analytical lasers grow ever more precise, these unassuming molluscs are giving marine researchers something they once thought impossible: an exact calendar of the ocean's past."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Coral skeletons provided useful historical records mainly in colder polar waters.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states coral skeletons 'helped fill the gap in warm tropical seas', not colder polar waters."
+       },
+       {
+        "n": 2,
+        "q": "The ocean quahog dredged off Iceland in 2006 was over five centuries old.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'One specimen dredged off the coast of Iceland in 2006 turned out to be 507 years old'."
+       },
+       {
+        "n": 3,
+        "q": "Ocean quahogs grow more slowly during winter than in spring and summer.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: growth accelerates in spring and summer, while 'winter slows the clam's metabolism' and forms a narrow line."
+       },
+       {
+        "n": 4,
+        "q": "Ocean quahogs are regularly harvested for food in northern Europe.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage mentions commercial bivalves like oysters and mussels in paragraph 5, but never states whether ocean quahogs are harvested for food."
+       },
+       {
+        "n": 5,
+        "q": "Cross-dating was first invented specifically for studying marine shells.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4 calls it 'a technique borrowed directly from tree-ring science'."
+       },
+       {
+        "n": 6,
+        "q": "Instrumental records of North Atlantic temperatures extend back more than 500 years.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5: direct instrumental measurements 'go back barely a century and a half'."
+       },
+       {
+        "n": 7,
+        "q": "Researchers must account for a clam's age when interpreting the width of its growth bands.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6 notes that 'older clams naturally lay down narrower increments than juveniles regardless of water conditions'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "When sliced and examined microscopically, the clam's growth layers appear as clear ________.",
+        "answer": [
+         "annual bands"
+        ],
+        "explain": "Paragraph 2: 'forming distinct annual bands that can be counted with remarkable accuracy'."
+       },
+       {
+        "n": 9,
+        "q": "Sea temperature history can be deduced by analysing ratios of ________ isotopes in shell powder.",
+        "answer": [
+         "oxygen"
+        ],
+        "explain": "Paragraph 3: 'scientists can measure ratios of oxygen isotopes, which shift predictably with sea temperature'."
+       },
+       {
+        "n": 10,
+        "q": "Trace elements in the shell can even reveal the ocean effects of large ________.",
+        "answer": [
+         "volcanic eruptions"
+        ],
+        "explain": "Paragraph 3: 'sudden fallout from major volcanic eruptions'."
+       },
+       {
+        "n": 11,
+        "q": "Historical cold periods produced very thin rings linked to reductions in ________.",
+        "answer": [
+         "plankton"
+        ],
+        "explain": "Paragraph 4: 'coincided with sharp declines in plankton, starving the clams'."
+       },
+       {
+        "n": 12,
+        "q": "Scientists extend records past a thousand years by matching modern clams with ________ found in sediment.",
+        "answer": [
+         "fossil shells"
+        ],
+        "explain": "Paragraph 4: 'Comparing modern specimens with fossil shells buried in seabed sediment'."
+       },
+       {
+        "n": 13,
+        "q": "Carbon changes in the latest shell layers show early evidence of ________.",
+        "answer": [
+         "acidification"
+        ],
+        "explain": "Paragraph 5: 'capturing early signs of ocean acidification'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Sponge cities: rethinking urban drainage for a wetter century",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For most of the twentieth century, urban engineers treated rainwater as a nuisance to be swept out of sight as swiftly as possible. Cities were sealed beneath asphalt and concrete, and stormwater was funnelled straight into underground pipes and straightened rivers. That strategy works reasonably well during ordinary showers, yet as extreme downpours grow more frequent, impermeable surfaces turn streets into flash-flood channels. When drainage networks reach capacity, water backs up through manholes, inundates metro stations, and washes oil and microplastics untreated into local waterways."
+     },
+     {
+      "label": "B",
+      "text": "In response, landscape architects and hydrologists are promoting a contrasting philosophy known as the 'sponge city'. Rather than speeding runoff away, a sponge city mimics natural soil systems by slowing, filtering, and storing rain where it falls. Permeable pavements allow water to trickle through gaps into gravel reservoirs underneath; sunken rain gardens and bioswales planted with deep-rooted grasses absorb street runoff; and green roofs soak up a substantial fraction of light rainfall before it ever reaches a gutter. Stored water can later evaporate to cool neighbourhoods during summer heatwaves or be released gently back into aquifers."
+     },
+     {
+      "label": "C",
+      "text": "The term gained international prominence after China launched a national sponge-city pilot programme in 2015, eventually involving thirty major municipalities. In cities such as Wuhan and Lingang, former concrete embankments were replaced with tiered wetland parks capable of holding vast surges of monsoon rain. Copenhagen adopted a complementary approach following a devastating cloudburst in 2011 that caused over a billion euros in damage. Rather than excavating enormously expensive mega-tunnels alone, Danish planners redesigned neighbourhood parks and recessed sports pitches so they act as ordinary recreation spaces on sunny days and temporary detention basins during intense storms."
+     },
+     {
+      "label": "D",
+      "text": "Yet retrofitting dense, historic cities is far harder than building porous infrastructure on greenfield sites. Beneath the pavements of older capitals lies a tangled maze of gas mains, fibre-optic cables and heritage foundations, leaving little room for underground retention crates. Clay-heavy soils also drain poorly, limiting how quickly captured water can infiltrate the earth. Moreover, city departments often operate in silos: transport engineers control road surfaces, water utilities manage sewers, and parks agencies tend green space. Without cross-departmental budgets and clear ownership, promising pilot schemes struggle to expand beyond isolated streets."
+     },
+     {
+      "label": "E",
+      "text": "Equally overlooked is the question of long-term maintenance. Porous asphalt and permeable paving blocks look impressive on opening day, but windblown dust, autumn leaves and tyre grime gradually clog the tiny voids that let water through. If local authorities fail to budget for periodic vacuum-sweeping and sediment removal, an expensive sponge street can revert to behaving like conventional concrete within five years. Vegetation in bioswales also demands regular pruning and salt-tolerant planting in colder climates where winter road de-icing is routine."
+     },
+     {
+      "label": "F",
+      "text": "Despite these constraints, the economic case for sponge-city design is increasingly compelling. Hard concrete tunnels still remain essential for extreme, once-in-a-century deluges; no green roof can single-handedly absorb a cyclone. However, combining modest grey infrastructure with widespread green retention reduces peak sewer loads, cuts flood-insurance losses, and delivers everyday benefits — shaded streets, cleaner urban streams, and renewed wildlife corridors — that buried pipes can never offer. The real shift is not merely technical but institutional: treating every square metre of city land as part of a shared watershed."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Why traditional drainage fails under intense rain"
+       },
+       {
+        "key": "ii",
+        "text": "Core principles of absorbing rain where it lands"
+       },
+       {
+        "key": "iii",
+        "text": "Real-world examples from Asia and Europe"
+       },
+       {
+        "key": "iv",
+        "text": "Physical and administrative obstacles in older cities"
+       },
+       {
+        "key": "v",
+        "text": "The hidden risk of neglected upkeep"
+       },
+       {
+        "key": "vi",
+        "text": "Blending natural and concrete solutions for wider value"
+       },
+       {
+        "key": "vii",
+        "text": "Why rural farming caused urban flooding"
+       },
+       {
+        "key": "viii",
+        "text": "Public opposition to green-roof tax schemes"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Explains how impermeable concrete cities and piped drainage fail during extreme downpours."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Defines the sponge city model — permeable pavements, bioswales, green roofs — storing rain where it falls."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Describes China's 2015 pilot programme (Wuhan, Lingang) and Copenhagen's cloudburst plazas."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Discusses underground utility mazes, clay soils, and siloed municipal departments."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Focuses on clogged permeable voids and the need for ongoing maintenance budgets."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Argues for combining hard grey tunnels with green retention to deliver multiple benefits."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What secondary benefit of stored rainwater is mentioned in paragraph B?",
+        "options": [
+         "It supplies drinking water directly to homes.",
+         "It prevents winter frost from cracking pavements.",
+         "It cools surrounding areas through evaporation in summer.",
+         "It replaces the need for underground pipes everywhere."
+        ],
+        "answer": "C",
+        "explain": "Paragraph B: 'Stored water can later evaporate to cool neighbourhoods during summer heatwaves'."
+       },
+       {
+        "n": 21,
+        "q": "How did Copenhagen reduce the risk of future cloudburst damage?",
+        "options": [
+         "by adapting parks and sports pitches to hold storm surges",
+         "by relocating low-lying residential districts inland",
+         "by constructing only deep underground concrete tunnels",
+         "by banning private asphalt driveways citywide"
+        ],
+        "answer": "A",
+        "explain": "Paragraph C: planners 'redesigned neighbourhood parks and recessed sports pitches' to act as temporary detention basins."
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph E, permeable paving loses its effectiveness quickly if",
+        "options": [
+         "heavy vehicles are allowed to park on it.",
+         "summer rainfall exceeds seasonal averages.",
+         "its surface is painted with reflective coatings.",
+         "debris blocks the pores and cleaning is neglected."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: dust, leaves and grime clog the voids; without 'periodic vacuum-sweeping and sediment removal', it behaves like concrete."
+       },
+       {
+        "n": 23,
+        "q": "What is the writer's overall view in paragraph F?",
+        "options": [
+         "Sponge-city features should completely replace sewer tunnels.",
+         "Green retention works best alongside targeted concrete infrastructure.",
+         "Cities should delay green projects until climate models improve.",
+         "The financial returns of sponge cities remain unproven."
+        ],
+        "answer": "B",
+        "explain": "Paragraph F says concrete tunnels 'still remain essential' and recommends 'combining modest grey infrastructure with widespread green retention'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Introducing sponge-city features in established urban centres requires overcoming underground **(24)** and poor drainage in clay soils. Equally vital is securing ongoing funding so that permeable surfaces do not become **(25)** by grime and leaves. When implemented alongside concrete drainage, these systems lower peak sewer loads and offer extra ecological **(26)** for residents.",
+      "options": [
+       {
+        "key": "A",
+        "text": "advantages"
+       },
+       {
+        "key": "B",
+        "text": "blocked"
+       },
+       {
+        "key": "C",
+        "text": "tunnels"
+       },
+       {
+        "key": "D",
+        "text": "cables"
+       },
+       {
+        "key": "E",
+        "text": "budgets"
+       },
+       {
+        "key": "F",
+        "text": "heatwaves"
+       },
+       {
+        "key": "G",
+        "text": "cleaned"
+       },
+       {
+        "key": "H",
+        "text": "floods"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "D",
+        "explain": "Paragraph D mentions a 'tangled maze of gas mains, fibre-optic cables and heritage foundations'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph E explains that dust, leaves and tyre grime 'gradually clog' (block) the voids."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "A",
+        "explain": "Paragraph F lists everyday benefits (advantages) such as shaded streets and cleaner urban streams."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · When expertise blinds: cognitive rigidity among specialists",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "We instinctively trust specialists. When a complex problem arises — whether diagnosing a rare illness, evaluating a structural fault, or revising a national policy — the sensible move seems to be handing the task to the person with the longest record of experience. In stable, predictable environments, this faith is largely justified. Decades of pattern recognition allow experts to filter out irrelevant noise and arrive at accurate conclusions in seconds. Yet cognitive psychologists have long documented a troubling flip side to deep mastery: the very mental shortcuts that make specialists extraordinarily efficient can also blind them when the underlying rules of a problem subtly shift."
+     },
+     {
+      "label": "",
+      "text": "One of the earliest demonstrations of this trap — known as the Einstellung effect, from the German word for 'attitude' or 'set' — came from the psychologist Abraham Luchins in 1942. Participants were given a series of arithmetic puzzles involving three water jars of different capacities and asked to measure out an exact target volume. The first several problems could all be solved using the same multi-step formula, which participants quickly mastered. Later puzzles, however, offered an obvious two-step shortcut. Strikingly, the vast majority of solvers remained locked into the elaborate formula they had rehearsed, overlooking the simpler answer sitting directly in front of them."
+     },
+     {
+      "label": "",
+      "text": "More than six decades later, Merim Bilalić, Peter McLeod, and Fernand Gobet tested whether genuine domain mastery offers immunity from this bias. Using eye-tracking technology with skilled chess players, they presented a board position featuring a well-known five-move winning sequence alongside a less familiar three-move checkmate. Experienced players spotted the standard sequence rapidly — and then stopped looking for anything better. Even more tellingly, when asked to continue searching, their eyes returned repeatedly to the squares tied to the familiar tactic, despite players insisting they were scanning the board openly. In my view, this eye-tracking evidence is sobering: it suggests that expertise does not merely risk tunnel vision; it can actively conceal that tunnel vision from the expert's own awareness."
+     },
+     {
+      "label": "",
+      "text": "Outside the laboratory, the consequences can be far graver than missing a faster checkmate. In medicine, researchers describe 'premature closure' — settling on a familiar diagnosis early in a consultation and interpreting ambiguous symptoms in ways that confirm it, while discounting clues pointing elsewhere. Similarly, seasoned software engineers or financial analysts sometimes struggle more than clever newcomers when forced to adopt radically altered assumptions, because decades of reinforced habits create higher 'switching costs' in thinking. It would be foolish, of course, to conclude that amateurs are preferable to trained professionals; rather, experience is sharpest when the present resembles the past."
+     },
+     {
+      "label": "",
+      "text": "If deep expertise carries built-in rigidity, how should institutions guard against it? One practical safeguard is structured dissent. Requiring a team member to argue seriously for an alternative explanation — not merely offer polite feedback — disrupts automatic pattern-matching before consensus hardens. Brief cognitive checklists serve a similar purpose in operating theatres and cockpits, forcing veterans to pause and verify unglamorous fundamentals that familiarity might otherwise tempt them to skip. Equally promising is deliberate exposure to neighbouring disciplines, which supplies fresh analogies when a specialist's native toolkit runs dry."
+     },
+     {
+      "label": "",
+      "text": "Ultimately, cultivating wise judgement requires revising a popular myth about learning. Mastery is rarely a summit reached once and defended forever. Rather, I believe the most resilient experts treat their own fluency with a measure of healthy scepticism, recognising that rapid intuition deserves applause only when paired with a willingness to ask: 'What if this time, the familiar pattern is wrong?'"
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Experts perform reliably when the conditions surrounding a problem remain stable.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'In stable, predictable environments, this faith is largely justified.'"
+       },
+       {
+        "n": 28,
+        "q": "The eye-tracking study proves that chess players deliberately ignore instructions to search carefully.",
+        "answer": "NO",
+        "explain": "Paragraph 3 suggests the tunnel vision is hidden 'from the expert's own awareness' — they genuinely believed they were scanning openly."
+       },
+       {
+        "n": 29,
+        "q": "Most hospitals now require doctors to use diagnostic checklists during every consultation.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 mentions checklists as a practical safeguard in operating theatres and cockpits, without stating how many hospitals mandate them during consultations."
+       },
+       {
+        "n": 30,
+        "q": "Organisations should sometimes replace experienced specialists with untrained newcomers.",
+        "answer": "NO",
+        "explain": "Paragraph 4 explicitly rejects this: 'It would be foolish, of course, to conclude that amateurs are preferable to trained professionals'."
+       },
+       {
+        "n": 31,
+        "q": "True mastery involves staying cautious about one's own instinctive conclusions.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'the most resilient experts treat their own fluency with a measure of healthy scepticism'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each description with the correct concept or study, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Luchins' water-jar experiment"
+       },
+       {
+        "key": "B",
+        "text": "Bilalić, McLeod and Gobet's chess study"
+       },
+       {
+        "key": "C",
+        "text": "Premature closure"
+       },
+       {
+        "key": "D",
+        "text": "Structured dissent"
+       },
+       {
+        "key": "E",
+        "text": "Cognitive checklists"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "uses physical gaze tracking to reveal unconscious fixation on a familiar solution",
+        "answer": "B",
+        "explain": "Paragraph 3 describes eye-tracking showing players' eyes returning repeatedly to familiar squares."
+       },
+       {
+        "n": 33,
+        "q": "refers to sticking with an initial medical explanation while discounting conflicting clues",
+        "answer": "C",
+        "explain": "Paragraph 4 defines 'premature closure' in medicine."
+       },
+       {
+        "n": 34,
+        "q": "requires a colleague to make a serious case for a competing hypothesis",
+        "answer": "D",
+        "explain": "Paragraph 5: structured dissent requires arguing 'seriously for an alternative explanation'."
+       },
+       {
+        "n": 35,
+        "q": "showed solvers ignoring an easy two-step shortcut after practising a longer method",
+        "answer": "A",
+        "explain": "Paragraph 2 describes Luchins' 1942 jar-capacity puzzles."
+       },
+       {
+        "n": 36,
+        "q": "prompts experienced staff to double-check basic steps they might otherwise overlook",
+        "answer": "E",
+        "explain": "Paragraph 5: checklists force veterans 'to pause and verify unglamorous fundamentals'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "In the 1942 puzzle experiment, why did most participants miss the simpler solution?",
+        "options": [
+         "They were told the target volume had changed.",
+         "Repeated practice made them persist with a complex formula.",
+         "They lacked basic arithmetic training.",
+         "The time limit prevented careful calculation."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 2: they 'remained locked into the elaborate formula they had rehearsed'."
+       },
+       {
+        "n": 38,
+        "q": "What surprised the writer about the chess study?",
+        "options": [
+         "Novices solved the position faster than masters.",
+         "Skilled players failed to notice any winning move.",
+         "Players remained blind to a shorter mate even while trying to look again.",
+         "Eye-tracking cameras distracted players during the task."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 3: 'when asked to continue searching, their eyes returned repeatedly to the squares tied to the familiar tactic'."
+       },
+       {
+        "n": 39,
+        "q": "According to paragraph 4, why can experienced analysts struggle when rules change sharply?",
+        "options": [
+         "Their ingrained thinking habits are harder to abandon.",
+         "They receive less support from younger colleagues.",
+         "They prefer working with outdated software tools.",
+         "They avoid taking responsibility for complex projects."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'decades of reinforced habits create higher \"switching costs\" in thinking'."
+       },
+       {
+        "n": 40,
+        "q": "Which subtitle best fits the passage?",
+        "options": [
+         "Why modern medicine needs fewer specialists",
+         "How laboratory puzzles fail to measure intelligence",
+         "The history of chess theory in cognitive science",
+         "Why deep experience can sometimes narrow our thinking"
+        ],
+        "answer": "D",
+        "explain": "The passage examines how expertise creates mental shortcuts that succeed in stable settings yet cause blind spots when rules shift."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of total university research funding allocated to four academic disciplines in 2000, 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Share of university research funding by discipline (%), 2000–2020",
+     "unit": "%",
+     "labels": [
+      "Engineering",
+      "Medicine",
+      "Environmental Science",
+      "Humanities"
+     ],
+     "series": [
+      {
+       "name": "2000",
+       "values": [
+        34,
+        28,
+        12,
+        26
+       ]
+      },
+      {
+       "name": "2010",
+       "values": [
+        30,
+        32,
+        19,
+        19
+       ]
+      },
+      {
+       "name": "2020",
+       "values": [
+        26,
+        33,
+        27,
+        14
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase what the bar chart shows and the time span (2000–2020).",
+      "vi": "Mở bài: diễn đạt lại nội dung biểu đồ cột và khoảng thời gian (2000–2020)."
+     },
+     {
+      "en": "Overview: Environmental Science and Medicine grew (Medicine became the top field); Engineering and Humanities fell, with Humanities shrinking the most.",
+      "vi": "Tổng quan: Khoa học Môi trường và Y học tăng (Y học vươn lên dẫn đầu); Kỹ thuật và Nhân văn giảm, trong đó Nhân văn giảm mạnh nhất."
+     },
+     {
+      "en": "Body 1: growing disciplines — Medicine (largest share by 2010 and 2020) and Environmental Science (more than doubling).",
+      "vi": "Thân bài 1: hai lĩnh vực tăng — Y học (tỷ trọng lớn nhất từ 2010 và 2020) và Khoa học Môi trường (tăng hơn gấp đôi)."
+     },
+     {
+      "en": "Body 2: declining disciplines — Engineering (lost first place) and Humanities (nearly halved, smallest share by 2020).",
+      "vi": "Thân bài 2: hai lĩnh vực giảm — Kỹ thuật (mất vị trí số một) và Nhân văn (giảm gần một nửa, thấp nhất vào năm 2020)."
+     }
+    ],
+    "modelBand": "Band 7.5–8.0",
+    "model": "The bar chart compares the proportion of university research funding distributed across four academic fields — Engineering, Medicine, Environmental Science and Humanities — at ten-year intervals from 2000 to 2020.\n\nOverall, funding shifted notably towards Medicine and Environmental Science, with the former overtaking Engineering to hold the largest share by 2010. In contrast, both Engineering and Humanities experienced steady declines, leaving Humanities as the least-funded discipline by the end of the period.\n\nLooking first at the expanding fields, Environmental Science recorded the most dramatic growth, more than doubling from just 12% in 2000 to 19% in 2010 and 27% in 2020. Medicine also rose, though far more modestly, climbing from 28% at the start to 32% a decade later before edging up to 33% in 2020, maintaining first place across the final two survey years.\n\nConversely, Engineering fell consistently by four percentage points each decade, dropping from a peak of 34% in 2000 to 26% in 2020 — slightly below Environmental Science. Humanities suffered an even steeper contraction, falling from 26% in 2000 to 19% in 2010 and nearly halving overall to finish at 14%.",
+    "notes": {
+     "en": "Concise paraphrase; distinct overview highlighting winners vs losers without dumping data; logical grouping by direction of change; precise proportional language (*more than doubling, edging up, percentage points, nearly halving*); accurate figures throughout; about 185 words.",
+     "vi": "Mở bài diễn đạt lại ngắn gọn; đoạn tổng quan rõ, phân biệt nhóm tăng và giảm mà không nhồi số liệu; bố cục nhóm hợp lý theo chiều xu hướng; ngôn ngữ tỷ lệ chính xác (*more than doubling, edging up, percentage points, nearly halving*); số liệu chuẩn xác; khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "As museum collections and historical archives are increasingly digitised and made freely available online, some argue that physical museums are no longer worth funding with public money.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: acknowledge digitisation's reach, then state a clear disagreement — physical museums remain worth public funding as complementary spaces.",
+      "vi": "Mở bài: ghi nhận lợi ích của số hóa, sau đó nêu rõ lập trường không đồng ý — bảo tàng thực tế vẫn đáng được đầu tư công như không gian bổ trợ."
+     },
+     {
+      "en": "Body 1: concede genuine merits of digital archives (global access, fragile artefact preservation, searchability for researchers).",
+      "vi": "Thân bài 1: thừa nhận ưu điểm thực chất của kho lưu trữ số (tiếp cận toàn cầu, bảo vệ hiện vật dễ hỏng, tiện tra cứu cho nhà nghiên cứu)."
+     },
+     {
+      "en": "Body 2: why physical museums remain irreplaceable — tangible scale/presence, educational workshops for children, civic/social spaces and local tourism.",
+      "vi": "Thân bài 2: lý do bảo tàng thực tế không thể thay thế — trải nghiệm quy mô/hiện vật trực tiếp, hoạt động giáo dục cho trẻ em, không gian sinh hoạt cộng đồng và du lịch địa phương."
+     },
+     {
+      "en": "Conclusion: digitisation should expand reach rather than replace physical institutions; public funding remains justified.",
+      "vi": "Kết bài: số hóa nên mở rộng tầm tiếp cận thay vì thay thế thiết chế thực tế; nguồn ngân sách công vẫn hoàn toàn hợp lý."
+     }
+    ],
+    "modelBand": "Band 7.5–8.0",
+    "model": "The rapid digitisation of paintings, manuscripts and historical artefacts has made world-class collections accessible to anyone with an internet connection. While this development has led some to argue that taxpayers should stop subsidising physical museums, I strongly disagree. Digital archives are an invaluable complement to traditional institutions, yet they cannot replicate the educational, sensory or civic functions that physical spaces perform.\n\nAdmittedly, online collections deliver advantages that brick-and-mortar galleries can never match on their own. Students in remote regions or scholars working on tight budgets can inspect high-resolution scans of ancient texts without travelling thousands of kilometres. Digitisation also protects fragile items from excessive light and humidity, allowing museums to display detailed surrogates while keeping originals safely in climate-controlled storage. From a purely informational perspective, searchable databases are far more efficient than glass cabinets.\n\nHowever, reducing museums to information repositories misses their wider purpose. Encountering an original object in person — grasping the sheer scale of a stone sculpture or observing the layered brushstrokes of a canvas — creates an emotional impression that a flat screen rarely achieves. For schoolchildren in particular, hands-on workshops, guided discussions and the simple act of visiting a gallery together foster curiosity far more effectively than browsing alone at home. Beyond education, museums serve as shared public spaces that anchor civic identity, host community exhibitions and generate economic returns through cultural tourism and local employment.\n\nIn conclusion, although public budgets must be spent carefully, ceasing to fund physical museums because collections exist online would be shortsighted. The wisest policy is to treat digitisation as a way of broadening access while continuing to invest in the real-world institutions where heritage is conserved, studied and experienced collectively.",
+    "notes": {
+     "en": "Takes a clear, decisive stance ('strongly disagree') and sustains it throughout; smart concession paragraph avoids sounding one-sided; strong topic sentences and nuanced vocabulary (*subsidising, surrogates, repositories, shortsighted*); natural cohesion and varied clause structures; about 300 words.",
+     "vi": "Thể hiện lập trường rõ ràng, dứt khoát ('strongly disagree') và giữ xuyên suốt; đoạn nhượng bộ thông minh giúp lập luận khách quan, không phiến diện; câu chủ đề mạch lạc và từ vựng tinh tế (*subsidising, surrogates, repositories, shortsighted*); liên kết tự nhiên, cấu trúc câu đa dạng; khoảng 300 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you often visit public parks near where you live?",
+      "model": "Yes, I try to go at least twice a week, usually late in the afternoon once the heat eases. There's a small lakeside park within walking distance of my flat, and strolling around it is the easiest way for me to switch off after sitting at a desk all day."
+     },
+     {
+      "q": "What improvements would you like to see in your local parks?",
+      "model": "I'd love to see more shade trees and drinking-water fountains along the running paths. In summer it gets humid very quickly, and although there are plenty of benches, people still end up buying single-use plastic bottles because there's nowhere to refill."
+     },
+     {
+      "q": "Do you prefer writing notes by hand or typing them?",
+      "model": "It really depends on what I'm doing. When I'm brainstorming or trying to remember complex ideas for a seminar, handwriting works far better because it slows me down just enough to process the material. For drafting longer assignments, though, typing is obviously much more practical."
+     },
+     {
+      "q": "Do you think handwriting will still be important in the future?",
+      "model": "Probably less so for day-to-day administration, since forms and correspondence are almost entirely digital now. Still, I suspect schools will keep teaching it because writing by hand builds fine motor coordination and seems to support deeper reading and memory."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful object in your home that you have repaired or kept for a long time.",
+     "points": [
+      "what the object is",
+      "how long you have had it",
+      "how you repaired or looked after it"
+     ],
+     "final": "and explain why you have chosen to keep it.",
+     "model": "I'd like to talk about an old desk lamp that sits on my study table. It has a heavy brass base, a hinged arm, and a dark green glass shade — the classic style you sometimes see in libraries.\n\nIt originally belonged to my grandfather, so it must be at least thirty years old, though it's been in my own room for about six years now. A couple of winters ago, the power switch started flickering badly, and shortly after that it stopped turning on altogether. My first instinct was to throw it out and order a cheap LED lamp online, because the replacement would have cost less than a takeaway meal.\n\nInstead, I took it to a tiny electrical repair shop down the alley from my parents' house. The technician showed me how simple the internal wiring was — only the switch itself had worn out. He fitted a new brass switch and braided fabric cord in about twenty minutes, and he even explained how to tighten the hinge bolts myself if the arm ever loosens.\n\nI've kept it partly for sentimental reasons, since it reminds me of my grandfather reading at night, but also because it's genuinely better built than anything I could buy at the same price today. Having it repaired gave me a strange sense of satisfaction — it proved that not every broken item needs to end up in landfill."
+    },
+    "questions": [
+     {
+      "q": "Would you say you enjoy fixing things yourself?",
+      "model": "For simple jobs, definitely — like replacing a fuse or sewing a button back on. Anything involving complex electronics I'd still happily leave to a specialist, though."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do many people nowadays replace broken items instead of repairing them?",
+      "model": "I think economics plays the biggest role. Mass production has made new appliances remarkably cheap, while skilled labour costs remain relatively high, so paying someone to diagnose and fix a toaster can easily cost nearly as much as buying a brand-new one. On top of that, modern devices are often glued shut rather than screwed together, which discourages ordinary consumers from even attempting a repair."
+     },
+     {
+      "q": "Should governments force manufacturers to make products easier to repair?",
+      "model": "Yes, within reason. 'Right to repair' rules — such as requiring companies to supply spare parts, publish manuals, and avoid unnecessary proprietary screws — create real accountability without stifling innovation. Manufacturers sometimes argue this raises production costs, which may be true initially, yet over a product's lifetime it saves consumers money and cuts electronic waste considerably."
+     },
+     {
+      "q": "Do you think young people value durable possessions more or less than previous generations?",
+      "model": "It's a bit of a paradox. On one hand, constant marketing and fast-moving trends on social media push many young people towards disposable fashion and frequent phone upgrades. On the other hand, I'm noticing a growing vintage and second-hand culture among university students, driven partly by tight budgets and partly by genuine climate anxiety — so attitudes may actually be swinging back towards durability."
+     }
+    ]
+   }
+  ]
+ }
+}
