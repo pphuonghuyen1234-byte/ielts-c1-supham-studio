@@ -1593,23 +1593,8 @@
           </div>
 
           <div class="sub-pane" id="sub-account">
-            <div class="grid-2">
-              <article class="card" id="acct-card"></article>
-              <article class="card">
-                <div class="card-header">
-                  <div>
-                    <div class="card-eyebrow">Sao lưu thủ công</div>
-                    <h3 class="card-title">File sao lưu (.json)</h3>
-                    <p class="card-sub">Tải về một bản dự phòng, hoặc khôi phục từ file đã tải. Khi đã đăng nhập, dữ liệu khôi phục cũng được đồng bộ lên tài khoản.</p>
-                  </div>
-                </div>
-                <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:auto;">
-                  <button class="btn btn-outline btn-sm" id="export-json-btn" title="Sao lưu dữ liệu JSON">↓ Tải file sao lưu</button>
-                  <button class="btn btn-outline btn-sm" id="import-json-btn" title="Khôi phục dữ liệu JSON">↑ Khôi phục từ file</button>
-                  <input type="file" id="import-json-file" accept=".json" style="display:none;" />
-                </div>
-              </article>
-            </div>
+            <article class="card" id="acct-card"></article>
+            <p class="card-sub" id="autobk-status" style="margin-top:10px;"></p>
           </div>
         </section>
       </div>
@@ -1927,9 +1912,17 @@
       errorLogs: [{ id: 1, skill: 'Grammar', orig: 'Despite of the heavy rain, they played.', fix: 'Despite the heavy rain, they played.', cause: 'Ngữ pháp B2', resolved: false }]
     };
 
+    const AUTOBK_KEY = STORE_KEY + '_autobackup';
+    let restoredFromBackup = false;
     let state = (() => {
       try {
-        const raw = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+        let raw = null;
+        try { raw = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); } catch { raw = null; }
+        if (!raw || typeof raw !== 'object' || !raw.profile) {
+          // Dữ liệu chính mất hoặc hỏng: lấy bản tự sao lưu gần nhất (nếu có)
+          try { const snaps = JSON.parse(localStorage.getItem(AUTOBK_KEY) || '[]'); if (snaps.length) { raw = snaps[snaps.length - 1].state; restoredFromBackup = true; } } catch {}
+        }
+        raw = raw || {};
         return { ...defaultState, ...raw, profile: { ...defaultProfile, ...(raw.profile || {}), skills: { ...defaultProfile.skills, ...((raw.profile && raw.profile.skills) || {}) } } };
       } catch { return structuredClone(defaultState); }
     })();
@@ -1959,8 +1952,30 @@
     function saveState() {
       state.updatedAt = Date.now();
       try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch {}
+      autoBackup();
       if (typeof schedulePush === 'function') schedulePush();
     }
+    /* Tự động sao lưu: cứ 10 phút có thay đổi thì chụp 1 bản lên bộ nhớ máy (giữ 5 bản gần nhất);
+       khi đã đăng nhập, mọi thay đổi còn được đồng bộ lên tài khoản. */
+    function autoBackup(force) {
+      try {
+        const snaps = JSON.parse(localStorage.getItem(AUTOBK_KEY) || '[]');
+        const last = snaps[snaps.length - 1];
+        if (!force && last && Date.now() - last.t < 10 * 60 * 1000) return;
+        snaps.push({ t: Date.now(), state });
+        while (snaps.length > 5) snaps.shift();
+        localStorage.setItem(AUTOBK_KEY, JSON.stringify(snaps));
+      } catch { try { localStorage.removeItem(AUTOBK_KEY); } catch {} }
+      renderAutoBackupStatus();
+    }
+    function renderAutoBackupStatus() {
+      const el = document.getElementById('autobk-status'); if (!el) return;
+      let t = null; try { const s = JSON.parse(localStorage.getItem(AUTOBK_KEY) || '[]'); t = s.length ? s[s.length - 1].t : null; } catch {}
+      const when = t ? new Date(t).toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' }) : 'chưa có';
+      el.innerHTML = `🛡 <strong>Tự động sao lưu đang bật.</strong> Bản lưu gần nhất trên máy: ${when}. ${typeof authUser !== 'undefined' && authUser ? 'Mọi thay đổi cũng được đồng bộ lên tài khoản của bạn.' : 'Đăng nhập để sao lưu lên tài khoản và dùng trên nhiều thiết bị.'}`;
+    }
+    window.addEventListener('pagehide', () => autoBackup(true));
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') autoBackup(true); });
     function toast(msg) {
       const el = document.createElement('div'); el.className = 'toast'; el.textContent = msg;
       document.getElementById('toast-wrap').appendChild(el); setTimeout(() => el.remove(), 2600);
@@ -1987,26 +2002,6 @@
       document.getElementById('theme-label').textContent = state.theme === 'mist' ? 'Tối' : 'Sáng';
     }
     document.getElementById('theme-toggle').addEventListener('click', () => { state.theme = state.theme === 'warm' ? 'mist' : 'warm'; saveState(); applyTheme(); });
-    document.getElementById('export-json-btn').addEventListener('click', () => {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob); const a = document.createElement('a');
-      a.href = url; a.download = 'ielts-c1-studio-backup.json'; a.click(); URL.revokeObjectURL(url); toast('Đã sao lưu dữ liệu .json!');
-    });
-    document.getElementById('import-json-btn').addEventListener('click', () => document.getElementById('import-json-file').click());
-    document.getElementById('import-json-file').addEventListener('change', e => {
-      const f = e.target.files[0]; if (!f) return;
-      const r = new FileReader();
-      r.onload = () => {
-        try {
-          const imported = JSON.parse(r.result);
-          state = { ...defaultState, ...imported, ownerId: authUser ? authUser.id : null, profile: { ...defaultProfile, ...(imported.profile || {}), skills: { ...defaultProfile.skills, ...((imported.profile && imported.profile.skills) || {}) } } };
-          saveState(); applyTheme(); updateCountdown(); renderAllSummary(); renderErrors(); renderLibrary(); renderMockHistory(); renderFlashcards();
-          nb.value = state.notebook || ''; updNb();
-          toast('Đã khôi phục dữ liệu thành công!');
-        } catch { toast('File JSON không hợp lệ.'); }
-      };
-      r.readAsText(f);
-    });
 
     /* NAVIGATION & SUB-TABS */
     function switchTab(tab, sub) {
@@ -2970,7 +2965,7 @@
         state = next;
         try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch {}
         rerenderAll(); renderAccount();
-        hideGate(); checkAdmin(); maybeOnboard();
+        hideGate(); checkAdmin(); maybeOnboard(); renderAutoBackupStatus();
         await pushNow();
       } catch (e) { setSync('error', viError(e)); renderAccount(); }
     }
@@ -3056,7 +3051,7 @@
       authUser = null; acctProfile = null; lastSyncAt = null;
       try { localStorage.removeItem(STORE_KEY); } catch {}
       state = structuredClone(defaultState);
-      setSync('local'); rerenderAll(); renderAccount(); isAdmin = false; checkAdmin(); showGate(); toast('Đã đăng xuất.');
+      setSync('local'); rerenderAll(); renderAccount(); renderAutoBackupStatus(); isAdmin = false; checkAdmin(); showGate(); toast('Đã đăng xuất.');
     }
 
     /* ---------- Profile header, progress & account rendering ---------- */
@@ -4197,7 +4192,8 @@
     applyTheme(); updateCountdown(); setInterval(updateCountdown, 1000);
     renderAllSummary(); renderTimer(); renderSpkPrompt(); renderModules(); renderWs();
     renderFlashcards(); renderQuiz(); renderLibrary(); renderErrors(); renderMockHistory();
-    initCloud(); initLearning(); bootGate();
+    initCloud(); initLearning(); bootGate(); renderAutoBackupStatus();
+    if (restoredFromBackup) { saveState(); toast('Đã tự khôi phục dữ liệu từ bản sao lưu gần nhất.'); }
   </script>
 </body>
 </html>
