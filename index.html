@@ -929,6 +929,96 @@
       .exam-body { flex-direction: column; }
       .split-handle { display: none; }
     }
+
+    /* ===================== BỐ CỤC 2.0 — gọn, dễ đọc ===================== */
+    body { font-size: 15px; line-height: 1.6; }
+    .card { box-shadow: var(--shadow-sm); padding: 20px; }
+    .card .card, .card-soft .card { box-shadow: none; }
+    .card-title { font-size: 17.5px; }
+    .card-eyebrow { font-size: 11px; }
+    .lesson-body, .bi { font-size: 15px; line-height: 1.65; }
+    .lang-tag { font-size: 10.5px; }
+    /* Thanh chọn: không rớt dòng, vuốt ngang khi chật */
+    .sub-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; background: none; border: none; padding: 0 0 2px; border-radius: 0; scrollbar-width: none; max-width: 100%; }
+    .sub-tabs::-webkit-scrollbar, .seg::-webkit-scrollbar, .step-row::-webkit-scrollbar, .hscroll::-webkit-scrollbar { display: none; }
+    .sub-tab { flex: 0 0 auto; border: 1px solid var(--border-strong); background: var(--card); padding: 8px 14px; font-size: 13.5px; }
+    .sub-tab.active { background: var(--primary-soft); color: var(--primary); border-color: transparent; box-shadow: none; }
+    .seg { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+    .seg button { white-space: nowrap; flex: 0 0 auto; }
+    .mode-switch { flex-wrap: nowrap; }
+    .bar-row { flex-wrap: wrap; gap: 8px; }
+    .hscroll { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+    /* Chọn kỳ thi / kỹ năng dạng nút thả xuống */
+    .chip-select { appearance: none; -webkit-appearance: none; border: 1px solid var(--border-strong); background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' fill='none' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center; padding: 8px 32px 8px 14px; border-radius: var(--radius-pill); font-size: 13.5px; font-weight: 600; color: var(--ink); max-width: 100%; cursor: pointer; }
+    .chip-select.on { background-color: var(--primary-soft); color: var(--primary); border-color: transparent; }
+    .seg.small { padding: 3px; }
+    .seg.small button { padding: 5px 10px; font-size: 12px; }
+    .bar-row .push-right { margin-left: auto; }
+    /* Thẻ Hôm nay */
+    .today-card { gap: 12px; }
+    .today-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .today-head h2 { font-family: var(--font-head); font-size: 19px; line-height: 1.3; }
+    .today-xp { font-size: 12.5px; font-weight: 700; color: var(--amber); white-space: nowrap; background: var(--amber-soft); padding: 4px 10px; border-radius: var(--radius-pill); }
+    .today-sub { font-size: 14px; color: var(--muted); }
+    .today-main { width: 100%; padding: 12px 14px; font-size: 14.5px; justify-content: center; }
+    .today-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .today-more .btn { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; justify-content: center; }
+    .mini-stat { display: flex; align-items: center; gap: 12px; }
+    .mini-ring { width: 54px; height: 54px; position: relative; flex-shrink: 0; }
+    .mini-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .mini-ring b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 12.5px; }
+    .hidden-keep { display: none !important; }
+    @media (min-width: 721px) { .today-xp { display: none; } }
+    /* Đồng hồ học gọn */
+    .step-row { display: flex; overflow-x: auto; gap: 6px; scrollbar-width: none; margin-bottom: 10px; }
+    .step-pill { flex: 0 0 auto; white-space: nowrap; padding: 7px 12px; font-size: 12.5px; border-radius: var(--radius-pill); }
+    .timer-display { padding: 14px; }
+    /* Lộ trình gọn: chặng hiện tại mở, chặng khác thu lại */
+    details.stage { padding: 0; height: auto; display: block; }
+    .stage > summary { list-style: none; cursor: pointer; padding: 14px 16px; display: flex; align-items: center; gap: 10px; }
+    .stage > summary::-webkit-details-marker { display: none; }
+    .stage > summary .st-title { flex: 1; min-width: 0; font-weight: 700; font-family: var(--font-head); font-size: 15.5px; }
+    .stage > summary .st-meta { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .stage > summary::after { content: '▸'; color: var(--muted); transition: transform .2s; }
+    .stage[open] > summary::after { transform: rotate(90deg); }
+    .stage .check-list { padding: 0 16px 16px; }
+    .stage.current { border: 2px solid var(--primary); }
+    #roadmap-grid { align-items: start; }
+    /* Menu trái máy tính: chữ một dòng */
+    .side-btn span:not(.nav-badge) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sync-chip .ava { display: none; }
+    @media (max-width: 720px) {
+      .sub-tab { padding: 7px 11px; font-size: 13px; }
+      .sub-tab .e { display: none; }
+      .step-row { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
+      .step-pill { text-align: center; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+      .kpi-grid .card-soft { padding: 10px 12px; }
+      .level-badge { width: 64px !important; height: 64px !important; border-radius: 16px !important; }
+      .level-badge b { font-size: 22px !important; }
+      .result-hero h2 { font-size: 19px; }
+    }
+    @media (max-width: 720px) {
+      /* Bảng lịch sử thành thẻ */
+      .history-table thead { display: none; }
+      .history-table, .history-table tbody, .history-table tr, .history-table td { display: block; width: 100%; }
+      .history-table tr { border: 1px solid var(--border); border-radius: 12px; padding: 8px 12px; margin-bottom: 8px; }
+      .history-table td { border: none; padding: 3px 0; }
+      .today-more .btn { font-size: 12.5px; padding: 8px 6px; }
+      .card { padding: 16px; }
+      .today-head h2 { font-size: 17.5px; }
+      .info-table { font-size: 13px; }
+      /* Đầu trang 1 hàng: tiêu đề + 2 nút tròn */
+      .topbar { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px; }
+      .top-greeting { min-width: 0; flex: 1; }
+      .top-greeting strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+      .top-actions { width: auto; flex-wrap: nowrap; flex-shrink: 0; }
+      #header-band-pill, #header-xp { display: none; }
+      .topbar .icon-btn .lbl, .topbar .sync-chip .lbl { display: none; }
+      .topbar .icon-btn, .topbar .sync-chip { width: 34px; height: 34px; padding: 0; border-radius: 999px; justify-content: center; position: relative; max-width: none; }
+      .topbar .sync-chip .ava { display: inline; font-size: 12px; font-weight: 700; }
+      .topbar .sync-chip .sync-dot { position: absolute; top: 0; right: 0; width: 10px; height: 10px; border: 2px solid var(--card); }
+    }
   </style>
 </head>
 <body>
@@ -948,28 +1038,28 @@
       <nav class="side-nav" aria-label="Điều hướng chính">
         <button class="side-btn active" data-tab="dashboard">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-          <span>1. Tổng quan</span>
+          <span>Tổng quan</span>
         </button>
         <button class="side-btn" data-tab="practice">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
-          <span>2. Ôn luyện 4 kỹ năng</span>
-          <span class="nav-badge" id="nav-fc-due">20</span>
+          <span>Ôn luyện</span>
+          <span class="nav-badge" id="nav-fc-due" title="Thẻ ôn đến hạn hôm nay">20</span>
         </button>
         <button class="side-btn" data-tab="courses">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
-          <span>3. Học phần chuyên ngành</span>
+          <span>Học phần</span>
         </button>
         <button class="side-btn" data-tab="exam">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M8 20h8M12 16v4M7 9h10M7 13h6"/></svg>
-          <span>4. Phòng thi thử</span>
+          <span>Phòng thi thử</span>
         </button>
         <button class="side-btn" data-tab="simulator">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="8" cy="12" r="2"/><path d="M14 12h4"/></svg>
-          <span>5. Phòng giả lập</span>
+          <span>Phòng giả lập</span>
         </button>
         <button class="side-btn" data-tab="profile">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
-          <span>6. Hồ sơ của tôi</span>
+          <span>Hồ sơ của tôi</span>
         </button>
         <button class="side-btn" data-tab="admin" id="side-admin" style="display:none;">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/></svg>
@@ -1003,7 +1093,7 @@
           <span class="status-pill jade" id="header-band-pill">IELTS 6.0 → 7.5</span>
           <span class="status-pill amber" id="header-xp">★ 0 XP · 1 ngày</span>
           <button class="icon-btn" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối"><span id="theme-ico" aria-hidden="true">☾</span><span class="lbl"> <span id="theme-label">Tối</span></span></button>
-          <button class="sync-chip" id="top-sync-chip" type="button" title="Tài khoản & đồng bộ"><span class="sync-dot"></span><span class="lbl" id="top-sync-label">Chưa đăng nhập</span></button>
+          <button class="sync-chip" id="top-sync-chip" type="button" title="Tài khoản & đồng bộ" aria-label="Tài khoản & đồng bộ"><span class="ava" id="top-ava" aria-hidden="true">C1</span><span class="sync-dot"></span><span class="lbl" id="top-sync-label">Chưa đăng nhập</span></button>
         </div>
       </header>
 
@@ -1013,58 +1103,32 @@
              ============================================================= -->
         <section class="tab-pane active" id="tab-dashboard">
           <div class="stack-gap">
-            <!-- Today's Focus Queue Banner -->
-            <div class="focus-banner">
-              <div>
-                <h2 id="focus-title">Nhiệm vụ trọng tâm hôm nay</h2>
-                <p id="focus-sub">Ưu tiên số 1 cho kỹ năng yếu nhất của bạn — bấm 1 chạm để bắt đầu ngay.</p>
-              </div>
-              <div class="focus-pills">
-                <button class="focus-chip" data-jump="practice" data-sub="bank">📝 Làm 1 phần đề đúng chặng</button>
-                <button class="focus-chip" data-jump="practice" data-sub="studio">🎙 Studio Nói &amp; Viết</button>
-                <button class="focus-chip" data-jump="practice" data-sub="quick">🗂 Ôn nhanh</button>
-                <button class="focus-chip" data-open-diag="true">🎯 Đo trình độ</button>
-                <button class="focus-chip" data-jump="simulator">🎭 Đóng vai giảng dạy</button>
-              </div>
-            </div>
-
-            <!-- Row 1: Mastery + Countdown | 4-Step Flipped Timer -->
+            <!-- Thẻ Hôm nay -->
             <div class="grid-asym">
-              <article class="card">
-                <div class="card-header">
-                  <div>
-                    <div class="card-eyebrow">Tiến độ &amp; Đếm ngược</div>
-                    <h3 class="card-title" id="cd-title">IELTS Academic 7.5</h3>
-                    <p class="card-sub">Ngày thi: <strong id="cd-date-label">01/06/2027</strong> · <span id="cd-hours-budget">≈ 0 giờ ôn</span></p>
+              <article class="card today-card">
+                <div class="today-head">
+                  <div style="min-width:0;">
+                    <div class="card-eyebrow">Hôm nay</div>
+                    <h2><span id="cd-title">IELTS Academic 7.5</span> · còn <span id="cd-days">0</span> ngày</h2>
+                    <p class="card-sub">Ngày thi <strong id="cd-date-label">01/06/2027</strong> · <span id="cd-hours-budget">≈ 0 giờ ôn</span></p>
                   </div>
-                  <button class="btn btn-outline btn-sm" data-open-diag="true">🎯 Đo trình độ &amp; mục tiêu</button>
+                  <span class="today-xp" id="today-xp">★ 0 XP</span>
                 </div>
-
-                <div class="goal-top">
-                  <div class="ring-wrap">
-                    <svg viewBox="0 0 100 100">
-                      <circle cx="50" cy="50" r="42" fill="none" stroke="var(--surface)" stroke-width="10"></circle>
-                      <circle id="mastery-ring" cx="50" cy="50" r="42" fill="none" stroke="var(--primary)" stroke-width="10" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="263.89"></circle>
-                    </svg>
-                    <div class="ring-center">
-                      <strong id="mastery-pct">0%</strong>
-                      <span>Làm chủ</span>
-                    </div>
-                  </div>
+                <p class="today-sub" id="focus-sub">Ưu tiên kỹ năng yếu nhất của bạn — bấm 1 chạm để bắt đầu.</p>
+                <div class="mini-stat">
+                  <div class="mini-ring" title="Mức làm chủ mục tiêu"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="var(--surface)" stroke-width="12"></circle><circle id="mastery-ring" cx="50" cy="50" r="42" fill="none" stroke="var(--primary)" stroke-width="12" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="263.89"></circle></svg><b id="mastery-pct">0%</b></div>
                   <div style="flex:1; min-width:0;">
-                    <div class="grid-4" style="margin-bottom:12px;">
-                      <div class="countdown-box"><div class="countdown-num" id="cd-days">00</div><div class="countdown-lbl">Ngày</div></div>
-                      <div class="countdown-box"><div class="countdown-num" id="cd-hours">00</div><div class="countdown-lbl">Giờ</div></div>
-                      <div class="countdown-box"><div class="countdown-num" id="cd-mins">00</div><div class="countdown-lbl">Phút</div></div>
-                      <div class="countdown-box"><div class="countdown-num" id="cd-secs">00</div><div class="countdown-lbl">Giây</div></div>
-                    </div>
-                    <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-bottom:5px;">
-                      <span>Học hôm nay</span>
-                      <strong id="daily-min-done" style="color:var(--ink);">0 / 60p</strong>
-                    </div>
+                    <div style="display:flex; justify-content:space-between; font-size:13px; color:var(--muted); margin-bottom:5px;"><span>Học hôm nay</span><strong id="daily-min-done" style="color:var(--ink);">0 / 60p</strong></div>
                     <div class="progress-track"><div class="progress-fill" id="daily-min-bar" style="width:0%"></div></div>
                   </div>
                 </div>
+                <button class="btn btn-primary today-main" id="today-go" type="button">▶ Học tiếp</button>
+                <div class="today-more">
+                  <button class="btn btn-outline btn-sm" data-jump="practice" data-sub="studio">🎙 Nói &amp; Viết</button>
+                  <button class="btn btn-outline btn-sm" data-jump="practice" data-sub="quick">🗂 Ôn nhanh</button>
+                  <button class="btn btn-outline btn-sm" data-jump="simulator">🎭 Đóng vai</button>
+                </div>
+                <div class="hidden-keep"><h2 id="focus-title"></h2><span id="cd-hours"></span><span id="cd-mins"></span><span id="cd-secs"></span><button type="button" data-open-diag="true" id="today-diag"></button></div>
               </article>
 
               <article class="card">
@@ -1113,10 +1177,10 @@
              ============================================================= -->
         <section class="tab-pane" id="tab-practice">
           <div class="sub-tabs" data-group="practice">
-            <button class="sub-tab active" data-sub="theory">📘 Lý thuyết &amp; dạng bài</button>
-            <button class="sub-tab" data-sub="bank">📝 Bộ đề theo lộ trình</button>
-            <button class="sub-tab" data-sub="studio">🎙 Studio Nói &amp; Viết</button>
-            <button class="sub-tab" data-sub="quick">🗂 Ôn nhanh</button>
+            <button class="sub-tab active" data-sub="theory"><span class="e">📘 </span>Lý thuyết</button>
+            <button class="sub-tab" data-sub="bank"><span class="e">📝 </span>Bộ đề</button>
+            <button class="sub-tab" data-sub="studio"><span class="e">🎙 </span>Nói &amp; Viết</button>
+            <button class="sub-tab" data-sub="quick"><span class="e">🗂 </span>Ôn nhanh</button>
           </div>
 
           <div class="sub-pane active" id="sub-theory"><div id="theory-root"></div></div>
@@ -1507,7 +1571,7 @@
                     <h3 class="card-title">Tổng hợp tiến độ</h3>
                   </div>
                 </div>
-                <div class="grid-2" style="gap:10px;">
+                <div class="grid-2 kpi-grid" style="gap:10px;">
                   <div class="card-soft"><span style="font-size:12px; color:var(--muted);">Flashcard thuộc</span><div style="font-family:var(--font-head); font-size:22px; font-weight:800;" id="kpi-fc">0/20</div></div>
                   <div class="card-soft"><span style="font-size:12px; color:var(--muted);">Đấu trường tốt nhất</span><div style="font-family:var(--font-head); font-size:22px; font-weight:800;" id="kpi-quiz">0/12</div></div>
                   <div class="card-soft"><span style="font-size:12px; color:var(--muted);">Phần đề đã làm</span><div style="font-family:var(--font-head); font-size:22px; font-weight:800;" id="kpi-tests">0</div></div>
@@ -2084,13 +2148,13 @@
 
     function updateCountdown() {
       const p = state.profile, a = analyze();
-      document.getElementById('cd-title').textContent = `IELTS Academic ${a.target.toFixed(1)}`;
+      document.getElementById('cd-title').textContent = (typeof goalLabel === 'function' && state.profile.goalExam) ? goalLabel() : `IELTS ${a.target.toFixed(1)}`;
       document.getElementById('cd-date-label').textContent = fmtVNDate(p.examDate);
       document.getElementById('cd-hours-budget').textContent = `≈ ${a.totalHours} giờ ôn (${p.dailyMin}p/ngày)`;
       const diff = new Date(`${p.examDate}T08:00:00`) - new Date();
       if (diff <= 0) { ['cd-days', 'cd-hours', 'cd-mins', 'cd-secs'].forEach(id => document.getElementById(id).textContent = '00'); return; }
       const s = Math.floor(diff / 1000);
-      document.getElementById('cd-days').textContent = String(Math.floor(s / 86400)).padStart(2, '0');
+      document.getElementById('cd-days').textContent = String(Math.floor(s / 86400));
       document.getElementById('cd-hours').textContent = String(Math.floor((s % 86400) / 3600)).padStart(2, '0');
       document.getElementById('cd-mins').textContent = String(Math.floor((s % 3600) / 60)).padStart(2, '0');
       document.getElementById('cd-secs').textContent = String(s % 60).padStart(2, '0');
@@ -2100,6 +2164,7 @@
       const p = state.profile, a = analyze();
       document.getElementById('header-band-pill').textContent = !a.measured ? `Chưa đo → ${typeof goalLabel === 'function' && state.profile.goalExam ? goalLabel() : 'IELTS ' + a.target.toFixed(1)}` : (typeof currentCefr === 'function' && state.profile.goalExam && state.profile.goalExam !== 'ielts') ? `${currentCefr()} → ${goalLabel()}` : `IELTS ${a.avg.toFixed(1)} → ${a.target.toFixed(1)}`;
       document.getElementById('header-xp').textContent = `★ ${state.xp} XP · ${state.streak} ngày`;
+      const txp = document.getElementById('today-xp'); if (txp) txp.textContent = `★ ${state.xp} XP · ${state.streak} ngày`;
       document.getElementById('side-name').textContent = p.name || 'Ứng viên C1';
       const lvl = Math.floor(state.xp / 100) + 1;
       document.getElementById('side-level').textContent = `Cấp ${lvl} · ${lvl < 3 ? 'Khởi động' : lvl < 6 ? 'Vững vàng' : 'Ứng viên C1'}`;
@@ -2118,7 +2183,7 @@
       const fb = document.getElementById('diag-feasibility-badge');
       fb.textContent = a.fText; fb.className = `badge badge-${a.fTone}`;
       fb.title = a.measured ? `Còn ${a.daysLeft} ngày, khoảng ${a.totalHours} giờ ôn với ${p.dailyMin} phút/ngày.` : 'Hãy đo trình độ để web tính thời gian ôn phù hợp.';
-      document.getElementById('focus-sub').textContent = a.measured ? `Ưu tiên số 1 hôm nay: ${a.weakest.name} (${a.weakest.v.toFixed(1)}) · ${a.weakest.mod}.` : 'Bạn chưa đo trình độ. Bấm 🎯 Đo trình độ (khoảng 15 phút) để web xếp kỹ năng ưu tiên và chặng phù hợp cho bạn.';
+      document.getElementById('focus-sub').textContent = a.measured ? `Ưu tiên số 1 hôm nay: ${a.weakest.name} (${a.weakest.v.toFixed(1)}) · ${a.weakest.mod}.` : 'Bạn chưa đo trình độ — đo xong, web sẽ chọn kỹ năng ưu tiên và chặng phù hợp cho bạn.';
 
       document.getElementById('dash-skill-bars').innerHTML = [['Listening', p.skills.L], ['Reading', p.skills.R], ['Writing', p.skills.W], ['Speaking', p.skills.S]].map(([lbl, val]) => {
         const cls = val < a.target - 1.5 ? 'rose' : val < a.target - 0.5 ? 'amber' : '';
@@ -2152,9 +2217,20 @@
       document.getElementById('kpi-tests').textContent = Object.keys(state.testResults || {}).length;
       document.getElementById('kpi-mocks').textContent = `${(state.mockHistory || []).length} bài`;
 
+      const go = document.getElementById('today-go');
+      if (go) {
+        go.textContent = a.measured ? `▶ Làm 1 phần đề · ưu tiên ${a.weakest.name}` : '🎯 Đo trình độ (khoảng 15 phút)';
+        go.onclick = () => {
+          if (!a.measured) return document.getElementById('today-diag').click();
+          const k = { Listening: 'listening', Reading: 'reading', Writing: 'writing', Speaking: 'speaking' }[a.weakest.name];
+          if (k) learn.bankKind = k;
+          switchTab('practice', 'bank'); if (typeof initLearningSub === 'function') initLearningSub('bank');
+        };
+      }
       const rg = document.getElementById('roadmap-grid');
       const curStage = !a.measured ? 0 : (() => { const g = a.target - a.avg; return g > 1.5 ? 1 : g > 0.5 ? 2 : 3; })();
-      rg.innerHTML = a.phases.map(ph => `<article class="card" style="${ph.stage === curStage ? 'border:2px solid var(--primary);' : ''}"><div style="display:flex; justify-content:space-between; margin-bottom:6px; gap:6px; flex-wrap:wrap;"><span class="badge badge-jade">${ph.tag}</span>${ph.stage === curStage ? '<span class="badge badge-amber">Bạn đang ở đây</span>' : ''}<span style="font-size:11.5px; color:var(--muted);">${ph.weeks}</span></div><h3 class="card-title" style="font-size:16.5px;">${ph.title}</h3><div class="check-list">${ph.tasks.map(t => { const c = !!state.checkedTasks[t.id]; return `<div class="check-item ${c ? 'checked' : ''}" style="align-items:center;"><input type="checkbox" data-task="${t.id}" ${c ? 'checked' : ''} aria-label="Đánh dấu hoàn thành"/><span style="flex:1;">${t.text}</span><button type="button" class="btn btn-soft btn-sm" style="padding:3px 9px;" data-go="${t.id}" title="Đi tới">→</button></div>`; }).join('')}</div></article>`).join('');
+      const openStage = curStage || 1;
+      rg.innerHTML = a.phases.map(ph => { const done = ph.tasks.filter(t => state.checkedTasks[t.id]).length; return `<details class="card stage ${ph.stage === curStage ? 'current' : ''}" ${ph.stage === openStage ? 'open' : ''}><summary><span class="badge badge-jade">${ph.tag}</span><span class="st-title">${ph.title}</span><span class="st-meta">${done}/${ph.tasks.length} · ${ph.weeks}</span></summary>${ph.stage === curStage ? '<div style="padding:0 16px 8px;"><span class="badge badge-amber">Bạn đang ở đây</span></div>' : ''}<div class="check-list">${ph.tasks.map(t => { const c = !!state.checkedTasks[t.id]; return `<div class="check-item ${c ? 'checked' : ''}" style="align-items:center;"><input type="checkbox" data-task="${t.id}" ${c ? 'checked' : ''} aria-label="Đánh dấu hoàn thành"/><span style="flex:1;">${t.text}</span><button type="button" class="btn btn-soft btn-sm" style="padding:3px 9px;" data-go="${t.id}" title="Đi tới">→</button></div>`; }).join('')}</div></details>`; }).join('');
       rg.querySelectorAll('[data-go]').forEach(btn => btn.addEventListener('click', () => { const t = a.phases.flatMap(x => x.tasks).find(x => x.id === btn.dataset.go); if (t.diag) document.querySelector('[data-open-diag]').click(); else { switchTab(t.jump, t.sub); if (t.jump === 'practice' && typeof initLearningSub === 'function') initLearningSub(t.sub); if (t.jump === 'courses') renderCourses(); if (t.jump === 'exam') renderMock(); } }));
       rg.querySelectorAll('input').forEach(cb => cb.addEventListener('change', e => { state.checkedTasks[e.target.dataset.task] = e.target.checked; saveState(); if (e.target.checked) addXP(10, 'Xong 1 nhiệm vụ!'); else renderAllSummary(); }));
     }
@@ -2899,6 +2975,8 @@
       document.getElementById('top-sync-label').textContent = label;
       document.getElementById('pf-sync-label').textContent = label;
       document.getElementById('top-sync-chip').title = detail ? `${label}: ${detail}` : label;
+      document.getElementById('top-sync-chip').setAttribute('aria-label', 'Tài khoản & đồng bộ: ' + label);
+      const av = document.getElementById('top-ava'); if (av) av.textContent = ((state.profile && state.profile.name) || 'C1').trim().split(/\s+/).pop().slice(0, 2).toUpperCase();
       const acctStatus = document.getElementById('acct-sync-line');
       if (acctStatus) acctStatus.textContent = lastSyncAt ? `${label} · lần cuối ${lastSyncAt.toLocaleString('vi-VN')}` : label + (detail ? ` (${detail})` : '');
     }
@@ -3226,14 +3304,14 @@
     const pick = o => (o && typeof o === 'object') ? bilingual(o.en, o.vi) : md(o);
     function examSkillBar(id) {
       return `<div class="bar-row">
-        <div class="seg" data-bar="${id}-exam">${['ielts', 'cambridge'].map(x => `<button type="button" data-v="${x}" class="${learn.exam === x ? 'active' : ''}">${EXAM_VI[x]}</button>`).join('')}</div>
-        <div class="seg" data-bar="${id}-skill">${SKILLS.map(x => `<button type="button" data-v="${x}" class="${learn.skill === x ? 'active' : ''}">${skillLabel(learn.exam, x).split(' · ')[0]}</button>`).join('')}</div>
-        <div class="seg" data-bar="${id}-lang">${[['bi', 'Song ngữ'], ['en', 'EN'], ['vi', 'VI']].map(([v, l]) => `<button type="button" data-v="${v}" class="${learn.lang === v ? 'active' : ''}">${l}</button>`).join('')}</div>
+        <select class="chip-select" data-bar="${id}-exam" aria-label="Kỳ thi">${['ielts', 'cambridge'].map(x => `<option value="${x}" ${learn.exam === x ? 'selected' : ''}>${EXAM_VI[x]}</option>`).join('')}</select>
+        <select class="chip-select on" data-bar="${id}-skill" aria-label="Kỹ năng">${SKILLS.map(x => `<option value="${x}" ${learn.skill === x ? 'selected' : ''}>${skillLabel(learn.exam, x).split(' · ')[0]}</option>`).join('')}</select>
+        <div class="seg small push-right" data-bar="${id}-lang" aria-label="Ngôn ngữ">${[['bi', 'EN+VI'], ['en', 'EN'], ['vi', 'VI']].map(([v, l]) => `<button type="button" data-v="${v}" class="${learn.lang === v ? 'active' : ''}">${l}</button>`).join('')}</div>
       </div>`;
     }
     function bindBar(root, id, rerender) {
-      root.querySelectorAll(`[data-bar="${id}-exam"] button`).forEach(b => b.onclick = () => { learn.exam = b.dataset.v; rerender(); });
-      root.querySelectorAll(`[data-bar="${id}-skill"] button`).forEach(b => b.onclick = () => { learn.skill = b.dataset.v; rerender(); });
+      root.querySelectorAll(`select[data-bar="${id}-exam"]`).forEach(sel => sel.onchange = () => { learn.exam = sel.value; rerender(); });
+      root.querySelectorAll(`select[data-bar="${id}-skill"]`).forEach(sel => sel.onchange = () => { learn.skill = sel.value; rerender(); });
       root.querySelectorAll(`[data-bar="${id}-lang"] button`).forEach(b => b.onclick = () => { learn.lang = b.dataset.v; rerender(); });
     }
 
@@ -3250,15 +3328,15 @@
         if (!S) { body.innerHTML = '<div class="card-soft">Phần này đang được soạn.</div>'; return; }
         const bank = await loadBank(learn.exam);
         const countType = t => bank.reduce((n, x) => n + collectGroups(x.test, learn.skill, t).reduce((m, g) => m + g.group.items.length, 0), 0);
-        body.innerHTML = `
-          <article class="card" style="height:auto; margin-bottom:14px;">
-            <div class="card-eyebrow" style="align-self:flex-start;">${EXAM_VI[learn.exam]} · ${skillLabel(learn.exam, learn.skill)}</div>
-            <h3 class="card-title" style="margin-bottom:10px;">${esc(S.title)}</h3>
+        const overview = `
+          <details class="lesson" style="margin-top:14px;"><summary><span>📖 Tổng quan bài thi: ${esc(S.title)}</span><span class="badge badge-slate">Đọc</span></summary>
+            <div class="lesson-body">
             ${pick(S.overview)}
             ${S.format ? `<div style="overflow-x:auto; margin-top:12px;"><table class="info-table"><thead><tr>${S.format.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${S.format.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
-            ${S.criteria ? `<h4 style="margin:14px 0 6px; font-family:var(--font-head);">Tiêu chí chấm · Assessment criteria</h4>${S.criteria.map(c => `<div style="margin-bottom:8px;"><strong>${esc(c.name)}</strong>${pick(c)}</div>`).join('')}` : ''}
-          </article>
-          <h3 style="font-size:16px; margin:4px 0 10px;">Các dạng bài · Question types (${S.types.length})</h3>
+            ${S.criteria ? `<h4 style="margin:6px 0 0; font-family:var(--font-head);">Tiêu chí chấm · Assessment criteria</h4>${S.criteria.map(c => `<div><strong>${esc(c.name)}</strong>${pick(c)}</div>`).join('')}` : ''}
+            </div></details>`;
+        body.innerHTML = `
+          <h3 style="font-size:16.5px; margin:2px 0 10px;">${S.types.length} dạng bài ${skillLabel(learn.exam, learn.skill).split(' · ')[0]} · bấm để học, rồi luyện ngay</h3>
           ${S.types.map(t => {
             const n = t.practice ? countType(t.practice) : 0;
             return `<details class="lesson">
@@ -3270,7 +3348,7 @@
                 ${t.example ? `<div class="card-soft"><strong>Ví dụ phân tích · Worked example</strong><br>${pick(t.example)}</div>` : ''}
                 ${t.practice && n ? `<button class="btn btn-primary btn-sm" style="align-self:flex-start;" data-practice="${esc(t.practice)}" data-name="${esc(t.name)}">Luyện dạng này (${n} câu) →</button>` : ''}
               </div></details>`;
-          }).join('')}`;
+          }).join('')}${overview}`;
         body.querySelectorAll('[data-practice]').forEach(b => b.onclick = () => openTypePractice(learn.exam, learn.skill, b.dataset.practice, b.dataset.name));
       } catch (e) { body.innerHTML = loadErr(e); }
     }
@@ -4199,7 +4277,7 @@
       const el = document.getElementById('level-card'); if (!el) return;
       const cefr = currentCefr(), certs = state.certificates || [];
       el.innerHTML = `<article class="card" style="height:auto; margin-bottom:16px;">
-        <div class="result-hero" style="margin-bottom:12px; box-shadow:none;"><div class="level-badge"><b>${cefr}</b><span>CEFR</span></div>
+        <div class="result-hero" style="margin-bottom:12px; box-shadow:none; background:none; border:none; padding:0;"><div class="level-badge"><b>${cefr}</b><span>CEFR</span></div>
           <div style="flex:1; min-width:200px;"><h2>${CEFR_LABEL[cefr]}</h2><p>${CEFR_DESC[cefr]}</p><p style="font-size:13px;">Band hiện tại ~${currentOverall().toFixed(1)} · Mục tiêu: <b>${esc(goalLabel())}</b></p></div></div>
         <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
           <div><strong style="font-size:13.5px;">Chứng chỉ đã khai báo</strong><div style="font-size:12.5px; color:var(--muted);">${certs.length ? certs.map(c => `${esc(c.name)} ${esc(c.value)} (${c.cefr}) · ${esc(c.date)}`).join('<br>') : 'Chưa có chứng chỉ nào.'}</div></div>
