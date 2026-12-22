@@ -794,38 +794,50 @@
    "desc_en": "Geography, history, government, values and everyday culture of the United States.",
    "desc_vi": "Địa lý, lịch sử, chính quyền, hệ giá trị và văn hóa thường ngày của Hoa Kỳ.",
    "sources": [
-    "Datesman, M. K., Crandall, J., & Kearny, E. N. (2014). *American ways: An introduction to American culture* (4th ed.). Pearson."
+    "Datesman, M. K., Crandall, J., & Kearny, E. N. (2014). *American ways: An introduction to American culture* (4th ed.). Pearson.",
+    "Mauk, D., & Oakland, J. (2018). *American civilization: An introduction* (7th ed.). Routledge.",
+    "Foner, E. (2020). *Give me liberty! An American history* (6th ed.). W. W. Norton."
    ],
    "chapters": [
     {
      "id": "ch01",
      "title_en": "Land and people",
      "title_vi": "Đất nước và con người",
-     "status": "planned"
+     "status": "new",
+     "added": "2026-12-22",
+     "source": "claude"
     },
     {
      "id": "ch02",
      "title_en": "From colonies to nation",
      "title_vi": "Từ thuộc địa đến quốc gia",
-     "status": "planned"
+     "status": "new",
+     "added": "2026-12-22",
+     "source": "claude"
     },
     {
      "id": "ch03",
      "title_en": "The federal system",
      "title_vi": "Hệ thống liên bang",
-     "status": "planned"
+     "status": "new",
+     "added": "2026-12-22",
+     "source": "claude"
     },
     {
      "id": "ch04",
      "title_en": "Traditional values",
      "title_vi": "Các giá trị truyền thống",
-     "status": "planned"
+     "status": "new",
+     "added": "2026-12-22",
+     "source": "claude"
     },
     {
      "id": "ch05",
      "title_en": "Education and religion",
      "title_vi": "Giáo dục và tôn giáo",
-     "status": "planned"
+     "status": "new",
+     "added": "2026-12-22",
+     "source": "claude"
     }
    ]
   },
