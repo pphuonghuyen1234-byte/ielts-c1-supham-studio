@@ -1,0 +1,1467 @@
+{
+ "id": "ielts-full-03",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 03",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a local bike shop to book bicycles and a guided tour for a visiting group.",
+    "script": [
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Good morning, Greenwheel Cycles. Sam speaking. How can I help you?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hello. I'd like to book some bicycles and a guided coastal tour for a group of friends who are visiting next month."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "I'd be happy to arrange that. Let me take a few details for the booking form. What's your full name, please?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's Hannah Kowalski."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Could you spell your surname for me?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Sure. K, O, W, A, L, S, K, I. Kowalski."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Thank you. And where are your friends staying? We can drop off a copy of the route map there the day before."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "They're staying at The Harbour Hotel. That's H, A, R, B, O, U, R."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Oh, yes, I know it well. Could you confirm the postcode, just so our delivery cyclist doesn't get mixed up?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes, I have it right here. It's CT14 8PL."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Great. Now, how many people will be cycling?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "There are 6 adults in total, plus my sister's little boy, who's only three."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Right, I'll note 6 adults down. What kind of bicycles would the group prefer? We have racing bikes, electric bikes, and hybrid bikes."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Racing bikes are probably too uncomfortable for a relaxed ride, and electric ones are a bit over our budget. So we'll go with hybrid bikes, please."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Good choice — they handle both the road and the seafront path really well. Which date were you hoping to book?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "We originally thought about late July, but two people can't make it then. So we'd like Saturday, the 22nd of August."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Let me check the calendar. Yes, August 22nd is free. Our morning tours usually start at 10 o'clock, though on Saturdays we set off a bit earlier, at 9.30 a.m."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "9.30 works well for us. That leaves plenty of time for lunch."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Now, about your nephew. Everyone gets a helmet included free of charge, of course. For a three-year-old, we can fit a rear seat on one bike, or attach a child trailer if you prefer."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "A child trailer sounds much safer and more comfortable for him. Could we add one of those?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "No problem at all. Let me calculate the price. Normally it would be £160 for the whole booking, including the trailer, but because there are more than four adults you qualify for a group discount. That brings the total down to £145."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh, that's lovely. And where do we meet our guide on the morning of the tour?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "We used to gather outside the train station, but it's got quite busy there with roadworks. So now we meet next to the old lighthouse at the end of the pier."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Next to the old lighthouse. That's easy to find. Thank you very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Greenwheel Cycles — Coastal tour booking form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Customer name: Hannah ________",
+        "answer": [
+         "Kowalski"
+        ],
+        "explain": "The surname is spelled out letter by letter: K-O-W-A-L-S-K-I."
+       },
+       {
+        "n": 2,
+        "q": "Map delivery address: The ________ Hotel",
+        "answer": [
+         "Harbour"
+        ],
+        "explain": "The hotel name is spelled out: H-A-R-B-O-U-R (note the British spelling)."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "CT14 8PL",
+         "CT148PL"
+        ],
+        "explain": "The postcode given is CT14 8PL."
+       },
+       {
+        "n": 4,
+        "q": "Number of adults: ________",
+        "answer": [
+         "6"
+        ],
+        "explain": "'There are 6 adults in total.' The three-year-old boy is counted separately."
+       },
+       {
+        "n": 5,
+        "q": "Type of bicycles: ________ bikes",
+        "answer": [
+         "hybrid"
+        ],
+        "explain": "Racing bikes are too uncomfortable and electric bikes are over budget; they choose hybrid bikes."
+       },
+       {
+        "n": 6,
+        "q": "Tour date: Saturday, 22nd ________",
+        "answer": [
+         "August"
+        ],
+        "explain": "Late July is mentioned first but rejected; they book the 22nd of August."
+       },
+       {
+        "n": 7,
+        "q": "Starting time: ________ a.m.",
+        "answer": [
+         "9.30"
+        ],
+        "explain": "Tours usually start at 10 o'clock, but on Saturdays they leave at 9.30 a.m."
+       },
+       {
+        "n": 8,
+        "q": "Extra equipment: a child ________",
+        "answer": [
+         "trailer"
+        ],
+        "explain": "Helmets are included free, and Hannah picks a child trailer rather than a rear seat."
+       },
+       {
+        "n": 9,
+        "q": "Total cost (after group discount): £________",
+        "answer": [
+         "145"
+        ],
+        "explain": "£160 is the normal price; with the group discount the total is £145."
+       },
+       {
+        "n": 10,
+        "q": "Meeting point: next to the old ________",
+        "answer": [
+         "lighthouse"
+        ],
+        "explain": "The train station is the old meeting point (distractor); now they meet next to the old lighthouse."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A museum coordinator welcomes a group of visitors to Millbrook Textile Museum.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good morning, everyone, and welcome to Millbrook Textile Museum. This building was a working cotton mill for over a hundred years before it finally closed in 1978. Some people think a fire damaged the roof and forced it shut, or that the river level became too low to drive the machinery, but actually the real reason was overseas competition, which sharply reduced demand for locally woven cloth."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "If you walk through the ground floor, you'll see a row of large weaving machines. A couple of them are modern replicas built in the 1980s, so not every machine is an original nineteenth-century model. For safety reasons visitors can't operate them themselves, but our technicians switch two of them on each afternoon at two o'clock and four o'clock so you can hear just how noisy the mill once was."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "We also run short guided workshops where you can try spinning wool by hand. You don't need to ring the office a week in advance, and they aren't listed on the museum website yet — simply put your name down at the front desk when you arrive. Places are limited to twelve per session."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "For those who've visited us before, you'll notice one big change. We still charge the usual small entry fee, and our Sunday opening hours remain ten till four, just as before. However, we've just finished converting the old office into an indoor café, which is very welcome when the weather turns rainy."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Before you explore on your own, let me point out a few areas on your map. Just across the main entrance is the Boiler House, which contains a beautifully restored steam engine that used to power the entire factory. Upstairs, the Second-floor Gallery holds a display of historic clothing, including everyday workwear worn by local families."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "If the sun comes out, head into the Courtyard — that's where we've created a peaceful tea garden with benches and flower beds. Next to the car park, the old Loading Bay has been turned into a cloakroom with free lockers for bags, so you don't have to carry heavy rucksacks around."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Around the corner from the weaving hall is the Dye Room, where you can watch a short film about mill workers recorded from interviews with former staff. And finally, for anyone bringing young children, the East Wing is now a children's craft room with painting and simple weaving frames. There isn't a bookshop on site at the moment, though we do sell postcards at the desk, and the rooftop terrace is currently closed for repairs. Enjoy your visit!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why did the cotton mill close in 1978?",
+        "options": [
+         "A fire destroyed the roof.",
+         "Overseas competition reduced demand.",
+         "The river became too low to run the machines."
+        ],
+        "answer": "B",
+        "explain": "The speaker says 'the real reason was overseas competition, which sharply reduced demand'. The other two are myths people sometimes believe."
+       },
+       {
+        "n": 12,
+        "q": "What does the speaker say about the weaving machines on the ground floor?",
+        "options": [
+         "They are all original nineteenth-century models.",
+         "Visitors are allowed to operate them.",
+         "Two of them are switched on each afternoon."
+        ],
+        "answer": "C",
+        "explain": "'our technicians switch two of them on each afternoon at two o'clock and four o'clock'. Some are replicas, and visitors cannot touch them."
+       },
+       {
+        "n": 13,
+        "q": "How can visitors book a guided workshop?",
+        "options": [
+         "By putting their name down at the front desk on arrival",
+         "By registering on the museum website",
+         "By calling the office a week earlier"
+        ],
+        "answer": "A",
+        "explain": "'simply put your name down at the front desk when you arrive'. The website and phone options are explicitly ruled out."
+       },
+       {
+        "n": 14,
+        "q": "What recent change has the museum made?",
+        "options": [
+         "It removed the entry fee.",
+         "It opened an indoor café.",
+         "It extended its Sunday opening hours."
+        ],
+        "answer": "B",
+        "explain": "'we've just finished converting the old office into an indoor café'. Entry fee and Sunday hours have not changed."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature is located in each of the following areas of the museum? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a display of historic clothing"
+       },
+       {
+        "key": "B",
+        "text": "a children's craft room"
+       },
+       {
+        "key": "C",
+        "text": "free lockers for bags"
+       },
+       {
+        "key": "D",
+        "text": "a restored steam engine"
+       },
+       {
+        "key": "E",
+        "text": "a bookshop"
+       },
+       {
+        "key": "F",
+        "text": "a short film about mill workers"
+       },
+       {
+        "key": "G",
+        "text": "a rooftop viewing terrace"
+       },
+       {
+        "key": "H",
+        "text": "a tea garden"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Boiler House",
+        "answer": "D",
+        "explain": "The Boiler House 'contains a beautifully restored steam engine'."
+       },
+       {
+        "n": 16,
+        "q": "Second-floor Gallery",
+        "answer": "A",
+        "explain": "The Second-floor Gallery 'holds a display of historic clothing'."
+       },
+       {
+        "n": 17,
+        "q": "Courtyard",
+        "answer": "H",
+        "explain": "In the Courtyard 'we've created a peaceful tea garden'."
+       },
+       {
+        "n": 18,
+        "q": "Loading Bay",
+        "answer": "C",
+        "explain": "The Loading Bay 'has been turned into a cloakroom with free lockers for bags'."
+       },
+       {
+        "n": 19,
+        "q": "Dye Room",
+        "answer": "F",
+        "explain": "In the Dye Room 'you can watch a short film about mill workers'."
+       },
+       {
+        "n": 20,
+        "q": "East Wing",
+        "answer": "B",
+        "explain": "The East Wing 'is now a children's craft room'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two environmental studies students, Ben and Priya, discuss their project on urban community gardens with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Ben, Priya. You've visited three community gardens around the city now, haven't you? Remind me how you chose those particular sites."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Well, we wanted variety in how long each garden had been operating. One started just last year, while the oldest has been running for nearly fifteen years."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "And the other key criterion was whether local schools were involved. Two of the gardens run regular lessons for primary pupils, and the third doesn't, which gave us a useful comparison."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Did you look at the size of the plots or soil type?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Not really — we didn't have time to test soil, and size didn't matter much for our questions. We also didn't worry about bus routes, since we cycled to all three."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Fair enough. And what stood out from your interviews with volunteers?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Honestly, the biggest surprise was the age range. I'd expected mostly retired people, so I couldn't believe how few retirees were actually involved. Most volunteers turned out to be young families or people doing shift work."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, that shocked me too. Very little food gets sold at markets, which we already knew, and seed costs weren't mentioned as a big issue because they save their own seeds."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Were there any shared challenges across all three sites?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Definitely water. Every single coordinator said unreliable access to water during dry spells was their biggest headache. Only one garden had experienced minor vandalism at weekends, and none of them struggled to find volunteers in summer."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "That's a strong finding. Now, what about the questionnaire data? How many complete responses did you get?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Eighty-four, plus about ten incomplete forms."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Eighty-four is plenty, so you don't need to collect fifty more. Keep the incomplete forms in an appendix rather than throwing them away completely. What would make your analysis much clearer is grouping the answers by age, since you noticed that interesting pattern among young families and shift workers."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Good idea. What should we focus on before our next meeting on Tuesday?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "I think we should hold off on drafting the recommendations until we've finished grouping the data. What we haven't checked yet is a fourth garden on the south side that stays open all winter."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "You're right — if we visit that one before Tuesday, we can compare winter growing plans too. Let's skip recording any slides for now."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Sounds sensible. Finally, let me give you quick feedback on your presentation outline. Your introduction tries to cover too much theory at once, so you need to shorten the explanation there. On the survey results slide, the bar chart is crammed with long descriptions — try to simplify the chart labels so the audience can read them from the back. For the interviews section, right now it's just percentages; it would really come alive if you include quotes from residents. And in the future challenges section, it currently sits at the very end, after your solutions. Change the order of the slides so challenges come before recommendations. Your spelling of technical terms looks fine."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO factors did the students use when choosing the gardens to visit?",
+        "options": [
+         "how long each garden had existed",
+         "the size of the growing area",
+         "whether local schools were involved",
+         "the type of soil used",
+         "how close each garden was to public transport"
+        ],
+        "answer": [
+         "A",
+         "C"
+        ],
+        "explain": "Ben mentions 'how long each garden had been operating' (A), and Priya mentions 'whether local schools were involved' (C). Soil type, size, and bus routes are all ruled out."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Priya most during the interviews?",
+        "options": [
+         "how few retired people took part",
+         "how much food was sold at local markets",
+         "how expensive seeds were to buy"
+        ],
+        "answer": "A",
+        "explain": "Priya says she 'couldn't believe how few retirees were actually involved'."
+       },
+       {
+        "n": 24,
+        "q": "Which problem was reported by all three gardens?",
+        "options": [
+         "a shortage of volunteers in summer",
+         "vandalism at weekends",
+         "unreliable access to water"
+        ],
+        "answer": "C",
+        "explain": "'Every single coordinator said unreliable access to water during dry spells was their biggest headache.'"
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel advise the students to do with their survey data?",
+        "options": [
+         "collect fifty additional responses",
+         "group the answers by age",
+         "discard the incomplete forms"
+        ],
+        "answer": "B",
+        "explain": "Dr Patel says 'grouping the answers by age' would make the analysis clearer, and advises against collecting more or throwing incomplete forms away."
+       },
+       {
+        "n": 26,
+        "q": "What do the students agree to do before next Tuesday?",
+        "options": [
+         "record the presentation slides",
+         "write the recommendations section",
+         "visit a fourth garden"
+        ],
+        "answer": "C",
+        "explain": "They agree to visit a fourth garden on the south side before Tuesday, and leave recommendations and slide recordings until later."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What improvement does Dr Patel suggest for each part of the presentation? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "simplify the chart labels"
+       },
+       {
+        "key": "B",
+        "text": "add more background history"
+       },
+       {
+        "key": "C",
+        "text": "include quotes from residents"
+       },
+       {
+        "key": "D",
+        "text": "shorten the explanation"
+       },
+       {
+        "key": "E",
+        "text": "check the spelling of technical terms"
+       },
+       {
+        "key": "F",
+        "text": "change the order of the slides"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Introduction",
+        "answer": "D",
+        "explain": "Dr Patel says it covers too much theory: 'shorten the explanation there'."
+       },
+       {
+        "n": 28,
+        "q": "Survey results",
+        "answer": "A",
+        "explain": "'try to simplify the chart labels so the audience can read them from the back'."
+       },
+       {
+        "n": 29,
+        "q": "Interviews section",
+        "answer": "C",
+        "explain": "'it would really come alive if you include quotes from residents'."
+       },
+       {
+        "n": 30,
+        "q": "Future challenges",
+        "answer": "F",
+        "explain": "'Change the order of the slides so challenges come before recommendations.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on the construction, ecology, and preservation of dry-stone walls.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Welcome, everyone. If you've ever travelled across hilly regions of Britain, Ireland, or parts of the Mediterranean, you've probably noticed miles of low grey walls dividing the fields. These are dry-stone walls — structures built entirely from stacked stone, without any mortar to hold them together."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "At first sight, leaving out cement might seem like a weakness, yet it is actually the secret to their long life. Because there are tiny gaps between the fitted stones, rainwater passes straight through instead of pooling behind the wall. This natural drainage stops water pressure from building up and pushing the wall over, even in heavy winter storms. On exposed hillsides, these walls also act as effective barriers, sheltering sheep and crops from strong wind."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Building one takes patience and skill. Workers start by marking out the line and digging a shallow trench. The largest, heaviest rocks are laid along the bottom of this trench to create a stable foundation. From there, two outer faces are built up slightly sloping inwards. The narrow space between the two outer faces is filled with smaller broken stones, known simply as rubble, which locks the heavier outer stones tightly in place."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Beyond farming, dry-stone walls play a surprisingly valuable role in local ecology. In areas with few trees or hedges, a stone wall becomes a miniature wildlife corridor. Warm, sunlit cracks between stones provide safe daytime shelter for beetles, bees, frogs, and even small lizards. Over decades, the damp, shaded sides of the walls are slowly colonised by patches of lichen and soft green moss, adding further food and cover for invertebrates."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Unfortunately, many older walls are now in poor condition. Heavy rain and frost certainly play a part, and burrowing animals can loosen the base, but one of the most frequent causes of collapse is damage from tree roots growing underneath and slowly forcing the stones apart. When a gap appears, repairing it properly takes hours of skilled labour, which is expensive. As a result, some farmers choose a faster, cheaper option and patch broken sections with wire fencing."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The good news is that interest in traditional skills is recovering. Across rural areas, heritage trusts and conservation charities now run weekend training courses where ordinary volunteers learn how to rebuild collapsed stretches by hand. That way, both the landscape and the craft are passed on to a new generation."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Dry-stone walls",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Built purely from stacked stone, with no ________ used between pieces.",
+        "answer": [
+         "mortar"
+        ],
+        "explain": "'structures built entirely from stacked stone, without any mortar'."
+       },
+       {
+        "n": 32,
+        "q": "Small gaps let rainwater pass through, providing natural ________.",
+        "answer": [
+         "drainage"
+        ],
+        "explain": "'This natural drainage stops water pressure from building up'."
+       },
+       {
+        "n": 33,
+        "q": "On open hills, walls protect animals and crops from strong ________.",
+        "answer": [
+         "wind"
+        ],
+        "explain": "'sheltering sheep and crops from strong wind'."
+       },
+       {
+        "n": 34,
+        "q": "Construction: heavy rocks laid in a shallow trench form the ________.",
+        "answer": [
+         "foundation"
+        ],
+        "explain": "'to create a stable foundation'."
+       },
+       {
+        "n": 35,
+        "q": "The gap between the two outer faces is packed with ________.",
+        "answer": [
+         "rubble"
+        ],
+        "explain": "'filled with smaller broken stones, known simply as rubble'."
+       },
+       {
+        "n": 36,
+        "q": "Ecology: sunlit cracks shelter insects, frogs, and ________.",
+        "answer": [
+         "lizards"
+        ],
+        "explain": "'shelter for beetles, bees, frogs, and even small lizards'."
+       },
+       {
+        "n": 37,
+        "q": "Shaded sides become covered with lichen and ________.",
+        "answer": [
+         "moss"
+        ],
+        "explain": "'colonised by patches of lichen and soft green moss'."
+       },
+       {
+        "n": 38,
+        "q": "Threats: collapse is frequently caused by tree ________ pushing stones apart.",
+        "answer": [
+         "roots"
+        ],
+        "explain": "'damage from tree roots growing underneath'."
+       },
+       {
+        "n": 39,
+        "q": "Broken sections are sometimes replaced cheaply with ________ fencing.",
+        "answer": [
+         "wire"
+        ],
+        "explain": "'patch broken sections with wire fencing'."
+       },
+       {
+        "n": 40,
+        "q": "Preservation: charities now organise weekend training ________ for volunteers.",
+        "answer": [
+         "courses"
+        ],
+        "explain": "'conservation charities now run weekend training courses'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The return of the night train",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For much of the late twentieth century, overnight sleeper trains in Europe appeared to be disappearing for good. As budget airlines expanded and high-speed daytime rail networks grew faster, travellers abandoned slow overnight carriages in favour of two-hour flights. By 2016, several national railway companies had shut down their sleeper services altogether, arguing that running them was simply too expensive. Yet over the past few years, the night train has staged an unexpected comeback. New routes linking cities such as Vienna, Amsterdam, Paris and Zurich have opened, and seats during holiday periods frequently sell out months in advance."
+     },
+     {
+      "label": "",
+      "text": "Part of the revival reflects changing attitudes towards the environment. Aviation generates far more greenhouse gas per kilometre than rail travel, and a growing number of passengers now look for lower-carbon ways to travel between European capitals. At the same time, modern sleeper trains appeal for purely practical reasons. Travellers board in a city centre in the evening, go to sleep, and wake up in the heart of another country — saving the cost of a hotel night and avoiding long airport security queues. Families and older tourists appreciate the comfort of moving around freely, while business travellers value having time to read or work undisturbed before resting."
+     },
+     {
+      "label": "",
+      "text": "Today's night trains are also quite different from the cramped, noisy compartments many people remember. Railway operators have invested heavily in refurbished carriages featuring better soundproofing, power sockets and individual reading lights. Some newer designs offer compact private sleeping cabins with a small washbasin or even a shower, replacing the traditional shared six-berth room. Breakfast is often brought directly to the door before arrival, turning the journey itself into part of the holiday experience."
+     },
+     {
+      "label": "",
+      "text": "Still, running an international overnight train remains far more complicated than operating a flight. Unlike aircraft, which use largely standard procedures across borders, trains must cope with different electrical voltages, safety systems and signalling rules in almost every country they cross. Changing locomotives at national borders takes time and requires extra staff. On top of that, railways pay track charges to each national network they use, whereas international airline fuel is widely exempted from tax. This uneven playing field means sleeper tickets are often more expensive than discounted flights."
+     },
+     {
+      "label": "",
+      "text": "Booking is another frustration. A passenger wanting to travel from London to southern Italy overnight may have to visit three separate websites and purchase separate tickets, losing consumer protection if the first train is delayed. Industry groups argue that the sector needs a simple system allowing travellers to book a cross-border journey on a single ticket. Despite these obstacles, public interest shows little sign of fading. Several governments have pledged funding to purchase new sleeper fleets, convinced that overnight rail can meaningfully cut carbon emissions on medium-distance routes of between 500 and 1,500 kilometres."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "All European national railway companies kept their night train services running after 2016.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states that 'several national railway companies had shut down their sleeper services altogether' by 2016."
+       },
+       {
+        "n": 2,
+        "q": "Sleeper train tickets during holiday periods are often booked up long before departure.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1 says seats 'during holiday periods frequently sell out months in advance'."
+       },
+       {
+        "n": 3,
+        "q": "Most passengers who choose night trains are travelling for business rather than leisure.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 mentions families, older tourists, and business travellers, but does not say which group makes up the majority."
+       },
+       {
+        "n": 4,
+        "q": "Travelling overnight by train allows passengers to save money on hotel accommodation.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 says travellers 'wake up in the heart of another country — saving the cost of a hotel night'."
+       },
+       {
+        "n": 5,
+        "q": "All newer sleeper carriages still rely on shared six-berth compartments.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3 states that some newer designs offer 'compact private sleeping cabins… replacing the traditional shared six-berth room'."
+       },
+       {
+        "n": 6,
+        "q": "The breakfast served on modern night trains is always included in the standard ticket price.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions breakfast being brought to the door, but never says whether it is always free or costs extra."
+       },
+       {
+        "n": 7,
+        "q": "International airline fuel often receives tax exemptions that railways do not benefit from in the same way.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4 states that 'railways pay track charges… whereas international airline fuel is widely exempted from tax'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "An increasing number of ________ are choosing rail to reduce their impact on the environment.",
+        "answer": [
+         "passengers"
+        ],
+        "explain": "Paragraph 2: 'a growing number of passengers now look for lower-carbon ways to travel'."
+       },
+       {
+        "n": 9,
+        "q": "Some updated sleeper trains replace shared rooms with small private ________.",
+        "answer": [
+         "sleeping cabins"
+        ],
+        "explain": "Paragraph 3: 'offer compact private sleeping cabins'."
+       },
+       {
+        "n": 10,
+        "q": "Train operators have to pay ________ whenever they run services on national rail networks.",
+        "answer": [
+         "track charges"
+        ],
+        "explain": "Paragraph 4: 'railways pay track charges to each national network they use'."
+       },
+       {
+        "n": 11,
+        "q": "Extra staff and time are needed when locomotives must be changed at ________.",
+        "answer": [
+         "national borders"
+        ],
+        "explain": "Paragraph 4: 'Changing locomotives at national borders takes time and requires extra staff'."
+       },
+       {
+        "n": 12,
+        "q": "Industry groups want travellers to be able to book cross-border rail journeys on a ________.",
+        "answer": [
+         "single ticket"
+        ],
+        "explain": "Paragraph 5: 'book a cross-border journey on a single ticket'."
+       },
+       {
+        "n": 13,
+        "q": "Governments believe overnight trains can significantly reduce ________ on medium-distance trips.",
+        "answer": [
+         "carbon emissions"
+        ],
+        "explain": "Paragraph 5: 'meaningfully cut carbon emissions on medium-distance routes'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Cooling without electricity: lessons from traditional architecture",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "As summer temperatures climb to record highs across much of the world, sales of electric air conditioners have soared. While these machines make indoor life bearable during heatwaves, they create a troubling cycle: they consume vast amounts of electricity — frequently generated from fossil fuels — and pump waste heat directly out into city streets, making outdoor areas even hotter. Faced with rising energy bills and stressed power grids, architects are increasingly turning back to passive cooling techniques developed centuries before electricity existed."
+     },
+     {
+      "label": "B",
+      "text": "One of the simplest traditional strategies is found right on the outside of buildings. Across the Mediterranean, North Africa and parts of South Asia, houses have long been painted brilliant white using limewash. Light-coloured surfaces reflect a far higher proportion of incoming sunlight than dark roofs, which absorb heat and transfer it indoors. Field trials suggest that coating a dark flat roof with reflective white paint can reduce peak roof-surface temperatures dramatically, lowering indoor temperatures by several degrees on sunny afternoons."
+     },
+     {
+      "label": "C",
+      "text": "In the arid cities of central Iran, builders took natural ventilation even further by constructing tall, chimney-like towers called badgirs, or windcatchers. Rising well above the roofline, these towers have vertical openings facing the direction of prevailing breezes. When wind strikes the tower, cooler air is forced downwards into the living rooms below, while warm, stale air escapes through vents on the opposite side. In many historic houses, this incoming airflow passes over a small indoor pool or damp pottery vessels, cooling it further through evaporation."
+     },
+     {
+      "label": "D",
+      "text": "The overall layout of a traditional building can be just as important as its roof or towers. In hot, dry regions, homes are often constructed around an enclosed central courtyard shaded by surrounding walls and leafy trees. During the day, thick stone or mud-brick walls absorb solar heat slowly, preventing it from reaching the interior until nightfall. Once the sun sets and desert temperatures drop, the doors and windows are opened so cool night air can flush the trapped warmth back out, resetting the building for the next morning."
+     },
+     {
+      "label": "E",
+      "text": "Of course, architects caution against treating historic designs as a universal solution. Techniques that rely on evaporation, such as pools inside windcatchers, perform poorly in hot, humid coastal cities where the air is already saturated with moisture. Similarly, thick walls that trap warmth during the day may fail to cool down properly if night-time temperatures remain high, as increasingly happens in dense urban heat islands. In such places, passive features alone cannot always guarantee safe indoor conditions during extreme weather."
+     },
+     {
+      "label": "F",
+      "text": "Even so, combining older principles with contemporary engineering can deliver impressive results. A growing number of modern schools, libraries and offices now use automated vents to mimic night-time flushing, angled external shades to block harsh afternoon sun, and high-tech reflective roof coatings. In many climates, these buildings still include small mechanical cooling systems for the hottest weeks of the year, yet their overall energy demand is dramatically lower than that of sealed glass towers."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Reflecting heat away from the roof"
+       },
+       {
+        "key": "ii",
+        "text": "Designing homes around shaded open spaces"
+       },
+       {
+        "key": "iii",
+        "text": "Combining old ideas with modern buildings"
+       },
+       {
+        "key": "iv",
+        "text": "The growing need for low-energy cooling"
+       },
+       {
+        "key": "v",
+        "text": "Why glass skyscrapers dominate desert cities"
+       },
+       {
+        "key": "vi",
+        "text": "How towers capture passing breezes"
+       },
+       {
+        "key": "vii",
+        "text": "The rising cost of installing solar panels"
+       },
+       {
+        "key": "viii",
+        "text": "Where traditional cooling struggles to work"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "Paragraph A explains the drawbacks of air conditioning and why architects are looking again at passive cooling."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B focuses on white limewash and reflective roof coatings that reflect sunlight away."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vi",
+        "explain": "Paragraph C describes badgirs (windcatchers) that capture breezes and pull air downwards."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "explain": "Paragraph D examines shaded courtyards and thick walls that release heat at night."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "viii",
+        "explain": "Paragraph E outlines limitations in humid coastal cities and hot urban nights."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "iii",
+        "explain": "Paragraph F shows modern schools, libraries, and offices combining traditional strategies with engineering."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph A, what problem do electric air conditioners create outdoors?",
+        "options": [
+         "They block sunlight from reaching street level.",
+         "They release waste heat that raises street temperatures.",
+         "They require constant water supplies from the city.",
+         "They increase noise pollution near hospitals."
+        ],
+        "answer": "B",
+        "explain": "Paragraph A: they 'pump waste heat directly out into city streets, making outdoor areas even hotter'."
+       },
+       {
+        "n": 21,
+        "q": "How does a traditional windcatcher cool air inside a house in Iran?",
+        "options": [
+         "It uses electric fans powered by rooftop solar panels.",
+         "It stores cold rainwater inside thick concrete pipes.",
+         "It closes tightly during windy afternoons to block dust.",
+         "It directs outside breezes downward, sometimes over water."
+        ],
+        "answer": "D",
+        "explain": "Paragraph C: 'cooler air is forced downwards… passes over a small indoor pool or damp pottery vessels'."
+       },
+       {
+        "n": 22,
+        "q": "Why do traditional homes in hot, dry regions open doors and windows at night?",
+        "options": [
+         "To let cool night air remove warmth stored in the walls",
+         "To allow morning sunlight into the central courtyard",
+         "To increase humidity levels inside sleeping areas",
+         "To prevent damp patches from forming on roofs"
+        ],
+        "answer": "A",
+        "explain": "Paragraph D: 'cool night air can flush the trapped warmth back out, resetting the building for the next morning'."
+       },
+       {
+        "n": 23,
+        "q": "What is the main drawback of evaporative cooling in humid coastal cities?",
+        "options": [
+         "It requires rare building materials that are hard to import.",
+         "It damages wooden furniture inside traditional houses.",
+         "The surrounding air already contains too much moisture.",
+         "Coastal winds are too weak to enter tall towers."
+        ],
+        "answer": "C",
+        "explain": "Paragraph E: 'perform poorly in hot, humid coastal cities where the air is already saturated with moisture'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Modern buildings can reduce electricity use by applying older design principles alongside current technology. Examples include automated **(24)** that release trapped warmth at night, angled external shades to block strong **(25)**, and light-coloured coatings on **(26)** to reflect incoming heat.",
+      "options": [
+       {
+        "key": "A",
+        "text": "vents"
+       },
+       {
+        "key": "B",
+        "text": "walls"
+       },
+       {
+        "key": "C",
+        "text": "sun"
+       },
+       {
+        "key": "D",
+        "text": "floors"
+       },
+       {
+        "key": "E",
+        "text": "wind"
+       },
+       {
+        "key": "F",
+        "text": "roofs"
+       },
+       {
+        "key": "G",
+        "text": "pipes"
+       },
+       {
+        "key": "H",
+        "text": "pools"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph F: 'automated vents to mimic night-time flushing'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "C",
+        "explain": "Paragraph F: 'angled external shades to block harsh afternoon sun'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "F",
+        "explain": "Paragraph F: 'high-tech reflective roof coatings' (reflecting incoming sunlight/heat)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Why music gets stuck in our heads",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Nearly everyone has experienced it: a catchy chorus heard on the radio in the morning keeps replaying inside your mind hours later, refusing to switch off even when you try to concentrate. Psychologists call this phenomenon 'involuntary musical imagery', though most people know it by the far livelier name of an 'earworm'. The marketing researcher James Kellaris famously described an earworm as a kind of 'cognitive itch' — a mental loop that the brain tries to scratch by repeating the tune again and again. While some listeners find the experience mildly irritating, I think it offers a fascinating window into how everyday memory works."
+     },
+     {
+      "label": "",
+      "text": "Why do certain melodies burrow into our minds while others fade immediately? A large survey led by Kelly Jakubowski found that earworms share several common features. They are usually upbeat, fairly fast in tempo, and easy to remember, with simple overall shapes similar to nursery rhymes or popular chants. Yet these songs also tend to include one slightly unusual interval or leap, giving the melody just enough surprise to stand out. In my view, this explains why advertisers spend vast sums crafting short jingles that feel familiar without becoming completely dull."
+     },
+     {
+      "label": "",
+      "text": "Musical structure is only half the story; our daily surroundings matter too. Research by Victoria Williamson suggests that earworms are often triggered by recent or repeated exposure to a song, but memory associations play a surprisingly strong role as well. Walking past a café where a track once played, hearing a single spoken phrase that matches a lyric, or simply feeling stressed or bored can suddenly revive a tune from years earlier. Clearly, the brain does not store music in isolation from ordinary life."
+     },
+     {
+      "label": "",
+      "text": "Interestingly, the mental state you are in affects whether an earworm appears in the first place. Experiments conducted by Ira Hyman showed that intrusive songs are more likely to occur when the mind is relatively unengaged — such as during routine chores or daydreaming — or immediately after a demanding task has ended. When Hyman asked participants to shake off an unwanted tune, solving moderately challenging word puzzles such as anagrams often helped interrupt the loop. Tasks that were either too simple or overwhelmingly hard were much less effective."
+     },
+     {
+      "label": "",
+      "text": "Another simple remedy attracted widespread attention after a study by Philip Beaman. His team discovered that chewing gum significantly reduced how often volunteers heard unwanted songs replaying in their heads. Because the brain appears to use similar motor-planning circuits when humming silently and moving the jaw, chewing gum interferes with the mental replay of music. It may sound like an unlikely cure, yet there is solid experimental support behind it."
+     },
+     {
+      "label": "",
+      "text": "Despite steady progress, plenty of questions remain unanswered. Scientists still debate why some individuals experience earworms almost daily while others rarely notice them, and no study has yet proved whether musicians genuinely suffer more often than non-musicians or simply pay closer attention to music in their heads. What seems certain is that trying forcefully to suppress a song rarely works; in fact, monitoring yourself to check whether it has gone usually pulls it straight back. Accepting the melody calmly, or gently distracting the brain with a modest task, remains the most sensible advice."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Earworms provide an interesting clue about how normal human memory operates.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'I think it offers a fascinating window into how everyday memory works.'"
+       },
+       {
+        "n": 28,
+        "q": "The best advertising jingles avoid anything familiar so that listeners are constantly shocked.",
+        "answer": "NO",
+        "explain": "Paragraph 2: advertisers craft jingles 'that feel familiar without becoming completely dull'."
+       },
+       {
+        "n": 29,
+        "q": "Listening to classical music prevents earworms from developing later in the day.",
+        "answer": "NOT GIVEN",
+        "explain": "Classical music as a preventative measure is never mentioned in the passage."
+       },
+       {
+        "n": 30,
+        "q": "The finding that chewing gum interrupts earworms is supported by convincing research.",
+        "answer": "YES",
+        "explain": "Paragraph 5: 'there is solid experimental support behind it'."
+       },
+       {
+        "n": 31,
+        "q": "Forcing yourself to stop thinking about an earworm is usually an effective strategy.",
+        "answer": "NO",
+        "explain": "Paragraph 6: 'trying forcefully to suppress a song rarely works; in fact… usually pulls it straight back'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each finding or idea with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Kelly Jakubowski"
+       },
+       {
+        "key": "B",
+        "text": "Ira Hyman"
+       },
+       {
+        "key": "C",
+        "text": "Philip Beaman"
+       },
+       {
+        "key": "D",
+        "text": "Victoria Williamson"
+       },
+       {
+        "key": "E",
+        "text": "James Kellaris"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "compared earworms to an itch in the mind",
+        "answer": "E",
+        "explain": "Paragraph 1: Kellaris described an earworm as a 'cognitive itch'."
+       },
+       {
+        "n": 33,
+        "q": "identified typical tempo and melodic patterns of catchy earworms",
+        "answer": "A",
+        "explain": "Paragraph 2: Jakubowski found earworms are usually upbeat, fast, simple, with an unusual leap."
+       },
+       {
+        "n": 34,
+        "q": "linked earworms to everyday triggers such as stress, boredom, or familiar phrases",
+        "answer": "D",
+        "explain": "Paragraph 3: Williamson highlighted recent exposure, places, spoken phrases, stress, and boredom."
+       },
+       {
+        "n": 35,
+        "q": "tested whether word puzzles of medium difficulty reduce intrusive songs",
+        "answer": "B",
+        "explain": "Paragraph 4: Hyman found moderately challenging puzzles such as anagrams helped interrupt the loop."
+       },
+       {
+        "n": 36,
+        "q": "found that chewing gum makes unwanted melodies less frequent",
+        "answer": "C",
+        "explain": "Paragraph 5: Beaman's study showed chewing gum reduced how often unwanted songs replayed."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "According to paragraph 2, what helps an easy-to-remember melody become an earworm?",
+        "options": [
+         "It contains very complex harmonies throughout.",
+         "It is played slowly at low volume.",
+         "It includes one slightly unexpected musical leap.",
+         "It has no repeated phrases or rhythms."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 2: 'tend to include one slightly unusual interval or leap, giving the melody just enough surprise to stand out'."
+       },
+       {
+        "n": 38,
+        "q": "When are unwanted songs most likely to appear, according to Hyman's experiments?",
+        "options": [
+         "When the brain is not heavily occupied or just after finishing a hard task",
+         "Only while listening to loud music through headphones",
+         "During extremely difficult mathematics examinations",
+         "Immediately before waking up in the morning"
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'when the mind is relatively unengaged… or immediately after a demanding task has ended'."
+       },
+       {
+        "n": 39,
+        "q": "Why does chewing gum appear to interfere with earworms?",
+        "options": [
+         "It increases blood flow to the ears.",
+         "It completely stops a person from remembering song lyrics.",
+         "It distracts the listener by producing loud crunching sounds.",
+         "It engages brain circuits similar to those used when humming silently."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5: 'uses similar motor-planning circuits when humming silently and moving the jaw'."
+       },
+       {
+        "n": 40,
+        "q": "What is still uncertain among scientists, according to the final paragraph?",
+        "options": [
+         "Whether music has ever been used in advertising.",
+         "Whether musicians genuinely experience earworms more frequently than non-musicians.",
+         "Whether chewing gum involves moving the jaw.",
+         "Whether spoken words can ever remind people of songs."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6: 'no study has yet proved whether musicians genuinely suffer more often than non-musicians'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of residents using four different modes of transport to commute to work in three cities.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Commuting methods by city (%)",
+     "unit": "%",
+     "labels": [
+      "Car",
+      "Bus",
+      "Bicycle",
+      "Walking"
+     ],
+     "series": [
+      {
+       "name": "Northport",
+       "values": [
+        52,
+        24,
+        10,
+        14
+       ]
+      },
+      {
+       "name": "Hillfield",
+       "values": [
+        38,
+        30,
+        18,
+        14
+       ]
+      },
+      {
+       "name": "Eastwood",
+       "values": [
+        25,
+        22,
+        34,
+        19
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase what the bar chart illustrates.",
+      "vi": "Mở bài: diễn đạt lại thông tin chính mà biểu đồ cột thể hiện."
+     },
+     {
+      "en": "Overview: cars dominate in Northport and Hillfield, whereas cycling is the leading choice in Eastwood; walking is the least varied method across the three cities.",
+      "vi": "Tổng quan: ô tô chiếm ưu thế ở Northport và Hillfield, trong khi đi xe đạp dẫn đầu ở Eastwood; đi bộ có mức chênh lệch thấp nhất giữa ba thành phố."
+     },
+     {
+      "en": "Body 1: compare motorised transport (car and bus figures across all three cities).",
+      "vi": "Thân bài 1: so sánh phương tiện cơ giới (số liệu đi ô tô và xe buýt ở cả ba thành phố)."
+     },
+     {
+      "en": "Body 2: compare active transport (bicycle and walking figures, highlighting Eastwood's lead).",
+      "vi": "Thân bài 2: so sánh phương tiện chủ động (số liệu đi xe đạp và đi bộ, nhấn mạnh vị trí dẫn đầu của Eastwood)."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of residents travelling to work by car, bus, bicycle, and on foot in three cities: Northport, Hillfield, and Eastwood.\n\nOverall, cars are the most popular way to commute in Northport and Hillfield, whereas cycling takes the lead in Eastwood. In addition, the percentage of people walking to work varies the least among the three locations.\n\nLooking at motorised transport, just over half of commuters in Northport drive to work (52%), which is more than double the figure for Eastwood (25%) and considerably higher than Hillfield (38%). By contrast, bus usage is more evenly spread. Hillfield records the highest proportion of bus passengers at 30%, followed by Northport at 24% and Eastwood at 22%.\n\nActive travel shows the opposite pattern to car use. Eastwood has by far the largest share of cyclists at 34%, nearly twice the figure for Hillfield (18%) and over three times that of Northport (10%). Finally, walking is used by an identical 14% of commuters in both Northport and Hillfield, and is slightly higher in Eastwood at 19%.",
+    "notes": {
+     "en": "Clear overview highlighting the main contrast; logical grouping (motorised vs active commuting); accurate comparisons (*more than double, nearly twice, over three times*); all data match the chart accurately; about 185 words.",
+     "vi": "Đoạn tổng quan rõ ràng, nêu bật sự tương phản chính; nhóm thông tin hợp lý (phương tiện cơ giới so với phương tiện chủ động); so sánh chính xác (*more than double, nearly twice, over three times*); mọi số liệu khớp hoàn toàn với biểu đồ; khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many towns and cities, small independent shops are closing down and being replaced by large supermarkets and online retailers. Do the advantages of this trend outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the trend and state your clear position (disadvantages slightly outweigh advantages if local shops disappear completely).",
+      "vi": "Mở bài: diễn đạt lại xu hướng và nêu quan điểm rõ ràng (nhược điểm nhỉnh hơn ưu điểm nếu các cửa hàng địa phương biến mất hoàn toàn)."
+     },
+     {
+      "en": "Body 1: advantages of supermarkets and online shopping — lower prices, wider choice, time-saving convenience.",
+      "vi": "Thân bài 1: ưu điểm của siêu thị và mua sắm trực tuyến — giá rẻ hơn, nhiều lựa chọn hơn, tiết kiệm thời gian."
+     },
+     {
+      "en": "Body 2: disadvantages — loss of local jobs and personal service, weaker community identity, environmental cost of delivery packaging.",
+      "vi": "Thân bài 2: nhược điểm — mất việc làm địa phương và dịch vụ cá nhân hóa, bản sắc cộng đồng suy yếu, tác động môi trường từ bao bì giao hàng."
+     },
+     {
+      "en": "Conclusion: restate that while convenience is valuable, the social and local economic losses outweigh it when small shops vanish.",
+      "vi": "Kết bài: khẳng định lại rằng dù sự tiện lợi rất hữu ích, tổn thất về mặt xã hội và kinh tế địa phương vẫn lớn hơn khi cửa hàng nhỏ biến mất."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "Across many towns and cities, family-run shops are increasingly disappearing as customers turn to large supermarkets and online retailers. Although this shift undoubtedly brings greater convenience and lower prices, I believe that its disadvantages ultimately outweigh the benefits, especially for local communities.\n\nThere are clear reasons why modern shoppers favour major chains and e-commerce platforms. Because large companies buy goods in huge quantities, they can generally offer lower prices than small businesses, which is particularly helpful for families on a tight budget. Furthermore, both supermarkets and websites provide an enormous range of products under one roof or on a single screen. Busy workers who finish late can order groceries or household items in minutes and have them delivered directly to their door, saving a considerable amount of time.\n\nHowever, the decline of independent shops carries serious social and economic costs. Firstly, small businesses provide local employment and keep money circulating within the neighbourhood, whereas profits from international chains are often sent elsewhere. Secondly, independent shopkeepers frequently offer personal advice and friendly conversation that automated checkouts or websites cannot replace, helping elderly or isolated residents feel connected to their community. From an environmental perspective, online shopping also produces large volumes of cardboard and plastic packaging, as well as extra delivery traffic on urban roads. In many towns, empty shopfronts have even made high streets feel less lively and attractive.\n\nIn conclusion, while large supermarkets and online retailers clearly offer affordability and convenience, they cannot fully replace the social value and character of independent businesses. For this reason, I believe the drawbacks of losing small local shops are greater than the advantages.",
+    "notes": {
+     "en": "Answers the question directly with a consistent stance throughout; separates advantages and disadvantages into balanced paragraphs; clear topic sentences and natural cohesion (*Furthermore, Firstly, Secondly, From an environmental perspective*); accurate, accessible vocabulary suitable for high-band clarity (*on a tight budget, keep money circulating, empty shopfronts*); about 285 words.",
+     "vi": "Trả lời trực tiếp câu hỏi với lập trường nhất quán từ đầu đến cuối; tách biệt ưu điểm và nhược điểm thành hai đoạn cân đối; câu chủ đề rõ ràng và liên kết tự nhiên (*Furthermore, Firstly, Secondly, From an environmental perspective*); từ vựng chính xác, dễ tiếp cận và giàu sức biểu đạt (*on a tight budget, keep money circulating, empty shopfronts*); khoảng 285 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What do you like most about the neighbourhood where you live?",
+      "model": "What I like most is how peaceful it feels in the evenings. There's a small park just five minutes from my house, so I often go for a walk there after studying to clear my head."
+     },
+     {
+      "q": "Would you like to change anything about your neighbourhood?",
+      "model": "Yes, I wish there were better bicycle lanes along the main road. The traffic gets quite busy during rush hour, which makes cycling feel a bit unsafe at times."
+     },
+     {
+      "q": "Do you enjoy cooking?",
+      "model": "I do, as long as I have enough time. On weekdays I usually make something quick like stir-fried vegetables and rice, but at weekends I enjoy trying a new recipe properly."
+     },
+     {
+      "q": "Who usually does the cooking in your family?",
+      "model": "Mostly my mother, because she's really fast and knows what everyone likes. However, my brother and I try to help with preparing the ingredients and washing up afterwards."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful skill you learned from a family member or friend.",
+     "points": [
+      "what the skill is",
+      "who taught you this skill",
+      "how you learned it"
+     ],
+     "final": "and explain why this skill has been useful to you.",
+     "model": "I'd like to talk about learning how to repair a punctured bicycle tyre, which is a really practical skill my older cousin Minh taught me about three years ago.\n\nAt that time, I was cycling to school every day, and one afternoon my back tyre went completely flat. I was ready to walk all the way home and pay a shop to fix it, but Minh happened to be visiting. He told me there was no point wasting money on something so simple, and pulled out a small repair kit from his backpack.\n\nHe showed me step by step how to turn the bike upside down, gently lift the outer tyre off using plastic levers, and check the inner tube in a bowl of water to find the tiny stream of bubbles. Once we spotted the hole, he let me sand the rubber and glue the patch on myself. It took about half an hour the first time, and I got glue all over my fingers, though it actually held firm.\n\nThis skill has been really useful ever since. Not only have I saved a fair bit of money on bike repairs, but I also feel much more confident cycling longer distances because I know I won't be stuck on the side of the road."
+    },
+    "questions": [
+     {
+      "q": "Have you ever taught this skill to anyone else?",
+      "model": "Yes, I showed one of my classmates how to do it last year after his tyre burst on campus. It made me realise how good it feels to pass on something practical."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "What practical skills should young people learn before they leave school?",
+      "model": "I think basic budgeting and cooking are essential, because everyone needs to manage money and look after their health once they move away from home. Simple home repairs and first aid would also be very helpful, since they build confidence and independence."
+     },
+     {
+      "q": "Why do you think some traditional practical skills are becoming less common today?",
+      "model": "Mainly because it's often cheaper and faster to buy a replacement than to mend something, such as clothes or small appliances. At the same time, schools tend to focus heavily on academic exams, so students have less time to learn crafts or hands-on skills from older generations."
+     },
+     {
+      "q": "Is it easier to learn a new skill from a person or from an online video?",
+      "model": "Videos are very convenient because you can pause them and replay a tricky step as many times as you need. Still, learning from a real person is usually better for beginners, since a teacher can spot mistakes straight away and give immediate feedback before bad habits form."
+     }
+    ]
+   }
+  ]
+ }
+}

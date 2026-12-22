@@ -139,6 +139,66 @@
    "added": "2026-12-22",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "cam-full-02",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 02",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-full-02.json",
+   "added": "2026-12-22",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-full-03",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 03",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-full-03.json",
+   "added": "2026-12-22",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-listening-02",
+   "exam": "ielts",
+   "kind": "listening",
+   "title": "IELTS Listening Test 02",
+   "level": "Band 6.5–7.0",
+   "stage": 2,
+   "file": "tests/ielts-listening-02.json",
+   "added": "2026-12-22",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-reading-02",
+   "exam": "ielts",
+   "kind": "reading",
+   "title": "IELTS Reading Test 02",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-reading-02.json",
+   "added": "2026-12-22",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-writing-02",
+   "exam": "ielts",
+   "kind": "writing",
+   "title": "IELTS Writing Test 02",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-writing-02.json",
+   "added": "2026-12-22",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {

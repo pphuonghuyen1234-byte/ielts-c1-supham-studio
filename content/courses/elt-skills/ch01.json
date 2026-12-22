@@ -1,0 +1,351 @@
+{
+ "title_en": "Teaching receptive skills",
+ "title_vi": "Dạy kỹ năng tiếp nhận",
+ "objectives": [
+  {
+   "en": "Explain how learners process written and spoken texts through top-down, bottom-up, and interactive processing.",
+   "vi": "Giải thích cách người học xử lý văn bản viết và lời nói thông qua quá trình xử lý từ trên xuống, từ dưới lên và xử lý tương tác."
+  },
+  {
+   "en": "Distinguish key receptive sub-skills (predicting, skimming, scanning, detailed comprehension, inferring) as well as intensive and extensive reading/listening.",
+   "vi": "Phân biệt các tiểu kỹ năng tiếp nhận cốt lõi (dự đoán, đọc/nghe lướt, đọc/nghe quét, hiểu chi tiết, suy luận) cũng như đọc/nghe chuyên sâu và đọc/nghe mở rộng."
+  },
+  {
+   "en": "Design a coherent Pre–While–Post reading or listening lesson using authentic or adapted texts and purposeful tasks suited to Vietnamese classrooms.",
+   "vi": "Thiết kế một bài dạy đọc hoặc nghe mạch lạc theo khung Trước – Trong – Sau (Pre–While–Post) sử dụng văn bản chân thực hoặc biên soạn lại cùng các nhiệm vụ có mục đích, phù hợp với lớp học Việt Nam."
+  },
+  {
+   "en": "Apply effective feedback and strategy-training techniques that teach comprehension rather than merely testing it.",
+   "vi": "Áp dụng các kỹ thuật phản hồi và rèn chiến lược hiệu quả nhằm thực sự *dạy* kỹ năng hiểu thay vì chỉ *kiểm tra* kết quả hiểu."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. What are receptive skills — and how do we process text?",
+   "h_vi": "1. Kỹ năng tiếp nhận là gì — và chúng ta xử lý văn bản như thế nào?",
+   "en": "In English language teaching, **reading** and **listening** are called **receptive skills**, in contrast to the *productive skills* of speaking and writing. However, 'receptive' does *not* mean 'passive'. Competent readers and listeners actively construct meaning by combining information on the page or in the sound stream with everything they already know about the topic, the text type, and the world.\n\nMethodology describes two complementary ways of processing text (Harmer, 2015; Field, 2008). In **top-down processing**, learners start from the 'big picture': they use background knowledge (**schemata**), context, headlines, pictures, and speaker tone to predict content and interpret overall meaning. In **bottom-up processing**, learners build meaning from smaller linguistic units upwards: recognising letters or sounds, identifying word boundaries, parsing grammar, and linking clauses together.\n\nReal-world comprehension is almost always **interactive**: both processes work at the same time and compensate for each other. If a noisy café masks a few spoken words, top-down knowledge helps you fill the gap; if a sentence contains an unexpected fact that contradicts your prediction, careful bottom-up decoding stops you from misreading it. Teachers therefore need to support *both* processes rather than focusing exclusively on one.",
+   "vi": "Trong giảng dạy tiếng Anh, **đọc** và **nghe** được gọi là các **kỹ năng tiếp nhận**, đối lập với các *kỹ năng sản sinh* là nói và viết. Tuy nhiên, 'tiếp nhận' hoàn toàn *không* đồng nghĩa với 'thụ động'. Người đọc và người nghe có năng lực luôn chủ động kiến tạo ý nghĩa bằng cách kết hợp thông tin trên trang giấy hoặc trong chuỗi âm thanh với toàn bộ vốn hiểu biết sẵn có về chủ đề, loại văn bản và thế giới xung quanh.\n\nLý luận phương pháp giảng dạy mô tả hai hướng xử lý văn bản bổ trợ lẫn nhau (Harmer, 2015; Field, 2008). Trong **xử lý từ trên xuống (top-down processing)**, người học đi từ 'bức tranh tổng thể': họ vận dụng tri thức nền (**lược đồ tri thức / schemata**), ngữ cảnh, tiêu đề, tranh ảnh và giọng điệu người nói để dự đoán nội dung và nắm bắt ý nghĩa chung. Trong **xử lý từ dưới lên (bottom-up processing)**, người học ghép nghĩa từ những đơn vị ngôn ngữ nhỏ đi lên: nhận diện chữ cái hoặc âm thanh, xác định ranh giới từ, phân tích cấu trúc ngữ pháp và liên kết các mệnh đề.\n\nTrên thực tế, quá trình hiểu hầu như luôn mang tính **tương tác**: hai hướng xử lý diễn ra đồng thời và bù trừ cho nhau. Nếu tiếng ồn ở quán cà phê làm mất vài từ trong câu nói, tri thức nền (từ trên xuống) giúp bạn suy đoán khoảng trống; ngược lại, nếu một câu chứa thông tin bất ngờ trái với dự đoán ban đầu, việc giải mã chính xác từ ngữ và ngữ pháp (từ dưới lên) giúp bạn không hiểu sai ý. Vì vậy, giáo viên cần hỗ trợ *cả hai* quá trình thay vì chỉ chú trọng một phía.",
+   "examples": [
+    "**Top-down cue**: Seeing the headline *'Record heatwave forces schools online'*, a reader immediately activates expectations about weather, health warnings, and timetables before reading a single sentence.",
+    "**Bottom-up cue**: Hearing the difference between *'She **must** have left'* and *'She **might** have left'* depends on decoding the modal verb accurately inside connected speech.",
+    "**Interactive breakdown**: A learner who relies *only* on top-down guessing misses crucial qualifiers like *'hardly'* or *'except'*; a learner who relies *only* on bottom-up decoding gets stuck on the first unfamiliar word and loses the overall message."
+   ]
+  },
+  {
+   "h_en": "2. Receptive sub-skills and purposes",
+   "h_vi": "2. Các tiểu kỹ năng tiếp nhận và mục đích đọc/nghe",
+   "en": "Outside the classroom, we rarely read a bus timetable the same way we read a novel, or listen to a friend's voice message the same way we listen to an airport announcement. Our **purpose** determines the **sub-skill** we select (Harmer, 2015; Scrivener, 2011). Effective teachers make this explicit instead of giving every text the same slow, line-by-line treatment.\n\nKey receptive sub-skills include **predicting** (anticipating content from visual or verbal clues), **skimming** (reading or listening quickly for the general idea, or *gist*), **scanning** (searching rapidly for specific facts such as a date, price, or name), **reading/listening for detailed comprehension** (understanding exact arguments, relationships, and nuances), and **inferring** (interpreting implied meaning, attitude, or writer's purpose not stated directly). Recognising **cohesion and discourse markers** (e.g., *however*, *as a result*, *meanwhile*) also underpins both gist and detail work.\n\nMethodologists also distinguish **intensive** from **extensive** reading and listening. **Intensive** work uses relatively short texts studied carefully in class with teacher-designed tasks to develop sub-skills and language awareness. **Extensive** work involves large quantities of easier, self-selected material read or listened to outside class for pleasure, fluency, and incidental vocabulary growth (Ur, 2012; Grabe, 2009). Both are necessary for balanced progress.",
+   "vi": "Ngoài lớp học, hiếm khi chúng ta đọc bảng giờ xe buýt giống như cách đọc một cuốn tiểu thuyết, hay nghe tin nhắn thoại của bạn bè giống như nghe thông báo ở sân bay. Chính **mục đích** quyết định **tiểu kỹ năng** mà ta sử dụng (Harmer, 2015; Scrivener, 2011). Giáo viên hiệu quả luôn làm rõ sự khác biệt này thay vì xử lý mọi văn bản theo cùng một cách chậm rãi, đọc dịch từng dòng.\n\nCác tiểu kỹ năng tiếp nhận cốt lõi bao gồm **dự đoán (predicting)** nội dung từ manh mối hình ảnh hoặc ngôn ngữ, **đọc/nghe lướt (skimming)** nhanh để nắm ý chính (*gist*), **đọc/nghe quét (scanning)** để tìm thông tin cụ thể như ngày tháng, giá cả hoặc tên riêng, **đọc/nghe hiểu chi tiết (detailed comprehension)** để nắm chính xác lập luận, mối quan hệ và sắc thái nghĩa, và **suy luận (inferring)** để hiểu hàm ý, thái độ hoặc mục đích của tác giả khi không được nêu trực tiếp. Việc nhận diện **liên kết văn bản và các từ nối/dấu hiệu diễn ngôn** (ví dụ: *however*, *as a result*, *meanwhile*) cũng là nền tảng cho cả nhiệm vụ lấy ý chính lẫn hiểu chi tiết.\n\nGiới phương pháp luận còn phân biệt đọc/nghe **chuyên sâu (intensive)** với đọc/nghe **mở rộng (extensive)**. Hoạt động **chuyên sâu** sử dụng văn bản tương đối ngắn, được phân tích kỹ trên lớp thông qua các nhiệm vụ do giáo viên thiết kế nhằm rèn tiểu kỹ năng và nâng cao nhận thức ngôn ngữ. Hoạt động **mở rộng** đòi hỏi khối lượng lớn tài liệu dễ hơn, do người học tự chọn ngoài giờ học để đọc/nghe giải trí, tăng độ trôi chảy và tích lũy từ vựng tự nhiên (Ur, 2012; Grabe, 2009). Cả hai hình thức đều cần thiết để phát triển cân đối.",
+   "examples": [
+    "**Predicting**: Looking at three photos from a story and guessing the problem before reading or listening.",
+    "**Skimming (gist)**: Reading a 400-word article in 90 seconds to choose the best title from three options.",
+    "**Scanning**: Finding which train departs after 14:30 and costs under £20 from a timetable.",
+    "**Inferring**: Deciding from a speaker's hesitant tone and phrases like *'Well, it's certainly… interesting'* that they actually dislike the film."
+   ]
+  },
+  {
+   "h_en": "3. The Pre–While–Post (PWP) framework",
+   "h_vi": "3. Khung bài dạy Trước – Trong – Sau (Pre–While–Post)",
+   "en": "The most widely used methodological model for receptive skills is the **Pre–While–Post (PWP)** framework, which mirrors Scrivener's (2011) *task-feedback circle* and Harmer's (2015) *lead-in – comprehension – follow-up* sequence. Each stage serves a distinct cognitive purpose.\n\nIn the **Pre-reading / Pre-listening** stage, the teacher generates interest, establishes context, and activates relevant schemata through a brief discussion, visual prompt, or prediction task. If the text contains a few words that are *genuinely essential* for completing the main task and cannot be guessed from context (**blocking vocabulary**), the teacher pre-teaches them briefly here — usually no more than three to six items, leaving other unknown words to be ignored or inferred later.\n\nIn the **While-reading / While-listening** stage, the golden rule is **task before text**: learners must know *what* they are looking or listening for *before* they read or hear the recording. Tasks should move from **general (gist)** to **specific (detail)**, giving learners a successful first contact with the text before asking for deeper processing. After each task, learners **compare answers in pairs** before whole-class feedback; in listening lessons, the teacher replays the audio (or relevant sections) if learners need another chance to achieve the task.\n\nIn the **Post-reading / Post-listening** stage, comprehension is already complete. Now learners respond personally to the content (evaluating opinions, relating the topic to their own lives, or completing a short follow-up activity such as a role-play or summary note). Only *after* meaning has been understood should the teacher optionally draw attention to useful language features inside the text.",
+   "vi": "Mô hình giảng dạy phổ biến nhất cho kỹ năng tiếp nhận là khung **Trước – Trong – Sau (Pre–While–Post / PWP)**, tương ứng với *vòng lặp nhiệm vụ – phản hồi (task-feedback circle)* của Scrivener (2011) và chuỗi *dẫn nhập – hiểu – mở rộng* của Harmer (2015). Mỗi giai đoạn đảm nhận một chức năng nhận thức riêng biệt.\n\nỞ giai đoạn **Trước khi đọc/nghe (Pre-reading / Pre-listening)**, giáo viên khơi gợi hứng thú, thiết lập ngữ cảnh và kích hoạt tri thức nền thông qua một câu hỏi thảo luận ngắn, hình ảnh gợi mở hoặc hoạt động dự đoán. Nếu văn bản có một vài từ *thực sự thiết yếu* để hoàn thành nhiệm vụ chính và người học không thể đoán từ ngữ cảnh (**từ vựng cản trở / blocking vocabulary**), giáo viên dạy nhanh các từ đó tại đây — thông thường chỉ từ ba đến sáu từ, để dành các từ mới khác cho việc bỏ qua hoặc đoán nghĩa sau.\n\nỞ giai đoạn **Trong khi đọc/nghe (While-reading / While-listening)**, nguyên tắc vàng là **giao nhiệm vụ trước khi cho đọc/nghe (task before text)**: người học phải biết *mình cần tìm hoặc nghe thông tin gì trước khi* tiếp xúc với văn bản hay băng ghi âm. Các nhiệm vụ nên đi từ **tổng quát (ý chính)** đến **cụ thể (chi tiết)**, giúp người học tiếp cận văn bản thành công ở lần đầu trước khi xử lý sâu hơn. Sau mỗi nhiệm vụ, cho học sinh **so sánh đáp án theo cặp** rồi mới chữa chung cả lớp; với bài nghe, giáo viên phát lại băng (hoặc đoạn liên quan) nếu người học cần thêm cơ hội để hoàn thành nhiệm vụ.\n\nỞ giai đoạn **Sau khi đọc/nghe (Post-reading / Post-listening)**, việc hiểu văn bản đã hoàn tất. Lúc này, người học phản hồi mang tính cá nhân với nội dung (đánh giá quan điểm, liên hệ với đời sống của bản thân, hoặc thực hiện một hoạt động tiếp nối ngắn như đóng vai hay tóm tắt ý). Chỉ *sau khi* ý nghĩa đã được nắm rõ, giáo viên mới nên (nếu cần) hướng sự chú ý tới các điểm ngôn ngữ hữu ích xuất hiện trong văn bản.",
+   "examples": [
+    "**Pre-stage (5–7 min)**: Show photo of a floating market → pair prediction: *What problems might sellers face?* → briefly clarify 3 blocking words (*tide, spoil, bargain*).",
+    "**While-stage — Task 1 (gist)**: Listen once / skim for 60 seconds: *Is the speaker optimistic or worried about the market's future?* → pair-check → quick class check.",
+    "**While-stage — Task 2 (detail)**: Listen again / read carefully to complete a 4-row table (challenges vs solutions) → pair-check → evidence-based feedback.",
+    "**Post-stage (8–10 min)**: Groups decide one practical way to support traditional markets in their hometown and share briefly with a neighbouring group."
+   ]
+  },
+  {
+   "h_en": "4. Specific challenges in listening versus reading",
+   "h_vi": "4. Những thách thức đặc thù giữa kỹ năng nghe và đọc",
+   "en": "Although reading and listening share the PWP framework, listening imposes much heavier real-time processing demands. A written text is **permanent and self-paced**: readers can re-read a tricky paragraph, see clear spaces between words, and use headings and punctuation as signposts. By contrast, a spoken text is **transient and speaker-paced**: once a sound disappears, listeners cannot glance back — and natural speech contains hesitations, false starts, varied accents, and background noise.\n\nA major barrier for learners is **connected speech**. Native and fluent speakers rarely pronounce every word in citation form; words blend together through **weak forms** (*to* → /tə/, *and* → /ən/), **linking** (*turn it off* → /tɜːn ɪt ɒf/), **elision** (dropped sounds such as /t/ in *next day*), and **assimilation** (*good boy* sounding like /gʊb bɔɪ/). Learners who only know how a word looks in print frequently fail to recognise it when spoken.\n\nAs Field (2008) warns, this often leads teachers into a hidden trap: **testing listening instead of teaching it**. Simply playing a track once or twice, reading out answers, and recording scores measures *what* students understood, without showing them *why* they missed a key phrase or *how* to decode it next time. Post-listening micro-listening — replaying a 5-to-10-second excerpt so learners compare what they heard against the written words — directly builds decoding skill.",
+   "vi": "Dù đọc và nghe cùng sử dụng khung bài dạy PWP, kỹ năng nghe tạo ra áp lực xử lý theo thời gian thực nặng nề hơn nhiều. Văn bản viết mang tính **bền vững và do người đọc tự kiểm soát tốc độ**: người đọc có thể đọc lại đoạn khó, nhìn thấy khoảng trắng rõ ràng giữa các từ và dựa vào tiêu đề, dấu câu làm cột mốc. Ngược lại, lời nói mang tính **thoáng qua và phụ thuộc vào tốc độ người nói**: một khi âm thanh trôi qua, người nghe không thể 'nhìn lại' — đồng thời lời nói tự nhiên còn chứa ngập ngừng, nói vấp, giọng địa phương đa dạng và tạp âm xung quanh.\n\nMột rào cản lớn đối với người học là **lời nói nối âm (connected speech)**. Người bản ngữ và người nói lưu loát hiếm khi phát âm từng từ rời rạc như trong từ điển; các từ hòa quyện vào nhau qua **dạng yếu (weak forms)** (*to* → /tə/, *and* → /ən/), **nối âm (linking)** (*turn it off*), **lược âm (elision)** (rơi âm /t/ trong *next day*), và **đồng hóa âm (assimilation)** (*good boy* nghe gần như /gʊb bɔɪ/). Những người học chỉ quen với mặt chữ thường không nhận ra chính từ đó khi nghe trong câu.\n\nNhư Field (2008) cảnh báo, điều này dễ khiến giáo viên rơi vào một cái bẫy phổ biến: **kiểm tra kỹ năng nghe thay vì dạy kỹ năng nghe**. Nếu chỉ bật băng một hai lần, đọc đáp án rồi ghi nhận điểm số, giáo viên mới chỉ đo xem học sinh hiểu được *gì*, chứ chưa giúp các em biết *tại sao* mình bỏ lỡ một cụm từ then chốt hay *làm thế nào* để giải mã nó ở lần sau. Hoạt động nghe vi mô (*micro-listening*) sau khi nghe — phát lại một đoạn ngắn 5–10 giây để học sinh so sánh âm nghe được với chữ viết — giúp rèn trực tiếp năng lực giải mã này.",
+   "examples": [
+    "**Micro-listening example**: Replay the short chunk *'What are you going to do?'* /wɒt ə jə gənə duː/. Ask learners to count the words they hear, notice the unstressed weak forms, and then listen to the surrounding sentence again.",
+    "**Diagnostic question**: Instead of saying *'Wrong — the answer is C'*, ask *'Which word made you choose B? Let's listen to those 10 seconds again and check whether the speaker said **can** or **can't**.'*"
+   ]
+  },
+  {
+   "h_en": "5. Text selection, authenticity, and effective task design",
+   "h_vi": "5. Chọn văn bản, tính chân thực và thiết kế nhiệm vụ hiệu quả",
+   "en": "Teachers frequently face a tension between **authentic texts** (real newspapers, podcasts, emails, menus, or videos created for genuine communication) and **graded/adapted texts** (written or simplified specifically for language learners). Authentic texts motivate learners, expose them to natural discourse, and build confidence for the real world, yet unedited material can overwhelm beginners. A classic guiding principle solves much of this dilemma: **grade the task, not the text**. Even with an authentic train announcement or web page, A1–A2 learners can successfully scan for a departure time, price, or opening hour.\n\nEqually important is the quality of the comprehension task itself (Ur, 2012). Good tasks have a clear purpose, align strictly with the target sub-skill, stay easy for both learner and teacher to check, and do not depend on prior general knowledge or pure memory. Varied task formats — such as matching headings, ordering events, completing a grid or diagram, True/False/Not Given, and brief note completion — engage learners far more effectively than repetitive long-answer questions.\n\nNotice a common pitfall in teacher-made worksheets: asking learners to write full-sentence answers to reading or listening questions. Doing so often ends up testing *writing* (spelling, grammar) rather than comprehension, slows the pace dramatically, and encourages students to copy chunks verbatim from the text without understanding them.",
+   "vi": "Giáo viên thường đối mặt với sự giằng co giữa **văn bản chân thực (authentic texts)** (báo chí, podcast, email, thực đơn hoặc video được tạo ra cho giao tiếp thực tế) và **văn bản phân cấp/biên soạn lại (graded/adapted texts)** (được viết hoặc đơn giản hóa riêng cho người học ngoại ngữ). Văn bản chân thực tạo động lực, giúp người học tiếp xúc với diễn ngôn tự nhiên và xây dựng sự tự tin ngoài đời thực, nhưng nếu hoàn toàn chưa chỉnh sửa có thể làm người mới học bị quá tải. Một nguyên tắc kinh điển giúp giải quyết đáng kể vấn đề này là: **phân cấp nhiệm vụ, không nhất thiết phân cấp văn bản (grade the task, not the text)**. Ngay cả với một thông báo tàu điện hay trang web chân thực, người học trình độ A1–A2 vẫn có thể hoàn thành tốt nhiệm vụ quét tìm giờ tàu, giá vé hay giờ mở cửa.\n\nChất lượng của chính nhiệm vụ đọc/nghe hiểu cũng quan trọng không kém (Ur, 2012). Một nhiệm vụ tốt phải có mục đích rõ ràng, bám sát đúng tiểu kỹ năng mục tiêu, dễ kiểm tra đối với cả học sinh lẫn giáo viên, và không phụ thuộc vào kiến thức phổ thông có sẵn hay trí nhớ máy móc. Các dạng nhiệm vụ đa dạng — như nối tiêu đề, sắp xếp trình tự sự kiện, điền bảng biểu hoặc sơ đồ, Đúng/Sai/Không nêu (*True/False/Not Given*), và điền ghi chú ngắn — lôi cuốn người học hiệu quả hơn nhiều so với chuỗi câu hỏi tự luận lặp đi lặp lại.\n\nCần tránh một lỗi thường gặp ở phiếu bài tập tự soạn: yêu cầu học sinh viết câu trả lời đầy đủ cho câu hỏi đọc hoặc nghe hiểu. Cách làm này thực chất lại đang kiểm tra kỹ năng *viết* (chính tả, ngữ pháp) hơn là khả năng hiểu, làm chậm nhịp độ tiết học đáng kể và khuyến khích học sinh chép nguyên văn các cụm từ trong bài mà chưa chắc đã hiểu nghĩa."
+  },
+  {
+   "h_en": "6. Feedback, peer-checking, and strategy training",
+   "h_vi": "6. Phản hồi, kiểm tra chéo và rèn chiến lược tiếp nhận",
+   "en": "How a teacher handles feedback determines whether a receptive lesson builds independent learners or passive answer-waiters. After every reading or listening task, build in a short **peer-check** (30–90 seconds in pairs or small groups). Peer-checking lowers anxiety, multiplies talking time about the text, lets stronger and weaker learners explain reasoning to each other, and immediately shows the teacher which items genuinely need whole-class attention.\n\nDuring whole-class feedback, move beyond announcing letters or ticking boxes. Ask **evidence-based questions**: *'Which paragraph or sentence gave you that answer?'*, *'What paraphrase connects the question to the text?'*, or *'Let's replay the sentence where he changes his mind.'* Requiring text evidence prevents lucky guessing and trains learners to justify comprehension systematically.\n\nFinally, weave explicit **strategy training** into regular lessons so learners gradually manage texts on their own (Grabe, 2009; Field, 2008). Useful strategies include deciding whether an unknown word is actually essential before stopping, guessing meaning from surrounding clues (word family, contrast markers, examples), previewing headings and visuals before reading, jotting only *keywords* (not full sentences) while listening, and pausing briefly to monitor comprehension (*'Does this still make sense with what I heard earlier?'*).",
+   "vi": "Cách giáo viên tổ chức phần phản hồi quyết định việc tiết dạy kỹ năng tiếp nhận tạo ra những người học độc lập hay những người chỉ thụ động chờ chép đáp án. Sau mỗi nhiệm vụ đọc hoặc nghe, hãy dành một khoảng **kiểm tra chéo theo cặp/nhóm (peer-check)** ngắn khoảng 30–90 giây. Hoạt động này giúp giảm lo âu, tăng cơ hội trao đổi về nội dung văn bản, giúp học sinh khá và yếu giải thích lập luận cho nhau, đồng thời giúp giáo viên nhìn ra ngay câu nào thực sự cần chữa kỹ trước cả lớp.\n\nKhi phản hồi toàn lớp, đừng chỉ đọc đáp án A/B/C/D hay đánh dấu đúng/sai. Hãy đặt các **câu hỏi dựa trên bằng chứng văn bản (evidence-based questions)**: *'Đoạn văn hoặc câu nào cho em biết đáp án đó?'*, *'Cụm từ diễn đạt lại nào kết nối câu hỏi với bài đọc?'*, hoặc *'Chúng ta cùng nghe lại đúng câu người nói đổi ý nhé.'* Việc yêu cầu dẫn chứng giúp hạn chế đoán mò ăn may và rèn thói quen chứng minh khả năng hiểu một cách có hệ thống.\n\nCuối cùng, hãy lồng ghép **rèn chiến lược (strategy training)** tường minh vào các giờ học thường ngày để người học dần tự xoay xở khi gặp văn bản mới (Grabe, 2009; Field, 2008). Các chiến lược hữu ích gồm: xác định xem một từ lạ có thực sự cần thiết không trước khi dừng lại tra cứu, đoán nghĩa qua manh mối ngữ cảnh (họ từ, từ nối tương phản, ví dụ minh họa), xem trước tiêu đề và hình ảnh, chỉ ghi nhanh *từ khóa* (không chép cả câu) khi nghe, và tự giám sát mức độ hiểu (*'Ý này có khớp với thông tin mình nghe trước đó không?'*)."
+  }
+ ],
+ "table": {
+  "caption": "Core receptive sub-skills and classroom tasks · Các tiểu kỹ năng tiếp nhận cốt lõi và nhiệm vụ lớp học",
+  "head": [
+   "Sub-skill · Tiểu kỹ năng",
+   "Main purpose · Mục đích chính",
+   "Typical task · Nhiệm vụ tiêu biểu",
+   "Stage · Giai đoạn"
+  ],
+  "rows": [
+   [
+    "Predicting · Dự đoán",
+    "Activate schemata and anticipate content",
+    "Guess 3 ideas from the title/headline/photos before reading or listening",
+    "Pre"
+   ],
+   [
+    "Skimming (gist) · Đọc/nghe lướt",
+    "Grasp the overall idea or tone quickly",
+    "Choose the best title; match topic sentences; check earlier predictions (timed)",
+    "While (1st)"
+   ],
+   [
+    "Scanning · Đọc/nghe quét",
+    "Locate specific facts rapidly",
+    "Find dates, prices, names, or times in a schedule, advert, or announcement",
+    "While (1st / 2nd)"
+   ],
+   [
+    "Detailed comprehension · Hiểu chi tiết",
+    "Process exact facts, reasons, and links",
+    "True/False/Not Given; complete a summary table or flowchart; order events",
+    "While (2nd)"
+   ],
+   [
+    "Inferring · Suy luận",
+    "Understand implied meaning or attitude",
+    "Identify speaker's emotion, irony, or writer's stance from tone and word choice",
+    "While (2nd) / Post"
+   ],
+   [
+    "Extensive reading / listening · Đọc/nghe mở rộng",
+    "Build fluency, enjoyment, and vocabulary",
+    "Read graded readers or listen to short podcasts weekly; brief informal sharing",
+    "Out of class"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "**Large classes and 45-minute periods (Global Success / Tiếng Anh 6–12)**: In Vietnamese secondary schools (often 35–45 students per class), avoid calling one student at a time to read textbook passages aloud — this turns reading into a slow pronunciation drill while most students tune out. Instead, run timed silent reading, keep the Pre-stage crisp (5–7 minutes), and use rapid pair-checking so every learner stays engaged.",
+   "vi": "**Lớp đông và tiết học 45 phút (chương trình Global Success / Tiếng Anh 6–12)**: Ở trường phổ thông Việt Nam (thường 35–45 học sinh/lớp), cần tránh gọi từng em đứng lên đọc thành tiếng đoạn văn trong sách giáo khoa — cách này biến giờ đọc thành bài luyện phát âm chậm chạp khiến phần đông học sinh mất tập trung. Thay vào đó, hãy cho đọc thầm có bấm giờ, giữ giai đoạn Pre gọn gàng (5–7 phút) và tổ chức kiểm tra chéo theo cặp nhanh gọn để mọi học sinh đều tham gia."
+  },
+  {
+   "en": "**Breaking the 'translate every word' habit**: Many Vietnamese learners pause at the first unfamiliar word, pull out a dictionary, or translate sentences word-by-word into Vietnamese before answering. Train them deliberately to skip non-blocking words during gist tasks by setting firm time limits (e.g., 60–90 seconds) and modelling how to guess meaning from context.",
+   "vi": "**Phá vỡ thói quen 'dịch từng từ'**: Nhiều học sinh Việt Nam hễ gặp từ lạ đầu tiên là dừng lại, rút từ điển ra tra hoặc dịch từng chữ sang tiếng Việt rồi mới trả lời. Giáo viên cần chủ động rèn các em bỏ qua từ không cản trở khi làm nhiệm vụ lấy ý chính bằng cách đặt giới hạn thời gian rõ ràng (ví dụ 60–90 giây) và làm mẫu cách đoán nghĩa từ ngữ cảnh."
+  },
+  {
+   "en": "**Countering exam-only washback (THPT, VSTEP, IELTS)**: Reading lessons frequently collapse into silent test-taking followed by the teacher reading out A/B/C/D keys, while listening is sometimes cut short due to time pressure. Even in exam-preparation classes, combine test-type tasks with evidence-based feedback (*'where is the paraphrase?'*) and brief post-listening decoding of connected speech (weak forms, linking, and final consonants that Vietnamese learners often miss).",
+   "vi": "**Cân bằng với áp lực thi cử (tốt nghiệp THPT, VSTEP, IELTS)**: Giờ đọc ở nhiều nơi dễ biến thành giờ làm đề im lặng rồi giáo viên đọc đáp án A/B/C/D, còn giờ nghe đôi khi bị cắt bớt do thiếu thời gian. Ngay cả trong lớp luyện thi, hãy kết hợp dạng bài thi với phản hồi dựa trên bằng chứng (*'chỗ nào diễn đạt lại ý câu hỏi?'*) và vài phút giải mã lời nói nối âm sau khi nghe (dạng yếu, nối âm và phụ âm cuối — những điểm người Việt rất dễ bỏ sót)."
+  },
+  {
+   "en": "**Classroom acoustics, audio tools, and mixed-ability learners**: Open windows, ceiling fans, and echoing speakers can make listening far harder than the audio itself. Always test volume from the back row before class, play shorter chunks when needed, provide the transcript *after* listening for analysis, and prepare **tiered tasks** (e.g., core matching for all students plus one extra inference question for fast finishers).",
+   "vi": "**Âm học phòng học, thiết bị nghe và lớp học không đồng đều trình độ**: Cửa sổ mở, quạt trần và loa bị vọng có thể khiến bài nghe khó hơn thực tế rất nhiều. Hãy luôn kiểm tra âm lượng từ cuối lớp trước giờ học, phát lại từng đoạn ngắn khi cần, chỉ phát bản ghi lời (*transcript*) *sau khi* đã hoàn thành các nhiệm vụ nghe để phân tích, và chuẩn bị **nhiệm vụ phân hóa** (ví dụ: bài nối ý cốt lõi cho cả lớp cộng thêm một câu hỏi suy luận cho học sinh hoàn thành sớm)."
+  },
+  {
+   "en": "**Encouraging extensive exposure beyond class**: With only 3–4 English periods per week, classroom time alone cannot build fluent reading and listening. Recommend low-cost, enjoyable resources (graded readers, youth podcasts, short documentaries with English captions) and use light accountability — such as a 2-minute Friday recommendation circle — rather than heavy comprehension tests that kill motivation.",
+   "vi": "**Khuyến khích tiếp xúc mở rộng ngoài giờ học**: Với chỉ 3–4 tiết tiếng Anh mỗi tuần, thời lượng trên lớp không đủ để tạo ra năng lực đọc và nghe trôi chảy. Giáo viên nên gợi ý nguồn tài liệu dễ tiếp cận và thú vị (sách truyện phân cấp *graded readers*, podcast cho giới trẻ, phim tài liệu ngắn có phụ đề tiếng Anh) kèm hình thức chia sẻ nhẹ nhàng — như 2 phút giới thiệu sách/video hay vào thứ Sáu — thay vì kiểm tra nặng nề làm giảm động lực."
+  }
+ ],
+ "terms": [
+  {
+   "en": "top-down processing",
+   "vi": "xử lý từ trên xuống",
+   "def": "using background knowledge, context, and expectations to interpret the overall meaning of a text"
+  },
+  {
+   "en": "bottom-up processing",
+   "vi": "xử lý từ dưới lên",
+   "def": "building meaning upwards by decoding individual sounds, letters, words, and grammatical structures"
+  },
+  {
+   "en": "schema (pl. schemata)",
+   "vi": "lược đồ tri thức (tri thức nền)",
+   "def": "organised mental knowledge about a topic, situation, or text type that learners activate to comprehend new input"
+  },
+  {
+   "en": "skimming",
+   "vi": "đọc / nghe lướt (lấy ý chính)",
+   "def": "reading or listening quickly to grasp the general idea (gist) without focusing on every detail"
+  },
+  {
+   "en": "scanning",
+   "vi": "đọc / nghe quét (tìm thông tin cụ thể)",
+   "def": "searching rapidly through a text for particular facts such as dates, names, numbers, or keywords"
+  },
+  {
+   "en": "inferring",
+   "vi": "suy luận (hiểu hàm ý)",
+   "def": "drawing logical conclusions about implied meaning, attitude, or purpose not stated explicitly"
+  },
+  {
+   "en": "blocking vocabulary",
+   "vi": "từ vựng cản trở việc hiểu",
+   "def": "the small set of unfamiliar words that genuinely prevent learners from completing the main comprehension task"
+  },
+  {
+   "en": "connected speech",
+   "vi": "lời nói nối âm",
+   "def": "natural modifications to sounds in fluent speech, including weak forms, linking, elision, and assimilation"
+  },
+  {
+   "en": "authentic text",
+   "vi": "văn bản chân thực",
+   "def": "written or spoken material produced for real-world communication rather than specifically for language learners"
+  },
+  {
+   "en": "extensive reading / listening",
+   "vi": "đọc / nghe mở rộng",
+   "def": "engaging with large amounts of easier, self-selected texts mainly for pleasure, fluency, and incidental vocabulary growth"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which scenario best illustrates **top-down processing**?",
+   "options": [
+    "Sounding out each syllable of an unfamiliar word in a reading passage",
+    "Checking whether a verb ends in *-ed* to identify the tense",
+    "Using the headline and photo of a news article to predict its main message before reading",
+    "Transcribing every consonant cluster heard in a dictation task"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Top-down processing starts from background knowledge, context, and visual cues to predict and interpret overall meaning. The other options focus on bottom-up decoding of linguistic forms.",
+    "vi": "Xử lý từ trên xuống bắt đầu từ tri thức nền, ngữ cảnh và manh mối hình ảnh để dự đoán và nắm bắt ý nghĩa tổng thể. Các phương án còn lại đều tập trung giải mã đơn vị ngôn ngữ từ dưới lên."
+   }
+  },
+  {
+   "q": "A student looks rapidly through a four-page university brochure solely to find the deadline for submitting applications. Which sub-skill is she using?",
+   "options": [
+    "Scanning",
+    "Skimming",
+    "Inferring",
+    "Extensive reading"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Scanning means searching quickly for one specific piece of information (such as a date, name, or number). Skimming is reading quickly for the general idea.",
+    "vi": "Đọc quét (scanning) là tìm nhanh một thông tin cụ thể (như ngày tháng, tên riêng, con số). Đọc lướt (skimming) là đọc nhanh để nắm ý chính."
+   }
+  },
+  {
+   "q": "Why is the **task before text** principle essential during the While-reading / While-listening stage?",
+   "options": [
+    "So learners finish the lesson earlier and have time for grammar drills",
+    "So learners can memorise the entire text word-for-word",
+    "So the teacher does not need to conduct feedback afterwards",
+    "So learners read or listen with a clear, realistic purpose rather than trying to process every word equally"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Giving the task first directs learners' attention to the target sub-skill and reflects real-world reading and listening, where we always have a purpose.",
+    "vi": "Giao nhiệm vụ trước giúp định hướng sự chú ý của người học vào đúng tiểu kỹ năng mục tiêu và phản ánh cách đọc/nghe thực tế — nơi chúng ta luôn có mục đích rõ ràng."
+   }
+  },
+  {
+   "q": "During the Pre-reading stage, which unfamiliar words should a teacher pre-teach?",
+   "options": [
+    "Every single word learners might not know, including low-frequency adjectives",
+    "Only the 3–6 blocking words essential for completing the main task that cannot be guessed from context",
+    "Only words that belong to the same grammar category",
+    "None — teachers should never explain vocabulary before a reading lesson"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Pre-teaching too many words eats up time, overloads memory, and removes opportunities to practise guessing from context. Focus only on essential blocking vocabulary.",
+    "vi": "Dạy trước quá nhiều từ sẽ tốn thời gian, gây quá tải trí nhớ và làm mất cơ hội rèn kỹ năng đoán nghĩa theo ngữ cảnh. Chỉ tập trung vào một ít từ vựng cản trở thiết yếu."
+   }
+  },
+  {
+   "q": "In a listening lesson, a teacher presses play once, asks five multiple-choice questions, reads out the correct letters, and moves on to the next page. What is the main methodological flaw (Field, 2008)?",
+   "options": [
+    "The teacher used too many visual prompts",
+    "The teacher focused excessively on extensive listening",
+    "The teacher is testing listening rather than teaching how to comprehend it",
+    "The teacher allowed too much peer-checking time"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Simply checking right/wrong answers measures comprehension without diagnosing *why* learners missed meaning or helping them decode features such as connected speech.",
+    "vi": "Chỉ đọc đáp án đúng/sai mới dừng ở việc đo lường kết quả hiểu mà không chẩn đoán *tại sao* học sinh bỏ lỡ thông tin hay giúp các em giải mã những đặc điểm như lời nói nối âm."
+   }
+  },
+  {
+   "q": "What does the principle **grade the task, not the text** mean in practice?",
+   "options": [
+    "Adjust the difficulty of what learners are asked to do so they can engage meaningfully with authentic texts suited above their production level",
+    "Always rewrite every newspaper article down to simple present sentences",
+    "Avoid using authentic materials until learners reach C1 proficiency",
+    "Give numerical grades to the reading passage instead of the students"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Keeping a text authentic while setting an achievable task (e.g., scanning a real timetable for departure times) lets lower-level learners succeed with genuine English.",
+    "vi": "Giữ nguyên văn bản chân thực nhưng thiết kế nhiệm vụ vừa sức (ví dụ tìm giờ tàu trên bảng giờ thật) giúp người học trình độ thấp vẫn thành công khi tiếp xúc với tiếng Anh tự nhiên."
+   }
+  },
+  {
+   "q": "Why should teachers routinely include a brief **peer-check** between finishing a task and open-class feedback?",
+   "options": [
+    "So the teacher does not need to prepare an answer key",
+    "To discourage learners from citing evidence from the text",
+    "To replace all whole-class explanation permanently",
+    "To lower anxiety, increase engagement, and reveal which items genuinely need whole-class clarification"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Pair-checking gives learners a safe chance to compare reasoning and lets the teacher target feedback efficiently — especially valuable in large Vietnamese classrooms.",
+    "vi": "Kiểm tra chéo theo cặp tạo môi trường an toàn để học sinh trao đổi lập luận và giúp giáo viên nhắm đúng câu cần chữa kỹ — đặc biệt hữu ích trong các lớp học đông ở Việt Nam."
+   }
+  },
+  {
+   "q": "Which feature best distinguishes **extensive reading** from **intensive reading**?",
+   "options": [
+    "Reading very short, difficult extracts solely for grammatical analysis",
+    "Reading large quantities of easier, often self-selected texts mainly for pleasure and fluency",
+    "Translating every paragraph accurately into the learners' first language",
+    "Answering ten exam-style inference questions after every single page"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Extensive reading prioritises volume, ease, choice, and enjoyment to build reading fluency and incidental vocabulary, complementing careful intensive classroom work.",
+    "vi": "Đọc mở rộng ưu tiên số lượng, độ dễ tiếp cận, quyền tự chọn và sự hứng thú nhằm phát triển độ trôi chảy và vốn từ vựng tự nhiên, bổ trợ cho đọc chuyên sâu trên lớp."
+   }
+  },
+  {
+   "q": "During a timed 60-second gist reading task, a Grade 10 student stops on the second line to look up an adjective on her phone. What is the best immediate teacher response?",
+   "options": [
+    "Encourage her to skip the word for now, keep reading for the general idea, and revisit it only if it blocks meaning later",
+    "Pause the entire class to explain the word's origin and five synonyms",
+    "Ask her to translate the entire first paragraph into Vietnamese",
+    "Cancel the time limit so every student can look up every unknown word"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Stopping for non-essential words disrupts gist comprehension and reinforces the translate-every-word habit. Coaching learners to tolerate ambiguity builds real reading fluency.",
+    "vi": "Dừng lại ở từ không thiết yếu làm đứt mạch hiểu ý chính và củng cố thói quen dịch từng chữ. Rèn học sinh biết tạm chấp nhận từ chưa biết giúp xây dựng năng lực đọc trôi chảy thực sự."
+   }
+  },
+  {
+   "q": "When is it generally most effective to hand out or display the **audio transcript** in a listening lesson?",
+   "options": [
+    "Before playing the audio for the first time, so learners read along throughout",
+    "Never — transcripts always harm language acquisition",
+    "After learners have completed the main listening tasks, for post-listening analysis of connected speech and missed phrases",
+    "Only as a homework spelling test unrelated to the recording"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Showing the transcript too early turns a listening lesson into a reading lesson. Using it *after* the tasks lets learners compare spoken forms (like weak forms and linking) with print.",
+    "vi": "Đưa bản ghi lời quá sớm sẽ biến tiết nghe thành tiết đọc. Sử dụng nó *sau* khi hoàn thành các nhiệm vụ nghe giúp người học đối chiếu dạng nói (như dạng yếu và nối âm) với mặt chữ viết."
+   }
+  }
+ ],
+ "refs": [
+  "Harmer, J. (2015). *The practice of English language teaching* (5th ed.). Pearson.",
+  "Scrivener, J. (2011). *Learning teaching* (3rd ed.). Macmillan.",
+  "Ur, P. (2012). *A course in English language teaching* (2nd ed.). Cambridge University Press.",
+  "Field, J. (2008). *Listening in the language classroom*. Cambridge University Press.",
+  "Grabe, W. (2009). *Reading in a second language: Moving from theory to practice*. Cambridge University Press."
+ ]
+}

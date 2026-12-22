@@ -1,0 +1,845 @@
+{
+ "id": "ielts-listening-02",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 02",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a coastal watersports centre to book a weekend course.",
+    "script": [
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Good afternoon, Alder Bay Watersports Centre, Owen speaking. How can I help?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Hi, I'm calling to book a weekend course for next month. I saw your timetable online."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Great, I can take the booking right now. Could I start with your full name, please?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "It's Claire Bramwell. My surname is spelled B, R, A, M, W, E, double L."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Thank you, Claire. And an email address so I can send your confirmation?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Yes, it's c.bramwell@oakridge.co.uk. That's O, A, K, R, I, D, G, E."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Got it. Now, which course were you interested in? We have beginner kayaking, paddleboarding, and intermediate sea skills."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Well, I tried paddleboarding once on holiday, so I thought about doing that, but my brother's never been on the water before, so we'll go for beginner kayaking instead."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Sensible choice — it's our most popular option. Which weekend were you hoping for?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Could we do the third weekend of June?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Let me check. I'm afraid all of June is fully booked now. We do have spaces on the second weekend of July, though — or there's plenty of room in August."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "August won't work because we're visiting family, so July is ideal. Let's book that one."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Lovely. And how many places do you need?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Originally there were going to be three of us, but a friend had to pull out yesterday, so it's just two places now."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Two places on beginner kayaking in July. That's £85 per person for the full weekend. The intermediate course is £110, just so you know you're getting the beginner rate."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "That sounds very reasonable. Does that include all the equipment?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "The kayak, paddle, and buoyancy aid are all included. You'll just need to bring your own water shoes or old trainers. Oh, and if you don't have a wetsuit, you can hire one from us for £15."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I've got shoes already, so I won't need those, but I'll definitely hire a wetsuit — the sea's still pretty chilly!"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "I'll add a wetsuit to the booking. Your brother can decide on the day if he wants one. Now, on the Saturday morning, don't go to the main office by the car park, and don't walk out onto the pier. We meet outside the boathouse, right at the end of the slipway."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Outside the boathouse, got it. And what time should we be there?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "The centre opens at 8.30, and we aim to be on the water by 9.45 after the safety briefing. So please arrive by 9.15 a.m. to check in and get changed."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "No problem, 9.15 is fine. Oh, I read that lunch is provided both days. Do you need to know about dietary requirements?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Yes, please — any allergies or special diets?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "No allergies for either of us, though I'm vegetarian, if you can cater for that."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Of course, I'll put vegetarian down next to your name. I'll email the payment link over this afternoon. Looking forward to seeing you in July!"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Thanks so much, Owen. Bye."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Alder Bay Watersports — Course booking",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Claire ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "The caller spells out her surname: B, R, A, M, W, E, double L."
+       },
+       {
+        "n": 2,
+        "q": "Email: c.bramwell@________.co.uk",
+        "answer": [
+         "oakridge"
+        ],
+        "explain": "The domain name is spelled out: O, A, K, R, I, D, G, E."
+       },
+       {
+        "n": 3,
+        "q": "Course chosen: beginner ________",
+        "answer": [
+         "kayaking"
+        ],
+        "explain": "She mentions paddleboarding as an earlier idea, then chooses 'beginner kayaking instead'."
+       },
+       {
+        "n": 4,
+        "q": "Month booked: ________",
+        "answer": [
+         "July"
+        ],
+        "explain": "June is fully booked and she cannot do August, so she chooses July: 'so July is ideal'."
+       },
+       {
+        "n": 5,
+        "q": "Number of places: ________",
+        "answer": [
+         "2",
+         "two"
+        ],
+        "explain": "Originally three friends were going, but one pulled out, leaving 'just two places now'."
+       },
+       {
+        "n": 6,
+        "q": "Course fee per person: £________",
+        "answer": [
+         "85"
+        ],
+        "explain": "The beginner weekend course is £85 per person. £110 is the intermediate course."
+       },
+       {
+        "n": 7,
+        "q": "Extra item hired: ________",
+        "answer": [
+         "wetsuit"
+        ],
+        "explain": "She brings her own shoes and decides to 'hire a wetsuit'."
+       },
+       {
+        "n": 8,
+        "q": "Meeting point: outside the ________",
+        "answer": [
+         "boathouse"
+        ],
+        "explain": "Owen tells her not to go to the main office or pier, but to meet 'outside the boathouse'."
+       },
+       {
+        "n": 9,
+        "q": "Arrival time: ________ a.m.",
+        "answer": [
+         "9.15"
+        ],
+        "explain": "She must 'arrive by 9.15 a.m. to check in'. 8.30 is opening time and 9.45 is when they get on the water."
+       },
+       {
+        "n": 10,
+        "q": "Dietary requirement: ________",
+        "answer": [
+         "vegetarian"
+        ],
+        "explain": "Claire says she has no allergies, 'though I'm vegetarian', and Owen records that next to her name."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A station manager welcomes new volunteers to Riverview Radio, a community radio station.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Hello everyone, and welcome to Riverview Radio. I'm Hannah, the station manager, and it's brilliant to see so many new volunteers joining us this term. Before I show you round, let me cover a few key things about how the station works."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "First, people often wonder how we keep the lights on. Because we operate on a community licence, we aren't allowed to run commercial sponsorship ads from local businesses. Listener donations are always welcome, of course, though they only cover around fifteen per cent of our bills. In reality, our main source of income is an annual grant from the city council, which pays for our rent and transmission costs."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "We moved into this building back in 2018. If you've heard a rumour that we left our old place because of flooding, that's actually a mix-up — it was the café underneath us that had a burst pipe. And our rent there hadn't gone up either. We moved simply because we wanted to run more workshops for volunteers, and we needed far more space for proper training rooms than the old premises could offer."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Now, about getting on air. We used to ask new volunteers to shadow an experienced presenter for a full month before doing anything themselves, which put a lot of people off. Nowadays, you only need to sit in on two sessions. There's no written exam on broadcasting law either — we cover the rules in an informal Saturday workshop. The one requirement before you take charge of a live show is that you produce a ten-minute practice recording, so we can check your pacing and microphone technique."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Like any small station, we have a few headaches. Surprisingly, finding presenters for the late-night shifts isn't a problem at all — students and shift workers actually queue up for those. And thanks to a lottery fund last year, all our studio computers are brand new. What really keeps us busy right now is attracting younger listeners. Most of our regular audience is over fifty, so we're hoping some of your show ideas will change that."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Before we start the tour, please put our next volunteer social evening in your diaries. Don't confuse it with this Thursday, when we have the committee meeting, or next Friday, when the team will be broadcasting outside at the food festival. The social evening is on the first Saturday of the month, right after the evening news."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Right, let's look at the floor plan of the station so you know where everything is. At the front of the corridor is Studio A. We refurbished it last spring with new soundproofing, and this is where we broadcast the main daily shows, from the breakfast programme right through to drivetime. Interviews for podcasts are recorded separately in Studio B."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Opposite that is the Green Room. Years ago, teams used to hold their weekly planning meetings around the table in here, though those moved upstairs to the manager's office once our volunteer numbers grew. Today the Green Room is strictly for relaxing — there's a kettle, a toaster, and a fridge, so it's the place to prepare hot drinks and snacks between shifts."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Further down the hall you'll find the Archive Room. We used to lend out portable recording equipment from here, but the desk at reception handles all equipment sign-outs now. These days the Archive Room is where we store vinyl records and old tapes dating back to the 1970s. If you ever want to track down a rare local band, ask me for the key."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Next to Studio A is the Control Room, separated by the double-glazed window. Only trained producers and engineers go in during broadcasts, because this is where the desk is set up to monitor live sound levels and fix any technical faults immediately."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Finally, behind the building there's the Courtyard. We keep it quiet during the week so it doesn't disturb recordings, and we don't store equipment out there, either. Its real purpose comes in June and July, when we set up a small stage and host outdoor summer events with acoustic sets from local artists. Right, let's head down to Studio A and take a look inside."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What does Hannah say about Riverview Radio's funding?",
+        "options": [
+         "It relies mainly on local business sponsorship.",
+         "It receives an annual grant from the city council.",
+         "It is funded entirely by listener donations."
+        ],
+        "answer": "B",
+        "explain": "'our main source of income is an annual grant from the city council'. Commercial sponsorship ads are not allowed, and donations cover only around fifteen per cent."
+       },
+       {
+        "n": 12,
+        "q": "Why did the station move to its current building in 2018?",
+        "options": [
+         "The previous site was damaged by flooding.",
+         "The rent at the old building doubled.",
+         "It needed more space for training rooms."
+        ],
+        "answer": "C",
+        "explain": "'we needed far more space for proper training rooms'. The flooding rumour was a mix-up involving the café below, and the rent had not increased."
+       },
+       {
+        "n": 13,
+        "q": "What must new volunteers do before presenting a live show?",
+        "options": [
+         "produce a ten-minute practice recording.",
+         "shadow a presenter for a full month.",
+         "pass a written exam on broadcasting law."
+        ],
+        "answer": "A",
+        "explain": "'The one requirement… is that you produce a ten-minute practice recording'. Shadowing is now only two sessions, and there is no written exam."
+       },
+       {
+        "n": 14,
+        "q": "What is the station's biggest challenge at present?",
+        "options": [
+         "finding enough night-time presenters.",
+         "attracting younger listeners.",
+         "replacing outdated studio computers."
+        ],
+        "answer": "B",
+        "explain": "'What really keeps us busy right now is attracting younger listeners.' Late-night shifts are popular, and the studio computers are brand new."
+       },
+       {
+        "n": 15,
+        "q": "When is the next volunteer social evening?",
+        "options": [
+         "this Thursday.",
+         "next Friday.",
+         "the first Saturday of the month."
+        ],
+        "answer": "C",
+        "explain": "'The social evening is on the first Saturday of the month'. Thursday is the committee meeting and Friday is the food festival broadcast."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What is each area of the radio station used for today? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "monitor live sound levels"
+       },
+       {
+        "key": "B",
+        "text": "store vinyl records and old tapes"
+       },
+       {
+        "key": "C",
+        "text": "hold weekly planning meetings"
+       },
+       {
+        "key": "D",
+        "text": "borrow recording equipment"
+       },
+       {
+        "key": "E",
+        "text": "prepare hot drinks and snacks"
+       },
+       {
+        "key": "F",
+        "text": "broadcast the main daily shows"
+       },
+       {
+        "key": "G",
+        "text": "host outdoor summer events"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Studio A",
+        "answer": "F",
+        "explain": "'this is where we broadcast the main daily shows, from the breakfast programme right through to drivetime.'"
+       },
+       {
+        "n": 17,
+        "q": "The Green Room",
+        "answer": "E",
+        "explain": "'it's the place to prepare hot drinks and snacks between shifts'. Weekly planning meetings moved upstairs."
+       },
+       {
+        "n": 18,
+        "q": "Archive Room",
+        "answer": "B",
+        "explain": "'the Archive Room is where we store vinyl records and old tapes'. Recording equipment is now borrowed from reception."
+       },
+       {
+        "n": 19,
+        "q": "Control Room",
+        "answer": "A",
+        "explain": "'this is where the desk is set up to monitor live sound levels'."
+       },
+       {
+        "n": 20,
+        "q": "Courtyard",
+        "answer": "G",
+        "explain": "'we set up a small stage and host outdoor summer events'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two biology students, Tessa and Ben, discuss their research project on urban birdsong.",
+    "script": [
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Well, Tessa, we've finally finished collecting all our birdsong recordings across the city. That fieldwork was tougher than I expected!"
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Tell me about it. Mind you, getting permission from the city council to set up in the parks was surprisingly easy — they emailed our permits back in two days."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "True, and I didn't even mind setting the alarm for 4.30 a.m. once I got used to it. What really drove me mad was the unexpected construction work. That drilling near the east roundabout ruined three whole mornings of recordings."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Same here, we had to throw all those files away. And the weather didn't help — I still can't believe how badly the damp morning mist damaged our main microphone. It completely shorted out right in the middle of week two."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "At least we'd borrowed a spare from the lab. And using that automated recognition app meant identifying the species from the recordings was pretty straightforward, which saved us hours."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Definitely. Let's look at the sparrow data from the sites beside the main roads. We already knew from the journal articles that urban sparrows tend to sing at a higher pitch than rural ones to get above the rumble of lorries, so seeing that in our data wasn't a shock."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "No, that matched the theory almost identically. And as expected, they repeated their calls more times per hour, too."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "What did catch me off guard was how early in the morning they started singing. Near the ring road, they were going full volume almost an hour before the birds in the quiet park — way ahead of the morning rush hour."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Yes, I hadn't expected such a big shift in timing either. Now, I should explain why I left out all the audio from the riverside path when I ran the analysis."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Oh? Was there hardly anything singing down there?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "No, there were loads of robins and wrens, and the habitat is totally different from the park. The trouble was the constant rushing water — it sat right across the lower frequencies and masked the birds' quieter notes, so the software couldn't separate them cleanly."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Makes complete sense. Good call leaving it out, as long as we mention why. Looking at Dr Patel's feedback on our draft report, she was really pleased with the statistical analysis — said the regression model was well chosen."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Yeah, and she liked our maps of the recording sites too — clear, well scaled, nothing to change there. Where we do need to put in more work is the literature review. Every single paper we cited is from Europe, and she pointed out there's great recent work from North America and Asia that we've ignored."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "I agree, that's a fair criticism. I'll pull five or six non-European studies tonight. What about the poster we're presenting at Friday's seminar?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Well, you've already picked out the best photos of the sites from your phone, and I exported all the final graphs yesterday evening."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "So the only job left for the poster is editing the short captions underneath each image. Shall we sit down tomorrow afternoon and write those together, so the tone is consistent?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Yes, let's do the captions together. Now, let's quickly run through each section of the main report and agree what changes to make before we submit."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Okay, first the methodology. Right now it goes on for two whole pages about battery specs and tripod heights."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Way too detailed. Let's cut it right down to about half a page so readers get to the findings faster."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Agreed. Then there's the raw data log — all those daily spreadsheets."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "It breaks up the flow completely sitting in the middle of the report. Let's move the whole log to the appendix at the back."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Fine. What about the section on previous studies? I wondered whether we should drop that classic 1998 study because it's quite old."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "No, keep it — every paper in the field still cites it as the foundation. What makes that section hard to read is just the giant wall of text. If we add a comparison table showing each study's location, species, and main result, readers could scan it in seconds."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "Oh, that's much smarter. And finally, the results graphs. I briefly thought about sticking a QR code next to them so people could play sample audio clips during the seminar."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Nice idea in theory, but the Wi-Fi in the seminar foyer is terrible — it'd just leave people waiting. More urgently, the text along the bottom of our graphs is way too small to read from a metre away."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f1",
+      "text": "You're right. Let's double the font size and make all the chart labels much bigger. Right, I think we're ready to get started!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO factors did Tessa and Ben find most difficult during their fieldwork?",
+        "options": [
+         "gaining permission to enter city parks",
+         "background noise from construction sites",
+         "waking up early enough for dawn recordings",
+         "equipment failing in damp weather",
+         "identifying species by sound alone"
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Drilling from construction ruined three mornings of recordings (B), and damp morning mist shorted out their main microphone (D). Park permits came quickly, early alarms were fine after a while, and an app handled species identification."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Tessa about the sparrows near busy roads?",
+        "options": [
+         "They sang at a higher pitch.",
+         "They sang earlier in the morning.",
+         "They sang fewer times per hour."
+        ],
+        "answer": "B",
+        "explain": "'What did catch me off guard was how early in the morning they started singing'. Higher pitch was already expected from journal articles, and they sang more often per hour."
+       },
+       {
+        "n": 24,
+        "q": "Why did Ben exclude recordings from the riverside path?",
+        "options": [
+         "There were too few birds present.",
+         "Water noise interfered with the audio.",
+         "The habitat was too similar to the park."
+        ],
+        "answer": "B",
+        "explain": "'the constant rushing water… masked the birds' quieter notes, so the software couldn't separate them cleanly'. There were plenty of birds, and the habitat was very different."
+       },
+       {
+        "n": 25,
+        "q": "What do both students agree needs improving in their draft report?",
+        "options": [
+         "the literature review",
+         "the statistical analysis",
+         "the maps of recording sites"
+        ],
+        "answer": "A",
+        "explain": "'Where we do need to put in more work is the literature review', which currently only cites European papers. Dr Patel praised both the statistical analysis and the maps."
+       },
+       {
+        "n": 26,
+        "q": "What do Tessa and Ben decide about the seminar poster?",
+        "options": [
+         "Ben will choose the photographs.",
+         "Tessa will create the graphs.",
+         "They will edit the captions together."
+        ],
+        "answer": "C",
+        "explain": "Tessa has already chosen the photos and Ben has exported the graphs, so they agree to 'sit down tomorrow afternoon and write [the captions] together'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What change do the students decide to make to each section? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "add a comparison table"
+       },
+       {
+        "key": "B",
+        "text": "remove outdated references"
+       },
+       {
+        "key": "C",
+        "text": "include an audio QR code"
+       },
+       {
+        "key": "D",
+        "text": "shorten the section"
+       },
+       {
+        "key": "E",
+        "text": "enlarge the chart labels"
+       },
+       {
+        "key": "F",
+        "text": "move it to the appendix"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Methodology",
+        "answer": "D",
+        "explain": "'Let's cut it right down to about half a page' because it has too much unnecessary detail."
+       },
+       {
+        "n": 28,
+        "q": "Raw data log",
+        "answer": "F",
+        "explain": "'Let's move the whole log to the appendix at the back.'"
+       },
+       {
+        "n": 29,
+        "q": "Previous studies",
+        "answer": "A",
+        "explain": "They decide to keep the 1998 study and 'add a comparison table showing each study's location, species, and main result'."
+       },
+       {
+        "n": 30,
+        "q": "Results graphs",
+        "answer": "E",
+        "explain": "The QR code is rejected due to poor Wi-Fi, and they agree to 'make all the chart labels much bigger'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A history of engineering lecture about early underwater telegraph cables.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Today we're going to trace one of the boldest engineering achievements of the nineteenth century: the laying of the first underwater telegraph cables. By the late 1840s, electric telegraph lines on land were expanding rapidly across Europe and North America, allowing messages to travel between cities almost instantaneously. Yet wide stretches of ocean remained an enormous barrier, forcing international news and business instructions to wait weeks on slow sailing ships and steamers."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "The main technical obstacle was insulation. Copper wire works brilliantly in open air, but once submerged in salty seawater, an unprotected electrical current simply dissipates. The breakthrough came from a substance called gutta-percha, a flexible, waterproof material harvested from the sap of a tropical tree native to Southeast Asia. Unlike ordinary rubber, gutta-percha did not crack easily in cold seawater and could be moulded seamlessly around copper wires."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "In August 1850, engineers laid a simple gutta-percha wire across the English Channel between Dover and Calais. It actually transmitted a faint signal before failing just hours later, after being accidentally cut by a fisherman who pulled the strange black line up in his net. The lesson was immediately clear: underwater lines needed heavy metal armour. The following year, a properly armoured cable succeeded across the Channel, and attention swiftly turned to a far greater prize — the Atlantic Ocean."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Crossing the Atlantic meant spanning more than three thousand kilometres of deep, uncharted sea. Before laying anything, survey ships lowered weighted ropes to map the seabed. Happily, between Ireland and Newfoundland they discovered a surprisingly smooth, muddy stretch lying roughly three kilometres down. Because it looked ideal for resting a cable gently on the floor, scientists nicknamed it the telegraph plateau."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Even with that favourable terrain, early transatlantic attempts proved painfully frustrating. Several expeditions between 1857 and 1858 ended in failure when cables snapped during laying or had to be abandoned in violent storms across the North Atlantic. When a complete line was finally joined in August 1858, celebrations erupted on both sides of the ocean, and Queen Victoria sent a greeting to the American president. However, the signal was terribly weak, and the cable stopped working altogether after just a few weeks. Part of the blame fell on the chief electrician, Wildman Whitehouse, who tried to force clearer messages through the line by applying far too much voltage — gradually burning out the delicate gutta-percha insulation."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "It took eight years to gather fresh funding and redesign the entire system from scratch. For the 1866 mission, engineers turned to the largest steamship in the world at the time, the Great Eastern. Previously a commercial failure as a passenger liner, the vessel was massive enough to carry the entire continuous length of cable inside its hull. Workers installed three huge water-filled tanks inside the ship, keeping the coiled cable submerged so that heat could not soften the insulation during the voyage."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "The cable itself was also greatly improved. It had a thicker copper core for clearer signals, wrapped in multiple coats of gutta-percha. To give the outer layer both strength and flexibility as it sank to the seabed, manufacturers protected it by twisting together strands of galvanised iron wire and tarred hemp."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "In July 1866, the Great Eastern finally completed the crossing without a single break, and then remarkably steamed back out to recover and splice the broken line from the previous summer. The effect on global life was dramatic. Almost overnight, the time required to exchange a message between London and New York dropped from roughly two weeks to just minutes. Financial markets synchronized, diplomats could respond immediately to crises, and newspapers began publishing same-day foreign reports."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "It's tempting to think of underwater cables as a dusty Victorian relic replaced long ago by satellites. In fact, the opposite is true. Satellites handle only a tiny fraction of global communication because they are expensive and introduce slight delays. Today, a dense modern network of optical cables lying across the ocean floor still carries the vast majority of international data — from emails and bank transfers to every video stream you watch."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Early underwater telegraph cables",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the 1840s, wide oceans acted as a major ________ to fast communication.",
+        "answer": [
+         "barrier"
+        ],
+        "explain": "'Yet wide stretches of ocean remained an enormous barrier'."
+       },
+       {
+        "n": 32,
+        "q": "Gutta-percha insulation was produced from the ________ of a tropical tree.",
+        "answer": [
+         "sap"
+        ],
+        "explain": "'harvested from the sap of a tropical tree native to Southeast Asia'."
+       },
+       {
+        "n": 33,
+        "q": "The 1850 Channel cable failed after being cut by a ________.",
+        "answer": [
+         "fisherman"
+        ],
+        "explain": "'after being accidentally cut by a fisherman who pulled the strange black line up in his net'."
+       },
+       {
+        "n": 34,
+        "q": "Survey ships found a smooth area of seabed nicknamed the telegraph ________.",
+        "answer": [
+         "plateau"
+        ],
+        "explain": "'scientists nicknamed it the telegraph plateau'."
+       },
+       {
+        "n": 35,
+        "q": "The 1858 line was damaged when an electrician applied too much ________.",
+        "answer": [
+         "voltage"
+        ],
+        "explain": "'applying far too much voltage — gradually burning out the delicate gutta-percha insulation'."
+       },
+       {
+        "n": 36,
+        "q": "Earlier attempts had to be abandoned because of violent ________.",
+        "answer": [
+         "storms"
+        ],
+        "explain": "'cables snapped during laying or had to be abandoned in violent storms'."
+       },
+       {
+        "n": 37,
+        "q": "On the Great Eastern, the cable was stored in huge water-filled ________.",
+        "answer": [
+         "tanks"
+        ],
+        "explain": "'Workers installed three huge water-filled tanks inside the ship'."
+       },
+       {
+        "n": 38,
+        "q": "The outer layer combined twisted iron wire with tarred ________.",
+        "answer": [
+         "hemp"
+        ],
+        "explain": "'protected it by twisting together strands of galvanised iron wire and tarred hemp'."
+       },
+       {
+        "n": 39,
+        "q": "Message times between London and New York fell from two weeks to just ________.",
+        "answer": [
+         "minutes"
+        ],
+        "explain": "'dropped from roughly two weeks to just minutes'."
+       },
+       {
+        "n": 40,
+        "q": "Modern undersea cables still carry most international ________.",
+        "answer": [
+         "data"
+        ],
+        "explain": "'carries the vast majority of international data'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

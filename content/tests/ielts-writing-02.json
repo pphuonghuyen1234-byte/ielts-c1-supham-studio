@@ -1,0 +1,110 @@
+{
+ "id": "ielts-writing-02",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 02",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of total household waste managed by three different methods in a European country between 2010 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Household waste management methods in a European country (%), 2010–2022",
+     "unit": "%",
+     "labels": [
+      "2010",
+      "2014",
+      "2018",
+      "2022"
+     ],
+     "series": [
+      {
+       "name": "Landfill",
+       "values": [
+        64,
+        52,
+        38,
+        26
+       ]
+      },
+      {
+       "name": "Recycling",
+       "values": [
+        28,
+        36,
+        45,
+        52
+       ]
+      },
+      {
+       "name": "Composting",
+       "values": [
+        8,
+        12,
+        17,
+        22
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt and name the three waste management methods and the 2010–2022 period.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ ba phương pháp xử lý rác thải và giai đoạn 2010–2022."
+     },
+     {
+      "en": "Overview: landfill fell sharply while recycling and composting rose steadily; recycling overtook landfill between 2014 and 2018.",
+      "vi": "Tổng quan: tỷ lệ chôn lấp giảm mạnh trong khi tái chế và ủ phân tăng đều; tái chế vượt qua chôn lấp trong khoảng 2014–2018."
+     },
+     {
+      "en": "Body 1: describe the downward trend in landfill from 2010 to 2022 with exact figures and a comparison to the starting point.",
+      "vi": "Thân bài 1: mô tả xu hướng giảm của chôn lấp từ 2010 đến 2022 kèm số liệu chính xác và so sánh với mốc ban đầu."
+     },
+     {
+      "en": "Body 2: describe the upward trends in recycling (including overtaking landfill) and composting, highlighting key comparisons in 2022.",
+      "vi": "Thân bài 2: mô tả xu hướng tăng của tái chế (kể cả thời điểm vượt qua chôn lấp) và ủ phân, nhấn mạnh các so sánh chính vào năm 2022."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The line graph compares the proportion of total household waste handled through three different methods (landfill, recycling, and composting) in a European country between 2010 and 2022.\n\nOverall, the share of waste sent to landfill declined sharply over the twelve-year period, while both recycling and composting became much more common. In addition, recycling replaced landfill as the most widely used method between 2014 and 2018.\n\nIn 2010, landfill accounted for the largest share of household waste by a wide margin, at 64%. However, this figure dropped steadily over the following years, falling to 52% in 2014 and 38% in 2018. By 2022, only 26% of waste was sent to landfill, which was less than half the 2010 level.\n\nBy contrast, recycling and composting showed consistent upward trends. Recycling started at 28% in 2010 and rose to 36% in 2014 before overtaking landfill to reach 45% in 2018. By the end of the period, it stood at 52%, exactly double the figure for landfill in that year. Composting remained the smallest category throughout, yet it grew almost threefold, increasing steadily from 8% in 2010 to 12% in 2014, 17% in 2018, and finally 22% in 2022.",
+    "notes": {
+     "en": "Clear overview highlighting main trends and the crossover without quoting numbers; logical split between falling (landfill) and rising (recycling and composting) series; accurate comparisons (*less than half, exactly double, almost threefold*); accessible Band 6–6.5 vocabulary; about 195 words.",
+     "vi": "Đoạn tổng quan rõ ràng, nêu xu hướng chính và điểm giao cắt mà không đưa số liệu; chia thân bài hợp lý theo xu hướng giảm (chôn lấp) và tăng (tái chế và ủ phân); so sánh chính xác (*less than half, exactly double, almost threefold*); từ vựng phù hợp Band 6–6.5; khoảng 195 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that secondary schools should teach practical life skills such as managing money, cooking, and basic home repairs. Others argue that school time should be focused entirely on academic subjects like mathematics, science, and literature.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both views and state your opinion clearly (both matter, but academic subjects should remain the main focus).",
+      "vi": "Mở bài: diễn đạt lại cả hai quan điểm và nêu rõ ý kiến cá nhân (cả hai đều cần thiết nhưng môn học thuật vẫn nên là trọng tâm chính)."
+     },
+     {
+      "en": "Body 1: arguments for focusing on academic subjects — critical thinking, university/job requirements, limited school hours, and parents cannot easily teach complex subjects.",
+      "vi": "Thân bài 1: lý do tập trung vào môn học thuật — phát triển tư duy phản biện, điều kiện vào đại học và việc làm, thời lượng học có hạn, và phụ huynh khó tự dạy các môn phức tạp."
+     },
+     {
+      "en": "Body 2: arguments for teaching practical life skills — independence, everyday habits, busy parents, plus a specific example about student budgeting.",
+      "vi": "Thân bài 2: lý do nên dạy kỹ năng sống thực tế — rèn tính tự lập, thói quen sinh hoạt hàng ngày, phụ huynh bận rộn, kèm ví dụ cụ thể về quản lý chi tiêu của sinh viên."
+     },
+     {
+      "en": "Conclusion: summarise both sides and recommend keeping academic subjects central while adding practical skills as shorter classes or optional workshops.",
+      "vi": "Kết bài: tóm tắt cả hai phía và đề xuất giữ môn học thuật ở vị trí trung tâm kết hợp đưa kỹ năng sống vào các tiết học ngắn hơn hoặc hội thảo tự chọn."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "Education plays a key role in preparing teenagers for adulthood, yet people disagree on what secondary schools should prioritise. While some believe schools should focus strictly on academic subjects, others argue that practical life skills are equally important. In my view, students need both, though academic learning should still form the main part of the timetable.\n\nOn the one hand, there are strong reasons for concentrating on academic subjects. Disciplines such as mathematics, science, and literature develop critical thinking, problem-solving, and communication skills that are difficult to learn outside the classroom. In addition, exam results in these subjects are still the main requirement for entering university and securing well-paid jobs. Moreover, most parents are not trained to teach complex subjects like chemistry or calculus at home. Since school hours are already limited, adding too many non-academic lessons could reduce the time available to cover the core curriculum properly.\n\nOn the other hand, teaching practical skills can bring clear everyday benefits. Many young adults leave school with good exam grades but struggle to manage a monthly budget, cook healthy meals, or handle simple household repairs. Including basic lessons on these topics helps teenagers become more independent and confident once they live away from home. As many adults now have busy work schedules, teenagers do not always get the chance to learn these habits at home. For example, a student who learns how to compare prices and track weekly spending at school is much less likely to fall into debt during university.\n\nIn conclusion, academic subjects are essential for higher education and future careers, while practical skills prepare young people for the realities of daily life. Therefore, I believe secondary schools should keep academic subjects at the centre of the curriculum, while offering practical life skills as shorter weekly classes or optional workshops.",
+    "notes": {
+     "en": "Addresses both views evenly and gives a clear, consistent opinion from introduction to conclusion; strong paragraph structure with topic sentences and a practical example in Body 2; varied linking words (*on the one hand, moreover, on the other hand, as, therefore*); natural Band 6–6.5 grammar and vocabulary; about 300 words.",
+     "vi": "Phân tích cân đối cả hai quan điểm và nêu lập trường rõ ràng, nhất quán từ mở bài đến kết bài; bố cục đoạn mạch lạc với câu chủ đề và ví dụ thực tế ở thân bài 2; từ nối đa dạng (*on the one hand, moreover, on the other hand, as, therefore*); ngữ pháp và từ vựng tự nhiên ở mức Band 6–6.5; khoảng 300 từ."
+    }
+   }
+  ]
+ }
+}

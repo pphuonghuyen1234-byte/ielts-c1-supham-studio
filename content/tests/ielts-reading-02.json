@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-02",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 02",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Charting the unseen: Marie Tharp and the map of the ocean floor",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Until the middle of the twentieth century, the deep ocean floor was largely imagined as a vast, featureless plain coated in mud. Early mariners dropped weighted hemp ropes over the sides of ships to gauge water depth, a laborious procedure that produced only scattered points of data and rarely penetrated the deepest basins. Although the introduction of sonar during the 1920s and its rapid refinement in the Second World War enabled vessels to measure depth continuously by bouncing acoustic pulses off the seabed, the resulting paper traces remained trapped in naval archives and disconnected academic notebooks. Scientists possessed thousands of isolated cross-sections, yet almost no coherent picture of how those profiles joined together beneath miles of dark water."
+     },
+     {
+      "label": "",
+      "text": "The task of assembling that fragmentary record fell in large part to Marie Tharp, an American geologist and draftsman who arrived at Columbia University's Lamont Geological Observatory in 1948. Tharp held degrees in mathematics and geology—unusual qualifications acquired during the wartime shortage of male technical staff—but as a woman she was barred from sailing aboard the observatory's research vessels, partly owing to entrenched superstition among crews and partly because of institutional rules that persisted until 1965. While her male colleagues gathered fresh measurements across the Atlantic, Tharp remained indoors with rulers, dividers and stacks of sonar strips, translating rows of numerical echoes into drawn profiles of the seabed."
+     },
+     {
+      "label": "",
+      "text": "Working alongside Bruce Heezen, a geophysicist who supplied and interpreted the shipboard data, Tharp began in 1952 to construct the first systematic physiographic diagram of the North Atlantic floor. Because sonar tracks were sparse and unevenly spaced, producing a continuous map demanded far more than mechanical plotting: Tharp had to extrapolate across wide uncharted corridors by drawing on geological intuition, aligning ridges and trenches with known structural patterns on land. Where six separate east–west profiles crossed the Mid-Atlantic Ridge, she noticed a remarkably consistent V-shaped notch carved right along the crest of the underwater mountain chain."
+     },
+     {
+      "label": "",
+      "text": "Tharp immediately suspected that this central depression was a rift valley—a deep fracture where the ocean crust was being pulled apart. At the time, however, such an interpretation bordered on heresy in American earth science. Continental drift, first proposed decades earlier by Alfred Wegener, was widely dismissed as speculative nonsense because no plausible mechanism could explain how entire landmasses might slide across solid rock. Heezen himself initially rejected Tharp's conclusion, brushing it aside as 'girl talk', and instructed her to recalculate and redraw the North Atlantic diagram without the cleft. Only when a colleague overlaid a newly compiled chart of submarine earthquake epicentres onto Tharp's revised profiles did the scepticism begin to collapse: the seismic dots clustered precisely along the line of the valley she had sketched."
+     },
+     {
+      "label": "",
+      "text": "Convinced at last, Heezen and Tharp published their landmark diagram of the North Atlantic floor in 1957, using hand-drawn shading reminiscent of raised-relief maps so that readers could visualise submarine mountains, canyons and abyssal plains at a glance. They chose a pictorial style partly out of necessity—exact contour charts were still classified by the United States Navy to prevent enemy submarines from navigating using detailed seabed topography—yet the dramatic aesthetic proved far more influential than dry numerical tables could ever have been. Within a few years, the rift valley had been traced through the Indian, Pacific and Arctic basins, revealing a single sinuous seam encircling the globe for more than 65,000 kilometres."
+     },
+     {
+      "label": "",
+      "text": "The discovery provided crucial physical evidence for the emerging theory of plate tectonics, which transformed geology in the 1960s by explaining how oceanic crust is continually created at mid-ocean ridges and recycled into the mantle at deep trenches. In 1977, working with Austrian landscape painter Heinrich Berann, Tharp and Heezen released the complete World Ocean Floor panorama, an iconic depiction that hung in classrooms, ministries and laboratories worldwide. Even as modern satellites and multibeam sonar have since corrected local details—revealing subtle seamounts and shifting fractures that sparse wartime soundings missed—the broad architecture that Tharp pieced together with pen and ink has held up with astonishing fidelity."
+     },
+     {
+      "label": "",
+      "text": "For decades, public recognition lagged well behind the scale of her contribution. Papers frequently credited Heezen as sole or lead author, while Tharp's foundational cartographic labour was treated as technical assistance rather than original science. Only in the final decade of her life, through honorary awards and a landmark exhibition at the Library of Congress in 1997, was her role formally acknowledged. What stands out today is not merely the irony that the first comprehensive portrait of Earth's hidden frontier was drawn by someone forbidden to sail over it, but how disciplined synthesis—spotting coherence inside fragmentary evidence—can overturn an orthodoxy that direct observation alone had failed to dislodge."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Early weighted-rope measurements produced a detailed picture of the deepest ocean basins.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states that the procedure 'produced only scattered points of data and rarely penetrated the deepest basins'. (Cách đo bằng dây dọi chỉ tạo ra dữ liệu rời rạc và hiếm khi tới được các vùng sâu nhất.)"
+       },
+       {
+        "n": 2,
+        "q": "Wartime demand for technical personnel helped Marie Tharp obtain her academic qualifications.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 says she held degrees in mathematics and geology—'unusual qualifications acquired during the wartime shortage of male technical staff'."
+       },
+       {
+        "n": 3,
+        "q": "Before 1965, women were prevented from joining Lamont research voyages solely because of sailors' superstitions.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 gives two reasons: 'partly owing to entrenched superstition among crews and partly because of institutional rules that persisted until 1965'. 'Solely' contradicts the text."
+       },
+       {
+        "n": 4,
+        "q": "Tharp relied solely on mechanical plotting when drawing the gaps between sonar tracks.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3 states that mapping demanded 'far more than mechanical plotting' because she had to extrapolate using 'geological intuition'."
+       },
+       {
+        "n": 5,
+        "q": "Alfred Wegener's theory of continental drift was more widely accepted in Europe than in the United States.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 4 notes that continental drift was widely dismissed in American earth science, but makes no comparison with Europe."
+       },
+       {
+        "n": 6,
+        "q": "Heezen changed his mind about the rift valley after seismic data matched Tharp's map.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4 explains that scepticism collapsed when 'earthquake epicentres' were overlaid onto Tharp's profiles and 'clustered precisely along the line of the valley she had sketched'."
+       },
+       {
+        "n": 7,
+        "q": "The 1957 North Atlantic diagram immediately became the best-selling map ever printed by Columbia University.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 says the diagram proved 'far more influential than dry numerical tables', but gives no information about sales figures or records."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Sonar works by reflecting acoustic ________ off the seabed.",
+        "answer": [
+         "pulses"
+        ],
+        "explain": "Paragraph 1: 'measure depth continuously by bouncing acoustic pulses off the seabed'."
+       },
+       {
+        "n": 9,
+        "q": "Across the Mid-Atlantic Ridge, six profiles revealed a consistent V-shaped ________.",
+        "answer": [
+         "notch"
+        ],
+        "explain": "Paragraph 3: 'she noticed a remarkably consistent V-shaped notch carved right along the crest'."
+       },
+       {
+        "n": 10,
+        "q": "The theory of continental drift lacked a believable ________ to account for moving landmasses.",
+        "answer": [
+         "mechanism"
+        ],
+        "explain": "Paragraph 4: 'no plausible mechanism could explain how entire landmasses might slide across solid rock'."
+       },
+       {
+        "n": 11,
+        "q": "The United States Navy restricted detailed ________ charts to protect submarine operations.",
+        "answer": [
+         "contour"
+        ],
+        "explain": "Paragraph 5: 'exact contour charts were still classified by the United States Navy'."
+       },
+       {
+        "n": 12,
+        "q": "Satellite data and multibeam sonar later uncovered minor ________ that earlier soundings had overlooked.",
+        "answer": [
+         "seamounts"
+        ],
+        "explain": "Paragraph 6: 'revealing subtle seamounts and shifting fractures that sparse wartime soundings missed'."
+       },
+       {
+        "n": 13,
+        "q": "In 1997, an ________ at the Library of Congress gave formal recognition to Tharp's work.",
+        "answer": [
+         "exhibition"
+        ],
+        "explain": "Paragraph 7: 'through honorary awards and a landmark exhibition at the Library of Congress in 1997'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Rethinking the wood wide web: fungi beneath the forest floor",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Walk through any temperate woodland and the most consequential biological exchange in the ecosystem is taking place entirely out of sight. Threaded through the soil around tree roots are vast, microscopic filaments known as hyphae, produced by mycorrhizal fungi. Together these fungal strands and the plant roots they colonise form a symbiosis that has persisted for more than four hundred million years, predating the evolution of leaves and flowers. In a classic trade of complementary strengths, the fungi draw water and scarce minerals such as phosphorus and nitrogen from soil pores too fine for roots to penetrate, while the trees reciprocate by supplying sugars manufactured through photosynthesis."
+     },
+     {
+      "label": "B",
+      "text": "Since the late 1990s, a far bolder hypothesis has captured the scientific and popular imagination: that these underground filaments do not merely link individual trees to individual fungi, but weave whole forests into interconnected 'common mycorrhizal networks', or CMNs. Through such conduits, the theory ran, mature 'mother trees' might deliberately subsidise shaded seedlings by routing carbon to them, alert neighbours to approaching insect attacks using chemical signals, and maintain woodland diversity through a subterranean form of cooperation. Dubbed the 'wood wide web', the image proved irresistible to documentary makers, bestselling authors and environmental campaigners, swiftly reshaping how the public pictured a forest."
+     },
+     {
+      "label": "C",
+      "text": "Beneath the lyrical metaphor, however, experimental proof has always been remarkably difficult to obtain. Studying undisturbed mycorrhizal hyphae in real woodland soil without severing the very filaments under observation presents formidable methodological hurdles. Researchers often rely on radioactive carbon isotopes to trace the movement of sugars from one tree to another, or insert fine mesh barriers that exclude roots while permitting fungal strands to pass. Yet even when labelled carbon arrives in a neighbouring seedling, determining whether it travelled directly through intact hyphae—rather than leaking into soil water and being reabsorbed independently—or whether the quantity transferred actually affects survival and growth, remains notoriously slippery."
+     },
+     {
+      "label": "D",
+      "text": "In 2023, a widely debated review led by ecologist Justine Karst and colleagues examined decades of published CMN studies and issued a sobering assessment. Rather than confirming the sweeping claims repeated in textbooks and popular talks, the authors found that the most dramatic assertions—particularly the notion of widespread, fitness-enhancing resource sharing and intentional kin recognition by older trees—were backed by limited, inconsistent or heavily extrapolated evidence. Many headline studies had been conducted on potted saplings in controlled glasshouses rather than mature forests, or lacked adequate experimental controls to rule out alternative pathways such as direct root grafting or soil diffusion. Worse, the team documented a pronounced citation bias: cautionary caveats present in original papers tended to vanish as later articles summarised them, turning tentative observations into seemingly settled facts."
+     },
+     {
+      "label": "E",
+      "text": "For scientists working in the field, the critique highlighted an awkward asymmetry between ecological biology and human storytelling. Terms such as 'mother', 'altruism' and 'warning' carry unmistakable anthropomorphic baggage, subtly inviting observers to view trees as conscious benefactors managing a miniature welfare state. Yet natural selection does not favour generosity towards unrelated competitors unless it yields a net advantage to the donor or its close genes. Crucially, the fungi themselves are not passive telephone cables serving the welfare of trees. They are independent organisms pursuing their own evolutionary interests: hoarding nutrients when scarce, trading preferentially with whichever host supplies the richest stream of carbon, and sometimes extracting more energy from weakened plants than they return."
+     },
+     {
+      "label": "F",
+      "text": "None of this implies that underground fungal connections are illusory or ecologically trivial. Careful isotope and genomic work continues to show that individual fungal genets can span tens of metres and simultaneously colonise dozens of neighbouring plants, while certain parasitic species known as mycoheterotrophs survive almost entirely by siphoning carbon through fungal partners linked to photosynthetic trees. Moreover, even modest nutrient redistribution or shifts in fungal community composition can alter how forests recover after drought or fire. The emerging consensus is therefore neither blind enthusiasm for a utopian forest internet nor outright dismissal of subterranean networks, but a disciplined commitment to measuring real-world fluxes under realistic field conditions."
+     },
+     {
+      "label": "G",
+      "text": "Why does this recalibration matter beyond university departments? Forest management agencies and carbon-offset schemes have already begun incorporating rhetoric about 'mother trees' and intact fungal webs into policy debates over selective logging and tree planting. Preserving old-growth forests and minimising soil disturbance remain thoroughly justified on grounds of biodiversity, carbon storage and watershed protection. Basing conservation policy on overstated metaphors, however, carries a distinct risk: when ambitious claims are inevitably scaled back by tighter evidence, critics may seize on the correction to discredit sound environmental stewardship altogether. Scientific accuracy is not the enemy of conservation; in the long run, it is its most durable safeguard."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A mutually beneficial exchange with ancient origins"
+       },
+       {
+        "key": "ii",
+        "text": "The emergence of an influential collaborative model"
+       },
+       {
+        "key": "iii",
+        "text": "Practical difficulties in proving how nutrients move"
+       },
+       {
+        "key": "iv",
+        "text": "A critical reassessment of earlier research claims"
+       },
+       {
+        "key": "v",
+        "text": "Misleading human metaphors and self-interested partners"
+       },
+       {
+        "key": "vi",
+        "text": "Confirmed connections alongside calls for greater rigour"
+       },
+       {
+        "key": "vii",
+        "text": "Why overstated claims could undermine conservation efforts"
+       },
+       {
+        "key": "viii",
+        "text": "Evidence that logging permanently destroys underground networks"
+       },
+       {
+        "key": "ix",
+        "text": "Fossil discoveries that settled the origins of plant roots"
+       },
+       {
+        "key": "x",
+        "text": "How radioisotopes replaced traditional soil surveys in forestry"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A describes a symbiosis 'more than four hundred million years' old involving a 'classic trade of complementary strengths' between fungi and tree roots."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B introduces the 'wood wide web' hypothesis of cooperative 'mother trees' and notes how swiftly it captured the public imagination."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C details 'formidable methodological hurdles' in verifying whether labelled carbon moves directly through intact hyphae."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D summarises the 2023 review by Justine Karst and colleagues, which found dramatic claims weakly supported and noted citation bias."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E criticises 'anthropomorphic baggage' ('mother', 'altruism') and explains that fungi pursue 'their own evolutionary interests'."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F confirms real fungal networks ('not illusory') while calling for 'measuring real-world fluxes under realistic field conditions'."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "vii",
+        "explain": "Paragraph G warns that correcting exaggerated metaphors could allow critics to 'discredit sound environmental stewardship altogether'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What methodological problem does the writer highlight in paragraph C?",
+        "options": [
+         "Radioactive isotopes are too expensive to use outside glasshouses.",
+         "It is hard to confirm the exact pathway taken by transferred carbon.",
+         "Mesh barriers prevent both fungal strands and water from moving.",
+         "Tree roots cannot be distinguished from soil bacteria under a microscope."
+        ],
+        "answer": "B",
+        "explain": "Paragraph C explains that even when labelled carbon reaches a seedling, it is hard to tell whether it travelled 'through intact hyphae' or leaked into soil water and was reabsorbed independently."
+       },
+       {
+        "n": 22,
+        "q": "According to the 2023 review described in paragraph D, what happened when original studies were cited by later papers?",
+        "options": [
+         "Their sample sizes were systematically underreported.",
+         "Their conclusions were largely dismissed as irrelevant to mature forests.",
+         "Their focus shifted from carbon exchange to root grafting.",
+         "Their qualifying limitations were frequently left out."
+        ],
+        "answer": "D",
+        "explain": "Paragraph D describes citation bias: 'cautionary caveats present in original papers tended to vanish as later articles summarised them'. (Các lưu ý thận trọng dần biến mất khi bài viết sau trích dẫn lại.)"
+       },
+       {
+        "n": 23,
+        "q": "What point does the writer make about mycorrhizal fungi in paragraph E?",
+        "options": [
+         "They prioritise their own survival and can behave opportunistically toward hosts.",
+         "They act mainly to prevent unrelated trees from competing for sunlight.",
+         "They depend on tree altruism to survive periods of nutrient scarcity.",
+         "They distribute sugars equally across every plant connected to them."
+        ],
+        "answer": "A",
+        "explain": "Paragraph E states that fungi are 'independent organisms pursuing their own evolutionary interests', hoarding nutrients, trading preferentially, and sometimes taking more than they return."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "According to paragraph F, some non-photosynthetic plants known as **(24)** obtain virtually all of their carbon through fungi connected to neighbouring trees. Rather than choosing between exaggerated claims and total rejection, researchers advocate measuring actual nutrient **(25)** in forest settings. In paragraph G, the writer warns that if inflated metaphors have to be corrected, opponents may attempt to undermine genuine environmental **(26)**.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "mycoheterotrophs"
+        ],
+        "explain": "Paragraph F: 'certain parasitic species known as mycoheterotrophs survive almost entirely by siphoning carbon through fungal partners'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "fluxes"
+        ],
+        "explain": "Paragraph F: 'a disciplined commitment to measuring real-world fluxes under realistic field conditions'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "stewardship"
+        ],
+        "explain": "Paragraph G: 'critics may seize on the correction to discredit sound environmental stewardship altogether'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Measuring what matters: when indicators replace judgement",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Modern organisations have fallen deeply in love with numbers. From hospitals and primary schools to universities and municipal transport departments, performance is increasingly distilled into league tables, scores, dashboards and quarterly targets. The impulse is scarcely irrational: when large public budgets or complex private enterprises must answer to taxpayers and shareholders, transparent indicators promise accountability and protection against arbitrary favouritism. Yet anyone who has worked inside a heavily quantified institution recognises a quieter, more corrosive drift. Metrics introduced as rough diagnostic tools frequently harden into absolute mandates, distorting the very behaviour they were supposed to illuminate."
+     },
+     {
+      "label": "",
+      "text": "Social scientists have long possessed names for this pathology. In 1975, the British economist Charles Goodhart observed that once an economic measure becomes an explicit target, it ceases to be a reliable measure. A year later, the American psychologist Donald Campbell offered an even starker formulation: the more any quantitative indicator is used for social decision-making, the more vulnerable it becomes to corruption pressures and the more likely it is to deform the processes it monitors. Neither thinker argued that measurement itself is harmful. Their warning concerned what happens when human judgement is subordinated to a single numerical proxy—when hitting the target quietly replaces fulfilling the purpose."
+     },
+     {
+      "label": "",
+      "text": "Examples abound across sectors where value resists neat arithmetic. In healthcare, setting strict targets to cut emergency-department waiting times can produce genuine organisational gains, yet it can also prompt hospitals to keep patients circulating in ambulances outside the doors so that the official clock starts only once space opens inside. In academic publishing, rewarding researchers according to raw citation counts and journal prestige encourages 'salami slicing'—splitting one coherent discovery into several thinner articles—while steering scholars away from slow, high-risk investigations that might yield breakthroughs only decades later. Even in policing, quotas for reported crimes or response speeds risk turning complex community relationships into exercises in statistical theatre. Crucially, the people gaming these systems are rarely cynical villains; they are ordinary professionals trying to survive inside incentive structures that punish nuance."
+     },
+     {
+      "label": "",
+      "text": "Defenders of rigid performance regimes often respond that imperfect targets are better than no scrutiny at all, and that any distortion can be patched by adding more metrics. In practice, however, multiplying indicators rarely neutralises gaming; it merely distributes attention across a denser bureaucratic grid. Employees who must log every phone call, justify every deviation from a standardised rubric and populate endless spreadsheets are left with less time for the unmeasurable core of their craft: listening closely to a frightened patient, mentoring a struggling novice, or thinking deeply about an unresolved problem. Moreover, because quantitative regimes privilege whatever can be counted cheaply, they subtly demote long-term trust, morale and intellectual honesty to the status of optional extras."
+     },
+     {
+      "label": "",
+      "text": "This is not a nostalgic plea to banish data from public life. Qualitative judgement has flaws of its own—cronyism, inconsistency, confirmation bias and blind spots shaped by habit. When a maternity unit fails to notice rising complication rates, or a bank conceals systemic risk behind comforting prose, rigorous numerical monitoring is indispensable. What matters is the role assigned to numbers. Used as conversation starters—tools that flag anomalies and invite experienced practitioners to ask why something changed—indicators sharpen judgement rather than extinguish it. Trouble begins only when administrators mistake the map for the territory, tying pay, funding and survival automatically to scores whose real-world meaning demands careful interpretation."
+     },
+     {
+      "label": "",
+      "text": "Reclaiming that balance requires more than technical redesign; it demands institutional courage. Leaders must accept that genuinely valuable outcomes often emerge slowly, resist tidy attribution and defy comparison on a single ranked table. That means pairing quantitative evidence with structured peer review, trusting frontline professionals with enough discretion to exercise context-sensitive judgement, and resisting the illusion that fairness consists solely in mechanical uniformity. Numbers will remain indispensable servants of complex societies. The danger arrives when we forget their limits and allow them to become our masters."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The desire for numerical indicators in public institutions is entirely unreasonable.",
+        "answer": "NO",
+        "explain": "Paragraph 1 explicitly states: 'The impulse is scarcely irrational: when large public budgets... transparent indicators promise accountability'."
+       },
+       {
+        "n": 28,
+        "q": "Donald Campbell believed that all forms of quantitative measurement should be removed from social policy.",
+        "answer": "NO",
+        "explain": "Paragraph 2 clarifies that 'Neither thinker argued that measurement itself is harmful.' Campbell warned against over-reliance on indicators for decision-making."
+       },
+       {
+        "n": 29,
+        "q": "Academic researchers in the social sciences face greater pressure to publish quickly than scientists in medicine.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 discusses academic publishing in general, but makes no comparison between social sciences and medical research."
+       },
+       {
+        "n": 30,
+        "q": "Professionals who distort performance targets are generally responding to the rules placed upon them rather than acting maliciously.",
+        "answer": "YES",
+        "explain": "Paragraph 3: 'the people gaming these systems are rarely cynical villains; they are ordinary professionals trying to survive inside incentive structures that punish nuance'."
+       },
+       {
+        "n": 31,
+        "q": "Qualitative assessments can be undermined by personal bias and unexamined habits.",
+        "answer": "YES",
+        "explain": "Paragraph 5: 'Qualitative judgement has flaws of its own—cronyism, inconsistency, confirmation bias and blind spots shaped by habit.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "lose reliability as soon as they become explicit objectives."
+       },
+       {
+        "key": "B",
+        "text": "take time away from essential tasks that cannot easily be tallied."
+       },
+       {
+        "key": "C",
+        "text": "eliminate the possibility of inconsistency in public decisions."
+       },
+       {
+        "key": "D",
+        "text": "discourage ambitious research whose benefits appear slowly."
+       },
+       {
+        "key": "E",
+        "text": "serve as prompts for further investigation by experienced staff."
+       },
+       {
+        "key": "F",
+        "text": "guarantee higher levels of morale across heavily regulated teams."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "According to Charles Goodhart's principle, economic measures tend to",
+        "answer": "A",
+        "explain": "Paragraph 2: 'once an economic measure becomes an explicit target, it ceases to be a reliable measure'."
+       },
+       {
+        "n": 33,
+        "q": "Evaluating scholars purely through citation counts and prestigious journals can",
+        "answer": "D",
+        "explain": "Paragraph 3: 'steering scholars away from slow, high-risk investigations that might yield breakthroughs only decades later'."
+       },
+       {
+        "n": 34,
+        "q": "Introducing an excessive number of monitoring requirements is likely to",
+        "answer": "B",
+        "explain": "Paragraph 4: employees are 'left with less time for the unmeasurable core of their craft' such as listening to patients or mentoring novices."
+       },
+       {
+        "n": 35,
+        "q": "Numerical indicators are most constructive when they",
+        "answer": "E",
+        "explain": "Paragraph 5: 'Used as conversation starters—tools that flag anomalies and invite experienced practitioners to ask why something changed'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "What is the writer's main purpose in mentioning ambulances in paragraph 3?",
+        "options": [
+         "to demonstrate that emergency departments lack sufficient funding",
+         "to argue that waiting-time targets always worsen patient safety",
+         "to illustrate how strict targets can produce misleading compliance",
+         "to show that paramedics are unwilling to cooperate with hospital managers"
+        ],
+        "answer": "C",
+        "explain": "Paragraph 3 notes that keeping patients in ambulances outside the doors lets the 'official clock' start later—an example of distorting behaviour to satisfy a metric."
+       },
+       {
+        "n": 37,
+        "q": "In paragraph 4, why does the writer reject the strategy of adding extra metrics?",
+        "options": [
+         "It creates administrative overload without reliably stopping manipulation.",
+         "It prevents institutions from collecting basic financial data.",
+         "It requires costly software that public budgets cannot afford.",
+         "It encourages managers to ignore standardised rubrics altogether."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'multiplying indicators rarely neutralises gaming; it merely distributes attention across a denser bureaucratic grid'."
+       },
+       {
+        "n": 38,
+        "q": "What role does paragraph 5 play in the writer's overall argument?",
+        "options": [
+         "It proposes replacing hospitals' statistical records with written essays.",
+         "It argues that quantitative targets should be linked directly to staff pay.",
+         "It retracts the criticisms of measurement raised earlier in the passage.",
+         "It clarifies that data remains valuable when interpreted with judgement."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5 provides balance, arguing against banishing data while insisting that numbers must 'sharpen judgement rather than extinguish it'."
+       },
+       {
+        "n": 39,
+        "q": "In paragraph 6, what does the writer suggest is required to restore a healthy balance?",
+        "options": [
+         "forcing all departments to report outcomes on a single ranked table",
+         "combining data with peer evaluation and professional discretion",
+         "abolishing quantitative reporting across public organisations",
+         "insisting on identical procedures regardless of local circumstances"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6 recommends 'pairing quantitative evidence with structured peer review' and 'trusting frontline professionals with enough discretion to exercise context-sensitive judgement'."
+       },
+       {
+        "n": 40,
+        "q": "Which of the following best summarises the writer's overall stance?",
+        "options": [
+         "Public institutions were far more accountable before modern statistics existed.",
+         "Staff dishonesty is the primary reason performance indicators fail.",
+         "Measurement is useful in support of judgement, but harmful when treated as an end in itself.",
+         "Adding more detailed indicators will eventually capture every aspect of human work."
+        ],
+        "answer": "C",
+        "explain": "The closing line captures the thesis: 'Numbers will remain indispensable servants of complex societies. The danger arrives when we forget their limits and allow them to become our masters.' (Số liệu hữu ích khi hỗ trợ phán đoán, nhưng có hại khi bị coi là mục đích tối thượng.)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
