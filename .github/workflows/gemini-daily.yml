@@ -1,8 +1,9 @@
-name: Gemini + OpenRouter tạo đề hằng ngày
+name: Gemini + OpenRouter tạo đề tự động
 
 on:
   schedule:
-    - cron: '47 21 * * *'   # 04:47 sáng giờ Việt Nam
+    - cron: '47 21 * * *'   # 04:47 sáng giờ Việt Nam: đề + 2 chương học phần
+    - cron: '17 0-20/3 * * *' # thêm 7 lượt/ngày (cách 3 tiếng): chỉ làm đề, tới khi đủ 30 đề mỗi loại
   workflow_dispatch:
     inputs:
       full_sets:
@@ -10,7 +11,7 @@ on:
         default: '1'
       single_tests:
         description: 'Số đề lẻ (một kỹ năng)'
-        default: '1'
+        default: '3'
       chapters:
         description: 'Số chương học phần'
         default: '2'
@@ -38,8 +39,8 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODELS: ${{ vars.OPENROUTER_MODELS }}
           FULL_SETS: ${{ github.event.inputs.full_sets || '1' }}
-          SINGLE_TESTS: ${{ github.event.inputs.single_tests || '1' }}
-          CHAPTERS: ${{ github.event.inputs.chapters || '2' }}
+          SINGLE_TESTS: ${{ github.event.inputs.single_tests || '3' }}
+          CHAPTERS: ${{ github.event.inputs.chapters || (github.event.schedule == '47 21 * * *' && '2' || '0') }}
         run: python3 tools/gemini_generate.py
       - name: Kiểm tra lần cuối
         run: python3 tools/validate_content.py

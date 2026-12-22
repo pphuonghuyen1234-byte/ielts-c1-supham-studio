@@ -28,7 +28,8 @@ SINGLE_TESTS = int(os.environ.get('SINGLE_TESTS') or '1')
 CHAPTERS = int(os.environ.get('CHAPTERS') or '2')
 MAX_TRIES = int(os.environ.get('MAX_TRIES', '3'))
 TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime('%Y-%m-%d')
-TARGET = {'full': 20, 'listening': 10, 'reading': 10, 'writing': 10, 'speaking': 10}
+# Mục tiêu mỗi kỳ thi (IELTS, Cambridge): 30 bộ đề tổng + 30 đề lẻ cho MỖI kỹ năng
+TARGET = {'full': 30, 'listening': 30, 'reading': 30, 'writing': 30, 'speaking': 30}
 KIND_VI = {'full': 'trọn bộ', 'listening': 'Listening', 'reading': 'Reading', 'writing': 'Writing', 'speaking': 'Speaking'}
 
 def rd(rel):
@@ -286,10 +287,19 @@ def main():
     if not MODELS: sys.exit('Không tìm thấy model phù hợp với các khóa đã cấu hình.')
     print('Model dự kiến:', ', '.join(MODELS))
     done = []
-    day = datetime.date.fromisoformat(TODAY).toordinal()
-    full_exam = ('ielts', 'cambridge')[day % 2]
-    single_exam = ('cambridge', 'ielts')[day % 2]
-    plan = [(full_exam, ['full'])] * FULL_SETS + [(single_exam, ['listening', 'reading', 'writing', 'speaking'])] * SINGLE_TESTS
+    # Chọn việc theo chỗ còn thiếu nhiều nhất (so với mục tiêu) trên cả hai kỳ thi
+    man = rd('manifest.json')['tests']
+    have = {(e, k): sum(1 for m in man if m['exam'] == e and m['kind'] == k) for e in ('ielts', 'cambridge') for k in TARGET}
+    plan = []
+    for _ in range(FULL_SETS):
+        e = min(('ielts', 'cambridge'), key=lambda e: have[(e, 'full')])
+        if have[(e, 'full')] >= TARGET['full']: break
+        plan.append((e, ['full'])); have[(e, 'full')] += 1
+    for _ in range(SINGLE_TESTS):
+        e, k = min(((e, k) for e in ('ielts', 'cambridge') for k in ('listening', 'reading', 'writing', 'speaking')), key=lambda x: (have[x], x[1] != 'listening'))
+        if have[(e, k)] >= TARGET[k]: break
+        plan.append((e, [k])); have[(e, k)] += 1
+    if not plan: print('Đã đủ mục tiêu đề cho cả hai kỳ thi — chỉ thêm chương học phần.')
     taken = {'ielts': [], 'cambridge': []}
     for exam, kinds in plan:
         m = make_test(exam, taken[exam], kinds)
