@@ -877,6 +877,11 @@
     .weak-chip.active { background: var(--rose-soft); border-color: var(--rose); color: var(--rose-ink); }
 
     .toast-wrap { position: fixed; right: 18px; bottom: 24px; z-index: 150; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+    .ai-panel { margin-top: 10px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
+    .ai-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+    .ai-crit { background: var(--surface); border-radius: 10px; padding: 8px 10px; }
+    .ai-wrong { background: var(--rose-soft); color: var(--rose-ink); padding: 0 4px; border-radius: 4px; text-decoration: line-through; }
+    .ai-errs { margin: 4px 0 0 18px; font-size: 13px; display: grid; gap: 6px; }
     .gap-line { display: inline-block; min-width: 72px; border-bottom: 2px solid currentColor; opacity: 0.55; margin: 0 3px; vertical-align: -2px; }
     @media (max-width: 820px) {
       /* (7) thông báo nổi nằm trên thanh menu dưới, không che menu */
@@ -903,12 +908,13 @@
     @media (max-width: 720px) {
       .top-greeting span { display: none; }
       .top-greeting strong { font-size: 16px; }
-      .icon-btn .lbl, .topbar .sync-chip .lbl { display: none; }
-      .topbar .sync-chip { padding: 0; width: 32px; height: 32px; justify-content: center; }
+      .icon-btn .lbl, .topbar .sync-chip .lbl { display: inline; font-size: 12px; }
+      .topbar .sync-chip { padding: 0 10px; height: 30px; justify-content: center; gap: 6px; max-width: 150px; }
+      .topbar .sync-chip .lbl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .profile-head { gap: 10px; }
       .profile-head .sync-chip { order: 3; }
-      .icon-btn { padding: 0; width: 32px; height: 32px; justify-content: center; }
-      .top-actions { flex-wrap: nowrap; gap: 6px; width: 100%; }
+      .topbar .icon-btn { padding: 0 10px; width: auto; height: 30px; justify-content: center; gap: 4px; }
+      .top-actions { flex-wrap: wrap; gap: 6px; width: 100%; }
       .status-pill { font-size: 11px; padding: 5px 9px; }
       .top-actions .status-pill.amber { margin-right: auto; }
       .mobile-nav { left: 8px; right: 8px; padding: 5px; gap: 0; }
@@ -996,7 +1002,7 @@
         <div class="top-actions">
           <span class="status-pill jade" id="header-band-pill">IELTS 6.0 → 7.5</span>
           <span class="status-pill amber" id="header-xp">★ 0 XP · 1 ngày</span>
-          <button class="icon-btn" id="theme-toggle" title="Đổi giao diện">●<span class="lbl"> <span id="theme-label">Sáng</span></span></button>
+          <button class="icon-btn" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối"><span id="theme-ico" aria-hidden="true">☾</span><span class="lbl"> <span id="theme-label">Tối</span></span></button>
           <button class="sync-chip" id="top-sync-chip" type="button" title="Tài khoản & đồng bộ"><span class="sync-dot"></span><span class="lbl" id="top-sync-label">Chưa đăng nhập</span></button>
         </div>
       </header>
@@ -2005,7 +2011,8 @@
     /* THEME & BACKUP JSON */
     function applyTheme() {
       document.documentElement.setAttribute('data-theme', state.theme);
-      document.getElementById('theme-label').textContent = state.theme === 'mist' ? 'Tối' : 'Sáng';
+      document.getElementById('theme-label').textContent = state.theme === 'mist' ? 'Sáng' : 'Tối';
+      const ti = document.getElementById('theme-ico'); if (ti) ti.textContent = state.theme === 'mist' ? '☀' : '☾';
     }
     document.getElementById('theme-toggle').addEventListener('click', () => { state.theme = state.theme === 'warm' ? 'mist' : 'warm'; saveState(); applyTheme(); });
 
@@ -2880,12 +2887,12 @@
     function setSync(status, detail = '') {
       syncStatus = status; syncDetail = detail;
       const map = {
-        local:   ['', cloudConfigured() ? 'Chưa đăng nhập' : 'Lưu trên máy'],
+        local:   ['', cloudConfigured() ? 'Chưa lưu online' : 'Lưu trên máy'],
         pending: ['busy', 'Chờ đồng bộ…'],
         syncing: ['busy', 'Đang đồng bộ…'],
         ok:      ['ok', 'Đã đồng bộ'],
         error:   ['err', 'Lỗi đồng bộ'],
-        offline: ['err', 'Mất mạng · sẽ đồng bộ lại']
+        offline: ['err', 'Mất mạng']
       };
       const [cls, label] = map[status] || map.local;
       ['top-sync-chip', 'pf-sync-chip'].forEach(id => { const el = document.getElementById(id); if (el) el.className = `sync-chip ${cls}`; });
@@ -3378,7 +3385,7 @@
     function openSection(meta, test, skill) {
       const sec = test[skill];
       const minutes = sec.minutes || { listening: 30, reading: 60, writing: 60, speaking: 14 }[skill];
-      let html = `<div class="card-soft" style="font-size:13px;">${md(sec.instructions || '')}${sec.instructions ? '<br>' : ''}Thời gian gợi ý: <strong>${minutes} phút</strong>. ${skill === 'listening' ? `Chế độ thi: mỗi phần được nghe <strong>${meta.exam === 'cambridge' ? 'hai lần' : 'một lần'}</strong> như thi thật. Bản ghi đọc bằng giọng máy của trình duyệt (Chrome/Edge có nhiều giọng nhất). Sau khi nộp sẽ xem được bản ghi và nghe lại.` : ''}</div>`;
+      let html = `<div class="card-soft" style="font-size:13px;">${md(sec.instructions || '')}${sec.instructions ? '<br>' : ''}Thời gian gợi ý: <strong>${minutes} phút</strong>. ${skill === 'listening' ? `Chế độ thi: mỗi phần được nghe <strong>${meta.exam === 'cambridge' ? 'hai lần' : 'một lần'}</strong> như thi thật. Bản ghi dùng giọng đọc thật Anh–Anh/Anh–Úc, mỗi nhân vật một giọng (đề mới vừa thêm có thể tạm dùng giọng trình duyệt trong vài phút đầu). Sau khi nộp sẽ xem được bản ghi và nghe lại.` : ''}</div>`;
       if (skill === 'listening' || skill === 'reading') html += (sec.parts || sec.passages).map((blk, i) => blockHTML(skill, blk, i)).join('');
       if (skill === 'writing') html += sec.tasks.map((t, i) => writingHTML(t, i)).join('');
       if (skill === 'speaking') html += speakingHTML(sec);
@@ -3452,6 +3459,29 @@
       const mal = pool.filter(v => /male|george|daniel|ryan|thomas|arthur|oliver|gordon|lee|william|james|rishi/i.test(v.name) && !/female/i.test(v.name));
       return { f: fem.length ? fem : pool, m: mal.length ? mal : pool, any: pool };
     }
+    /* Bản ghi mp3 tạo sẵn (audio/listening/<mã>.mp3, mã = FNV-1a của bản ghi). Không có thì đọc bằng giọng trình duyệt. */
+    let audioIndex = null;
+    async function loadAudioIndex() {
+      if (audioIndex) return audioIndex;
+      try { const r = await fetch('audio/listening/index.json', { cache: 'no-cache' }); audioIndex = r.ok ? await r.json() : {}; } catch { audioIndex = {}; }
+      return audioIndex;
+    }
+    function scriptHash(lines) {
+      const bytes = new TextEncoder().encode(lines.map(l => `${l.v || 'f1'}|${l.text}`).join('\n'));
+      let h = 0x811c9dc5; for (const b of bytes) { h ^= b; h = Math.imul(h, 0x01000193) >>> 0; }
+      return h.toString(16).padStart(8, '0');
+    }
+    async function playListening(lines, onDone) {
+      const idx = await loadAudioIndex(), key = scriptHash(lines);
+      if (idx[key]) {
+        const a = new Audio('audio/listening/' + key + '.mp3'); let fellBack = false, stopFb = null;
+        a.onended = () => onDone && onDone();
+        a.onerror = () => { if (fellBack) return; fellBack = true; stopFb = speakScript(lines, null, onDone); };
+        a.play().catch(() => { if (!fellBack) { fellBack = true; stopFb = speakScript(lines, null, onDone); } });
+        return () => { a.pause(); if (stopFb) stopFb(); };
+      }
+      return speakScript(lines, null, onDone);
+    }
     function speakScript(lines, onLine, onDone) {
       if (!('speechSynthesis' in window)) { toast('Trình duyệt không hỗ trợ đọc giọng nói — hãy dùng Chrome hoặc Edge.'); onDone && onDone(); return; }
       speechSynthesis.cancel();
@@ -3484,7 +3514,8 @@
         const stat = inner.querySelector(`[data-pstat="${i}"]`);
         stat.textContent = 'Đang phát…';
         if (TP.stopAudio) TP.stopAudio();
-        TP.stopAudio = speakScript(blk.script || [], null, () => { stat.textContent = TP.strict && !TP.submitted ? 'Đã nghe xong' : 'Hết bản ghi'; });
+        const done = () => { stat.textContent = TP.strict && !TP.submitted ? 'Đã nghe xong' : 'Hết bản ghi'; };
+        playListening(blk.script || [], done).then(stop => { TP.stopAudio = stop; });
       });
       inner.querySelectorAll('[data-stop]').forEach(b => b.onclick = () => { if (TP.stopAudio) TP.stopAudio(); inner.querySelector(`[data-pstat="${b.dataset.stop}"]`).textContent = 'Đã dừng'; });
       inner.querySelectorAll('textarea[data-wtask]').forEach(t => t.oninput = () => {
@@ -3495,6 +3526,82 @@
       inner.querySelectorAll('[data-rec]').forEach(b => b.onclick = () => toggleRecord(b));
       inner.querySelectorAll('[data-model]').forEach(b => b.onclick = () => { const el = inner.querySelector(`[data-modelbox="${b.dataset.model}"]`); el.style.display = el.style.display === 'none' ? 'block' : 'none'; });
       inner.querySelectorAll('[data-prep]').forEach(b => b.onclick = () => partTwoTimer(b));
+      inner.querySelectorAll('[data-ai="s"]').forEach(b => b.onclick = async () => {
+        const i = +b.dataset.i, p = TP.blocks[i], blob = (TP.recBlobs || {})[i];
+        if (!blob) return toast('Hãy ghi âm phần này trước.');
+        const qs = p.cue ? `${p.cue.topic}\nYou should say: ${p.cue.points.join('; ')}. ${p.cue.final || ''}` : (p.questions || []).map(q => q.q).join('\n');
+        runAIGrade(b, { kind: 'speaking', exam: TP.exam, taskTitle: p.title, prompt: qs, audio: await blobToB64(blob), mime: blob.type }, 's');
+      });
+    }
+
+    /* ---------- AI chấm bài Viết / Nói (Gemini qua Supabase Edge Function) ---------- */
+    function aiButtonHTML(kind, i, hidden) {
+      return `<div class="ai-wrap" style="margin-top:10px;"><button class="btn btn-soft btn-sm" data-ai="${kind}" data-i="${i}" ${hidden ? 'style="display:none;"' : ''}>🤖 Nhờ AI chấm ${kind === 'w' ? 'bài này' : 'phần này'}</button><div data-aibox="${kind}${i}"></div></div>`;
+    }
+    function blobToB64(blob) {
+      return new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1] || ''); r.onerror = no; r.readAsDataURL(blob); });
+    }
+    async function aiGradeCall(payload) {
+      if (!sb || !authUser) throw { message: 'Hãy đăng nhập (mục Hồ sơ › Tài khoản) để dùng AI chấm bài. Mỗi tài khoản có 10 lượt/ngày.' };
+      const { data } = await sb.auth.getSession(); const token = data && data.session && data.session.access_token;
+      if (!token) throw { message: 'Phiên đăng nhập đã hết, hãy đăng nhập lại.' };
+      let r;
+      try { r = await fetch(SUPABASE_URL + '/functions/v1/spa-ai-grade', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token, apikey: SUPABASE_ANON_KEY }, body: JSON.stringify(payload) }); }
+      catch { throw { message: 'Không kết nối được máy chủ AI. Kiểm tra mạng rồi thử lại.' }; }
+      let j = {}; try { j = await r.json(); } catch {}
+      if (!r.ok) throw { message: j.error === 'no_key' ? 'AI chấm bài chưa được bật trên máy chủ (thiếu khóa Gemini). Báo quản trị viên nhé.' : (j.message || 'AI chưa chấm được, thử lại sau.') };
+      return j;
+    }
+    async function runAIGrade(btn, payload, applyId) {
+      const box = document.querySelector(`[data-aibox="${btn.dataset.ai}${btn.dataset.i}"]`);
+      if (payload.kind === 'writing' && (payload.text || '').trim().split(/\s+/).filter(Boolean).length < 20) return toast('Bài quá ngắn để AI chấm (cần ít nhất 20 từ).');
+      btn.disabled = true; const old = btn.textContent; btn.textContent = '⏳ AI đang chấm… (10–30 giây)';
+      box.innerHTML = '';
+      try {
+        const res = await aiGradeCall(payload);
+        box.innerHTML = aiPanelHTML(res, payload);
+        box.querySelector('[data-ai-apply]') && (box.querySelector('[data-ai-apply]').onclick = () => applyAIScores(res, applyId));
+        box.querySelector('[data-ai-log]') && (box.querySelector('[data-ai-log]').onclick = e => { const n = logAIErrors(res, payload); e.target.disabled = true; e.target.textContent = n ? `Đã lưu ${n} lỗi` : 'Các lỗi này đã có trong sổ'; });
+        btn.textContent = '🤖 Chấm lại'; addXP(5, 'Nhận nhận xét AI');
+      } catch (e) {
+        box.innerHTML = `<div class="card-soft" style="margin-top:8px; font-size:13px;">${esc(e.message || 'AI chưa chấm được.')}</div>`;
+        btn.textContent = old;
+      }
+      btn.disabled = false;
+    }
+    function fmtScore(v, exam) { const n = Number(v); return isNaN(n) ? '—' : exam === 'cambridge' ? String(Math.round(n * 2) / 2) : n.toFixed(1); }
+    function aiPanelHTML(r, p) {
+      const crit = (r.criteria || []).map(c => `<div class="ai-crit"><div style="font-size:11px; color:var(--muted);">${esc(c.name)}</div><div style="font-weight:600;">${fmtScore(c.score, p.exam)}</div><div style="font-size:12px; margin-top:2px;">${esc(c.comment || '')}</div></div>`).join('');
+      const errs = (r.errors || []).map(e => `<li><span class="ai-wrong">${esc(e.wrong)}</span> → <strong>${esc(e.right)}</strong><br><span style="font-size:12px; color:var(--muted);">${esc(e.why)}</span></li>`).join('');
+      return `<div class="ai-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:10px;"><strong>🤖 Nhận xét của AI · ${esc(p.taskTitle || '')}</strong><span class="badge badge-jade">${p.exam === 'cambridge' ? 'Điểm ước tính' : 'Band ước tính'} ${fmtScore(r.overall, p.exam)}${p.exam === 'cambridge' ? '/5' : ''}</span></div>
+        <div class="ai-grid">${crit}</div>
+        ${(r.strengths || []).length ? `<p style="font-size:13px; margin-top:10px;"><strong>Điểm mạnh:</strong> ${r.strengths.map(esc).join(' · ')}</p>` : ''}
+        ${errs ? `<p style="font-size:13px; margin-top:8px;"><strong>Cần sửa:</strong></p><ul class="ai-errs">${errs}</ul>` : ''}
+        ${(r.next_steps || []).length ? `<p style="font-size:13px; margin-top:8px;"><strong>Bước tiếp theo:</strong></p><ul class="ai-errs">${r.next_steps.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        ${r.transcript ? `<details class="lesson" style="margin-top:8px;"><summary>Bản chép lời AI nghe được</summary><div class="lesson-body" style="font-size:13px;">${esc(r.transcript)}</div></details>` : ''}
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">${(r.criteria || []).length ? '<button class="btn btn-outline btn-sm" data-ai-apply>Dùng điểm AI cho phần tự chấm</button>' : ''}${errs ? '<button class="btn btn-outline btn-sm" data-ai-log>Lưu lỗi vào Sổ ghi chép</button>' : ''}</div>
+        <p style="font-size:11.5px; color:var(--muted); margin-top:10px;">Chỉ để tham khảo, không thay giám khảo thật${r.remaining != null ? ` · còn ${r.remaining} lượt hôm nay` : ''}.</p></div>`;
+    }
+    function applyAIScores(r, applyId) {
+      const sels = [...document.querySelectorAll(`#tp-inner [data-crit="${applyId}"]`)];
+      sels.forEach((sel, k) => {
+        const c = (r.criteria || [])[k]; if (!c) return;
+        const opts = [...sel.options].map(o => +o.value); let best = opts[0];
+        opts.forEach(v => { if (Math.abs(v - c.score) < Math.abs(best - c.score)) best = v; });
+        sel.value = String(best);
+      });
+      toast('Đã điền điểm AI vào phần tự chấm — bạn có thể chỉnh lại trước khi lưu.');
+    }
+    function logAIErrors(r, p) {
+      state.errorLogs = state.errorLogs || [];
+      const have = new Set(state.errorLogs.map(e => e.src).filter(Boolean)); let n = 0;
+      (r.errors || []).forEach(e => {
+        const src = `ai:${TP ? TP.testId : ''}:${e.wrong}`; if (have.has(src)) return;
+        state.errorLogs.unshift({ id: Date.now() + n, src, skill: p.kind === 'writing' ? 'Writing' : 'Speaking', orig: e.wrong, fix: e.right, cause: 'AI chấm: ' + (e.why || ''), resolved: false }); n++;
+      });
+      if (n) { saveState(); renderErrors(); }
+      return n;
     }
 
     const norm = v => String(v ?? '').toLowerCase().replace(/[’']/g, "'").replace(/[.,!?;:"()]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -3631,7 +3738,12 @@
             ${wc < t.minWords ? `<div class="card-soft" style="margin-top:10px; background:var(--rose-soft); color:var(--rose-ink);">Bài có ${wc} từ, thiếu so với yêu cầu ${t.minWords} từ — trong thi thật bài thiếu từ bị trừ điểm Task Achievement/Response.</div>` : ''}
             ${t.outline ? `<details class="lesson" style="margin-top:10px;"><summary>Dàn ý gợi ý · Suggested plan</summary><div class="lesson-body"><ol class="step-list">${t.outline.map(o => `<li>${pick(o)}</li>`).join('')}</ol></div></details>` : ''}
             <details class="lesson" open><summary>Bài mẫu · Model answer${t.modelBand ? ` (mức ${esc(t.modelBand)})` : ''}</summary><div class="lesson-body"><div style="font-family:Georgia,serif; font-size:14.5px;">${md(t.model)}</div>${t.notes ? `<div class="card-soft"><strong>Vì sao bài mẫu đạt mức này</strong><br>${pick(t.notes)}</div>` : ''}</div></details>
+            ${aiButtonHTML('w', i)}
             ${selfAssess('w' + i, W_CRIT, TP.exam)}`;
+        });
+        inner.querySelectorAll('[data-ai="w"]').forEach(b => b.onclick = () => {
+          const i = +b.dataset.i, t = TP.blocks[i];
+          runAIGrade(b, { kind: 'writing', exam: TP.exam, taskTitle: t.title, prompt: t.prompt, minWords: t.minWords, text: inner.querySelector(`[data-wtask="${i}"]`).value }, 'w' + i);
         });
         document.getElementById('tp-submit').textContent = 'Lưu điểm tự chấm';
         toast('Đã hiện bài mẫu. Tự chấm theo 4 tiêu chí rồi bấm Lưu.');
@@ -3659,6 +3771,7 @@
           ${q.model ? `<button class="btn btn-sm" style="padding:2px 0; color:var(--primary);" data-model="${i}-${j}">Xem câu trả lời mẫu</button><div data-modelbox="${i}-${j}" style="display:none; font-size:13px; margin-top:4px;" class="card-soft">${md(q.model)}</div>` : ''}</div>`).join('')}
         ${p.cue && p.cue.model ? `<button class="btn btn-sm" style="padding:2px 0; color:var(--primary);" data-model="${i}-cue">Xem bài nói mẫu</button><div data-modelbox="${i}-cue" style="display:none; font-size:13px;" class="card-soft">${md(p.cue.model)}</div>` : ''}
         <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:10px;"><button class="btn btn-primary btn-sm" data-rec="${i}">● Ghi âm phần này</button><audio data-audio="${i}" controls style="display:none; max-width:100%;"></audio></div>
+        ${aiButtonHTML('s', i, true)}
       </div>`).join('') + `<div class="tp-block">${selfAssess('s', S_CRIT, 'ielts')}</div>`;
     }
     async function toggleRecord(btn) {
@@ -3669,7 +3782,7 @@
         const chunks = []; const rec = new MediaRecorder(stream); TP.rec = rec;
         TP.stopRec = () => { try { if (rec.state === 'recording') rec.stop(); } catch {} };
         rec.ondataavailable = e => chunks.push(e.data);
-        rec.onstop = () => { stream.getTracks().forEach(t => t.stop()); const a = document.querySelector(`[data-audio="${i}"]`); a.src = URL.createObjectURL(new Blob(chunks, { type: 'audio/webm' })); a.style.display = 'block'; btn.textContent = '● Ghi âm lại'; btn.classList.replace('btn-danger', 'btn-primary'); };
+        rec.onstop = () => { stream.getTracks().forEach(t => t.stop()); const a = document.querySelector(`[data-audio="${i}"]`); const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' }); TP.recBlobs = TP.recBlobs || {}; TP.recBlobs[i] = blob; a.src = URL.createObjectURL(blob); const ab = document.querySelector(`[data-ai="s"][data-i="${i}"]`); if (ab) ab.style.display = ''; a.style.display = 'block'; btn.textContent = '● Ghi âm lại'; btn.classList.replace('btn-danger', 'btn-primary'); };
         rec.start(); btn.textContent = '■ Dừng ghi âm'; btn.classList.replace('btn-primary', 'btn-danger');
       } catch { toast('Không truy cập được micro. Hãy cho phép micro trên trình duyệt.'); }
     }
@@ -4156,9 +4269,9 @@
         const g = await loadGuides();
         const list = g.modules.filter(m => m.category === 'pedagogy');
         const done = list.filter(m => (state.guideDone[m.id] || {}).done).length;
-        el.innerHTML = `<article class="card" style="height:auto; margin-bottom:16px;"><div class="card-header" style="margin-bottom:10px;"><div><div class="card-eyebrow">Cẩm nang nhanh · TESOL</div><h3 class="card-title">6 chủ đề sư phạm cốt lõi</h3></div><span class="badge badge-jade">${done}/${list.length} đã học</span></div>
-          <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Bản tóm lược 30–40 phút mỗi chủ đề, có tình huống thực hành. Muốn học sâu, vào các học phần song ngữ bên dưới.</p>
-          <div class="grid-2">${list.map(guideCardHTML).join('')}</div></article>`;
+        el.innerHTML = `<details class="lesson guide-fold" style="margin-bottom:14px;"><summary><span>📘 Cẩm nang nhanh TESOL · ${list.length} chủ đề<br><span style="font-size:12px; font-weight:400; color:var(--muted);">${done}/${list.length} đã học · bấm để mở</span></span><span class="badge badge-jade">${done}/${list.length}</span></summary>
+          <div class="lesson-body"><p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Bản tóm lược 30–40 phút mỗi chủ đề, có tình huống thực hành. Muốn học sâu, vào các học phần song ngữ bên dưới.</p>
+          <div class="grid-2">${list.map(guideCardHTML).join('')}</div></div></details>`;
         el.querySelectorAll('[data-guide]').forEach(b => b.onclick = () => openGuide(b.dataset.guide));
       } catch { el.innerHTML = ''; }
     }

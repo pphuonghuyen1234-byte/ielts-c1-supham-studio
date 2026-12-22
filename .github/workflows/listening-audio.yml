@@ -1,0 +1,48 @@
+name: Tạo bản ghi Listening (giọng thật)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['content/tests/**', 'tools/make_audio.py']
+  workflow_run:
+    workflows: ['Gemini + OpenRouter tạo đề tự động']
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-writer
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cài công cụ
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts
+      - name: Tạo mp3 cho phần nghe còn thiếu
+        env:
+          TTS_ENGINE: ${{ vars.TTS_ENGINE }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_VOICES: ${{ vars.ELEVEN_VOICES }}
+        run: python tools/make_audio.py
+      - name: Lưu vào kho
+        run: |
+          git config user.name "listening-audio-bot"
+          git config user.email "listening-audio-bot@users.noreply.github.com"
+          git add audio/listening
+          if git diff --cached --quiet; then echo "Không có bản ghi mới"; exit 0; fi
+          git commit -qm "Bản ghi Listening: thêm $(git diff --cached --name-only | grep -c '\.mp3$') file mp3"
+          git pull --rebase -q origin main
+          git push origin HEAD:main

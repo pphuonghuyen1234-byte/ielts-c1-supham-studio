@@ -20,7 +20,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: gemini-daily
+  group: content-writer
   cancel-in-progress: false
 
 jobs:
