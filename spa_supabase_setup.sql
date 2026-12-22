@@ -92,3 +92,41 @@ create policy "spa_progress_delete_own" on public.spa_progress for delete to aut
 -- 6) Hàm trigger chỉ chạy nội bộ, không cho gọi trực tiếp qua API
 revoke execute on function public.spa_handle_new_user() from public, anon, authenticated;
 revoke execute on function public.spa_touch_updated_at() from public, anon, authenticated;
+
+-- ===================== Trang Quản trị (thêm 22/12/2026) =====================
+create table if not exists public.spa_admins (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  added_at timestamptz not null default now()
+);
+alter table public.spa_admins enable row level security;
+create policy "spa_admins_read_own" on public.spa_admins for select to authenticated using (user_id = (select auth.uid()));
+revoke all on public.spa_admins from anon;
+grant select on public.spa_admins to authenticated;
+
+create or replace function public.spa_is_admin()
+returns boolean language sql stable security invoker set search_path = ''
+as $$ select exists (select 1 from public.spa_admins a where a.user_id = (select auth.uid())); $$;
+
+-- Chỉ trả dữ liệu khi người gọi có trong spa_admins (kiểm tra bên trong hàm)
+create or replace function public.spa_admin_users()
+returns table (id uuid, email text, full_name text, school_class text, created_at timestamptz, last_sign_in_at timestamptz,
+  progress_updated_at timestamptz, profile jsonb, last_bands jsonb, tests_done integer, xp integer, streak integer)
+language plpgsql stable security definer set search_path = '' as $$
+begin
+  if not exists (select 1 from public.spa_admins a where a.user_id = (select auth.uid())) then
+    raise exception 'not authorized' using errcode = '42501';
+  end if;
+  return query
+  select u.id, u.email::text, p.full_name, p.school_class, u.created_at, u.last_sign_in_at, g.updated_at, g.state -> 'profile',
+         case when jsonb_typeof(g.state -> 'bandHistory') = 'array' and jsonb_array_length(g.state -> 'bandHistory') > 0
+              then (g.state -> 'bandHistory') -> (jsonb_array_length(g.state -> 'bandHistory') - 1) end,
+         case when jsonb_typeof(g.state -> 'testResults') = 'object' then (select count(*)::int from jsonb_object_keys(g.state -> 'testResults')) else 0 end,
+         coalesce((g.state ->> 'xp')::int, 0), coalesce((g.state ->> 'streak')::int, 0)
+  from auth.users u left join public.spa_profiles p on p.id = u.id left join public.spa_progress g on g.user_id = u.id
+  order by u.created_at desc;
+end; $$;
+revoke execute on function public.spa_is_admin() from public, anon;
+revoke execute on function public.spa_admin_users() from public, anon;
+grant execute on function public.spa_is_admin() to authenticated;
+grant execute on function public.spa_admin_users() to authenticated;
+-- Thêm quản trị viên: insert into public.spa_admins (user_id) select id from auth.users where email = '<email>';

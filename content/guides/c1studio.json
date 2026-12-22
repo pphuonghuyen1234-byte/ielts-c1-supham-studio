@@ -1,0 +1,293 @@
+{
+ "source": "C1 Studio (đã rà soát)",
+ "updated": "2026-12-22",
+ "modules": [
+  {
+   "id": "ielts-reading",
+   "category": "exam",
+   "exam": "ielts",
+   "domain": "reading",
+   "title": "IELTS Reading: Chiến lược 7 dạng câu hỏi thường gặp",
+   "subtitle": "Matching headings, True/False/Not Given, Multiple choice, Summary, Sentence completion",
+   "duration": "40 phút",
+   "objectives": [
+    "Nhận diện 7 dạng câu hỏi thường gặp trong IELTS Reading",
+    "Áp dụng chiến lược skim/scan hiệu quả",
+    "Quản lý thời gian 60 phút cho 3 passage"
+   ],
+   "content": "<p class=\"lead\">IELTS Reading Academic gồm 3 passage, 40 câu, 60 phút, không có thời gian chép đáp án. Điểm khó nằm ở tốc độ và sự đa dạng của dạng câu hỏi — bạn không thể đọc kỹ toàn bộ bài.</p>\n<h3>1. Phân bổ thời gian</h3>\n<ul><li><b>Passage 1:</b> 15–17 phút (dễ nhất)</li>\n<li><b>Passage 2:</b> 18–20 phút</li>\n<li><b>Passage 3:</b> 22–25 phút (khó nhất)</li>\n<li>Luôn chừa 2–3 phút cuối để chuyển đáp án</li></ul>\n<h3>2. Bảy dạng câu hỏi thường gặp</h3>\n<div class=\"concept-grid\">\n<div class=\"concept\"><b>True / False / Not Given</b><span>Bài nói gì so với câu hỏi: đúng, sai, hay không có thông tin. Đọc kỹ qualifiers (always, never, all).</span></div>\n<div class=\"concept\"><b>Yes / No / Not Given</b><span>Về opinion của tác giả, không phải fact.</span></div>\n<div class=\"concept\"><b>Matching headings</b><span>Nối tiêu đề với đoạn. Làm trước tiên vì cho cái nhìn tổng quan.</span></div>\n<div class=\"concept\"><b>Matching features</b><span>Nối thông tin với người/vật/địa điểm.</span></div>\n<div class=\"concept\"><b>Sentence completion</b><span>Điền từ vào câu — phải đúng ngữ pháp và giới hạn từ.</span></div>\n<div class=\"concept\"><b>Summary completion</b><span>Điền từ/cụm từ vào đoạn tóm tắt.</span></div>\n<div class=\"concept\"><b>Multiple choice</b><span>Thường 4 lựa chọn, 1 đáp án đúng.</span></div>\n</div>\n<p>Ngoài ra đề còn có matching information, matching sentence endings, diagram label completion và short-answer questions — cách làm tương tự các dạng trên.</p>\n<h3>3. Chiến lược skim &amp; scan</h3>\n<p><b>Skim (đọc lướt):</b> đọc tiêu đề, câu đầu mỗi đoạn, câu cuối mỗi đoạn — nắm ý chính trong ~2 phút mỗi passage.</p>\n<p><b>Scan (quét):</b> dùng keyword từ câu hỏi, tìm vị trí tương ứng trong bài, đọc kỹ 2–3 câu xung quanh.</p>\n<h3>4. Bẫy thường gặp</h3>\n<ul><li><b>Paraphrase:</b> câu hỏi paraphrase từ bài — đừng tìm từ giống y nguyên.</li>\n<li><b>Qualifiers:</b> \"some\" vs \"all\", \"often\" vs \"always\" — thay đổi này biến đáp án từ True sang False.</li>\n<li><b>NOT GIVEN:</b> thông tin không có trong bài, dù bạn có biết ngoài đời.</li>\n<li><b>Từ đồng nghĩa phức tạp:</b> \"decline\" vs \"drop\" vs \"decrease\" vs \"plummet\".</li></ul>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ</div><p>Bài: \"Most students prefer online learning.\" Câu hỏi: \"All students prefer online learning.\" → <b>False</b> (most ≠ all).</p></div>",
+   "refs": [
+    "Cambridge IELTS Academic series (17, 18).",
+    "IELTS Official Practice Materials.",
+    "British Council IELTS Reading strategies."
+   ],
+   "practice": {
+    "q": "Bài viết: \"The price of electric cars has declined significantly over the past decade.\" Câu hỏi: \"Electric cars are now cheaper than they were ten years ago.\" Đáp án nào phù hợp?",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "correct": 0,
+    "explain": "\"Has declined significantly\" = \"are now cheaper than ten years ago\" → True. Đây là paraphrase trực tiếp về sự giảm giá."
+   }
+  },
+  {
+   "id": "ielts-writing",
+   "category": "exam",
+   "exam": "ielts",
+   "domain": "writing",
+   "title": "IELTS Writing: Task 1 & Task 2",
+   "subtitle": "Academic report, argumentative essay, 4 tiêu chí chấm điểm",
+   "duration": "45 phút",
+   "objectives": [
+    "Hiểu cấu trúc Task 1 (report) và Task 2 (essay)",
+    "Áp dụng 4 tiêu chí chấm điểm",
+    "Sử dụng cấu trúc câu và từ vựng Band 7+"
+   ],
+   "content": "<p class=\"lead\">IELTS Writing Academic có 2 task: Task 1 (150 từ, 20 phút) — mô tả biểu đồ/bảng/quy trình; Task 2 (250 từ, 40 phút) — essay nghị luận. Tổng 60 phút, 2/3 điểm dành cho Task 2.</p>\n<h3>1. Task 1 — Academic Report</h3>\n<ul><li><b>Introduction:</b> paraphrase đề bài (1 câu)</li>\n<li><b>Overview:</b> nêu 2 đặc điểm chính (1–2 câu) — quan trọng nhất</li>\n<li><b>Body 1 &amp; 2:</b> mô tả số liệu theo nhóm logic</li>\n<li><b>Không đưa opinion</b> (khác Task 2)</li></ul>\n<h3>2. Task 2 — Opinion / Discussion / Problem-Solution Essay</h3>\n<ul><li><b>Introduction:</b> paraphrase + thesis statement</li>\n<li><b>Body 1 &amp; 2:</b> 2 luận điểm, mỗi luận điểm có explanation + example</li>\n<li><b>Conclusion:</b> tóm tắt, không đưa ý mới</li></ul>\n<h3>3. Bốn tiêu chí chấm điểm</h3>\n<div class=\"concept-grid\">\n<div class=\"concept\"><b>Task Response / Achievement</b><span>Trả lời đầy đủ các phần của đề, có luận điểm rõ ràng.</span></div>\n<div class=\"concept\"><b>Coherence &amp; Cohesion</b><span>Mạch lạc, liên kết giữa đoạn và câu (however, therefore, moreover).</span></div>\n<div class=\"concept\"><b>Lexical Resource</b><span>Vốn từ phong phú, dùng từ chính xác, ít lặp.</span></div>\n<div class=\"concept\"><b>Grammatical Range &amp; Accuracy</b><span>Đa dạng cấu trúc, ít lỗi ngữ pháp.</span></div>\n</div>\n<h3>4. Nâng band: từ Band 6 lên Band 7+</h3>\n<ul><li><b>Nominalization:</b> \"Because people rely too much on cars, air pollution gets worse\" → \"Increased reliance on cars has worsened air pollution.\"</li>\n<li><b>Hedging:</b> dùng \"may\", \"tends to\", \"is likely to\" thay vì khẳng định tuyệt đối.</li>\n<li><b>Varied sentence structures:</b> câu đơn, câu ghép, câu phức, câu đảo.</li></ul>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ nâng band</div><p><b>Band 6.0:</b> \"I think education is important. It helps people get jobs.\"<br><b>Band 7.0:</b> \"Education plays a crucial role in enhancing employability and fostering social mobility.\"</p></div>",
+   "refs": [
+    "IELTS Official Writing Band Descriptors (public version, 2023).",
+    "Cambridge IELTS Academic series.",
+    "British Council IELTS Writing tips."
+   ],
+   "practice": {
+    "q": "Trong IELTS Writing Task 2, yếu tố nào được đánh giá cao nhất khi mở bài?",
+    "options": [
+     "Đưa ra quan điểm cá nhân ngay lập tức",
+     "Paraphrase đề bài và đưa ra thesis statement rõ ràng",
+     "Liệt kê tất cả các ý sẽ trình bày",
+     "Viết thật dài"
+    ],
+    "correct": 1,
+    "explain": "Introduction tốt cần paraphrase đề và có thesis statement rõ ràng. Liệt kê ý ở introduction làm mất đi sự mạch lạc của body."
+   }
+  },
+  {
+   "id": "toeic",
+   "category": "exam",
+   "exam": "toeic",
+   "domain": "toeic",
+   "title": "TOEIC Listening & Reading: Chiến lược tổng thể",
+   "subtitle": "Part 1–7, 990 điểm, cấu trúc và mẹo làm bài",
+   "duration": "50 phút",
+   "objectives": [
+    "Hiểu cấu trúc 7 phần TOEIC",
+    "Phân bổ thời gian hợp lý",
+    "Áp dụng mẹo làm từng phần"
+   ],
+   "content": "<p class=\"lead\">TOEIC Listening &amp; Reading gồm 200 câu, 120 phút, thang 990. Listening (Part 1–4): 100 câu — 45 phút. Reading (Part 5–7): 100 câu — 75 phút.</p>\n<h3>1. Cấu trúc 7 phần</h3>\n<div class=\"concept-grid\">\n<div class=\"concept\"><b>Part 1</b><span>Photographs — 6 câu. Chọn câu mô tả ảnh đúng.</span></div>\n<div class=\"concept\"><b>Part 2</b><span>Question–Response — 25 câu. Nghe câu hỏi → chọn câu trả lời phù hợp.</span></div>\n<div class=\"concept\"><b>Part 3</b><span>Short conversations — 39 câu.</span></div>\n<div class=\"concept\"><b>Part 4</b><span>Short talks — 30 câu.</span></div>\n<div class=\"concept\"><b>Part 5</b><span>Incomplete sentences — 30 câu (ngữ pháp + từ vựng).</span></div>\n<div class=\"concept\"><b>Part 6</b><span>Text completion — 16 câu (điền vào đoạn).</span></div>\n<div class=\"concept\"><b>Part 7</b><span>Reading comprehension — 54 câu (đơn + đôi).</span></div>\n</div>\n<h3>2. Chiến lược từng phần</h3>\n<ul><li><b>Part 1:</b> chú ý chủ ngữ số ít/số nhiều, hành động đang diễn ra hay hoàn thành.</li>\n<li><b>Part 2:</b> nghe kỹ từ để hỏi (who/what/when/where/why/how).</li>\n<li><b>Part 5–6:</b> nắm chắc từ loại (noun/verb/adj/adv), collocation, cụm từ cố định.</li>\n<li><b>Part 7:</b> đọc câu hỏi trước, sau đó skim để tìm keyword — đừng đọc kỹ toàn bài.</li></ul>\n<h3>3. Quản lý thời gian</h3>\n<p><b>Reading:</b> 75 phút cho 100 câu ≈ 45 giây/câu. Làm Part 5 trước (dễ nhất), sau đó Part 6, cuối cùng Part 7.</p>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ Part 5</div><p>\"The manager requested that all employees ___ the new safety training by Friday.\"<br>A. attend · B. attends · C. attended · D. attending → Đáp án: <b>A</b> (subjunctive mood sau \"requested that\").</p></div>",
+   "refs": [
+    "ETS TOEIC Official Test-Preparation Guide.",
+    "ETS TOEIC Listening & Reading sample tests."
+   ],
+   "practice": {
+    "q": "TOEIC Part 5: \"The company decided to ___ the launch of the new product until next quarter.\"",
+    "options": [
+     "delay",
+     "delaying",
+     "delayed",
+     "delays"
+    ],
+    "correct": 0,
+    "explain": "Sau \"to\" là động từ nguyên mẫu (infinitive). \"Decided to + base verb\" → \"to delay\"."
+   }
+  },
+  {
+   "id": "sla",
+   "category": "pedagogy",
+   "exam": null,
+   "domain": "sla",
+   "title": "Tiếp thu ngôn ngữ thứ hai: các giả thuyết nền tảng",
+   "subtitle": "Krashen, Long, Swain, Schmidt và ứng dụng lớp học",
+   "duration": "35 phút",
+   "objectives": [
+    "Trình bày được 5 giả thuyết của Krashen và phê phán chính",
+    "Phân biệt Interaction, Output, Noticing hypotheses",
+    "Chuyển hóa lý thuyết thành quyết định giảng dạy"
+   ],
+   "content": "<p class=\"lead\">SLA (Second Language Acquisition) là nền tảng lý thuyết để giáo viên ra quyết định: khi nào cung cấp input, khi nào can thiệp hình thái, khi nào sửa lỗi. Hiểu SLA giúp tránh hai cực đoan — dạy ngữ pháp thuần túy và \"thả\" người học vào giao tiếp không định hướng.</p>\n<h3>1. Năm giả thuyết của Krashen</h3>\n<div class=\"concept-grid\">\n<div class=\"concept\"><b>Acquisition–Learning</b><span>Tiếp thu tự nhiên (như trẻ em) khác với học có ý thức. Krashen cho rằng chỉ tiếp thu mới tạo ra năng lực giao tiếp thật.</span></div>\n<div class=\"concept\"><b>Monitor</b><span>Người học dùng kiến thức học được để \"giám sát\" output khi đủ thời gian.</span></div>\n<div class=\"concept\"><b>Natural Order</b><span>Thứ tự tiếp thu một số cấu trúc tương đối cố định, không phụ thuộc thứ tự dạy.</span></div>\n<div class=\"concept\"><b>Input (i+1)</b><span>Tiếp thu diễn ra khi người học nhận input dễ hiểu, hơi vượt trên trình độ hiện tại.</span></div>\n<div class=\"concept\"><b>Affective Filter</b><span>Lo lắng, tự ti, động lực thấp làm \"bộ lọc\" chặn input.</span></div>\n</div>\n<p><b>Phê phán:</b> phân biệt acquisition/learning khó kiểm chứng; \"i+1\" không định lượng được; thiếu bằng chứng thực nghiệm (McLaughlin, 1987; Lightbown &amp; Spada, 2013).</p>\n<h3>2. Ba giả thuyết bổ sung</h3>\n<p><b>Interaction Hypothesis (Long, 1996):</b> tương tác thúc đẩy tiếp thu qua <i>negotiation of meaning</i>, <i>modified interaction</i> và <i>negative feedback</i>.</p>\n<p><b>Output Hypothesis (Swain, 1985, 1995):</b> <i>pushed output</i> buộc người học kiểm chứng giả thuyết về ngôn ngữ, chú ý khoảng trống, và phản tư về hình thái.</p>\n<p><b>Noticing Hypothesis (Schmidt, 1990, 2001):</b> chú ý có ý thức tới hình thái là điều kiện cần để input trở thành intake.</p>\n<h3>3. Ứng dụng lớp học</h3>\n<ul><li><b>Input dễ hiểu, phong phú:</b> graded language, visual support.</li>\n<li><b>Cơ hội pushed output:</b> pair/group work, task có outcome rõ.</li>\n<li><b>Focus on form:</b> can thiệp hình thái ngắn, đúng lúc.</li>\n<li><b>Hạ affective filter:</b> lớp học an toàn, sửa lỗi có chọn lọc.</li></ul>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ lớp học</div><p>Giáo viên hỏi: \"Imagine you won the lottery. What would you do?\" Học sinh nói: \"If I win the lottery, I will buy a house.\" Giáo viên recast: \"Ah, if you <i>won</i> the lottery, you <i>would</i> buy a house? Nice!\" — tình huống giả định nên cần câu điều kiện loại 2.</p></div>",
+   "refs": [
+    "Krashen, S. (1985). The Input Hypothesis. Longman.",
+    "Long, M. (1996). The role of the linguistic environment in SLA.",
+    "Swain, M. (1995). Three functions of output.",
+    "Schmidt, R. (2001). Attention. In Robinson (Ed.).",
+    "Lightbown, P., & Spada, N. (2013). How Languages are Learned (4th ed.). OUP.",
+    "Ellis, R. (2008). The Study of Second Language Acquisition (2nd ed.). OUP."
+   ],
+   "practice": {
+    "q": "Trong bài nói về tình huống giả định (\"Imagine you won the lottery…\"), một học sinh lớp 10 nói: \"If I win the lottery, I will buy a house.\" Theo SLA, phản ứng nào phù hợp nhất?",
+    "options": [
+     "Ngắt lời, gạch sai và yêu cầu học sinh chép lại câu đúng 5 lần.",
+     "Không ngắt mạch nói; recast sang \"If you won…, you would buy…\" để học sinh có cơ hội chú ý tới hình thái câu điều kiện loại 2.",
+     "Kết luận học sinh chưa học bài.",
+     "Bỏ qua hoàn toàn, không phản hồi."
+    ],
+    "correct": 1,
+    "explain": "Câu của học sinh cho thấy em đang vận dụng quy tắc (hypothesis testing). Theo Noticing và Output Hypothesis, phản hồi nên tạo cơ hội chú ý tới hình thái đích mà không làm gián đoạn hay hạ thấp tự tin."
+   }
+  },
+  {
+   "id": "method",
+   "category": "pedagogy",
+   "exam": null,
+   "domain": "method",
+   "title": "CLT và TBLT: từ nguyên tắc đến thiết kế bài học",
+   "subtitle": "Communicative competence, task-based framework, so sánh với PPP",
+   "duration": "40 phút",
+   "objectives": [
+    "Giải thích được communicative competence",
+    "Trình bày khung TBLT của Willis (1996)",
+    "So sánh PPP và TBLT"
+   ],
+   "content": "<p class=\"lead\">Từ thập niên 1980, trọng tâm chuyển từ \"dạy hình thái\" sang \"dạy giao tiếp\". Hiểu CLT và TBLT giúp giáo viên thiết kế bài học có mục tiêu giao tiếp rõ ràng.</p>\n<h3>1. Communicative competence</h3>\n<p>Canale &amp; Swain (1980): <b>grammatical</b>, <b>sociolinguistic</b>, <b>strategic</b>; Canale (1983) bổ sung <b>discourse</b>. Celce-Murcia, Dörnyei &amp; Thurrell (1995) đề xuất mô hình gồm <b>discourse</b>, <b>linguistic</b>, <b>actional</b>, <b>sociocultural</b> và <b>strategic</b> competence.</p>\n<h3>2. Nguyên tắc CLT</h3>\n<ul><li><b>Meaning-focused:</b> hoạt động có mục đích giao tiếp thật.</li>\n<li><b>Fluency first:</b> ưu tiên lưu loát trước khi tinh chỉnh chính xác.</li>\n<li><b>Authentic materials:</b> ngữ liệu thật.</li>\n<li><b>Learner-centered:</b> người học là trung tâm.</li></ul>\n<h3>3. TBLT và khung Willis (1996)</h3>\n<ul><li><b>Pre-task:</b> giới thiệu chủ đề, từ vựng, ví dụ mẫu.</li>\n<li><b>Task cycle:</b> Task → Planning → Report.</li>\n<li><b>Language focus:</b> Analysis → Practice.</li></ul>\n<h3>4. PPP vs TBLT</h3>\n<div class=\"concept-grid\">\n<div class=\"concept\"><b>PPP</b><span>Presentation → Practice → Production. Chính xác trước, lưu loát sau. Bị phê phán vì giả định người học tiếp thu đúng theo thứ tự giáo viên dạy (Ellis, 2003).</span></div>\n<div class=\"concept\"><b>TBLT</b><span>Task first, language focus later. Nghĩa trước, hình thái sau.</span></div>\n</div>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ: \"Planning a school trip\"</div><p><b>Pre-task:</b> từ vựng transport, budget, itinerary. <b>Task:</b> nhóm 4 người chọn điểm đến, lập ngân sách, lịch trình. <b>Planning:</b> chuẩn bị báo cáo. <b>Report:</b> trình bày trước lớp. <b>Language focus:</b> ôn future forms, polite suggestions.</p></div>",
+   "refs": [
+    "Canale, M., & Swain, M. (1980). Applied Linguistics, 1(1), 1–47.",
+    "Canale, M. (1983). From communicative competence to communicative language pedagogy. In Richards & Schmidt (Eds.), Language and Communication. Longman.",
+    "Celce-Murcia, M., Dörnyei, Z., & Thurrell, S. (1995). Issues in Applied Linguistics, 6(2), 5–35.",
+    "Willis, J. (1996). A Framework for Task-Based Learning. Longman.",
+    "Ellis, R. (2003). Task-based Language Learning and Teaching. OUP.",
+    "Richards, J. C., & Rodgers, T. S. (2014). Approaches and Methods in Language Teaching (3rd ed.). CUP."
+   ],
+   "practice": {
+    "q": "Giáo viên thiết kế bài học: (1) giới thiệu chủ đề; (2) cung cấp từ vựng; (3) học sinh thảo luận nhóm để lên kế hoạch; (4) nhóm trình bày; (5) giáo viên tổng kết ngữ pháp. Đây là mô hình nào?",
+    "options": [
+     "PPP",
+     "TBLT (Willis)",
+     "Grammar-Translation",
+     "Audio-Lingual"
+    ],
+    "correct": 1,
+    "explain": "Trình tự Pre-task → Task cycle → Language focus đúng khung Willis (1996). Khác với PPP ở chỗ nghĩa được ưu tiên trước hình thái."
+   }
+  },
+  {
+   "id": "classroom",
+   "category": "pedagogy",
+   "exam": null,
+   "domain": "classroom",
+   "title": "CCQ, ICQ và nghệ thuật đặt câu hỏi",
+   "subtitle": "Kiểm tra hiểu nghĩa, kiểm tra hướng dẫn, thời gian chờ",
+   "duration": "30 phút",
+   "objectives": [
+    "Viết được CCQ và ICQ hiệu quả",
+    "Phân biệt display vs referential questions",
+    "Áp dụng wait time và interaction patterns"
+   ],
+   "content": "<p class=\"lead\">Phần lớn \"kiểm tra hiểu bài\" trong lớp thực ra không kiểm tra gì cả. CCQ và ICQ là hai công cụ đơn giản nhưng thay đổi chất lượng tương tác rõ rệt.</p>\n<h3>1. Vì sao \"Do you understand?\" không hiệu quả</h3>\n<p>Đây là câu hỏi yes/no. Người học có thể trả lời \"yes\" vì lịch sự, vì sợ, hoặc vì tưởng mình hiểu.</p>\n<h3>2. CCQ — Concept Checking Questions</h3>\n<ul><li>Hỏi về nghĩa, không hỏi về form.</li>\n<li>Dùng ngôn ngữ đơn giản hơn ngôn ngữ đích.</li>\n<li>Yêu cầu suy luận / tình huống.</li></ul>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ CCQ</div><p>Dạy <b>mustn't</b> vs <b>don't have to</b>:<br>• mustn't → \"Are you allowed to do it?\"<br>• don't have to → \"Is it necessary NOT to do it?\"</p></div>\n<h3>3. ICQ — Instruction Checking Questions</h3>\n<p>Kiểm tra hiểu hướng dẫn hoạt động trước khi bắt đầu. Ví dụ: giáo viên nói \"Work in pairs. Read the text and answer questions 1–5. You have 5 minutes.\" → ICQ: \"Do you work alone or in pairs?\" \"How many questions?\" \"How long?\"</p>\n<h3>4. Câu hỏi, thời gian chờ, tương tác</h3>\n<ul><li><b>Display vs referential:</b> referential tạo câu trả lời dài hơn (Long &amp; Sato, 1983).</li>\n<li><b>Wait time:</b> Rowe (1974, 1986) — chờ ít nhất 3 giây sau khi hỏi giúp câu trả lời dài và chất lượng hơn.</li>\n<li><b>Interaction patterns:</b> T-S, S-T, S-S, group, whole class.</li></ul>",
+   "refs": [
+    "Long, M., & Sato, C. (1983). Classroom foreigner talk discourse.",
+    "Rowe, M. B. (1986). Wait time. Journal of Teacher Education, 37(1), 43–50.",
+    "Nunan, D. (1991). Language Teaching Methodology. Prentice Hall.",
+    "Scrivener, J. (2011). Learning Teaching (3rd ed.). Macmillan."
+   ],
+   "practice": {
+    "q": "Giáo viên vừa giải thích \"mustn't\" và \"don't have to\". Câu hỏi nào là CCQ tốt nhất?",
+    "options": [
+     "\"Do you understand?\"",
+     "\"Is mustn't a modal verb?\"",
+     "\"If the rule says mustn't, are you allowed to do it?\"",
+     "\"Can you repeat the rule?\""
+    ],
+    "correct": 2,
+    "explain": "CCQ kiểm tra nghĩa, không kiểm tra hình thái hay hỏi yes/no chung. C yêu cầu người học chứng minh hiểu nghĩa bằng cách suy luận."
+   }
+  },
+  {
+   "id": "feedback",
+   "category": "pedagogy",
+   "exam": null,
+   "domain": "feedback",
+   "title": "Sửa lỗi và phản hồi: khung Lyster & Ranta",
+   "subtitle": "Sáu loại corrective feedback, thời điểm, tính chọn lọc",
+   "duration": "35 phút",
+   "objectives": [
+    "Nhận diện 6 loại corrective feedback",
+    "Quyết định thời điểm sửa lỗi",
+    "Áp dụng nguyên tắc selective correction"
+   ],
+   "content": "<p class=\"lead\">Sửa lỗi không phải \"bắt lỗi\". Câu hỏi đúng là: sửa cái gì, khi nào, bằng cách nào — để phản hồi thúc đẩy học chứ không làm tắt học.</p>\n<h3>1. Sáu loại corrective feedback (Lyster &amp; Ranta, 1997)</h3>\n<div class=\"concept-grid\">\n<div class=\"concept\"><b>Explicit correction</b><span>\"No, that's wrong. You should say went.\"</span></div>\n<div class=\"concept\"><b>Recast</b><span>Ngầm định dạng lại câu đúng: \"Yesterday I go...\" → \"Oh, you went to the cinema?\"</span></div>\n<div class=\"concept\"><b>Clarification request</b><span>\"Sorry, I don't understand. Can you repeat?\"</span></div>\n<div class=\"concept\"><b>Metalinguistic clue</b><span>\"Use the past tense.\"</span></div>\n<div class=\"concept\"><b>Elicitation</b><span>Dừng ở lỗi: \"Yesterday I ___?\"</span></div>\n<div class=\"concept\"><b>Repetition</b><span>Lặp lại lỗi với ngữ điệu cao: \"I goed to school?\"</span></div>\n</div>\n<h3>2. Thời điểm</h3>\n<p><b>Immediate</b> phù hợp khi đang luyện chính xác. <b>Delayed</b> phù hợp khi đang luyện lưu loát — tránh ngắt mạch và tăng affective filter.</p>\n<h3>3. Selective correction</h3>\n<p>Không sửa mọi lỗi. Ưu tiên: lỗi thường gặp, lỗi cản trở giao tiếp, hoặc hình thái đang trong trọng tâm bài học.</p>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ</div><p>Học sinh nói: \"Yesterday I go to the cinema.\" Giáo viên recast: \"Oh, you went to the cinema? What did you see?\" — không nói \"sai rồi\", không ngắt mạch.</p></div>",
+   "refs": [
+    "Lyster, R., & Ranta, L. (1997). Corrective feedback and learner uptake. SSLA, 19(1), 37–66.",
+    "Thornbury, S. (1999). How to Teach Grammar. Longman.",
+    "Scrivener, J. (2011). Learning Teaching (3rd ed.). Macmillan.",
+    "Ellis, R. (2009). Corrective feedback and teacher development. L2 Journal, 1(1), 3–18."
+   ],
+   "practice": {
+    "q": "Học sinh nói: \"Yesterday I go to the cinema.\" Giáo viên đáp: \"Oh, you went to the cinema? What did you see?\" Đây là loại corrective feedback nào?",
+    "options": [
+     "Explicit correction",
+     "Recast",
+     "Clarification request",
+     "Metalinguistic clue"
+    ],
+    "correct": 1,
+    "explain": "Giáo viên ngầm định dạng lại câu đúng (\"went\") mà không nói \"sai rồi\" — đó là recast. Loại phổ biến nhất trong lớp học."
+   }
+  },
+  {
+   "id": "assessment",
+   "category": "pedagogy",
+   "exam": null,
+   "domain": "assessment",
+   "title": "Đánh giá vì học tập: formative, valid, reliable",
+   "subtitle": "Các loại đánh giá, validity–reliability, washback, rubric",
+   "duration": "35 phút",
+   "objectives": [
+    "Phân biệt formative, summative, diagnostic, proficiency",
+    "Giải thích validity, reliability, washback",
+    "Thiết kế rubric analytic"
+   ],
+   "content": "<p class=\"lead\">Đánh giá không chỉ để cho điểm. Đánh giá tốt cung cấp thông tin để giáo viên điều chỉnh dạy và người học điều chỉnh học.</p>\n<h3>1. Các loại đánh giá</h3>\n<div class=\"concept-grid\">\n<div class=\"concept\"><b>Formative</b><span>Đánh giá vì học tập — trong quá trình, phản hồi liên tục.</span></div>\n<div class=\"concept\"><b>Summative</b><span>Đánh giá tổng kết — cuối khóa, cho điểm.</span></div>\n<div class=\"concept\"><b>Diagnostic</b><span>Chẩn đoán — xác định điểm mạnh/yếu theo lĩnh vực.</span></div>\n<div class=\"concept\"><b>Proficiency</b><span>Đo năng lực tổng quát (vd. IELTS).</span></div>\n</div>\n<h3>2. Validity và Reliability</h3>\n<p><b>Validity</b>: đo đúng thứ cần đo. Gồm construct, content, face, criterion validity. <b>Reliability</b>: kết quả ổn định qua các lần đo.</p>\n<h3>3. Washback</h3>\n<p>Ảnh hưởng của đánh giá lên dạy và học. Có thể tích cực hoặc tiêu cực (teaching to the test).</p>\n<h3>4. Rubric</h3>\n<p><b>Holistic rubric:</b> một thang tổng thể. <b>Analytic rubric:</b> tách từng tiêu chí. IELTS band descriptors là ví dụ công khai.</p>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ rubric</div><p>Writing Task 2 — \"Task Response\": Band 7 = \"addresses all parts of the task; presents a clear position throughout\".</p></div>",
+   "refs": [
+    "Brown, H. D., & Abeywickrama, P. (2010). Language Assessment (2nd ed.). Pearson.",
+    "Hughes, A. (2003). Testing for Language Teachers (2nd ed.). CUP.",
+    "IELTS. (2023). IELTS Writing and Speaking Band Descriptors.",
+    "Black, P., & Wiliam, D. (1998). Assessment and classroom learning. Assessment in Education, 5(1), 7–74."
+   ],
+   "practice": {
+    "q": "Giáo viên cho học sinh làm bài kiểm tra giữa kỳ để điều chỉnh kế hoạch dạy 4 tuần tới. Đây là loại đánh giá nào?",
+    "options": [
+     "Summative",
+     "Formative",
+     "Proficiency",
+     "Placement"
+    ],
+    "correct": 1,
+    "explain": "Mục đích là điều chỉnh dạy/học trong quá trình → formative. Summative dùng tổng kết; proficiency đo năng lực tổng quát; placement xếp lớp."
+   }
+  },
+  {
+   "id": "reflection",
+   "category": "pedagogy",
+   "exam": null,
+   "domain": "reflection",
+   "title": "Phản tư nghề nghiệp: Kolb, Gibbs, Brookfield",
+   "subtitle": "Học qua trải nghiệm, vòng phản tư, bốn lăng kính, action research",
+   "duration": "30 phút",
+   "objectives": [
+    "Áp dụng chu trình Kolb / Gibbs",
+    "Sử dụng bốn lăng kính của Brookfield",
+    "Thiết kế một chu trình action research nhỏ"
+   ],
+   "content": "<p class=\"lead\">Giáo viên không phát triển bằng cách \"có thêm kinh nghiệm\" mà bằng cách phản tư về kinh nghiệm đó.</p>\n<h3>1. Chu trình Kolb (1984)</h3>\n<ol><li><b>Concrete experience:</b> trải nghiệm cụ thể.</li>\n<li><b>Reflective observation:</b> quan sát, ghi lại.</li>\n<li><b>Abstract conceptualization:</b> rút ra khái niệm.</li>\n<li><b>Active experimentation:</b> thử nghiệm.</li></ol>\n<h3>2. Chu trình Gibbs (1988)</h3>\n<p>Description → Feelings → Evaluation → Analysis → Conclusion → Action plan.</p>\n<h3>3. Bốn lăng kính của Brookfield (1995, 2017)</h3>\n<ul><li><b>Autobiographical lens:</b> nhìn lại chính mình với tư cách người học.</li>\n<li><b>Students' eyes:</b> thu thập phản hồi từ người học.</li>\n<li><b>Colleagues' experiences:</b> đồng nghiệp quan sát, trao đổi.</li>\n<li><b>Theoretical literature:</b> đọc lý thuyết để soi thực hành.</li></ul>\n<h3>4. Action research</h3>\n<p>Chu trình plan → act → observe → reflect, lặp lại. Giáo viên đặt câu hỏi về một vấn đề cụ thể trong lớp, thu thập dữ liệu, thử giải pháp, đánh giá, điều chỉnh.</p>\n<div class=\"example-box\"><div class=\"eb-label\">Ví dụ phản tư</div><p>\"Hôm nay mình hỏi 12 câu, 10 câu là display questions. Học sinh trả lời ngắn. Mình sẽ thử 5 referential questions ở tiết sau.\"</p></div>",
+   "refs": [
+    "Kolb, D. A. (1984). Experiential Learning. Prentice Hall.",
+    "Gibbs, G. (1988). Learning by Doing. Further Education Unit.",
+    "Brookfield, S. D. (2017). Becoming a Critically Reflective Teacher (2nd ed.). Jossey-Bass.",
+    "Schön, D. A. (1983). The Reflective Practitioner. Basic Books."
+   ],
+   "practice": {
+    "q": "Sau tiết dạy, giáo viên viết: \"Hôm nay mình hỏi 12 câu, 10 câu là display questions. Học sinh trả lời ngắn. Mình sẽ thử 5 referential questions ở tiết sau.\" Đây là ví dụ của:",
+    "options": [
+     "Summative assessment",
+     "Action research / reflective practice",
+     "Lesson planning",
+     "Placement testing"
+    ],
+    "correct": 1,
+    "explain": "Giáo viên quan sát thực hành của mình, phân tích dữ liệu (số câu hỏi), đặt hành động cho tiết sau — chu trình plan–act–observe–reflect."
+   }
+  }
+ ]
+}

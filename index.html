@@ -3,68 +3,85 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IELTS C1 × Sư phạm Anh Studio — Redesigned Edition</title>
+  <title>C1 STUDIO · Ôn thi Tiếng Anh &amp; Sư phạm Anh</title>
+  <meta name="theme-color" content="#174C4C" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     /* =====================================================================
        1. DESIGN TOKENS & DUAL THEME SYSTEM
        ===================================================================== */
     :root {
-      --bg: #FAF7F2;
+      /* Bảng màu C1 Studio: kem · hồng phấn · xanh ngọc */
+      --bg: #FFF8F1;
       --card: #FFFFFF;
-      --surface: #F3EFE8;
+      --surface: #FBF1E7;
       --sidebar-bg: #FFFFFF;
-      --primary: #2F7D6B;
-      --primary-hover: #256657;
-      --primary-soft: #E6F2EF;
-      --secondary: #4A7C8C;
-      --rose: #D8A7A7;
-      --rose-soft: #FBF1F1;
-      --rose-ink: #8C4E4E;
-      --amber: #E9B872;
-      --amber-soft: #FCF5E8;
-      --gold: #B8862F;
-      --ink: #24302D;
-      --muted: #63736F;
-      --border: rgba(36, 48, 45, 0.09);
-      --border-strong: rgba(47, 125, 107, 0.24);
-      --shadow-sm: 0 2px 10px rgba(36, 48, 45, 0.04);
-      --shadow-md: 0 10px 28px rgba(36, 48, 45, 0.055);
-      --shadow-lg: 0 18px 42px rgba(36, 48, 45, 0.12);
+      --primary: #168C88;
+      --primary-hover: #0F6F6B;
+      --primary-soft: #E2F3EF;
+      --secondary: #174C4C;
+      --deep: #174C4C;
+      --rose: #E19397;
+      --rose-soft: #F8E5E4;
+      --rose-ink: #8E4048;
+      --amber: #F5D98E;
+      --amber-soft: #FDF3D9;
+      --gold: #7E6218;
+      --ink: #49343D;
+      --muted: #6B5560;
+      --border: rgba(73, 52, 61, 0.10);
+      --border-strong: rgba(22, 140, 136, 0.28);
+      --shadow-sm: 0 1px 2px rgba(73, 52, 61, 0.05);
+      --shadow-md: 0 1px 2px rgba(73, 52, 61, 0.04), 0 10px 24px -16px rgba(73, 52, 61, 0.45);
+      --shadow-lg: 0 2px 4px rgba(73, 52, 61, 0.04), 0 18px 40px -22px rgba(73, 52, 61, 0.55);
+      --hero-grad: linear-gradient(128deg, #FFF8F1 0%, #FDF1E6 34%, #F8E5E4 72%, #E7F4F1 100%);
+      --heading: #174C4C;
+      --topbar-bg: rgba(255, 253, 250, 0.92);
+      --toast-bg: #174C4C;
       --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
       --radius-pill: 999px;
       --sidebar-w: 248px;
-      --paper-line: rgba(47, 125, 107, 0.14);
-      --font-head: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --paper-line: rgba(22, 140, 136, 0.14);
+      --font-head: 'Inter', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
       --transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
+    /* Chế độ tối (giữ tên "mist" để không mất cài đặt cũ của người dùng) */
     [data-theme="mist"] {
-      --bg: #F1F6F8;
-      --card: #FFFFFF;
-      --surface: #E6EFF3;
-      --sidebar-bg: #F9FCFD;
-      --primary: #2F7D6B;
-      --primary-hover: #246556;
-      --primary-soft: #E1F0EC;
-      --secondary: #4A7C8C;
-      --rose: #D8A7A7;
-      --rose-soft: #FAF0F0;
-      --rose-ink: #8C4E4E;
-      --amber: #E9B872;
-      --amber-soft: #FBF4E6;
-      --gold: #A97A28;
-      --ink: #1E2D33;
-      --muted: #5C6F76;
-      --border: rgba(30, 45, 51, 0.09);
-      --border-strong: rgba(74, 124, 140, 0.24);
-      --paper-line: rgba(74, 124, 140, 0.15);
+      --bg: #161012;
+      --card: #1F171A;
+      --surface: #2A2024;
+      --sidebar-bg: #1B1416;
+      --primary: #1BA09A;
+      --primary-hover: #6CC5BF;
+      --primary-soft: #1B3A38;
+      --secondary: #9EE0DA;
+      --deep: #B8E6E2;
+      --rose: #F0A8AE;
+      --rose-soft: #3A2528;
+      --rose-ink: #F5B0B5;
+      --amber: #F5D98E;
+      --amber-soft: #3A3220;
+      --gold: #F5D98E;
+      --ink: #F5EDE8;
+      --muted: #C4B5BC;
+      --border: rgba(245, 237, 232, 0.10);
+      --border-strong: rgba(108, 197, 191, 0.32);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 24px -16px rgba(0, 0, 0, 0.7);
+      --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.3), 0 18px 40px -22px rgba(0, 0, 0, 0.8);
+      --hero-grad: linear-gradient(128deg, #1F171A 0%, #251C20 40%, #2C1F22 72%, #1B2E2C 100%);
+      --heading: #B8E6E2;
+      --topbar-bg: rgba(22, 16, 18, 0.94);
+      --toast-bg: #2B5C5A;
+      --paper-line: rgba(108, 197, 191, 0.16);
     }
+    [data-theme="mist"] { color-scheme: dark; }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -79,6 +96,7 @@
     }
 
     h1, h2, h3, h4, .font-head { font-family: var(--font-head); letter-spacing: -0.02em; }
+    .card-title { color: var(--heading); }
     button, input, select, textarea { font-family: inherit; color: inherit; }
     button { cursor: pointer; border: none; background: none; }
 
@@ -116,14 +134,14 @@
       width: 40px;
       height: 40px;
       border-radius: 12px;
-      background: var(--primary);
-      color: #fff;
+      background: linear-gradient(150deg, #FBEBBE, #F5D98E);
+      color: #174C4C;
       display: grid;
       place-items: center;
       font-family: var(--font-head);
       font-weight: 800;
       font-size: 16px;
-      box-shadow: 0 6px 16px rgba(47, 125, 107, 0.22);
+      box-shadow: 0 6px 16px rgba(22, 140, 136, 0.28);
       flex-shrink: 0;
     }
     .brand-text strong {
@@ -165,7 +183,7 @@
     .side-btn.active {
       background: var(--primary);
       color: #fff;
-      box-shadow: 0 6px 16px rgba(47, 125, 107, 0.22);
+      box-shadow: 0 6px 16px rgba(22, 140, 136, 0.28);
     }
     .nav-badge {
       margin-left: auto;
@@ -226,7 +244,7 @@
       position: sticky;
       top: 0;
       z-index: 30;
-      background: rgba(250, 247, 242, 0.88);
+      background: var(--topbar-bg);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
@@ -237,7 +255,7 @@
       gap: 14px;
       flex-wrap: wrap;
     }
-    [data-theme="mist"] .topbar { background: rgba(241, 246, 248, 0.88); }
+    [data-theme="mist"] .topbar { background: var(--topbar-bg); }
 
     .top-greeting strong {
       display: block;
@@ -416,10 +434,10 @@
       transition: all var(--transition);
       white-space: nowrap;
     }
-    .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 5px 14px rgba(47, 125, 107, 0.2); }
+    .btn-primary { background: linear-gradient(135deg, #1BA09A, #168C88 55%, #147C79); color: #fff; box-shadow: 0 5px 14px rgba(22, 140, 136, 0.35); }
     .btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); }
     .btn-soft { background: var(--primary-soft); color: var(--primary); }
-    .btn-soft:hover { background: rgba(47, 125, 107, 0.16); }
+    .btn-soft:hover { background: rgba(22, 140, 136, 0.16); }
     .btn-outline { background: var(--card); border: 1px solid var(--border); color: var(--ink); }
     .btn-outline:hover { border-color: var(--border-strong); color: var(--primary); }
     .btn-amber { background: var(--amber-soft); border: 1px solid rgba(233, 184, 114, 0.55); color: var(--gold); }
@@ -443,11 +461,11 @@
     .badge-slate { background: rgba(74, 124, 140, 0.12); color: var(--secondary); }
 
     .progress-track { width: 100%; height: 8px; background: var(--surface); border-radius: var(--radius-pill); overflow: hidden; }
-    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--primary), #4FA38F); border-radius: var(--radius-pill); transition: width 0.4s ease; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, #1BA09A, #168C88); border-radius: var(--radius-pill); transition: width 0.4s ease; }
 
     /* Focus Queue Banner */
     .focus-banner {
-      background: linear-gradient(135deg, #2F7D6B 0%, #245F51 100%);
+      background: linear-gradient(135deg, #1FA39D 0%, #174C4C 100%);
       color: #fff;
       border-radius: var(--radius-lg);
       padding: 20px 24px;
@@ -456,7 +474,7 @@
       justify-content: space-between;
       gap: 18px;
       flex-wrap: wrap;
-      box-shadow: 0 12px 28px rgba(47, 125, 107, 0.2);
+      box-shadow: 0 12px 28px rgba(22, 140, 136, 0.35);
     }
     .focus-banner h2 { font-size: 18px; font-weight: 800; margin-bottom: 4px; }
     .focus-banner p { font-size: 13px; opacity: 0.9; }
@@ -471,7 +489,7 @@
       font-weight: 600;
       transition: all var(--transition);
     }
-    .focus-chip:hover { background: #fff; color: var(--primary); }
+    .focus-chip:hover { background: var(--card); color: var(--primary); }
 
     /* Mastery Ring & Countdown */
     .goal-top { display: flex; align-items: center; gap: 18px; margin-bottom: 12px; }
@@ -492,7 +510,7 @@
     .step-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
     .step-pill { padding: 8px 6px; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid transparent; text-align: center; font-size: 11.5px; font-weight: 600; color: var(--muted); }
     .step-pill.active { background: var(--primary-soft); border-color: var(--border-strong); color: var(--primary); }
-    .step-pill.done { background: rgba(47, 125, 107, 0.08); color: var(--primary); }
+    .step-pill.done { background: rgba(22, 140, 136, 0.10); color: var(--primary); }
     .timer-display { text-align: center; padding: 14px 12px; background: var(--surface); border-radius: var(--radius-md); margin-bottom: 12px; }
     .timer-clock { font-family: var(--font-head); font-size: 40px; font-weight: 800; color: var(--ink); line-height: 1.05; font-variant-numeric: tabular-nums; }
     .timer-desc { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
@@ -584,7 +602,7 @@
     .overall-num strong { display: block; font-family: var(--font-head); font-size: 40px; font-weight: 800; color: var(--primary); line-height: 1; font-variant-numeric: tabular-nums; }
     .overall-num span { display: block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-top: 4px; }
     .overall-calc { font-size: 12.5px; line-height: 1.6; grid-column: 1 / -1; border-top: 1px solid var(--border-strong); padding-top: 10px; }
-    .overall-num.cam strong { color: #006B8F; }
+    .overall-num.cam strong { color: var(--secondary); }
     .overall-num small { display: block; font-size: 11px; font-weight: 600; color: var(--ink); margin-top: 3px; }
     .cam-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
     .overall-calc code { font-family: ui-monospace, monospace; font-size: 12px; background: var(--card); padding: 2px 6px; border-radius: 6px; }
@@ -687,12 +705,12 @@
     .flash-card { position: relative; width: 100%; min-height: 300px; transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); cursor: pointer; }
     .flash-card.flipped { transform: rotateY(180deg); }
     .flash-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-md); display: flex; flex-direction: column; justify-content: space-between; }
-    .flash-back { transform: rotateY(180deg); background: linear-gradient(155deg, #FFFFFF 0%, #EFF8F5 100%); border-color: var(--border-strong); }
+    .flash-back { transform: rotateY(180deg); background: linear-gradient(155deg, var(--card) 0%, var(--primary-soft) 100%); border-color: var(--border-strong); }
     .flash-word { font-family: var(--font-head); font-size: clamp(22px, 3vw, 30px); font-weight: 800; text-align: center; margin: 14px 0; }
 
     .quiz-opt { width: 100%; text-align: left; padding: 13px 15px; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--border); font-size: 13.5px; font-weight: 500; display: flex; gap: 10px; align-items: flex-start; transition: all var(--transition); }
     .quiz-opt:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-soft); }
-    .quiz-opt.correct { background: var(--primary-soft); border-color: var(--primary); color: #195346; }
+    .quiz-opt.correct { background: var(--primary-soft); border-color: var(--primary); color: var(--ink); }
     .quiz-opt.wrong { background: var(--rose-soft); border-color: var(--rose); color: var(--rose-ink); }
 
     .form-grid { display: grid; grid-template-columns: 120px 1fr 1fr 145px auto; gap: 10px; margin-bottom: 14px; }
@@ -703,8 +721,8 @@
     .error-item { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 12px 14px; background: var(--surface); border-radius: var(--radius-md); border: 1px solid var(--border); }
     .error-item.resolved { opacity: 0.6; }
 
-    .lined-paper { width: 100%; min-height: 220px; padding: 14px 16px; border-radius: var(--radius-md); border: 1px solid var(--border); background-color: #FFFEFA; background-image: linear-gradient(to bottom, transparent 29px, var(--paper-line) 30px); background-size: 100% 30px; line-height: 30px; font-size: 14px; resize: vertical; outline: none; }
-    [data-theme="mist"] .lined-paper { background-color: #FBFDFE; }
+    .lined-paper { width: 100%; min-height: 220px; padding: 14px 16px; border-radius: var(--radius-md); border: 1px solid var(--border); background-color: var(--card); background-image: linear-gradient(to bottom, transparent 29px, var(--paper-line) 30px); background-size: 100% 30px; line-height: 30px; font-size: 14px; resize: vertical; outline: none; }
+
 
     /* =====================================================================
        6. EXAM SIMULATOR OVERLAY (IELTS & CAMBRIDGE)
@@ -769,10 +787,87 @@
     /* =====================================================================
        7. MODALS, TOAST, CONFETTI
        ===================================================================== */
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(24, 34, 32, 0.44); backdrop-filter: blur(5px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 80; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(23, 76, 76, 0.55); backdrop-filter: blur(5px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 80; }
     .modal-backdrop.open { display: flex; }
     .modal-box { width: 100%; max-width: 680px; max-height: 92vh; overflow-y: auto; background: var(--card); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-lg); border: 1px solid var(--border); }
     .modal-box.narrow { max-width: 520px; }
+    /* ===== C1 STUDIO: trang giới thiệu, thiết lập lộ trình, cẩm nang, quản trị ===== */
+    .gate, .ob-shell { position: fixed; inset: 0; z-index: 85; background: var(--bg); overflow-y: auto; display: none; }
+    .gate.open, .ob-shell.open { display: block; }
+    .ob-shell { z-index: 86; }
+    .gate-top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 12px; padding: 12px 24px; background: var(--topbar-bg); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .gate-top .brand { border: 0; padding: 0; margin: 0; }
+    .gate-top .gt-actions { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+    .gate-main { max-width: 1080px; margin: 0 auto; padding: 28px 24px 60px; }
+    .c1-hero { position: relative; overflow: hidden; border-radius: 26px; padding: 40px 36px; background: radial-gradient(520px 320px at 92% 12%, rgba(245, 217, 142, 0.45), transparent 62%), radial-gradient(420px 300px at 4% 92%, rgba(226, 243, 239, 0.6), transparent 66%), var(--hero-grad); border: 1px solid var(--border); box-shadow: var(--shadow-lg); }
+    .c1-hero h1 { font-size: 36px; font-weight: 800; color: var(--heading); max-width: 640px; line-height: 1.15; }
+    .c1-hero h1 em { font-style: normal; color: #C96F74; }
+    .c1-hero p { margin-top: 14px; font-size: 16px; color: var(--muted); max-width: 580px; }
+    .c1-hero .hero-actions { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+    .hero-meta { display: flex; gap: 26px; margin-top: 24px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+    .hero-meta b { display: block; font-size: 20px; font-weight: 800; color: var(--heading); }
+    .c1-eyebrow { display: inline-flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 10px; }
+    .c1-eyebrow i { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); }
+    .c1-grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+    .c1-feature { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 20px; box-shadow: var(--shadow-sm); }
+    .c1-feature .fi { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 12px; font-size: 19px; }
+    .fi.teal { background: var(--primary-soft); } .fi.rose { background: var(--rose-soft); } .fi.butter { background: var(--amber-soft); }
+    .c1-feature h3 { font-size: 15px; margin-bottom: 6px; } .c1-feature p { font-size: 13px; color: var(--muted); }
+    .guide-card { display: flex; flex-direction: column; gap: 8px; padding: 18px; border-radius: var(--radius-lg); background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow-md); text-align: left; cursor: pointer; transition: transform 0.15s ease; width: 100%; }
+    .guide-card:hover { transform: translateY(-2px); }
+    .guide-card h4 { font-size: 15px; color: var(--ink); line-height: 1.3; }
+    .guide-card .gc-sub { font-size: 12.5px; color: var(--muted); }
+    .guide-card .gc-meta { font-size: 11.5px; color: var(--muted); margin-top: auto; }
+    .gc-tag { align-self: flex-start; padding: 3px 10px; border-radius: 999px; font-size: 10.5px; font-weight: 700; background: var(--amber-soft); color: var(--gold); }
+    .gc-tag.done { background: var(--primary-soft); color: var(--primary); }
+    .ob-main { max-width: 820px; margin: 0 auto; padding: 26px 24px 80px; }
+    .ob-steps { display: flex; align-items: center; gap: 8px; margin-bottom: 22px; flex-wrap: wrap; }
+    .ob-step { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: var(--muted); }
+    .ob-step .ob-dot { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 1.5px solid var(--border); font-weight: 800; }
+    .ob-step.active { color: var(--ink); } .ob-step.active .ob-dot { background: var(--deep); color: var(--bg); border-color: transparent; }
+    .ob-step.done .ob-dot { background: var(--primary); color: #fff; border-color: transparent; }
+    .ob-step .ob-line { width: 22px; height: 1.5px; background: var(--border); }
+    .ob-title { font-size: 26px; font-weight: 800; color: var(--heading); margin-bottom: 8px; }
+    .ob-sub { font-size: 15px; color: var(--muted); margin-bottom: 22px; max-width: 620px; }
+    .ob-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .ob-choice { padding: 20px; border-radius: var(--radius-lg); background: var(--card); border: 1.5px solid var(--border); text-align: left; display: flex; flex-direction: column; gap: 8px; min-height: 170px; box-shadow: var(--shadow-sm); transition: border-color 0.15s ease, transform 0.15s ease; }
+    .ob-choice:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .ob-choice.selected { border-color: var(--primary); background: var(--primary-soft); }
+    .ob-choice h3 { font-size: 16px; } .ob-choice p { font-size: 13px; color: var(--muted); flex: 1; }
+    .ob-choice .meta { font-size: 11.5px; font-weight: 700; color: var(--primary); letter-spacing: 0.03em; }
+    .ob-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px; box-shadow: var(--shadow-md); margin-bottom: 16px; }
+    .ob-cert { padding: 13px 12px; border-radius: 12px; background: var(--surface); border: 1.5px solid var(--border); text-align: left; display: flex; flex-direction: column; gap: 3px; }
+    .ob-cert.selected { border-color: var(--primary); background: var(--primary-soft); }
+    .ob-cert b { font-size: 13px; } .ob-cert span { font-size: 11px; color: var(--muted); }
+    .ob-err { font-size: 12.5px; color: var(--rose-ink); margin-top: 6px; font-weight: 500; }
+    .ob-note { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--amber-soft); color: var(--gold); font-size: 12.5px; }
+    .level-badge { width: 104px; height: 104px; border-radius: 26px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: linear-gradient(150deg, #FBEBBE, #F5D98E); color: #174C4C; box-shadow: 0 12px 28px -14px rgba(245, 217, 142, 1); }
+    .level-badge b { font-size: 32px; font-weight: 800; line-height: 1; } .level-badge span { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75; margin-top: 5px; }
+    .result-hero { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 24px; border-radius: 26px; background: var(--hero-grad); border: 1px solid var(--border); box-shadow: var(--shadow-lg); margin-bottom: 16px; }
+    .result-hero h2 { font-size: 22px; font-weight: 800; color: var(--heading); } .result-hero p { margin-top: 6px; font-size: 14px; color: var(--muted); }
+    .guide-body .lead { font-size: 15px; color: var(--muted); font-style: italic; border-left: 3px solid var(--primary); padding-left: 14px; margin-bottom: 14px; }
+    .guide-body h3 { font-size: 16.5px; color: var(--heading); margin: 18px 0 8px; }
+    .guide-body p { margin-bottom: 10px; } .guide-body ul, .guide-body ol { margin: 0 0 12px 20px; } .guide-body li { margin-bottom: 5px; }
+    .guide-body b { color: var(--heading); }
+    .concept-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 10px 0 14px; }
+    .concept { padding: 12px 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+    .concept b { display: block; font-size: 12.5px; margin-bottom: 3px; } .concept span { font-size: 12.5px; color: var(--muted); }
+    .example-box { padding: 14px 16px; border-radius: 0; background: var(--rose-soft); border-left: 3px solid var(--rose); margin: 12px 0; }
+    .example-box .eb-label { font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rose-ink); margin-bottom: 5px; }
+    .example-box p { font-size: 13px; margin: 0; }
+    .pb-option { display: flex; gap: 11px; padding: 12px 14px; border-radius: 12px; background: var(--surface); border: 1.5px solid var(--border); text-align: left; font-size: 13.5px; width: 100%; }
+    .pb-option.correct { border-color: var(--primary); background: var(--primary-soft); } .pb-option.wrong { border-color: var(--rose); background: var(--rose-soft); }
+    .pb-option .k { width: 24px; height: 24px; border-radius: 7px; flex-shrink: 0; display: grid; place-items: center; font-size: 12px; font-weight: 800; background: var(--card); border: 1px solid var(--border); }
+    .admin-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .admin-table th, .admin-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .admin-table th { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    @media (max-width: 820px) {
+      .c1-grid3, .ob-grid2, .concept-grid { grid-template-columns: minmax(0, 1fr); }
+      .c1-hero { padding: 26px 20px; } .c1-hero h1 { font-size: 27px; }
+      .gate-top { padding: 10px 14px; } .gate-top .brand-text span { display: none; }
+      .gate-main, .ob-main { padding: 18px 14px 60px; }
+    }
+
     .modal-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 12px 0; }
     .slider-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; background: var(--surface); padding: 13px; border-radius: var(--radius-md); margin: 10px 0; }
     .slider-item label { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; margin-bottom: 4px; }
@@ -782,7 +877,7 @@
     .weak-chip.active { background: var(--rose-soft); border-color: var(--rose); color: var(--rose-ink); }
 
     .toast-wrap { position: fixed; right: 18px; bottom: 24px; z-index: 150; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
-    .toast { background: var(--ink); color: #fff; padding: 10px 15px; border-radius: var(--radius-pill); font-size: 12.5px; font-weight: 600; box-shadow: var(--shadow-lg); }
+    .toast { background: var(--toast-bg); color: #fff; padding: 10px 15px; border-radius: var(--radius-pill); font-size: 12.5px; font-weight: 600; box-shadow: var(--shadow-lg); }
     .confetti-piece { position: fixed; top: -12px; width: 9px; height: 14px; border-radius: 2px; z-index: 160; pointer-events: none; animation: confettiFall 2s linear forwards; }
     @keyframes confettiFall { to { transform: translateY(105vh) rotate(560deg); opacity: 0; } }
 
@@ -833,8 +928,8 @@
       <a href="#dashboard" class="brand" id="brand-home">
         <div class="brand-mark">C1</div>
         <div class="brand-text">
-          <strong>IELTS C1 Studio</strong>
-          <span>Sư phạm Anh Edition</span>
+          <strong>C1 STUDIO</strong>
+          <span>Ôn thi Tiếng Anh &amp; Sư phạm</span>
         </div>
       </a>
 
@@ -864,6 +959,10 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
           <span>6. Hồ sơ của tôi</span>
         </button>
+        <button class="side-btn" data-tab="admin" id="side-admin" style="display:none;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/></svg>
+          <span>Quản trị</span>
+        </button>
       </nav>
 
       <div class="sidebar-footer">
@@ -891,7 +990,7 @@
         <div class="top-actions">
           <span class="status-pill jade" id="header-band-pill">IELTS 6.0 → 7.5</span>
           <span class="status-pill amber" id="header-xp">★ 0 XP · 1 ngày</span>
-          <button class="icon-btn" id="theme-toggle" title="Đổi giao diện">●<span class="lbl"> <span id="theme-label">Giấy ấm</span></span></button>
+          <button class="icon-btn" id="theme-toggle" title="Đổi giao diện">●<span class="lbl"> <span id="theme-label">Sáng</span></span></button>
           <button class="sync-chip" id="top-sync-chip" type="button" title="Tài khoản & đồng bộ"><span class="sync-dot"></span><span class="lbl" id="top-sync-label">Chưa đăng nhập</span></button>
         </div>
       </header>
@@ -1351,6 +1450,10 @@
         <!-- =============================================================
              TAB 6: HỒ SƠ CỦA TÔI (HỌC LỰC · TIẾN ĐỘ · SỔ LỖI · TÀI KHOẢN)
              ============================================================= -->
+        <section class="tab-pane" id="tab-admin">
+          <div id="admin-root"><div class="card-soft">Đang tải…</div></div>
+        </section>
+
         <section class="tab-pane" id="tab-profile">
           <article class="card" style="margin-bottom:16px; height:auto;">
             <div class="profile-head" style="margin-bottom:0;">
@@ -1371,6 +1474,7 @@
           </div>
 
           <div class="sub-pane active" id="sub-perf">
+            <div id="level-card"></div>
             <div class="grid-2">
               <article class="card">
                 <div class="card-header">
@@ -1552,7 +1656,7 @@
       </div>
       <div class="card-soft" style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:12px; background:var(--primary-soft); border-color:var(--border-strong);">
         <div>
-          <strong style="font-size:13px; color:var(--primary);">Cách chính xác nhất: làm bài kiểm tra</strong>
+          <strong style="font-size:13px; color:var(--primary);">Cách chính xác nhất: làm bài kiểm tra</strong> <button type="button" class="btn btn-outline btn-sm" id="diag-cert-btn" style="margin-left:6px;">Đã có chứng chỉ? Nhập điểm</button>
           <div style="font-size:12px; color:var(--muted);">Bài kiểm tra nhanh 4 kỹ năng (~15 phút) để xếp lộ trình. Muốn đo kỹ hơn, làm một đề trong Ôn luyện › Bộ đề — điểm tự cập nhật vào hồ sơ.</div>
         </div>
         <button class="btn btn-primary btn-sm" type="button" id="open-placement-btn">⚡ Kiểm tra 4 kỹ năng</button>
@@ -1679,6 +1783,7 @@
   <!-- Auth Modal: đăng nhập / tạo tài khoản / quên mật khẩu / đặt mật khẩu mới -->
   <div class="modal-backdrop" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" style="z-index:95;">
     <div class="modal-box narrow">
+      <div class="result-hero" style="padding:16px 18px; margin-bottom:14px; gap:12px;"><div class="brand-mark">C1</div><div><strong style="color:var(--heading); font-size:15px;">C1 STUDIO</strong><div style="font-size:12.5px; color:var(--muted);">Lưu tiến độ, trình độ và chứng chỉ trên mọi thiết bị.</div></div></div>
       <div class="card-header" style="margin-bottom:8px;">
         <div>
           <div class="card-eyebrow">Tài khoản</div>
@@ -1722,6 +1827,67 @@
     <div class="tp-body"><div class="tp-inner" id="tp-inner"></div></div>
   </div>
 
+
+  <!-- Trang giới thiệu cho khách -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Giới thiệu C1 Studio">
+    <header class="gate-top"><div class="brand"><div class="brand-mark">C1</div><div class="brand-text"><strong>C1 STUDIO</strong><span>Ôn thi Tiếng Anh &amp; Sư phạm</span></div></div>
+      <div class="gt-actions">
+        <button class="btn btn-outline btn-sm" type="button" data-gate="login">Đăng nhập</button>
+        <button class="btn btn-primary btn-sm" type="button" data-gate="signup">Đăng ký</button>
+      </div>
+    </header>
+    <main class="gate-main">
+      <section class="c1-hero">
+        <div class="c1-eyebrow"><i></i> Ôn thi Tiếng Anh &amp; Sư phạm Anh</div>
+        <h1>Luyện thi <em>IELTS · Cambridge C1</em> và xây nền tảng sư phạm.</h1>
+        <p>Làm bài kiểm tra đầu vào hoặc nhập điểm chứng chỉ có sẵn để ước lượng trình độ CEFR, rồi nhận lộ trình 3 chặng: lý thuyết từng dạng bài, bộ đề IELTS và Cambridge cập nhật hằng ngày, học phần Sư phạm Anh song ngữ và phòng giả lập đứng lớp.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-gate="signup">Bắt đầu miễn phí →</button>
+          <button class="btn btn-outline" type="button" data-gate="guest">Dùng thử không cần tài khoản</button>
+        </div>
+        <div class="hero-meta" id="gate-meta"></div>
+      </section>
+      <div class="c1-grid3">
+        <div class="c1-feature"><div class="fi teal">✓</div><h3>Đo trình độ</h3><p>Kiểm tra 4 kỹ năng (~15 phút) hoặc nhập IELTS, TOEIC, VSTEP, Cambridge. Tự quy đổi sang CEFR.</p></div>
+        <div class="c1-feature"><div class="fi rose">📝</div><h3>Bộ đề theo lộ trình</h3><p>Đề trọn bộ và đề lẻ từng kỹ năng, chấm tự động, câu sai ghi vào sổ lỗi.</p></div>
+        <div class="c1-feature"><div class="fi butter">🎓</div><h3>Học phần sư phạm</h3><p>Ngôn ngữ học, phương pháp, kiểm tra đánh giá, văn hóa — song ngữ Anh–Việt, có nguồn tham khảo.</p></div>
+      </div>
+      <section style="margin-top:32px;">
+        <div class="c1-eyebrow"><i></i> Xem trước</div>
+        <h2 style="font-size:22px; color:var(--heading); margin-bottom:12px;">Cẩm nang nhanh: ôn thi &amp; TESOL</h2>
+        <div class="grid-2" id="gate-guides"></div>
+      </section>
+      <section class="c1-hero" style="margin-top:32px; text-align:center;">
+        <h2 style="font-size:24px; font-weight:800; color:var(--heading);">Sẵn sàng bắt đầu?</h2>
+        <p style="margin:8px auto 0;">Tạo tài khoản miễn phí để lưu tiến độ trên mọi thiết bị.</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-primary" type="button" data-gate="signup">Tạo tài khoản</button>
+          <button class="btn btn-outline" type="button" data-gate="login">Tôi đã có tài khoản</button>
+        </div>
+      </section>
+      <p style="text-align:center; font-size:12px; color:var(--muted); margin-top:26px;">© <span id="gate-year"></span> C1 STUDIO · Nội dung chuyên môn có trích nguồn; điểm quy đổi chỉ mang tính ước lượng.</p>
+    </main>
+  </div>
+
+  <!-- Thiết lập lộ trình (onboarding) -->
+  <div class="ob-shell" id="ob-shell" role="dialog" aria-modal="true" aria-label="Thiết lập lộ trình">
+    <header class="gate-top"><div class="brand"><div class="brand-mark">C1</div><div class="brand-text"><strong>C1 STUDIO</strong><span>Ôn thi Tiếng Anh &amp; Sư phạm</span></div></div>
+      <div class="gt-actions"><button class="btn btn-outline btn-sm" type="button" id="ob-skip">Để sau</button></div>
+    </header>
+    <main class="ob-main" id="ob-main"></main>
+  </div>
+
+  <!-- Cẩm nang (học phần C1 Studio) -->
+  <div class="modal-backdrop" id="guide-modal" role="dialog" aria-modal="true" aria-labelledby="guide-title" style="z-index:97;">
+    <div class="modal-box" style="max-width:820px;">
+      <div class="card-header" style="margin-bottom:8px;">
+        <div><div class="card-eyebrow" id="guide-eyebrow">Cẩm nang</div><h2 class="card-title" id="guide-title">…</h2></div>
+        <button class="btn btn-outline btn-sm" id="guide-close" type="button">Đóng</button>
+      </div>
+      <div id="guide-inner"></div>
+    </div>
+  </div>
+
   <div class="toast-wrap" id="toast-wrap"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -1744,7 +1910,8 @@
       practice:  ['Ôn luyện 4 kỹ năng', 'Học lý thuyết từng dạng bài, luyện theo dạng và làm đề IELTS · Cambridge theo lộ trình.'],
       courses:   ['Học phần chuyên ngành', 'Tài liệu song ngữ các học phần Sư phạm tiếng Anh, có câu ôn và nguồn chuẩn.'],
       simulator: ['Phòng giả lập giảng dạy', 'Đóng vai giáo viên trước tình huống lớp học thật và nhận phản hồi sư phạm.'],
-      profile:   ['Hồ sơ của tôi', 'Học lực, đường tiến độ, sổ lỗi và tài khoản đồng bộ.']
+      profile:   ['Hồ sơ của tôi', 'Học lực, trình độ & chứng chỉ, tiến độ, sổ lỗi và tài khoản đồng bộ.'],
+      admin:     ['Quản trị', 'Người dùng, trình độ và tiến độ học — chỉ tài khoản quản trị xem được.']
     };
 
     const defaultProfile = {
@@ -1752,7 +1919,8 @@
       skills: { L: 6.0, R: 6.5, W: 5.5, S: 6.0 }, weaknesses: ['Nghe nuốt/nối âm', 'Viết Task 2 rời rạc']
     };
     const defaultState = {
-      theme: 'warm', xp: 0, streak: 1, lastVisit: new Date().toDateString(),
+      onboarded: false, guestOk: false, certificates: [], guideDone: {},
+      theme: (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'mist' : 'warm', xp: 0, streak: 1, lastVisit: new Date().toDateString(),
       dailyMinutesDone: 0, dailyMinutesDate: new Date().toDateString(),
       profile: structuredClone(defaultProfile), checkedTasks: {}, masteredCards: {}, srsDue: {},
       quizBest: 0, bookStatuses: {}, mockHistory: [], notebook: '', bandHistory: [], ownerId: null, updatedAt: 0, testResults: {}, courseProgress: {},
@@ -1805,7 +1973,7 @@
       try { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; u.rate = 0.92; window.speechSynthesis.speak(u); } catch {}
     }
     function burstConfetti() {
-      const colors = ['#2F7D6B', '#D8A7A7', '#E9B872', '#4A7C8C'];
+      const colors = ['#168C88', '#E19397', '#F5D98E', '#174C4C'];
       for (let i = 0; i < 34; i++) {
         const p = document.createElement('div'); p.className = 'confetti-piece';
         p.style.left = Math.random() * 100 + 'vw'; p.style.background = colors[i % colors.length];
@@ -1816,7 +1984,7 @@
     /* THEME & BACKUP JSON */
     function applyTheme() {
       document.documentElement.setAttribute('data-theme', state.theme);
-      document.getElementById('theme-label').textContent = state.theme === 'mist' ? 'Sương xanh' : 'Giấy ấm';
+      document.getElementById('theme-label').textContent = state.theme === 'mist' ? 'Tối' : 'Sáng';
     }
     document.getElementById('theme-toggle').addEventListener('click', () => { state.theme = state.theme === 'warm' ? 'mist' : 'warm'; saveState(); applyTheme(); });
     document.getElementById('export-json-btn').addEventListener('click', () => {
@@ -1919,7 +2087,7 @@
 
     function renderAllSummary() {
       const p = state.profile, a = analyze();
-      document.getElementById('header-band-pill').textContent = `IELTS ${a.avg.toFixed(1)} → ${a.target.toFixed(1)}`;
+      document.getElementById('header-band-pill').textContent = (typeof currentCefr === 'function' && state.profile.goalExam && state.profile.goalExam !== 'ielts') ? `${currentCefr()} → ${goalLabel()}` : `IELTS ${a.avg.toFixed(1)} → ${a.target.toFixed(1)}`;
       document.getElementById('header-xp').textContent = `★ ${state.xp} XP · ${state.streak} ngày`;
       document.getElementById('side-name').textContent = p.name || 'Ứng viên C1';
       const lvl = Math.floor(state.xp / 100) + 1;
@@ -2770,13 +2938,16 @@
       Object.entries(newer.testResults || {}).forEach(([k, v]) => { const o = m.testResults[k]; if (!o || (v.date || '') >= (o.date || '')) m.testResults[k] = v; });
       m.courseProgress = { ...(older.courseProgress || {}) };
       Object.entries(newer.courseProgress || {}).forEach(([k, v]) => { const o = m.courseProgress[k] || {}; m.courseProgress[k] = { done: !!(v.done || o.done), best: Math.max(v.best || 0, o.best || 0) }; });
+      m.onboarded = !!(a.onboarded || b.onboarded); m.guestOk = !!(a.guestOk || b.guestOk);
+      m.certificates = unionBy(older.certificates, newer.certificates, c => `${c.name}|${c.value}`);
+      m.guideDone = { ...(older.guideDone || {}), ...(newer.guideDone || {}) };
       if (a.dailyMinutesDate === b.dailyMinutesDate) m.dailyMinutesDone = Math.max(a.dailyMinutesDone || 0, b.dailyMinutesDone || 0);
       m.updatedAt = Math.max(a.updatedAt || 0, b.updatedAt || 0);
       return m;
     }
 
     function rerenderAll() {
-      applyTheme(); updateCountdown(); renderAllSummary(); renderErrors(); renderLibrary(); renderMockHistory(); renderFlashcards();
+      applyTheme(); updateCountdown(); renderAllSummary(); renderLevelCard(); renderErrors(); renderLibrary(); renderMockHistory(); renderFlashcards();
       nb.value = state.notebook || ''; updNb();
     }
 
@@ -2799,6 +2970,7 @@
         state = next;
         try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch {}
         rerenderAll(); renderAccount();
+        hideGate(); checkAdmin(); maybeOnboard();
         await pushNow();
       } catch (e) { setSync('error', viError(e)); renderAccount(); }
     }
@@ -2884,7 +3056,7 @@
       authUser = null; acctProfile = null; lastSyncAt = null;
       try { localStorage.removeItem(STORE_KEY); } catch {}
       state = structuredClone(defaultState);
-      setSync('local'); rerenderAll(); renderAccount(); toast('Đã đăng xuất.');
+      setSync('local'); rerenderAll(); renderAccount(); isAdmin = false; checkAdmin(); showGate(); toast('Đã đăng xuất.');
     }
 
     /* ---------- Profile header, progress & account rendering ---------- */
@@ -3054,7 +3226,8 @@
     /* ---------------- Lý thuyết & dạng bài ---------------- */
     async function renderTheory() {
       const root = document.getElementById('theory-root');
-      root.innerHTML = examSkillBar('th') + '<div id="theory-body"><div class="card-soft">Đang tải bài học…</div></div>';
+      root.innerHTML = examSkillBar('th') + '<div id="theory-guides"></div><div id="theory-body"><div class="card-soft">Đang tải bài học…</div></div>';
+      renderTheoryGuides();
       bindBar(root, 'th', renderTheory);
       const body = document.getElementById('theory-body');
       try {
@@ -3394,17 +3567,17 @@
       const all = c.series.flatMap(s => s.values); const maxV = Math.max(...all) * 1.1, minV = Math.min(0, ...all);
       const x = i => L + (c.type === 'bar' ? (i + 0.5) * (W - L - R) / c.labels.length : i * (W - L - R) / (c.labels.length - 1));
       const y = v => T + (maxV - v) * (H - T - B) / (maxV - minV);
-      const colors = ['#2F7D6B', '#E9B872', '#4A7C8C', '#D8A7A7'];
+      const colors = ['#168C88', '#E19397', '#C9A13B', '#174C4C'];
       let g = '';
-      for (let k = 0; k <= 5; k++) { const v = minV + (maxV - minV) * k / 5; g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#ddd"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="#666">${Math.round(v)}</text>`; }
-      c.labels.forEach((lb, i) => g += `<text x="${x(i)}" y="${H - B + 16}" text-anchor="middle" font-size="11" fill="#666">${esc(lb)}</text>`);
+      for (let k = 0; k <= 5; k++) { const v = minV + (maxV - minV) * k / 5; g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" stroke-opacity="0.15"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.7">${Math.round(v)}</text>`; }
+      c.labels.forEach((lb, i) => g += `<text x="${x(i)}" y="${H - B + 16}" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.7">${esc(lb)}</text>`);
       const n = c.series.length, bw = (W - L - R) / c.labels.length * 0.7 / n;
       c.series.forEach((s, si) => {
         if (c.type === 'bar') s.values.forEach((v, i) => g += `<rect x="${x(i) - (n * bw) / 2 + si * bw}" y="${y(v)}" width="${bw - 2}" height="${y(minV) - y(v)}" fill="${colors[si]}"/>`);
         else { g += `<polyline fill="none" stroke="${colors[si]}" stroke-width="2.5" points="${s.values.map((v, i) => `${x(i)},${y(v)}`).join(' ')}"/>`; s.values.forEach((v, i) => g += `<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${colors[si]}"/>`); }
       });
       const legend = c.series.map((s, si) => `<span style="display:inline-flex; align-items:center; gap:5px; margin-right:12px; font-size:12px;"><span style="width:12px; height:12px; background:${colors[si]}; display:inline-block; border-radius:3px;"></span>${esc(s.name)}</span>`).join('');
-      return `<figure style="margin:10px 0;"><div style="font-weight:700; font-size:13px; text-align:center;">${esc(c.title)}</div><svg viewBox="0 0 ${W} ${H}" style="width:100%; max-width:620px; display:block; margin:0 auto;" role="img" aria-label="${esc(c.title)}">${g}<text x="12" y="${T - 10}" font-size="11" fill="#666">${esc(c.unit || '')}</text></svg><div style="text-align:center;">${legend}</div></figure>`;
+      return `<figure style="margin:10px 0;"><div style="font-weight:700; font-size:13px; text-align:center;">${esc(c.title)}</div><svg viewBox="0 0 ${W} ${H}" style="width:100%; max-width:620px; display:block; margin:0 auto;" role="img" aria-label="${esc(c.title)}">${g}<text x="12" y="${T - 10}" font-size="11" fill="currentColor" fill-opacity="0.7">${esc(c.unit || '')}</text></svg><div style="text-align:center;">${legend}</div></figure>`;
     }
     const W_CRIT = [['TR', 'Task Achievement / Response'], ['CC', 'Coherence & Cohesion'], ['LR', 'Lexical Resource'], ['GRA', 'Grammatical Range & Accuracy']];
     const S_CRIT = [['FC', 'Fluency & Coherence'], ['LR', 'Lexical Resource'], ['GRA', 'Grammatical Range & Accuracy'], ['P', 'Pronunciation']];
@@ -3523,7 +3696,7 @@
           root.querySelectorAll('[data-ch]').forEach(b => b.onclick = () => { const ch = c.chapters.find(x => x.id === b.dataset.ch); if (ch.status === 'planned') return toast('Chương này đang được soạn.'); cs.chapter = ch.id; renderCourses(); window.scrollTo({ top: 0 }); });
           return;
         }
-        root.innerHTML = `<div class="bar-row"><div class="seg" data-bar="cs-group">${cat.groups.map(g => `<button type="button" data-v="${g.id}" class="${cs.group === g.id ? 'active' : ''}">${esc(g.name)}</button>`).join('')}</div></div>
+        root.innerHTML = `<div id="courses-guides"></div><div class="bar-row"><div class="seg" data-bar="cs-group">${cat.groups.map(g => `<button type="button" data-v="${g.id}" class="${cs.group === g.id ? 'active' : ''}">${esc(g.name)}</button>`).join('')}</div></div>
           <div class="grid-2">${cat.courses.filter(c => c.group === cs.group).map(c => {
             const ready = c.chapters.filter(ch => ch.status !== 'planned').length;
             const done = c.chapters.filter(ch => (state.courseProgress[`${c.id}/${ch.id}`] || {}).done).length;
@@ -3533,6 +3706,7 @@
               <div style="font-size:11.5px; color:var(--muted);">Nguồn: ${esc(c.sources.map(x => x.split(' (')[0]).slice(0, 2).join('; '))}</div>
               <button class="btn btn-primary btn-sm" style="align-self:flex-start;" data-course="${esc(c.id)}">Vào học phần →</button></div>`;
           }).join('')}</div>`;
+        renderCourseGuides();
         root.querySelectorAll('[data-bar="cs-group"] button').forEach(b => b.onclick = () => { cs.group = b.dataset.v; renderCourses(); });
         root.querySelectorAll('[data-course]').forEach(b => b.onclick = () => { cs.course = b.dataset.course; renderCourses(); window.scrollTo({ top: 0 }); });
       } catch (e) { root.innerHTML = loadErr(e); }
@@ -3693,11 +3867,337 @@
       renderTheory(); renderCourses();
     }
 
+    /* =====================================================================
+       C1 STUDIO: trang giới thiệu · thiết lập lộ trình · chứng chỉ · cẩm nang · quản trị
+       ===================================================================== */
+    const CERT_TYPES = [
+      { id: 'ielts', name: 'IELTS', sub: 'Overall 1.0 – 9.0', type: 'number', min: 1, max: 9, step: 0.5, ph: '6.5' },
+      { id: 'toeic', name: 'TOEIC L&R', sub: 'Tổng 10 – 990', type: 'number', min: 10, max: 990, step: 5, ph: '750' },
+      { id: 'vstep', name: 'VSTEP', sub: 'Bậc 3 – 5', type: 'number', min: 3, max: 5, step: 1, ph: '4' },
+      { id: 'cambridge', name: 'Cambridge', sub: 'KET · PET · FCE · CAE · CPE', type: 'select',
+        options: [['ket', 'A2 Key (KET)'], ['pet', 'B1 Preliminary (PET)'], ['fce', 'B2 First (FCE)'], ['cae', 'C1 Advanced (CAE)'], ['cpe', 'C2 Proficiency (CPE)']] }
+    ];
+    const CEFR_BAND = { A1: 3.0, A2: 3.5, B1: 4.5, B2: 6.0, C1: 7.0, C2: 8.5 };
+    const CEFR_LABEL = { A1: 'A1 · Beginner', A2: 'A2 · Elementary', B1: 'B1 · Intermediate', B2: 'B2 · Upper-Intermediate', C1: 'C1 · Advanced', C2: 'C2 · Proficient' };
+    const CEFR_DESC = {
+      A1: 'Mới bắt đầu: xây nền ngữ pháp và từ vựng cơ bản trước khi luyện đề.',
+      A2: 'Hiểu câu đơn giản: củng cố ngữ pháp, từ vựng nền tảng.',
+      B1: 'Giao tiếp được trong tình huống quen thuộc: bắt đầu luyện đề theo dạng.',
+      B2: 'Hiểu văn bản phức tạp, giao tiếp khá trôi chảy: sẵn sàng hướng tới IELTS 6.5–7.0.',
+      C1: 'Dùng tiếng Anh linh hoạt, hiệu quả: chinh phục IELTS 7.0+ / C1 Advanced và học TESOL chuyên sâu.',
+      C2: 'Gần như thành thạo: phù hợp IELTS 8.5+, giảng dạy chuyên nghiệp và nghiên cứu.'
+    };
+    function certToCefr(type, value) {
+      const v = parseFloat(value);
+      if (type === 'ielts') return isNaN(v) ? null : v >= 8.5 ? 'C2' : v >= 7 ? 'C1' : v >= 5.5 ? 'B2' : v >= 4 ? 'B1' : 'A2';
+      if (type === 'toeic') return isNaN(v) ? null : v >= 945 ? 'C1' : v >= 785 ? 'B2' : v >= 550 ? 'B1' : v >= 225 ? 'A2' : 'A1';   // ngưỡng CEFR của ETS (L&R không xác nhận C2)
+      if (type === 'vstep') return { 3: 'B1', 4: 'B2', 5: 'C1' }[v] || null;
+      if (type === 'cambridge') return { ket: 'A2', pet: 'B1', fce: 'B2', cae: 'C1', cpe: 'C2' }[value] || null;
+      return null;
+    }
+    function bandToCefr(b) { return b >= 8.5 ? 'C2' : b >= 7 ? 'C1' : b >= 5.5 ? 'B2' : b >= 4 ? 'B1' : b >= 3 ? 'A2' : 'A1'; }
+    function currentOverall() { const k = state.profile.skills; return roundHalf((k.L + k.R + k.W + k.S) / 4); }
+    function currentCefr() { return state.profile.cefr || bandToCefr(currentOverall()); }
+    const GOALS = [
+      { id: 'ielts', title: 'IELTS Academic', desc: 'Mục tiêu band 5.5 – 8.5', icon: '⭐', min: 4, max: 9, step: 0.5, ph: '7.0', unit: 'band' },
+      { id: 'cambridge', title: 'Cambridge C1 Advanced', desc: 'Grade C · B · A (180 – 210)', icon: '🎓', select: [['180', 'Grade C (180–192)'], ['193', 'Grade B (193–199)'], ['200', 'Grade A (200–210)']] },
+      { id: 'toeic', title: 'TOEIC Listening & Reading', desc: 'Mục tiêu 550 – 990', icon: '📊', min: 10, max: 990, step: 5, ph: '785', unit: 'điểm' },
+      { id: 'vstep', title: 'VSTEP', desc: 'Bậc 3 – 5', icon: '🇻🇳', min: 3, max: 5, step: 1, ph: '4', unit: 'bậc' },
+      { id: 'general', title: 'Học tổng quát', desc: 'Nâng tiếng Anh và nghiệp vụ sư phạm, không thi', icon: '🌱' }
+    ];
+    function goalToBand(goal, val) {
+      const v = parseFloat(val);
+      if (goal === 'ielts') return isNaN(v) ? 7.0 : v;
+      if (goal === 'cambridge') return { 180: 7.0, 193: 7.5, 200: 8.0 }[v] || 7.0;
+      if (goal === 'toeic') return CEFR_BAND[certToCefr('toeic', v)] || 6.0;
+      if (goal === 'vstep') return CEFR_BAND[certToCefr('vstep', v)] || 6.0;
+      return 7.0;
+    }
+    function goalLabel(p = state.profile) {
+      const g = GOALS.find(x => x.id === p.goalExam); if (!g) return 'IELTS ' + Number(p.targetBand).toFixed(1);
+      if (g.id === 'cambridge') return 'C1 Advanced ' + ((g.select.find(o => o[0] === String(p.goalScore)) || [, ''])[1].split(' (')[0]);
+      if (g.id === 'general') return 'Học tổng quát';
+      return `${g.title.split(' ')[0]} ${p.goalScore || ''}`.trim();
+    }
+
+    /* ---------- Trang giới thiệu ---------- */
+    const gateEl = document.getElementById('gate');
+    function showGate() { gateEl.classList.add('open'); document.body.style.overflow = 'hidden'; fillGateGuides(); }
+    function hideGate() { gateEl.classList.remove('open'); if (!obEl.classList.contains('open')) document.body.style.overflow = ''; }
+    document.getElementById('gate-year').textContent = new Date().getFullYear();
+    gateEl.querySelectorAll('[data-gate]').forEach(b => b.addEventListener('click', () => {
+      const k = b.dataset.gate;
+      if (k === 'guest') { state.guestOk = true; saveState(); hideGate(); maybeOnboard(); return; }
+      if (!cloudConfigured() || !sb) { toast('Chưa kết nối được máy chủ tài khoản — bạn có thể dùng thử trước.'); return; }
+      openAuth(k);
+    }));
+    async function fillGateGuides() {
+      try {
+        const [g, man] = await Promise.all([loadGuides(), getJSON('manifest.json').catch(() => null)]);
+        document.getElementById('gate-guides').innerHTML = g.modules.map(guideCardHTML).join('');
+        document.querySelectorAll('#gate-guides [data-guide]').forEach(b => b.onclick = () => openGuide(b.dataset.guide));
+        const nTests = man ? man.tests.length : 0;
+        document.getElementById('gate-meta').innerHTML = `<div><b>${nTests}</b>đề IELTS · Cambridge</div><div><b>${g.modules.length}</b>chủ đề cẩm nang</div><div><b>4</b>nhóm học phần sư phạm</div><div><b>+2</b>đề mới mỗi ngày</div>`;
+      } catch (e) { document.getElementById('gate-guides').innerHTML = ''; }
+    }
+
+    /* ---------- Thiết lập lộ trình ---------- */
+    const obEl = document.getElementById('ob-shell');
+    const OB = { stage: 'choose', cert: null, certVal: null, certCefr: null, goal: null, pendingTest: false, returnAfterCert: false };
+    function openOb(stage = 'choose') { OB.stage = stage; obEl.classList.add('open'); document.body.style.overflow = 'hidden'; renderOb(); obEl.scrollTop = 0; }
+    function closeOb() { obEl.classList.remove('open'); if (!gateEl.classList.contains('open')) document.body.style.overflow = ''; }
+    function maybeOnboard() {
+      if (state.onboarded) return;
+      if ((state.bandHistory || []).length || Object.keys(state.testResults || {}).length) { state.onboarded = true; saveState(); return; }
+      openOb('choose');
+    }
+    document.getElementById('ob-skip').addEventListener('click', () => { state.onboarded = true; saveState(); closeOb(); toast('Bạn có thể thiết lập lại trong Hồ sơ › Học lực.'); });
+    function obSteps(i) {
+      return `<div class="ob-steps">${['Đánh giá', 'Kết quả', 'Mục tiêu', 'Hoàn tất'].map((l, k) => `<div class="ob-step ${k === i ? 'active' : ''} ${k < i ? 'done' : ''}"><span class="ob-dot">${k < i ? '✓' : k + 1}</span><span>${l}</span>${k < 3 ? '<span class="ob-line"></span>' : ''}</div>`).join('')}</div>`;
+    }
+    function renderOb() {
+      const m = document.getElementById('ob-main');
+      if (OB.stage === 'choose') {
+        m.innerHTML = obSteps(0) + `<div class="ob-title">Bạn muốn đánh giá trình độ tiếng Anh bằng cách nào?</div>
+          <p class="ob-sub">Chọn một cách. Hệ thống quy đổi sang CEFR và xếp lộ trình 3 chặng cho bạn.</p>
+          <div class="ob-grid2">
+            <button class="ob-choice" data-ob="test"><div class="fi teal" style="width:44px;height:44px;border-radius:13px;display:grid;place-items:center;">✓</div><h3>Làm bài kiểm tra 4 kỹ năng</h3><p>Nghe, đọc, viết, nói rút gọn. Ước lượng band từng kỹ năng và điểm yếu cần ưu tiên.</p><div class="meta">~15 PHÚT · MIỄN PHÍ</div></button>
+            <button class="ob-choice" data-ob="cert"><div class="fi butter" style="width:44px;height:44px;border-radius:13px;display:grid;place-items:center;">🏅</div><h3>Nhập điểm / chứng chỉ có sẵn</h3><p>IELTS, TOEIC, VSTEP hoặc Cambridge (KET → CPE). Tự quy đổi sang CEFR.</p><div class="meta">~1 PHÚT</div></button>
+          </div>`;
+        m.querySelector('[data-ob="test"]').onclick = () => { OB.pendingTest = true; closeOb(); openPlacementTest(); };
+        m.querySelector('[data-ob="cert"]').onclick = () => { OB.cert = null; openOb('cert'); };
+      } else if (OB.stage === 'cert') {
+        const c = CERT_TYPES.find(x => x.id === OB.cert);
+        m.innerHTML = obSteps(0) + `<div class="ob-title">Nhập điểm / chứng chỉ có sẵn</div>
+          <p class="ob-sub">Chọn loại chứng chỉ tiếng Anh bạn có. Chứng chỉ giảng dạy (CELTA, TESOL, TKT…) không đo trình độ tiếng Anh nên không dùng ở đây.</p>
+          <div class="ob-card">
+            <div class="field-label">Loại chứng chỉ</div>
+            <div class="ob-grid2" style="margin-bottom:14px;">${CERT_TYPES.map(x => `<button type="button" class="ob-cert ${OB.cert === x.id ? 'selected' : ''}" data-cert="${x.id}"><b>${x.name}</b><span>${x.sub}</span></button>`).join('')}</div>
+            ${c ? `<label class="field-label" for="ob-cert-val">${c.type === 'select' ? 'Kỳ thi đã đạt' : 'Điểm'}</label>
+              ${c.type === 'select' ? `<select class="field-input" id="ob-cert-val"><option value="">— Chọn —</option>${c.options.map(o => `<option value="${o[0]}">${o[1]}</option>`).join('')}</select>`
+                : `<input class="field-input" id="ob-cert-val" type="number" min="${c.min}" max="${c.max}" step="${c.step}" placeholder="${c.ph}" />`}
+              <div class="ob-err" id="ob-cert-err" aria-live="polite"></div>
+              <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;"><button class="btn btn-primary" id="ob-cert-ok" type="button">Xác nhận</button><button class="btn btn-outline" type="button" data-ob="back">Quay lại</button></div>`
+              : `<div style="font-size:12.5px; color:var(--muted);">Chọn một loại chứng chỉ để tiếp tục.</div><button class="btn btn-outline btn-sm" type="button" data-ob="back" style="margin-top:12px;">Quay lại</button>`}
+          </div>`;
+        m.querySelectorAll('[data-cert]').forEach(b => b.onclick = () => { OB.cert = b.dataset.cert; renderOb(); });
+        m.querySelectorAll('[data-ob="back"]').forEach(b => b.onclick = () => openOb('choose'));
+        const ok = document.getElementById('ob-cert-ok');
+        if (ok) ok.onclick = () => {
+          const v = document.getElementById('ob-cert-val').value.trim(), err = document.getElementById('ob-cert-err');
+          if (!v) { err.textContent = 'Hãy nhập hoặc chọn giá trị.'; return; }
+          if (c.type === 'number') { const n = parseFloat(v); if (isNaN(n) || n < c.min || n > c.max || Math.abs(Math.round(n / c.step) * c.step - n) > 1e-9) { err.textContent = `Giá trị phải trong khoảng ${c.min} – ${c.max}, bước ${c.step}.`; return; } }
+          const cefr = certToCefr(c.id, v); if (!cefr) { err.textContent = 'Không quy đổi được, hãy kiểm tra lại.'; return; }
+          OB.certVal = v; OB.certCefr = cefr;
+          const label = c.type === 'select' ? c.options.find(o => o[0] === v)[1] : v;
+          state.certificates = (state.certificates || []).filter(x => !(x.name === c.name && x.value === label));
+          state.certificates.push({ name: c.name, value: label, cefr, date: new Date().toLocaleDateString('vi-VN') });
+          const band = c.id === 'ielts' ? roundHalf(parseFloat(v)) : CEFR_BAND[cefr];
+          state.profile.skills = { L: band, R: band, W: band, S: band };
+          state.profile.cefr = cefr;
+          recordBands(`Chứng chỉ ${c.name}`); saveState(); renderAllSummary(); renderLevelCard();
+          openOb('certResult');
+        };
+      } else if (OB.stage === 'certResult' || OB.stage === 'testResult') {
+        const cefr = OB.stage === 'certResult' ? OB.certCefr : currentCefr();
+        const src = OB.stage === 'certResult' ? `Chứng chỉ ${(CERT_TYPES.find(x => x.id === OB.cert) || {}).name || ''}: ${esc(OB.certVal)}` : `Bài kiểm tra 4 kỹ năng: ~${currentOverall().toFixed(1)}`;
+        m.innerHTML = obSteps(1) + `<div class="result-hero"><div class="level-badge"><b>${cefr}</b><span>CEFR</span></div><div style="flex:1; min-width:220px;"><h2>Trình độ: ${CEFR_LABEL[cefr]}</h2><p>${CEFR_DESC[cefr]}</p><p style="font-size:13px;">${src} · Band ước tính từng kỹ năng đã cập nhật vào hồ sơ.</p></div></div>
+          ${OB.stage === 'certResult' && OB.cert !== 'ielts' ? '<div class="ob-note">Band từng kỹ năng được ước lượng từ CEFR. Làm thêm bài kiểm tra 4 kỹ năng để biết chính xác kỹ năng mạnh, yếu.</div>' : ''}
+          <div style="display:flex; gap:12px; margin-top:16px; flex-wrap:wrap;"><button class="btn btn-primary" type="button" data-ob="goal">Tiếp tục: chọn mục tiêu →</button>${OB.stage === 'certResult' ? '<button class="btn btn-outline" type="button" data-ob="test">Làm bài kiểm tra thay thế</button>' : ''}</div>`;
+        m.querySelector('[data-ob="goal"]').onclick = () => { OB.goal = state.profile.goalExam || null; openOb('goal'); };
+        const t = m.querySelector('[data-ob="test"]'); if (t) t.onclick = () => { OB.pendingTest = true; closeOb(); openPlacementTest(); };
+      } else if (OB.stage === 'goal') {
+        const g = GOALS.find(x => x.id === OB.goal);
+        const p = state.profile;
+        m.innerHTML = obSteps(2) + `<div class="ob-title">Mục tiêu của bạn là gì?</div><p class="ob-sub">Lộ trình, bộ đề gợi ý và đồng hồ đếm ngược sẽ theo mục tiêu này. Có thể đổi sau.</p>
+          <div class="ob-grid2" style="margin-bottom:14px;">${GOALS.map(x => `<button type="button" class="ob-choice ${OB.goal === x.id ? 'selected' : ''}" data-goal="${x.id}" style="min-height:0;"><h3>${x.icon} ${x.title}</h3><p>${x.desc}</p></button>`).join('')}</div>
+          ${g ? `<div class="ob-card">
+            ${g.select ? `<label class="field-label" for="ob-goal-val">Mức mục tiêu</label><select class="field-input" id="ob-goal-val">${g.select.map(o => `<option value="${o[0]}" ${String(p.goalScore) === o[0] ? 'selected' : ''}>${o[1]}</option>`).join('')}</select>`
+              : g.min != null ? `<label class="field-label" for="ob-goal-val">Mục tiêu (${g.unit})</label><input class="field-input" id="ob-goal-val" type="number" min="${g.min}" max="${g.max}" step="${g.step}" placeholder="${g.ph}" value="${p.goalExam === g.id && p.goalScore ? esc(p.goalScore) : ''}" />` : '<div style="font-size:13px; color:var(--muted);">Lộ trình tổng quát hướng tới trình độ C1 (tương đương IELTS 7.0).</div>'}
+            ${g.id !== 'general' ? `<label class="field-label" for="ob-goal-date" style="margin-top:12px;">Ngày dự kiến thi</label><input class="field-input" id="ob-goal-date" type="date" value="${esc(p.examDate || '')}" />` : ''}
+            <div class="ob-err" id="ob-goal-err" aria-live="polite"></div>
+            <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;"><button class="btn btn-primary" type="button" id="ob-goal-ok">Tiếp tục</button><button class="btn btn-outline" type="button" data-ob="back">Đánh giá lại</button></div>
+          </div>` : '<div style="font-size:12.5px; color:var(--muted);">Chọn một mục tiêu để tiếp tục.</div>'}`;
+        m.querySelectorAll('[data-goal]').forEach(b => b.onclick = () => { OB.goal = b.dataset.goal; renderOb(); });
+        const back = m.querySelector('[data-ob="back"]'); if (back) back.onclick = () => openOb('choose');
+        const ok = document.getElementById('ob-goal-ok');
+        if (ok) ok.onclick = () => {
+          const err = document.getElementById('ob-goal-err'), vEl = document.getElementById('ob-goal-val'), dEl = document.getElementById('ob-goal-date');
+          let val = vEl ? vEl.value.trim() : '';
+          if (g.min != null) {
+            if (!val) val = g.ph;
+            const n = parseFloat(val);
+            if (isNaN(n) || n < g.min || n > g.max || Math.abs(Math.round(n / g.step) * g.step - n) > 1e-9) { err.textContent = `Mục tiêu phải trong khoảng ${g.min} – ${g.max}, bước ${g.step}.`; return; }
+          }
+          if (dEl && dEl.value && dEl.value <= TODAY_ISO) { err.textContent = 'Ngày thi phải sau hôm nay.'; return; }
+          state.profile.goalExam = g.id; state.profile.goalScore = val || null;
+          state.profile.targetBand = goalToBand(g.id, val);
+          if (dEl && dEl.value) state.profile.examDate = dEl.value;
+          if (g.id === 'cambridge') learn.exam = 'cambridge'; else if (g.id === 'ielts') learn.exam = 'ielts';
+          saveState(); updateCountdown(); renderAllSummary(); renderLevelCard();
+          openOb('done');
+        };
+      } else if (OB.stage === 'done') {
+        const cefr = currentCefr(), stage = currentStage();
+        const steps = [
+          ['Chặng 1 · Xây nền', 'Lý thuyết từng dạng bài + đề gắn nhãn Chặng 1, học 2 chương học phần sư phạm.'],
+          ['Chặng 2 · Bứt phá', 'Luyện dạng hay sai (sổ lỗi tự ghi), làm đề trọn bộ Chặng 2, Studio Nói & Viết.'],
+          ['Chặng 3 · Về đích', 'Thi thử trọn đề tính giờ, đo lại trình độ, ôn nhanh flashcard.']];
+        m.innerHTML = obSteps(3) + `<div class="result-hero"><div class="level-badge"><b>${cefr}</b><span>CEFR</span></div><div style="flex:1; min-width:220px;"><h2>Sẵn sàng học!</h2><p>Trình độ <b>${CEFR_LABEL[cefr]}</b> · Mục tiêu <b>${esc(goalLabel())}</b>${state.profile.goalExam !== 'general' ? ` · thi ${fmtVNDate(state.profile.examDate)}` : ''}</p></div></div>
+          <div class="ob-card"><h3 style="font-size:15px; margin-bottom:10px;">Lộ trình của bạn — bắt đầu từ Chặng ${stage}</h3>
+          <div style="display:flex; flex-direction:column; gap:8px;">${steps.map((x, i) => `<div style="display:flex; gap:12px; align-items:center; padding:11px 13px; border-radius:12px; background:${i + 1 === stage ? 'var(--primary-soft)' : 'var(--surface)'}; border:1px solid var(--border);"><div class="ob-dot" style="width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-weight:800;background:var(--card);">${i + 1}</div><div><strong style="font-size:13.5px;">${x[0]}</strong>${i + 1 === stage ? ' <span class="badge badge-amber">Bạn ở đây</span>' : ''}<div style="font-size:12px; color:var(--muted);">${x[1]}</div></div></div>`).join('')}</div></div>
+          <button class="btn btn-primary" type="button" id="ob-finish" style="height:50px; padding:0 26px;">Bắt đầu học →</button>`;
+        document.getElementById('ob-finish').onclick = () => { state.onboarded = true; saveState(); closeOb(); switchTab('dashboard'); addXP(20, 'Thiết lập lộ trình'); };
+      }
+    }
+    // Nối với bài kiểm tra 4 kỹ năng sẵn có
+    document.getElementById('pt-apply-btn').addEventListener('click', () => { if (OB.pendingTest) { OB.pendingTest = false; state.profile.cefr = null; saveState(); renderLevelCard(); openOb('testResult'); } });
+    document.getElementById('pt-close').addEventListener('click', () => { if (OB.pendingTest) { OB.pendingTest = false; openOb('choose'); } });
+    document.getElementById('diag-cert-btn').addEventListener('click', () => { document.getElementById('diag-modal').classList.remove('open'); OB.cert = null; openOb('cert'); });
+
+    /* ---------- Hồ sơ: trình độ & chứng chỉ ---------- */
+    function renderLevelCard() {
+      const el = document.getElementById('level-card'); if (!el) return;
+      const cefr = currentCefr(), certs = state.certificates || [];
+      el.innerHTML = `<article class="card" style="height:auto; margin-bottom:16px;">
+        <div class="result-hero" style="margin-bottom:12px; box-shadow:none;"><div class="level-badge"><b>${cefr}</b><span>CEFR</span></div>
+          <div style="flex:1; min-width:200px;"><h2>${CEFR_LABEL[cefr]}</h2><p>${CEFR_DESC[cefr]}</p><p style="font-size:13px;">Band hiện tại ~${currentOverall().toFixed(1)} · Mục tiêu: <b>${esc(goalLabel())}</b></p></div></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div><strong style="font-size:13.5px;">Chứng chỉ đã khai báo</strong><div style="font-size:12.5px; color:var(--muted);">${certs.length ? certs.map(c => `${esc(c.name)} ${esc(c.value)} (${c.cefr}) · ${esc(c.date)}`).join('<br>') : 'Chưa có chứng chỉ nào.'}</div></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;"><button class="btn btn-outline btn-sm" type="button" id="lc-cert">+ Nhập chứng chỉ</button><button class="btn btn-soft btn-sm" type="button" id="lc-redo">Thiết lập lại lộ trình</button></div>
+        </div></article>`;
+      document.getElementById('lc-cert').onclick = () => { OB.cert = null; openOb('cert'); };
+      document.getElementById('lc-redo').onclick = () => openOb('choose');
+    }
+
+    /* ---------- Cẩm nang (9 học phần từ C1 Studio) ---------- */
+    let GUIDES = null;
+    async function loadGuides() { if (!GUIDES) GUIDES = await getJSON('guides/c1studio.json'); return GUIDES; }
+    function guideCardHTML(m) {
+      const d = (state.guideDone || {})[m.id];
+      return `<button type="button" class="guide-card" data-guide="${esc(m.id)}"><span class="gc-tag ${d && d.done ? 'done' : ''}">${d && d.done ? 'Đã học ✓' : m.category === 'exam' ? 'Ôn thi' : 'Sư phạm · TESOL'}</span><h4>${esc(m.title)}</h4><div class="gc-sub">${esc(m.subtitle)}</div><div class="gc-meta">${esc(m.duration)}${d && d.pick != null ? ` · Thực hành: ${d.ok ? 'đúng' : 'chưa đúng'}` : ''}</div></button>`;
+    }
+    async function openGuide(id) {
+      const g = await loadGuides(), m = g.modules.find(x => x.id === id); if (!m) return;
+      const d = (state.guideDone || {})[id] || {};
+      document.getElementById('guide-eyebrow').textContent = `${m.category === 'exam' ? 'Cẩm nang ôn thi' : 'Cẩm nang TESOL'} · ${m.duration}`;
+      document.getElementById('guide-title').textContent = m.title;
+      const answered = d.pick != null, keys = 'ABCD';
+      document.getElementById('guide-inner').innerHTML = `
+        <div style="font-size:13px; color:var(--muted); margin-bottom:12px;">${esc(m.subtitle)}</div>
+        <div class="card-soft" style="margin-bottom:14px;"><strong style="font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--primary);">Mục tiêu học tập</strong><ul style="margin:6px 0 0 18px; font-size:13px;">${m.objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul></div>
+        <div class="guide-body">${m.content}</div>
+        <div class="card-soft" style="margin-top:14px;"><strong style="font-size:12px;">Tài liệu tham khảo</strong><ul class="src-list">${m.refs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>
+        <article class="card" style="height:auto; margin-top:14px; border-color:var(--border-strong);">
+          <div class="card-eyebrow" style="align-self:flex-start;">⚡ Thực hành tình huống</div>
+          <p style="font-weight:600; margin:8px 0 12px;">${esc(m.practice.q)}</p>
+          <div style="display:flex; flex-direction:column; gap:8px;">${m.practice.options.map((o, i) => `<button type="button" class="pb-option ${answered ? (i === m.practice.correct ? 'correct' : i === d.pick ? 'wrong' : '') : ''}" data-pick="${i}" ${answered ? 'disabled' : ''}><span class="k">${keys[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+          ${answered ? `<div class="card-soft" style="margin-top:12px;"><strong>${d.ok ? 'Chính xác!' : 'Chưa đúng.'}</strong> ${esc(m.practice.explain)} <button type="button" class="btn btn-sm" style="padding:0; color:var(--primary);" id="guide-retry">Làm lại</button></div>` : ''}
+        </article>
+        <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;"><button class="btn ${d.done ? 'btn-outline' : 'btn-primary'}" type="button" id="guide-done">${d.done ? 'Đã học ✓ (bỏ đánh dấu)' : 'Đánh dấu đã học'}</button></div>`;
+      document.querySelectorAll('#guide-inner [data-pick]').forEach(b => b.onclick = () => {
+        const pick = +b.dataset.pick, ok = pick === m.practice.correct;
+        state.guideDone = state.guideDone || {}; state.guideDone[id] = { ...(state.guideDone[id] || {}), pick, ok };
+        saveState(); if (ok) addXP(5, 'Trả lời đúng tình huống'); openGuide(id);
+      });
+      const retry = document.getElementById('guide-retry'); if (retry) retry.onclick = () => { delete state.guideDone[id].pick; saveState(); openGuide(id); };
+      document.getElementById('guide-done').onclick = () => {
+        state.guideDone = state.guideDone || {}; const cur = state.guideDone[id] || {};
+        state.guideDone[id] = { ...cur, done: !cur.done }; saveState(); if (!cur.done) addXP(10, 'Học xong cẩm nang');
+        openGuide(id); refreshGuideLists();
+      };
+      document.getElementById('guide-modal').classList.add('open');
+      document.querySelector('#guide-modal .modal-box').scrollTop = 0;
+    }
+    document.getElementById('guide-close').addEventListener('click', () => document.getElementById('guide-modal').classList.remove('open'));
+    function refreshGuideLists() {
+      if (document.getElementById('theory-guides')) renderTheoryGuides();
+      if (document.getElementById('courses-guides')) renderCourseGuides();
+      if (gateEl.classList.contains('open')) fillGateGuides();
+    }
+    async function renderTheoryGuides() {
+      const el = document.getElementById('theory-guides'); if (!el) return;
+      try {
+        const g = await loadGuides();
+        const list = g.modules.filter(m => m.category === 'exam' && (m.exam === 'toeic' || m.exam === learn.exam || learn.exam === 'cambridge' && m.exam === 'ielts'));
+        el.innerHTML = `<details class="lesson" style="margin-bottom:14px;"><summary><span>📘 Cẩm nang chiến lược nhanh (${list.length})</span><span class="badge badge-amber">IELTS · TOEIC</span></summary><div class="lesson-body"><div class="grid-2">${list.map(guideCardHTML).join('')}</div></div></details>`;
+        el.querySelectorAll('[data-guide]').forEach(b => b.onclick = () => openGuide(b.dataset.guide));
+      } catch { el.innerHTML = ''; }
+    }
+    async function renderCourseGuides() {
+      const el = document.getElementById('courses-guides'); if (!el) return;
+      try {
+        const g = await loadGuides();
+        const list = g.modules.filter(m => m.category === 'pedagogy');
+        const done = list.filter(m => (state.guideDone[m.id] || {}).done).length;
+        el.innerHTML = `<article class="card" style="height:auto; margin-bottom:16px;"><div class="card-header" style="margin-bottom:10px;"><div><div class="card-eyebrow">Cẩm nang nhanh · TESOL</div><h3 class="card-title">6 chủ đề sư phạm cốt lõi</h3></div><span class="badge badge-jade">${done}/${list.length} đã học</span></div>
+          <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Bản tóm lược 30–40 phút mỗi chủ đề, có tình huống thực hành. Muốn học sâu, vào các học phần song ngữ bên dưới.</p>
+          <div class="grid-2">${list.map(guideCardHTML).join('')}</div></article>`;
+        el.querySelectorAll('[data-guide]').forEach(b => b.onclick = () => openGuide(b.dataset.guide));
+      } catch { el.innerHTML = ''; }
+    }
+
+    /* ---------- Quản trị (Supabase: chỉ tài khoản trong bảng spa_admins) ---------- */
+    let isAdmin = false, adminRows = null, adminQ = '';
+    async function checkAdmin() {
+      isAdmin = false;
+      if (sb && authUser) { try { const { data, error } = await sb.rpc('spa_is_admin'); isAdmin = !error && data === true; } catch {} }
+      document.getElementById('side-admin').style.display = isAdmin ? '' : 'none';
+      if (!isAdmin && document.getElementById('tab-admin').classList.contains('active')) switchTab('dashboard');
+    }
+    async function renderAdmin(reload = true) {
+      const root = document.getElementById('admin-root');
+      if (!isAdmin) { root.innerHTML = '<div class="card-soft">Chỉ tài khoản quản trị mới xem được trang này.</div>'; return; }
+      if (reload || !adminRows) {
+        root.innerHTML = '<div class="card-soft">Đang tải danh sách người dùng…</div>';
+        const { data, error } = await sb.rpc('spa_admin_users');
+        if (error) { root.innerHTML = `<div class="card-soft">Không tải được: ${esc(viError(error))}</div>`; return; }
+        adminRows = data || [];
+      }
+      const rows = adminRows, now = Date.now();
+      const active7 = rows.filter(r => r.last_sign_in_at && now - new Date(r.last_sign_in_at).getTime() < 7 * 864e5).length;
+      const bands = rows.map(r => r.last_bands && r.last_bands.o).filter(x => typeof x === 'number');
+      const avg = bands.length ? (bands.reduce((a, b) => a + b, 0) / bands.length).toFixed(1) : '—';
+      const tests = rows.reduce((n, r) => n + (r.tests_done || 0), 0);
+      const q = adminQ.toLowerCase();
+      const shown = rows.filter(r => !q || [r.full_name, r.email, r.school_class].join(' ').toLowerCase().includes(q));
+      const d = iso => iso ? new Date(iso).toLocaleDateString('vi-VN') : '—';
+      root.innerHTML = `<div class="grid-4" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:16px;">
+          ${[['Người dùng', rows.length, 'tổng tài khoản'], ['Hoạt động 7 ngày', active7, 'đăng nhập gần đây'], ['Band TB', avg, `${bands.length} người đã đo`], ['Phần đề đã làm', tests, 'tổng các tài khoản']].map(x => `<div class="card" style="height:auto;"><div style="font-size:11.5px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); font-weight:700;">${x[0]}</div><div style="font-size:28px; font-weight:800; color:var(--heading);">${x[1]}</div><div style="font-size:12px; color:var(--muted);">${x[2]}</div></div>`).join('')}
+        </div>
+        <article class="card" style="height:auto;">
+          <div class="card-header" style="margin-bottom:12px;"><div><div class="card-eyebrow">Người dùng</div><h3 class="card-title">Danh sách tài khoản (${shown.length})</h3></div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;"><input class="field-input" id="admin-q" placeholder="Tìm tên, email, lớp…" value="${esc(adminQ)}" style="width:220px;" /><button class="btn btn-outline btn-sm" id="admin-reload" type="button">Tải lại</button><button class="btn btn-outline btn-sm" id="admin-csv" type="button">Xuất CSV</button></div></div>
+          <div style="overflow-x:auto;"><table class="admin-table"><thead><tr><th>Họ tên · Lớp</th><th>Email</th><th>Trình độ</th><th>Mục tiêu</th><th>Đề đã làm</th><th>XP · chuỗi</th><th>Tham gia</th><th>Lần cuối</th></tr></thead><tbody>
+          ${shown.map(r => { const b = r.last_bands || {}, p = r.profile || {}; return `<tr><td><strong>${esc(r.full_name || '—')}</strong><div style="font-size:12px; color:var(--muted);">${esc(r.school_class || '')}</div></td><td>${esc(r.email)}</td><td>${typeof b.o === 'number' ? `${bandToCefr(b.o)} · ~${b.o.toFixed(1)}<div style="font-size:11.5px; color:var(--muted);">L ${b.L} · R ${b.R} · W ${b.W} · S ${b.S}</div>` : '<span style="color:var(--muted);">Chưa đo</span>'}</td><td>${esc(p.goalExam ? goalLabel(p) : p.targetBand ? 'IELTS ' + p.targetBand : '—')}</td><td>${r.tests_done || 0}</td><td>${r.xp || 0} · ${r.streak || 0} ngày</td><td>${d(r.created_at)}</td><td>${d(r.last_sign_in_at)}</td></tr>`; }).join('') || '<tr><td colspan="8" style="color:var(--muted);">Không có kết quả.</td></tr>'}
+          </tbody></table></div>
+          <p style="font-size:12px; color:var(--muted); margin-top:10px;">Dữ liệu đọc qua hàm máy chủ chỉ chạy cho tài khoản trong danh sách quản trị; người học khác không xem được trang này.</p>
+        </article>`;
+      const qEl = document.getElementById('admin-q');
+      qEl.oninput = () => { adminQ = qEl.value; renderAdmin(false); const n = document.getElementById('admin-q'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
+      document.getElementById('admin-reload').onclick = () => renderAdmin(true);
+      document.getElementById('admin-csv').onclick = () => {
+        const cell = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+        const lines = [['Họ tên', 'Lớp', 'Email', 'Band', 'CEFR', 'Mục tiêu', 'Đề đã làm', 'XP', 'Tham gia', 'Lần cuối'].map(cell).join(',')]
+          .concat(shown.map(r => { const b = r.last_bands || {}, p = r.profile || {}; return [r.full_name, r.school_class, r.email, b.o ?? '', typeof b.o === 'number' ? bandToCefr(b.o) : '', p.goalExam ? goalLabel(p) : '', r.tests_done || 0, r.xp || 0, d(r.created_at), d(r.last_sign_in_at)].map(cell).join(','); }));
+        const blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'c1-studio-nguoi-dung.csv'; a.click(); URL.revokeObjectURL(a.href);
+      };
+    }
+    document.querySelectorAll('[data-tab="admin"]').forEach(b => b.addEventListener('click', () => renderAdmin(true)));
+
+    function bootGate() {
+      renderLevelCard();
+      if (state.profile.goalExam === 'cambridge') learn.exam = 'cambridge';
+      if (!state.guestOk && !state.ownerId) showGate(); else maybeOnboard();
+    }
+
+
     /* BOOT */
     applyTheme(); updateCountdown(); setInterval(updateCountdown, 1000);
     renderAllSummary(); renderTimer(); renderSpkPrompt(); renderModules(); renderWs();
     renderFlashcards(); renderQuiz(); renderLibrary(); renderErrors(); renderMockHistory();
-    initCloud(); initLearning();
+    initCloud(); initLearning(); bootGate();
   </script>
 </body>
 </html>
