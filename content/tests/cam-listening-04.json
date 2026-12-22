@@ -1,0 +1,625 @@
+{
+ "id": "cam-listening-04",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 04",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One (Questions 1–2)",
+    "context": "You hear two friends talking about a pottery workshop they attended.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "So, what did you think of the pottery workshop on Saturday? I noticed you were struggling a bit with the wheel at first."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Struggling is an understatement! I thought working with clay would be purely relaxing, like meditation, but keeping the pot centred required absolute physical concentration. If your hands slip for a second, the whole bowl collapses. Once I got past that initial frustration, though, seeing a lump of wet earth turn into an actual coffee mug in under an hour was extraordinarily satisfying."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I know what you mean. What really struck me, though, was how practical the tutor's demonstrations were. Rather than lecturing us on ceramic chemistry or throwing techniques, she just stepped back and let us make our own blunders before nudging our fingers into the right posture."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Yes, she didn't hover over us, which made a huge difference."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man about the pottery workshop?",
+        "options": [
+         "the amount of effort needed to shape the clay",
+         "how long it took to produce a finished object",
+         "the tutor's critical attitude towards beginners"
+        ],
+        "answer": "A",
+        "explain": "The man expected working with clay to be 'purely relaxing' but discovered that 'keeping the pot centred required absolute physical concentration'."
+       },
+       {
+        "n": 2,
+        "q": "Both speakers agree that the tutor",
+        "options": [
+         "gave clear technical explanations.",
+         "allowed participants freedom to learn from errors.",
+         "spent too much time assisting individual students."
+        ],
+        "answer": "B",
+        "explain": "The woman notes that the tutor 'let us make our own blunders before nudging our fingers', and the man agrees that 'she didn't hover over us'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two (Questions 3–4)",
+    "context": "You hear two colleagues talking about a new science podcast.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Have you listened to that new science podcast, 'Curious Elements'?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "I downloaded a couple of episodes yesterday. To be honest, with most popular science shows, I get irritated when the hosts try too hard to be wacky or dumb down complex concepts with silly analogies. But in this one, the presenters treat the listeners as intelligent adults. They don't shy away from genuine academic debates, even when there's no consensus."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That's true, though I felt the second episode dragged a bit in the middle. They spent nearly twenty minutes debating lab methodology for a genetic study, which felt rather dry for general audiences. What won me over, though, was the guest researcher at the end. Her enthusiasm for soil microbiology made something inherently unglamorous sound genuinely fascinating."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "She was brilliant, wasn't she? I'll definitely keep listening."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What does the woman appreciate most about the podcast?",
+        "options": [
+         "the humorous banter between the presenters",
+         "the respect shown for the audience's intelligence",
+         "the practical applications of the scientific research"
+        ],
+        "answer": "B",
+        "explain": "The woman notes with approval that 'the presenters treat the listeners as intelligent adults' and 'don't shy away from genuine academic debates'."
+       },
+       {
+        "n": 4,
+        "q": "Why did the man enjoy the second episode?",
+        "options": [
+         "He was convinced by the findings of a genetic study.",
+         "He found the discussion of methodology enlightening.",
+         "He was captivated by the passion of an interviewee."
+        ],
+        "answer": "C",
+        "explain": "The man states that 'the guest researcher at the end' won him over because her 'enthusiasm for soil microbiology made something inherently unglamorous sound genuinely fascinating'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three (Questions 5–6)",
+    "context": "You hear part of an interview with an architect called Clara Simmons about urban pocket parks.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Clara, you've spent the past two years converting derelict urban corners into tiny public gardens, or 'pocket parks'. What's the main obstacle you face?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "People assume it's finding funding, but city councils are often surprisingly willing to grant small budgets for greening initiatives. The real headache is navigating land ownership. A scrap of neglected land might be split between three different commercial developers and a utility company, none of whom respond to emails. Piecing together who actually has the legal authority to let us plant trees can take six months before a single spade touches the soil."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "And what feedback have you had from residents nearby?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Initial meetings are often tense because homeowners worry these spaces will attract late-night anti-social behaviour. But once a garden opens, the opposite tends to happen. Having benches and flowering borders encourages elderly neighbours to sit outside and chat during the day, which actually fosters an atmosphere of informal neighbourhood vigilance."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "According to Clara, what is the greatest challenge in creating a pocket park?",
+        "options": [
+         "securing sufficient financial investment",
+         "resolving complex issues of property ownership",
+         "obtaining permission to plant mature trees"
+        ],
+        "answer": "B",
+        "explain": "Clara states that funding is readily available, but 'navigating land ownership' is 'the real headache' because neglected sites often have multiple uncooperative owners."
+       },
+       {
+        "n": 6,
+        "q": "What positive effect has been observed after the parks open?",
+        "options": [
+         "Local crime rates drop immediately at night.",
+         "Residents take over the maintenance of the greenery.",
+         "Regular daytime use by locals helps safeguard the area."
+        ],
+        "answer": "C",
+        "explain": "Clara observes that elderly neighbours sitting outside during the day 'fosters an atmosphere of informal neighbourhood vigilance', countering earlier safety concerns."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 7–14",
+    "context": "You hear a botanist called Dr. Liam Foster giving a talk about researching plant life in the rainforest canopy.",
+    "script": [
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Hello everyone. My name is Dr. Liam Foster, and I've spent the best part of fifteen years researching the rainforest canopy in Central America. When I first studied botany at university, I assumed I'd end up working in an agricultural laboratory. However, during a summer field trip to Costa Rica, a climbing instructor introduced me to tree canopy exploration, and from that moment on, I was completely hooked."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Now, the canopy — the upper layer formed by mature treetops — contains nearly half of all plant and animal species on Earth. Historically, researchers could only study it from the ground with binoculars or by examining branches that had fallen after a storm. Everything changed with the introduction of the canopy crane. Originally designed for industrial construction, these enormous tower cranes allow us to lower a basket carrying scientists and delicate instruments into any layer of foliage without disturbing the branches."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "One of my primary areas of interest is epiphytes — plants like orchids and bromeliads that grow harmlessly on other trees. Because they have no direct contact with the ground, they've evolved astonishing ways to collect nutrients. Many bromeliads form a natural bowl with their leaves, which traps rainwater and decaying organic debris. In our recent survey, we discovered that these miniature reservoirs host thousands of previously unrecorded organisms, ranging from tiny crab species to rare insect larvae."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Life up in the canopy, however, isn't without hazards. While most people worry about venomous snakes, the biggest daily threat to our equipment is actually humidity. Moisture penetrates even waterproof camera lenses and data loggers within hours, so we have to store everything in airtight boxes packed with silica gel every evening."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Another fascinating discovery relates to how trees adapt to climate extremes. By attaching tiny sensors to upper foliage, we measured the rate at which leaves absorb moisture directly from low-hanging clouds, a process known as foliar uptake. It turns out that this ability, rather than soil irrigation, is what prevents ancient trees from suffering severe drought during prolonged dry spells."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Working at heights of fifty metres also requires immense stamina. Although safety harnesses are mandatory, you spend hours suspended in awkward positions. To avoid muscle cramps and fatigue, canopy researchers undergo specialised gymnastics training before heading into the jungle. It builds core balance in ways that normal weightlifting simply cannot replicate."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "In recent years, modern technology has further transformed our work. Instead of spending weeks clambering across individual limbs, we now employ drones equipped with laser sensors. These devices can create a detailed three-dimensional map of forest vegetation in a fraction of the time."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "For anyone considering a career in field botany, my strongest recommendation is to develop strong software skills. Analysing the massive datasets generated by environmental monitors and aerial scanners requires sophisticated programming knowledge. Being comfortable with statistical code is now just as essential as recognising tree species in the field."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Liam's interest in canopy research was sparked by a ________ he met during a trip to Costa Rica.",
+        "answer": [
+         "climbing instructor"
+        ],
+        "explain": "'a climbing instructor introduced me to tree canopy exploration, and from that moment on, I was completely hooked.'"
+       },
+       {
+        "n": 8,
+        "q": "Liam explains that the canopy crane was originally designed for use in ________.",
+        "answer": [
+         "industrial construction"
+        ],
+        "explain": "'Originally designed for industrial construction, these enormous tower cranes allow us to lower a basket carrying scientists...'"
+       },
+       {
+        "n": 9,
+        "q": "Liam describes how the leaves of bromeliads form a ________ that collects rainwater and organic matter.",
+        "answer": [
+         "natural bowl"
+        ],
+        "explain": "'Many bromeliads form a natural bowl with their leaves, which traps rainwater and decaying organic debris.'"
+       },
+       {
+        "n": 10,
+        "q": "Liam notes that canopy equipment is most commonly damaged by ________.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "'the biggest daily threat to our equipment is actually humidity. Moisture penetrates even waterproof camera lenses...'"
+       },
+       {
+        "n": 11,
+        "q": "Liam was surprised to learn that moisture absorbed by leaves helps trees survive ________ during dry periods.",
+        "answer": [
+         "severe drought",
+         "drought"
+        ],
+        "explain": "'is what prevents ancient trees from suffering severe drought during prolonged dry spells.'"
+       },
+       {
+        "n": 12,
+        "q": "To prevent muscle fatigue, scientists undergo ________ before conducting research in the canopy.",
+        "answer": [
+         "gymnastics training"
+        ],
+        "explain": "'canopy researchers undergo specialised gymnastics training before heading into the jungle. It builds core balance...'"
+       },
+       {
+        "n": 13,
+        "q": "Scientists now use drones fitted with ________ to generate 3D models of the forest canopy.",
+        "answer": [
+         "laser sensors"
+        ],
+        "explain": "'we now employ drones equipped with laser sensors. These devices can create a detailed three-dimensional map...'"
+       },
+       {
+        "n": 14,
+        "q": "Liam recommends that prospective field botanists focus on developing their ________.",
+        "answer": [
+         "software skills"
+        ],
+        "explain": "'my strongest recommendation is to develop strong software skills. Analysing the massive datasets... requires sophisticated programming knowledge.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 15–20",
+    "context": "You hear an interview with an astronomer called Dr. Clara Reyes about international dark sky reserves.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Today, I'm talking to astronomer Dr. Clara Reyes, who leads a campaign to establish dark sky reserves — areas officially recognised for having minimal light pollution. Clara, why did you decide to focus on this cause rather than continuing your academic astrophysics research?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "I loved university teaching, but I realised that observational astronomy was becoming nearly impossible from standard observatories. When I was a graduate student, you could travel to a mountain fifty miles outside a city and look up into pristine darkness. Today, light spillage from urban sprawl washes out the Milky Way across almost eighty percent of Europe. I felt that if someone didn't actively work to preserve regions where the night sky is still uncorrupted, the next generation of astronomers simply wouldn't have anything left to study from the ground."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Many people think light pollution is purely an annoyance for stargazers. How do you convince local communities that it matters to them?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "It's vital to steer the conversation away from astronomy. If you tell residents they need to turn off floodlights so that scientists can view distant nebulae, they shrug. But when you explain how excessive artificial illumination at night disrupts the production of melatonin in human beings, leading to sleep disorders and elevated stress, people sit up and listen. There's also the ecological dimension — migrating songbirds and nocturnal insects are devastated by bright LED lighting. Highlighting health and local wildlife always resonates far more than academic curiosity."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "What is the process of getting an area certified as a dark sky reserve?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "It's rigorous. You have to prove not just that the sky is dark right now, but that the local municipality has passed binding planning regulations. Some people believe that dark sky status means plunging towns into pitch darkness, but that's a total misconception. We don't ask councils to switch off street lighting altogether; we just ask them to shield the light fixtures so beams point downward onto pavements rather than scattering up into the atmosphere, and to switch from blue-white lights to warm amber wavelengths."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "How do businesses in rural communities react when dark sky proposals are introduced?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Initially, hoteliers and shopkeepers are sceptical, fearing that dimmer streets will drive tourists away. In fact, precisely the reverse happens. 'Astro-tourism' has boomed in recent years. Travellers from brightly lit metropolitan centres actively seek out quiet rural valleys where they can see meteor showers or the aurora. Bed-and-breakfasts that previously stood empty between November and February now report high winter occupancy. Once business owners see the revenue figures from winter stargazers, their opposition evaporates."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "What about the challenge posed by satellite constellations?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "That's honestly the most alarming development. Even if every council on the planet adopted responsible street lighting tomorrow, thousands of low-orbit commercial communications satellites are now reflecting sunlight throughout twilight and dawn. They leave brilliant white streaks across long-exposure astronomical photographs. International space law hasn't caught up with private aerospace companies. Currently, there's no legal requirement for satellite operators to coat their spacecraft in anti-reflective material, which is deeply troubling."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Looking forward, what gives you optimism about the future of night sky preservation?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "It's the enthusiasm of school groups. Whenever we host stargazing evenings for teenagers who have spent their entire lives in brightly lit cities, the initial sight of thousands of visible stars produces absolute awe. Once a young person experiences that sense of connection with the cosmos, they become lifelong advocates. Preserving darkness isn't just about science; it's about safeguarding our cultural heritage."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "Clara chose to campaign for dark sky reserves because",
+        "options": [
+         "she had grown tired of university teaching.",
+         "traditional observatories were losing financial support.",
+         "worsening light pollution threatened ground-based astronomy.",
+         "she wanted to conduct research in remote mountainous areas."
+        ],
+        "answer": "C",
+        "explain": "Clara explains that urban light spillage washes out the night sky, and feared that without preserving dark regions, 'the next generation of astronomers simply wouldn't have anything left to study from the ground.'"
+       },
+       {
+        "n": 16,
+        "q": "When speaking to local communities, Clara finds it most effective to",
+        "options": [
+         "outline the economic benefits of scientific discoveries.",
+         "focus on the risks light pollution poses to human health and wildlife.",
+         "explain the techniques astronomers use to study distant stars.",
+         "demonstrate how modern LED lights waste electrical energy."
+        ],
+        "answer": "B",
+        "explain": "Clara states that explaining how light disrupts human sleep hormones and harms migrating birds and insects 'always resonates far more than academic curiosity.'"
+       },
+       {
+        "n": 17,
+        "q": "What does Clara say about lighting regulations in dark sky reserves?",
+        "options": [
+         "Streetlights are shielded to direct illumination towards the ground.",
+         "Lights in residential areas must be turned off completely at midnight.",
+         "Municipal councils must replace all street lamps with solar-powered bulbs.",
+         "Commercial buildings are forbidden from using exterior lighting."
+        ],
+        "answer": "A",
+        "explain": "Clara emphasizes that dark sky reserves do not plunge towns into darkness; rather, councils are asked 'to shield the light fixtures so beams point downward onto pavements rather than scattering up into the atmosphere'."
+       },
+       {
+        "n": 18,
+        "q": "How have rural businesses reacted to dark sky certification?",
+        "options": [
+         "They have formed partnerships with academic institutions.",
+         "They remain unconvinced that tourists care about stargazing.",
+         "They have complained about the expense of replacing exterior lighting.",
+         "They have benefited from an influx of visitors in quieter months."
+        ],
+        "answer": "D",
+        "explain": "Clara notes that astro-tourism has boomed and bed-and-breakfasts that stood empty between November and February 'now report high winter occupancy', leading opposition to evaporate."
+       },
+       {
+        "n": 19,
+        "q": "What is Clara's main concern regarding satellite constellations?",
+        "options": [
+         "The risk that satellites will collide with ground equipment.",
+         "The delay in government funding for space observation.",
+         "The absence of regulations obliging companies to reduce glare.",
+         "The inaccurate data gathered by low-orbit space instruments."
+        ],
+        "answer": "C",
+        "explain": "Clara describes the situation as deeply troubling because 'there's no legal requirement for satellite operators to coat their spacecraft in anti-reflective material'."
+       },
+       {
+        "n": 20,
+        "q": "Clara remains hopeful about the future because",
+        "options": [
+         "space technology is becoming more accessible.",
+         "seeing a clear night sky deeply affects young people.",
+         "city councils are introducing stricter lighting laws.",
+         "public interest in amateur astronomy is declining."
+        ],
+        "answer": "B",
+        "explain": "Clara highlights that when teenagers see thousands of visible stars for the first time, it produces 'absolute awe' and 'they become lifelong advocates'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 21–30",
+    "context": "You hear five short extracts in which people talk about joining a community choir.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "When my partner and I moved across the country for his new post, I found myself working remotely in an unfamiliar town where I knew literally no one. After a month of solitary routine, I forced myself to join the neighbourhood choir simply as a way of getting out of the flat and striking up conversations with locals. Singing hadn't crossed my mind since secondary school, so I expected to be an anxious mess during rehearsals. What astounded me, though, was how singing complex four-part harmonies demands such total mental presence that all my workplace anxiety vanished. I'd leave rehearsals feeling genuinely revitalised, with my mind completely cleared of worries."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "I'd actually sung in church choirs as a teenager, but then career and family intervened for forty years. When I was diagnosed with mild asthma a couple of years back, my respiratory therapist suggested that vocal exercises could help expand my lung volume, which prompted me to seek out an amateur choir. The breathing techniques did help with my chest, as expected, but the real revelation was discovering a passion for early Renaissance motets. I'd previously listened exclusively to rock and blues, yet those ancient choral pieces moved me in a way modern music simply never has. I now spend half my weekends hunting down recordings of sixteenth-century sacred vocal music."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "To be honest, singing in front of anyone had been my absolute worst nightmare; at school, a harsh music teacher had convinced me I was tone-deaf. But after turning fifty, I made a pledge to conquer my deepest phobias, and auditioning for a community choir was right at the top of my list. My knees were shaking during the entire first month! Yet over time, hearing my voice blend into thirty others gave me an incredible surge of self-assurance that spilled over into my regular life. I recently delivered a major presentation at an international trade conference without breaking a sweat, something I could never have conceived of doing previously."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "Our village primary school was running a fundraising campaign to repair its leaking hall roof, and a group of parents decided to set up a choir specifically to put on a benefit concert. I initially joined purely out of a sense of civic obligation to support the school. We ended up keeping the choir going long after the concert, and the aspect that has meant the most to me is the friendships that blossomed across generations. Our members range from twenty-year-old college students to retirees in their eighties, and chatting with people whose life experiences are so vastly different from mine has completely broadened my perspective."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "I'd spent months recovering from a bad knee injury, which meant I'd had to abandon running and sports club meetups. A colleague who sings tenor in a local choir suggested I come along to keep me occupied, though I was dubious at first. I certainly didn't foresee that within six months, the choir director would ask me to step forward and deliver a short solo at our summer showcase. Standing alone at the microphone was nerve-racking, but realising I actually possessed the ability to sing a difficult melodic lead in front of four hundred people revealed a talent I hadn't the faintest idea I had."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for joining the choir.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to raise funds for a local cause"
+       },
+       {
+        "key": "B",
+        "text": "to overcome a long-standing fear"
+       },
+       {
+        "key": "C",
+        "text": "to expand their social circle in a new area"
+       },
+       {
+        "key": "D",
+        "text": "to improve a physical health condition"
+       },
+       {
+        "key": "E",
+        "text": "to support a friend who lacked confidence"
+       },
+       {
+        "key": "F",
+        "text": "to keep busy while unable to do sports"
+       },
+       {
+        "key": "G",
+        "text": "to reconnect with a former hobby"
+       },
+       {
+        "key": "H",
+        "text": "to prepare for a professional audition"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "Speaker 1 joined after moving to an unfamiliar town where she knew no one, 'simply as a way of getting out of the flat and striking up conversations with locals'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "D",
+        "explain": "Speaker 2 sought out an amateur choir after a respiratory therapist suggested vocal exercises could help with asthma and 'expand my lung volume'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "B",
+        "explain": "Speaker 3 joined because singing in front of people was her 'worst nightmare' and she 'made a pledge to conquer my deepest phobias'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "Speaker 4 joined because parents created a choir to 'put on a benefit concert' for a school roof repair campaign, joining 'purely out of a sense of civic obligation'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "F",
+        "explain": "Speaker 5 had to abandon running due to a knee injury and went along to rehearsals 'to keep me occupied'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what unexpected benefit each speaker experienced. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "discovering an appreciation for a musical genre"
+       },
+       {
+        "key": "B",
+        "text": "a reduction in day-to-day stress"
+       },
+       {
+        "key": "C",
+        "text": "greater confidence in public speaking"
+       },
+       {
+        "key": "D",
+        "text": "uncovering an unsuspected personal talent"
+       },
+       {
+        "key": "E",
+        "text": "meeting people of different age groups"
+       },
+       {
+        "key": "F",
+        "text": "an improvement in physical posture"
+       },
+       {
+        "key": "G",
+        "text": "an invitation to join another ensemble"
+       },
+       {
+        "key": "H",
+        "text": "travelling to perform in other cities"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "Speaker 1 was astonished that rehearsal concentration meant 'all my workplace anxiety vanished' and she left with her 'mind completely cleared of worries'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "Speaker 2 experienced a 'real revelation' in 'discovering a passion for early Renaissance motets', having previously listened only to rock and blues."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "C",
+        "explain": "Speaker 3 gained confidence that allowed her to deliver 'a major presentation at an international trade conference without breaking a sweat'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "E",
+        "explain": "Speaker 4 values 'friendships that blossomed across generations', interacting with people from college students to octogenarians."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "D",
+        "explain": "Speaker 5 performed a solo and found she could lead a melody, which 'revealed a talent I hadn't the faintest idea I had'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

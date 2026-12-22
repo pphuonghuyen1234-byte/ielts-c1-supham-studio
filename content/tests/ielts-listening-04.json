@@ -1,0 +1,809 @@
+{
+ "id": "ielts-listening-04",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 04",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman contacts a community garden coordinator to enquire about renting an allotment plot.",
+    "script": [
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "Good afternoon, Highfield Community Allotments. Arthur speaking."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Hello Arthur. I'm calling to find out about renting an allotment plot on your site. A neighbour mentioned you might have some vacancies."
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "We do have one or two plots becoming free, yes. Let me take down your contact details first. Could I have your full name?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "It's Clara Henshaw. My surname is Henshaw — that's H, E, N, S, H, A, W."
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "Thank you, Clara. And what's your current home address?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "I live at 28 Falconer Road — that's F, A, L, C, O, N, E, R Road, Highfield."
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "Great, you're within our catchment area. Now, concerning plot sizes, we usually offer full plots, which are about two hundred square metres, but there's a two-year waiting list for those. However, we do have a vacant half plot available right now."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "A half plot sounds ideal for me, actually. I wouldn't have time to manage a full one on my own."
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "Splendid. In terms of equipment, all tenants have access to the communal tool shed, including free use of our wheelbarrows and spades. You only need to bring your own hand trowels and pruning shears."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "That's very helpful. What about water supplies on site?"
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "There are water storage tanks throughout the site. You're very welcome to fill watering cans from the water butts, but tenants must not connect a hosepipe to the taps. We've had issues with excessive water consumption in previous summers."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Understood. How much does the plot cost?"
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "For the half plot, the annual rental fee is £48 — that is 48 pounds per year. In addition, there's also a refundable deposit of 20 pounds, £20, for the gate key."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "That's very reasonable. Are there any restrictions on what we can keep or grow?"
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "You can cultivate any vegetables, herbs, or flowers you like. Some sites permit poultry, but here no chickens are allowed under any circumstances, mostly because foxes are quite active in the area."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Fair enough. Do you offer any guidance for new gardeners?"
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "Yes, we run monthly sessions. This coming Saturday morning we're running a free session on composting, which is great for beginners."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "I'd love to attend that. Who should I speak to when I arrive at the site office?"
+     },
+     {
+      "sp": "Arthur",
+      "v": "m1",
+      "text": "Ask for our site secretary, Mr Pargeter. Let me spell that: P, A, R, G, E, T, E, R. He's at the office from nine until noon."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Thank you so much, Arthur. See you on Saturday!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Highfield Community Allotments — Tenancy Application",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Surname: ________",
+        "answer": [
+         "Henshaw"
+        ],
+        "explain": "Clara spells her surname: 'H, E, N, S, H, A, W'."
+       },
+       {
+        "n": 2,
+        "q": "Address: 28 ________ Road",
+        "answer": [
+         "Falconer"
+        ],
+        "explain": "Clara gives her address and spells the street name: 'F, A, L, C, O, N, E, R Road'."
+       },
+       {
+        "n": 3,
+        "q": "Type of plot currently available: a ________ plot",
+        "answer": [
+         "half"
+        ],
+        "explain": "Arthur notes that full plots have a waiting list, but 'we do have a vacant half plot available right now'."
+       },
+       {
+        "n": 4,
+        "q": "Free use of shared equipment, including ________",
+        "answer": [
+         "wheelbarrows"
+        ],
+        "explain": "Arthur states tenants have access to the shed, 'including free use of our wheelbarrows and spades'."
+       },
+       {
+        "n": 5,
+        "q": "Watering rule: tenants must not connect a ________",
+        "answer": [
+         "hosepipe"
+        ],
+        "explain": "Arthur explains: 'tenants must not connect a hosepipe to the taps'."
+       },
+       {
+        "n": 6,
+        "q": "Annual plot rental fee: £________",
+        "answer": [
+         "48"
+        ],
+        "explain": "Arthur states: 'the annual rental fee is £48 — that is 48 pounds per year'."
+       },
+       {
+        "n": 7,
+        "q": "Refundable deposit for gate key: £________",
+        "answer": [
+         "20"
+        ],
+        "explain": "Arthur says: 'there's also a refundable deposit of 20 pounds, £20, for the gate key'."
+       },
+       {
+        "n": 8,
+        "q": "Site regulation: no ________ are allowed on the plots",
+        "answer": [
+         "chickens"
+        ],
+        "explain": "Arthur mentions that unlike some other sites, 'here no chickens are allowed under any circumstances'."
+       },
+       {
+        "n": 9,
+        "q": "Upcoming free Saturday workshop: ________",
+        "answer": [
+         "composting"
+        ],
+        "explain": "Arthur says: 'This coming Saturday morning we're running a free session on composting'."
+       },
+       {
+        "n": 10,
+        "q": "Contact person at the site office: Mr ________",
+        "answer": [
+         "Pargeter"
+        ],
+        "explain": "Arthur directs her to the site secretary: 'Mr Pargeter. Let me spell that: P, A, R, G, E, T, E, R'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A park manager introduces visitors to the Bramblewick Forest Visitor Centre and Sculpture Trail.",
+    "script": [
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "Good morning and welcome to Bramblewick Forest. My name is Colin, and I'm the visitor centre manager. Before you set out to explore our woodland and sculpture trail today, let me share a few details about our site."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "People frequently ask how our sculpture trail came into being. Some assume it was designed as an overflow project to reduce tourist pressure on nearby nature reserves, while others think it was funded through timber sales. In reality, the trail was commissioned eight years ago to celebrate a local historical anniversary — specifically, marking one hundred years since modern conservation planting began across Bramblewick Vale."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "A quick note about foot conditions today. Although it's bright and sunny, heavy rain fell late yesterday evening. The surfaced trails near the centre are fine, but out in the deeper woodland, the clay tracks are slippery and uneven, so sturdy boots are really essential for everyone walking today. Light trainers won't give you sufficient grip."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "If you're planning to stop for refreshments, please note that we've recently upgraded our forest café. Previously, it operated primarily as a tea room serving hot drinks and pre-packaged sandwiches, but since the new kitchen opened last month, it now serves hot meals including soups, baked potatoes, and pasta dishes between twelve and three."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "For families visiting with young children, do visit our Discovery Zone beside the picnic meadow. Throughout the afternoon, children can participate in our hands-on craft activity: our rangers will help them assemble wooden bird boxes, which they can take home to mount in their own gardens."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "You might also have seen posters for our upcoming events, including our guided bat walk this Friday evening. While that walk is a fantastic experience with ultrasonic detectors, please bear in mind that it sets off after dark at 9.30 pm and involves navigating unlit, steep woodland tracks, making it unsuitable for young children. Older teenagers and adults, however, will find it fascinating."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "Now, let me highlight five notable sculptures you will encounter along the main circular trail."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "First, as you enter the northern glade, you will see 'The Giant Owl'. Rather than importing timber or stone from elsewhere, the artist crafted this majestic figure by carving it directly from a fallen oak tree that had blown down during a gale five years ago."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "Further along, suspended between two towering Scots pines, is 'Whispering Chimes'. It is an arrangement of tuned aluminium tubes that creates subtle acoustic chords. What makes it captivating is that it changes sound depending on wind strength — during a breeze it hums gently, but in gusty conditions it produces deep resonant tones."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "Next, near the old mill race, look out for the 'Steel Dragonfly'. It is mounted on a hidden submerged pillar so that it appears to float right in the middle of a pond, perfectly reflecting off the still water surface."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "Continuing towards the southern boundary, you will pass under the 'Timber Arch'. This striking entrance portal was actually designed by local schoolchildren as part of an environmental art competition, and professional carpenters then constructed it using sweet chestnut beams."
+     },
+     {
+      "sp": "Colin",
+      "v": "m2",
+      "text": "Finally, at the crest of Fox Hill stands 'The Sentinel'. It looks remarkably contemporary because it was made entirely from recycled metal salvaged from decommissioned agricultural machinery from surrounding farms. Right, pick up a map at reception and enjoy your walk!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was the sculpture trail originally created?",
+        "options": [
+         "to celebrate a local historical anniversary",
+         "to attract visitors away from crowded nature reserves",
+         "to raise money for tree planting"
+        ],
+        "answer": "A",
+        "explain": "Colin explains that the trail was commissioned 'to celebrate a local historical anniversary — specifically, marking one hundred years since modern conservation planting began'. B and C are misconceptions he rejects."
+       },
+       {
+        "n": 12,
+        "q": "What does Colin advise visitors to wear today?",
+        "options": [
+         "waterproof jackets",
+         "sun hats",
+         "sturdy boots"
+        ],
+        "answer": "C",
+        "explain": "Colin emphasizes that because clay tracks are slippery and uneven after rain, 'sturdy boots are really essential for everyone walking today'."
+       },
+       {
+        "n": 13,
+        "q": "What change has recently been made to the café?",
+        "options": [
+         "It opens earlier in the morning.",
+         "It now serves hot meals.",
+         "It has moved to the main courtyard."
+        ],
+        "answer": "B",
+        "explain": "Colin states that since the new kitchen opened, 'it now serves hot meals including soups, baked potatoes, and pasta dishes'."
+       },
+       {
+        "n": 14,
+        "q": "What can children do in the Discovery Zone?",
+        "options": [
+         "assemble wooden bird boxes",
+         "handle live woodland insects",
+         "paint their own forest badges"
+        ],
+        "answer": "A",
+        "explain": "Colin mentions that rangers will help children 'assemble wooden bird boxes, which they can take home'."
+       },
+       {
+        "n": 15,
+        "q": "The guided bat walk on Friday evening",
+        "options": [
+         "has already been fully booked.",
+         "requires participants to bring torches.",
+         "is unsuitable for young children."
+        ],
+        "answer": "C",
+        "explain": "Colin explains that because it starts late at night and follows steep, unlit tracks, it is 'unsuitable for young children'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What is said about each of the following sculptures on the trail? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "made entirely from recycled metal"
+       },
+       {
+        "key": "B",
+        "text": "changes sound depending on wind strength"
+       },
+       {
+        "key": "C",
+        "text": "carved from a fallen oak tree"
+       },
+       {
+        "key": "D",
+        "text": "lit up automatically after dusk"
+       },
+       {
+        "key": "E",
+        "text": "placed in the middle of a pond"
+       },
+       {
+        "key": "F",
+        "text": "gives a panoramic view over the canopy"
+       },
+       {
+        "key": "G",
+        "text": "designed by local schoolchildren"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "The Giant Owl",
+        "answer": "C",
+        "explain": "Colin states the artist created it 'by carving it directly from a fallen oak tree'."
+       },
+       {
+        "n": 17,
+        "q": "Whispering Chimes",
+        "answer": "B",
+        "explain": "Colin points out that 'it changes sound depending on wind strength — during a breeze it hums gently, but in gusty conditions it produces deep resonant tones'."
+       },
+       {
+        "n": 18,
+        "q": "Steel Dragonfly",
+        "answer": "E",
+        "explain": "The dragonfly is mounted so 'that it appears to float right in the middle of a pond'."
+       },
+       {
+        "n": 19,
+        "q": "Timber Arch",
+        "answer": "G",
+        "explain": "Colin says this entrance portal was 'actually designed by local schoolchildren as part of an environmental art competition'."
+       },
+       {
+        "n": 20,
+        "q": "The Sentinel",
+        "answer": "A",
+        "explain": "Colin remarks that it was 'made entirely from recycled metal salvaged from decommissioned agricultural machinery'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two marine biology students, Liam and Maya, discuss their presentation on light pollution and sea turtle hatchlings.",
+    "script": [
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Hi Maya, thanks for meeting up. We need to finalize the structure of our presentation on artificial light pollution and sea turtle hatchlings."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "Yes, Liam. Overall, the fieldwork on the island was fascinating, though we certainly had our share of practical hurdles."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "We did! Fortunately, the weather was completely clear every single night, so we didn't lose any survey time to rain. And finding the nesting sites was straightforward because the reserve rangers provided exact GPS coordinates."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "True, but our recording equipment gave us real headaches. The digital lux meters kept malfunctioning whenever relative humidity spiked above ninety percent."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "That was frustrating. And moving between the study beaches was an ordeal too: because the local coastal bus stopped running at sunset and we didn't have a four-wheel-drive vehicle, carrying our gear across rocky headlands was exhausting."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "At least the resort managers along the developed beach were very cooperative and let us inspect their beachfront floodlights without any fuss."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Looking back at the survey data, what surprised you most?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "I already knew hatchlings instinctively head towards the brightest natural horizon, which is normally the ocean reflecting starlight. But what amazed me was how profoundly colour spectrum influences their trajectory: when hotels tested long-wavelength red or amber lights, disorientation dropped by over seventy percent compared to white LEDs."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Yes, the difference was striking. Now, regarding our presentation media, what about that night-vision video clip of hatchlings crawling inland towards the car park?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "I checked it on a high-definition monitor yesterday. Because ambient light was so scarce, the infrared footage is excessively grainy and blurred; you can barely tell the turtles apart from the sand. Showing static high-contrast graphics will look far clearer."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "I agree. And on that note, our slide charts are quite dense with numerical data right now. If we use colour coding to distinguish between the pristine reserve, the village beach, and the hotel strip, the audience will grasp the disorientation rates instantly."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "Excellent idea. Now, what's our division of labour before our progress meeting with Dr Bennett tomorrow?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "I will draft the text for our conclusion and future research proposals this afternoon."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "While you work on that, I'll compile the complete reference list so that all thirty citations follow the academic formatting guidelines."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Perfect. Now let's refine our recommendations slide. We need clear, targeted advice for each stakeholder group."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "For beachfront hotel owners, what's the primary measure?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Instead of turning off security lights completely, they should switch off decorative lighting during nesting season. That includes tree uplights and illuminated garden fountains."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "And for tourists walking on the beach at night, education is key: we recommend they use handheld filters when walking at night — putting red cellophane or filters over their mobile phone torches."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "What about municipal town planners responsible for public infrastructure?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "They should install downward-facing shielded lamps along coastal promenades, ensuring zero direct light rays spill towards the water."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "And finally, for boat operators anchored near the reefs, we should urge them to fit motion sensors to outdoor fixtures, so intense deck lighting only illuminates when crew members are actively working on deck."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "Great, that covers everyone."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO difficulties did the students experience during their island fieldwork?",
+        "options": [
+         "severe storms disrupting nocturnal surveys",
+         "faulty recording equipment",
+         "trouble locating nesting sites",
+         "uncooperative hotel managers",
+         "limited transport around the coastline"
+        ],
+        "answer": [
+         "B",
+         "E"
+        ],
+        "explain": "Maya notes that 'our recording equipment gave us real headaches' due to humidity (B), and Liam points out that carrying gear on foot because of the lack of transport was an 'ordeal' (E). The weather was clear (not A), GPS coordinates made finding nests easy (not C), and hotel managers were cooperative (not D)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What research result surprised Maya most?",
+        "options": [
+         "Hatchlings ignored artificial lights on moonlit nights.",
+         "Red and amber lights caused far less disorientation than white LEDs.",
+         "A majority of hatchlings reached the sea before dawn."
+        ],
+        "answer": "B",
+        "explain": "Maya states: 'what amazed me was how profoundly colour spectrum influences their trajectory: when hotels tested long-wavelength red or amber lights, disorientation dropped by over seventy percent compared to white LEDs'."
+       },
+       {
+        "n": 24,
+        "q": "Why do the students decide NOT to use their video footage?",
+        "options": [
+         "The quality in low-light conditions is poor.",
+         "It exceeds their presentation time limit.",
+         "The audio track contains too much wind noise."
+        ],
+        "answer": "A",
+        "explain": "Maya explains that on a monitor, 'the infrared footage is excessively grainy and blurred; you can barely tell the turtles apart from the sand', so static graphics will look clearer."
+       },
+       {
+        "n": 25,
+        "q": "What does Liam propose to make the data slides clearer?",
+        "options": [
+         "removing older historical data",
+         "adding photographs of each beach",
+         "using colour coding to highlight different beach zones"
+        ],
+        "answer": "C",
+        "explain": "Liam suggests: 'If we use colour coding to distinguish between the pristine reserve, the village beach, and the hotel strip, the audience will grasp the disorientation rates instantly'."
+       },
+       {
+        "n": 26,
+        "q": "What will Maya prepare prior to their tutor meeting?",
+        "options": [
+         "the draft of the conclusions",
+         "the formatted reference list",
+         "the speaking cue cards"
+        ],
+        "answer": "B",
+        "explain": "Maya states: 'I'll compile the complete reference list so that all thirty citations follow the academic formatting guidelines'. Liam is writing the conclusion draft."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What action do the students recommend for each of the following groups? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "fit motion sensors to outdoor fixtures"
+       },
+       {
+        "key": "B",
+        "text": "prohibit visitors on the dunes after sunset"
+       },
+       {
+        "key": "C",
+        "text": "install downward-facing shielded lamps"
+       },
+       {
+        "key": "D",
+        "text": "switch off decorative lighting during nesting season"
+       },
+       {
+        "key": "E",
+        "text": "use handheld filters when walking at night"
+       },
+       {
+        "key": "F",
+        "text": "replace standard batteries with solar units"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Hotel owners",
+        "answer": "D",
+        "explain": "Liam recommends that hotels 'should switch off decorative lighting during nesting season'."
+       },
+       {
+        "n": 28,
+        "q": "Beach tourists",
+        "answer": "E",
+        "explain": "Maya recommends tourists 'use handheld filters when walking at night — putting red cellophane or filters over their mobile phone torches'."
+       },
+       {
+        "n": 29,
+        "q": "Town planners",
+        "answer": "C",
+        "explain": "Maya states planners should 'install downward-facing shielded lamps along coastal promenades'."
+       },
+       {
+        "n": 30,
+        "q": "Boat operators",
+        "answer": "A",
+        "explain": "Liam advises boat operators to 'fit motion sensors to outdoor fixtures, so intense deck lighting only illuminates when crew members are actively working'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "An academic lecture on archaeoacoustics, exploring how prehistoric and classical civilizations designed acoustic spaces.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Welcome back. Today we turn to archaeoacoustics — an interdisciplinary field that examines how ancient peoples perceived and deliberately shaped sound within architectural environments. For many decades, archaeologists evaluated monuments primarily through visual and structural dimensions. However, recent acoustic measurements demonstrate that sound was frequently central to the ritual and civic power of these structures."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Let us begin with Neolithic passage tombs and megalithic temples, such as Newgrange in Ireland and the prehistoric temples of Malta. When researchers placed audio signal generators inside these enclosed burial mounds, they made an intriguing discovery: virtually all of these stone chambers resonated powerfully at a very specific sound frequency of approximately 110 hertz. When human vocalists chant at this pitch, the standing sound waves amplify dramatically."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Neurological testing using electroencephalograms demonstrated that when human subjects were exposed to sustained 110-hertz sound waves, monitors detected measurable changes in brain activity, specifically shifting activity patterns from the analytical left hemisphere towards emotional and spatial regions. To our prehistoric ancestors, such auditory resonance would have felt like a supernatural trance."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "To achieve these acoustic environments, Neolithic builders were remarkably discerning in their choice of construction materials. The builders deliberately lined the interior chambers with smooth slabs of limestone, which reflected sound rather than absorbing it. By contrast, porous soils and wood were restricted to outer protective embankments."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Moving forward to the Bronze and Iron Ages, sound manipulation became increasingly sophisticated. In later structures, hollow vessels made of pottery were embedded into wall recesses to absorb unwanted frequencies and tune speech intelligibility — a technique later adopted in medieval European cathedrals."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Pre-Columbian Mesoamerica provides another striking illustration of intentional acoustic engineering. At the Mayan pyramid of El Castillo in Chichen Itza, a sharp clap creates an extraordinary echo that mimics the chirp of the sacred quetzal bird. Visitors who clap their hands at the base of the massive staircase hear a high-pitched, descending chirp reflected from the temple summit."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Furthermore, when a person walks up the lower terrace, clapping at the base can also generate an acoustic effect sounding like the patter of raindrops falling into a water basin — an auditory symbol directly tied to Chaac, the Mayan rain deity."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Acousticians proved this illusion is caused by the precise height and slope of the individual steps, which scatter the sound waves. Each consecutive step reflects the clap soundwave back with a slight time delay, combining into a chirping periodic frequency."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "In the classical Mediterranean world, acoustic mastery reached its peak in open-air theatres. To overcome the acoustic dispersion of outdoor spaces, Greek performers wore large, hollow masks that acted like primitive megaphones to project their speech across thousands of spectators."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Equally important was the structural architecture of the auditorium itself. At Epidaurus, the curved rows of seats act as a natural acoustic filter, dampening low-frequency crowd murmurs while allowing high-frequency speech to travel unimpeded to the highest row."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, climate conditions were an integral design consideration. Computer simulations confirm that ancient outdoor ceremonies had to be scheduled carefully to minimize disruption from the wind, which could distort sound paths and create turbulence along stadium rims. Next week, we will explore acoustic resonance in medieval monastic cloisters."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Archaeoacoustics: Sound in Ancient Architecture",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Chambers often resonate at a precise acoustic ________ of around 110 Hz.",
+        "answer": [
+         "frequency"
+        ],
+        "explain": "The lecturer states that chambers resonated at 'a very specific sound frequency of approximately 110 hertz'."
+       },
+       {
+        "n": 32,
+        "q": "Listening to these tones causes measurable changes in ________ activity.",
+        "answer": [
+         "brain"
+        ],
+        "explain": "The lecturer notes that monitors detected 'measurable changes in brain activity'."
+       },
+       {
+        "n": 33,
+        "q": "Chamber walls were frequently lined with slabs of ________ to reflect sound.",
+        "answer": [
+         "limestone"
+        ],
+        "explain": "The lecturer mentions: 'The builders deliberately lined the interior chambers with smooth slabs of limestone, which reflected sound'."
+       },
+       {
+        "n": 34,
+        "q": "Vessels made of ________ were embedded in walls to modify acoustics.",
+        "answer": [
+         "pottery"
+        ],
+        "explain": "The lecturer explains that 'hollow vessels made of pottery were embedded into wall recesses'."
+       },
+       {
+        "n": 35,
+        "q": "At El Castillo, a clap creates an ________ resembling a bird call.",
+        "answer": [
+         "echo"
+        ],
+        "explain": "The lecturer explains that 'a sharp clap creates an extraordinary echo that mimics the chirp of the sacred quetzal bird'."
+       },
+       {
+        "n": 36,
+        "q": "Clapping at the base can also sound like the patter of ________.",
+        "answer": [
+         "raindrops"
+        ],
+        "explain": "The lecturer states that clapping can produce an effect 'sounding like the patter of raindrops falling into a water basin'."
+       },
+       {
+        "n": 37,
+        "q": "The illusion is caused by the precise height and ________ of the steps.",
+        "answer": [
+         "slope"
+        ],
+        "explain": "The lecturer notes this is caused by 'the precise height and slope of the individual steps'."
+       },
+       {
+        "n": 38,
+        "q": "Greek actors relied on hollow ________ to project their speech.",
+        "answer": [
+         "masks"
+        ],
+        "explain": "The lecturer mentions performers wore 'large, hollow masks that acted like primitive megaphones'."
+       },
+       {
+        "n": 39,
+        "q": "The curved rows of ________ filter out low-frequency murmurs.",
+        "answer": [
+         "seats"
+        ],
+        "explain": "The lecturer explains that 'the curved rows of seats act as a natural acoustic filter'."
+       },
+       {
+        "n": 40,
+        "q": "Open-air rituals had to be timed to minimize disruption from the ________.",
+        "answer": [
+         "wind"
+        ],
+        "explain": "The lecturer notes that outdoor ceremonies had to be scheduled to 'minimize disruption from the wind'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
