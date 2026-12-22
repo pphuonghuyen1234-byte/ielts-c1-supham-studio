@@ -1,0 +1,87 @@
+{
+ "id": "cam-speaking-03",
+ "exam": "cambridge",
+ "title": "C1 Advanced Speaking Test · Making cities better places to live",
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "How long have you been living in your current home?",
+      "model": "For about two years now. I moved into a shared flat when I started my second year at university, and although it's rather cramped, it's within walking distance of campus, which more than makes up for it."
+     },
+     {
+      "q": "What do you think makes a good neighbour?",
+      "model": "Someone who respects your privacy but is there when you need them — the kind of person who'll take in a parcel for you without wanting to know your life story."
+     },
+     {
+      "q": "Do you enjoy spending time in busy places?",
+      "model": "In small doses. I love the buzz of a night market, for instance, but after an hour or so I find myself craving somewhere quiet to recharge."
+     },
+     {
+      "q": "If you could live in any city in the world, which would you choose?",
+      "model": "Probably Kyoto. I'm drawn to the way it combines a rich cultural heritage with an incredibly efficient modern infrastructure, and the surrounding countryside is stunning."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words. Compare two of them for about 1 minute.",
+    "cue": {
+     "topic": "**Pictures:** (1) commuters crowding onto a metro train at rush hour; (2) families relaxing in a new park built on a former industrial site; (3) residents planting vegetables in a rooftop community garden.",
+     "points": [
+      "Compare **two** of the situations.",
+      "How might the people be feeling?",
+      "How might these places affect the quality of city life?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "Let me compare the second and the third pictures, as both show people making use of shared green spaces, albeit on very different scales. The families in the park seem thoroughly relaxed — the children are running around while the adults chat on the grass — and I'd imagine they feel a real sense of freedom in having so much open space in the middle of the city. Turning a former industrial site into a park could transform a whole neighbourhood, improving air quality and giving people somewhere to unwind.\n\nThe rooftop garden is far smaller, and the atmosphere looks more purposeful. The residents are probably feeling quite satisfied, perhaps even proud, as they tend their vegetables together. While it won't have the same environmental impact as a large park, I'd say it contributes something equally important to city life: a sense of community, which can easily be lost in high-rise living."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these places would you most like to spend time in?",
+      "model": "The rooftop garden, I think. I've always wanted to grow my own herbs, and it seems like a great way to get to know the people living in the same building."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some things that city authorities could do to improve the quality of life for residents:** improving public transport · creating more green spaces · building affordable housing · reducing noise · supporting local events and festivals. *Talk together about how these measures might improve people's lives.*",
+      "model": "A: Shall we kick off with public transport? It affects almost everyone's daily life.\nB: Definitely. Reliable public transport cuts commuting time and reduces traffic, which in turn helps with air pollution.\nA: And green spaces tie in with that — they're good for both physical and mental health.\nB: Absolutely, although I'd argue affordable housing is the more fundamental issue. If people can't afford to live near their workplace, no amount of parks will make up for that.\nA: That's a really good point. Noise reduction seems less pressing by comparison, though it does have a big impact on sleep.\nB: True. And local events are lovely, but I'd see them as the icing on the cake rather than a priority."
+     },
+     {
+      "q": "Now you have about a minute to decide **which measure should be the authorities' top priority**.",
+      "model": "A: So, which should come first? I'm torn between transport and housing.\nB: I'd go for housing, because it's a basic need, and it has knock-on effects on commuting too.\nA: That's convincing — if people live closer to work, transport problems ease as well. Let's agree on housing.\nB: Great."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "intro": "The examiner asks broader questions related to Part 3. Develop your answers and respond to your partner.",
+    "questions": [
+     {
+      "q": "Do you think people will continue to move from the countryside to cities in the future?",
+      "model": "In the short term, almost certainly, because that's where most jobs and services are concentrated. However, the rise of remote working might gradually slow the trend, as some people realise they can enjoy rural life without sacrificing their careers."
+     },
+     {
+      "q": "Who should be responsible for keeping public spaces clean — the authorities or individuals?",
+      "model": "Ultimately both. The authorities need to provide enough bins and regular collection, but no system can cope if people routinely drop litter. Campaigns that make cleanliness a matter of civic pride tend to work better than fines alone."
+     },
+     {
+      "q": "Some people say that cities are becoming too similar to each other. Do you agree?",
+      "model": "To some extent. You see the same coffee chains and shopping malls in capital cities everywhere. That said, local food, street life and architecture still give most cities a distinctive identity, as long as planners make an effort to protect them."
+     },
+     {
+      "q": "How important is it for ordinary citizens to have a say in how their city develops?",
+      "model": "I'd say it's vital. Residents understand the day-to-day realities of their neighbourhood far better than planners in an office. Projects that involve local people from the outset are also much more likely to be accepted and looked after."
+     }
+    ]
+   }
+  ]
+ }
+}

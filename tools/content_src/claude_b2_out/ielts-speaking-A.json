@@ -1,0 +1,84 @@
+{
+ "exam": "ielts",
+ "kind": "speaking",
+ "title": "IELTS Speaking Test · Music, a skill you learnt, learning in adulthood",
+ "level": "Band 5.5–6.5",
+ "stage": 1,
+ "body": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you work or are you a student?",
+      "model": "I'm a student at the moment. I'm in my third year at a teacher-training university, majoring in English language teaching, so most of my week is spent in lectures or preparing lesson plans."
+     },
+     {
+      "q": "What kind of music do you enjoy listening to?",
+      "model": "Mostly acoustic pop and some Vietnamese indie bands. I like songs with meaningful lyrics, and I find that calm music helps me focus when I'm studying late at night."
+     },
+     {
+      "q": "Did you learn to play a musical instrument when you were a child?",
+      "model": "I had a few guitar lessons when I was about ten, but I gave up after a year because practising felt like homework. Looking back, I really wish I'd stuck with it."
+     },
+     {
+      "q": "Do you prefer listening to music alone or with other people?",
+      "model": "It depends on my mood. On my own I like to listen with headphones and really pay attention to the words, but at concerts or parties it's much more fun to share the experience with friends."
+     },
+     {
+      "q": "Has the way people listen to music changed in recent years?",
+      "model": "Definitely. Almost everyone streams music on their phones now, whereas my parents used to buy CDs. It's more convenient, but I think people listen to complete albums much less than before."
+     },
+     {
+      "q": "Would you like to go to a big music festival?",
+      "model": "Yes, I'd love to, especially an outdoor one with lots of different bands. I imagine the atmosphere would be amazing, although I'd probably need to save up for the tickets."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a skill you learnt that you think is useful.",
+     "points": [
+      "what the skill is",
+      "when and how you learnt it",
+      "how often you use it"
+     ],
+     "final": "and explain why you think it is useful.",
+     "model": "I'd like to talk about touch typing, which means typing quickly on a keyboard without looking at the keys. I learnt it during the summer holiday before I started university, so about three years ago. At that time I realised I would have to write a lot of essays and reports, and I was really slow because I only used two fingers and kept looking down.\n\nSo I downloaded a free typing program and practised for about twenty minutes every evening. At first it was frustrating, because I was actually slower than before and made lots of mistakes, but after a few weeks my fingers started to remember where the keys were. By the end of the summer I could type around fifty words a minute.\n\nNow I use this skill every single day, for assignments, emails and even messages on my laptop. I think it's useful because it saves me a huge amount of time. When I have a deadline, I can concentrate on my ideas instead of searching for letters. It also helps in exams that are done on computers. Honestly, it's one of the best things I've ever taught myself."
+    },
+    "questions": [
+     {
+      "q": "Do you think other students should learn this skill?",
+      "model": "Yes, I'd recommend it to anyone who studies or works with a computer. It only takes a few weeks of regular practice, and the time you save afterwards is enormous."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "What kinds of skills do young people in your country want to learn nowadays?",
+      "model": "A lot of young people want to learn practical digital skills, such as video editing, graphic design or coding, because they see these as a way to earn extra money or find a good job. Foreign languages, especially English, are also very popular for the same reason."
+     },
+     {
+      "q": "Is it better to learn a new skill from a teacher or by yourself online?",
+      "model": "I think it depends on the skill. For something like typing or basic editing, online videos are perfectly good and they're free. But for skills where you need feedback, like playing an instrument or speaking a language, a teacher can spot mistakes you wouldn't notice yourself, so you improve much faster."
+     },
+     {
+      "q": "Why do some adults find it difficult to learn new things?",
+      "model": "One reason is simply time — adults have jobs and families, so it's hard to practise regularly. Another reason is confidence. Children aren't afraid of making mistakes, whereas adults often feel embarrassed when they're not good at something straight away, so they give up more quickly."
+     },
+     {
+      "q": "Should employers pay for their staff to learn new skills?",
+      "model": "In most cases, yes, because the company benefits directly. If employees learn new software or management skills, they work more efficiently. It also makes staff feel valued, so they're more likely to stay with the company. Of course, the training should be related to the job."
+     }
+    ]
+   }
+  ]
+ }
+}

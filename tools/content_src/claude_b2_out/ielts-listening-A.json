@@ -1,0 +1,808 @@
+{
+ "exam": "ielts",
+ "kind": "listening",
+ "title": "IELTS Listening Test · Swimming course, city farm, homework research, salt",
+ "level": "Band 5.5–6.5",
+ "stage": 1,
+ "body": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a sports centre to enrol her son in a holiday swimming course.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Good afternoon, Riverside Leisure Centre. How can I help?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "Hello. I'd like to book my son onto one of your holiday swimming courses, please."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Certainly. Could I take the child's name first?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "Yes, it's Daniel Okafor. That's O-K-A-F-O-R."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Thank you. And how old is Daniel?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "He's nine. He'll be ten in October, but he's nine now."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Fine. Can he swim at all at the moment?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "He can manage a width of the pool, but he's not very confident in deep water."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Then I'd suggest our Improvers group rather than Beginners. The Improvers course runs for two weeks, starting on Monday the 28th of July."
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "That's perfect. What time are the lessons?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "They're from ten until eleven fifteen each weekday morning. The first session is a bit longer because we do a short assessment."
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "OK. And how much does the course cost?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "The full price is ninety-five pounds, but if you hold a Riverside membership card there's a discount, so it's seventy-two pounds."
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "We do have a family membership, so that's seventy-two, then."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "That's right. Now, is there anything he needs to bring apart from swimwear and a towel?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "I was going to ask you that."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "We ask all children to wear goggles, and long hair should be tied back or covered with a swimming cap. We also recommend a water bottle, because the pool area gets quite warm."
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "Goggles — I'll have to buy some. Where should we go on the first morning?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Please come to the main reception first, and then a member of staff will take the children to the training pool, which is on the lower ground floor."
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "Lovely. Do you need any medical information?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Yes, please. Does Daniel have any conditions we should know about?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "He has mild asthma. He uses an inhaler occasionally, but it's never been a problem when he swims."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "I'll make a note of that. Please make sure the inhaler is in his bag. Finally, could I have a contact number?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "Of course. My mobile is 07946 381 552."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "07946 381 552. And who should we contact if we can't reach you?"
+     },
+     {
+      "sp": "Mrs Okafor",
+      "v": "f1",
+      "text": "His grandfather, Peter Lindqvist. I'll spell that: L-I-N-D-Q-V-I-S-T."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Thank you. That's all booked."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Riverside Leisure Centre — Holiday swimming course",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Child's name: Daniel ________",
+        "answer": [
+         "Okafor"
+        ],
+        "explain": "The mother spells the surname: O-K-A-F-O-R."
+       },
+       {
+        "n": 2,
+        "q": "Age: ________",
+        "answer": [
+         "9",
+         "nine"
+        ],
+        "explain": "'He's nine. He'll be ten in October, but he's nine now.' Ten is a distractor."
+       },
+       {
+        "n": 3,
+        "q": "Course level: ________",
+        "answer": [
+         "Improvers"
+        ],
+        "explain": "'I'd suggest our Improvers group rather than Beginners.'"
+       },
+       {
+        "n": 4,
+        "q": "Start date: Monday 28th ________",
+        "answer": [
+         "July"
+        ],
+        "explain": "'starting on Monday the 28th of July'."
+       },
+       {
+        "n": 5,
+        "q": "Course price with membership: £________",
+        "answer": [
+         "72",
+         "seventy-two"
+        ],
+        "explain": "Full price is £95, but 'with a Riverside membership card… it's seventy-two pounds', and the family has a membership."
+       },
+       {
+        "n": 6,
+        "q": "Must bring: swimwear, towel and ________",
+        "answer": [
+         "goggles"
+        ],
+        "explain": "'We ask all children to wear goggles'. A cap is only for long hair; a water bottle is only recommended."
+       },
+       {
+        "n": 7,
+        "q": "First morning: go to the main ________",
+        "answer": [
+         "reception"
+        ],
+        "explain": "'Please come to the main reception first'."
+       },
+       {
+        "n": 8,
+        "q": "Medical condition: mild ________",
+        "answer": [
+         "asthma"
+        ],
+        "explain": "'He has mild asthma.'"
+       },
+       {
+        "n": 9,
+        "q": "Contact mobile: 07946 381 ________",
+        "answer": [
+         "552"
+        ],
+        "explain": "'My mobile is 07946 381 552.'"
+       },
+       {
+        "n": 10,
+        "q": "Emergency contact: Peter ________ (grandfather)",
+        "answer": [
+         "Lindqvist"
+        ],
+        "explain": "The surname is spelled out: L-I-N-D-Q-V-I-S-T."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A volunteer coordinator gives a talk to new volunteers at a city farm.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good morning, everyone, and thank you for volunteering at Hartfield City Farm. My name's Grace, and I coordinate our volunteers. Before we start the tour, I'd like to give you some background and explain how things work here."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The farm opened in 1987 on land that had been a railway goods yard. Many people assume it was set up by the council, but in fact it was started by a group of local parents who wanted their children to see where food comes from. The council only became involved later, when it agreed to lease us the land for a nominal rent."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Today we welcome around forty thousand visitors a year, and admission is still free. We rely mainly on donations and on income from our café, although school visits, which we charge a small fee for, have become increasingly important."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "As volunteers, you'll be asked to commit to at least one half-day session a week. We don't expect any previous experience with animals — full training is provided — but we do ask everyone to attend a health and safety briefing on their first day. That's this afternoon, so please don't leave early!"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "One thing that surprises new volunteers is that the busiest time of year for us isn't the summer holidays. It's actually the spring, when the lambs are born and every school in the city seems to want to visit at once."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Some of you have asked about clothing. We'll provide waterproof jackets, but you'll need your own boots — and please don't wear anything you'd mind getting very dirty."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Now, let me tell you about the different areas of the farm, using the map on the wall. The Paddock, by the main gate, is where our horses graze; volunteers there mainly help to groom them. In the Barn, next door, you'll be cleaning out the pens, which is hard work but essential."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The Orchard is a quieter area. At the moment we're replanting it with old varieties of apple tree, and volunteers there help with pruning and planting. Next to it is the Pond, which we've recently cleared. If you're interested in wildlife, you can help our ecologist with monthly surveys of the frogs, newts and insects there."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The Learning Centre is where school groups start their visit. Volunteers there help lead activities for the children, so if you enjoy working with young people, that's the place for you. And finally, the Farm Shop, where you'll be serving customers and stacking shelves with our own eggs, honey and vegetables."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Who originally set up Hartfield City Farm?",
+        "options": [
+         "the city council",
+         "a group of local parents",
+         "a railway company"
+        ],
+        "answer": "B",
+        "explain": "'it was started by a group of local parents' — the council only became involved later; the railway is what the land was used for before."
+       },
+       {
+        "n": 12,
+        "q": "Where does most of the farm's money come from?",
+        "options": [
+         "admission fees",
+         "school visits",
+         "donations and the café"
+        ],
+        "answer": "C",
+        "explain": "'We rely mainly on donations and on income from our café'. Admission is free; school visits are 'increasingly important' but not the main source."
+       },
+       {
+        "n": 13,
+        "q": "What must all new volunteers do?",
+        "options": [
+         "attend a safety briefing",
+         "have experience with animals",
+         "work at least two sessions a week"
+        ],
+        "answer": "A",
+        "explain": "'we do ask everyone to attend a health and safety briefing on their first day'. No experience is needed and the minimum is one half-day session."
+       },
+       {
+        "n": 14,
+        "q": "When is the farm busiest?",
+        "options": [
+         "in the summer holidays",
+         "in the spring",
+         "at weekends in winter"
+        ],
+        "answer": "B",
+        "explain": "'the busiest time of year for us isn't the summer holidays. It's actually the spring'."
+       },
+       {
+        "n": 15,
+        "q": "Volunteers are asked to bring",
+        "options": [
+         "waterproof jackets.",
+         "their own boots.",
+         "smart clothes for visitors."
+        ],
+        "answer": "B",
+        "explain": "'We'll provide waterproof jackets, but you'll need your own boots'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What will volunteers mainly do in each of the following areas? Choose FIVE answers from the box and write the correct letter, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "look after horses"
+       },
+       {
+        "key": "B",
+        "text": "take part in wildlife surveys"
+       },
+       {
+        "key": "C",
+        "text": "sell farm produce"
+       },
+       {
+        "key": "D",
+        "text": "clean animal enclosures"
+       },
+       {
+        "key": "E",
+        "text": "help to run activities for children"
+       },
+       {
+        "key": "F",
+        "text": "plant and prune trees"
+       },
+       {
+        "key": "G",
+        "text": "feed the chickens"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "The Barn",
+        "answer": "D",
+        "explain": "'In the Barn… you'll be cleaning out the pens'."
+       },
+       {
+        "n": 17,
+        "q": "The Orchard",
+        "answer": "F",
+        "explain": "'volunteers there help with pruning and planting'."
+       },
+       {
+        "n": 18,
+        "q": "The Pond",
+        "answer": "B",
+        "explain": "'you can help our ecologist with monthly surveys of the frogs, newts and insects'."
+       },
+       {
+        "n": 19,
+        "q": "The Learning Centre",
+        "answer": "E",
+        "explain": "'Volunteers there help lead activities for the children'."
+       },
+       {
+        "n": 20,
+        "q": "The Farm Shop",
+        "answer": "C",
+        "explain": "'you'll be serving customers and stacking shelves with our own eggs, honey and vegetables'. (A — horses — is the Paddock, which is not a question.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two education students, Mai and Tom, discuss their research project on homework in primary schools with their tutor.",
+    "script": [
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "So, Mai, Tom — how's the homework project going?"
+     },
+     {
+      "sp": "Mai",
+      "v": "f1",
+      "text": "Quite well, I think. We decided to focus on primary schools, mainly because most of the research we found looked at secondary students, so there seemed to be a gap."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "And, to be honest, it was much easier to get permission from primary head teachers. Two of them replied within a day."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "Good. And what did you find most surprising in the literature?"
+     },
+     {
+      "sp": "Mai",
+      "v": "f1",
+      "text": "That the link between homework and achievement at primary level is really weak. We'd expected it to be stronger."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Whereas the effect on things like independence and time management was more positive than we'd assumed."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "Interesting. How did you collect your data?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "We started with questionnaires for parents, but the response rate was disappointing — only about twenty per cent. So we switched to short interviews at the school gate when parents collected their children."
+     },
+     {
+      "sp": "Mai",
+      "v": "f1",
+      "text": "That worked much better, although it took a lot of time."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "And the teachers?"
+     },
+     {
+      "sp": "Mai",
+      "v": "f1",
+      "text": "We ran a focus group with six teachers. What struck me was that they all felt pressured by parents to set homework, even when they weren't convinced it helped."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "That's an important point. Now, what problems do you think there are with your sample?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Well, both schools are in quite affluent areas, so we can't really generalise to schools in other neighbourhoods."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "Exactly. Make sure you discuss that in your limitations section. Now, you were going to look at different types of homework. Have you categorised them?"
+     },
+     {
+      "sp": "Mai",
+      "v": "f1",
+      "text": "Yes. Reading at home was the one that both teachers and parents valued most. Everyone agreed it was worthwhile."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Worksheets were the opposite — parents complained that they were repetitive, and teachers admitted they mostly set them because they're quick to mark."
+     },
+     {
+      "sp": "Mai",
+      "v": "f1",
+      "text": "Projects divided opinion. Teachers liked them, but parents said they often ended up doing most of the work themselves."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "And online quizzes were popular with the children, but several parents worried about extra screen time."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "And spelling lists?"
+     },
+     {
+      "sp": "Mai",
+      "v": "f1",
+      "text": "Those were seen as useful but boring. Nobody objected to them, but nobody was enthusiastic either."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m2",
+      "text": "Good. That gives you a clear structure for your findings."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO reasons do the students give for focusing on primary schools?",
+        "options": [
+         "They had worked in primary schools before.",
+         "There was less existing research on this age group.",
+         "Their tutor recommended it.",
+         "Head teachers gave permission quickly.",
+         "Primary pupils receive more homework."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Mai: 'most of the research… looked at secondary students, so there seemed to be a gap' (B). Tom: 'it was much easier to get permission from primary head teachers' (D)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised the students in the research they read?",
+        "options": [
+         "Homework strongly improved test results.",
+         "Homework had little effect on achievement.",
+         "Parents rarely helped with homework."
+        ],
+        "answer": "B",
+        "explain": "'the link between homework and achievement at primary level is really weak'."
+       },
+       {
+        "n": 24,
+        "q": "Why did the students change their method of collecting data from parents?",
+        "options": [
+         "Too few parents returned the questionnaires.",
+         "The school asked them to stop.",
+         "The interviews were quicker to analyse."
+        ],
+        "answer": "A",
+        "explain": "'the response rate was disappointing — only about twenty per cent. So we switched to short interviews'."
+       },
+       {
+        "n": 25,
+        "q": "What did the teachers in the focus group agree about?",
+        "options": [
+         "Homework should be abolished.",
+         "Homework took too long to mark.",
+         "They felt parents expected homework."
+        ],
+        "answer": "C",
+        "explain": "'they all felt pressured by parents to set homework'."
+       },
+       {
+        "n": 26,
+        "q": "What limitation of the study do the students identify?",
+        "options": [
+         "The number of teachers was too small.",
+         "The interviews were too short.",
+         "The schools were not typical of all areas."
+        ],
+        "answer": "C",
+        "explain": "'both schools are in quite affluent areas, so we can't really generalise'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What view was expressed about each type of homework? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "valued by everyone"
+       },
+       {
+        "key": "B",
+        "text": "mainly set for teachers' convenience"
+       },
+       {
+        "key": "C",
+        "text": "often completed by parents"
+       },
+       {
+        "key": "D",
+        "text": "raised concerns about screen use"
+       },
+       {
+        "key": "E",
+        "text": "considered dull but useful"
+       },
+       {
+        "key": "F",
+        "text": "too difficult for younger pupils"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "worksheets",
+        "answer": "B",
+        "explain": "'teachers admitted they mostly set them because they're quick to mark'."
+       },
+       {
+        "n": 28,
+        "q": "projects",
+        "answer": "C",
+        "explain": "'parents said they often ended up doing most of the work themselves'."
+       },
+       {
+        "n": 29,
+        "q": "online quizzes",
+        "answer": "D",
+        "explain": "'several parents worried about extra screen time'."
+       },
+       {
+        "n": 30,
+        "q": "spelling lists",
+        "answer": "E",
+        "explain": "'seen as useful but boring'. (Reading at home — A — is not one of the questions.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on the history and science of salt.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Today I want to look at a substance we rarely think about, yet which has shaped human history: salt. For most of history, salt was valuable because it was the main way of preserving food. Before refrigeration, meat and fish could be kept for months if they were packed in salt, which draws out the moisture that bacteria need to grow."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "There were two main ways of obtaining salt. In coastal areas, people evaporated seawater in shallow pools, using the heat of the sun. Inland, salt was mined from underground deposits, which were formed when ancient seas dried up millions of years ago. Some mines were enormous; in Poland, the Wieliczka mine was worked for around seven hundred years and contains chapels carved entirely out of rock salt."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Because it was so essential, salt became a source of wealth and power. Governments frequently taxed it, and in some regions it was even used as a form of currency. The salt tax was deeply unpopular; in India, in 1930, Gandhi led a famous march to the sea to make salt himself as a protest against British control of its production."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Let's turn now to the biology. Our bodies need sodium to transmit nerve signals and to contract our muscles. It also helps to regulate the balance of fluids in our cells. However, most people in industrialised countries consume far more salt than they need, and high intake is linked to raised blood pressure, which increases the risk of heart disease and stroke."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Interestingly, most of this salt doesn't come from the salt shaker. Studies suggest that around three quarters of the salt we eat is already in processed foods, such as bread, breakfast cereals and ready meals, where it's often hidden. Bread in particular is a major source, simply because we eat so much of it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "So what can be done? Several countries have worked with manufacturers to reduce salt gradually, by small amounts each year, so that consumers don't notice the change in taste. This approach, sometimes called reformulation, has been surprisingly effective. Another strategy is clearer labelling, for example traffic-light colours on the front of packaging, which allow shoppers to compare products quickly."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, there's the question of taste itself. Research shows that our preference for salt is not fixed. If people reduce their intake for a few weeks, food that they previously enjoyed starts to taste unpleasantly salty. In other words, our taste buds adapt, which is encouraging news for public health."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Salt: history and health",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Salt preserves food because it removes ________ that bacteria need.",
+        "answer": [
+         "moisture"
+        ],
+        "explain": "'it draws out the moisture that bacteria need to grow'."
+       },
+       {
+        "n": 32,
+        "q": "Coastal method: seawater was ________ in shallow pools.",
+        "answer": [
+         "evaporated"
+        ],
+        "explain": "'people evaporated seawater in shallow pools'."
+       },
+       {
+        "n": 33,
+        "q": "The Wieliczka mine contains ________ carved from rock salt.",
+        "answer": [
+         "chapels"
+        ],
+        "explain": "'contains chapels carved entirely out of rock salt'."
+       },
+       {
+        "n": 34,
+        "q": "In some regions salt was used as a kind of ________.",
+        "answer": [
+         "currency"
+        ],
+        "explain": "'in some regions it was even used as a form of currency'."
+       },
+       {
+        "n": 35,
+        "q": "Sodium helps the body to send nerve signals and contract ________.",
+        "answer": [
+         "muscles"
+        ],
+        "explain": "'to transmit nerve signals and to contract our muscles'."
+       },
+       {
+        "n": 36,
+        "q": "High salt intake is linked to raised blood ________.",
+        "answer": [
+         "pressure"
+        ],
+        "explain": "'high intake is linked to raised blood pressure'."
+       },
+       {
+        "n": 37,
+        "q": "About three quarters of the salt we eat comes from ________ foods.",
+        "answer": [
+         "processed"
+        ],
+        "explain": "'around three quarters of the salt we eat is already in processed foods'."
+       },
+       {
+        "n": 38,
+        "q": "________ is a major source because people eat a lot of it.",
+        "answer": [
+         "Bread"
+        ],
+        "explain": "'Bread in particular is a major source, simply because we eat so much of it.'"
+       },
+       {
+        "n": 39,
+        "q": "________: gradually reducing salt in products so the change is not noticed.",
+        "answer": [
+         "Reformulation"
+        ],
+        "explain": "'This approach, sometimes called reformulation'."
+       },
+       {
+        "n": 40,
+        "q": "Our taste buds can ________ to lower salt within a few weeks.",
+        "answer": [
+         "adapt"
+        ],
+        "explain": "'our taste buds adapt'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

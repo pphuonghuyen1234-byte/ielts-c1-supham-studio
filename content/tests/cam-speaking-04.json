@@ -1,0 +1,87 @@
+{
+ "id": "cam-speaking-04",
+ "exam": "cambridge",
+ "title": "C1 Advanced Speaking Test · Work and motivation",
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "What are you hoping to do in the next few years?",
+      "model": "I'm hoping to finish my degree and spend a year or so teaching English in a rural school before I decide whether to go on to a master's. I think hands-on experience will help me work out what I really want."
+     },
+     {
+      "q": "How important is it for you to have a routine?",
+      "model": "Fairly important during term time. Without some structure I tend to procrastinate, but on holiday I'm quite happy to let the routine go and be a bit more spontaneous."
+     },
+     {
+      "q": "Do you prefer working alone or as part of a team?",
+      "model": "It depends on the task. For writing or detailed analysis I need peace and quiet, whereas for brainstorming I find that bouncing ideas off other people leads to far better results."
+     },
+     {
+      "q": "What was the last thing that made you laugh?",
+      "model": "A video my younger brother sent me of our cat trying, and spectacularly failing, to jump onto a bookshelf. I must have watched it a dozen times."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words. Compare two of them for about 1 minute.",
+    "cue": {
+     "topic": "**Pictures:** (1) a nurse comforting a patient in a hospital ward; (2) a young software developer working late at night in an empty office; (3) a farmer harvesting rice with neighbours in a field.",
+     "points": [
+      "Compare **two** of the situations.",
+      "What might be motivating these people?",
+      "What challenges might they face in their work?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "I'll compare the nurse and the software developer. They're both clearly dedicated to their work, but I'd imagine their motivations are rather different. The nurse appears to be driven by a desire to care for people — you can see from her expression that she's genuinely concerned for the patient. That kind of work must be deeply rewarding, although the challenges are considerable: long shifts, emotional strain and, in many places, staff shortages.\n\nThe developer, on the other hand, may be motivated by the satisfaction of solving a tricky problem, or perhaps by a looming deadline or the prospect of a promotion. Working late in an empty office suggests he's under a fair amount of pressure. The main risk for him, I'd say, is burnout and isolation, since he seems to be missing out on any kind of social contact with colleagues."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these jobs do you think is the most stressful?",
+      "model": "I'd say the nurse's, because mistakes can have serious consequences for people's health, and you're dealing with people at their most vulnerable."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some things that can motivate people at work:** a high salary · supportive colleagues · opportunities for promotion · flexible working hours · doing something meaningful. *Talk together about how important these things might be for motivating people at work.*",
+      "model": "A: Shall we start with salary? It's what most people would mention first.\nB: Yes, although research suggests that once people earn enough to live comfortably, extra money motivates them less than you'd expect.\nA: That's interesting. Supportive colleagues seem to matter a lot — a toxic atmosphere can make even a well-paid job unbearable.\nB: I couldn't agree more. And flexible hours have become hugely important, especially for parents.\nA: True. Promotion is motivating for ambitious people, but not everyone wants to become a manager.\nB: Whereas doing something meaningful seems to motivate people across the board, wouldn't you say?"
+     },
+     {
+      "q": "Now you have about a minute to decide **which two things are the most important for long-term motivation**.",
+      "model": "A: So, two of them. I'd put meaningful work first.\nB: Agreed. And for the second, I'm torn between colleagues and flexibility.\nA: I'd say colleagues, because they affect your experience every single day.\nB: OK, let's go with meaningful work and supportive colleagues."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "intro": "The examiner asks broader questions related to Part 3. Develop your answers and respond to your partner.",
+    "questions": [
+     {
+      "q": "Do you think people today change jobs more often than in the past? Why?",
+      "model": "Definitely. My parents' generation often stayed with one employer for decades, whereas many young people now move every two or three years. Partly it's because job security has declined, but it's also because people expect more personal growth from their work and are willing to move to find it."
+     },
+     {
+      "q": "Should young people choose a job they love or one that pays well?",
+      "model": "Ideally both, but if I had to choose, I'd lean towards something they find fulfilling, as long as it pays enough to live on. Passion tends to make people better at what they do, which often leads to better pay in the long run anyway."
+     },
+     {
+      "q": "How might the workplace change in the next twenty years?",
+      "model": "Automation is bound to take over many routine tasks, so the emphasis will shift towards skills that machines struggle with, such as creativity, negotiation and emotional intelligence. I'd also expect remote and hybrid work to become the norm in many industries."
+     },
+     {
+      "q": "Is it the responsibility of employers to look after their staff's mental health?",
+      "model": "To a significant extent, yes. Workplaces can be a major source of stress, so employers have a duty to manage workloads sensibly and offer support. It also makes business sense, since staff who are burnt out are far less productive."
+     }
+    ]
+   }
+  ]
+ }
+}

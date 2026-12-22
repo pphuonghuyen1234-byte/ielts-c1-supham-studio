@@ -1,0 +1,89 @@
+{
+ "exam": "cambridge",
+ "kind": "speaking",
+ "title": "C1 Advanced Speaking Test · Media, information and trust",
+ "level": "C1",
+ "stage": 3,
+ "body": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "How do you usually find out what's happening in the world?",
+      "model": "Mostly through news apps on my phone, though I try to cross-check important stories with a couple of reputable newspapers rather than relying on whatever my social media feed throws at me."
+     },
+     {
+      "q": "Do you have a favourite place to relax?",
+      "model": "There's a small café on the top floor of an old apartment block near my house. It's tucked away, so it's never crowded, and the view over the rooftops is surprisingly calming."
+     },
+     {
+      "q": "What kind of books did you enjoy as a child?",
+      "model": "I was obsessed with adventure stories, especially anything involving maps, hidden treasure or secret passages. I used to read under the covers with a torch long after I was supposed to be asleep."
+     },
+     {
+      "q": "Is there a tradition in your family that you particularly enjoy?",
+      "model": "Every Lunar New Year, the whole extended family gathers at my grandparents' house to make sticky rice cakes together. It's chaotic and exhausting, but it's the highlight of my year."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words. Compare two of them for about 1 minute.",
+    "cue": {
+     "topic": "**Pictures:** (1) a group of friends sharing a video on their phones at a café; (2) an elderly woman reading a newspaper on a park bench; (3) a journalist interviewing a scientist in a laboratory.",
+     "points": [
+      "Compare **two** of the situations.",
+      "Why might the people be interested in this information?",
+      "How reliable might the information be?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "I'll take the friends in the café and the woman on the park bench. In both cases people are consuming news or information, but in quite contrasting ways. The friends seem to be enjoying something light-hearted, judging by their laughter — perhaps a viral clip that someone has just shared. They're probably interested because it's entertaining and gives them something to talk about together. Its reliability is questionable, though, since content shared on social media is often taken out of context or not checked at all.\n\nThe elderly woman, by contrast, looks thoroughly absorbed in her newspaper. She's likely to be reading out of a genuine desire to stay informed, maybe about local issues that affect her directly. Information from an established newspaper is generally more trustworthy, as it should have been verified by editors, although of course no source is entirely free from bias."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these sources of information would you trust the most?",
+      "model": "The journalist interviewing the scientist, I think, because the information is coming directly from an expert, and good journalists check their facts before publishing."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways of helping people to recognise false information:** teaching media literacy at school · labelling unreliable content online · fact-checking websites · fining people who spread false news · encouraging people to read a range of sources. *Talk together about how effective these measures might be.*",
+      "model": "A: Let's start with media literacy at school. I think it's the most promising in the long term.\nB: I agree — teaching young people to question sources gives them a skill for life. Labelling content online is quicker, though.\nA: True, but who decides what counts as unreliable? It could easily be seen as censorship.\nB: That's a fair concern. Fact-checking websites are useful, but the people who most need them rarely visit them.\nA: And fines seem rather heavy-handed. Most people who share false stories don't realise they're false.\nB: Exactly. Reading a range of sources is good advice, but it relies on people having the time and motivation."
+     },
+     {
+      "q": "Now you have about a minute to decide **which measure would be the most effective**.",
+      "model": "A: So, which one? I'd still argue for media literacy.\nB: Even though it takes years to have an impact?\nA: Yes, because it tackles the root of the problem rather than individual stories.\nB: Fair enough — I'm convinced. Media literacy it is."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "intro": "The examiner asks broader questions related to Part 3. Develop your answers and respond to your partner.",
+    "questions": [
+     {
+      "q": "Do you think people trust the media less than they used to?",
+      "model": "In many countries, surveys suggest they do. Part of the reason is the sheer volume of conflicting information online, which makes it harder to know who to believe. Some high-profile mistakes by news organisations haven't helped either."
+     },
+     {
+      "q": "Should social media companies be responsible for the content posted on their platforms?",
+      "model": "I think they should bear some responsibility, particularly for content that is clearly harmful or illegal, because their algorithms actively decide what millions of people see. That said, holding them responsible for every single post would be unrealistic and could threaten free expression."
+     },
+     {
+      "q": "How has the way young people consume news changed in recent years?",
+      "model": "Young people are far more likely to come across news incidentally, through short videos or posts shared by friends, rather than deliberately seeking it out. The upside is that they're exposed to a wide range of stories; the downside is that the coverage is often superficial."
+     },
+     {
+      "q": "Is it possible for news reporting to be completely objective?",
+      "model": "I doubt it. Every decision about which stories to cover and which voices to include involves some degree of judgement. What we can reasonably expect is transparency and a genuine effort to be fair, rather than perfect objectivity."
+     }
+    ]
+   }
+  ]
+ }
+}

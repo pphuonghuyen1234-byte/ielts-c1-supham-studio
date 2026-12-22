@@ -1,0 +1,103 @@
+{
+ "exam": "ielts",
+ "kind": "writing",
+ "title": "IELTS Writing Test · Water use & Children and technology",
+ "level": "Band 6.0–7.0",
+ "stage": 2,
+ "body": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows average daily water use per person (in litres) for four purposes in a city in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Average daily water use per person (litres)",
+     "unit": "litres",
+     "labels": [
+      "Showering/bathing",
+      "Toilet flushing",
+      "Laundry",
+      "Garden"
+     ],
+     "series": [
+      {
+       "name": "2010",
+       "values": [
+        55,
+        40,
+        25,
+        30
+       ]
+      },
+      {
+       "name": "2020",
+       "values": [
+        48,
+        26,
+        18,
+        34
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — litres per person per day, four purposes, 2010 vs 2020.",
+      "vi": "Mở bài: diễn đạt lại — số lít mỗi người mỗi ngày cho bốn mục đích, 2010 so với 2020."
+     },
+     {
+      "en": "Overview: total use fell; three indoor uses decreased, garden use rose slightly; showering remained the largest.",
+      "vi": "Tổng quan: tổng lượng nước giảm; ba mục đích trong nhà giảm, tưới vườn tăng nhẹ; tắm vẫn dùng nhiều nhất."
+     },
+     {
+      "en": "Body 1: showering and toilet flushing (biggest fall).",
+      "vi": "Thân bài 1: tắm và xả nước bồn cầu (giảm mạnh nhất)."
+     },
+     {
+      "en": "Body 2: laundry and garden; totals 150 → 126.",
+      "vi": "Thân bài 2: giặt giũ và tưới vườn; tổng từ 150 xuống 126 lít."
+     }
+    ],
+    "modelBand": "Band 7.0",
+    "model": "The bar chart compares the average amount of water each person used per day for four purposes in a city in 2010 and 2020.\n\nOverall, daily water consumption per person declined over the decade, with three of the four uses showing a decrease. Showering and bathing accounted for the most water in both years, while garden use was the only category to increase.\n\nIn 2010, a typical resident used 55 litres a day for showering and bathing, and this fell slightly to 48 litres in 2020. The sharpest reduction was in toilet flushing, which dropped from 40 litres to 26 litres, a fall of 35%. Consequently, toilets went from being the second-largest use of water to the third.\n\nWater used for laundry also decreased, from 25 litres to 18 litres per day. By contrast, garden use rose modestly from 30 litres to 34 litres, making it the second-largest category by 2020. Taken together, average daily use fell from 150 litres per person in 2010 to 126 litres in 2020.",
+    "notes": {
+     "en": "Calculates helpful totals and a percentage without overloading; notes change in rank order.",
+     "vi": "Tính tổng và phần trăm hữu ích mà không quá tải số liệu; nêu được sự thay đổi thứ hạng."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Children today spend a lot of time using smartphones and tablets. Some people think this harms their development, while others believe it helps them prepare for the modern world. Discuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both views + opinion: harm depends on how and how much devices are used.",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm + ý kiến riêng: tác hại tùy cách dùng và thời lượng."
+     },
+     {
+      "en": "Body 1: the harm view — sleep, physical activity, attention, face-to-face skills.",
+      "vi": "Thân bài 1: quan điểm có hại — giấc ngủ, vận động, sự tập trung, kỹ năng giao tiếp trực tiếp."
+     },
+     {
+      "en": "Body 2: the preparation view — digital literacy, learning apps, communication.",
+      "vi": "Thân bài 2: quan điểm có ích — năng lực số, ứng dụng học tập, giao tiếp."
+     },
+     {
+      "en": "Conclusion: limited, guided use with adult involvement.",
+      "vi": "Kết bài: dùng có giới hạn, có hướng dẫn và sự tham gia của người lớn."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "Smartphones and tablets have become part of everyday life, even for very young children. Some people argue that this constant use of screens damages children's development, while others think it gives them skills they will need in the future. In my opinion, both views contain some truth, and the effect depends mainly on how much and in what way children use these devices.\n\nOn the one hand, there are good reasons to be worried. Children who spend hours on screens often sleep less, especially if they use devices late in the evening, and they may spend less time playing outside and being physically active. Fast-moving games and short videos might also make it harder for them to concentrate on slower tasks such as reading a book. Moreover, if children communicate mainly through screens, they have fewer opportunities to practise face-to-face skills like reading facial expressions or resolving disagreements.\n\nOn the other hand, supporters of technology point out that the modern world is digital. Children who learn to search for information, create presentations and use educational apps develop digital literacy that will be essential at school and at work. Some apps teach languages, mathematics or coding in an engaging way, and video calls allow children to stay in contact with relatives who live far away.\n\nIn my view, devices are neither good nor bad in themselves. The real problem is unlimited and unsupervised use. If parents set clear time limits, choose high-quality content and sometimes use the devices together with their children, technology can support learning without replacing sleep, exercise and real-life friendships.",
+    "notes": {
+     "en": "Both views discussed fully before a clear personal opinion; \"On the one hand / On the other hand\" structure used appropriately.",
+     "vi": "Bàn đủ hai quan điểm trước khi nêu ý kiến riêng rõ ràng; dùng cấu trúc \"On the one hand / On the other hand\" đúng chỗ."
+    }
+   }
+  ]
+ }
+}

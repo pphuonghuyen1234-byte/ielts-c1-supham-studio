@@ -1,0 +1,106 @@
+{
+ "exam": "ielts",
+ "kind": "writing",
+ "title": "IELTS Writing Test · Household spending & Ageing population",
+ "level": "Band 6.0–7.0",
+ "stage": 2,
+ "body": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below compares the proportion of household income spent on five categories in two countries in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Share of household income by category (%), 2022",
+     "unit": "%",
+     "labels": [
+      "Housing",
+      "Food",
+      "Transport",
+      "Education",
+      "Leisure"
+     ],
+     "series": [
+      {
+       "name": "Country A",
+       "values": [
+        32,
+        18,
+        14,
+        6,
+        12
+       ]
+      },
+      {
+       "name": "Country B",
+       "values": [
+        24,
+        29,
+        11,
+        13,
+        7
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — share of household income on five categories in two countries, 2022.",
+      "vi": "Mở bài: diễn đạt lại — tỉ lệ thu nhập hộ gia đình chi cho năm nhóm ở hai quốc gia, 2022."
+     },
+     {
+      "en": "Overview: housing is the biggest cost in A, food in B; B spends much more on education, A on leisure.",
+      "vi": "Tổng quan: nhà ở là chi phí lớn nhất ở A, thực phẩm ở B; B chi nhiều hơn hẳn cho giáo dục, A cho giải trí."
+     },
+     {
+      "en": "Body 1: housing and food — the two largest items, compared.",
+      "vi": "Thân bài 1: nhà ở và thực phẩm — hai khoản lớn nhất, so sánh."
+     },
+     {
+      "en": "Body 2: transport, education and leisure.",
+      "vi": "Thân bài 2: đi lại, giáo dục và giải trí."
+     }
+    ],
+    "modelBand": "Band 7.0",
+    "model": "The bar chart compares how households in two countries divided their income between housing, food, transport, education and leisure in 2022.\n\nOverall, housing was the largest single expense in Country A, while food took the biggest share of the budget in Country B. Families in Country B also devoted a noticeably larger proportion of their income to education, whereas those in Country A spent more on leisure.\n\nHousing accounted for almost a third of household income in Country A (32%), compared with roughly a quarter (24%) in Country B. The pattern was reversed for food: households in Country B spent 29% of their income on it, considerably more than the 18% recorded in Country A. Taken together, these two essentials absorbed half of the budget in Country A and 53% in Country B.\n\nTurning to the smaller categories, transport costs were relatively similar, at 14% in Country A and 11% in Country B. The most striking difference concerned education, on which families in Country B spent 13% of their income, more than double the figure for Country A (6%). Leisure showed the opposite trend, making up 12% of spending in Country A but only 7% in Country B.",
+    "notes": {
+     "en": "Accurate grouping (essentials vs smaller categories); comparative language such as \"more than double\", \"the pattern was reversed\".",
+     "vi": "Nhóm thông tin hợp lý (thiết yếu và các khoản nhỏ); dùng ngôn ngữ so sánh như \"more than double\", \"the pattern was reversed\"."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, the proportion of older people is steadily increasing. Does this trend have more advantages or disadvantages for society?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase + position — disadvantages are significant but can be managed; overall slightly more drawbacks in the short term.",
+      "vi": "Mở bài: diễn đạt lại + lập trường — bất lợi đáng kể nhưng có thể kiểm soát; nhìn chung bất lợi nhiều hơn trước mắt."
+     },
+     {
+      "en": "Body 1: disadvantages — pension and healthcare costs, smaller workforce.",
+      "vi": "Thân bài 1: bất lợi — chi phí lương hưu và y tế, lực lượng lao động thu hẹp."
+     },
+     {
+      "en": "Body 2: advantages — experience, volunteering and family care, the \"silver economy\".",
+      "vi": "Thân bài 2: lợi ích — kinh nghiệm, tình nguyện và chăm sóc gia đình, \"nền kinh tế bạc\"."
+     },
+     {
+      "en": "Conclusion: drawbacks outweigh benefits unless policies adapt (later retirement, flexible work).",
+      "vi": "Kết bài: bất lợi lớn hơn nếu chính sách không thay đổi (tăng tuổi nghỉ hưu, việc làm linh hoạt)."
+     }
+    ],
+    "modelBand": "Band 7.0",
+    "model": "Thanks to better healthcare and falling birth rates, the share of elderly people in the population is rising in many parts of the world. Although an older society brings some genuine benefits, I believe that, at least in the short term, the disadvantages are more significant unless governments adapt their policies.\n\nThe most serious drawback is financial. As more people retire, governments must pay more in pensions while receiving less tax from a shrinking working-age population. At the same time, elderly citizens tend to need more medical treatment and long-term care, which places heavy pressure on public hospitals and care homes. In countries such as Japan, these costs have already forced difficult decisions about taxes and public spending. A smaller workforce can also slow economic growth, as some industries struggle to find enough employees.\n\nNevertheless, an ageing population is not simply a burden. Older people possess decades of professional and life experience, and many continue to contribute by mentoring younger colleagues, volunteering or working part-time. Grandparents frequently look after children, allowing parents to stay in employment. Furthermore, the needs of older consumers have created new markets, from accessible travel to health technology, generating jobs and innovation.\n\nIn conclusion, while older citizens make valuable contributions to their families and communities, the economic pressures created by an ageing population currently outweigh these advantages. However, measures such as raising the retirement age gradually and encouraging flexible employment for older workers could turn this demographic change into an opportunity rather than a problem, while investment in healthy ageing would reduce the need for expensive long-term care.",
+    "notes": {
+     "en": "Answers the exact question (\"more advantages or disadvantages\") with a clear verdict; balanced but decisive.",
+     "vi": "Trả lời đúng câu hỏi (\"lợi nhiều hơn hay hại nhiều hơn\") và có kết luận rõ; cân bằng nhưng dứt khoát."
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "id": "ielts-writing-05",
+ "exam": "ielts",
+ "title": "IELTS Writing Test · Museum visitors & Working from home",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the number of visitors (in thousands) to three types of museum in a European city from 2014 to 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Museum visitors (thousands), 2014–2022",
+     "unit": "thousand visitors",
+     "labels": [
+      "2014",
+      "2016",
+      "2018",
+      "2020",
+      "2022"
+     ],
+     "series": [
+      {
+       "name": "Science museum",
+       "values": [
+        420,
+        460,
+        510,
+        190,
+        540
+       ]
+      },
+      {
+       "name": "Art gallery",
+       "values": [
+        380,
+        370,
+        390,
+        150,
+        330
+       ]
+      },
+      {
+       "name": "History museum",
+       "values": [
+        250,
+        280,
+        300,
+        120,
+        360
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the graph (three museum types, 2014–2022).",
+      "vi": "Mở bài: diễn đạt lại biểu đồ (ba loại bảo tàng, 2014–2022)."
+     },
+     {
+      "en": "Overview: all three collapsed in 2020; science and history recovered above earlier levels, the art gallery did not.",
+      "vi": "Tổng quan: cả ba giảm mạnh năm 2020; bảo tàng khoa học và lịch sử phục hồi vượt mức cũ, phòng tranh thì không."
+     },
+     {
+      "en": "Body 1: 2014–2018 trends.",
+      "vi": "Thân bài 1: xu hướng 2014–2018."
+     },
+     {
+      "en": "Body 2: the 2020 fall and the 2022 recovery.",
+      "vi": "Thân bài 2: cú giảm năm 2020 và mức phục hồi năm 2022."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The line graph tracks visitor numbers at a science museum, an art gallery and a history museum in a European city between 2014 and 2022.\n\nThe most notable feature is a dramatic fall in attendance at all three venues in 2020. While the science and history museums subsequently recovered to exceed their pre-2020 figures, the art gallery remained below its earlier level.\n\nBetween 2014 and 2018, the science museum was consistently the most visited, with numbers rising from 420,000 to 510,000. The history museum showed a similar upward trend, growing from 250,000 to 300,000, whereas attendance at the art gallery was broadly stable, fluctuating between 370,000 and 390,000.\n\nIn 2020, visitor numbers plummeted across the board: the science museum received only 190,000 visitors, the art gallery 150,000 and the history museum 120,000. By 2022, however, the science museum had rebounded to a peak of 540,000, and the history museum had grown even more strongly, reaching 360,000 and thereby overtaking the art gallery for the first time. The gallery's recovery was more modest, with 330,000 visitors, some 60,000 fewer than in 2018.",
+    "notes": {
+     "en": "Overview identifies the key event (2020) and the contrasting recoveries; precise figures and varied vocabulary (plummeted, rebounded, overtaking).",
+     "vi": "Tổng quan nêu được sự kiện chính (2020) và mức phục hồi khác nhau; số liệu chính xác, từ vựng đa dạng (plummeted, rebounded, overtaking)."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Since the pandemic, many employees have continued to work from home for some or all of the week. Do you think this is a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase + mostly positive, provided it is optional and well managed.",
+      "vi": "Mở bài: diễn đạt lại + chủ yếu tích cực, với điều kiện là tự nguyện và được quản lý tốt."
+     },
+     {
+      "en": "Body 1: benefits — commuting time and cost, productivity on focused tasks, wider talent pool.",
+      "vi": "Thân bài 1: lợi ích — tiết kiệm thời gian và chi phí đi lại, năng suất với việc cần tập trung, tuyển người ở xa."
+     },
+     {
+      "en": "Body 2: drawbacks — isolation, blurred boundaries, weaker training for new staff; solutions (hybrid).",
+      "vi": "Thân bài 2: bất lợi — cô lập, ranh giới công việc mờ nhạt, đào tạo nhân viên mới kém hơn; giải pháp (làm kết hợp)."
+     },
+     {
+      "en": "Conclusion: positive overall when combined with time in the office.",
+      "vi": "Kết bài: nhìn chung tích cực khi kết hợp với thời gian ở văn phòng."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The pandemic forced millions of employees to work from home, and for many the arrangement has become permanent, at least for part of the week. In my view, this is largely a positive development, provided that remote work remains a choice rather than an obligation and that companies manage it carefully.\n\nThe advantages for workers are considerable. Eliminating the daily commute can save several hours a week, along with the cost of fuel or public transport, and this time can be spent with family or on exercise. Many people also find that they complete tasks requiring deep concentration, such as writing reports or analysing data, more efficiently away from the interruptions of a busy office. Employers benefit too: they can reduce spending on office space and recruit talented staff who live far from the company's headquarters.\n\nThat said, remote work has real drawbacks. Working alone can lead to loneliness and a sense of disconnection from colleagues, and the boundary between professional and private life can become blurred when the kitchen table is also the office. New and younger employees may suffer most, since they learn a great deal informally by observing experienced colleagues and asking quick questions. These problems, however, are not arguments for abandoning home working altogether; rather, they suggest that a hybrid model, with regular days in the office for collaboration and training, offers the best balance.\n\nIn conclusion, I believe that the shift towards working from home is beneficial overall, as it gives people more time and flexibility. Its disadvantages are best addressed not by returning to the old model but by combining remote and office-based work.",
+    "notes": {
+     "en": "Nuanced position stated at the start and refined in the conclusion; concession handled with \"That said… however\"; sophisticated but natural vocabulary.",
+     "vi": "Lập trường có chiều sâu, nêu ở mở bài và được làm rõ ở kết bài; nhượng bộ bằng \"That said… however\"; từ vựng nâng cao mà tự nhiên."
+    }
+   }
+  ]
+ }
+}

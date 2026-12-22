@@ -1,0 +1,116 @@
+{
+ "exam": "ielts",
+ "kind": "writing",
+ "title": "IELTS Writing Test · Cycling & Online learning",
+ "level": "Band 5.5–6.5",
+ "stage": 1,
+ "body": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of commuters who travelled to work by bicycle in three cities between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Commuters cycling to work (%), 2000–2020",
+     "unit": "%",
+     "labels": [
+      "2000",
+      "2005",
+      "2010",
+      "2015",
+      "2020"
+     ],
+     "series": [
+      {
+       "name": "Northport",
+       "values": [
+        8,
+        10,
+        14,
+        19,
+        26
+       ]
+      },
+      {
+       "name": "Eastfield",
+       "values": [
+        15,
+        14,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "name": "Linton",
+       "values": [
+        5,
+        5,
+        6,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — share of commuters cycling in three cities, 2000–2020.",
+      "vi": "Mở bài: diễn đạt lại — tỉ lệ người đi làm bằng xe đạp ở ba thành phố, 2000–2020."
+     },
+     {
+      "en": "Overview: Northport rose sharply and finished highest; Eastfield fell gradually; Linton stayed low and almost flat.",
+      "vi": "Tổng quan: Northport tăng mạnh và dẫn đầu cuối kỳ; Eastfield giảm dần; Linton thấp và gần như đi ngang."
+     },
+     {
+      "en": "Body 1: Northport vs Eastfield — crossover between 2005 and 2010 with figures.",
+      "vi": "Thân bài 1: so sánh Northport và Eastfield — điểm giao nhau trong khoảng 2005–2010, kèm số liệu."
+     },
+     {
+      "en": "Body 2: Linton — small, steady increase from 5% to 7%.",
+      "vi": "Thân bài 2: Linton — tăng nhẹ, đều từ 5% lên 7%."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The line graph illustrates the proportion of people who cycled to work in three cities, Northport, Eastfield and Linton, over a twenty-year period from 2000 to 2020.\n\nOverall, cycling became far more popular in Northport, which ended the period with the highest figure, whereas it gradually lost popularity in Eastfield. In Linton, the share of cyclists remained low throughout.\n\nIn 2000, Eastfield had the largest percentage of cycling commuters, at 15%, almost double the figure for Northport (8%). Over the following two decades, however, the two cities moved in opposite directions. The proportion in Northport climbed steadily to 14% in 2010 and then rose more quickly, reaching 19% in 2015 and 26% in 2020. By contrast, Eastfield saw a slow but continuous decline, falling to 12% in 2010 and finishing at just 10%. As a result, Northport overtook Eastfield at some point between 2005 and 2010.\n\nLinton consistently recorded the lowest rate. Only 5% of its commuters cycled in 2000 and 2005, and this figure increased only marginally afterwards, to 6% in 2010 and 2015 and 7% by the end of the period.",
+    "notes": {
+     "en": "Clear overview with no numbers; the crossover between Northport and Eastfield is highlighted; every figure is accurate.",
+     "vi": "Tổng quan rõ, không chen số liệu; nêu được điểm giao giữa Northport và Eastfield; mọi số liệu chính xác."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that online courses will soon replace traditional classroom teaching at universities. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase + partly agree — online learning will grow but not fully replace classrooms.",
+      "vi": "Mở bài: diễn đạt lại + đồng ý một phần — học trực tuyến sẽ tăng nhưng không thay thế hoàn toàn lớp học."
+     },
+     {
+      "en": "Body 1: why online courses are expanding — flexibility, cost, recorded lectures.",
+      "vi": "Thân bài 1: lý do khóa học trực tuyến mở rộng — linh hoạt, chi phí, bài giảng ghi hình."
+     },
+     {
+      "en": "Body 2: why classrooms remain — labs and practical work, discussion, motivation and networks.",
+      "vi": "Thân bài 2: vì sao lớp học vẫn cần — thí nghiệm, thực hành, thảo luận, động lực và quan hệ."
+     },
+     {
+      "en": "Conclusion: blended model is the likely future.",
+      "vi": "Kết bài: mô hình kết hợp là xu hướng khả thi nhất."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "With the rapid growth of digital technology, many universities now offer courses entirely online, and some people predict that face-to-face teaching will soon disappear. While I agree that online learning will play a much larger role in higher education, I do not believe it will completely replace traditional classrooms.\n\nThere are clear reasons why online courses are becoming popular. First, they are extremely flexible. Students who have a part-time job or live far from a city can watch lectures whenever it suits them and study at their own pace. Second, online programmes are often cheaper, because universities do not need large buildings and students save money on travel and accommodation. Finally, recorded lectures allow learners to pause and replay difficult explanations, which can improve understanding.\n\nHowever, there are several aspects of university life that are difficult to move online. Many subjects, such as medicine, engineering and chemistry, require hands-on practice in laboratories or hospitals, and this cannot be replaced by a video. In addition, real discussion is more natural in a classroom, where students can ask questions immediately and learn from the reactions of their classmates. Studying alone at home can also be demotivating, and many students rely on the routine of attending classes and the friendships and professional contacts they make on campus.\n\nIn conclusion, although online courses will continue to expand because they are flexible and affordable, they are unlikely to replace classroom teaching entirely. A blended approach, combining online lectures with practical and interactive sessions on campus, seems the most realistic future for universities.",
+    "notes": {
+     "en": "Position is clear and consistent; each body paragraph has a topic sentence with examples; range of linkers used naturally.",
+     "vi": "Lập trường rõ và nhất quán; mỗi đoạn thân có câu chủ đề và ví dụ; từ nối đa dạng, tự nhiên."
+    }
+   }
+  ]
+ }
+}

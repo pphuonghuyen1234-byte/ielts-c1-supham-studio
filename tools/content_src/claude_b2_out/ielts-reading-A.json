@@ -1,0 +1,535 @@
+{
+ "exam": "ielts",
+ "kind": "reading",
+ "title": "IELTS Academic Reading Test · Pencils, urban heat, boredom",
+ "level": "Band 6.0–7.0",
+ "stage": 2,
+ "body": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The unlikely story of the pencil",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few objects are as ordinary as the pencil, yet its history involves geology, warfare and some remarkable feats of engineering. The story begins in the sixteenth century in the hills of Borrowdale, in the north-west of England, where an unusually pure deposit of graphite was discovered. According to local accounts, shepherds were the first to put the soft, black mineral to practical use, using lumps of it to mark their sheep so that they could identify their own flocks."
+     },
+     {
+      "label": "",
+      "text": "At the time, nobody understood what graphite was. Because it left a dark grey mark much like lead, people assumed it was a form of that metal and called it 'black lead' or 'plumbago'. The misunderstanding has never entirely disappeared: we still speak of pencil 'leads', even though pencils have never contained lead at all. Graphite is, in fact, a form of carbon, as chemists eventually demonstrated in the late eighteenth century."
+     },
+     {
+      "label": "",
+      "text": "Borrowdale graphite proved so valuable that the mines were guarded and periodically flooded to prevent theft, and the mineral was extracted only for a few weeks each year to keep prices high. Early users simply wrapped sticks of graphite in string or sheepskin to keep their fingers clean. Craftsmen later found that a groove could be cut into a strip of wood, the graphite inserted, and a second strip glued on top. This is essentially the method still used today, although modern factories produce millions of pencils a day rather than a few dozen."
+     },
+     {
+      "label": "",
+      "text": "The most important breakthrough came from France. In the 1790s, France was at war with Britain and could no longer obtain English graphite. The government turned to an engineer, Nicolas-Jacques Conté, to find a solution. Conté discovered that powdered graphite of lower quality could be mixed with clay, shaped into thin rods and fired in a kiln. By changing the proportion of clay, he could control the hardness of the result: more clay produced a harder, lighter line, while less clay gave a softer, darker one. His process not only freed France from dependence on Borrowdale but also made the grading of pencils possible, and the principle he established remains at the heart of pencil manufacture."
+     },
+     {
+      "label": "",
+      "text": "During the nineteenth century, pencil-making grew into a major industry, particularly in Germany and later in the United States. Manufacturers competed to make pencils more attractive and convenient. Hexagonal pencils became popular partly because, unlike round ones, they do not roll easily off a sloping desk. In the United States, the custom of painting pencils yellow is often linked to the arrival of a high-quality European brand whose yellow finish came to be associated with the finest graphite; rival firms soon copied the colour, and yellow became the standard for American school pencils."
+     },
+     {
+      "label": "",
+      "text": "Another familiar feature, the eraser attached to the end, was patented in the United States in the 1850s. Not everyone welcomed it. In parts of Europe, pencils have traditionally been sold without erasers, and some teachers argued that having an eraser so close at hand encouraged pupils to be careless. Today, for all the competition from keyboards and touchscreens, billions of pencils are still produced every year, used by artists, architects, carpenters and children learning to write."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–6. Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The graphite found at Borrowdale was of exceptionally high quality.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'an unusually pure deposit of graphite was discovered'."
+       },
+       {
+        "n": 2,
+        "q": "People in the sixteenth century correctly identified graphite as a type of carbon.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'nobody understood what graphite was… people assumed it was a form of that metal [lead]'. It was identified as carbon only in the late eighteenth century."
+       },
+       {
+        "n": 3,
+        "q": "The Borrowdale mines were deliberately flooded at certain times.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: 'the mines were guarded and periodically flooded to prevent theft'."
+       },
+       {
+        "n": 4,
+        "q": "Borrowdale graphite was more expensive than graphite from any other mine in Europe.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage says it was valuable and supply was limited to keep prices high, but there is no comparison with other European mines."
+       },
+       {
+        "n": 5,
+        "q": "Conté's method required graphite of the highest purity.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: 'powdered graphite of lower quality could be mixed with clay'."
+       },
+       {
+        "n": 6,
+        "q": "Pencils with a higher proportion of clay produce darker lines.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: 'more clay produced a harder, lighter line'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 7–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 7,
+        "q": "First recorded use: shepherds marked their ________.",
+        "answer": [
+         "sheep"
+        ],
+        "explain": "Paragraph 1: 'using lumps of it to mark their sheep'."
+       },
+       {
+        "n": 8,
+        "q": "Early users protected their fingers with string or ________.",
+        "answer": [
+         "sheepskin"
+        ],
+        "explain": "Paragraph 3: 'wrapped sticks of graphite in string or sheepskin'."
+       },
+       {
+        "n": 9,
+        "q": "Graphite was placed in a ________ cut into wood.",
+        "answer": [
+         "groove"
+        ],
+        "explain": "Paragraph 3: 'a groove could be cut into a strip of wood'."
+       },
+       {
+        "n": 10,
+        "q": "Conté baked the graphite and clay rods in a ________.",
+        "answer": [
+         "kiln"
+        ],
+        "explain": "Paragraph 4: 'shaped into thin rods and fired in a kiln'."
+       },
+       {
+        "n": 11,
+        "q": "Changing the amount of clay controls the ________ of the pencil.",
+        "answer": [
+         "hardness"
+        ],
+        "explain": "Paragraph 4: 'he could control the hardness of the result'."
+       },
+       {
+        "n": 12,
+        "q": "Hexagonal pencils are less likely to ________ off a desk.",
+        "answer": [
+         "roll"
+        ],
+        "explain": "Paragraph 5: 'they do not roll easily off a sloping desk'."
+       },
+       {
+        "n": 13,
+        "q": "Some teachers felt that erasers made pupils ________.",
+        "answer": [
+         "careless"
+        ],
+        "explain": "Paragraph 6: 'encouraged pupils to be careless'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Cities that make their own weather",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "On a still summer evening, the centre of a large city can be several degrees warmer than the surrounding countryside. This phenomenon, known as the urban heat island, was first described in the early nineteenth century, when an amateur meteorologist in London noticed that thermometers in the city consistently gave higher readings than those in nearby villages. Since then it has been observed in cities of every size and climate, from desert capitals to northern industrial towns."
+     },
+     {
+      "label": "B",
+      "text": "The main cause lies in the materials from which cities are built. Asphalt, concrete and brick absorb large amounts of solar energy during the day and release it slowly after sunset. Dark roofs and roads are particularly effective at trapping heat. In the countryside, by contrast, much of the sun's energy is used to evaporate water from soil and plants, a process that cools the surrounding air. Replacing fields and woodland with hard, dry surfaces removes this natural form of air conditioning."
+     },
+     {
+      "label": "C",
+      "text": "The shape of the city also plays a part. In narrow streets lined with tall buildings, heat reflected from one wall is often absorbed by the wall opposite instead of escaping into the sky, and the buildings block the breezes that might otherwise carry warm air away. On top of this, cities generate heat of their own: from vehicle engines, industrial processes and, increasingly, the air-conditioning units that pump hot air out of buildings in order to cool the inside, thereby making the street outside warmer still."
+     },
+     {
+      "label": "D",
+      "text": "The consequences can be serious. Higher night-time temperatures prevent people's bodies from recovering from the heat of the day, and during heatwaves death rates in cities rise noticeably, with elderly people and those living alone at particular risk. Warmer cities also use more electricity for cooling, which raises costs for households and, where power comes from fossil fuels, increases emissions. Heat can also worsen air quality by accelerating the chemical reactions that produce ground-level ozone."
+     },
+     {
+      "label": "E",
+      "text": "Fortunately, the heat island effect can be reduced. One of the simplest measures is to make surfaces more reflective. Painting roofs white or pale grey allows them to reflect sunlight rather than absorb it, and some cities now require new buildings to have 'cool roofs'. Light-coloured paving has also been tested, although it can produce uncomfortable glare for pedestrians if it is too bright."
+     },
+     {
+      "label": "F",
+      "text": "Vegetation offers another solution. Trees provide shade and, like crops in the countryside, cool the air as water evaporates from their leaves. Parks can be noticeably cooler than the streets around them, and the cooling effect may extend into neighbouring blocks. Green roofs, covered with plants, insulate buildings as well as cooling the air. Yet planting is not without difficulty: trees need space for their roots, regular watering in their early years, and protection from damage, and in dense older districts there may simply be no room for them."
+     },
+     {
+      "label": "G",
+      "text": "Planners increasingly argue that the most effective approach combines several strategies and considers heat at the earliest stage of design. Orienting streets to channel prevailing winds, keeping rivers and canals open rather than covering them, and protecting existing green spaces can all make a difference. As global temperatures rise, many experts believe that keeping cities cool will become one of the central challenges of urban design in the decades ahead."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "How the layout of buildings traps warmth"
+       },
+       {
+        "key": "ii",
+        "text": "The risks to health, energy use and air"
+       },
+       {
+        "key": "iii",
+        "text": "A long-standing and widespread observation"
+       },
+       {
+        "key": "iv",
+        "text": "The advantages and limitations of greenery"
+       },
+       {
+        "key": "v",
+        "text": "Why rural areas cool more effectively"
+       },
+       {
+        "key": "vi",
+        "text": "Thinking about heat from the planning stage"
+       },
+       {
+        "key": "vii",
+        "text": "Changing the colour of urban surfaces"
+       },
+       {
+        "key": "viii",
+        "text": "Economic benefits of air conditioning"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "The effect 'was first described in the early nineteenth century' and 'has been observed in cities of every size and climate'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "v",
+        "explain": "The paragraph contrasts heat-absorbing city materials with evaporation in the countryside, 'a process that cools the surrounding air'."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "i",
+        "explain": "'In narrow streets lined with tall buildings, heat reflected from one wall is often absorbed by the wall opposite'."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "explain": "Covers death rates, electricity for cooling and 'air quality'."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vii",
+        "explain": "'Painting roofs white or pale grey', 'Light-coloured paving'."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "iv",
+        "explain": "Trees and parks cool the air, 'Yet planting is not without difficulty'."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "vi",
+        "explain": "'considers heat at the earliest stage of design'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "According to paragraph C, air-conditioning units",
+        "options": [
+         "are the main cause of the heat island effect.",
+         "make the outdoor air hotter.",
+         "are less common in narrow streets.",
+         "reduce the need for breezes."
+        ],
+        "answer": "B",
+        "explain": "'air-conditioning units that pump hot air out of buildings… thereby making the street outside warmer still'."
+       },
+       {
+        "n": 22,
+        "q": "Which group does the writer say is especially vulnerable during heatwaves?",
+        "options": [
+         "children in schools",
+         "outdoor workers",
+         "older people living alone",
+         "people with breathing problems"
+        ],
+        "answer": "C",
+        "explain": "Paragraph D: 'elderly people and those living alone at particular risk'."
+       },
+       {
+        "n": 23,
+        "q": "What problem with light-coloured paving is mentioned?",
+        "options": [
+         "It is expensive to install.",
+         "It quickly becomes dirty.",
+         "It can be too bright for people walking.",
+         "It absorbs more heat at night."
+        ],
+        "answer": "C",
+        "explain": "Paragraph E: 'it can produce uncomfortable glare for pedestrians if it is too bright'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "Trees cool cities by providing shade, and the air cools as water **(24)** ________ from their leaves. **Green roofs** both cool the air and **(25)** ________ buildings. However, young trees need regular **(26)** ________, and older districts may lack space for them.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "evaporates"
+        ],
+        "explain": "Paragraph F: 'cool the air as water evaporates from their leaves' — the summary needs the verb form used in the passage."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "insulate"
+        ],
+        "explain": "Paragraph F: 'Green roofs… insulate buildings'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "watering"
+        ],
+        "explain": "Paragraph F: 'regular watering in their early years'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · In defence of boredom",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Boredom has a poor reputation. We treat it as a problem to be solved as quickly as possible, and modern technology has made solving it extraordinarily easy. A queue at the post office, a delayed train, a few minutes before a meeting begins — each of these moments can now be filled instantly with messages, news or videos. It is worth asking, however, whether we have lost something valuable in the process. My own view is that boredom, far from being an empty state, serves a purpose that we ignore at our cost."
+     },
+     {
+      "label": "",
+      "text": "Psychologists generally describe boredom as an unpleasant feeling that arises when we want to be engaged in something satisfying but cannot find it. Understood in this way, boredom is not the same as relaxation, and it would be a mistake to romanticise it. Chronic boredom, the kind experienced by people trapped in monotonous jobs or lacking any meaningful activity, is associated with low mood and risky behaviour. Nothing I argue here is meant to suggest that such boredom is desirable."
+     },
+     {
+      "label": "",
+      "text": "Occasional boredom is a different matter. Because it is uncomfortable, it acts as a signal, prompting us to seek something more rewarding. In this respect it resembles hunger: an unpleasant sensation that nevertheless pushes us towards something we need. The danger of constant digital distraction is not that it is enjoyable but that it silences this signal before it can do its work. Instead of asking ourselves what we would genuinely like to do, we reach for whatever is closest to hand."
+     },
+     {
+      "label": "",
+      "text": "There is also some evidence that boredom can encourage creativity. In one well-known British experiment, participants who first spent time copying numbers from a telephone directory went on to produce more ideas in a creative thinking task than those who had not done the dull activity. The researchers suggested that a bored mind tends to wander, and that daydreaming allows unexpected connections to form. It would be unwise to build grand theories on a handful of studies, but the findings are consistent with the experience of many writers and scientists, who report that their best ideas arrived while they were walking, showering or staring out of a window."
+     },
+     {
+      "label": "",
+      "text": "Children, in particular, may benefit from learning to tolerate boredom. Parents today often feel obliged to fill every hour of their children's free time with organised activities or entertainment, partly out of a sincere wish to give them every opportunity. Yet a child who is left with nothing to do for an afternoon frequently ends up inventing a game, building something or exploring the garden. These self-directed activities develop independence and imagination in ways that a timetable of lessons cannot. I am not suggesting that parents should deliberately make their children bored, merely that they need not rush to rescue them from it."
+     },
+     {
+      "label": "",
+      "text": "None of this means rejecting technology. Smartphones are extraordinarily useful, and the problem lies not in owning them but in the habit of using them automatically. Some people have found it helpful to leave their phones in another room for part of the evening or to resist checking them during short waits. Such small experiments are rarely comfortable at first. But for many, the discomfort gives way to a sense of mental space that they had forgotten was possible."
+     },
+     {
+      "label": "",
+      "text": "Ultimately, the case for boredom is a case for attention. When we are never bored, we are rarely fully present with our own thoughts. Allowing ourselves occasional stretches of empty time does not guarantee brilliant ideas or deep insights, but it does create the conditions in which they become more likely."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–32. Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Boredom should be regarded as a pleasant form of relaxation.",
+        "answer": "NO",
+        "explain": "Paragraph 2: 'boredom is not the same as relaxation, and it would be a mistake to romanticise it'."
+       },
+       {
+        "n": 28,
+        "q": "Long-term boredom can have harmful effects.",
+        "answer": "YES",
+        "explain": "Paragraph 2: chronic boredom 'is associated with low mood and risky behaviour'."
+       },
+       {
+        "n": 29,
+        "q": "The main problem with digital distraction is that people enjoy it too much.",
+        "answer": "NO",
+        "explain": "Paragraph 3: 'The danger… is not that it is enjoyable but that it silences this signal'."
+       },
+       {
+        "n": 30,
+        "q": "The results of the British experiment have been widely challenged by other researchers.",
+        "answer": "NOT GIVEN",
+        "explain": "The writer warns against building 'grand theories on a handful of studies' but says nothing about the experiment being challenged."
+       },
+       {
+        "n": 31,
+        "q": "Parents who organise many activities for their children usually have good intentions.",
+        "answer": "YES",
+        "explain": "Paragraph 5: 'partly out of a sincere wish to give them every opportunity'."
+       },
+       {
+        "n": 32,
+        "q": "People should give up using smartphones altogether.",
+        "answer": "NO",
+        "explain": "Paragraph 6: 'None of this means rejecting technology… the problem lies not in owning them but in the habit of using them automatically'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 33–36. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "pushes people towards something they need."
+       },
+       {
+        "key": "B",
+        "text": "makes it more likely that unexpected ideas will appear."
+       },
+       {
+        "key": "C",
+        "text": "is easier for adults than for children."
+       },
+       {
+        "key": "D",
+        "text": "can help to develop a child's independence."
+       },
+       {
+        "key": "E",
+        "text": "tends to feel uncomfortable at the beginning."
+       },
+       {
+        "key": "F",
+        "text": "has been proven to improve job performance."
+       }
+      ],
+      "items": [
+       {
+        "n": 33,
+        "q": "Like hunger, occasional boredom",
+        "answer": "A",
+        "explain": "Paragraph 3: hunger is 'an unpleasant sensation that nevertheless pushes us towards something we need'."
+       },
+       {
+        "n": 34,
+        "q": "Allowing the mind to wander",
+        "answer": "B",
+        "explain": "Paragraph 4: 'daydreaming allows unexpected connections to form'."
+       },
+       {
+        "n": 35,
+        "q": "Leaving a child with nothing planned",
+        "answer": "D",
+        "explain": "Paragraph 5: self-directed activities 'develop independence and imagination'."
+       },
+       {
+        "n": 36,
+        "q": "Spending time away from one's phone",
+        "answer": "E",
+        "explain": "Paragraph 6: 'Such small experiments are rarely comfortable at first.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "In the first paragraph, the writer suggests that modern technology",
+        "options": [
+         "has made boredom more common.",
+         "allows people to avoid boredom very easily.",
+         "has made waiting times shorter.",
+         "is mainly used during meetings."
+        ],
+        "answer": "B",
+        "explain": "'modern technology has made solving it extraordinarily easy… each of these moments can now be filled instantly'."
+       },
+       {
+        "n": 38,
+        "q": "What does the writer say about the evidence linking boredom and creativity?",
+        "options": [
+         "It proves that boredom causes creativity.",
+         "It applies only to children.",
+         "It is limited but matches people's experiences.",
+         "It contradicts what writers have reported."
+        ],
+        "answer": "C",
+        "explain": "'It would be unwise to build grand theories on a handful of studies, but the findings are consistent with the experience of many writers and scientists'."
+       },
+       {
+        "n": 39,
+        "q": "What is the writer's advice to parents?",
+        "options": [
+         "Make children bored on purpose.",
+         "Reduce the number of lessons children take.",
+         "Supervise children's free time more closely.",
+         "Avoid hurrying to end their children's boredom."
+        ],
+        "answer": "D",
+        "explain": "'they need not rush to rescue them from it'. The writer explicitly rejects deliberately making children bored."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion?",
+        "options": [
+         "Occasional boredom creates good conditions for thought.",
+         "Boredom always leads to valuable insights.",
+         "Technology should be banned in public places.",
+         "Chronic boredom is a sign of creativity."
+        ],
+        "answer": "A",
+        "explain": "Final paragraph: empty time 'does not guarantee brilliant ideas… but it does create the conditions in which they become more likely'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

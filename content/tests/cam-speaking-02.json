@@ -1,0 +1,87 @@
+{
+ "id": "cam-speaking-02",
+ "exam": "cambridge",
+ "title": "C1 Advanced Speaking Test · Learning outside the classroom",
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "What do you enjoy most about the place where you study or work?",
+      "model": "I'd say the people, without a doubt. My classmates come from all over the country, so there's always someone with a fresh perspective on things, and the lecturers genuinely make time for us outside class."
+     },
+     {
+      "q": "How do you usually keep in touch with friends who live far away?",
+      "model": "Mostly through voice messages, oddly enough. They feel more personal than texts but less demanding than a scheduled video call, so we can chat whenever it suits us."
+     },
+     {
+      "q": "Is there anything you would like to change about your daily routine?",
+      "model": "I'd love to carve out more time for exercise. At the moment my days revolve around lectures and assignments, and I can go for a whole week without doing anything active."
+     },
+     {
+      "q": "What kind of films do you find most memorable?",
+      "model": "Films that leave things open to interpretation tend to stay with me. If I'm still debating the ending with friends a week later, I know it was a good one."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words. Compare two of them for about 1 minute.",
+    "cue": {
+     "topic": "**Pictures:** (1) teenagers on a field trip measuring water quality in a river; (2) an elderly man teaching a child to fish from a wooden boat; (3) young adults learning to cook in a busy restaurant kitchen.",
+     "points": [
+      "Compare **two** of the situations.",
+      "Why might people choose to learn in these ways?",
+      "How useful might the experiences be in the future?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "I'll compare the first and the third pictures. In both of them, young people are learning practical skills away from a traditional classroom, but the settings and purposes seem quite different. The teenagers by the river are presumably on a school science trip, so they're applying something they've studied in theory, like how pollution affects water. I imagine they've chosen, or been encouraged, to learn this way because seeing real data makes abstract concepts far more concrete.\n\nThe young people in the restaurant kitchen, on the other hand, look as though they're training for a job. The atmosphere seems much more intense, and they're probably under pressure to work fast. In terms of usefulness, the cooking skills will obviously have a direct, practical value in their careers, whereas the field trip might be less immediately useful, but it could well spark a lifelong interest in the environment, which is just as valuable in its own way."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these experiences would you find the most enjoyable?",
+      "model": "Probably the fishing trip, to be honest. There's something appealing about learning slowly from someone with decades of experience, rather than in a noisy kitchen with a chef shouting orders."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways in which people can learn outside formal education:** online videos · learning from family members · travelling · volunteering · joining clubs or societies. *Talk together about how valuable each of these ways of learning might be.*",
+      "model": "A: Shall we start with online videos? They're incredibly accessible — you can learn almost anything for free.\nB: True, but the quality varies enormously, and there's nobody to tell you when you're doing something wrong.\nA: That's a fair point. Learning from family members is the opposite in a way: very personal, but limited to what your relatives happen to know.\nB: Exactly. Travelling, though, teaches you things you simply can't get from a screen — adaptability, for example, or how to deal with unexpected situations.\nA: I agree, although it's hardly an option for everyone, given the cost. Volunteering might be more realistic, and you develop skills like teamwork while doing something worthwhile."
+     },
+     {
+      "q": "Now you have about a minute to decide **which way of learning would benefit young people the most**.",
+      "model": "A: So, if we have to choose one, I'm leaning towards volunteering.\nB: Me too. It's affordable, it builds practical and social skills, and it can even help with university or job applications.\nA: Yes — and it benefits the community at the same time. Shall we go with volunteering, then?\nB: Agreed."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "intro": "The examiner asks broader questions related to Part 3. Develop your answers and respond to your partner.",
+    "questions": [
+     {
+      "q": "Some people say that the most important things in life cannot be learnt at school. What do you think?",
+      "model": "There's some truth in that. Qualities like resilience, empathy or knowing how to handle failure are largely shaped by experience rather than lessons. Having said that, school is where many of us first learn to cooperate with people who are very different from us, so it plays a bigger role in those areas than people sometimes acknowledge."
+     },
+     {
+      "q": "Should employers value practical experience more than academic qualifications?",
+      "model": "It depends heavily on the field. For a surgeon or an engineer, formal training is clearly non-negotiable. But in areas such as marketing or design, a strong portfolio of real projects can say far more about someone's abilities than their degree classification."
+     },
+     {
+      "q": "How might technology change the way people learn in the future?",
+      "model": "I think learning will become increasingly personalised. Adaptive software can already identify exactly where a learner is struggling and adjust the material accordingly. The risk, though, is that we lose the social side of learning, which is where a lot of motivation comes from."
+     },
+     {
+      "q": "Is it ever too late to learn something new?",
+      "model": "I'd say almost never. Older learners may pick things up a little more slowly, but they often bring greater discipline and a clearer sense of why they're learning, which can more than compensate."
+     }
+    ]
+   }
+  ]
+ }
+}
