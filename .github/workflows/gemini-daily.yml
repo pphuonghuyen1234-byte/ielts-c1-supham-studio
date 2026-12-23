@@ -15,6 +15,9 @@ on:
       chapters:
         description: 'Số chương học phần'
         default: '2'
+      exam:
+        description: 'Chỉ tạo bộ đề tổng cho kỳ thi này (ielts / cambridge, để trống = tự chọn)'
+        default: ''
 
 permissions:
   contents: write
@@ -41,6 +44,7 @@ jobs:
           FULL_SETS: ${{ github.event.inputs.full_sets || '1' }}
           SINGLE_TESTS: ${{ github.event.inputs.single_tests || '3' }}
           CHAPTERS: ${{ github.event.inputs.chapters || (github.event.schedule == '47 21 * * *' && '3' || '2') }}
+          EXAM_ONLY: ${{ github.event.inputs.exam || '' }}
         run: python3 tools/gemini_generate.py
       - name: Kiểm tra lần cuối
         run: python3 tools/validate_content.py

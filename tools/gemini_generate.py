@@ -26,6 +26,7 @@ OR_API = 'https://openrouter.ai/api/v1'
 FULL_SETS = int(os.environ.get('FULL_SETS') or '1')
 SINGLE_TESTS = int(os.environ.get('SINGLE_TESTS') or '1')
 CHAPTERS = int(os.environ.get('CHAPTERS') or '2')
+EXAM_ONLY = (os.environ.get('EXAM_ONLY') or '').strip()  # 'ielts' | 'cambridge' | '' (cả hai)
 MAX_TRIES = int(os.environ.get('MAX_TRIES', '3'))
 TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime('%Y-%m-%d')
 # Mục tiêu mỗi kỳ thi (IELTS, Cambridge): 30 bộ đề tổng + 30 đề lẻ cho MỖI kỹ năng
@@ -292,7 +293,7 @@ def main():
     have = {(e, k): sum(1 for m in man if m['exam'] == e and m['kind'] == k and not m.get('collection')) for e in ('ielts', 'cambridge') for k in TARGET}
     plan = []
     for _ in range(FULL_SETS):
-        e = min(('ielts', 'cambridge'), key=lambda e: have[(e, 'full')])
+        e = EXAM_ONLY if EXAM_ONLY in ('ielts', 'cambridge') else min(('ielts', 'cambridge'), key=lambda e: have[(e, 'full')])
         if have[(e, 'full')] >= TARGET['full']: break
         plan.append((e, ['full'])); have[(e, 'full')] += 1
     for _ in range(SINGLE_TESTS):
