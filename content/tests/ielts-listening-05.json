@@ -1,0 +1,816 @@
+{
+ "id": "ielts-listening-05",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 05",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each part ONCE only. Write your answers as you listen; in the paper-based test you will have 10 minutes at the end to transfer your answers (2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man who has just moved house phones a tool library to join and borrow garden equipment.",
+    "script": [
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "Good morning, Greenbank Tool Library, how can I help?"
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "Hello. I've just moved into a house on the east side of town, and the garden's a complete jungle, so I'd like to borrow equipment rather than buy it."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "You've come to the right place — we hold about two thousand items. I'll take a few details and get you registered. Can I start with your name?"
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "It's Marco Delgado. That's D-E-L-G-A-D-O."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "Delgado, thank you. And your address?"
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "Flat 2, 42 Redfern Road. Redfern is R-E-D-F-E-R-N."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "Got that. We also ask members for their occupation — we're a charity, and our funders like a picture of who we serve."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "That's fine. I'm a dentist — I've just joined the practice on Mill Street."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "Then welcome to the neighbourhood, and to us. Membership is £60 a year for an individual, which covers unlimited borrowing, or £45 at a concessionary rate if you're a student or over sixty-five."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "Sixty a year it is — still far cheaper than buying everything."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "It usually works out that way. So, what do you need first?"
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "The grass is the priority — it's knee-high. So a lawn mower, please. And my neighbour mentioned you lend pressure washers? The patio's gone completely green."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "We do, and they're among our most borrowed items. The petrol washer is out on loan until next week, but the electric washer is free — it's lighter, and it's fine for a patio."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "Electric's perfect."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "Right, loan periods. Hand tools go out for a fortnight, but anything with a motor — mowers, washers, that kind of thing — goes out for seven days only, because they're in constant demand. You can renew up to two times if nobody has reserved the item."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "A week should be plenty."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "One more thing: on powered equipment we take a returnable deposit of £25, which you get back when the tool comes home in one piece. Hand tools need no deposit."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "That seems fair."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "To finish the registration, I'll need to see something official with your address on it — a bank statement or a utility bill — plus one form of photo ID, such as a passport or driving licence."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "No problem — I'll bring a statement round this afternoon."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "Lovely. We're open Tuesday to Saturday, nine to half five, and we're closed on Sundays and Mondays. When you come in, ask for Harriet Baxendale — that's B-A-X-E-N-D-A-L-E — she runs the workshop, and she'll show you how each machine works before you take it home."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "Great. And is there anywhere to park?"
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "There's a small car park behind the building, free while you're on site — just avoid the double yellow lines out front; the wardens are fierce."
+     },
+     {
+      "sp": "Marco",
+      "v": "m1",
+      "text": "Understood. Thanks for all your help."
+     },
+     {
+      "sp": "Ellen",
+      "v": "f1",
+      "text": "You're welcome — see you this afternoon."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Greenbank Tool Library — New member registration",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Marco ________",
+        "answer": [
+         "Delgado"
+        ],
+        "explain": "The surname is given and then spelled out: 'Marco Delgado. That's D-E-L-G-A-D-O.'"
+       },
+       {
+        "n": 2,
+        "q": "Address: Flat 2, 42 ________ Road",
+        "answer": [
+         "Redfern"
+        ],
+        "explain": "The road name is spelled out: 'Redfern is R-E-D-F-E-R-N.'"
+       },
+       {
+        "n": 3,
+        "q": "Occupation: ________",
+        "answer": [
+         "dentist"
+        ],
+        "explain": "'I'm a dentist — I've just joined the practice on Mill Street.'"
+       },
+       {
+        "n": 4,
+        "q": "Equipment required: a lawn ________",
+        "answer": [
+         "mower"
+        ],
+        "explain": "'The grass is the priority — it's knee-high. So a lawn mower, please.'"
+       },
+       {
+        "n": 5,
+        "q": "Equipment required: an electric pressure ________",
+        "answer": [
+         "washer"
+        ],
+        "explain": "Marco asks about 'pressure washers', and Ellen confirms 'the electric washer is free'. The petrol one is out on loan until next week."
+       },
+       {
+        "n": 6,
+        "q": "Annual membership fee: £________",
+        "answer": [
+         "60"
+        ],
+        "explain": "'Membership is £60 a year for an individual.' £45 is the concessionary rate, which does not apply to him."
+       },
+       {
+        "n": 7,
+        "q": "Deposit for powered equipment: £________",
+        "answer": [
+         "25"
+        ],
+        "explain": "'on powered equipment we take a returnable deposit of £25'. Hand tools need no deposit."
+       },
+       {
+        "n": 8,
+        "q": "Loan period for powered equipment: ________ days",
+        "answer": [
+         "7",
+         "seven"
+        ],
+        "explain": "'anything with a motor... goes out for seven days only'. Hand tools go out for 'a fortnight', which does not apply to the mower or the washer."
+       },
+       {
+        "n": 9,
+        "q": "Must show a bank ________ and photo ID",
+        "answer": [
+         "statement"
+        ],
+        "explain": "'a bank statement or a utility bill — plus one form of photo ID'. The form asks for the bank document, so the answer is 'statement'."
+       },
+       {
+        "n": 10,
+        "q": "On his first visit, ask for Harriet ________",
+        "answer": [
+         "Baxendale"
+        ],
+        "explain": "'ask for Harriet Baxendale — that's B-A-X-E-N-D-A-L-E.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A conservation coordinator briefs volunteers before a beach clean-up at Northway Sands.",
+    "script": [
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "Good morning, everyone — and thank you for turning out at half past seven on a Saturday. I know what an early start that is. I'm Rosa, and I coordinate the volunteer programme for the Coastal Trust, so today's beach clean at Northway Sands is my responsibility. In the next ten minutes I'll explain why we're here, how the morning runs, and — most importantly — how to stay safe while you work."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "So, why this beach? You might assume Northway Sands was chosen because it's the county's most visited stretch of coast. It isn't — the visitor numbers here are actually quite low. The real reason is the tide: the currents sweep floating debris around the headland and drop it on this exact stretch, so litter builds up here faster than anywhere else on this coastline, however few people come. Last year's clean filled more than eighty bags, and that was with half as many volunteers as we have today."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "There's a second reason, too. The dune area at the back of the beach is one of the last nesting sites in this region for the little tern — a small, noisy seabird; you'll hear them before you see them. Terns don't build nests at all: they lay their eggs straight onto the sand and shingle, which means a stray plastic bag or a loop of fishing line lying nearby can be a death trap for the chicks. That's why the dune area is roped off, and I'm asking you to stay outside the rope."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "A word about me, since several of you asked on the sign-up form. No, I'm not a marine biologist, though I seem to be called that most weeks. I taught primary school for six years, and it was taking my classes to a rock-pooling club that got me hooked on the coast. When a job came up at the Trust eight years ago, I jumped at it, and I've never once regretted leaving teaching."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "Now, safety — and I'm afraid this is the longest part of the briefing. You'll all be given heavy-duty gloves at the marquee, and I want you to wear them every second you're on the sand, because the beach hides broken glass and old fish hooks, and we treat a cut at this site roughly once a month. If you find a hypodermic needle — it happens — don't touch it: plant one of the orange marker flags beside it, and a team leader will come and deal with it. And if you come across a stranded seal pup, please don't try to carry it back to the sea. That's a job for people with training, and moving the animal can make things worse. Just stay with it, note exactly where you are, and send someone to fetch one of the team leaders — you'll recognise them by their orange tabards."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "Two more warnings about the far end of the beach. The rock platform out past the lifeguard hut is a wonderful place to explore, but the tide comes in over it very quickly — much faster than you'd believe — and the platform is cut off a full hour before high water, so keep one eye on your watch. And the saltmarsh beyond it is out of bounds altogether: the mud may look solid, but it isn't, and we don't have the kit to dig anyone out."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "Right, practicalities. Parking is free for volunteers today — just give your name at the barrier — but do leave nothing on view in your car; there were two break-ins in that car park last month. Sign in at the marquee, pick up your kit, and work in pairs — nobody collects alone. We stop collecting at midday. Everything you gather comes back to the marquee, where it's sorted: what can be recycled goes to the council depot, and the rest to landfill. Before that, though, we weigh every single bag, because the figures go into a national database that tracks what's washing ashore around the country."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "And finally: when you've handed your kit back at the marquee — and please make sure you do, because that's how we know everyone is safely off the beach — you're very welcome to stay for hot soup at the visitor centre. It's free, and after a morning on this wind you'll want it. OK — any questions before we hand out the bags?"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was Northway Sands chosen for today's beach clean?",
+        "options": [
+         "It is the county's most visited beach.",
+         "The sea deposits large amounts of litter there.",
+         "Visitors leave more rubbish there than elsewhere."
+        ],
+        "answer": "B",
+        "explain": "'the currents sweep floating debris around the headland and drop it on this exact stretch, so litter builds up here faster than anywhere else'. Rosa denies that it is the most visited beach ('the visitor numbers here are actually quite low'), so A and C are wrong."
+       },
+       {
+        "n": 12,
+        "q": "What does Rosa say about the little tern?",
+        "options": [
+         "It builds its nest from seaweed and plastic.",
+         "It is rarely seen on this part of the coast.",
+         "Its eggs are laid on the open sand and shingle."
+        ],
+        "answer": "C",
+        "explain": "'Terns don't build nests at all: they lay their eggs straight onto the sand and shingle.' So A is wrong, and the birds clearly nest here, so B is wrong."
+       },
+       {
+        "n": 13,
+        "q": "What should volunteers do if they find a seal pup on the beach?",
+        "options": [
+         "Carry it back to the sea at once.",
+         "Stay with it and send someone to fetch a team leader.",
+         "Cover it and report it at the marquee."
+        ],
+        "answer": "B",
+        "explain": "'please don't try to carry it back to the sea... Just stay with it, note exactly where you are, and send someone to fetch one of the team leaders.'"
+       },
+       {
+        "n": 14,
+        "q": "What does Rosa say about her own background?",
+        "options": [
+         "She gave up teaching to work in conservation.",
+         "She has a degree in marine biology.",
+         "She studied conservation at university."
+        ],
+        "answer": "A",
+        "explain": "'I taught primary school for six years... When a job came up at the Trust eight years ago, I jumped at it, and I've never once regretted leaving teaching.' She denies being a marine biologist, so B is wrong."
+       },
+       {
+        "n": 15,
+        "q": "What will happen to the litter collected today?",
+        "options": [
+         "It will all be taken to the council depot.",
+         "It will be sold to a recycling company.",
+         "It will be weighed, and the figures recorded."
+        ],
+        "answer": "C",
+        "explain": "'we weigh every single bag, because the figures go into a national database'. Only the recyclable share goes to the council depot, so A is wrong."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What warning does Rosa give about each of the following places? Choose FIVE answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "sharp objects buried in the sand"
+       },
+       {
+        "key": "B",
+        "text": "the tide rises very quickly"
+       },
+       {
+        "key": "C",
+        "text": "rare plants are easily damaged"
+       },
+       {
+        "key": "D",
+        "text": "thefts from parked cars"
+       },
+       {
+        "key": "E",
+        "text": "birds are nesting"
+       },
+       {
+        "key": "F",
+        "text": "the ground is unsafe to walk on"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Car park",
+        "answer": "D",
+        "explain": "'do leave nothing on view in your car; there were two break-ins in that car park last month.'"
+       },
+       {
+        "n": 17,
+        "q": "Main beach",
+        "answer": "A",
+        "explain": "'the beach hides broken glass and old fish hooks' — sharp objects buried in the sand, which is why gloves must be worn."
+       },
+       {
+        "n": 18,
+        "q": "Dune area",
+        "answer": "E",
+        "explain": "'one of the last nesting sites in this region for the little tern... the dune area is roped off.'"
+       },
+       {
+        "n": 19,
+        "q": "Rock platform",
+        "answer": "B",
+        "explain": "'the tide comes in over it very quickly... the platform is cut off a full hour before high water.'"
+       },
+       {
+        "n": 20,
+        "q": "Saltmarsh",
+        "answer": "F",
+        "explain": "'the mud may look solid, but it isn't, and we don't have the kit to dig anyone out.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two students discuss the write-up of a lichen survey they carried out for their biology course.",
+    "script": [
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "OK, I've got all our lichen survey sheets in front of me, so shall we make a start on the write-up?"
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Yes, let's. The deadline's Friday, so there's time, but not loads of it."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "First things first — how do you feel the fieldwork went?"
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Mixed, honestly. I was convinced Wednesday would be rained off, and in the end the weather was perfect, so that was a relief. But we still overran badly. We'd allowed two hours per site, and at the park we were there for nearly three."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That was down to the protocol, though — recording the north side and the south side of every trunk separately. I hadn't bargained for that when we drew up the plan."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "No, me neither. At least the identification guide was easier to use than I'd feared — the colour-coded pages saved us a lot of time at the city-centre site."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "True. The thing that really worried me was the industrial estate. The trunks there looked completely bare, and I kept thinking we'd made some mistake with the method."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "I asked Dr Okafor about it. She says the trees there were only planted five years ago, and most lichens simply can't hold on to bark that young and smooth."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "So the count there was always going to be low, whatever the air quality."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Exactly. Right — you've totalled the species at each site?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Yes, and there's one result I really didn't expect. I assumed the city-centre trees would be the worst — all those exhaust fumes. In fact the centre came out about average; the lowest count by far was at the industrial estate, even though it's right on the edge of town."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Interesting. My first thought was fumes from the works — sulphur dioxide and so on."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Mine too, but apparently the factory converted to cleaner fuel years ago. Dr Okafor's convinced the low count there is down to the age of the trees, not pollution."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Good — so we can't use that site as evidence of poor air. I'm glad we checked before writing anything up."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Me too. Now, presentation. At the moment our figures are in these enormous tables."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "They're almost impossible to read. Shall we turn them into a single bar chart — one bar per site?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Yes, much clearer. We'll keep the raw numbers in an appendix, so nothing's lost."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Fine. And what about the photographs? I took about forty close-ups of the different growth forms."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "They're great, but forty would swamp the report. Pick the best two or three and we'll put those in an appendix too, with a reference in the main text."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "OK. Now, the introduction — I had a go at drafting it, and it's come out at six paragraphs, mostly the history of lichenology back to the eighteen-fifties. Fascinating, but..."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "But nobody marking a field report wants a history lesson. Cut it down to two short paragraphs."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "I thought you'd say that. For the methods section, I'd like to add a simple street map with the four sites marked — at the moment they're just a list of addresses, and it's hard to picture how the sites are spread out."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Agreed, that'll look much more professional. And for the conclusion, I don't want us to just repeat the numbers. Dr Okafor mentioned that the council ran exactly this kind of survey ten years ago — the report's in the central library."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Shall I go and dig it out tomorrow? Then we could compare our totals with theirs directly in the conclusion — say whether lichens have increased or declined."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Perfect. Last thing — who writes what? You're much better than me at saying what results actually mean, so will you write the conclusion? I'll do the introduction, methods and results."
+     },
+     {
+      "sp": "Felix",
+      "v": "m2",
+      "text": "Deal — as long as you make the chart."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Naturally. And we'll read each other's sections before we submit."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did the students have during the fieldwork?",
+        "options": [
+         "They had to work in heavy rain.",
+         "The survey took longer than planned.",
+         "They disagreed about how to count species.",
+         "They lost their identification guide.",
+         "Some trees were too young to give useful data."
+        ],
+        "answer": [
+         "B",
+         "E"
+        ],
+        "explain": "B: 'we still overran badly. We'd allowed two hours per site, and at the park we were there for nearly three.' E: the industrial estate trees 'were only planted five years ago, and most lichens simply can't hold on to bark that young and smooth'. A is wrong because 'in the end the weather was perfect', D is wrong because the guide 'was easier to use than I'd feared', and C is not mentioned."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What did Nadia find surprising about the survey results?",
+        "options": [
+         "The industrial estate had the lowest species count.",
+         "The city centre proved impossible to survey.",
+         "The park had more species than any other site."
+        ],
+        "answer": "A",
+        "explain": "'the lowest count by far was at the industrial estate, even though it's right on the edge of town' — this is the result she 'really didn't expect'. The park's high count is not the surprise, and the city centre was surveyed successfully."
+       },
+       {
+        "n": 24,
+        "q": "According to Dr Okafor, why was the species count low at the industrial estate?",
+        "options": [
+         "pollution from the factory",
+         "the age of the trees",
+         "the species of trees planted there"
+        ],
+        "answer": "B",
+        "explain": "'Dr Okafor's convinced the low count there is down to the age of the trees, not pollution.' The factory 'converted to cleaner fuel years ago', so A is wrong."
+       },
+       {
+        "n": 25,
+        "q": "What do the students decide to do with the photographs?",
+        "options": [
+         "print all of them in the results section",
+         "leave them out of the report entirely",
+         "include a few of them in an appendix"
+        ],
+        "answer": "C",
+        "explain": "'Pick the best two or three and we'll put those in an appendix too.' Forty would 'swamp the report', so A is wrong, and they are not left out, so B is wrong."
+       },
+       {
+        "n": 26,
+        "q": "How will the students divide the writing of the report?",
+        "options": [
+         "Felix will write the conclusion.",
+         "Nadia will write the conclusion.",
+         "They will write every section together."
+        ],
+        "answer": "A",
+        "explain": "'will you write the conclusion? I'll do the introduction, methods and results.' They only read each other's sections afterwards, so C is wrong."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What do the students decide to do with each section of the report? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "convert the tables into a chart"
+       },
+       {
+        "key": "B",
+        "text": "make it much shorter"
+       },
+       {
+        "key": "C",
+        "text": "compare it with an earlier survey"
+       },
+       {
+        "key": "D",
+        "text": "add a simple map"
+       },
+       {
+        "key": "E",
+        "text": "include the tutor's comments"
+       },
+       {
+        "key": "F",
+        "text": "delete it altogether"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Introduction",
+        "answer": "B",
+        "explain": "'it's come out at six paragraphs... Cut it down to two short paragraphs.' It is shortened, not deleted."
+       },
+       {
+        "n": 28,
+        "q": "Methods",
+        "answer": "D",
+        "explain": "'I'd like to add a simple street map with the four sites marked' — at the moment they are only a list of addresses."
+       },
+       {
+        "n": 29,
+        "q": "Results",
+        "answer": "A",
+        "explain": "'Shall we turn them into a single bar chart — one bar per site?' The raw numbers move to an appendix."
+       },
+       {
+        "n": 30,
+        "q": "Conclusion",
+        "answer": "C",
+        "explain": "'the council ran exactly this kind of survey ten years ago... we could compare our totals with theirs directly in the conclusion.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture about the nineteenth-century trade in natural ice.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning, everyone. Last week we traced the history of the tea trade; today I want to talk about what is surely the strangest bulk commodity ever shipped across the world's oceans: ice. In the early nineteenth century, ice was a free gift of nature in some parts of the world and an unimaginable luxury in others, and for roughly a hundred years a global industry existed to move it from the cold countries to the hot ones. Then, within a single generation, that industry disappeared completely. By the end of this lecture, you should be able to explain both how the trade worked and why it melted away."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Let's begin with the harvest. In New England, in the north-east of the United States, the lakes froze solid every winter, and it was there that the trade was born. The method was simple but remarkably efficient. Once the ice was thick enough — about eighteen inches as a rule — the surface was scored into a grid with a horse-drawn plough, and the resulting squares were floated along channels to the shore, where they were cut into standard blocks with long saws. The blocks were then dragged to ice houses: timber buildings with thick, insulated walls, often partly sunk into the ground, where they were stacked and covered with sawdust."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Now, sawdust is the detail on which the whole business rested, and the man who learned that the hard way was Frederic Tudor, a young merchant from Boston. In 1806, when he was just twenty-three, Tudor sent his first cargo of ice to the Caribbean island of Martinique. His neighbours were certain he had taken leave of his senses — one newspaper called the whole scheme 'Tudor's folly' — and the mockery seemed justified when a large share of that first shipment simply turned to water in the ship's hold. What Tudor discovered, slowly and expensively, was that insulation was everything. Sawdust, a waste product of the local timber mills, cost almost nothing, and packed around the blocks it cut melting dramatically. He also worked out that size mattered: large blocks melted more slowly than small ones, because a smaller proportion of their surface is exposed to the air."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Even allowing for heavy losses, the economics could work, because in the tropics ice fetched extraordinary prices. But Tudor's real fortune came from drinks. Through agents, he supplied ice to the cafés of Havana, and later to New Orleans, and once people in hot climates had tasted coffee served over ice, they flatly refused to go back. Ice-cold drinks became a mark of sophistication, and demand proved almost bottomless."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The consequences went far beyond refreshment. The same techniques — insulation, large blocks, fast sailing ships — made it possible to chill food on long voyages. The first and most valuable cargo was fresh meat, which from the 1840s could be carried to markets thousands of miles away; chilled butter, fruit and fish followed. In effect, the ice trade invented the cold chain, and it transformed both farming and the everyday diet. The trade also reached astonishing distances: New England ice was delivered to Calcutta, in India, on voyages of four months that might melt half the cargo — and still turn a handsome profit."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Success, inevitably, bred competition. From the 1850s, Norway became the principal supplier to Europe, cutting lake ice of its own and shipping it across the North Sea, and in London and Paris ice was soon being delivered door to door. In wealthier homes it went into the ice box — an insulated cabinet that held a block of ice — and the iceman with his tongs became as familiar a figure on the streets as the milkman."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "And then, quite suddenly, it all ended. Not because the winters grew milder — they did not — and not because the lakes ran out of ice. What killed the trade was technology. From the 1870s onwards, machines that could manufacture ice artificially, using compressed gases, became steadily cheaper and more reliable, and artificial ice had two decisive advantages: it was available all year round, and — crucially — it was clean, whereas lake ice could carry whatever was in the water, sewage included. By the 1920s, the natural ice trade had melted away almost everywhere. Yet its legacy is all around us: it taught the world to expect fresh food out of season and cold drinks in summer — expectations that domestic refrigeration, our subject next week, would go on to satisfy."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The natural ice trade",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In New England, the lakes froze every ________",
+        "answer": [
+         "winter"
+        ],
+        "explain": "'In New England, in the north-east of the United States, the lakes froze solid every winter.'"
+       },
+       {
+        "n": 32,
+        "q": "The ice surface was scored with a horse-drawn ________",
+        "answer": [
+         "plough"
+        ],
+        "explain": "'the surface was scored into a grid with a horse-drawn plough' before the squares were floated ashore and cut with saws."
+       },
+       {
+        "n": 33,
+        "q": "In the ice houses, blocks were covered with ________",
+        "answer": [
+         "sawdust"
+        ],
+        "explain": "'they were stacked and covered with sawdust' — cheap insulation from the timber mills."
+       },
+       {
+        "n": 34,
+        "q": "Year of Tudor's first shipment: ________",
+        "answer": [
+         "1806"
+        ],
+        "explain": "'In 1806, when he was just twenty-three, Tudor sent his first cargo of ice.'"
+       },
+       {
+        "n": 35,
+        "q": "First destination: the island of ________",
+        "answer": [
+         "Martinique"
+        ],
+        "explain": "'his first cargo of ice to the Caribbean island of Martinique.'"
+       },
+       {
+        "n": 36,
+        "q": "Discovery: large blocks melted more ________",
+        "answer": [
+         "slowly"
+        ],
+        "explain": "'large blocks melted more slowly than small ones, because a smaller proportion of their surface is exposed to the air.'"
+       },
+       {
+        "n": 37,
+        "q": "Growing demand for ice-cold ________ in hot countries",
+        "answer": [
+         "drinks"
+        ],
+        "explain": "'Ice-cold drinks became a mark of sophistication, and demand proved almost bottomless.'"
+       },
+       {
+        "n": 38,
+        "q": "Most valuable chilled cargo: fresh ________",
+        "answer": [
+         "meat"
+        ],
+        "explain": "'The first and most valuable cargo was fresh meat, which from the 1840s could be carried to markets thousands of miles away.' Butter, fruit and fish followed later."
+       },
+       {
+        "n": 39,
+        "q": "Norway became Europe's main supplier in the ________",
+        "answer": [
+         "1850s"
+        ],
+        "explain": "'From the 1850s, Norway became the principal supplier to Europe.'"
+       },
+       {
+        "n": 40,
+        "q": "The trade ended once ice could be manufactured by ________",
+        "answer": [
+         "machines"
+        ],
+        "explain": "'machines that could manufacture ice artificially... became steadily cheaper and more reliable' — this is what killed the natural ice trade, not milder winters."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

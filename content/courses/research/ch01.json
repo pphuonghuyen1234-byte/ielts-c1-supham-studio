@@ -1,0 +1,288 @@
+{
+ "title_en": "Research questions and design",
+ "title_vi": "Câu hỏi và thiết kế nghiên cứu",
+ "objectives": [
+  {
+   "en": "Formulate clear, researchable questions that address a genuine gap in language education.",
+   "vi": "Xây dựng câu hỏi nghiên cứu rõ ràng, có thể nghiên cứu được, nhằm lấp đầy khoảng trống thực sự trong giáo dục ngôn ngữ."
+  },
+  {
+   "en": "Distinguish between quantitative, qualitative, and mixed-methods designs and select the most appropriate for a given question.",
+   "vi": "Phân biệt thiết kế định lượng, định tính và phương pháp 혼 hợp, và lựa chọn phương án phù hợp nhất cho từng câu hỏi cụ thể."
+  },
+  {
+   "en": "Explain the concepts of validity, reliability, and ethics in the context of classroom-based research in Vietnam.",
+   "vi": "Giải thích các khái niệm độ tin cậy, độ hợp lệ và đạo đức nghiên cứu trong bối cảnh nghiên cứu dựa trên lớp học tại Việt Nam."
+  },
+  {
+   "en": "Develop a coherent research plan that links questions, data sources, and analysis procedures.",
+   "vi": "Xây dựng kế hoạch nghiên cứu mạch lạc liên kết câu hỏi, nguồn dữ liệu và thủ tục phân tích."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. From interest to research question",
+   "h_vi": "1. Từ sở thích đến câu hỏi nghiên cứu",
+   "en": "Every study begins with a professional curiosity — a puzzle noticed in daily teaching. A good research question (RQ) turns that curiosity into a focused, answerable inquiry. Dörnyei (2007) suggests three criteria: the question should be **researchable** (data can be collected to answer it), **specific** (narrow enough to be manageable), and **significant** (it contributes to theory or practice).\n\nCompare these versions:\n- Too broad: *How can I improve my students' speaking?*\n- Better: *What is the effect of structured pair-work tasks on the fluency of Grade 10 students in a Hanoi high school?*\n\nThe second version identifies the population (Grade 10, Hanoi), the intervention (structured pair-work), the outcome (fluency), and implies a measurable comparison.",
+   "vi": "Mọi nghiên cứu đều bắt đầu từ sự tò mò chuyên môn — một vấn đề nhận ra trong giảng dạy hàng ngày. Một câu hỏi nghiên cứu (RQ) tốt biến sự tò mò đó thành một truy vấn tập trung, có thể trả lời. Dörnyei (2007) gợi ý ba tiêu chí: câu hỏi phải **có thể nghiên cứu** (có thể thu thập dữ liệu để trả lời), **cụ thể** (hẹp đủ để quản lý được), và **có ý nghĩa** (đóng góp cho lý thuyết hoặc thực tiễn).\n\nSo sánh các phiên bản:\n- Quá rộng: *Làm sao để cải thiện nói của học sinh?*\n- Tốt hơn: *Tác động của các nhiệm vụ làm việc theo cặp có cấu trúc đến sự trôi chảy của học sinh lớp 10 tại một trường THPT Hà Nội là gì?*\n\nPhiên bản thứ hai xác định đối tượng (lớp 10, Hà Nội), can thiệp (làm việc theo cặp có cấu trúc), kết quả (trôi chảy), và ngụ ý một sự so sánh có thể đo lường.",
+   "examples": [
+    "RQ checklist: Researchable? Specific? Significant? / Danh sách kiểm tra RQ: Có thể nghiên cứu? Cụ thể? Có ý nghĩa?"
+   ]
+  },
+  {
+   "h_en": "2. Quantitative, qualitative, and mixed designs",
+   "h_vi": "2. Thiết kế định lượng, định tính và phương pháp混 hợp",
+   "en": "**Quantitative designs** collect numerical data (test scores, questionnaire scales) and use statistical analysis to test hypotheses or describe patterns. Typical examples are quasi-experiments (pre-test / post-test with a comparison group) and correlational surveys.\n\n**Qualitative designs** collect non-numerical data (interview transcripts, observation field notes, reflective journals) to explore meanings, processes, and contexts. Common approaches include case study, ethnography, and narrative inquiry.\n\n**Mixed-methods designs** combine both within a single study. A frequent pattern in language education is **explanatory sequential**: quantitative first (e.g., a questionnaire to identify trends), then qualitative (e.g., interviews to explain *why* the trends exist). Another is **convergent parallel**: both strands collected independently and merged at the interpretation stage.\n\nChoosing a design starts with the RQ. *What is the average vocabulary size?* → quantitative. *How do students experience collaborative writing?* → qualitative. *What is the relationship between motivation and proficiency, and how do teachers interpret it?* → mixed.",
+   "vi": "**Thiết kế định lượng** thu thập dữ liệu số (điểm kiểm tra, thang đo hỏi卷) và dùng phân tích thống kê để kiểm tra giả thuyết hoặc mô tả xu hướng. Ví dụ điển hình: thực nghiệm giả (pre-test/post-test với nhóm so sánh) và khảo sát tương quan.\n\n**Thiết kế định tính** thu thập dữ liệu phi số (bản ghi phỏng vấn, ghi chép quan sát, nhật ký phản biện) để khám phá ý nghĩa, quá trình và bối cảnh. Các tiếp cận phổ biến: nghiên cứu trường hợp, dân tộc học, truy vấn kể chuyện.\n\n**Thiết kế phương pháp混 hợp** kết hợp cả hai trong một nghiên cứu. Mẫu thường gặp trong giáo dục ngôn ngữ là **tuần tự giải thích**: định lượng trước (ví dụ: hỏi卷 xác định xu hướng), rồi định tính (ví dụ: phỏng vấn để giải thích *tại sao* xu hướng đó tồn tại). Mẫu khác là **song song hội tụ**: hai luồng thu thập độc lập và hợp nhất ở giai đoạn diễn giải.\n\nLựa chọn thiết kế bắt đầu từ RQ. *Cỡ từ vựng trung bình là bao nhiêu?* → định lượng. *Học sinh trải nghiệm viết hợp tác như thế nào?* → định tính. *Mối quan hệ giữa động lực và trình độ là gì, và giáo viên diễn giải nó ra sao?* → phương pháp混 hợp.",
+   "examples": [
+    "Quasi-experiment: Pre-test → Treatment → Post-test (two groups) / Thực nghiệm giả: Tiền kiểm tra → Can thiệp → Hậu kiểm tra (hai nhóm)",
+    "Case study: One teacher’s feedback practices over a semester / Nghiên cứu trường hợp: Thực hành phản hồi của một giáo viên trong một học kỳ"
+   ]
+  },
+  {
+   "h_en": "3. Validity, reliability, and trustworthiness",
+   "h_vi": "3. Độ hợp lệ, độ tin cậy và độ đáng tin cậy",
+   "en": "In quantitative research, **internal validity** asks whether the design allows a causal claim; **external validity** concerns generalisability. **Reliability** refers to consistency of measurement (e.g., Cronbach’s α for a questionnaire).\n\nIn qualitative research, parallel concepts are **credibility** (do the findings ring true to participants?), **transferability** (thick description so others can judge applicability), **dependability** (audit trail of decisions), and **confirmability** (evidence that findings stem from data, not researcher bias).\n\nFor mixed methods, **legitimation** (Onwuegbuzie & Johnson, 2006) covers the quality of each strand and the quality of the integration.\n\nClassroom teachers in Vietnam can strengthen validity by: triangulating data sources (test + interview + observation), member-checking transcripts with students, and keeping a reflexive journal.",
+   "vi": "Trong nghiên cứu định lượng, **độ hợp lệ nội tại** hỏi xem thiết kế có cho phép khẳng định nhân quả không; **độ hợp lệ ngoại tại** liên quan đến khả năng khái quát hóa. **Độ tin cậy** đề cập đến sự nhất quán của phép đo (ví dụ: Cronbach’s α cho hỏi卷).\n\nTrong nghiên cứu định tính, các khái niệm song hành là **tin cậy** (kết quả có đúng với trải nghiệm của người tham gia?), **khả năng chuyển giao** (mô tả dày đặc để người khác tự đánh giá), **độ phụ thuộc** (dấu vết kiểm toán các quyết định), và **khả năng xác nhận** (bằng chứng cho thấy kết quả xuất phát từ dữ liệu, không phải thiên kiến người nghiên cứu).\n\nĐối với phương pháp混 hợp, **chính danh** (Onwuegbuzie & Johnson, 2006) bao gồm chất lượng của từng luồng và chất lượng của sự tích hợp.\n\nGiáo viên lớp học tại Việt Nam có thể tăng cường độ hợp lệ bằng: tam giác hóa nguồn dữ liệu (kiểm tra + phỏng vấn + quan sát), kiểm tra lại bản ghi với học sinh, và giữ nhật ký phản biện.",
+   "examples": [
+    "Triangulation: Questionnaire → Interview → Classroom observation / Tam giác hóa: Hỏi卷 → Phỏng vấn → Quan sát lớp học",
+    "Member-check: Return transcript to participant for verification / Kiểm tra thành viên: Trả bản ghi cho người tham gia xác nhận"
+   ]
+  },
+  {
+   "h_en": "4. Ethics in school-based research",
+   "h_vi": "4. Đạo đức trong nghiên cứu dựa trên trường học",
+   "en": "Vietnamese universities and the Ministry of Education and Training (MOET) require ethical clearance for research involving human participants. Core principles (adapted from the Belmont Report):\n1. **Respect for persons** — informed consent (written for adults; parental consent + student assent for minors), right to withdraw.\n2. **Beneficence** — maximise benefits (e.g., improved teaching), minimise risks (e.g., anxiety, loss of instructional time).\n3. **Justice** — fair selection of participants; no group unfairly burdened or excluded.\n\nPractical steps for a pre-service teacher:\n- Submit a protocol to the university ethics committee / department review board.\n- Prepare information sheets and consent forms in Vietnamese (clear, non-technical language).\n- Ensure data anonymity (pseudonyms, secure storage) and confidentiality.\n- Avoid coercion: participation must not affect grades or teacher–student relationships.",
+   "vi": "Các trường đại học Việt Nam và Bộ GD&ĐT yêu cầu xem xét đạo đức cho nghiên cứu có người tham gia. Các nguyên tắc cốt lõi (dựa trên Báo cáo Belmont):\n1. **Tôn trọng con người** — đồng ý có thông tin (viết cho người lớn; đồng ý của phụ huynh + sự đồng thuận của học sinh cho người dưới 18), quyền rút lui.\n2. **Lợi ích** — tối đa hóa lợi ích (ví dụ: cải thiện dạy học), tối thiểu hóa rủi ro (ví dụ: lo âu, mất thời gian học).\n3. **Công bằng** — lựa chọn người tham gia công bằng; không nhóm nào bị gánh nặng hoặc loại trừ bất công.\n\nCác bước thực tế cho sinh viên sư phạm:\n- Nộp hồ sơ cho hội đồng đạo đức khoa/đại học.\n- Chuẩn bị tờ thông tin và biểu mẫu đồng ý bằng tiếng Việt (ngôn ngữ rõ ràng, không chuyên môn).\n- Đảm bảo dữ liệu ẩn danh (giả danh, lưu trữ an toàn) và bảo mật.\n- Tránh ép buộc: tham gia không được ảnh hưởng đến điểm số hoặc quan hệ thầy–trò.",
+   "examples": [
+    "Consent form template (Vietnamese) / Mẫu biểu mẫu đồng ý (tiếng Việt)",
+    "Data management plan: encrypted USB, retained 3 years then destroyed / Kế hoạch quản lý dữ liệu: USB mã hóa, lưu 3 năm rồi hủy"
+   ]
+  },
+  {
+   "h_en": "5. Writing a research plan",
+   "h_vi": "5. Viết kế hoạch nghiên cứu",
+   "en": "A concise research plan (often 1,500–2,000 words for a term paper) links every element:\n1. **Title** — informative, mentions design (e.g., *A mixed-methods study of…*).\n2. **Background & rationale** — 2–3 key citations, clear gap statement.\n3. **Research question(s)** — primary and, if needed, sub-questions.\n4. **Design & methodology** — paradigm, participants, sampling, instruments, procedure, analysis.\n5. **Ethical considerations** — consent, anonymity, risk mitigation.\n6. **Timeline** — Gantt chart or table with milestones.\n7. **References** — APA 7th edition.\n\nTip: Write the RQs first; every subsequent section must answer *how this helps answer the RQs*.",
+   "vi": "Một kế hoạch nghiên cứu súc tích (thường 1.500–2.000 từ cho bài tập học kỳ) liên kết mọi yếu tố:\n1. **Tên đề tài** — mang thông tin, nhắc đến thiết kế (ví dụ: *Nghiên cứu phương pháp混 hợp về…*).\n2. **Cơ sở & lý do** — 2–3 trích dẫn then chốt, nêu rõ khoảng trống.\n3. **Câu hỏi nghiên cứu** — chính và, nếu cần, câu hỏi phụ.\n4. **Thiết kế & phương pháp** — mô hình, đối tượng, lấy mẫu, công cụ, quy trình, phân tích.\n5. **Xem xét đạo đức** — đồng ý, ẩn danh, giảm thiểu rủi ro.\n6. **Thời gian biểu** — biểu đồ Gantt hoặc bảng mốc.\n7. **Tài liệu tham khảo** — APA phiên bản 7.\n\nMẹo: Viết RQ trước; mọi phần sau phải trả lời *cái này giúp trả lời RQ như thế nào*.",
+   "examples": [
+    "RQ → Design mapping table / Bảng ánh xạ RQ – Thiết kế"
+   ]
+  }
+ ],
+ "table": {
+  "caption": "Matching research questions to designs / Phù hợp câu hỏi nghiên cứu với thiết kế",
+  "head": [
+   "Research question type / Loại câu hỏi",
+   "Suggested design / Thiết kế gợi ý",
+   "Typical data / Dữ liệu điển hình"
+  ],
+  "rows": [
+   [
+    "Effect / difference (Does X cause Y?) / Tác động/khác biệt (X có gây Y?)",
+    "Quasi-experiment / Thực nghiệm giả",
+    "Pre/post test scores / Điểm tiền/hậu kiểm tra"
+   ],
+   [
+    "Relationship / prediction / Mối quan hệ/dự đoán",
+    "Correlational survey / Khảo sát tương quan",
+    "Questionnaire scales / Thang đo hỏi卷"
+   ],
+   [
+    "Lived experience / meaning / Trải nghiệm sống/ý nghĩa",
+    "Phenomenology / case study / Hiện tượng học/trường hợp",
+    "In-depth interviews / Phỏng vấn sâu"
+   ],
+   [
+    "Process / interaction over time / Quá trình/tương tác theo thời gian",
+    "Ethnography / action research / Dân tộc học/nghiên cứu hành động",
+    "Observation field notes / Ghi chép quan sát"
+   ],
+   [
+    "Both breadth and depth / Cả rộng và sâu",
+    "Mixed methods (explanatory sequential) / Phương pháp混 hợp (tuần tự giải thích)",
+    "Questionnaire + interview / Hỏi卷 + phỏng vấn"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "Vietnamese MOET Circular 07/2021 requires master’s theses in education to include an explicit ethical clearance statement. Pre-service teachers should request a review from their faculty ethics committee at least 4 weeks before data collection.",
+   "vi": "Thông tư 07/2021 của Bộ GD&ĐT yêu cầu luận văn thạc sĩ ngành giáo dục phải có tuyên bố xét duyệt đạo đức rõ ràng. Sinh viên sư phạm nên yêu cầu hội đồng đạo đức khoa xem xét trước thu thập dữ liệu ít nhất 4 tuần."
+  },
+  {
+   "en": "Large class sizes (40–50 students) in many Vietnamese schools make individual interviews time-consuming. Consider focus groups (4–6 students) or written reflective journals as efficient qualitative alternatives.",
+   "vi": "Lớp học đông (40–50 học sinh) phổ biến ở nhiều trường Việt Nam khiến phỏng vấn cá nhân tốn nhiều thời gian. Cân nhắc nhóm thảo luận (4–6 học sinh) hoặc nhật ký phản biện viết tay làm phương án định tính hiệu quả hơn."
+  },
+  {
+   "en": "National curriculum reform (Chương trình GDPT 2018) emphasizes competence-based assessment. Research questions aligned with this reform (e.g., *How does project-based assessment affect speaking competence?*) are more likely to receive school approval and funding.",
+   "vi": "Cải cách chương trình GDPT 2018 nhấn mạnh đánh giá theo năng lực. Các câu hỏi nghiên cứu gắn với cải cách này (ví dụ: *Đánh giá dựa trên dự án ảnh hưởng đến năng lực nói như thế nào?*) dễ được trường chấp thuận và tài trợ."
+  },
+  {
+   "en": "Internet access varies across regions. Online questionnaires (Google Forms, Microsoft Forms) work well in urban schools but may exclude rural participants. Always pilot the instrument in the target context.",
+   "vi": "Truy cập Internet khác nhau giữa các vùng. Hỏi卷 trực tuyến (Google Forms, Microsoft Forms) hiệu quả ở trường thành phố nhưng có thể loại trừ người tham gia vùng nông thôn. Luôn thử nghiệm công cụ trong bối cảnh mục tiêu."
+  }
+ ],
+ "terms": [
+  {
+   "en": "research question (RQ)",
+   "vi": "câu hỏi nghiên cứu",
+   "def": "a clear, focused, and researchable question that guides a study"
+  },
+  {
+   "en": "quasi-experiment",
+   "vi": "thực nghiệm giả",
+   "def": "a design with pre/post tests and comparison groups but no random assignment"
+  },
+  {
+   "en": "mixed methods",
+   "vi": "phương pháp混 hợp",
+   "def": "research that integrates quantitative and qualitative strands"
+  },
+  {
+   "en": "triangulation",
+   "vi": "tam giác hóa",
+   "def": "using multiple data sources or methods to cross-check findings"
+  },
+  {
+   "en": "informed consent",
+   "vi": "đồng ý có thông tin",
+   "def": "participants’ voluntary agreement after understanding purpose, procedures, risks"
+  },
+  {
+   "en": "credibility",
+   "vi": "tin cậy (định tính)",
+   "def": "confidence that qualitative findings accurately represent participants’ views"
+  },
+  {
+   "en": "dependability",
+   "vi": "độ phụ thuộc",
+   "def": "consistency of qualitative findings over time and conditions"
+  },
+  {
+   "en": "reflexive journal",
+   "vi": "nhật ký phản biện",
+   "def": "researcher’s ongoing record of decisions, biases, and reflections"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following best describes a good research question according to Dörnyei (2007)?",
+   "options": [
+    "Broad enough to cover many topics",
+    "Researchable, specific, and significant",
+    "Answerable with yes or no only",
+    "Based solely on personal opinion"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Dörnyei lists three criteria: researchable, specific, and significant.",
+    "vi": "Dörnyei nêu ba tiêu chí: có thể nghiên cứu, cụ thể, và có ý nghĩa."
+   }
+  },
+  {
+   "q": "A study that collects test scores from two intact classes, gives one class a new teaching technique, and compares post-test results uses which design?",
+   "options": [
+    "Correlational survey",
+    "Quasi-experiment",
+    "Phenomenology",
+    "Ethnography"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Intact groups with pre/post tests and an intervention but no random assignment define a quasi-experiment.",
+    "vi": "Nhóm nguyên vẹn với tiền/hậu kiểm tra và can thiệp nhưng không phân ngẫu nhiên xác định thực nghiệm giả."
+   }
+  },
+  {
+   "q": "In qualitative research, the term that parallels quantitative ‘reliability’ is:",
+   "options": [
+    "Credibility",
+    "Transferability",
+    "Dependability",
+    "Confirmability"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Dependability refers to the consistency of qualitative findings across time and conditions.",
+    "vi": "Độ phụ thuộc đề cập đến sự nhất quán của kết quả định tính theo thời gian và điều kiện."
+   }
+  },
+  {
+   "q": "What is the main purpose of member-checking in qualitative research?",
+   "options": [
+    "To increase the sample size",
+    "To verify that transcripts reflect participants’ views",
+    "To obtain statistical significance",
+    "To reduce the number of interviews"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Member-checking involves returning transcripts to participants for confirmation, enhancing credibility.",
+    "vi": "Kiểm tra thành viên là trả bản ghi cho người tham gia xác nhận, tăng cường độ tin cậy."
+   }
+  },
+  {
+   "q": "A researcher gives a questionnaire to 200 teachers, then interviews 10 of them to explain the survey results. This mixed-methods design is called:",
+   "options": [
+    "Convergent parallel",
+    "Explanatory sequential",
+    "Exploratory sequential",
+    "Embedded"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Quantitative first, then qualitative to explain the quantitative results = explanatory sequential.",
+    "vi": "Định lượng trước, sau đó định tính để giải thích kết quả định lượng = tuần tự giải thích."
+   }
+  },
+  {
+   "q": "According to Vietnamese MOET Circular 07/2021, what must a master’s thesis in education include?",
+   "options": [
+    "A statement of ethical clearance",
+    "A published journal article",
+    "A minimum of 100 participants",
+    "A comparison with international data"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "The circular explicitly requires an ethical clearance statement for education theses.",
+    "vi": "Thông tư yêu cầu rõ ràng tuyên bố xét duyệt đạo đức cho luận văn ngành giáo dục."
+   }
+  },
+  {
+   "q": "Which sampling method is most appropriate for a case study of one teacher’s feedback practices?",
+   "options": [
+    "Simple random sampling",
+    "Stratified sampling",
+    "Purposive sampling",
+    "Cluster sampling"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Case studies use purposive sampling to select information-rich cases.",
+    "vi": "Nghiên cứu trường hợp dùng lấy mẫu có mục đích để chọn trường hợp giàu thông tin."
+   }
+  },
+  {
+   "q": "A pre-service teacher wants to study how rural students experience online learning. Which data collection method is LEAST suitable given potential internet access issues?",
+   "options": [
+    "Focus group discussion",
+    "Paper-based reflective journal",
+    "Online questionnaire via Google Forms",
+    "Face-to-face interview"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Online questionnaires require stable internet, which may be unavailable in rural areas.",
+    "vi": "Hỏi卷 trực tuyến cần Internet ổn định, có thể không có ở vùng nông thôn."
+   }
+  }
+ ],
+ "refs": [
+  "Dörnyei, Z. (2007). *Research methods in applied linguistics*. Oxford University Press.",
+  "Burns, A. (2010). *Doing action research in English language teaching: A guide for practitioners*. Routledge.",
+  "Onwuegbuzie, A. J., & Johnson, R. B. (2006). The validity issue in mixed research. *Research in the Schools*, 13(1), 48–63.",
+  "Creswell, J. W., & Creswell, J. D. (2018). *Research design: Qualitative, quantitative, and mixed methods approaches* (5th ed.). SAGE.",
+  "Ministry of Education and Training (Vietnam). (2021). *Circular 07/2021/TT-BGDĐT on regulations for master’s and doctoral training*."
+ ]
+}

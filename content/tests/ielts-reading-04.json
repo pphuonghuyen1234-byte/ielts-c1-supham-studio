@@ -1,0 +1,546 @@
+{
+ "id": "ielts-reading-04",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 04",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The craft of dry stone walling",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Across the uplands of Britain, Ireland, and across large parts of the Mediterranean, the landscape is criss-crossed by miles of stone barriers that have stood for centuries without a single drop of cement or mortar. This ancient technique, known as dry stone walling, relies entirely on gravity, friction, and the careful selection and placement of raw stone. Far from being crude piles of rock, these walls are sophisticated structures built according to principles refined over thousands of years."
+     },
+     {
+      "label": "",
+      "text": "Archaeological evidence suggests that dry stone construction dates back to the Neolithic period. Early farming communities cleared surface rocks from their fields to prepare soil for crops and livestock, and using these rocks to enclose land was a natural solution. In Scotland, the famous prehistoric village of Skara Brae features stone walls dating back to around 3100 BCE. Later, during the Enclosure Acts of the eighteenth and nineteenth centuries in Britain, hundreds of thousands of miles of dry stone walls were erected across common land, giving the countryside much of the patchwork appearance visible today."
+     },
+     {
+      "label": "",
+      "text": "Although styles vary depending on the local geology—from the flat limestone slabs of northern England to rounded granite boulders in the west—the basic engineering of a traditional dry stone wall remains consistent. Builders begin by digging a shallow trench, known as the foundation, which provides a level base. The largest stones, termed 'foundation stones', are laid first. Above these, the wall rises in two distinct outer faces that gradually taper inwards towards the top, a design feature called the 'batter'."
+     },
+     {
+      "label": "",
+      "text": "The hollow space between the two outer faces is not left empty; instead, it is packed tightly with smaller fragments called 'hearting'. These small stones lock the larger stones together and distribute pressure evenly throughout the structure. Crucially, dry stone walls also incorporate 'through stones'—long rocks that stretch right across the width of the wall at regular intervals, tying the two sides together and preventing them from bulging outward under pressure. Finally, the top is finished with a layer of upright or angled stones known as 'copestones', which deter sheep from jumping over and protect the hearting below from heavy rain."
+     },
+     {
+      "label": "",
+      "text": "Unlike modern brick walls held together with mortar, dry stone walls possess remarkable flexibility. When ground beneath them shifts due to winter frost or seismic movement, the wall can settle and flex without cracking. Furthermore, because there is no mortar blocking the joints, water drains freely through the gaps, preventing the hydrostatic pressure that often causes solid masonry walls to collapse during storms. Well-maintained dry stone walls can easily endure for several centuries."
+     },
+     {
+      "label": "",
+      "text": "Beyond their agricultural purpose as livestock boundaries, dry stone walls play an important ecological role. The multitude of micro-crevices within the wall creates a microclimate that shelters lizards, mice, frogs, and diverse insect species. Birds such as wheatears and wrens frequently nest in the cavities, while mosses, lichens, and ferns flourish on the sheltered surfaces. In intensively farmed agricultural regions, these walls function as vital wildlife corridors, allowing creatures to move safely between fragmented habitats."
+     },
+     {
+      "label": "",
+      "text": "In recent decades, however, the craft faced serious decline. The mechanised installation of wire fences, which are far cheaper and quicker to erect, led many landowners to abandon wall maintenance. In response, heritage organisations have established formal training certifications and preservation societies to keep the traditional skills alive. In 2018, UNESCO inscribed the art of dry stone walling on the Representative List of the Intangible Cultural Heritage of Humanity, recognising its global cultural significance. Today, a new generation of craftspeople is discovering that this ancient, sustainable method of building remains one of the most durable and environmentally sound techniques ever devised."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Dry stone walling requires builders to use a special type of cement.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states that the technique 'relies entirely on gravity, friction, and the careful selection and placement of raw stone' and stands 'without a single drop of cement or mortar'. (Kỹ thuật này hoàn toàn không dùng xi măng hay vữa.)"
+       },
+       {
+        "n": 2,
+        "q": "Early farmers originally gathered stones because they wanted to build decorative walls.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 explains that farmers 'cleared surface rocks from their fields to prepare soil for crops and livestock', not for decoration. (Nông dân ban đầu dọn đá để dọn đất trồng trọt và chăn nuôi.)"
+       },
+       {
+        "n": 3,
+        "q": "The stone walls at Skara Brae are older than those built during the Enclosure Acts.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 states Skara Brae dates to 'around 3100 BCE', whereas the Enclosure Acts took place in the 'eighteenth and nineteenth centuries'. (Tường đá ở Skara Brae có niên đại từ khoảng 3100 TCN, lâu đời hơn nhiều so với thời kỳ Enclosure Acts.)"
+       },
+       {
+        "n": 4,
+        "q": "Limestone produces stronger walls than granite boulders.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions both 'limestone slabs' and 'granite boulders' as examples of local geology, but does not compare their strength. (Bài đọc không so sánh độ bền giữa đá vôi và đá hoa cương.)"
+       },
+       {
+        "n": 5,
+        "q": "Movement of the ground typically causes dry stone walls to crack.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5 says when ground shifts, 'the wall can settle and flex without cracking'. (Tường đá khô có thể lún và uốn cong mà không bị nứt.)"
+       },
+       {
+        "n": 6,
+        "q": "Dry stone walls help animals travel safely across farmland.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6 states that 'these walls function as vital wildlife corridors, allowing creatures to move safely between fragmented habitats'. (Các bức tường này hoạt động như hành lang sinh thái giúp động vật di chuyển an toàn.)"
+       },
+       {
+        "n": 7,
+        "q": "Wire fencing takes longer to put up than building a dry stone wall.",
+        "answer": "FALSE",
+        "explain": "Paragraph 7 notes that wire fences 'are far cheaper and quicker to erect'. (Hàng rào dây thép rẻ hơn và dựng nhanh hơn nhiều so với tường đá.)"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "A shallow trench is dug to create a flat ________ for the construction.",
+        "answer": [
+         "base"
+        ],
+        "explain": "Paragraph 3: 'digging a shallow trench, known as the foundation, which provides a level base'."
+       },
+       {
+        "n": 9,
+        "q": "The two outer walls are built with an inward slope known as the ________.",
+        "answer": [
+         "batter"
+        ],
+        "explain": "Paragraph 3: 'two distinct outer faces that gradually taper inwards towards the top, a design feature called the \"batter\"'."
+       },
+       {
+        "n": 10,
+        "q": "The internal cavity is filled with stone pieces called ________ to bond the structure.",
+        "answer": [
+         "hearting"
+        ],
+        "explain": "Paragraph 4: 'packed tightly with smaller fragments called \"hearting\"'."
+       },
+       {
+        "n": 11,
+        "q": "Long stones prevent the two outer sides from developing a ________.",
+        "answer": [
+         "bulge",
+         "bulging"
+        ],
+        "explain": "Paragraph 4: 'tying the two sides together and preventing them from bulging outward under pressure'."
+       },
+       {
+        "n": 12,
+        "q": "The upper surface of the wall is protected from ________ by copestones.",
+        "answer": [
+         "rain"
+        ],
+        "explain": "Paragraph 4: 'protect the hearting below from heavy rain'."
+       },
+       {
+        "n": 13,
+        "q": "In 2018, the international value of dry stone walling was acknowledged by ________.",
+        "answer": [
+         "UNESCO"
+        ],
+        "explain": "Paragraph 7: 'In 2018, UNESCO inscribed the art of dry stone walling on the Representative List of the Intangible Cultural Heritage of Humanity'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Nature's architects: how beavers reshape river ecosystems",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few creatures alter their physical surroundings as profoundly as the beaver. Armed with powerful jaws and self-sharpening orange teeth coated in iron-rich enamel, these semi-aquatic rodents can topple mature willow and birch trees within hours. Once a tree is felled, beavers cut the branches into manageable sections and drag them into streams. There, using a mixture of timber, stones, and river mud, they construct sturdy dams that transform flowing waterways into tranquil ponds. While human observers historically viewed this behaviour as destructive to forests and waterways, modern ecologists increasingly see beavers as essential environmental engineers."
+     },
+     {
+      "label": "B",
+      "text": "The primary motive behind a beaver's dam-building is personal safety. On dry land, beavers are awkward, waddling targets for predators like wolves, bears, and coyotes. In deep water, however, they are agile and swift swimmers. By raising water levels through dam construction, beavers create a secure aquatic moat surrounding their lodge—a domed shelter constructed from sticks and mud with underwater entrances. This deep water also ensures that the lodge entrances do not freeze over during harsh winters, allowing the family to access their submerged cache of edible branches stored beneath the ice."
+     },
+     {
+      "label": "C",
+      "text": "The hydrological changes triggered by beaver dams extend far beyond the immediate pond. Conventional streams often flow rapidly, scouring riverbeds and carrying valuable topsoil downstream into lakes or oceans. When a beaver dam interrupts this flow, the velocity of the water drops abruptly. Suspended sediments settle onto the stream bed, trapping nutrient-rich organic matter and filtering harmful agricultural pollutants such as nitrogen and phosphorus. Studies have demonstrated that streams modified by beaver activity carry significantly clearer and cleaner water downstream than unrestrained rivers."
+     },
+     {
+      "label": "D",
+      "text": "Moreover, beaver wetlands act as natural sponges that buffer landscapes against climate extremes. During periods of torrential rainfall, the complex network of ponds and interconnected canals absorbs surplus runoff, flattening flood peaks and shielding settlements downstream from severe inundation. Conversely, during summer droughts, the water stored in beaver ponds and the saturated ground around them is released slowly into the stream network. While adjacent grasslands dry out and turn brown, beaver-managed river valleys stay green and moist, serving as natural firebreaks during devastating wildfires."
+     },
+     {
+      "label": "E",
+      "text": "The ecological ripple effects of these altered waterways are enormous. As sunlight reaches the newly opened water surface where dense forest canopies once blocked light, aquatic vegetation proliferates. Invertebrates like dragonflies and water beetles thrive in the still waters, attracting diverse amphibian and fish populations. Contrary to the traditional belief held by some anglers that beaver dams block migrating fish, research shows that juvenile salmon and trout frequently seek out beaver ponds because the slower currents and abundant food provide ideal nursery conditions. Waterfowl, otters, and moose are also drawn to these productive habitats."
+     },
+     {
+      "label": "F",
+      "text": "Despite these ecological benefits, the relationship between beavers and humans has long been fraught with conflict. European beavers were hunted almost to extinction by the early twentieth century for their dense, waterproof fur and for castoreum, an aromatic secretion used in perfumes and traditional medicine. In North America, centuries of intensive trapping similarly devastated populations. Even today, when beavers return to populated valleys, their activities can bring headaches for landowners. Beaver dams occasionally flood access roads, drown commercial timber stands, or clog drainage pipes beneath railway tracks."
+     },
+     {
+      "label": "G",
+      "text": "Rather than resorting to lethal eradication, modern wildlife managers are pioneering non-destructive solutions to coexist with the rodents. Inexpensive mechanical devices known as 'beaver deceivers' or flow levelers can be inserted through dams. These submerged plastic pipes quietly regulate water levels without creating the sound of rushing water, which is the primary auditory cue that triggers beavers to build their dams higher. Rewilding initiatives in the UK and Europe have reintroduced beavers into fenced reserves and open river catchments with remarkable success, proving that tolerating nature's architects can restore biodiversity and resilience to degraded landscapes."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A defence against predators and winter cold"
+       },
+       {
+        "key": "ii",
+        "text": "Conflict and commercial exploitation throughout history"
+       },
+       {
+        "key": "iii",
+        "text": "How beavers physically reshape their environment"
+       },
+       {
+        "key": "iv",
+        "text": "Innovative methods for peaceful coexistence"
+       },
+       {
+        "key": "v",
+        "text": "A wider variety of plants and wildlife supported by wetlands"
+       },
+       {
+        "key": "vi",
+        "text": "Trapping methods used in North America"
+       },
+       {
+        "key": "vii",
+        "text": "Regulating water quality and retaining sediment"
+       },
+       {
+        "key": "viii",
+        "text": "Protection against both flooding and dry spells"
+       },
+       {
+        "key": "ix",
+        "text": "Economic costs of rebuilding damaged infrastructure"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "Paragraph A details how beavers cut down trees, use timber, stones, and mud to build dams, and physically change flowing waterways into ponds. Heading iii matches this. (Mô tả cách hải ly dùng răng cưa đổ cây và xây đập làm thay đổi dòng nước.)"
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B explains that beavers build dams for 'personal safety' against predators (wolves, bears, coyotes) and to prevent entrances from freezing in harsh winters. Heading i is the correct heading. (Giải thích đập nước giúp hải ly tránh thú săn mồi và ngăn đóng băng lối vào trong mùa đông.)"
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "explain": "Paragraph C describes how beaver dams slow down water velocity, settle suspended sediment, and filter agricultural pollutants, resulting in cleaner water. Heading vii matches. (Lắng đọng trầm tích và lọc chất ô nhiễm, cải thiện chất lượng nước.)"
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "viii",
+        "explain": "Paragraph D explains how beaver wetlands absorb flood runoff during heavy rain and release water slowly during droughts, also acting as firebreaks. Heading viii fits perfectly. (Đóng vai trò điều tiết, chống lũ lụt vào mùa mưa và chống hạn hán vào mùa khô.)"
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E details the abundance of vegetation, insects, fish (like salmon and trout), waterfowl, otters, and moose supported by beaver ponds. Heading v matches. (Sự phong phú của thảm thực vật, côn trùng, cá và động vật hoang dã.)"
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "ii",
+        "explain": "Paragraph F discusses how beavers were hunted nearly to extinction for fur and castoreum, and modern conflicts with flooded roads and fields. Heading ii matches. (Xung đột với con người và việc bị săn bắt cạn kiệt trong lịch sử.)"
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "iv",
+        "explain": "Paragraph G discusses non-lethal management solutions like 'beaver deceivers' and rewilding initiatives allowing coexistence. Heading iv matches. (Giải pháp hòa bình, không tiêu diệt hải ly như ống điều tiết lưu lượng và tái thả.)"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "According to paragraph B, why do beavers build their lodges with underwater entrances?",
+        "options": [
+         "To keep their food supply dry and warm",
+         "To protect themselves and access food beneath the ice",
+         "To allow river sediment to enter the lodge",
+         "To prevent predators from swimming into the pond"
+        ],
+        "answer": "B",
+        "explain": "Paragraph B states that deep water creates a 'secure aquatic moat' against predators and 'ensures that the lodge entrances do not freeze over during harsh winters, allowing the family to access their submerged cache of edible branches'. (Giúp bảo vệ an toàn và giúp tiếp cận nguồn thức ăn dưới băng.)"
+       },
+       {
+        "n": 22,
+        "q": "What effect do beaver ponds have on young salmon and trout?",
+        "options": [
+         "They trap the fish and prevent them from migrating.",
+         "They increase water flow, making swimming easier for fish.",
+         "They offer ideal nursery conditions with slower water and plentiful food.",
+         "They make young fish more vulnerable to land predators."
+        ],
+        "answer": "C",
+        "explain": "Paragraph E states that 'juvenile salmon and trout frequently seek out beaver ponds because the slower currents and abundant food provide ideal nursery conditions'. (Đem lại điều kiện lý tưởng để cá non lớn lên nhờ dòng chảy chậm và thức ăn dồi dào.)"
+       },
+       {
+        "n": 23,
+        "q": "What triggers beavers to build their dams higher?",
+        "options": [
+         "The sound of running water",
+         "The sight of rising water levels",
+         "The presence of artificial plastic pipes",
+         "The temperature drop in autumn"
+        ],
+        "answer": "A",
+        "explain": "Paragraph G mentions that 'the sound of rushing water... is the primary auditory cue that triggers beavers to build their dams higher'. (Tiếng nước chảy róc rách là tín hiệu âm thanh chính kích thích hải ly đắp đập cao hơn.)"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "Historically, beavers were heavily hunted for their waterproof pelts and for **(24)**, a substance used in perfumery and medicine. When populations recover, their building work can cause problems by flooding farmland and blocking **(25)** under transport lines. To manage this without killing the animals, experts use devices with submerged **(26)** that silently control water height.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "castoreum"
+        ],
+        "explain": "Paragraph F: 'hunted almost to extinction... for castoreum, an aromatic secretion used in perfumes and traditional medicine'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "pipes"
+        ],
+        "explain": "Paragraph F: 'or clog drainage pipes beneath railway tracks'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "pipes"
+        ],
+        "explain": "Paragraph G: 'These submerged plastic pipes quietly regulate water levels without creating the sound of rushing water'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The psychology of waiting: why standing in line affects our minds",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Whether waiting at an airport security checkpoint, lingering in a supermarket checkout, or holding for customer service on a telephone line, queuing is an unavoidable ritual of contemporary life. In the United States alone, sociologists calculate that citizens spend roughly thirty-seven billion hours each year waiting in line. Yet our emotional reaction to queuing is rarely determined by the objective duration measured on a stopwatch. Rather, psychological research shows that how we perceive time while waiting is largely shaped by mental expectations, fairness, and the management of unoccupied attention."
+     },
+     {
+      "label": "",
+      "text": "A foundational concept in queue management is that unoccupied time feels longer than occupied time. In the mid-twentieth century, executives at a major high-rise office building in Manhattan were inundated with tenant complaints regarding intolerable delays waiting for lifts. Engineers initially attempted to resolve the issue by speeding up the motor mechanics, but mechanical upgrades proved prohibitively expensive and technically limited. Management subsequently took the advice of an industrial psychologist who suggested installing full-length mirrors beside the elevator banks. The complaints vanished almost immediately. Tenants were not actually waiting any less time; they were simply distracted by adjusting their clothing, checking their hair, or glancing discreetly at fellow passengers."
+     },
+     {
+      "label": "",
+      "text": "This principle applies broadly across commercial environments. Theme parks have elevated the diversion of waiting customers to an art form. Disney theme parks design elaborate serpentine pathways adorned with interactive exhibits, video previews, and ambient sound effects that conceal the true length of the queue. By partitioning a massive queue into small visual segments and engaging guests' sensory attention, visitors perceive the overall waiting period as substantially shorter than it actually is. Similarly, restaurants distribute vibrating buzzers that allow diners to browse nearby shops rather than standing rigidly at the host stand."
+     },
+     {
+      "label": "",
+      "text": "Another psychological trigger is the anxiety of unexplained delays. Studies conducted by David Maister, a former Harvard Business School professor, demonstrated that an unexplained wait feels significantly longer than an explained wait. When passengers are trapped on an airport tarmac without communication from the pilot, frustration escalates rapidly because passengers imagine catastrophic mechanical failures or severe scheduling incompetence. However, when the flight crew simply announces that the delay is due to de-icing or luggage transfer, passengers relax. Even if the duration remains identical, knowing the reason restores a sense of predictability and psychological control."
+     },
+     {
+      "label": "",
+      "text": "Uncertainty also distorts perception in customer service interactions. In retail queues, providing an estimated waiting time often leads to greater customer satisfaction than providing no estimate at all, even when the wait is extended. Interestingly, companies frequently exploit this dynamic through strategic under-promising. Ride-hailing apps and delivery services often quote arrival estimates that are deliberately inflated by two or three minutes. When a driver arrives in four minutes instead of the predicted seven, customers experience a surge of pleasure—a psychological phenomenon known as an 'expectancy violation' where the outcome surpasses the initial prediction."
+     },
+     {
+      "label": "",
+      "text": "Perhaps the most emotionally volatile element of queuing is the perception of fairness. Humans possess an innate sensitivity to distributive justice, and in Western queue etiquette, the core rule is 'first come, first served'. When a person who arrived later is served before someone who arrived earlier, it triggers immediate indignation. Traditional multiple-line systems—such as those historically found in banks and post offices where customers pick an individual teller line—frequently violate this principle. If one customer in front of you undertakes an unusually complicated transaction, your line stalls while adjacent lines race forward. To eliminate this issue, many institutions have switched to a single serpentine queue feeding all service counters. Although the snake line may look intimidatingly long, it guarantees strict fairness: whoever arrives first is always served next."
+     },
+     {
+      "label": "",
+      "text": "Finally, the ending of an experience exerts a disproportionate influence on our retrospective evaluation. Nobel laureate Daniel Kahneman identified the 'peak-end rule', which posits that people judge an experience primarily by how it felt at its most intense point (the peak) and at its conclusion (the end), rather than the total sum of every moment. In queuing, a long delay followed by a cheerful, exceptionally efficient final transaction leaves a warm impression, whereas a relatively brief queue concluded by an unhelpful, rude clerk stains the entire memory. Smart service providers increasingly recognise that perfecting the final interaction can effectively erase the frustration of the wait that preceded it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The emotional discomfort of waiting is determined solely by the exact amount of time spent.",
+        "answer": "NO",
+        "explain": "Paragraph 1 states that emotional reaction 'is rarely determined by the objective duration measured on a stopwatch' and is largely shaped by mental factors. (Cảm xúc không đơn thuần do thời gian khách quan quyết định.)"
+       },
+       {
+        "n": 28,
+        "q": "Speeding up the elevators in the Manhattan building solved the tenant complaints.",
+        "answer": "NO",
+        "explain": "Paragraph 2 states that speeding up motor mechanics was 'prohibitively expensive and technically limited', and it was the mirrors that made complaints vanish. (Tăng tốc thang máy quá đắt đỏ và bị giới hạn kỹ thuật; gương mới là giải pháp.)"
+       },
+       {
+        "n": 29,
+        "q": "Disney theme parks intentionally hide the total length of lines from their visitors.",
+        "answer": "YES",
+        "explain": "Paragraph 3 notes Disney designs pathways with exhibits and sound effects that 'conceal the true length of the queue'. (Công viên Disney thiết kế đường đi để che giấu chiều dài thực của hàng chờ.)"
+       },
+       {
+        "n": 30,
+        "q": "Airline pilots should avoid explaining delays to keep passengers from worrying.",
+        "answer": "NO",
+        "explain": "Paragraph 4 explains that unexplained delays cause frustration and when the crew announces the reason, 'passengers relax'. The writer advocates explaining delays. (Không giải thích làm hành khách hoang mang hơn; phi hành đoàn nên giải thích lý do.)"
+       },
+       {
+        "n": 31,
+        "q": "Delivery apps lose money when their drivers arrive earlier than scheduled.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 mentions drivers arriving early produces customer pleasure, but says nothing about whether companies lose money. (Bài đọc không đề cập đến việc ứng dụng có bị tổn thất tài chính khi tài xế đến sớm hay không.)"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "distract people by filling their idle attention."
+       },
+       {
+        "key": "B",
+        "text": "ensure that the sequence of arrival is respected."
+       },
+       {
+        "key": "C",
+        "text": "create customer satisfaction by beating an initial prediction."
+       },
+       {
+        "key": "D",
+        "text": "reduce the mechanical maintenance needed for elevators."
+       },
+       {
+        "key": "E",
+        "text": "cause passengers to worry about severe equipment problems."
+       },
+       {
+        "key": "F",
+        "text": "force people to wait outside the commercial building."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Installing mirrors next to elevator banks served to",
+        "answer": "A",
+        "explain": "Paragraph 2: tenants were distracted by checking clothing and hair: 'unoccupied time feels longer than occupied time'. (Chiếc gương giúp phân tán sự chú ý khi chờ đợi.)"
+       },
+       {
+        "n": 33,
+        "q": "Unexplained delays during airplane flights tend to",
+        "answer": "E",
+        "explain": "Paragraph 4: when delays are unexplained, 'passengers imagine catastrophic mechanical failures or severe scheduling incompetence'. (Trì hoãn không rõ nguyên nhân khiến khách lo lắng về sự cố kỹ thuật.)"
+       },
+       {
+        "n": 34,
+        "q": "Deliberately overestimating waiting times allows companies to",
+        "answer": "C",
+        "explain": "Paragraph 5: quoting inflated arrival estimates allows the arrival to surpass expectations: 'an \"expectancy violation\" where the outcome surpasses the initial prediction'. (Dự báo thời gian chờ dài hơn thực tế giúp tạo bất ngờ tích cực cho khách.)"
+       },
+       {
+        "n": 35,
+        "q": "Single serpentine queues are effective because they",
+        "answer": "B",
+        "explain": "Paragraph 6: single serpentine queues guarantee strict fairness: 'whoever arrives first is always served next'. (Hàng chờ uốn lượn đơn đảm bảo ai đến trước sẽ được phục vụ trước.)"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "The example of the Manhattan office building demonstrates that",
+        "options": [
+         "expensive technical solutions are always the most effective.",
+         "occupying people's attention can alter their perception of time.",
+         "elevator mechanics have not evolved since the mid-twentieth century.",
+         "tenants frequently file unjustified complaints."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 2 illustrates that 'unoccupied time feels longer than occupied time' and putting up mirrors altered perception without reducing actual wait time. (Lấp đầy sự chú ý làm thay đổi cảm nhận về thời gian.)"
+       },
+       {
+        "n": 37,
+        "q": "Why do theme parks divide long lines into smaller sections?",
+        "options": [
+         "To allow emergency staff to navigate through crowds",
+         "To prevent people from interacting with each other",
+         "To make visitors feel the line is moving and less daunting",
+         "To charge different admission fees along the route"
+        ],
+        "answer": "C",
+        "explain": "Paragraph 3 explains that by 'partitioning a massive queue into small visual segments and engaging guests' sensory attention, visitors perceive the overall waiting period as substantially shorter'. (Chia nhỏ hàng đợi và tạo hoạt động giúp khách cảm thấy chờ ít hơn.)"
+       },
+       {
+        "n": 38,
+        "q": "According to paragraph 6, why do people find traditional multiple-line queues frustrating?",
+        "options": [
+         "They take up more physical space than single lines.",
+         "Tellers work slower when being watched by a queue.",
+         "People who arrived later can end up being served earlier.",
+         "Customers are prevented from choosing their preferred counter."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 explains that in multiple lines, if one line stalls, adjacent lines race forward, violating the 'first come, first served' rule so that a person arriving later is served first. (Người đến sau có thể được phục vụ trước nếu các hàng bên cạnh di chuyển nhanh hơn.)"
+       },
+       {
+        "n": 39,
+        "q": "The 'peak-end rule' implies that customers evaluate a waiting experience based on",
+        "options": [
+         "the total number of minutes spent in the building.",
+         "the most intense moment and the way the interaction concludes.",
+         "how polite the staff were during the middle of the wait.",
+         "the financial compensation they receive afterwards."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 7 defines the peak-end rule: people judge an experience 'primarily by how it felt at its most intense point (the peak) and at its conclusion (the end)'. (Quy tắc đỉnh - kết: đánh giá dựa trên thời điểm gay cấn nhất và cái kết của trải nghiệm.)"
+       },
+       {
+        "n": 40,
+        "q": "What is the primary message of the writer in Passage 3?",
+        "options": [
+         "Modern technology has completely eliminated waiting lines in cities.",
+         "Customer satisfaction depends more on queue psychology than actual clock time.",
+         "Companies should always invest in speeding up mechanical service systems.",
+         "Customers prefer completely empty waiting rooms with minimal decoration."
+        ],
+        "answer": "B",
+        "explain": "Throughout the passage, the writer shows that managing expectations, fairness, and attention is far more important than actual duration. (Sự hài lòng của khách hàng phụ thuộc vào tâm lý chờ đợi hơn là thời gian thực tế.)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

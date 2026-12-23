@@ -1,0 +1,1504 @@
+{
+ "id": "ielts-full-04",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 04",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A student club coordinator phones Cairnview Eco-Lodge to book a weekend retreat.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good afternoon, Cairnview Eco-Lodge. How may I help you?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "Hello. I'm calling on behalf of the university hiking club. We'd like to book a weekend retreat for our members this autumn."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Certainly. Let me take a few details for the booking enquiry. Could I have your full name, please?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "Yes, it's Callum Bramwell."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Could you spell your surname for me?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "Of course. B, R, A, M, W, E, double L. Bramwell."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thank you, Mr Bramwell. And what's the best postal address for the confirmation letter?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "That's 28 Oakfield Avenue. Let me spell Oakfield: O, A, K, F, I, E, L, D."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Got it. And the postcode?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "EH12 6NP."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Lovely. Now, how many people will be staying?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "Well, twenty-two people originally signed up, though four have had to pull out because of lab work, so it will be 18 of us altogether."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Right, eighteen. And which weekend were you hoping for?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "We were looking at the last weekend in September, if you're free."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "I'm afraid we're completely booked throughout September. Our next available arrival date for a group of your size is Friday the 16th of October."
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "Let me check our club calendar... yes, October works well, actually. Let's go with the 16th of October."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Excellent. For accommodation, we have a converted stone barn, which sleeps twelve, or our timber cabins, which can easily accommodate your whole group across three units."
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "Definitely the timber cabins then, since we'd prefer everyone to stay in the same type of accommodation."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Now, regarding the fee. Our standard weekend package with breakfast and evening meals is £1,600 for eighteen guests. However, university clubs qualify for a ten per cent discount, which brings the total down to £1,440."
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "That's very fair, thank you."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Do any of your members have dietary requirements? We get quite a few gluten-free requests."
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "No one is gluten-free this time, but we do have three members who require vegan meals."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Noted — three vegan. Will you need any meeting equipment? There's already a large whiteboard in the communal hall at no extra charge."
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "Oh, great. In that case, we'd just like to hire a projector for our Saturday evening talk on mountain safety."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "No problem, I'll reserve a projector for you. Lastly, will you need transport from the village? We normally collect guests from the ferry terminal rather than the train station, because the station is nearly forty minutes away."
+     },
+     {
+      "sp": "Callum",
+      "v": "m1",
+      "text": "The ferry terminal suits us perfectly — most of us are coming across on the afternoon boat. Thanks for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Cairnview Eco-Lodge — Group booking enquiry",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Callum ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "The surname is spelled out: B-R-A-M-W-E-double L."
+       },
+       {
+        "n": 2,
+        "q": "Address: 28 ________ Avenue",
+        "answer": [
+         "Oakfield"
+        ],
+        "explain": "The street name is spelled out: O-A-K-F-I-E-L-D."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "EH12 6NP",
+         "EH126NP"
+        ],
+        "explain": "Callum states the postcode clearly as 'EH12 6NP'."
+       },
+       {
+        "n": 4,
+        "q": "Number of guests: ________",
+        "answer": [
+         "18"
+        ],
+        "explain": "Twenty-two originally signed up, but four pulled out, leaving 18."
+       },
+       {
+        "n": 5,
+        "q": "Arrival date: 16th ________",
+        "answer": [
+         "October"
+        ],
+        "explain": "September is fully booked; the next available date is the 16th of October."
+       },
+       {
+        "n": 6,
+        "q": "Accommodation: ________",
+        "answer": [
+         "timber cabins"
+        ],
+        "explain": "The stone barn only sleeps twelve, so Callum chooses the timber cabins."
+       },
+       {
+        "n": 7,
+        "q": "Total discounted price: £________",
+        "answer": [
+         "1,440",
+         "1440"
+        ],
+        "explain": "£1,600 is the standard package price; the ten per cent student discount reduces it to £1,440."
+       },
+       {
+        "n": 8,
+        "q": "Special dietary requirement: three ________ meals",
+        "answer": [
+         "vegan"
+        ],
+        "explain": "Gluten-free is suggested by the receptionist but rejected; three members need vegan meals."
+       },
+       {
+        "n": 9,
+        "q": "Equipment to hire: a ________",
+        "answer": [
+         "projector"
+        ],
+        "explain": "The whiteboard is already included; they only need to hire a projector."
+       },
+       {
+        "n": 10,
+        "q": "Pick-up location: the ________",
+        "answer": [
+         "ferry terminal"
+        ],
+        "explain": "The lodge collects guests from the ferry terminal rather than the distant train station."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "The operations manager welcomes visitors to the newly reopened Millbank Craft and Design Centre, a former textile mill.",
+    "script": [
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Good morning everyone, and welcome to the Millbank Craft and Design Centre. Many of you may remember this vast brick building when it was still a woollen mill. When production moved overseas in the 1990s, developers drew up plans to demolish the site. People often assume a government heritage grant rescued it, and although a local university later expressed interest in buying it, it was actually a determined campaign by former workers that persuaded the council to protect the building."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "During the recent renovation, sustainability was our top priority. The old gas boilers were ripped out entirely. Our rooftop solar panels now generate enough electricity for the lighting, while all the workshops and studios are heated by river-source heat pumps that extract warmth directly from the adjacent river."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "If you're thinking of joining one of our weekend craft workshops — weaving, printmaking or woodworking — please bear in mind that we no longer take payment at the workshop door, as we used to last autumn. You now need to book online before arriving, because spaces sell out weeks in advance. Reception only handles general enquiries and cannot issue workshop places on the day."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Before I show you the layout, a quick note on our exhibition programme. Our display of Victorian factory machinery closed last month, and a major show on sustainable textiles won't open until next spring. Throughout this month, our temporary exhibition features architectural photography capturing historic industrial buildings across northern Europe."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Now let me walk you through the main areas on your site map. We're standing near the Engine House, which retains its soaring iron pillars and now houses a display of historic looms, including several restored Jacquard machines that you can see in motion on Wednesdays."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Stepping outside into the South Courtyard, you won't find market stalls today — instead, it has been planted as a dye garden, cultivating madder, woad and weld so our textile artists can produce traditional natural colours on site."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Downstairs, the Basement Vault provides the heavy structural floor and ventilation needed for our ceramics kiln, which used to be on the ground floor. High above us, the Attic Gallery has been transformed into a rooftop terrace café overlooking the river valley, replacing the old painting studio."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Over in the East Annexe, we've created an archive reading room where visitors can inspect original mill wage books, sample swatches and pattern drawings by appointment. Finally, as you head back towards the car park, you'll pass the Gatehouse. That now operates as a tool-lending desk for resident makers and registered members. By the way, if you're looking for a second-hand bookshop, there's an excellent independent one two streets down on Highgate Lane, not here at the mill."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What saved the mill building from demolition in the 1990s?",
+        "options": [
+         "a government heritage grant",
+         "a campaign by former workers",
+         "a purchase by a local university"
+        ],
+        "answer": "B",
+        "explain": "The manager clarifies that 'a determined campaign by former workers' persuaded the council to protect it; the grant is a common wrong assumption."
+       },
+       {
+        "n": 12,
+        "q": "What is the main source of heating for the studios today?",
+        "options": [
+         "gas boilers",
+         "rooftop solar panels",
+         "river-source heat pumps"
+        ],
+        "answer": "C",
+        "explain": "'all the workshops and studios are heated by river-source heat pumps'; gas boilers were removed and solar panels only supply lighting."
+       },
+       {
+        "n": 13,
+        "q": "Visitors who want to join a weekend workshop should",
+        "options": [
+         "book online before arriving.",
+         "pay at the workshop door.",
+         "collect a ticket at reception on the day."
+        ],
+        "answer": "A",
+        "explain": "Paying at the door ended last autumn and reception cannot issue workshop places; visitors must 'book online before arriving'."
+       },
+       {
+        "n": 14,
+        "q": "What does this month's temporary exhibition focus on?",
+        "options": [
+         "Victorian factory machinery",
+         "architectural photography",
+         "sustainable textiles"
+        ],
+        "answer": "B",
+        "explain": "The machinery show closed last month and sustainable textiles opens next spring; this month features architectural photography."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature is found at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a second-hand bookshop"
+       },
+       {
+        "key": "B",
+        "text": "a soundproof podcast room"
+       },
+       {
+        "key": "C",
+        "text": "a dye garden"
+       },
+       {
+        "key": "D",
+        "text": "an archive reading room"
+       },
+       {
+        "key": "E",
+        "text": "a ceramics kiln"
+       },
+       {
+        "key": "F",
+        "text": "a rooftop terrace café"
+       },
+       {
+        "key": "G",
+        "text": "a tool-lending desk"
+       },
+       {
+        "key": "H",
+        "text": "a display of historic looms"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Engine House",
+        "answer": "H",
+        "explain": "The Engine House 'now houses a display of historic looms'."
+       },
+       {
+        "n": 16,
+        "q": "South Courtyard",
+        "answer": "C",
+        "explain": "It 'has been planted as a dye garden' for natural colours."
+       },
+       {
+        "n": 17,
+        "q": "Basement Vault",
+        "answer": "E",
+        "explain": "The Basement Vault holds the 'ceramics kiln' due to ventilation and structural strength."
+       },
+       {
+        "n": 18,
+        "q": "Attic Gallery",
+        "answer": "F",
+        "explain": "It 'has been transformed into a rooftop terrace café'."
+       },
+       {
+        "n": 19,
+        "q": "East Annexe",
+        "answer": "D",
+        "explain": "It contains 'an archive reading room' with original mill records."
+       },
+       {
+        "n": 20,
+        "q": "Gatehouse",
+        "answer": "G",
+        "explain": "The Gatehouse 'operates as a tool-lending desk'. The bookshop is off site on Highgate Lane."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two ecology students, Priya and Daniel, discuss their research project on citizen-science bird surveys with their supervisor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "So, Priya, Daniel, how are you getting on with the national citizen-science bird dataset?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "It's been fascinating, though we've spotted some serious limitations in the records. On the positive side, observations were collected right through the year, not just in summer, and there are decades of historical entries, with weather details logged consistently."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "The two real weaknesses are spatial bias and species accuracy. First, routes near roads were heavily over-represented, simply because volunteers prefer spots that are easy to reach by car. Second, rare species were often misidentified — especially similar-looking warblers and small finches."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "That's a classic pair of issues with crowdsourced ecology data. Daniel, you seemed quite reluctant to use this dataset at the start of term. Was that because of the file size?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "No, the files were easy to manage, and getting permission took less than a week. To be honest, I doubted whether untrained observers could produce data reliable enough for an honours project. I'm glad I changed my mind after cleaning the entries."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "And Priya, what stood out when you compared the urban and rural records?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Well, rural biodiversity was higher, exactly as we'd predicted, and observer drop-out was noticeably steeper in remote rural squares. What genuinely caught my attention was that rural sites had far fewer duplicate entries. In city parks, twenty volunteers sometimes logged the very same visiting kingfisher on the same morning."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Very interesting. Now, before you draw firm conclusions from those counts, how should you validate the findings? Dropping all single-observer records would throw away too much genuine rural data, and running a volunteer questionnaire won't prove whether birds were actually present. What you need to do is test your citizen-science figures against professional survey transects covering overlapping habitats."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "That makes complete sense. We've also been thinking about our final recommendations for improving volunteer training."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Right. Shortening the identification handbook could backfire by stripping out essential field marks, and making online exams mandatory might discourage casual participants. We think the most effective step is pairing beginners with experienced birders for their first few field walks."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Strong, practical suggestion. Now, let me flag a concern I have about each component of your draft plan. In your literature review, you keep switching between the terms 'abundance' and 'occurrence' as though they meant the same thing — you need to define your terminology much more clearly."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Second, your field sampling schedule tries to cover twelve woodland sites in just three weeks. With travel and early-morning surveys, that time frame is simply unrealistic; scale it back or extend it."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "For the data analysis, standard linear regression isn't appropriate for count data filled with zeros — look into a generalised linear model instead. Finally, regarding your planned follow-up volunteer survey, remember that ethics approval hasn't come through yet for storing anonymised contact details, so you mustn't distribute a single form until the committee signs off. The sample size looks fine, though, and your draft charts have good visual contrast."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO limitations of the citizen-science dataset did the students identify?",
+        "options": [
+         "Volunteers recorded observations only in summer.",
+         "Rare species were often misidentified.",
+         "Routes near roads were over-represented.",
+         "Weather conditions were never logged.",
+         "The database had too few historical records."
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "Daniel identifies both spatial bias ('routes near roads were heavily over-represented') and identification errors ('rare species were often misidentified'). The other options are explicitly contradicted."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did Daniel initially hesitate to use the national database?",
+        "options": [
+         "He worried about getting permission to access it.",
+         "He doubted whether untrained observers could produce valid data.",
+         "He thought the files would be too large to analyse."
+        ],
+        "answer": "B",
+        "explain": "Daniel says permission was quick and files were manageable, but he 'doubted whether untrained observers could produce data reliable enough'."
+       },
+       {
+        "n": 24,
+        "q": "What stood out to Priya when she compared urban and rural records?",
+        "options": [
+         "Rural sites had fewer duplicate entries.",
+         "Urban parks showed unexpectedly high species diversity.",
+         "Both areas experienced the same rate of observer drop-out."
+        ],
+        "answer": "A",
+        "explain": "'What genuinely caught my attention was that rural sites had far fewer duplicate entries.'"
+       },
+       {
+        "n": 25,
+        "q": "Dr Patel advises the students to validate their findings by",
+        "options": [
+         "excluding all single-observer reports.",
+         "running a second questionnaire for volunteers.",
+         "testing them against professional survey transects."
+        ],
+        "answer": "C",
+        "explain": "Dr Patel recommends testing their figures 'against professional survey transects covering overlapping habitats'."
+       },
+       {
+        "n": 26,
+        "q": "How do the students recommend improving future volunteer training?",
+        "options": [
+         "by pairing beginners with experienced birders",
+         "by shortening the identification handbook",
+         "by introducing mandatory online exams"
+        ],
+        "answer": "A",
+        "explain": "They conclude that 'pairing beginners with experienced birders' is the most effective measure; the other two options could backfire or deter volunteers."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What concern does Dr Patel raise about each part of the students' planned study? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "sample size may be too small"
+       },
+       {
+        "key": "B",
+        "text": "terminology needs clearer definition"
+       },
+       {
+        "key": "C",
+        "text": "ethical approval has not been finalised"
+       },
+       {
+        "key": "D",
+        "text": "time frame is unrealistically short"
+       },
+       {
+        "key": "E",
+        "text": "visual presentation lacks contrast"
+       },
+       {
+        "key": "F",
+        "text": "statistical method is inappropriate"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Literature review",
+        "answer": "B",
+        "explain": "Dr Patel flags inconsistent use of 'abundance' and 'occurrence', saying they need to 'define your terminology much more clearly'."
+       },
+       {
+        "n": 28,
+        "q": "Field sampling",
+        "answer": "D",
+        "explain": "Covering twelve sites in three weeks means the 'time frame is simply unrealistic'."
+       },
+       {
+        "n": 29,
+        "q": "Data analysis",
+        "answer": "F",
+        "explain": "Standard linear regression 'isn't appropriate for count data filled with zeros'."
+       },
+       {
+        "n": 30,
+        "q": "Volunteer survey",
+        "answer": "C",
+        "explain": "'ethics approval hasn't come through yet' for storing anonymised contact details."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A university lecture on the chemistry and durability of ancient Roman marine concrete.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning. Many modern coastal structures made of steel-reinforced concrete begin to crumble within a few decades, yet breakwaters built by ancient Roman engineers two thousand years ago are still standing in the Mediterranean. Today we're going to explore why Roman marine concrete has proved so extraordinarily durable."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "First, let's look at the recipe. Roman builders mixed seawater with slaked lime and a distinctive volcanic ash dug near the Bay of Naples, known historically as pozzolana. They packed this mortar tightly between blocks of volcanic rock inside wooden forms submerged beneath the waves."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "This material was widely used to construct submerged piers, massive breakwaters and entire harbours across the Roman Empire. Remarkably, rather than weakening over time, it actually grew stronger under constant battering by the sea."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Laboratory X-ray studies of ancient cores have revealed how this happened. Slow chemical reactions between seawater and the volcanic mortar formed rare, interlocking mineral crystals that bound the concrete together like microscopic needles, resisting chemical decay."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Even more surprising was the discovery of tiny white fragments of lime scattered throughout the concrete. For years archaeologists assumed these lime clasts were simply signs of careless mixing or low-quality ingredients. Recent research suggests they were anything but accidental."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "When rainwater or seawater penetrates microscopic cracks in the structure, it reacts with those lime-rich inclusions. The calcium dissolves, flows into the fracture, and rapidly recrystallises as calcium carbonate, binding the gap shut again."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "In effect, this reaction grants ancient Roman structures a built-in capacity for self-sealing over centuries — preventing tiny fissures from spreading into catastrophic structural failure."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "How did Roman builders achieve this? Materials scientists now believe the secret lay in a technique called hot mixing, combining quicklime with dry ingredients and water at very high temperatures. The intense heat produced the exact chemical environment required to preserve those reactive lime inclusions."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The environmental contrast with contemporary building materials is striking. Modern Portland cement requires firing limestone and clay inside huge rotary kilns at temperatures exceeding 1,400 degrees Celsius, an extremely energy-intensive process."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "As a result, global cement production is responsible for roughly eight per cent of all human-generated carbon emissions. Adopting Roman-inspired lower-temperature blends wouldn't just slash that footprint — it would also extend the service life of coastal infrastructure."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Today, several engineering teams are testing Roman-inspired marine mixes for modern seawalls, tidal barriers and offshore wind turbine foundations. Ironically, solving one of the twenty-first century's toughest engineering problems may depend on borrowing a chemistry lesson from antiquity."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Ancient Roman maritime concrete",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Ingredients: seawater, lime and volcanic ________ from near Naples.",
+        "answer": [
+         "ash"
+        ],
+        "explain": "The script states Roman builders mixed seawater with lime and 'volcanic ash'."
+       },
+       {
+        "n": 32,
+        "q": "Uses: built submerged piers, breakwaters and ________.",
+        "answer": [
+         "harbours"
+        ],
+        "explain": "'widely used to construct submerged piers, massive breakwaters and entire harbours'."
+       },
+       {
+        "n": 33,
+        "q": "Strength: reactions with seawater produced interlocking mineral ________.",
+        "answer": [
+         "crystals"
+        ],
+        "explain": "'formed rare, interlocking mineral crystals that bound the concrete together'."
+       },
+       {
+        "n": 34,
+        "q": "Key feature: small white lime ________ were long mistaken for poor mixing.",
+        "answer": [
+         "clasts"
+        ],
+        "explain": "Archaeologists previously dismissed these 'lime clasts' as careless mixing."
+       },
+       {
+        "n": 35,
+        "q": "Water entering microscopic ________ dissolves the calcium and fills the gap.",
+        "answer": [
+         "cracks"
+        ],
+        "explain": "'When rainwater or seawater penetrates microscopic cracks'."
+       },
+       {
+        "n": 36,
+        "q": "This gives the material a capacity for self-________ over centuries.",
+        "answer": [
+         "sealing"
+        ],
+        "explain": "The lecturer explicitly refers to a 'built-in capacity for self-sealing'."
+       },
+       {
+        "n": 37,
+        "q": "Method: hot mixing at very high ________ created reactive fragments.",
+        "answer": [
+         "temperatures"
+        ],
+        "explain": "Hot mixing combined quicklime and water 'at very high temperatures'."
+       },
+       {
+        "n": 38,
+        "q": "Modern Portland cement heats limestone inside ________ above 1,400°C.",
+        "answer": [
+         "kilns"
+        ],
+        "explain": "'firing limestone and clay inside huge rotary kilns'."
+       },
+       {
+        "n": 39,
+        "q": "Cement production generates about 8% of global carbon ________.",
+        "answer": [
+         "emissions"
+        ],
+        "explain": "'roughly eight per cent of all human-generated carbon emissions'."
+       },
+       {
+        "n": 40,
+        "q": "Current trials include seawalls and offshore turbine ________.",
+        "answer": [
+         "foundations"
+        ],
+        "explain": "Engineers are testing these mixes for 'offshore wind turbine foundations'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Wayfinding without instruments: the revival of Polynesian navigation",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For millennia before magnetic compasses, sextants and satellite receivers existed, Pacific islanders crossed thousands of kilometres of open ocean in double-hulled sailing canoes. Early European explorers, astonished to find culturally related peoples scattered across remote archipelagos, often struggled to believe such voyages were deliberate. Many Western scholars attributed the settlement of Polynesia to lucky accidents or aimless drifting during storms, a view later challenged by anthropologists and Pacific navigators themselves."
+     },
+     {
+      "label": "",
+      "text": "At the heart of traditional non-instrument wayfinding lies the 'star compass' — not a carved wooden instrument, but a mental framework dividing the horizon into thirty-two directional houses. Apprentice navigators memorise the rising and setting positions of bright stars and constellations, switching seamlessly from one reference point to another as the night progresses. Because the apparent positions of stars shift gradually over the course of the year, an accomplished navigator must also carry an internal calendar to interpret the night sky accurately."
+     },
+     {
+      "label": "",
+      "text": "When thick cloud cover conceals the stars for days on end, navigators turn to the surface of the sea. Steady trade-wind swells travel thousands of kilometres in predictable directions, but distant islands interrupt them and generate reflected waves that bounce outward from the shore. Experienced wayfinders can recognise these faint interference patterns not only by eye, but also by lying flat against the deck or dangling a hand overboard to feel subtle shifts in the canoe's motion."
+     },
+     {
+      "label": "",
+      "text": "Living creatures and atmospheric cues supply additional bearings. Certain land-based seabirds, such as white terns and brown noddies, fly out to feed over open water in the morning and return to land at dusk to roost; spotting them in the late afternoon can guide voyagers within roughly eighty kilometres of an island. Meanwhile, the undersides of low cumulus clouds hovering over shallow lagoons sometimes take on a faint turquoise tint, produced by sunlight bouncing upward from coral sand beneath the water."
+     },
+     {
+      "label": "",
+      "text": "By the mid-twentieth century, colonial disruption, formal schooling and the widespread adoption of motorised boats had pushed non-instrument navigation to the brink of disappearance. Only a handful of elders in remote parts of Micronesia still retained the full body of knowledge. One of them, Mau Piailug of the small atoll of Satawal, eventually agreed to instruct Hawaiian sailors working with the Polynesian Voyaging Society. His choice provoked criticism from some elders in his community, who feared that sharing ancestral knowledge with outsiders would dilute its sacred character."
+     },
+     {
+      "label": "",
+      "text": "In 1976, Mau guided the reconstructed voyaging canoe *Hōkūleʻa* more than four thousand kilometres from Hawaii to Tahiti without charts, compasses or modern electronics. The triumph sparked a surge of cultural pride across the Pacific and inspired the establishment of apprenticeship schools in Hawaii, Aotearoa New Zealand and Micronesia. Today, a new generation of navigators frequently works alongside marine biologists to monitor currents, ocean temperatures and seabird populations, treating ancestral observation skills as a living complement to contemporary ocean science."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Many early European scholars believed Polynesian ocean voyages were largely accidental.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1 states that 'Many Western scholars attributed the settlement of Polynesia to lucky accidents or aimless drifting'."
+       },
+       {
+        "n": 2,
+        "q": "The star compass is a mental system that divides the horizon into thirty-two parts.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 describes it as 'a mental framework dividing the horizon into thirty-two directional houses'."
+       },
+       {
+        "n": 3,
+        "q": "Navigators can detect island-disturbed wave patterns only by watching the surface of the sea.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3 states they can recognise them 'not only by eye, but also by lying flat against the deck or dangling a hand overboard'."
+       },
+       {
+        "n": 4,
+        "q": "Shallow lagoons can give the underside of clouds above them a faint bluish-green colour.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4 notes that cloud undersides 'sometimes take on a faint turquoise tint' above shallow lagoons."
+       },
+       {
+        "n": 5,
+        "q": "White terns typically leave land at dusk to feed over the open ocean.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4 states they 'fly out to feed over open water in the morning and return to land at dusk to roost'."
+       },
+       {
+        "n": 6,
+        "q": "All Micronesian elders welcomed Mau Piailug's decision to teach Hawaiian sailors.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5 states his choice 'provoked criticism from some elders in his community'."
+       },
+       {
+        "n": 7,
+        "q": "Mau Piailug later published a textbook documenting his navigation lessons.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage mentions apprenticeship schools and his voyage, never any textbook."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Because star positions shift during the year, navigators rely on an internal ________ as well as a mental map.",
+        "answer": [
+         "calendar"
+        ],
+        "explain": "Paragraph 2: 'carry an internal calendar to interpret the night sky accurately'."
+       },
+       {
+        "n": 9,
+        "q": "Distant islands interrupt ocean swells and generate ________ that skilled navigators can sense.",
+        "answer": [
+         "reflected waves"
+        ],
+        "explain": "Paragraph 3: 'distant islands interrupt them and generate reflected waves'."
+       },
+       {
+        "n": 10,
+        "q": "Seabirds returning at dusk can guide voyagers within about eighty kilometres of an ________.",
+        "answer": [
+         "island"
+        ],
+        "explain": "Paragraph 4: 'guide voyagers within roughly eighty kilometres of an island'."
+       },
+       {
+        "n": 11,
+        "q": "Sunlight bouncing upward from ________ gives low clouds above lagoons a turquoise glow.",
+        "answer": [
+         "coral sand"
+        ],
+        "explain": "Paragraph 4: 'sunlight bouncing upward from coral sand beneath the water'."
+       },
+       {
+        "n": 12,
+        "q": "Traditional navigation declined rapidly due to colonial disruption, formal schooling and ________.",
+        "answer": [
+         "motorised boats"
+        ],
+        "explain": "Paragraph 5: 'colonial disruption, formal schooling and the widespread adoption of motorised boats'."
+       },
+       {
+        "n": 13,
+        "q": "Today's navigators often work alongside ________ to track changing ocean conditions.",
+        "answer": [
+         "marine biologists"
+        ],
+        "explain": "Paragraph 6: 'works alongside marine biologists to monitor currents, ocean temperatures and seabird populations'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Acoustic architecture: designing spaces for the human ear",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For centuries, architecture has privileged the eye over the ear. Soaring glass atria, bare concrete walls and gleaming stone floors photograph dramatically in design magazines, yet the same hard, reflective surfaces routinely turn public lobbies, restaurants and open-plan offices into exhausting echo chambers. Acousticians argue that designing purely for visual spectacle creates buildings that look impressive on opening day while quietly wearing down the people expected to speak, concentrate or rest inside them."
+     },
+     {
+      "label": "B",
+      "text": "Modern room acoustics emerged in the late 1890s, when Harvard physicist Wallace Clement Sabine was asked to cure the severe echo plaguing the newly built Fogg Lecture Hall. Armed with a stopwatch, organ pipes and hundreds of seat cushions borrowed from a nearby theatre, Sabine systematically measured how long a sound persisted after its source fell silent — a quantity now known as reverberation time. His resulting mathematical formula enabled engineers, for the first time, to predict a room's acoustic clarity before a single brick was laid."
+     },
+     {
+      "label": "C",
+      "text": "Crucially, there is no single ideal acoustic signature; optimal sound depends entirely on how a space is used. A symphony hall typically requires a reverberation time of roughly two seconds so that orchestral notes blend warmly and resonate across the audience. By contrast, a university lecture theatre demands less than half that duration, keeping spoken consonants crisp and intelligible. Where a multi-purpose venue must host both concerts and conferences, designers increasingly install motorised curtains or pivoting wall panels that transform the room's acoustic profile within minutes."
+     },
+     {
+      "label": "D",
+      "text": "Everyday commercial interiors reveal what happens when acoustic planning is neglected. In minimalist cafés packed with timber tables, glass fronts and uncovered ceilings, diners instinctively raise their voices to rise above surrounding clatter — a reflexive behaviour researchers term the Lombard effect. As dozens of neighbouring tables compensate in the same way, ambient noise compounds into an unpleasant roar, undermining relaxed conversation and forcing waiting staff to strain their voices through long shifts."
+     },
+     {
+      "label": "E",
+      "text": "In healthcare settings, poor acoustics shift from mere irritation to genuine safety risk. Reviews compiled by the World Health Organization have linked persistent ward noise — from wheeled trolleys, bleeping monitors and echoing corridors — to disrupted patient sleep, elevated stress hormones and higher rates of medical error among fatigued nurses. Where hospitals have retrofitted ceilings with micro-perforated mineral tiles and sound-absorbing wall strips, studies report measurable drops in patient complaints and call-bell frequency."
+     },
+     {
+      "label": "F",
+      "text": "Encouragingly, sound design is gradually shifting from a costly late-stage repair job to an integral starting point of architectural planning. Digital simulation tools now allow architects to 'listen' virtually inside a three-dimensional model before construction begins, testing how timber slats, living green walls or recycled-felt baffles alter sound reflection. Treating acoustics as a core building material alongside light and concrete promises civic spaces that delight the eye without causing acoustic fatigue."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Matching acoustics to how a room is used"
+       },
+       {
+        "key": "ii",
+        "text": "The hidden health costs of noisy buildings"
+       },
+       {
+        "key": "iii",
+        "text": "Why visual design often overshadows sound"
+       },
+       {
+        "key": "iv",
+        "text": "Turning acoustic planning into a starting point"
+       },
+       {
+        "key": "v",
+        "text": "A scientific breakthrough built from borrowed props"
+       },
+       {
+        "key": "vi",
+        "text": "How background noise triggers a spiral in public spaces"
+       },
+       {
+        "key": "vii",
+        "text": "Why ancient amphitheatres needed no amplification"
+       },
+       {
+        "key": "viii",
+        "text": "The rising cost of renovating historic cinemas"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "Paragraph A explains how architecture 'has privileged the eye over the ear' at the expense of acoustic comfort."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "v",
+        "explain": "Sabine used organ pipes and borrowed seat cushions to establish the scientific formula for reverberation time."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "i",
+        "explain": "'optimal sound depends entirely on how a space is used' — comparing symphony halls, lecture theatres and multi-purpose venues."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "vi",
+        "explain": "Explains the Lombard effect in minimalist cafés, where rising voices amplify background noise into a roar."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "ii",
+        "explain": "Details how noisy hospital wards disrupt sleep, raise stress and contribute to medical errors."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "iv",
+        "explain": "Sound design is 'shifting from a costly late-stage repair job to an integral starting point'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What did Wallace Clement Sabine's formula enable engineers to do?",
+        "options": [
+         "eliminate echoes solely through curved ceiling domes",
+         "predict a room's acoustic clarity prior to construction",
+         "record orchestral performances without distortion",
+         "manufacture thicker glass panels for public halls"
+        ],
+        "answer": "B",
+        "explain": "Paragraph B: 'predict a room's acoustic clarity before a single brick was laid'."
+       },
+       {
+        "n": 21,
+        "q": "According to paragraph C, why do some multi-purpose venues use pivoting wall panels?",
+        "options": [
+         "to increase seating capacity during peak seasons",
+         "to shield musical instruments from temperature swings",
+         "to prevent outside traffic noise from entering",
+         "to adjust reverberation times for different events"
+        ],
+        "answer": "D",
+        "explain": "Pivoting wall panels 'transform the room's acoustic profile within minutes' for concerts versus conferences."
+       },
+       {
+        "n": 22,
+        "q": "What is the 'Lombard effect' described in paragraph D?",
+        "options": [
+         "the stress caused by bright glare on polished floors",
+         "a gradual loss of hearing among restaurant waiters",
+         "the reflex to speak louder as surrounding noise rises",
+         "the tendency for music to improve diner satisfaction"
+        ],
+        "answer": "C",
+        "explain": "Paragraph D defines it as diners raising their voices instinctively 'to rise above surrounding clatter'."
+       },
+       {
+        "n": 23,
+        "q": "What outcome is reported after acoustic upgrades in hospital wards?",
+        "options": [
+         "fewer complaints from patients and fewer call-bell alerts",
+         "shorter average waiting times in emergency rooms",
+         "lower maintenance expenses for medical monitors",
+         "reduced energy consumption from lighting systems"
+        ],
+        "answer": "A",
+        "explain": "Paragraph E: 'measurable drops in patient complaints and call-bell frequency'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "With modern digital simulation tools, architects no longer have to treat acoustics as an **(24)**. Instead, they can test how materials such as timber slats or **(25)** shape sound reflection before building begins, producing civic spaces that do not trigger acoustic **(26)**.",
+      "options": [
+       {
+        "key": "A",
+        "text": "afterthought"
+       },
+       {
+        "key": "B",
+        "text": "ceiling"
+       },
+       {
+        "key": "C",
+        "text": "recycled felt"
+       },
+       {
+        "key": "D",
+        "text": "fatigue"
+       },
+       {
+        "key": "E",
+        "text": "ornament"
+       },
+       {
+        "key": "F",
+        "text": "budget"
+       },
+       {
+        "key": "G",
+        "text": "echo"
+       },
+       {
+        "key": "H",
+        "text": "silence"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph F notes sound design is moving away from being 'a costly late-stage repair job' — an afterthought."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "C",
+        "explain": "Paragraph F mentions 'timber slats, living green walls or recycled-felt baffles'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "D",
+        "explain": "Paragraph F ends with 'without causing acoustic fatigue'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Small teams, big shifts: how science makes breakthroughs",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Popular accounts of science remain stubbornly attached to the myth of the solitary visionary: an isolated genius struck by lightning insight in an attic or private laboratory. Yet historians and sociologists of science have long demonstrated that this image distorts how knowledge actually advances. Major breakthroughs rarely emerge from intellectual vacuums; instead, they crystallise when accumulated findings, instruments and conversations converge across dense networks of researchers."
+     },
+     {
+      "label": "",
+      "text": "Compelling evidence for this view comes from the phenomenon of 'multiple discovery'. In 1922, sociologist William Ogburn and statistician Dorothy Thomas compiled nearly 150 prominent scientific and technical advances — ranging from calculus to the telephone — that were reached independently by two or more individuals at roughly the same time. Building on their work, Robert Merton argued that multiples are the rule rather than the exception in science. Once the required theoretical groundwork and experimental tools exist, someone is almost bound to assemble the final piece."
+     },
+     {
+      "label": "",
+      "text": "If science is inherently social, it is tempting to assume that larger teams must automatically outperform smaller ones. Over the past half-century, average team sizes have climbed steeply across physics, medicine and the social sciences, driven by expensive shared equipment and extreme specialisation. Pooling greater expertise and funding undeniably accelerates demanding tasks such as sequencing genomes, operating particle colliders and verifying complex engineering systems."
+     },
+     {
+      "label": "",
+      "text": "However, a landmark 2019 study in *Nature* challenged the assumption that scale guarantees originality. Analysing more than 65 million scientific papers, patents and software projects spanning six decades, Lingfei Wu, Dashun Wang and James Evans tracked how strongly each work 'disrupted' its field by redirecting subsequent citations towards fresh avenues rather than merely reinforcing earlier papers. Their finding held consistently across disciplines: small teams — and even solo authors — were substantially more likely to generate disruptive breakthroughs, whereas large teams excelled at developing and consolidating established ideas."
+     },
+     {
+      "label": "",
+      "text": "The researchers proposed a straightforward structural explanation for this split. Large scientific consortia must justify substantial budgets and maintain consensus among dozens of contributors, conditions that naturally steer them towards safer, lower-risk projects with predictable outputs. Small teams, by contrast, carry fewer financial obligations and flatter hierarchies, making it far easier to pursue unconventional hypotheses or pivot quickly when an early assumption breaks down. In my view, modern funding panels risk losing genuine originality when they equate grant size and consortium breadth with intellectual ambition."
+     },
+     {
+      "label": "",
+      "text": "None of this implies that large collaborative teams should be dismantled. Once a small group opens an unexpected frontier, coordinated consortia are often indispensable for turning a fragile discovery into safe vaccines, reliable energy grids or global climate models. What research ecosystems truly require is a deliberate balance — preserving patient, flexible funding for small, speculative inquiries while retaining large teams for the vital work of verification and development."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Popular stories about science accurately represent how most breakthroughs happen.",
+        "answer": "NO",
+        "explain": "Paragraph 1 explicitly states the solitary genius image 'distorts how knowledge actually advances'."
+       },
+       {
+        "n": 28,
+        "q": "Robert Merton believed that independent simultaneous discoveries are a normal feature of science.",
+        "answer": "YES",
+        "explain": "Paragraph 2: Merton argued 'that multiples are the rule rather than the exception in science'."
+       },
+       {
+        "n": 29,
+        "q": "University administrators deliberately discourage solo research to improve international rankings.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage explains team growth via shared equipment and specialisation, saying nothing about university rankings."
+       },
+       {
+        "n": 30,
+        "q": "Funding panels sometimes confuse the scale of a research consortium with its boldness.",
+        "answer": "YES",
+        "explain": "Paragraph 5: the writer warns panels 'equate grant size and consortium breadth with intellectual ambition'."
+       },
+       {
+        "n": 31,
+        "q": "The writer recommends closing down large scientific consortia altogether.",
+        "answer": "NO",
+        "explain": "Paragraph 6 clearly states: 'None of this implies that large collaborative teams should be dismantled.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct group or researchers, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "William Ogburn and Dorothy Thomas"
+       },
+       {
+        "key": "B",
+        "text": "Robert Merton"
+       },
+       {
+        "key": "C",
+        "text": "Lingfei Wu, Dashun Wang and James Evans"
+       },
+       {
+        "key": "D",
+        "text": "Popular accounts of science"
+       },
+       {
+        "key": "E",
+        "text": "Large scientific consortia"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "catalogued nearly 150 cases of independent simultaneous advances",
+        "answer": "A",
+        "explain": "Paragraph 2 credits Ogburn and Thomas with compiling 'nearly 150 prominent scientific and technical advances'."
+       },
+       {
+        "n": 33,
+        "q": "argued that multiple discovery occurs routinely once groundwork is ready",
+        "answer": "B",
+        "explain": "Merton argued 'multiples are the rule rather than the exception' once groundwork and tools exist."
+       },
+       {
+        "n": 34,
+        "q": "examined 65 million records to compare how disruptive small and large teams are",
+        "answer": "C",
+        "explain": "Wu, Wang and Evans analysed 'more than 65 million scientific papers, patents and software projects'."
+       },
+       {
+        "n": 35,
+        "q": "tend to favour safer projects that consolidate established ideas",
+        "answer": "E",
+        "explain": "Large consortia are steered 'towards safer, lower-risk projects with predictable outputs'."
+       },
+       {
+        "n": 36,
+        "q": "continue to portray breakthroughs as the product of isolated visionaries",
+        "answer": "D",
+        "explain": "Paragraph 1 says 'Popular accounts of science remain stubbornly attached to the myth of the solitary visionary'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "According to paragraph 2, why do 'multiple discoveries' happen so often?",
+        "options": [
+         "Researchers secretly exchange unpublished notes across borders.",
+         "Shared prior findings and tools prepare the ground for similar insights.",
+         "Scientific prizes encourage rival groups to copy each other.",
+         "Translation mistakes cause unrelated studies to look identical."
+        ],
+        "answer": "B",
+        "explain": "Once 'the required theoretical groundwork and experimental tools exist, someone is almost bound to assemble the final piece'."
+       },
+       {
+        "n": 38,
+        "q": "In the 2019 *Nature* study, what characterised a 'disruptive' piece of work?",
+        "options": [
+         "It received unusually large sums of government funding.",
+         "It involved authors based in more than ten countries.",
+         "It pushed subsequent citations towards new research directions.",
+         "It identified calculation errors in older university textbooks."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 4: disruptive works 'redirecting subsequent citations towards fresh avenues rather than merely reinforcing earlier papers'."
+       },
+       {
+        "n": 39,
+        "q": "Why are small teams better suited to taking intellectual risks, according to paragraph 5?",
+        "options": [
+         "They rely exclusively on unregulated private donors.",
+         "They are exempt from standard journal peer review.",
+         "They typically operate inside newly established universities.",
+         "They carry fewer financial obligations and flatter hierarchies."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5 states small teams 'carry fewer financial obligations and flatter hierarchies, making it far easier to pursue unconventional hypotheses'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the final paragraph?",
+        "options": [
+         "Science needs both speculative small teams and consolidating large ones.",
+         "Governments should halt investment in expensive shared equipment.",
+         "Solo thinkers will soon replace large collaborations in medicine.",
+         "Historical studies of science offer little guidance for modern policy."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 6 argues for 'a deliberate balance' combining small speculative inquiries with large teams for verification and development."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of electricity generated from renewable sources in five countries in 2010, 2016 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Electricity generated from renewable sources (%), 2010–2022",
+     "unit": "%",
+     "labels": [
+      "2010",
+      "2016",
+      "2022"
+     ],
+     "series": [
+      {
+       "name": "Country A",
+       "values": [
+        38,
+        49,
+        64
+       ]
+      },
+      {
+       "name": "Country B",
+       "values": [
+        17,
+        29,
+        46
+       ]
+      },
+      {
+       "name": "Country C",
+       "values": [
+        24,
+        31,
+        35
+       ]
+      },
+      {
+       "name": "Country D",
+       "values": [
+        9,
+        14,
+        23
+       ]
+      },
+      {
+       "name": "Country E",
+       "values": [
+        11,
+        13,
+        18
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart title and time points.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề biểu đồ và ba mốc thời gian khảo sát (2010, 2016, 2022)."
+     },
+     {
+      "en": "Overview: all five countries increased their share; Country A led throughout, while B showed the sharpest jump and overtook C; D overtook E at the lower end.",
+      "vi": "Tổng quan: cả năm quốc gia đều tăng tỷ trọng; Country A luôn dẫn đầu, Country B tăng mạnh nhất và vượt Country C; ở nhóm thấp hơn, Country D vượt Country E."
+     },
+     {
+      "en": "Body 1: top three performers (Countries A, B and C) with key figures and overtaking point.",
+      "vi": "Thân bài 1: nhóm ba nước cao nhất (Country A, B và C) kèm số liệu nổi bật và thời điểm B vượt C."
+     },
+     {
+      "en": "Body 2: lower two performers (Countries D and E) — base figures, crossover in 2016, final gap.",
+      "vi": "Thân bài 2: hai nước thấp hơn (Country D và E) — mức xuất phát, điểm vượt nhau năm 2016 và khoảng cách cuối kỳ."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The bar chart compares the proportion of electricity produced from renewable sources across five countries in three selected years: 2010, 2016 and 2022.\n\nOverall, every country expanded its reliance on renewable electricity over the twelve-year period. Country A consistently held the largest share, while Country B recorded the fastest growth, overtaking Country C by the final year. At the lower end of the scale, Country D surpassed Country E after 2010 to avoid finishing last.\n\nIn 2010, Country A already generated 38% of its electricity from renewables, and this proportion climbed steadily to 49% in 2016 before reaching 64% in 2022. Country C initially ranked second at 24%, rising modestly to 31% in 2016 and 35% in 2022. However, Country B grew far more rapidly: starting at just 17%, it jumped to 29% in 2016 and surged to 46% in 2022 — an increase of 29 percentage points that moved it decisively ahead of Country C.\n\nTurning to the two lowest producers, Country D began at only 9%, slightly behind Country E at 11%. By 2016, Country D had edged ahead (14% compared with 13%), and its share subsequently reached 23% in 2022 — more than double its 2010 level. By contrast, Country E recorded the slowest overall progress, ending the period at just 18%.",
+    "notes": {
+     "en": "Clear trend-based overview without raw data; accurate reporting of percentage points and relative shifts (*overtaking, edged ahead, more than double*); logical grouping by performance tier; precise comparisons throughout; approximately 205 words.",
+     "vi": "Đoạn tổng quan rõ ràng, nêu xu hướng chính mà không nhồi số liệu thô; sử dụng chính xác đơn vị điểm phần trăm và từ vựng so sánh xu hướng (*overtaking, edged ahead, more than double*); nhóm dữ liệu hợp lý theo phân khúc cao–thấp; độ dài khoảng 205 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, governments spend large sums of money on space exploration while pressing problems such as poverty, housing and climate change remain unsolved on Earth. To what extent do you agree or disagree that governments should stop funding space exploration until these problems are resolved?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: acknowledge the tension between public budgets and urgent earthly needs; state a clear nuanced position (disagree with halting space funding entirely).",
+      "vi": "Mở bài: thừa nhận mâu thuẫn giữa ngân sách công và các vấn đề cấp bách trên Trái Đất; nêu lập trường rõ ràng, có sắc thái (không đồng ý ngừng hoàn toàn kinh phí khám phá vũ trụ)."
+     },
+     {
+      "en": "Body 1: concede the valid ethical concern — housing, poverty and decarbonisation deserve priority funding and careful oversight of bloated space budgets.",
+      "vi": "Thân bài 1: công nhận lập luận đạo đức hợp lý — nhà ở, xóa đói giảm nghèo và giảm phát thải cần được ưu tiên ngân sách và kiểm soát chặt chẽ chi tiêu vũ trụ."
+     },
+     {
+      "en": "Body 2: explain why halting space funding would be counterproductive — climate satellites, disaster forecasting, telecommunications, and medical/materials spin-offs directly aid Earth.",
+      "vi": "Thân bài 2: giải thích vì sao ngừng tài trợ vũ trụ là phản tác dụng — vệ tinh khí hậu, dự báo thiên tai, viễn thông và các ứng dụng phụ trợ về y tế, vật liệu trực tiếp phục vụ đời sống trên Trái Đất."
+     },
+     {
+      "en": "Body 3 / Conclusion: frame the choice as false either–or; advocate proportional budgets with international cost-sharing so urgent social programmes and scientific observation advance together.",
+      "vi": "Kết bài: bác bỏ lựa chọn cực đoan kiểu được mất một chiều; đề xuất phân bổ ngân sách hợp lý kết hợp chia sẻ chi phí quốc tế để cả phúc lợi xã hội lẫn nghiên cứu khoa học cùng phát triển."
+     }
+    ],
+    "modelBand": "Band 7.5–8.0",
+    "model": "With housing shortages, extreme poverty and accelerating climate change demanding urgent action, it is understandable that many citizens question the wisdom of spending billions on rockets and planetary probes. Nevertheless, I strongly disagree with the view that governments should halt space exploration entirely until earthly problems are fully solved. Doing so would not only create an unrealistic benchmark, but would also cut off technologies that directly help tackle those very crises.\n\nCritics of space expenditure do raise a legitimate ethical concern. When families struggle to afford basic healthcare or secure accommodation, allocating public funds to prestige missions — such as billionaire-backed lunar races or speculative crewed expeditions to Mars — can appear detached from daily hardship. Moreover, because human society will never completely eliminate every social or environmental challenge, demanding that all earthly issues be 'resolved' first would effectively end space research indefinitely. What is warranted, therefore, is rigorous scrutiny of budgets so that social welfare and clean-energy transitions continue to receive the overwhelming majority of national resources.\n\nAt the same time, treating space funding and earthly problem-solving as mutually exclusive ignores how deeply the two are connected. Earth-observation satellites provide the indispensable data needed to track deforestation, measure rising sea levels, forecast extreme weather and guide precision agriculture in drought-prone regions. Global positioning systems and satellite communications keep emergency responders connected after earthquakes and floods, often saving thousands of lives. Furthermore, materials and diagnostic instruments originally engineered for orbital missions have yielded everyday breakthroughs in water filtration, solar efficiency and medical imaging. Halting space programmes would therefore undermine the scientific toolkit available to address climate change and poverty alike.\n\nIn conclusion, governments face a question of proportion rather than prohibition. By capping extravagant vanity projects and sharing research costs through international agencies, nations can protect vital funding for housing, education and climate mitigation while retaining the space-based technologies on which modern life and environmental stewardship increasingly depend.",
+    "notes": {
+     "en": "Well-developed nuanced argument maintaining a consistent position; addresses the flawed premise of waiting until problems are 'resolved'; concrete, non-cliché examples (Earth-observation satellites, water filtration, precision agriculture); sophisticated lexical control (*legitimate ethical concern, mutually exclusive, stewardship*); natural cohesion and varied clause structures; approximately 330 words.",
+     "vi": "Lập luận sắc sảo, nhất quán theo hướng bác bỏ việc ngừng hoàn toàn ngân sách vũ trụ; phản biện trực tiếp tiền đề thiếu thực tế của việc chờ 'giải quyết xong' mọi vấn đề; ví dụ cụ thể, tránh sáo rỗng (vệ tinh quan sát Trái Đất, lọc nước, nông nghiệp chính xác); từ vựng học thuật chính xác (*legitimate ethical concern, mutually exclusive, stewardship*); liên kết mạch lạc, cấu trúc câu đa dạng; khoảng 330 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What do you like most about the neighbourhood where you live?",
+      "model": "Probably how walkable it is. Almost everything I need — a small market, a quiet park and my bus stop — is within ten minutes on foot, so I rarely have to deal with heavy city traffic during the week."
+     },
+     {
+      "q": "Do you prefer cooking at home or eating out?",
+      "model": "Definitely cooking at home on weekdays, mainly because it's healthier and far cheaper than buying restaurant meals. At weekends, though, I love going out to try regional dishes that would take far too long to prepare from scratch."
+     },
+     {
+      "q": "How often do you listen to live music?",
+      "model": "Not as often as I'd like, maybe once every couple of months. Ticket prices for big concerts have shot up recently, so I usually go to smaller acoustic gigs hosted by local cafés or university clubs."
+     },
+     {
+      "q": "Did you learn to play a musical instrument when you were younger?",
+      "model": "I tried learning the guitar in secondary school for about a year. I still enjoy strumming a few chords when I'm stressed, although I never practised consistently enough to become genuinely good at it."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a piece of technology or a tool that you find particularly useful in your daily life.",
+     "points": [
+      "what it is and how long you have used it",
+      "how you typically use it each day",
+      "why you chose it over alternatives"
+     ],
+     "final": "and explain how your daily routine would change without it.",
+     "model": "I'd like to talk about my e-reader, which I bought about three years ago when I started commuting across town for university. It's a fairly basic black-and-white model with an electronic-ink screen, no flashy colours or social-media notifications at all.\n\nI use it practically every day, mostly during my morning bus ride and for half an hour before bed. Because the screen mimics printed paper rather than shining light directly into my eyes, it doesn't leave me with the same eye strain I used to get from reading long PDFs on a phone or laptop. I can also highlight unfamiliar vocabulary, tap a word for an instant dictionary definition, and store dozens of academic articles alongside novels without carrying a heavy backpack.\n\nThe main reason I chose a dedicated e-reader instead of a tablet is focus. Whenever I try reading on a tablet, a message pops up and I end up scrolling for twenty minutes without absorbing a single paragraph. With the e-reader, reading feels deliberate and calm.\n\nIf I had to do without it, my routine would definitely feel more fragmented. I'd probably carry fewer books on the bus, go back to printing stacks of course readings, and spend far more late-night time staring at bright screens. For something so simple, it's genuinely improved both my productivity and the way I unwind."
+    },
+    "questions": [
+     {
+      "q": "Do you think physical books will eventually disappear because of devices like that?",
+      "model": "I don't think they'll disappear completely. Digital readers are unbeatable for convenience and travel, yet people still love the physical feel of paper books, especially as gifts or art books worth keeping on a shelf."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do some people become overly dependent on digital tools for everyday tasks?",
+      "model": "I think convenience is a huge factor — navigation apps and automatic reminders reduce mental effort instantly. The downside is that skills we stop using tend to fade quickly. Someone who follows GPS on every journey may never build a mental map of their own city, and spell-checkers can mask weak writing habits rather than fixing them."
+     },
+     {
+      "q": "Should schools teach traditional practical skills alongside modern technology?",
+      "model": "Yes, definitely. Basic practical skills like repairing clothes, budgeting or cooking a balanced meal remain essential regardless of how advanced software becomes. Even in digital careers, knowing how to troubleshoot a problem step by step — rather than just clicking a preset button — builds genuine independence and resilience."
+     },
+     {
+      "q": "How might automation change the kinds of jobs young people aim for in the future?",
+      "model": "Routine administrative and data-entry roles are likely to shrink considerably, so young people will probably gravitate towards fields that combine technical fluency with human judgement. Healthcare, education, skilled trades and creative design all rely on empathy or physical adaptability that machines still struggle to replicate convincingly."
+     }
+    ]
+   }
+  ]
+ }
+}
