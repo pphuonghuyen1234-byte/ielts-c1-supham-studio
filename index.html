@@ -13,39 +13,43 @@
        1. DESIGN TOKENS & DUAL THEME SYSTEM
        ===================================================================== */
     :root {
-      /* Bảng màu C1 Studio: kem · hồng phấn · xanh ngọc */
-      --bg: #FFF8F1;
+      /* Design System 3.0: Navy #102B50 · Teal #159C9A */
+      --bg: #F7F9FC;
       --card: #FFFFFF;
-      --surface: #FBF1E7;
+      --surface: #F1F5F9;
       --sidebar-bg: #FFFFFF;
-      --primary: #168C88;
-      --primary-hover: #0F6F6B;
-      --primary-soft: #E2F3EF;
-      --secondary: #174C4C;
-      --deep: #174C4C;
-      --rose: #E19397;
-      --rose-soft: #F8E5E4;
-      --rose-ink: #8E4048;
-      --amber: #F5D98E;
-      --amber-soft: #FDF3D9;
-      --gold: #7E6218;
-      --ink: #49343D;
-      --muted: #6B5560;
-      --border: rgba(73, 52, 61, 0.10);
-      --border-strong: rgba(22, 140, 136, 0.28);
-      --shadow-sm: 0 1px 2px rgba(73, 52, 61, 0.05);
-      --shadow-md: 0 1px 2px rgba(73, 52, 61, 0.04), 0 10px 24px -16px rgba(73, 52, 61, 0.45);
-      --shadow-lg: 0 2px 4px rgba(73, 52, 61, 0.04), 0 18px 40px -22px rgba(73, 52, 61, 0.55);
-      --hero-grad: linear-gradient(128deg, #FFF8F1 0%, #FDF1E6 34%, #F8E5E4 72%, #E7F4F1 100%);
-      --heading: #174C4C;
-      --topbar-bg: rgba(255, 253, 250, 0.92);
-      --toast-bg: #174C4C;
-      --radius-lg: 20px;
-      --radius-md: 16px;
+      --primary: #159C9A;
+      --primary-hover: #0F7F7D;
+      --primary-soft: #E4F4F3;
+      --primary-soft-2: #D2EDEB;
+      --navy: #102B50;
+      --navy-hover: #0A1E3A;
+      --on-navy: #FFFFFF;
+      --secondary: #102B50;
+      --deep: #102B50;
+      --rose: #E26464;
+      --rose-soft: #FDEDED;
+      --rose-ink: #B42318;
+      --amber: #A3620A;
+      --amber-soft: #FEF4DC;
+      --gold: #8A5A00;
+      --ink: #172B4D;
+      --muted: #718096;
+      --border: #E8EDF3;
+      --border-strong: #D3DCE7;
+      --shadow-sm: 0 1px 2px rgba(16, 43, 80, 0.04);
+      --shadow-md: 0 1px 2px rgba(16, 43, 80, 0.04), 0 8px 20px -14px rgba(16, 43, 80, 0.25);
+      --shadow-lg: 0 2px 6px rgba(16, 43, 80, 0.06), 0 18px 40px -20px rgba(16, 43, 80, 0.35);
+      --hero-grad: #FFFFFF;
+      --heading: #102B50;
+      --topbar-bg: rgba(255, 255, 255, 0.94);
+      --toast-bg: #102B50;
+      --radius-lg: 16px;
+      --radius-md: 14px;
       --radius-sm: 12px;
       --radius-pill: 999px;
       --sidebar-w: 248px;
-      --paper-line: rgba(22, 140, 136, 0.14);
+      --paper-line: rgba(21, 156, 154, 0.14);
       --font-head: 'Inter', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-body: 'Inter', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
       --transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
@@ -53,33 +57,37 @@
 
     /* Chế độ tối (giữ tên "mist" để không mất cài đặt cũ của người dùng) */
     [data-theme="mist"] {
-      --bg: #161012;
-      --card: #1F171A;
-      --surface: #2A2024;
-      --sidebar-bg: #1B1416;
-      --primary: #1BA09A;
-      --primary-hover: #6CC5BF;
-      --primary-soft: #1B3A38;
-      --secondary: #9EE0DA;
-      --deep: #B8E6E2;
-      --rose: #F0A8AE;
-      --rose-soft: #3A2528;
-      --rose-ink: #F5B0B5;
-      --amber: #F5D98E;
-      --amber-soft: #3A3220;
-      --gold: #F5D98E;
-      --ink: #F5EDE8;
-      --muted: #C4B5BC;
-      --border: rgba(245, 237, 232, 0.10);
-      --border-strong: rgba(108, 197, 191, 0.32);
+      --bg: #0B1626;
+      --card: #111F35;
+      --surface: #182A45;
+      --sidebar-bg: #0E1B2F;
+      --primary: #2DB6B3;
+      --primary-hover: #5CCBC8;
+      --primary-soft: #123A40;
+      --primary-soft-2: #17474E;
+      --navy: #2DB6B3;
+      --navy-hover: #5CCBC8;
+      --on-navy: #04202A;
+      --secondary: #CFE0F5;
+      --deep: #CFE0F5;
+      --rose: #F08A8A;
+      --rose-soft: #3A1F27;
+      --rose-ink: #F6A5A5;
+      --amber: #F2C063;
+      --amber-soft: #352A15;
+      --gold: #F2C063;
+      --ink: #E6EDF7;
+      --muted: #9AA9BF;
+      --border: rgba(230, 237, 247, 0.08);
+      --border-strong: rgba(230, 237, 247, 0.16);
       --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
       --shadow-md: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 24px -16px rgba(0, 0, 0, 0.7);
       --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.3), 0 18px 40px -22px rgba(0, 0, 0, 0.8);
-      --hero-grad: linear-gradient(128deg, #1F171A 0%, #251C20 40%, #2C1F22 72%, #1B2E2C 100%);
-      --heading: #B8E6E2;
-      --topbar-bg: rgba(22, 16, 18, 0.94);
-      --toast-bg: #2B5C5A;
-      --paper-line: rgba(108, 197, 191, 0.16);
+      --hero-grad: #111F35;
+      --heading: #F1F5FB;
+      --topbar-bg: rgba(11, 22, 38, 0.94);
+      --toast-bg: #1E3A5F;
+      --paper-line: rgba(45, 182, 179, 0.16);
     }
     [data-theme="mist"] { color-scheme: dark; }
 
@@ -895,7 +903,7 @@
     /* =====================================================================
        8. RESPONSIVE
        ===================================================================== */
-    @media (max-width: 1020px) {
+    @media (max-width: 767px) {
       .sidebar { display: none; }
       .main-area { margin-left: 0; padding-bottom: 84px; }
       .mobile-nav { display: flex; }
@@ -1046,9 +1054,319 @@
       .topbar .sync-chip .ava { display: inline; font-size: 12px; font-weight: 700; }
       .topbar .sync-chip .sync-dot { position: absolute; top: 0; right: 0; width: 10px; height: 10px; border: 2px solid var(--card); }
     }
+
+    /* =====================================================================
+       DESIGN SYSTEM 3.0 — Minimal · Navy #102B50 · Teal #159C9A
+       ===================================================================== */
+    body { font-size: 15px; line-height: 1.6; background: var(--bg); color: var(--ink); }
+    h1, h2, h3, h4 { color: var(--heading); letter-spacing: -0.015em; }
+    .ic { width: 18px; height: 18px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -3px; }
+    .ic.sm { width: 15px; height: 15px; vertical-align: -2px; }
+    .ic.lg { width: 22px; height: 22px; }
+    .ic-box { width: 38px; height: 38px; border-radius: 12px; display: inline-grid; place-items: center; background: var(--primary-soft); color: var(--primary); flex-shrink: 0; }
+    .ic-box.navy { background: rgba(16, 43, 80, 0.07); color: var(--navy); }
+    [data-theme="mist"] .ic-box.navy { background: rgba(255,255,255,0.06); color: var(--ink); }
+    .ic-box.amber { background: var(--amber-soft); color: var(--amber); }
+    .ic-box.rose { background: var(--rose-soft); color: var(--rose-ink); }
+
+    /* Chữ: 4 cỡ chính */
+    .page-h { font-size: 22px; font-weight: 700; color: var(--heading); line-height: 1.3; }
+    .card-title { font-size: 17px; font-weight: 700; line-height: 1.35; color: var(--heading); }
+    .card-sub, .muted { color: var(--muted); font-size: 13.5px; }
+    .card-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--primary); background: none; padding: 0; border: none; }
+    .section-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 6px 0 12px; }
+    .section-h h2 { font-size: 17px; font-weight: 700; }
+    .section-h .link { font-size: 13.5px; font-weight: 600; color: var(--primary); display: inline-flex; align-items: center; gap: 4px; background: none; border: none; cursor: pointer; }
+
+    /* Nút: hover · focus · active · disabled */
+    .btn { border-radius: 12px; font-weight: 600; font-size: 14px; padding: 10px 16px; gap: 8px; box-shadow: none; transition: background .15s, border-color .15s, color .15s, transform .08s; display: inline-flex; align-items: center; justify-content: center; }
+    .btn-sm { padding: 7px 12px; font-size: 13px; border-radius: 10px; }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled, .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; transform: none; }
+    .btn:focus-visible, .sub-tab:focus-visible, .tile:focus-visible, .side-btn:focus-visible, .mob-btn:focus-visible, .icon-btn:focus-visible, .chip-select:focus-visible, .search-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .btn-primary { background: var(--navy); color: var(--on-navy); box-shadow: none; border: 1px solid transparent; }
+    .btn-primary:hover:not(:disabled) { background: var(--navy-hover); box-shadow: none; transform: none; }
+    .btn-accent { background: var(--primary); color: #fff; border: 1px solid transparent; }
+    .btn-accent:hover:not(:disabled) { background: var(--primary-hover); }
+    .btn-soft { background: var(--primary-soft); color: var(--primary); border: 1px solid transparent; }
+    .btn-soft:hover:not(:disabled) { background: var(--primary-soft-2); }
+    .btn-outline { background: var(--card); border: 1px solid var(--border-strong); color: var(--ink); }
+    .btn-outline:hover:not(:disabled) { border-color: var(--primary); color: var(--primary); background: var(--card); }
+    .btn-ghost { background: none; border: none; color: var(--muted); }
+    .btn-ghost:hover { color: var(--ink); background: var(--surface); }
+
+    /* Thẻ */
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow-sm); padding: 20px; }
+    .card .card { border: 1px solid var(--border); box-shadow: none; }
+    .card-soft { background: var(--surface); border: none; border-radius: 12px; }
+    .result-hero, .focus-banner { background: var(--card) !important; box-shadow: none !important; }
+    .badge { border-radius: 999px; font-size: 11.5px; font-weight: 600; padding: 3px 10px; border: none; }
+    .badge-jade { background: var(--primary-soft); color: var(--primary); }
+    .badge-amber { background: var(--amber-soft); color: var(--amber); }
+    .badge-rose { background: var(--rose-soft); color: var(--rose-ink); }
+    .badge-slate { background: var(--surface); color: var(--muted); }
+    .progress-track { background: var(--surface); height: 8px; border-radius: 99px; }
+    .progress-fill { background: var(--primary); border-radius: 99px; }
+    input.field-input, select.field-input, textarea.field-input, .field-input { border: 1px solid var(--border-strong); border-radius: 12px; background: var(--card); }
+    .field-input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+    .check-item { background: var(--surface); border: none; border-radius: 12px; }
+    details.lesson { border: 1px solid var(--border); border-radius: 14px; background: var(--card); box-shadow: none; }
+
+    /* Ô (tile) */
+    .tile { border-radius: 16px; border: 1px solid var(--border); background: var(--card); box-shadow: none; }
+    .tile:hover { border-color: var(--primary); transform: none; }
+    .tile.on { background: var(--primary-soft); border-color: var(--primary); }
+    .tile .t-ic { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; background: var(--primary-soft); color: var(--primary); }
+    .tile.on .t-ic { background: var(--card); }
+    .tile.sm .t-ic { width: 34px; height: 34px; }
+    .tile .t-badge.done { background: var(--primary); color: #fff; }
+
+    /* Thanh chọn */
+    .sub-tab { border: 1px solid var(--border); background: var(--card); color: var(--muted); border-radius: 999px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
+    .sub-tab:hover { color: var(--ink); border-color: var(--border-strong); }
+    .sub-tab.active { background: var(--navy); color: var(--on-navy); border-color: transparent; }
+    .seg { background: var(--surface); border: none; border-radius: 12px; padding: 3px; }
+    .seg button { border-radius: 9px; color: var(--muted); font-weight: 600; }
+    .seg button.active { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(16,43,80,.08); }
+
+    /* Menu trái */
+    .sidebar { background: var(--sidebar-bg); border-right: 1px solid var(--border); box-shadow: none; }
+    .brand-mark { background: var(--navy); color: #fff; border-radius: 12px; box-shadow: none; }
+    [data-theme="mist"] .brand-mark { background: var(--primary); }
+    .brand-text strong { color: var(--heading); }
+    .side-btn { border-radius: 12px; color: var(--muted); font-weight: 600; gap: 12px; }
+    .side-btn:hover { background: var(--surface); color: var(--ink); }
+    .side-btn.active { background: var(--navy); color: var(--on-navy); box-shadow: none; }
+    .side-btn .ic { width: 19px; height: 19px; }
+    .nav-badge { background: var(--primary-soft); color: var(--primary); }
+    .side-btn.active .nav-badge { background: rgba(255,255,255,.16); color: #fff; }
+    .sidebar-toggle { display: none; }
+
+    /* Đầu trang: logo · tiêu đề · tìm kiếm · thông báo · tài khoản */
+    .topbar { background: var(--topbar-bg); border-bottom: 1px solid var(--border); box-shadow: none; display: flex; align-items: center; gap: 14px; flex-wrap: nowrap; }
+    .top-brand { display: none; }
+    .top-greeting { flex: 1; min-width: 0; }
+    .top-greeting strong { font-size: 18px; font-weight: 700; color: var(--heading); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .top-greeting span { font-size: 13px; color: var(--muted); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .search-btn { display: inline-flex; align-items: center; gap: 10px; width: min(340px, 34vw); height: 40px; padding: 0 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--muted); font-size: 13.5px; cursor: pointer; flex-shrink: 0; }
+    .search-btn:hover { border-color: var(--border-strong); }
+    .search-btn .lbl { flex: 1; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .search-btn kbd { font-family: inherit; font-size: 11px; border: 1px solid var(--border-strong); border-radius: 6px; padding: 1px 6px; background: var(--card); }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; flex-wrap: nowrap; }
+    .topbar .icon-btn { width: 40px; height: 40px; padding: 0; border-radius: 12px; border: 1px solid var(--border); background: var(--card); display: inline-grid; place-items: center; position: relative; color: var(--ink); }
+    .topbar .icon-btn:hover { border-color: var(--border-strong); }
+    .topbar .icon-btn .lbl { display: none; }
+    .notif-count { position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 99px; background: var(--rose-ink); color: #fff; font-size: 10.5px; font-weight: 700; display: grid; place-items: center; border: 2px solid var(--card); }
+    .notif-count:empty { display: none; }
+    .topbar .sync-chip { width: 40px; height: 40px; padding: 0; border-radius: 99px; justify-content: center; position: relative; background: var(--navy); color: var(--on-navy); border: none; }
+    .topbar .sync-chip .lbl { display: none; }
+    .topbar .sync-chip .ava { display: inline; font-size: 13px; font-weight: 700; }
+    .topbar .sync-chip .sync-dot { position: absolute; top: 0; right: 0; width: 11px; height: 11px; border: 2px solid var(--card); }
+    .hdr-keep { display: none !important; }
+
+    /* Bảng tìm kiếm & thông báo */
+    .pop-backdrop { position: fixed; inset: 0; z-index: 120; background: rgba(16, 43, 80, 0.28); display: none; }
+    .pop-backdrop.open { display: block; }
+    .search-panel { position: fixed; z-index: 121; top: 72px; left: 50%; transform: translateX(-50%); width: min(620px, calc(100vw - 24px)); background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow-lg); display: none; overflow: hidden; }
+    .search-panel.open { display: block; }
+    .search-panel .sp-input { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+    .search-panel input { flex: 1; border: none; outline: none; background: none; font-size: 16px; color: var(--ink); }
+    .sp-results { max-height: min(60vh, 460px); overflow-y: auto; padding: 6px; }
+    .sp-group { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 10px 10px 4px; }
+    .sp-item { display: flex; align-items: center; gap: 12px; width: 100%; padding: 9px 10px; border: none; background: none; border-radius: 10px; text-align: left; cursor: pointer; color: var(--ink); }
+    .sp-item:hover, .sp-item.sel { background: var(--surface); }
+    .sp-item .sp-t { font-weight: 600; font-size: 14px; }
+    .sp-item .sp-s { font-size: 12px; color: var(--muted); }
+    .sp-empty { padding: 22px; text-align: center; color: var(--muted); font-size: 14px; }
+    .notif-panel { position: fixed; z-index: 121; top: 64px; right: 16px; width: min(360px, calc(100vw - 24px)); background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow-lg); display: none; padding: 8px; }
+    .notif-panel.open { display: block; }
+    .notif-panel h3 { font-size: 15px; padding: 8px 10px; }
+
+    /* Thanh menu dưới (điện thoại) */
+    .mobile-nav { background: var(--card); border: 1px solid var(--border); box-shadow: 0 8px 24px -12px rgba(16,43,80,.25); }
+    .mob-btn { color: var(--muted); border-radius: 12px; }
+    .mob-btn.active { color: var(--primary); background: var(--primary-soft); }
+
+    /* Khung trang: không kéo quá rộng */
+    .content-wrap { max-width: 1240px; margin: 0 auto; width: 100%; }
+
+    /* ===== Responsive: Desktop ≥1200 · Tablet 768–1199 · Mobile <768 ===== */
+    @media (min-width: 768px) and (max-width: 1199px) {
+      .sidebar { display: flex !important; width: 76px; padding: 16px 10px; }
+      .sidebar .brand-text, .sidebar .side-btn span, .sidebar .sidebar-footer .user-meta, .sidebar .sidebar-footer .btn { display: none; }
+      .sidebar .nav-badge { position: absolute; top: 4px; right: 4px; min-width: 18px; padding: 0 4px; font-size: 10px; display: inline-block !important; }
+      .sidebar .side-btn { justify-content: center; padding: 12px 0; position: relative; }
+      .sidebar .brand { justify-content: center; }
+      .sidebar .user-chip { justify-content: center; padding: 6px; }
+      .main-area { margin-left: 76px !important; padding-bottom: 24px !important; }
+      .mobile-nav { display: none !important; }
+      body.side-open .sidebar { width: 248px; box-shadow: var(--shadow-lg); z-index: 130; }
+      body.side-open .sidebar .brand-text, body.side-open .sidebar .side-btn span, body.side-open .sidebar .sidebar-footer .user-meta, body.side-open .sidebar .sidebar-footer .btn { display: revert; }
+      body.side-open .sidebar .side-btn { justify-content: flex-start; padding: 11px 14px; }
+      body.side-open .sidebar .nav-badge { position: static; margin-left: auto; }
+      .sidebar-toggle { display: inline-grid; place-items: center; width: 40px; height: 40px; margin: 0 auto 8px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); color: var(--muted); cursor: pointer; }
+      .grid-asym { grid-template-columns: 1fr; }
+      .search-btn { width: 40px; padding: 0; justify-content: center; }
+      .search-btn .lbl, .search-btn kbd { display: none; }
+    }
+    @media (max-width: 767px) {
+      .topbar { padding: 10px 14px; gap: 10px; }
+      .top-brand { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--navy); color: #fff; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+      [data-theme="mist"] .top-brand { background: var(--primary); }
+      .top-greeting strong { font-size: 16.5px; }
+      .top-greeting span { display: none; }
+      .search-btn { width: 38px; height: 38px; padding: 0; justify-content: center; }
+      .search-btn .lbl, .search-btn kbd { display: none; }
+      .topbar .icon-btn, .topbar .sync-chip { width: 38px; height: 38px; }
+      .top-actions { gap: 6px; }
+      #theme-toggle { display: none; }
+      .card { padding: 16px; border-radius: 14px; }
+      .btn { min-height: 42px; }
+      .btn-sm { min-height: 36px; }
+      .search-panel { top: 12px; }
+      .notif-panel { top: 58px; right: 12px; }
+    }
+
+    /* Tổng quan 3.0 */
+    .dash { gap: 22px; }
+    .welcome { display: flex; flex-direction: row; height: auto; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 24px; }
+    .welcome-text { min-width: 0; flex: 1 1 320px; }
+    .welcome-text .page-h { margin: 4px 0 6px; }
+    .welcome-cta { display: flex; gap: 10px; flex-wrap: wrap; }
+    .dash-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .stat-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+    .stat-row > div { background: var(--surface); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; color: var(--muted); }
+    .stat-row b { font-size: 18px; color: var(--heading); line-height: 1.2; }
+    .stat-row span { font-size: 12px; }
+    .goal-card { display: flex; flex-direction: column; }
+    .goal-name { font-size: 15px; font-weight: 600; color: var(--muted); }
+    .goal-count { display: flex; align-items: baseline; gap: 8px; margin: 2px 0 6px; }
+    .goal-count b { font-size: 40px; line-height: 1.1; color: var(--heading); font-weight: 800; letter-spacing: -0.02em; }
+    .goal-count span { color: var(--muted); font-size: 14px; }
+    .quick-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tile.qa { aspect-ratio: auto; min-height: 120px; justify-content: space-between; }
+    .dash-row > .card { height: auto; }
+    .tile.qa .t-name { font-size: 15px; display: block; }
+    .tile.qa .t-sub { display: block; margin-top: 2px; }
+    .mock-quick { display: flex; flex-direction: row; height: auto; align-items: center; gap: 14px; cursor: pointer; text-align: left; color: var(--ink); width: 100%; }
+    .mock-quick:hover { border-color: var(--primary); }
+    @media (max-width: 1199px) { .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 767px) {
+      .dash { gap: 18px; }
+      .welcome { padding: 18px; }
+      .welcome-cta { width: 100%; }
+      .welcome-cta .btn { flex: 1 1 100%; }
+      .dash-row { grid-template-columns: 1fr; gap: 12px; }
+      .quick-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tile.qa { min-height: 112px; }
+      .goal-count b { font-size: 34px; }
+    }
+
+    /* Ôn luyện 3.0 */
+    .skill-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .skill-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; flex: 1 1 520px; }
+    .skill-tab { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 10px; border-radius: 14px; border: 1px solid var(--border); background: var(--card); color: var(--muted); font-weight: 700; font-size: 14px; cursor: pointer; }
+    .skill-tab:hover { border-color: var(--border-strong); color: var(--ink); }
+    .skill-tab.on { background: var(--primary-soft); color: var(--primary); border-color: var(--primary); }
+    .skill-tab:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .sub-tabs[data-group="practice"] { margin-bottom: 16px; }
+    .fix-list { display: grid; gap: 8px; }
+    .fix-item { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
+    .fix-item.resolved { opacity: .65; }
+    .fix-q { font-size: 14px; }
+    .fix-a { font-size: 13.5px; color: var(--primary); font-weight: 600; margin-top: 4px; }
+    .empty-state { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 28px 16px; border: 1px dashed var(--border-strong); border-radius: 16px; color: var(--muted); }
+    .empty-state strong { color: var(--heading); font-size: 15px; }
+    .empty-state .btn { margin-top: 8px; }
+    .link-btn { background: none; border: none; color: var(--primary); font-weight: 600; font-size: 13.5px; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; padding: 0; }
+    .adv-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+    .adv-head .card-title { margin-bottom: 2px; }
+    @media (max-width: 767px) {
+      .skill-tabs { flex-basis: 100%; gap: 6px; }
+      .skill-tab { flex-direction: column; gap: 4px; padding: 10px 4px; font-size: 12px; }
+      .skill-bar .chip-select { width: 100%; }
+      .sub-tab { padding: 7px 11px; font-size: 13px; }
+      .sub-tab .ic { display: none; }
+    }
+
+    .filter-pill { border-radius: 999px; background: var(--card); border: 1px solid var(--border); color: var(--muted); font-weight: 600; }
+    .filter-pill:hover { color: var(--ink); border-color: var(--border-strong); }
+    .filter-pill.active { background: var(--navy); border-color: transparent; color: var(--on-navy); }
+    .pill-bar { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; }
+    .pill-bar::-webkit-scrollbar { display: none; }
+    #fc-filters { flex: 1 1 auto; min-width: 0; }
+    .flash-card, .flash-face { border-radius: 20px !important; }
+    .srs-row, #fc-srs-row { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    @media (max-width: 767px) {
+      .sub-tabs[data-group="practice"] { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; overflow: visible; }
+      .sub-tabs[data-group="practice"] .sub-tab { justify-content: center; padding: 8px 2px; font-size: 12px; }
+    }
+
+    .fc-controls { max-width: 650px; margin: 0 auto; display: grid; gap: 10px; }
+    .fc-srs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .fc-srs .btn { flex-direction: column; gap: 0; padding: 10px 6px; min-height: 58px; }
+    .fc-k { font-weight: 700; font-size: 14px; }
+    .fc-d { font-size: 11.5px; font-weight: 500; opacity: .75; }
+    #fc-review:hover { border-color: var(--rose); color: var(--rose-ink); }
+    #fc-good:hover { border-color: var(--amber); color: var(--amber); }
+    .fc-nav { display: flex; justify-content: space-between; }
+
+    .chapter-nav { display: grid; gap: 8px; }
+    .chapter-link { display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); color: var(--ink); cursor: pointer; }
+    .chapter-link:hover { border-color: var(--primary); }
+    .ch-ico { color: var(--muted); display: grid; }
+    .ch-st { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 99px; background: var(--surface); color: var(--muted); white-space: nowrap; }
+    .st-done .ch-ico { color: var(--primary); } .st-done .ch-st { background: var(--primary-soft); color: var(--primary); }
+    .st-doing .ch-ico { color: var(--amber); } .st-doing .ch-st { background: var(--amber-soft); color: var(--amber); }
+    .st-planned { opacity: .6; }
+    .ch-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); margin: 4px 0 12px; }
+    .ch-legend b { color: var(--heading); }
+    @media (max-width: 767px) { .chapter-link { flex-wrap: wrap; } .ch-st { margin-left: 34px; } }
+
+    .exam-card { display: flex; flex-direction: column; height: auto; }
+    .exam-head { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
+    .exam-parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .exam-parts > div { display: flex; gap: 10px; align-items: center; background: var(--surface); border-radius: 12px; padding: 9px 12px; }
+    .exam-parts b { display: block; font-size: 13.5px; color: var(--heading); }
+    .exam-parts span span { font-size: 12px; color: var(--muted); }
+    .ep-n { width: 24px; height: 24px; border-radius: 8px; background: var(--card); display: grid; place-items: center; font-weight: 700; font-size: 12px; color: var(--primary); flex-shrink: 0; }
+
+    .sim-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-bottom: 16px; }
+    .sim-step { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); color: var(--ink); text-decoration: none; min-width: 0; }
+    .sim-step:hover { border-color: var(--primary); }
+    .sim-step b { display: block; font-size: 13.5px; color: var(--heading); }
+    .sim-step span span { display: block; font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ss-n { width: 26px; height: 26px; border-radius: 9px; background: var(--primary-soft); color: var(--primary); display: grid; place-items: center; font-weight: 700; font-size: 13px; flex-shrink: 0; }
+    .sim-step.done .ss-n { background: var(--primary); color: #fff; }
+    .anchor { position: relative; top: -80px; display: block; }
+    #sim-s1, #sim-s2, #sim-s3 { scroll-margin-top: 80px; }
+    @media (max-width: 1199px) { .sim-steps { grid-template-columns: repeat(5, minmax(150px, 1fr)); overflow-x: auto; scrollbar-width: none; } }
+    @media (max-width: 767px) { .sim-steps { grid-template-columns: repeat(5, minmax(132px, 1fr)); } }
+
+    .jr-day { margin-bottom: 16px; }
+    .jr-day h3 { font-size: 13px; text-transform: capitalize; color: var(--muted); font-weight: 700; margin-bottom: 8px; }
+    .jr-item { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); margin-bottom: 6px; }
+    .jr-t { font-weight: 600; font-size: 14px; }
+    .sub-tabs[data-group="profile"] { margin-bottom: 16px; }
+
+    .overall-box { background: var(--surface); border: none; }
+    .level-badge { background: var(--navy) !important; color: #fff !important; box-shadow: none !important; }
+    .level-badge * { color: #fff !important; }
+    [data-theme="mist"] .level-badge { background: var(--primary) !important; }
+    .profile-head .user-avatar, .profile-head .avatar-lg { background: var(--navy); color: #fff; }
+    @media (max-width: 767px) {
+      .d-only { display: none; }
+      .sub-tabs[data-group="profile"] { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; overflow: visible; }
+      .sub-tabs[data-group="profile"] .sub-tab { justify-content: center; padding: 8px 2px; font-size: 12px; }
+    }
+
+    .c1-hero { background: var(--card) !important; box-shadow: var(--shadow-sm) !important; border-radius: 20px; }
+    .c1-hero h1 em { color: var(--primary); }
+    .c1-feature .fi { background: var(--primary-soft) !important; color: var(--primary) !important; }
   </style>
 </head>
 <body>
+<!--ICONS:START--><svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><defs><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></g></defs><symbol id="i-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1" /> <rect width="7" height="5" x="14" y="3" rx="1" /> <rect width="7" height="9" x="14" y="12" rx="1" /> <rect width="7" height="5" x="3" y="16" rx="1" /></symbol><symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></symbol><symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2" /> <line x1="12" x2="15" y1="14" y2="11" /> <circle cx="12" cy="14" r="8" /></symbol><symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /></symbol><symbol id="i-presentation" viewBox="0 0 24 24"><path d="M2 3h20" /> <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /> <path d="m7 21 5-5 5 5" /></symbol><symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /></symbol><symbol id="i-pen-line" viewBox="0 0 24 24"><path d="M13 21h8" /> <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /></symbol><symbol id="i-circle-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1" /> <circle cx="12" cy="12" r="10" /></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 6v6l4 2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <line x1="12" x2="12" y1="8" y2="12" /> <line x1="12" x2="12.01" y1="16" y2="16" /></symbol><symbol id="i-book-marked" viewBox="0 0 24 24"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /> <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></symbol><symbol id="i-notebook-pen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /> <path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /> <path d="M12 7v5l4 2" /></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /> <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol><symbol id="i-log-out" viewBox="0 0 24 24"><path d="m16 17 5-5-5-5" /> <path d="M21 12H9" /> <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" /></symbol><symbol id="i-cloud-off" viewBox="0 0 24 24"><path d="M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057" /> <path d="M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78" /> <path d="m2 2 20 20" /></symbol><symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /> <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /> <path d="M8 16H3v5" /></symbol><symbol id="i-book-text" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /> <path d="M8 11h8" /> <path d="M8 7h6" /></symbol><symbol id="i-message-square" viewBox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></symbol><symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 18V5" /> <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /> <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /> <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /> <path d="M18 18a4 4 0 0 0 2-7.465" /> <path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-scroll-text" viewBox="0 0 24 24"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></symbol><symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4" /> <path d="M3 11v-1a4 4 0 0 1 4-4h14" /> <path d="m7 22-4-4 4-4" /> <path d="M21 13v1a4 4 0 0 1-4 4H3" /></symbol><symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" /></symbol><symbol id="i-git-branch" viewBox="0 0 24 24"><path d="M15 6a9 9 0 0 0-9 9V3" /> <circle cx="18" cy="6" r="3" /> <circle cx="6" cy="18" r="3" /></symbol><symbol id="i-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3" /> <path d="M6 6v11" /> <path d="M10 3v18" /> <path d="M14 8v7" /> <path d="M18 5v13" /> <path d="M22 10v3" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol><symbol id="i-microscope" viewBox="0 0 24 24"><path d="M6 18h8" /> <path d="M3 22h18" /> <path d="M14 22a7 7 0 1 0 0-14h-1" /> <path d="M9 14h2" /> <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" /> <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /></symbol><symbol id="i-square-check" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-library" viewBox="0 0 24 24"><path d="m16 6 4 14" /> <path d="M12 6v14" /> <path d="M8 8v12" /> <path d="M4 4v16" /></symbol><symbol id="i-baby" viewBox="0 0 24 24"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /> <path d="M15 12h.01" /> <path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /> <path d="M9 12h.01" /></symbol><symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></symbol><symbol id="i-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></symbol><symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></symbol><symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></symbol><symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></symbol><symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-panel-left-close" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> <path d="m16 15-3-3 3-3" /></symbol><symbol id="i-panel-left-open" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> <path d="m14 9 3 3-3 3" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol><symbol id="i-square-pen" viewBox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" /> <path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" /> <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol><symbol id="i-goal" viewBox="0 0 24 24"><path d="M12 13V2l8 4-8 4" /> <path d="M20.561 10.222a9 9 0 1 1-12.55-5.29" /> <path d="M8.002 9.997a5 5 0 1 0 8.9 2.02" /></symbol><symbol id="i-milestone" viewBox="0 0 24 24"><path d="M12 13v8" /> <path d="M12 3v3" /> <path d="M18.172 6a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" /></symbol><symbol id="i-school" viewBox="0 0 24 24"><path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M18 4.933V21" /> <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" /> <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" /> <path d="M6 4.933V21" /> <circle cx="12" cy="9" r="2" /></symbol><symbol id="i-mic-vocal" viewBox="0 0 24 24"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /> <path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2s-2.775-3.369-1.5-4.5" /> <circle cx="16" cy="7" r="5" /></symbol><symbol id="i-notebook" viewBox="0 0 24 24"><path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <rect width="16" height="20" x="4" y="2" rx="2" /> <path d="M16 2v20" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" /> <rect x="5" y="3" width="5" height="18" rx="1" /></symbol><symbol id="i-square" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M3 5h.01" /> <path d="M3 12h.01" /> <path d="M3 19h.01" /> <path d="M8 5h13" /> <path d="M8 12h13" /> <path d="M8 19h13" /></symbol><symbol id="i-file-check-2" viewBox="0 0 24 24"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="m14 20 2 2 4-4" /></symbol><symbol id="i-shapes" viewBox="0 0 24 24"><path d="M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z" /> <rect x="3" y="14" width="7" height="7" rx="1" /> <circle cx="17.5" cy="17.5" r="3.5" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></symbol></svg><!--ICONS:END-->
   <div class="app-shell">
     <!-- =================================================================
          SLIM LEFT SIDEBAR (5 LOGICAL SECTIONS)
@@ -1062,40 +1380,41 @@
         </div>
       </a>
 
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Mở rộng / thu gọn menu"><svg class="ic " aria-hidden="true"><use href="#i-panel-left-open"/></svg></button>
       <nav class="side-nav" aria-label="Điều hướng chính">
         <button class="side-btn active" data-tab="dashboard">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <svg class="ic " aria-hidden="true"><use href="#i-layout-dashboard"/></svg>
           <span>Tổng quan</span>
         </button>
         <button class="side-btn" data-tab="practice">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
+          <svg class="ic " aria-hidden="true"><use href="#i-headphones"/></svg>
           <span>Ôn luyện</span>
           <span class="nav-badge" id="nav-fc-due" title="Thẻ ôn đến hạn hôm nay">20</span>
         </button>
         <button class="side-btn" data-tab="courses">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+          <svg class="ic " aria-hidden="true"><use href="#i-graduation-cap"/></svg>
           <span>Học phần</span>
         </button>
         <button class="side-btn" data-tab="exam">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M8 20h8M12 16v4M7 9h10M7 13h6"/></svg>
+          <svg class="ic " aria-hidden="true"><use href="#i-clipboard-check"/></svg>
           <span>Phòng thi thử</span>
         </button>
         <button class="side-btn" data-tab="simulator">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="8" cy="12" r="2"/><path d="M14 12h4"/></svg>
+          <svg class="ic " aria-hidden="true"><use href="#i-presentation"/></svg>
           <span>Phòng giả lập</span>
         </button>
         <button class="side-btn" data-tab="profile">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          <svg class="ic " aria-hidden="true"><use href="#i-user"/></svg>
           <span>Hồ sơ của tôi</span>
         </button>
         <button class="side-btn" data-tab="admin" id="side-admin" style="display:none;">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/></svg>
+          <svg class="ic " aria-hidden="true"><use href="#i-shield"/></svg>
           <span>Quản trị</span>
         </button>
       </nav>
 
       <div class="sidebar-footer">
-        <button class="btn btn-soft btn-sm" style="width:100%;" data-open-diag="true">🎯 Đo trình độ &amp; mục tiêu</button>
+        <button class="btn btn-soft btn-sm" style="width:100%;" data-open-diag="true"><svg class="ic sm" aria-hidden="true"><use href="#i-target"/></svg> Đo trình độ &amp; mục tiêu</button>
         <button class="user-chip" id="side-user-chip" type="button" title="Hồ sơ & tài khoản">
           <div class="user-avatar" id="side-avatar">C1</div>
           <div class="user-meta">
@@ -1112,14 +1431,16 @@
          ================================================================= -->
     <div class="main-area">
       <header class="topbar">
+        <span class="top-brand" aria-hidden="true">C1</span>
         <div class="top-greeting">
           <strong id="top-title">Tổng quan &amp; Lộ trình</strong>
           <span id="top-sub">Học sâu bản chất một quy tắc tốt hơn học vẹt mười mẹo thi.</span>
         </div>
+        <button class="search-btn" id="search-open" type="button" aria-label="Tìm kiếm"><svg class="ic " aria-hidden="true"><use href="#i-search"/></svg><span class="lbl">Tìm học phần, dạng bài, đề thi…</span><kbd>Ctrl K</kbd></button>
         <div class="top-actions">
-          <span class="status-pill jade" id="header-band-pill">IELTS 6.0 → 7.5</span>
-          <span class="status-pill amber" id="header-xp">★ 0 XP · 1 ngày</span>
-          <button class="icon-btn" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối"><span id="theme-ico" aria-hidden="true">☾</span><span class="lbl"> <span id="theme-label">Tối</span></span></button>
+          <span class="hdr-keep"><span id="header-band-pill"></span><span id="header-xp"></span></span>
+          <button class="icon-btn" id="notif-btn" type="button" aria-label="Thông báo" aria-haspopup="true"><svg class="ic " aria-hidden="true"><use href="#i-bell"/></svg><span class="notif-count" id="notif-count"></span></button>
+          <button class="icon-btn" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối"><span id="theme-ico" aria-hidden="true"><svg class="ic " aria-hidden="true"><use href="#i-moon"/></svg></span><span class="lbl"> <span id="theme-label">Tối</span></span></button>
           <button class="sync-chip" id="top-sync-chip" type="button" title="Tài khoản & đồng bộ" aria-label="Tài khoản & đồng bộ"><span class="ava" id="top-ava" aria-hidden="true">C1</span><span class="sync-dot"></span><span class="lbl" id="top-sync-label">Chưa đăng nhập</span></button>
         </div>
       </header>
@@ -1129,43 +1450,70 @@
              TAB 1: TỔNG QUAN (DASHBOARD)
              ============================================================= -->
         <section class="tab-pane active" id="tab-dashboard">
-          <div class="stack-gap">
-            <!-- Thẻ Hôm nay -->
-            <div class="grid-asym">
-              <article class="card today-card">
-                <div class="today-head">
-                  <div style="min-width:0;">
-                    <div class="card-eyebrow">Hôm nay</div>
-                    <h2><span id="cd-title">IELTS Academic 7.5</span> · còn <span id="cd-days">0</span> ngày</h2>
-                    <p class="card-sub">Ngày thi <strong id="cd-date-label">01/06/2027</strong> · <span id="cd-hours-budget">≈ 0 giờ ôn</span></p>
-                  </div>
-                  <span class="today-xp" id="today-xp">★ 0 XP</span>
-                </div>
-                <p class="today-sub" id="focus-sub">Ưu tiên kỹ năng yếu nhất của bạn — bấm 1 chạm để bắt đầu.</p>
+          <div class="stack-gap dash">
+            <!-- 1. Lời chào + nút tiếp tục học -->
+            <section class="card welcome">
+              <div class="welcome-text">
+                <div class="card-eyebrow" id="welcome-eyebrow">Hôm nay</div>
+                <h1 class="page-h" id="welcome-title">Chào bạn, sẵn sàng học tiếp?</h1>
+                <p class="muted" id="focus-sub">Ưu tiên kỹ năng yếu nhất của bạn — bấm 1 chạm để bắt đầu.</p>
+              </div>
+              <div class="welcome-cta">
+                <button class="btn btn-primary" id="today-go" type="button">Tiếp tục học</button>
+                <button class="btn btn-outline" type="button" data-jump="practice" data-sub="theory"><svg class="ic sm" aria-hidden="true"><use href="#i-book-open"/></svg> Ôn luyện 4 kỹ năng</button>
+              </div>
+              <div class="hidden-keep"><h2 id="focus-title"></h2><span id="cd-hours"></span><span id="cd-mins"></span><span id="cd-secs"></span><button type="button" data-open-diag="true" id="today-diag"></button><span id="today-xp"></span></div>
+            </section>
+
+            <!-- 2–3. Tiến độ học tập | Mục tiêu -->
+            <div class="dash-row">
+              <article class="card">
+                <div class="section-h" style="margin:0 0 14px;"><h2>Tiến độ học tập</h2><button class="link" type="button" data-jump="profile" data-sub="progress">Chi tiết <svg class="ic sm" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
                 <div class="mini-stat">
                   <div class="mini-ring" title="Mức làm chủ mục tiêu"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="var(--surface)" stroke-width="12"></circle><circle id="mastery-ring" cx="50" cy="50" r="42" fill="none" stroke="var(--primary)" stroke-width="12" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="263.89"></circle></svg><b id="mastery-pct">0%</b></div>
                   <div style="flex:1; min-width:0;">
-                    <div style="display:flex; justify-content:space-between; font-size:13px; color:var(--muted); margin-bottom:5px;"><span>Học hôm nay</span><strong id="daily-min-done" style="color:var(--ink);">0 / 60p</strong></div>
+                    <div style="display:flex; justify-content:space-between; font-size:13.5px; color:var(--muted); margin-bottom:6px;"><span>Học hôm nay</span><strong id="daily-min-done" style="color:var(--ink);">0 / 60p</strong></div>
                     <div class="progress-track"><div class="progress-fill" id="daily-min-bar" style="width:0%"></div></div>
                   </div>
                 </div>
-                <button class="btn btn-primary today-main" id="today-go" type="button">▶ Học tiếp</button>
-                <div class="tiles t6">
-                  <button class="tile sm" type="button" data-open-diag="true"><span class="t-em">🎯</span><span class="t-name">Đo trình độ</span></button>
-                  <button class="tile sm" type="button" data-jump="practice" data-sub="bank"><span class="t-em">📝</span><span class="t-name">Bộ đề</span></button>
-                  <button class="tile sm" type="button" data-jump="practice" data-sub="studio"><span class="t-em">🎙</span><span class="t-name">Nói &amp; Viết</span></button>
-                  <button class="tile sm" type="button" data-jump="practice" data-sub="quick"><span class="t-em">🗂</span><span class="t-name">Ôn nhanh</span></button>
-                  <button class="tile sm" type="button" data-jump="exam" id="tile-exam"><span class="t-em">⏱</span><span class="t-name">Thi thử</span></button>
-                  <button class="tile sm" type="button" data-jump="simulator"><span class="t-em">🎭</span><span class="t-name">Đóng vai</span></button>
+                <div class="stat-row">
+                  <div><svg class="ic sm" aria-hidden="true"><use href="#i-flame"/></svg><b id="dash-streak">0</b><span>ngày liên tiếp</span></div>
+                  <div><svg class="ic sm" aria-hidden="true"><use href="#i-star"/></svg><b id="dash-xp">0</b><span>XP</span></div>
+                  <div><svg class="ic sm" aria-hidden="true"><use href="#i-layers"/></svg><b id="dash-cards">0/20</b><span>thẻ đã thuộc</span></div>
+                  <div><svg class="ic sm" aria-hidden="true"><use href="#i-file-check-2"/></svg><b id="dash-tests">0</b><span>phần đề đã làm</span></div>
                 </div>
-                <div class="hidden-keep"><h2 id="focus-title"></h2><span id="cd-hours"></span><span id="cd-mins"></span><span id="cd-secs"></span><button type="button" data-open-diag="true" id="today-diag"></button></div>
               </article>
+              <article class="card goal-card">
+                <div class="section-h" style="margin:0 0 10px;"><h2>Mục tiêu</h2><span class="badge badge-jade" id="diag-feasibility-badge">—</span></div>
+                <div class="goal-name" id="cd-title">IELTS 7.5</div>
+                <div class="goal-count"><b id="cd-days">0</b><span>ngày đến kỳ thi</span></div>
+                <div class="muted">Ngày thi <strong id="cd-date-label" style="color:var(--ink);">01/06/2027</strong> · <span id="cd-hours-budget">≈ 0 giờ ôn</span></div>
+                <button class="btn btn-outline btn-sm" type="button" data-open-diag="true" style="margin-top:14px; align-self:flex-start;"><svg class="ic sm" aria-hidden="true"><use href="#i-goal"/></svg> Đo trình độ &amp; đổi mục tiêu</button>
+              </article>
+            </div>
 
+            <!-- 4. Truy cập nhanh -->
+            <section>
+              <div class="section-h"><h2>Truy cập nhanh</h2></div>
+              <div class="tiles quick-tiles">
+                <button class="tile qa" type="button" data-jump="courses"><span class="t-ic"><svg class="ic" aria-hidden="true"><use href="#i-graduation-cap"/></svg></span><span><span class="t-name">Học phần</span><span class="t-sub" id="qa-courses">18 học phần chuyên ngành</span></span></button>
+                <button class="tile qa" type="button" data-jump="practice" data-sub="theory"><span class="t-ic"><svg class="ic" aria-hidden="true"><use href="#i-headphones"/></svg></span><span><span class="t-name">Ôn luyện</span><span class="t-sub">Listening · Reading · Writing · Speaking</span></span></button>
+                <button class="tile qa" type="button" data-jump="practice" data-sub="quick"><span class="t-ic"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><span><span class="t-name">Flashcards</span><span class="t-sub" id="qa-cards">Thẻ từ ôn theo SM-2</span></span></button>
+                <button class="tile qa" type="button" data-jump="exam"><span class="t-ic"><svg class="ic" aria-hidden="true"><use href="#i-clipboard-check"/></svg></span><span><span class="t-name">Thi thử</span><span class="t-sub">IELTS Academic · C1 Advanced</span></span></button>
+              </div>
+            </section>
+
+            <!-- 5. Lộ trình | Phiên học tập trung -->
+            <div class="grid-asym">
+              <section>
+                <div class="section-h"><h2>Lộ trình 3 chặng</h2></div>
+                <div id="roadmap-grid" style="display:grid; gap:10px;"></div>
+              </section>
               <article class="card">
                 <div class="card-header">
                   <div>
                     <div class="card-eyebrow">Học theo 4 bước</div>
-                    <h3 class="card-title">Đồng hồ phiên học</h3>
+                    <h3 class="card-title">Phiên học tập trung</h3>
                   </div>
                   <div class="mode-switch">
                     <button class="mode-btn" data-timer-mode="20">20p</button>
@@ -1185,20 +1533,20 @@
                 </div>
                 <div style="display:flex; gap:8px; margin-top:auto;">
                   <button class="btn btn-primary btn-sm" id="timer-toggle" style="flex:1;">Bắt đầu</button>
-                  <button class="btn btn-outline btn-sm" id="timer-next-step">Tiếp →</button>
-                  <button class="btn btn-soft btn-sm" id="timer-reset">↺</button>
+                  <button class="btn btn-outline btn-sm" id="timer-next-step">Bước tiếp <svg class="ic sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                  <button class="btn btn-outline btn-sm" id="timer-reset" aria-label="Đặt lại"><svg class="ic sm" aria-hidden="true"><use href="#i-rotate-ccw"/></svg></button>
                 </div>
               </article>
             </div>
 
-            <!-- Row 2: 3-Phase Adaptive Roadmap -->
-            <div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
-                <h2 style="font-size:18px;">Lộ trình 3 chặng của bạn</h2>
-                <span class="badge badge-jade" id="diag-feasibility-badge">Lộ trình lý tưởng</span>
+            <!-- 6. Thi thử nhanh -->
+            <section>
+              <div class="section-h"><h2>Thi thử</h2><button class="link" type="button" data-jump="exam">Phòng thi <svg class="ic sm" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
+              <div class="dash-row">
+                <button type="button" class="card mock-quick" data-jump="exam"><span class="ic-box navy"><svg class="ic" aria-hidden="true"><use href="#i-clipboard-check"/></svg></span><span style="flex:1; min-width:0; text-align:left;"><span class="card-title" style="display:block;">IELTS Academic</span><span class="muted" id="mq-ielts">Listening · Reading · Writing · Speaking · khoảng 2 giờ 45 phút</span></span><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+                <button type="button" class="card mock-quick" data-jump="exam"><span class="ic-box navy"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></span><span style="flex:1; min-width:0; text-align:left;"><span class="card-title" style="display:block;">Cambridge C1 Advanced</span><span class="muted" id="mq-cambridge">Reading &amp; Use of English · Writing · Listening · Speaking · khoảng 4 giờ</span></span><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
               </div>
-              <div id="roadmap-grid" style="display:grid; gap:10px;"></div>
-            </div>
+            </section>
           </div>
         </section>
 
@@ -1206,24 +1554,29 @@
              TAB 2: ÔN LUYỆN 4 KỸ NĂNG (LÝ THUYẾT · BỘ ĐỀ · SPEAKING STUDIO · XƯỞNG CÂU · FLASHCARD · ĐẤU TRƯỜNG)
              ============================================================= -->
         <section class="tab-pane" id="tab-practice">
+          <div class="skill-bar" id="skill-bar" role="tablist" aria-label="Chọn kỹ năng"></div>
           <div class="sub-tabs" data-group="practice">
-            <button class="sub-tab active" data-sub="theory"><span class="e">📘 </span>Lý thuyết</button>
-            <button class="sub-tab" data-sub="bank"><span class="e">📝 </span>Bộ đề</button>
-            <button class="sub-tab" data-sub="studio"><span class="e">🎙 </span>Nói &amp; Viết</button>
-            <button class="sub-tab" data-sub="quick"><span class="e">🗂 </span>Ôn nhanh</button>
+            <button class="sub-tab active" data-sub="theory"><svg class="ic sm" aria-hidden="true"><use href="#i-book-open"/></svg>Lý thuyết</button>
+            <button class="sub-tab" data-sub="bank"><svg class="ic sm" aria-hidden="true"><use href="#i-file-text"/></svg>Thực hành</button>
+            <button class="sub-tab" data-sub="fix"><svg class="ic sm" aria-hidden="true"><use href="#i-circle-alert"/></svg>Chữa lỗi</button>
+            <button class="sub-tab" data-sub="studio"><svg class="ic sm" aria-hidden="true"><use href="#i-sparkles"/></svg>Nâng cao</button>
+            <button class="sub-tab" data-sub="quick"><svg class="ic sm" aria-hidden="true"><use href="#i-layers"/></svg>Flashcards</button>
           </div>
 
           <div class="sub-pane active" id="sub-theory"><div id="theory-root"></div></div>
           <div class="sub-pane" id="sub-bank"><div id="bank-root"></div></div>
+          <div class="sub-pane" id="sub-fix"><div id="fix-root"></div></div>
 
           <!-- SUB: STUDIO NÓI & VIẾT (gộp Xưởng câu + Speaking Studio) -->
           <div class="sub-pane" id="sub-studio">
+            <div id="adv-lr"></div>
+            <div id="studio-main">
             <div class="pill-bar" id="studio-modes">
-              <button class="filter-pill active" data-studio="write">✍ Nâng cấp câu (viết)</button>
-              <button class="filter-pill" data-studio="p1">🎙 Nói · Part 1</button>
-              <button class="filter-pill" data-studio="p2">🎙 Nói · Part 2 Cue Card</button>
+              <button class="filter-pill active" data-studio="write">Nâng cấp câu (Writing)</button>
+              <button class="filter-pill" data-studio="p1">Speaking · Part 1</button>
+              <button class="filter-pill" data-studio="p2">Speaking · Part 2 Cue Card</button>
             </div>
-            <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">Cách luyện: viết bản nâng cấp của bạn → xem đáp án C1 → bấm <strong>🎙 Nói câu này</strong> để đọc to và ghi âm, biến cấu trúc viết thành phản xạ nói. Phần giảng lại kiến thức (Teach-back) nằm ở <strong>Phòng giả lập</strong>.</div>
+            <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">Cách luyện: viết bản nâng cấp của bạn → xem đáp án C1 → bấm <strong>Nói câu này</strong> để đọc to và ghi âm, biến cấu trúc viết thành phản xạ nói. Phần giảng lại kiến thức (Teach-back) nằm ở <strong>Phòng giả lập</strong>.</div>
             <div id="studio-write">
             <article class="card" style="max-width:780px; margin:0 auto;">
               <div class="card-header">
@@ -1237,7 +1590,7 @@
               <div style="display:flex; justify-content:space-between; gap:8px; margin-top:16px; flex-wrap:wrap;">
                 <button class="btn btn-outline btn-sm" id="ws-prev">← Trước</button>
                 <button class="btn btn-soft btn-sm" id="ws-hint-btn">Hiện gợi ý &amp; Đáp án C1</button>
-                <button class="btn btn-amber btn-sm" id="ws-speak-btn">🎙 Nói câu này</button>
+                <button class="btn btn-amber btn-sm" id="ws-speak-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói câu này</button>
                 <button class="btn btn-primary btn-sm" id="ws-next">Tiếp →</button>
               </div>
             </article>
@@ -1252,7 +1605,7 @@
                       <h3 class="card-title" id="spk-prompt-title">Câu hỏi phản xạ</h3>
                     </div>
                     <div style="display:flex; gap:6px;">
-                      <button class="btn btn-soft btn-sm" id="spk-tts-btn">🔊 Đọc đề</button>
+                      <button class="btn btn-soft btn-sm" id="spk-tts-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Đọc đề</button>
                       <button class="btn btn-outline btn-sm" id="spk-next-btn">Đổi đề</button>
                     </div>
                   </div>
@@ -1288,8 +1641,8 @@
                   <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
                     <button class="btn btn-primary btn-sm" id="spk-rec-btn">● Bắt đầu ghi âm</button>
                     <button class="btn btn-danger btn-sm" id="spk-stop-btn" style="display:none;">■ Dừng &amp; Phân tích</button>
-                    <button class="btn btn-outline btn-sm" id="spk-prep-btn">⏱ Bấm 1p chuẩn bị</button>
-                    <button class="btn btn-soft btn-sm" id="spk-clear-btn">↺ Làm mới</button>
+                    <button class="btn btn-outline btn-sm" id="spk-prep-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-timer"/></svg> 1 phút chuẩn bị</button>
+                    <button class="btn btn-soft btn-sm" id="spk-clear-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-rotate-ccw"/></svg> Làm mới</button>
                   </div>
 
                   <audio id="spk-audio-player" controls style="width:100%; display:none; margin-bottom:12px;"></audio>
@@ -1320,12 +1673,13 @@
             </div>
             </div>
           </div>
+          </div>
 
           <!-- SUB: ÔN NHANH (gộp Flashcard + Đấu trường) -->
           <div class="sub-pane" id="sub-quick">
             <div class="pill-bar" id="quick-modes" style="justify-content:center;">
-              <button class="filter-pill active" data-quick="sub-flashcards">🗂 Lật thẻ (20 thẻ)</button>
-              <button class="filter-pill" data-quick="sub-quiz">🏆 Kiểm tra nhanh 12 câu</button>
+              <button class="filter-pill active" data-quick="sub-flashcards">Lật thẻ (20 thẻ)</button>
+              <button class="filter-pill" data-quick="sub-quiz">Kiểm tra nhanh 12 câu</button>
             </div>
           <div class="quick-mode active" id="sub-flashcards">
             <div style="max-width:650px; margin:0 auto 14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
@@ -1346,14 +1700,14 @@
                   </div>
                   <div class="flash-word" id="fc-front-word">Nominalization</div>
                   <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <button class="btn btn-soft btn-sm" id="fc-speak-front" type="button">🔊 Nghe</button>
+                    <button class="btn btn-soft btn-sm" id="fc-speak-front" type="button"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Nghe</button>
                     <span style="font-size:12px; color:var(--muted);">Chạm hoặc bấm Space để lật</span>
                   </div>
                 </div>
                 <div class="flash-face flash-back">
                   <div style="display:flex; justify-content:space-between; align-items:center;">
                     <span class="badge badge-amber">Nghĩa &amp; Ứng dụng</span>
-                    <button class="btn btn-soft btn-sm" id="fc-speak-ex" type="button">🔊 Nghe ví dụ</button>
+                    <button class="btn btn-soft btn-sm" id="fc-speak-ex" type="button"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Nghe ví dụ</button>
                   </div>
                   <div>
                     <div id="fc-meaning" style="font-family:var(--font-head); font-size:18px; font-weight:700; margin-bottom:8px;"></div>
@@ -1364,14 +1718,13 @@
                 </div>
               </div>
             </div>
-            <div style="max-width:650px; margin:0 auto; display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
-              <button class="btn btn-outline btn-sm" id="fc-prev">← Trước</button>
-              <div style="display:flex; gap:8px;">
-                <button class="btn btn-rose btn-sm" id="fc-review">Quên (1 ngày)</button>
-                <button class="btn btn-amber btn-sm" id="fc-good">Khá (3 ngày)</button>
-                <button class="btn btn-primary btn-sm" id="fc-master">Thuộc (7 ngày · +5 XP)</button>
+            <div class="fc-controls">
+              <div class="fc-srs" role="group" aria-label="Mức ghi nhớ">
+                <button class="btn btn-outline" id="fc-review"><span class="fc-k">Quên</span><span class="fc-d">ôn lại sau 1 ngày</span></button>
+                <button class="btn btn-outline" id="fc-good"><span class="fc-k">Nhớ mờ</span><span class="fc-d">sau 3 ngày</span></button>
+                <button class="btn btn-primary" id="fc-master"><span class="fc-k">Đã thuộc</span><span class="fc-d">sau 7 ngày · +5 XP</span></button>
               </div>
-              <button class="btn btn-outline btn-sm" id="fc-next">Sau →</button>
+              <div class="fc-nav"><button class="btn btn-ghost btn-sm" id="fc-prev"><svg class="ic sm" aria-hidden="true"><use href="#i-chevron-left"/></svg> Thẻ trước</button><button class="btn btn-ghost btn-sm" id="fc-next">Thẻ sau <svg class="ic sm" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
             </div>
           </div>
 
@@ -1440,19 +1793,20 @@
              TAB 5: PHÒNG GIẢ LẬP (MICRO-TEACHING)
              ============================================================= -->
         <section class="tab-pane" id="tab-simulator">
-          <div class="card-soft" style="margin-bottom:16px; font-size:13px; display:flex; gap:10px; align-items:flex-start; background:var(--amber-soft); border-color:rgba(233,184,114,0.55);">
-            <span style="font-size:18px; line-height:1;">🎭</span>
+          <nav class="sim-steps" aria-label="Quy trình thực hành"><a href="#sim-s1" class="sim-step" data-simstep="sim-s1"><span class="ss-n">1</span><span><b>Khởi động</b><span>Teach-back 2 phút</span></span></a><a href="#sim-s2" class="sim-step" data-simstep="sim-s2"><span class="ss-n">2</span><span><b>Chọn tình huống</b><span>Cấp học & lớp</span></span></a><a href="#sim-s3" class="sim-step" data-simstep="sim-s3"><span class="ss-n">3</span><span><b>Đứng lớp</b><span>Gõ hoặc nói lời giảng</span></span></a><a href="#sim-s4" class="sim-step" data-simstep="sim-s4"><span class="ss-n">4</span><span><b>Nhận phản hồi</b><span>4 tiêu chí TESOL</span></span></a><a href="#sim-s5" class="sim-step" data-simstep="sim-s5"><span class="ss-n">5</span><span><b>Đánh giá</b><span>So với lời giảng mẫu</span></span></a></nav>
+          <div class="card-soft" style="margin-bottom:16px; font-size:13px; display:flex; gap:10px; align-items:flex-start;">
+            <span class="ic-box" style="width:34px;height:34px;"><svg class="ic sm" aria-hidden="true"><use href="#i-presentation"/></svg></span>
             <div><strong>Cách luyện:</strong> chọn cấp học → đọc tình huống → gõ hoặc nói nguyên văn lời giảng → bấm chấm. Điểm hiện là <strong>chấm sơ bộ theo từ khóa sư phạm</strong>, chỉ để tự luyện, không thay cho nhận xét của giảng viên hướng dẫn.</div>
           </div>
           <!-- TEACH-BACK (chuyển từ Speaking Studio) -->
-          <article class="card" style="height:auto; margin-bottom:16px;">
+          <article class="card" id="sim-s1" style="height:auto; margin-bottom:16px;">
             <div class="card-header">
               <div>
                 <div class="card-eyebrow">Teach-back · 2 phút</div>
                 <h3 class="card-title">Giảng lại một khái niệm như đang đứng lớp</h3>
               </div>
               <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                <button class="btn btn-soft btn-sm" id="tb-tts">🔊 Đọc đề</button>
+                <button class="btn btn-soft btn-sm" id="tb-tts"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Đọc đề</button>
                 <button class="btn btn-outline btn-sm" id="tb-next">Đổi đề</button>
               </div>
             </div>
@@ -1472,6 +1826,7 @@
 
           <!-- MICRO-TEACHING SIMULATION ROOM -->
           <div id="sim-root">
+            <div id="sim-s2" class="section-h" style="margin-top:4px;"><h2>Chọn cấp học</h2></div>
             <div class="pill-bar" id="mt-level-pills">
               <button class="filter-pill active" data-mtlvl="c1">Cấp 1 · Tiểu học (Pre-A1–A1)</button>
               <button class="filter-pill" data-mtlvl="c2">Cấp 2 · THCS (A1–B1)</button>
@@ -1488,7 +1843,7 @@
                       <h3 class="card-title" id="mt-scenario-title">Tình huống lớp học</h3>
                     </div>
                     <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                      <button class="btn btn-soft btn-sm" id="mt-tts-btn">🔊 Đọc đề</button>
+                      <button class="btn btn-soft btn-sm" id="mt-tts-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Đọc đề</button>
                       <button class="btn btn-outline btn-sm" id="mt-next-btn">Đổi tình huống</button>
                     </div>
                   </div>
@@ -1500,7 +1855,7 @@
                   <div class="card-soft" id="mt-student-quote" style="background:var(--amber-soft); border-color:rgba(233,184,114,0.55); font-size:13.5px;"></div>
                 </article>
 
-                <article class="card">
+                <article class="card" id="sim-s3">
                   <div class="card-header" style="margin-bottom:8px;">
                     <div>
                       <div class="card-eyebrow">Thực hành đứng lớp</div>
@@ -1510,9 +1865,9 @@
                   </div>
                   <textarea class="lined-paper" id="mt-input" style="min-height:170px;" placeholder="Gõ nguyên văn lời em sẽ nói trước lớp (câu lệnh, ICQs/CCQs, cách sửa lỗi và dẫn dắt học sinh)..."></textarea>
                   <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:12px; flex-wrap:wrap;">
-                    <button class="btn btn-outline btn-sm" id="mt-clear-btn">↺ Xóa nháp</button>
+                    <button class="btn btn-outline btn-sm" id="mt-clear-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-rotate-ccw"/></svg> Xóa nháp</button>
                     <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                      <button class="btn btn-outline btn-sm" id="mt-voice-btn">🎙 Nói thay vì gõ</button>
+                      <button class="btn btn-outline btn-sm" id="mt-voice-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói thay vì gõ</button>
                       <button class="btn btn-soft btn-sm" id="mt-show-model-btn">Xem bài giảng mẫu</button>
                       <button class="btn btn-primary btn-sm" id="mt-submit-btn">Chấm điểm Sư phạm (+20 XP)</button>
                     </div>
@@ -1521,7 +1876,7 @@
               </div>
 
               <div class="stack-gap">
-                <article class="card" id="mt-feedback-card">
+                <article class="card" id="mt-feedback-card"><span id="sim-s4" class="anchor"></span>
                   <div class="card-header">
                     <div>
                       <div class="card-eyebrow">Phản hồi Mentor</div>
@@ -1539,7 +1894,7 @@
                   </div>
                 </article>
 
-                <article class="card" id="mt-model-card" style="display:none;">
+                <article class="card" id="mt-model-card" style="display:none;"><span id="sim-s5" class="anchor"></span>
                   <div class="card-header" style="margin-bottom:6px;">
                     <div>
                       <div class="card-eyebrow">Model Script</div>
@@ -1575,7 +1930,8 @@
           <div class="sub-tabs" data-group="profile">
             <button class="sub-tab active" data-sub="perf">Học lực</button>
             <button class="sub-tab" data-sub="progress">Tiến độ</button>
-            <button class="sub-tab" data-sub="notes">Sổ ghi chép</button>
+            <button class="sub-tab" data-sub="notes">Sổ lỗi<span class="d-only">&nbsp;&amp; Sổ tay</span></button>
+            <button class="sub-tab" data-sub="journal">Nhật ký</button>
             <button class="sub-tab" data-sub="account">Tài khoản</button>
           </div>
 
@@ -1588,7 +1944,7 @@
                     <div class="card-eyebrow">Phân tích chẩn đoán</div>
                     <h3 class="card-title">Overall &amp; 4 kỹ năng vs Mục tiêu</h3>
                   </div>
-                  <button class="btn btn-soft btn-sm" data-open-diag="true">🎯 Đo trình độ</button>
+                  <button class="btn btn-soft btn-sm" data-open-diag="true"><svg class="ic sm" aria-hidden="true"><use href="#i-target"/></svg> Đo trình độ</button>
                 </div>
                 <div id="dash-overall"></div>
                 <div class="skill-bars" id="dash-skill-bars"></div>
@@ -1626,7 +1982,7 @@
                     <h3 class="card-title">IELTS Overall qua các lần đo</h3>
                     <p class="card-sub">Mỗi lần làm Kiểm tra đầu vào hoặc tự cập nhật điểm được lưu lại một mốc.</p>
                   </div>
-                  <button class="btn btn-soft btn-sm" data-open-diag="true">🎯 Đo lại trình độ</button>
+                  <button class="btn btn-soft btn-sm" data-open-diag="true"><svg class="ic sm" aria-hidden="true"><use href="#i-target"/></svg> Đo lại trình độ</button>
                 </div>
                 <div class="chart-wrap" id="pg-chart"></div>
               </article>
@@ -1698,7 +2054,9 @@
             </div>
           </div>
 
+          <div class="sub-pane" id="sub-journal"><div id="journal-root"></div></div>
           <div class="sub-pane" id="sub-account">
+            <article class="card" style="height:auto; margin-bottom:16px; flex-direction:row; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;"><div><h3 class="card-title">Giao diện</h3><p class="muted">Sáng hoặc tối, lưu theo tài khoản.</p></div><button class="btn btn-outline btn-sm" type="button" id="acct-theme-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-moon"/></svg> <span id="acct-theme">Chuyển sang giao diện tối</span></button></article>
             <article class="card" id="acct-card"></article>
             <p class="card-sub" id="autobk-status" style="margin-top:10px;"></p>
           </div>
@@ -1710,27 +2068,27 @@
   <!-- Mobile Bottom Nav (6 Icons) -->
   <nav class="mobile-nav" aria-label="Điều hướng di động">
     <button class="mob-btn active" data-tab="dashboard">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      <svg class="ic lg" aria-hidden="true"><use href="#i-layout-dashboard"/></svg>
       <span>Tổng quan</span>
     </button>
     <button class="mob-btn" data-tab="practice">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
+      <svg class="ic lg" aria-hidden="true"><use href="#i-headphones"/></svg>
       <span>Ôn luyện</span>
     </button>
     <button class="mob-btn" data-tab="courses">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+      <svg class="ic lg" aria-hidden="true"><use href="#i-graduation-cap"/></svg>
       <span>Học phần</span>
     </button>
     <button class="mob-btn" data-tab="exam">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+      <svg class="ic lg" aria-hidden="true"><use href="#i-clipboard-check"/></svg>
       <span>Thi thử</span>
     </button>
     <button class="mob-btn" data-tab="simulator">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="8" cy="12" r="2"/><path d="M14 12h4"/></svg>
+      <svg class="ic lg" aria-hidden="true"><use href="#i-presentation"/></svg>
       <span>Giả lập</span>
     </button>
     <button class="mob-btn" data-tab="profile">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+      <svg class="ic lg" aria-hidden="true"><use href="#i-user"/></svg>
       <span>Hồ sơ</span>
     </button>
   </nav>
@@ -1750,7 +2108,7 @@
           <strong style="font-size:13px; color:var(--primary);">Cách chính xác nhất: làm bài kiểm tra</strong> <button type="button" class="btn btn-outline btn-sm" id="diag-cert-btn" style="margin-left:6px;">Đã có chứng chỉ? Nhập điểm</button>
           <div style="font-size:12px; color:var(--muted);">Bài kiểm tra nhanh 4 kỹ năng (~15 phút) để xếp lộ trình. Muốn đo kỹ hơn, làm một đề trong Ôn luyện › Bộ đề — điểm tự cập nhật vào hồ sơ.</div>
         </div>
-        <button class="btn btn-primary btn-sm" type="button" id="open-placement-btn">⚡ Kiểm tra 4 kỹ năng</button>
+        <button class="btn btn-primary btn-sm" type="button" id="open-placement-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-zap"/></svg> Kiểm tra 4 kỹ năng</button>
       </div>
       <div class="modal-grid">
         <div><label class="field-label" for="d-name">Tên của bạn</label><input class="field-input" id="d-name" type="text" placeholder="Phương Huyền" /></div>
@@ -1807,7 +2165,7 @@
               <strong style="font-size:13.5px; color:var(--primary);">Audio Bài giảng ngắn (~30 giây)</strong>
               <div style="font-size:12px; color:var(--muted);">Bấm nghe 1–2 lần rồi trả lời 3 câu hỏi bên dưới.</div>
             </div>
-            <button type="button" class="btn btn-primary btn-sm" id="pt-listen-play">🔊 Phát audio</button>
+            <button type="button" class="btn btn-primary btn-sm" id="pt-listen-play"><svg class="ic sm" aria-hidden="true"><use href="#i-play"/></svg> Phát audio</button>
           </div>
           <div id="pt-listen-qs" style="display:flex; flex-direction:column; gap:10px;"></div>
         </div>
@@ -1939,9 +2297,9 @@
         <div class="hero-meta" id="gate-meta"></div>
       </section>
       <div class="c1-grid3">
-        <div class="c1-feature"><div class="fi teal">✓</div><h3>Đo trình độ</h3><p>Kiểm tra 4 kỹ năng (~15 phút) hoặc nhập IELTS, TOEIC, VSTEP, Cambridge. Tự quy đổi sang CEFR.</p></div>
-        <div class="c1-feature"><div class="fi rose">📝</div><h3>Bộ đề theo lộ trình</h3><p>Đề trọn bộ và đề lẻ từng kỹ năng, chấm tự động, câu sai ghi vào sổ lỗi.</p></div>
-        <div class="c1-feature"><div class="fi butter">🎓</div><h3>Học phần sư phạm</h3><p>Ngôn ngữ học, phương pháp, kiểm tra đánh giá, văn hóa — song ngữ Anh–Việt, có nguồn tham khảo.</p></div>
+        <div class="c1-feature"><div class="fi teal"><svg class="ic lg" aria-hidden="true"><use href="#i-target"/></svg></div><h3>Đo trình độ</h3><p>Kiểm tra 4 kỹ năng (~15 phút) hoặc nhập IELTS, TOEIC, VSTEP, Cambridge. Tự quy đổi sang CEFR.</p></div>
+        <div class="c1-feature"><div class="fi rose"><svg class="ic lg" aria-hidden="true"><use href="#i-file-text"/></svg></div><h3>Bộ đề theo lộ trình</h3><p>Đề trọn bộ và đề lẻ từng kỹ năng, chấm tự động, câu sai ghi vào sổ lỗi.</p></div>
+        <div class="c1-feature"><div class="fi butter"><svg class="ic lg" aria-hidden="true"><use href="#i-graduation-cap"/></svg></div><h3>Học phần sư phạm</h3><p>Ngôn ngữ học, phương pháp, kiểm tra đánh giá, văn hóa — song ngữ Anh–Việt, có nguồn tham khảo.</p></div>
       </div>
       <section style="margin-top:32px;">
         <div class="c1-eyebrow"><i></i> Xem trước</div>
@@ -1979,6 +2337,12 @@
     </div>
   </div>
 
+  <div class="pop-backdrop" id="pop-backdrop"></div>
+  <div class="search-panel" id="search-panel" role="dialog" aria-modal="true" aria-label="Tìm kiếm">
+    <div class="sp-input"><svg class="ic " aria-hidden="true"><use href="#i-search"/></svg><input id="search-input" type="search" placeholder="Tìm học phần, dạng bài, đề thi, mục…" autocomplete="off" aria-label="Từ khóa tìm kiếm"/><button class="btn btn-ghost btn-sm" id="search-close" type="button" aria-label="Đóng"><svg class="ic sm" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <div class="sp-results" id="search-results"></div>
+  </div>
+  <div class="notif-panel" id="notif-panel" role="dialog" aria-label="Thông báo"><h3>Thông báo</h3><div id="notif-list"></div></div>
   <div class="toast-wrap" id="toast-wrap"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -2078,7 +2442,7 @@
       const el = document.getElementById('autobk-status'); if (!el) return;
       let t = null; try { const s = JSON.parse(localStorage.getItem(AUTOBK_KEY) || '[]'); t = s.length ? s[s.length - 1].t : null; } catch {}
       const when = t ? new Date(t).toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' }) : 'chưa có';
-      el.innerHTML = `🛡 <strong>Tự động sao lưu đang bật.</strong> Bản lưu gần nhất trên máy: ${when}. ${typeof authUser !== 'undefined' && authUser ? 'Mọi thay đổi cũng được đồng bộ lên tài khoản của bạn.' : 'Đăng nhập để sao lưu lên tài khoản và dùng trên nhiều thiết bị.'}`;
+      el.innerHTML = `<svg class="ic sm" aria-hidden="true"><use href="#i-shield"/></svg> <strong>Tự động sao lưu đang bật.</strong> Bản lưu gần nhất trên máy: ${when}. ${typeof authUser !== 'undefined' && authUser ? 'Mọi thay đổi cũng được đồng bộ lên tài khoản của bạn.' : 'Đăng nhập để sao lưu lên tài khoản và dùng trên nhiều thiết bị.'}`;
     }
     window.addEventListener('pagehide', () => autoBackup(true));
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') autoBackup(true); });
@@ -2106,9 +2470,141 @@
     function applyTheme() {
       document.documentElement.setAttribute('data-theme', state.theme);
       document.getElementById('theme-label').textContent = state.theme === 'mist' ? 'Sáng' : 'Tối';
-      const ti = document.getElementById('theme-ico'); if (ti) ti.textContent = state.theme === 'mist' ? '☀' : '☾';
+      const ti = document.getElementById('theme-ico'); if (ti) ti.innerHTML = ic(state.theme === 'mist' ? 'sun' : 'moon');
+      const tt = document.getElementById('acct-theme'); if (tt) tt.textContent = state.theme === 'mist' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối';
     }
     document.getElementById('theme-toggle').addEventListener('click', () => { state.theme = state.theme === 'warm' ? 'mist' : 'warm'; saveState(); applyTheme(); });
+
+
+    /* ===== Design System 3.0: icon, tìm kiếm, thông báo ===== */
+    function ic(n, cls) { return `<svg class="ic ${cls || ''}" aria-hidden="true"><use href="#i-${n}"/></svg>`; }
+    const sideToggle = document.getElementById('sidebar-toggle');
+    if (sideToggle) sideToggle.onclick = () => document.body.classList.toggle('side-open');
+    document.querySelectorAll('.side-btn').forEach(b => b.addEventListener('click', () => document.body.classList.remove('side-open')));
+
+    const POP = { bd: document.getElementById('pop-backdrop'), sp: document.getElementById('search-panel'), np: document.getElementById('notif-panel') };
+    function closePops() { POP.bd.classList.remove('open'); POP.sp.classList.remove('open'); POP.np.classList.remove('open'); }
+    POP.bd.onclick = closePops;
+    document.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); }
+      if (e.key === 'Escape') closePops();
+    });
+    let SEARCH_IDX = null;
+    const NAV_ITEMS = [
+      ['Tổng quan', 'Mục tiêu, tiến độ, lộ trình', 'layout-dashboard', () => switchTab('dashboard')],
+      ['Lý thuyết dạng bài', 'Ôn luyện', 'book-open', () => goPractice('theory')],
+      ['Thực hành · Bộ đề', 'Ôn luyện', 'file-text', () => goPractice('bank')],
+      ['Chữa lỗi theo kỹ năng', 'Ôn luyện', 'circle-alert', () => goPractice('fix')],
+      ['Nâng cao · Studio Nói & Viết', 'Ôn luyện', 'mic', () => goPractice('studio')],
+      ['Flashcards', 'Ôn luyện · thẻ từ SM-2', 'layers', () => goPractice('quick')],
+      ['Học phần chuyên ngành', '18 học phần song ngữ', 'graduation-cap', () => switchTab('courses')],
+      ['Phòng thi thử', 'IELTS Academic · C1 Advanced', 'clipboard-check', () => { switchTab('exam'); renderMock(); }],
+      ['Phòng giả lập', 'Teach-back · TESOL Mentor', 'presentation', () => switchTab('simulator')],
+      ['Đo trình độ', 'Bài kiểm tra 4 kỹ năng hoặc nhập chứng chỉ', 'target', () => { const b = document.getElementById('today-diag'); if (b) b.click(); }],
+      ['Sổ lỗi', 'Hồ sơ', 'notebook-pen', () => switchTab('profile', 'notes')],
+      ['Sổ tay giáo sinh', 'Hồ sơ', 'notebook', () => switchTab('profile', 'notes')],
+      ['Nhật ký học tập', 'Hồ sơ', 'history', () => switchTab('profile', 'journal')],
+      ['Tài khoản & đồng bộ', 'Hồ sơ', 'user', () => switchTab('profile', 'account')]
+    ];
+    function goPractice(sub) { switchTab('practice', sub); if (typeof initLearningSub === 'function') initLearningSub(sub); }
+    async function buildSearchIndex() {
+      if (SEARCH_IDX) return SEARCH_IDX;
+      const idx = NAV_ITEMS.map(([t, s2, i, go]) => ({ g: 'Mục', t, s: s2, i, go }));
+      try {
+        const cat = await getJSON('courses/catalog.json');
+        cat.courses.forEach(c => idx.push({ g: 'Học phần', t: c.title_vi, s: c.title_en + ' · ' + c.chapters.length + ' chương', i: 'graduation-cap', go: () => { switchTab('courses'); cs.course = c.id; renderCourses(); } }));
+        cat.courses.forEach(c => c.chapters.filter(ch => ch.status !== 'planned').forEach(ch => idx.push({ g: 'Chương', t: ch.title_vi || ch.title_en || ch.title || ch.id, s: c.title_vi, i: 'book-open', go: () => { switchTab('courses'); cs.course = c.id; cs.chapter = ch.id; renderCourses(); } })));
+      } catch {}
+      for (const ex of ['ielts', 'cambridge']) {
+        try {
+          const sk = await getJSON(`skills/${ex}.json`);
+          Object.entries(sk.skills || {}).forEach(([k, S]) => (S.types || []).forEach(t => idx.push({ g: 'Dạng bài', t: t.name, s: `${EXAM_VI[ex]} · ${skillLabel(ex, k).split(' · ')[0]}`, i: 'book-text', go: () => { learn.exam = ex; learn.skill = k; goPractice('theory'); } })));
+        } catch {}
+      }
+      try {
+        const man = await getJSON('manifest.json');
+        (man.tests || []).forEach(t => idx.push({ g: 'Đề thi', t: t.title, s: `${EXAM_VI[t.exam] || t.exam} · ${t.kind === 'full' ? 'Bộ tổng' : skillLabel(t.exam, t.kind).split(' · ')[0]}`, i: 'file-text', go: () => { if (t.kind === 'full') { switchTab('exam'); renderMock(); } else { learn.exam = t.exam; learn.skill = t.kind; learn.bankKind = t.kind; goPractice('bank'); } } }));
+      } catch {}
+      return (SEARCH_IDX = idx);
+    }
+    const normQ = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+    let spSel = 0, spList = [];
+    async function openSearch() {
+      closePops(); POP.bd.classList.add('open'); POP.sp.classList.add('open');
+      const inp = document.getElementById('search-input'); inp.value = ''; inp.focus();
+      document.getElementById('search-results').innerHTML = '<div class="sp-empty">Đang chuẩn bị…</div>';
+      await buildSearchIndex(); runSearch('');
+    }
+    function runSearch(q) {
+      const nq = normQ(q).trim(), words = nq.split(/\s+/).filter(Boolean);
+      spList = (SEARCH_IDX || []).filter(x => !words.length ? x.g === 'Mục' : words.every(w => normQ(x.t + ' ' + x.s).includes(w))).slice(0, 40);
+      spSel = 0;
+      const box = document.getElementById('search-results');
+      if (!spList.length) { box.innerHTML = `<div class="sp-empty">Không tìm thấy “${esc(q)}”.</div>`; return; }
+      let html = '', last = '';
+      spList.forEach((x, k) => { if (x.g !== last) { html += `<div class="sp-group">${x.g}</div>`; last = x.g; } html += `<button type="button" class="sp-item ${k === 0 ? 'sel' : ''}" data-k="${k}"><span class="ic-box navy" style="width:32px;height:32px;border-radius:10px;">${ic(x.i, 'sm')}</span><span style="min-width:0;"><span class="sp-t" style="display:block;">${esc(x.t)}</span><span class="sp-s">${esc(x.s)}</span></span></button>`; });
+      box.innerHTML = html;
+      box.querySelectorAll('.sp-item').forEach(b => b.onclick = () => pickSearch(+b.dataset.k));
+    }
+    function pickSearch(k) { const x = spList[k]; if (!x) return; closePops(); x.go(); }
+    document.getElementById('search-open').onclick = openSearch;
+    document.getElementById('search-close').onclick = closePops;
+    document.getElementById('search-input').addEventListener('input', e => runSearch(e.target.value));
+    document.getElementById('search-input').addEventListener('keydown', e => {
+      const items = [...document.querySelectorAll('#search-results .sp-item')];
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); spSel = Math.max(0, Math.min(items.length - 1, spSel + (e.key === 'ArrowDown' ? 1 : -1))); items.forEach((b, k) => b.classList.toggle('sel', k === spSel)); items[spSel] && items[spSel].scrollIntoView({ block: 'nearest' }); }
+      if (e.key === 'Enter') { e.preventDefault(); pickSearch(spSel); }
+    });
+
+    /* Thông báo lấy từ dữ liệu thật của người dùng */
+    async function buildNotifs() {
+      const out = [];
+      const measured = (state.bandHistory || []).length > 0;
+      if (!measured) out.push({ i: 'target', tone: 'amber', t: 'Bạn chưa đo trình độ', s: 'Đo 4 kỹ năng (khoảng 15 phút) để có lộ trình đúng sức.', go: () => { const b = document.getElementById('today-diag'); if (b) b.click(); } });
+      const p = state.profile, left = Math.max(0, p.dailyMin - state.dailyMinutesDone);
+      if (left > 0) out.push({ i: 'clock', tone: 'navy', t: `Còn ${left} phút để đủ mục tiêu hôm nay`, s: `Đã học ${state.dailyMinutesDone}/${p.dailyMin} phút.`, go: () => switchTab('dashboard') });
+      const notMastered = Math.max(0, 20 - Object.values(state.masteredCards).filter(Boolean).length);
+      if (notMastered) out.push({ i: 'layers', tone: 'navy', t: `${notMastered} thẻ từ chưa thuộc`, s: 'Ôn 5 phút với Flashcards.', go: () => goPractice('quick') });
+      const openErr = (state.errorLogs || []).filter(e => !e.resolved).length;
+      if (openErr) out.push({ i: 'circle-alert', tone: 'rose', t: `${openErr} lỗi chưa chữa`, s: 'Xem lại trong Chữa lỗi.', go: () => goPractice('fix') });
+      try {
+        const man = await getJSON('manifest.json'); const n = (man.tests || []).length;
+        if (state.seenTests && n > state.seenTests) out.push({ i: 'sparkles', tone: 'jade', t: `${n - state.seenTests} đề mới được thêm`, s: 'Vào Thực hành để làm thử.', go: () => { state.seenTests = n; saveState(); goPractice('bank'); } });
+        if (!state.seenTests) { state.seenTests = n; saveState(); }
+      } catch {}
+      return out;
+    }
+    async function refreshNotifs(render) {
+      const list = await buildNotifs();
+      const c = document.getElementById('notif-count'); if (c) c.textContent = list.length ? String(list.length) : '';
+      if (!render) return;
+      const box = document.getElementById('notif-list');
+      box.innerHTML = list.length ? list.map((x, k) => `<button type="button" class="sp-item" data-n="${k}"><span class="ic-box ${x.tone === 'navy' ? 'navy' : x.tone}" style="width:34px;height:34px;border-radius:10px;">${ic(x.i, 'sm')}</span><span style="min-width:0;"><span class="sp-t" style="display:block;">${esc(x.t)}</span><span class="sp-s">${esc(x.s)}</span></span></button>`).join('') : '<div class="sp-empty">Không có thông báo mới.</div>';
+      box.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { closePops(); list[+b.dataset.n].go(); setTimeout(() => refreshNotifs(false), 300); });
+    }
+    document.getElementById('notif-btn').onclick = () => { const open = POP.np.classList.contains('open'); closePops(); if (!open) { POP.bd.classList.add('open'); POP.np.classList.add('open'); refreshNotifs(true); } };
+    setTimeout(() => refreshNotifs(false), 1500);
+    document.getElementById('acct-theme-btn').onclick = () => document.getElementById('theme-toggle').click();
+    /* Nhật ký học tập: ghép từ dữ liệu thật (đề đã làm, thi thử, đo trình độ, lỗi đã ghi) */
+    async function renderJournal() {
+      const root = document.getElementById('journal-root'); if (!root) return;
+      let titles = {};
+      try { const man = await getJSON('manifest.json'); (man.tests || []).forEach(t => titles[t.id] = t.title); } catch {}
+      const ev = [];
+      Object.entries(state.testResults || {}).forEach(([k, r]) => { if (!r || !r.date) return; const [id, sk] = k.split(':'); ev.push({ d: new Date(r.date), i: 'file-check-2', t: `${titles[id] || id}${sk ? ' · ' + (SKILL_VI[sk] || sk).split(' · ')[0] : ''}`, s: `${r.score != null ? r.score + '/' + r.total : ''}${r.band != null ? ' · band ' + r.band : ''}${r.pct != null ? ' · ' + r.pct + '%' : ''}` }); });
+      (state.bandHistory || []).forEach(b => ev.push({ d: new Date(b.t), i: 'target', t: 'Cập nhật trình độ', s: `Overall ${b.o} · L ${b.L} · R ${b.R} · W ${b.W} · S ${b.S}${b.src ? ' · ' + b.src : ''}` }));
+      (state.mockHistory || []).forEach(m => { const [dd, mm, yy] = String(m.date).split('/'); ev.push({ d: new Date(+yy, +mm - 1, +dd, 12), i: 'clipboard-check', t: `Thi thử trọn đề · ${m.title}`, s: `${m.exam}${m.total != null ? ' · ' + m.total : ''}` }); });
+      (state.errorLogs || []).filter(e => e.src).slice(0, 200).forEach(e => ev.push({ d: new Date(e.id), i: 'circle-alert', t: `Ghi lỗi ${e.skill}`, s: String(e.orig).slice(0, 90) }));
+      const valid = ev.filter(e => !isNaN(e.d)).sort((a, b) => b.d - a.d);
+      if (!valid.length) { root.innerHTML = `<div class="empty-state">${ic('history', 'lg')}<strong>Nhật ký còn trống</strong><span>Mỗi phần đề bạn làm, mỗi lần thi thử và đo trình độ sẽ được ghi lại ở đây theo ngày.</span><button class="btn btn-primary btn-sm" type="button" id="jr-go">${ic('file-text', 'sm')} Làm một phần đề</button></div>`; root.querySelector('#jr-go').onclick = () => switchTab('practice', 'bank'); return; }
+      const days = {}; valid.forEach(e => { const k = e.d.toLocaleDateString('vi-VN', { weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' }); (days[k] = days[k] || []).push(e); });
+      const week = valid.filter(e => Date.now() - e.d < 7 * 86400000).length;
+      root.innerHTML = `<div class="stat-row" style="margin:0 0 16px; grid-template-columns:repeat(3,minmax(0,1fr));"><div><b>${Object.keys(state.testResults || {}).length}</b><span>phần đề đã làm</span></div><div><b>${(state.mockHistory || []).length}</b><span>lần thi thử</span></div><div><b>${week}</b><span>hoạt động 7 ngày qua</span></div></div>
+        ${Object.entries(days).slice(0, 30).map(([day, list]) => `<section class="jr-day"><h3>${day}</h3>${list.map(e => `<div class="jr-item"><span class="ic-box navy" style="width:32px;height:32px;border-radius:10px;">${ic(e.i, 'sm')}</span><div style="min-width:0;"><div class="jr-t">${esc(e.t)}</div><div class="muted" style="font-size:12.5px;">${e.d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}${e.s ? ' · ' + esc(e.s) : ''}</div></div></div>`).join('')}</section>`).join('')}`;
+    }
+    document.querySelectorAll('.sub-tabs[data-group="profile"] .sub-tab').forEach(b => b.addEventListener('click', () => { if (b.dataset.sub === 'journal') renderJournal(); }));
+    document.querySelectorAll('[data-simstep]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const t = document.getElementById(a.dataset.simstep); if (t && t.offsetParent !== null) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Bước này hiện ra sau khi bạn bấm chấm lời giảng.'); }));
+    setTimeout(async () => { try { const man = await getJSON('manifest.json'); const f = (man.tests || []).filter(t => t.kind === 'full'); const n = ex => f.filter(t => t.exam === ex).length; const e1 = document.getElementById('mq-ielts'), e2 = document.getElementById('mq-cambridge'); if (e1) e1.textContent = `${n('ielts')} đề trọn bộ · 4 phần · khoảng 2 giờ 45 phút`; if (e2) e2.textContent = `${n('cambridge')} đề trọn bộ · 4 bài thi · khoảng 4 giờ`; } catch {} }, 900);
 
     /* NAVIGATION & SUB-TABS */
     function switchTab(tab, sub) {
@@ -2125,6 +2621,8 @@
           document.querySelectorAll(`#tab-${tab} .sub-pane`).forEach(p => p.classList.toggle('active', p.id === `sub-${sub}`));
         }
       }
+      if (tab === 'practice' && sub && typeof initLearningSub === 'function') initLearningSub(sub);
+      if (tab === 'profile' && sub === 'journal' && typeof renderJournal === 'function') renderJournal();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     document.querySelectorAll('.side-btn, .mob-btn').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
@@ -2135,6 +2633,7 @@
       grp.querySelectorAll('.sub-tab').forEach(btn => btn.addEventListener('click', () => {
         grp.querySelectorAll('.sub-tab').forEach(x => x.classList.toggle('active', x === btn));
         grp.parentElement.querySelectorAll('.sub-pane').forEach(p => p.classList.toggle('active', p.id === `sub-${btn.dataset.sub}`));
+        if (grp.dataset.group === 'practice' && typeof initLearningSub === 'function') initLearningSub(btn.dataset.sub);
       }));
     });
 
@@ -2242,20 +2741,29 @@
             <span style="color:var(--muted); font-size:11.5px;">Quy đổi theo bảng chính thức của Cambridge, chỉ có từ band 5.0 đến 7.5 (dấu — là ngoài bảng). Đây là điểm tương đương để tham khảo, không phải điểm thi Cambridge thật.</span>
           </div>
         </div></div>`;
-      document.getElementById('dash-priority-note').innerHTML = !a.measured ? 'Các thanh trên đang là <strong>giá trị mặc định</strong>, chưa phải trình độ của bạn. Làm bài kiểm tra 4 kỹ năng hoặc nhập chứng chỉ ở <strong>🎯 Đo trình độ</strong> để có số liệu thật.' : `Ưu tiên cải thiện: <strong>${a.weakest.name} (${a.weakest.v.toFixed(1)})</strong> · Nên tập trung <strong>${a.weakest.mod}</strong>.`;
+      document.getElementById('dash-priority-note').innerHTML = !a.measured ? 'Các thanh trên đang là <strong>giá trị mặc định</strong>, chưa phải trình độ của bạn. Làm bài kiểm tra 4 kỹ năng hoặc nhập chứng chỉ ở <strong>Đo trình độ</strong> để có số liệu thật.' : `Ưu tiên cải thiện: <strong>${a.weakest.name} (${a.weakest.v.toFixed(1)})</strong> · Nên tập trung <strong>${a.weakest.mod}</strong>.`;
       document.getElementById('kpi-fc').textContent = `${fDone}/20`;
       document.getElementById('kpi-quiz').textContent = `${state.quizBest}/12`;
       document.getElementById('kpi-tests').textContent = Object.keys(state.testResults || {}).length;
       document.getElementById('kpi-mocks').textContent = `${(state.mockHistory || []).length} bài`;
 
+      const hr = new Date().getHours(), greet = hr < 11 ? 'Chào buổi sáng' : hr < 14 ? 'Chào buổi trưa' : hr < 18 ? 'Chào buổi chiều' : 'Chào buổi tối';
+      const nm = ((state.profile && state.profile.name) || '').trim();
+      const wt = document.getElementById('welcome-title'); if (wt) wt.textContent = `${greet}${nm && nm !== 'Ứng viên C1' ? ', ' + nm.split(/\s+/).pop() : ''}!`;
+      const we = document.getElementById('welcome-eyebrow'); if (we) we.textContent = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'numeric' });
+      const setT = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      setT('dash-streak', state.streak || 0); setT('dash-xp', state.xp || 0);
+      setT('dash-cards', `${Object.values(state.masteredCards).filter(Boolean).length}/20`);
+      setT('dash-tests', Object.keys(state.testResults || {}).length);
+      setT('qa-cards', `${Object.values(state.masteredCards).filter(Boolean).length}/20 thẻ đã thuộc · SM-2`);
       const go = document.getElementById('today-go');
       if (go) {
-        go.textContent = a.measured ? `▶ Làm 1 phần đề · ưu tiên ${a.weakest.name}` : '🎯 Đo trình độ (khoảng 15 phút)';
+        go.innerHTML = a.measured ? `${ic('play', 'sm')} Tiếp tục học · ${a.weakest.name}` : `${ic('target', 'sm')} Đo trình độ để bắt đầu`;
         go.onclick = () => {
           if (!a.measured) return document.getElementById('today-diag').click();
           const k = { Listening: 'listening', Reading: 'reading', Writing: 'writing', Speaking: 'speaking' }[a.weakest.name];
-          if (k) learn.bankKind = k;
-          switchTab('practice', 'bank'); if (typeof initLearningSub === 'function') initLearningSub('bank');
+          if (k) { learn.bankKind = k; learn.skill = k; }
+          switchTab('practice', 'bank');
         };
       }
       const rg = document.getElementById('roadmap-grid');
@@ -2445,7 +2953,7 @@
 
     /* MODULES, WORKSHOP, FLASHCARDS (SM-2 LITE), QUIZ, LIBRARY, ERRORS */
     const modules = [
-      { id: 'm1', label: '1. Ngữ âm', title: 'Ngữ âm & Âm vị học (Peter Roach)', source: 'HNUE · ULIS · HCMUE', left: [['I must go to school', '/aɪ məs ˈɡəʊ tə ˈskuːl/ · Elision /t/'], ['Would you like some tea?', '/ˈwʊdʒu laɪk səm ˈtiː/ · Assimilation'], ['Next day', '/neks deɪ/ · Elision /t/']].map(x => `<div class="audio-row"><div><strong>${x[0]}</strong><small>${x[1]}</small></div><button class="btn btn-soft btn-sm" onclick="speakEn('${x[0]}')">🔊 Nghe</button></div>`).join(''), right: `<div class="card-soft" style="margin-bottom:8px;"><strong>Listening:</strong> Bắt nhịp <em>stress-timed</em>.</div><div class="card-soft"><strong>Speaking:</strong> Giữ phụ âm cuối (/s, z, t, d/).</div>` },
+      { id: 'm1', label: '1. Ngữ âm', title: 'Ngữ âm & Âm vị học (Peter Roach)', source: 'HNUE · ULIS · HCMUE', left: [['I must go to school', '/aɪ məs ˈɡəʊ tə ˈskuːl/ · Elision /t/'], ['Would you like some tea?', '/ˈwʊdʒu laɪk səm ˈtiː/ · Assimilation'], ['Next day', '/neks deɪ/ · Elision /t/']].map(x => `<div class="audio-row"><div><strong>${x[0]}</strong><small>${x[1]}</small></div><button class="btn btn-soft btn-sm" onclick="speakEn('${x[0]}')"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Nghe</button></div>`).join(''), right: `<div class="card-soft" style="margin-bottom:8px;"><strong>Listening:</strong> Bắt nhịp <em>stress-timed</em>.</div><div class="card-soft"><strong>Speaking:</strong> Giữ phụ âm cuối (/s, z, t, d/).</div>` },
       { id: 'm2', label: '2. Hình thái', title: 'Hình thái học & Từ vựng học', source: 'HCMUE · McCarthy', left: `<div class="morpheme-chip-wrap"><div class="morpheme-part"><strong>un-</strong><span>phủ định</span></div><div class="morpheme-part"><strong>predict</strong><span>dự đoán</span></div><div class="morpheme-part"><strong>-able</strong><span>tính từ</span></div></div><div class="morpheme-chip-wrap"><div class="morpheme-part"><strong>mis-</strong><span>sai lệch</span></div><div class="morpheme-part"><strong>interpret</strong><span>diễn giải</span></div><div class="morpheme-part"><strong>-ation</strong><span>danh từ</span></div></div>`, right: `<div class="card-soft">Dạy và học theo <em>Word Family</em> giúp người học đoán nghĩa từ mới và mở rộng vốn từ có hệ thống.</div>` },
       { id: 'm3', label: '3. Cú pháp C1', title: 'Cú pháp học C1 (Band 6.0 → 7.5+)', source: 'HCMUE · Azar / Swan', left: `<div class="compare-box compare-b2">Because the government invests more, students learn better.</div><div class="compare-box compare-b2">If authorities had acted earlier, the crisis would not have escalated.</div>`, right: `<div class="compare-box compare-c1">Increased governmental investment facilitates enhanced learning outcomes.</div><div class="compare-box compare-c1">Had authorities intervened earlier, the crisis would not have escalated.</div>` },
       { id: 'm4', label: '4. Diễn ngôn', title: 'Ngữ nghĩa, Dụng học & Diễn ngôn', source: 'Yule · Brown & Yule', left: `<div class="card-soft"><strong>Theme–Rheme:</strong> Cities face <em>congestion</em>. <em>This gridlock</em> worsens air quality.</div>`, right: `<div class="card-soft"><strong>Hedging:</strong> Dùng <em>tends to, may inadvertently, it is widely argued that</em>.</div>` },
@@ -2931,11 +3439,11 @@
     document.getElementById('mt-voice-btn').addEventListener('click', e => {
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
       if (!SR) return toast('Trình duyệt chưa hỗ trợ nhận giọng nói — hãy dùng Chrome hoặc Edge.');
-      if (mtSR) { try { mtSR.stop(); } catch {} mtSR = null; e.target.textContent = '🎙 Nói thay vì gõ'; return; }
+      if (mtSR) { try { mtSR.stop(); } catch {} mtSR = null; e.target.innerHTML = '<svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói thay vì gõ'; return; }
       const box = document.getElementById('mt-input'), base = box.value ? box.value.trim() + ' ' : '';
       mtSR = new SR(); mtSR.lang = 'en-US'; mtSR.continuous = true; mtSR.interimResults = true;
       mtSR.onresult = ev => { let t = ''; for (let i = 0; i < ev.results.length; i++) t += ev.results[i][0].transcript + ' '; box.value = base + t.trim(); box.dispatchEvent(new Event('input')); };
-      mtSR.onend = () => { mtSR = null; e.target.textContent = '🎙 Nói thay vì gõ'; };
+      mtSR.onend = () => { mtSR = null; e.target.innerHTML = '<svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói thay vì gõ'; };
       try { mtSR.start(); e.target.textContent = '■ Dừng nói'; } catch { mtSR = null; }
     });
     document.getElementById('mt-show-model-btn').addEventListener('click', () => {
@@ -3061,7 +3569,7 @@
       m.testResults = { ...(older.testResults || {}) };
       Object.entries(newer.testResults || {}).forEach(([k, v]) => { const o = m.testResults[k]; if (!o || (v.date || '') >= (o.date || '')) m.testResults[k] = v; });
       m.courseProgress = { ...(older.courseProgress || {}) };
-      Object.entries(newer.courseProgress || {}).forEach(([k, v]) => { const o = m.courseProgress[k] || {}; m.courseProgress[k] = { done: !!(v.done || o.done), best: Math.max(v.best || 0, o.best || 0) }; });
+      Object.entries(newer.courseProgress || {}).forEach(([k, v]) => { const o = m.courseProgress[k] || {}; m.courseProgress[k] = { done: !!(v.done || o.done), best: Math.max(v.best || 0, o.best || 0), seen: !!(v.seen || o.seen || v.done || o.done) }; });
       m.onboarded = !!(a.onboarded || b.onboarded); m.guestOk = !!(a.guestOk || b.guestOk);
       m.certificates = unionBy(older.certificates, newer.certificates, c => `${c.name}|${c.value}`);
       m.guideDone = { ...(older.guideDone || {}), ...(newer.guideDone || {}) };
@@ -3338,9 +3846,8 @@
     const pick = o => (o && typeof o === 'object') ? bilingual(o.en, o.vi) : md(o);
     function examSkillBar(id) {
       return `<div class="bar-row">
-        <select class="chip-select" data-bar="${id}-exam" aria-label="Kỳ thi">${['ielts', 'cambridge'].map(x => `<option value="${x}" ${learn.exam === x ? 'selected' : ''}>${EXAM_VI[x]}</option>`).join('')}</select>
-        <select class="chip-select on" data-bar="${id}-skill" aria-label="Kỹ năng">${SKILLS.map(x => `<option value="${x}" ${learn.skill === x ? 'selected' : ''}>${skillLabel(learn.exam, x).split(' · ')[0]}</option>`).join('')}</select>
-        <div class="seg small push-right" data-bar="${id}-lang" aria-label="Ngôn ngữ">${[['bi', 'EN+VI'], ['en', 'EN'], ['vi', 'VI']].map(([v, l]) => `<button type="button" data-v="${v}" class="${learn.lang === v ? 'active' : ''}">${l}</button>`).join('')}</div>
+        <span class="muted" style="font-size:13px;">Ngôn ngữ bài học</span>
+        <div class="seg small" data-bar="${id}-lang" aria-label="Ngôn ngữ">${[['bi', 'EN+VI'], ['en', 'EN'], ['vi', 'VI']].map(([v, l]) => `<button type="button" data-v="${v}" class="${learn.lang === v ? 'active' : ''}">${l}</button>`).join('')}</div>
       </div>`;
     }
     function bindBar(root, id, rerender) {
@@ -3352,8 +3859,7 @@
     /* ---------------- Lý thuyết & dạng bài ---------------- */
     async function renderTheory() {
       const root = document.getElementById('theory-root');
-      root.innerHTML = examSkillBar('th') + '<div id="theory-guides"></div><div id="theory-body"><div class="card-soft">Đang tải bài học…</div></div>';
-      renderTheoryGuides();
+      root.innerHTML = examSkillBar('th') + '<div id="theory-body"><div class="card-soft">Đang tải bài học…</div></div>';
       bindBar(root, 'th', renderTheory);
       const body = document.getElementById('theory-body');
       try {
@@ -3363,7 +3869,7 @@
         const bank = await loadBank(learn.exam);
         const countType = t => bank.reduce((n, x) => n + collectGroups(x.test, learn.skill, t).reduce((m, g) => m + g.group.items.length, 0), 0);
         const overview = `
-          <details class="lesson" style="margin-top:14px;"><summary><span>📖 Tổng quan bài thi: ${esc(S.title)}</span><span class="badge badge-slate">Đọc</span></summary>
+          <details class="lesson" style="margin-top:14px;"><summary><span><svg class="ic sm" aria-hidden="true"><use href="#i-book-marked"/></svg> Tổng quan bài thi: ${esc(S.title)}</span><span class="badge badge-slate">Đọc</span></summary>
             <div class="lesson-body">
             ${pick(S.overview)}
             ${S.format ? `<div style="overflow-x:auto; margin-top:12px;"><table class="info-table"><thead><tr>${S.format.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${S.format.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
@@ -3417,18 +3923,17 @@
       const root = document.getElementById('bank-root');
       const stage = currentStage();
       if (!['full', ...SKILLS].includes(learn.bankKind)) learn.bankKind = 'full';
+      if (!SKILLS.includes(learn.skill)) learn.skill = 'reading';
       root.innerHTML = '<div class="card-soft">Đang tải bộ đề…</div>';
       let all;
       try { all = await loadBank(learn.exam); } catch (e) { root.innerHTML = loadErr(e); return; }
       const kind = learn.bankKind;
       const count = k => all.filter(x => x.meta.kind === k).length;
       root.innerHTML = `<div class="bar-row">
-          <div class="seg" data-bar="bk-exam">${['ielts', 'cambridge'].map(x => `<button type="button" data-v="${x}" class="${learn.exam === x ? 'active' : ''}">${EXAM_VI[x]}</button>`).join('')}</div>
-          <div class="seg" data-bar="bk-kind">${[['full', 'Bộ đề tổng'], ...SKILLS.map(k => [k, SKILL_VI[k].split(' · ')[0]])].map(([v, l]) => `<button type="button" data-v="${v}" class="${kind === v ? 'active' : ''}">${l} (${count(v)})</button>`).join('')}</div>
+          <div class="seg" data-bar="bk-kind">${[[learn.skill, 'Đề ' + skillLabel(learn.exam, learn.skill).split(' · ')[0]], ['full', 'Bộ đề tổng 4 kỹ năng']].map(([v, l]) => `<button type="button" data-v="${v}" class="${kind === v ? 'active' : ''}">${l} (${count(v)})</button>`).join('')}</div>
         </div>
         <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">${kind === 'full' ? 'Bộ đề tổng: mỗi bộ đủ 4 kỹ năng. Làm từng phần ở đây, hoặc bấm <strong>Thi cả bộ liên tục</strong> để thi như ngày thi thật.' : `Đề lẻ ${SKILL_VI[kind]}: mỗi đề là một bài ${skillLabel(learn.exam, kind).split(' · ')[0]} hoàn chỉnh.`} Bạn đang ở <strong>Chặng ${stage}</strong>; đề đúng chặng được xếp lên đầu.</div>
         <div id="bank-list"></div>`;
-      root.querySelectorAll('[data-bar="bk-exam"] button').forEach(b => b.onclick = () => { learn.exam = b.dataset.v; renderBank(); });
       root.querySelectorAll('[data-bar="bk-kind"] button').forEach(b => b.onclick = () => { learn.bankKind = b.dataset.v; renderBank(); });
       const listEl = document.getElementById('bank-list');
       const bank = all.filter(x => x.meta.kind === kind)
@@ -3450,7 +3955,7 @@
                 <span><strong>${skillLabel(meta.exam, k)}</strong>${r ? ` <span style="color:var(--primary);">· ${resultTxt(r)}</span>` : ''}</span>
                 <button class="btn ${r ? 'btn-outline' : 'btn-primary'} btn-sm" data-open="${esc(meta.id)}" data-sec="${k}">${r ? 'Làm lại' : 'Bắt đầu'}</button></div>`;
             }).join('')}</div>
-            <button class="btn btn-outline btn-sm" data-full="${esc(meta.id)}">⏱ Thi cả bộ liên tục</button>
+            <button class="btn btn-outline btn-sm" data-full="${esc(meta.id)}"><svg class="ic sm" aria-hidden="true"><use href="#i-timer"/></svg> Thi cả bộ liên tục</button>
           </div>`;
         }).join('')}</div>`;
       } else {
@@ -3659,7 +4164,7 @@
 
     /* ---------- AI chấm bài Viết / Nói (Gemini qua Supabase Edge Function) ---------- */
     function aiButtonHTML(kind, i, hidden) {
-      return `<div class="ai-wrap" style="margin-top:10px;"><button class="btn btn-soft btn-sm" data-ai="${kind}" data-i="${i}" ${hidden ? 'style="display:none;"' : ''}>🤖 Nhờ AI chấm ${kind === 'w' ? 'bài này' : 'phần này'}</button><div data-aibox="${kind}${i}"></div></div>`;
+      return `<div class="ai-wrap" style="margin-top:10px;"><button class="btn btn-soft btn-sm" data-ai="${kind}" data-i="${i}" ${hidden ? 'style="display:none;"' : ''}><svg class="ic sm" aria-hidden="true"><use href="#i-bot"/></svg> Nhờ AI chấm ${kind === 'w' ? 'bài này' : 'phần này'}</button><div data-aibox="${kind}${i}"></div></div>`;
     }
     function blobToB64(blob) {
       return new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1] || ''); r.onerror = no; r.readAsDataURL(blob); });
@@ -3685,7 +4190,7 @@
         box.innerHTML = aiPanelHTML(res, payload);
         box.querySelector('[data-ai-apply]') && (box.querySelector('[data-ai-apply]').onclick = () => applyAIScores(res, applyId));
         box.querySelector('[data-ai-log]') && (box.querySelector('[data-ai-log]').onclick = e => { const n = logAIErrors(res, payload); e.target.disabled = true; e.target.textContent = n ? `Đã lưu ${n} lỗi` : 'Các lỗi này đã có trong sổ'; });
-        btn.textContent = '🤖 Chấm lại'; addXP(5, 'Nhận nhận xét AI');
+        btn.innerHTML = '<svg class="ic sm" aria-hidden="true"><use href="#i-bot"/></svg> Chấm lại'; addXP(5, 'Nhận nhận xét AI');
       } catch (e) {
         box.innerHTML = `<div class="card-soft" style="margin-top:8px; font-size:13px;">${esc(e.message || 'AI chưa chấm được.')}</div>`;
         btn.textContent = old;
@@ -3697,7 +4202,7 @@
       const crit = (r.criteria || []).map(c => `<div class="ai-crit"><div style="font-size:11px; color:var(--muted);">${esc(c.name)}</div><div style="font-weight:600;">${fmtScore(c.score, p.exam)}</div><div style="font-size:12px; margin-top:2px;">${esc(c.comment || '')}</div></div>`).join('');
       const errs = (r.errors || []).map(e => `<li><span class="ai-wrong">${esc(e.wrong)}</span> → <strong>${esc(e.right)}</strong><br><span style="font-size:12px; color:var(--muted);">${esc(e.why)}</span></li>`).join('');
       return `<div class="ai-panel">
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:10px;"><strong>🤖 Nhận xét của AI · ${esc(p.taskTitle || '')}</strong><span class="badge badge-jade">${p.exam === 'cambridge' ? 'Điểm ước tính' : 'Band ước tính'} ${fmtScore(r.overall, p.exam)}${p.exam === 'cambridge' ? '/5' : ''}</span></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:10px;"><strong><svg class="ic sm" aria-hidden="true"><use href="#i-bot"/></svg> Nhận xét của AI · ${esc(p.taskTitle || '')}</strong><span class="badge badge-jade">${p.exam === 'cambridge' ? 'Điểm ước tính' : 'Band ước tính'} ${fmtScore(r.overall, p.exam)}${p.exam === 'cambridge' ? '/5' : ''}</span></div>
         <div class="ai-grid">${crit}</div>
         ${(r.strengths || []).length ? `<p style="font-size:13px; margin-top:10px;"><strong>Điểm mạnh:</strong> ${r.strengths.map(esc).join(' · ')}</p>` : ''}
         ${errs ? `<p style="font-size:13px; margin-top:8px;"><strong>Cần sửa:</strong></p><ul class="ai-errs">${errs}</ul>` : ''}
@@ -3889,8 +4394,8 @@
         <h3 style="font-size:16px; margin-bottom:6px;">${esc(p.title)}</h3>
         ${p.intro ? `<div class="qinstr">${md(p.intro)}</div>` : ''}
         ${p.cue ? `<div class="card-soft" style="font-size:14px; margin-bottom:10px;"><strong>${md(p.cue.topic)}</strong><br>You should say:<ul style="margin:4px 0 4px 20px;">${p.cue.points.map(x => `<li>${md(x)}</li>`).join('')}</ul>${md(p.cue.final || '')}</div>
-          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;"><button class="btn btn-outline btn-sm" data-prep="${i}">⏱ 1 phút chuẩn bị → 2 phút nói</button><span class="badge badge-slate" data-prepclock="${i}">01:00</span></div>` : ''}
-        ${(p.questions || []).map((q, j) => `<div class="qitem"><div style="display:flex; justify-content:space-between; gap:8px; align-items:flex-start;"><span>${md(q.q)}</span><button class="btn btn-soft btn-sm" data-say="${esc(q.q)}" title="Nghe câu hỏi">🔊</button></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;"><button class="btn btn-outline btn-sm" data-prep="${i}"><svg class="ic sm" aria-hidden="true"><use href="#i-timer"/></svg> 1 phút chuẩn bị → 2 phút nói</button><span class="badge badge-slate" data-prepclock="${i}">01:00</span></div>` : ''}
+        ${(p.questions || []).map((q, j) => `<div class="qitem"><div style="display:flex; justify-content:space-between; gap:8px; align-items:flex-start;"><span>${md(q.q)}</span><button class="btn btn-soft btn-sm" data-say="${esc(q.q)}" title="Nghe câu hỏi" aria-label="Nghe câu hỏi"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg></button></div>
           ${q.model ? `<button class="btn btn-sm" style="padding:2px 0; color:var(--primary);" data-model="${i}-${j}">Xem câu trả lời mẫu</button><div data-modelbox="${i}-${j}" style="display:none; font-size:13px; margin-top:4px;" class="card-soft">${md(q.model)}</div>` : ''}</div>`).join('')}
         ${p.cue && p.cue.model ? `<button class="btn btn-sm" style="padding:2px 0; color:var(--primary);" data-model="${i}-cue">Xem bài nói mẫu</button><div data-modelbox="${i}-cue" style="display:none; font-size:13px;" class="card-soft">${md(p.cue.model)}</div>` : ''}
         <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:10px;"><button class="btn btn-primary btn-sm" data-rec="${i}">● Ghi âm phần này</button><audio data-audio="${i}" controls style="display:none; max-width:100%;"></audio></div>
@@ -3941,7 +4446,7 @@
         if (cs.course) {
           const c = cat.courses.find(x => x.id === cs.course);
           const ready = c.chapters.filter(ch => ch.status !== 'planned');
-          root.innerHTML = `<div class="bar-row"><button class="btn btn-outline btn-sm" id="cs-back">← Tất cả học phần</button>${langBar}</div>
+          root.innerHTML = `<div class="bar-row"><button class="btn btn-ghost btn-sm" id="cs-back">${ic('chevron-left', 'sm')} Tất cả học phần</button>${langBar}</div>
             <article class="card" style="height:auto; margin-bottom:14px;">
               <div class="card-eyebrow" style="align-self:flex-start;">${esc(cat.groups.find(g => g.id === c.group).name)}</div>
               <h3 class="card-title">${esc(c.title_en)}</h3><div style="color:var(--muted); font-size:13px; margin-bottom:8px;">${esc(c.title_vi)}</div>
@@ -3949,26 +4454,30 @@
               <div style="margin-top:10px;"><strong style="font-size:13px;">Tài liệu tham khảo chính · Core references</strong><ul class="src-list">${c.sources.map(x => `<li>${md(x)}</li>`).join('')}</ul></div>
             </article>
             <div class="chapter-nav">${c.chapters.map((ch, i) => {
-              const pg = state.courseProgress[`${c.id}/${ch.id}`];
-              return `<button class="chapter-link ${ch.status === 'planned' ? 'planned' : ''}" data-ch="${esc(ch.id)}"><span><strong>Chương ${i + 1}.</strong> ${esc(ch.title_en)}<br><span style="color:var(--muted); font-size:12px;">${esc(ch.title_vi)}</span></span><span class="badge ${pg && pg.done ? 'badge-jade' : ch.status === 'planned' ? 'badge-slate' : 'badge-amber'}">${pg && pg.done ? 'Đã học · ' + (pg.best || 0) + '%' : ch.status === 'planned' ? 'Sắp có' : (ch.status === 'new' ? 'Mới' : 'Học')}</span></button>`;
+              const pg = state.courseProgress[`${c.id}/${ch.id}`] || {};
+              const st = ch.status === 'planned' ? 'planned' : pg.done ? 'done' : pg.seen ? 'doing' : 'todo';
+              const LBL = { planned: 'Sắp có', done: `Hoàn thành · ${pg.best || 0}%`, doing: 'Đang học', todo: 'Chưa học' };
+              const ICO = { planned: 'clock', done: 'circle-check', doing: 'circle-dot', todo: 'circle' };
+              return `<button class="chapter-link st-${st} ${st === 'planned' ? 'planned' : ''}" data-ch="${esc(ch.id)}"><span class="ch-ico">${ic(ICO[st])}</span><span style="flex:1; min-width:0;"><strong>Chương ${i + 1}.</strong> ${esc(ch.title_vi)}<br><span style="color:var(--muted); font-size:12.5px;">${esc(ch.title_en)}</span></span><span class="ch-st">${LBL[st]}</span></button>`;
             }).join('')}</div>
-            <p style="font-size:12px; color:var(--muted); margin-top:10px;">${ready.length}/${c.chapters.length} chương đã có nội dung. Chương "Sắp có" được bổ sung dần mỗi ngày.</p>`;
+            <p style="font-size:12.5px; color:var(--muted); margin-top:10px;">${ready.length}/${c.chapters.length} chương đã có nội dung. Chương "Sắp có" được bổ sung dần mỗi ngày.</p>`;
+          root.querySelector('.chapter-nav').insertAdjacentHTML('beforebegin', (() => { const pgs = c.chapters.map(ch => state.courseProgress[`${c.id}/${ch.id}`] || {}); const d = pgs.filter(x => x.done).length, g = pgs.filter(x => x.seen && !x.done).length; return `<div class="ch-legend"><span><b>${d}</b> hoàn thành</span><span><b>${g}</b> đang học</span><span><b>${ready.length - d - g}</b> chưa học</span><span><b>${c.chapters.length - ready.length}</b> sắp có</span></div>`; })());
           bindLang();
           document.getElementById('cs-back').onclick = () => { cs.course = null; renderCourses(); };
           root.querySelectorAll('[data-ch]').forEach(b => b.onclick = () => { const ch = c.chapters.find(x => x.id === b.dataset.ch); if (ch.status === 'planned') return toast('Chương này đang được soạn.'); cs.chapter = ch.id; renderCourses(); window.scrollTo({ top: 0 }); });
           return;
         }
-        const GROUP_EM = { linguistics: '🔤', methods: '🧑‍🏫', assessment: '📝', culture: '🌍' };
-        const COURSE_EM = { phonetics: '🗣', morphology: '🧩', syntax: '🌳', 'semantics-pragmatics': '💬', discourse: '📜', contrastive: '🔁', sla: '🧠', 'elt-methods': '🧭', 'elt-skills': '🎧', 'young-learners': '🧸', 'lesson-planning': '🗂', testing: '✅', curriculum: '📚', research: '🔬', intercultural: '🤝', 'british-studies': '🇬🇧', 'american-studies': '🇺🇸', literature: '📖' };
+        const GROUP_EM = { linguistics: ic('languages'), methods: ic('school'), assessment: ic('clipboard-check'), culture: ic('globe') };
+        const COURSE_EM = { phonetics: 'audio-lines', morphology: 'puzzle', syntax: 'git-branch', 'semantics-pragmatics': 'message-circle', discourse: 'scroll-text', contrastive: 'repeat', sla: 'brain', 'elt-methods': 'compass', 'elt-skills': 'headphones', 'young-learners': 'baby', 'lesson-planning': 'list-checks', testing: 'square-check', curriculum: 'library', research: 'microscope', intercultural: 'users', 'british-studies': 'landmark', 'american-studies': 'flag', literature: 'book-open' };
         const grp = cat.groups.find(g => g.id === cs.group);
         const list = cat.courses.filter(c => c.group === cs.group);
         root.innerHTML = `<div class="tiles-title">Chọn nhóm</div>
-          <div class="tiles" style="grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); margin-bottom:16px;">${cat.groups.map(g => `<button type="button" class="tile wide ${cs.group === g.id ? 'on' : ''}" data-group="${g.id}"><span class="t-name">${GROUP_EM[g.id] || '📘'} ${esc(g.name)}</span><span class="t-sub">${cat.courses.filter(c => c.group === g.id).length} học phần</span></button>`).join('')}</div>
-          <div class="tiles-title">${GROUP_EM[grp.id] || ''} ${esc(grp.name)} · ${list.length}</div>
+          <div class="tiles" style="grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); margin-bottom:16px;">${cat.groups.map(g => `<button type="button" class="tile wide ${cs.group === g.id ? 'on' : ''}" data-group="${g.id}"><span class="t-name" style="display:flex; gap:8px; align-items:center;">${GROUP_EM[g.id] || ''} ${esc(g.name)}</span><span class="t-sub">${cat.courses.filter(c => c.group === g.id).length} học phần</span></button>`).join('')}</div>
+          <div class="tiles-title">${esc(grp.name)} · ${list.length}</div>
           <div class="tiles">${list.map(c => {
             const ready = c.chapters.filter(ch => ch.status !== 'planned').length;
             const done = c.chapters.filter(ch => (state.courseProgress[`${c.id}/${ch.id}`] || {}).done).length;
-            return `<button type="button" class="tile" data-course="${esc(c.id)}" title="${esc(c.title_en)}"><span class="t-em">${COURSE_EM[c.id] || '📘'}</span><span class="t-name">${esc(c.title_vi)}</span><span><span class="t-sub">${done}/${c.chapters.length} chương · ${ready} có bài</span><span class="t-bar" style="display:block;"><i style="width:${c.chapters.length ? Math.round(done / c.chapters.length * 100) : 0}%"></i></span></span></button>`;
+            return `<button type="button" class="tile" data-course="${esc(c.id)}" title="${esc(c.title_en)}"><span class="t-ic">${ic(COURSE_EM[c.id] || 'book-open')}</span><span class="t-name">${esc(c.title_vi)}</span><span><span class="t-sub">${done}/${c.chapters.length} hoàn thành${(() => { const g = c.chapters.filter(ch => { const x = state.courseProgress[`${c.id}/${ch.id}`] || {}; return x.seen && !x.done; }).length; return g ? ` · ${g} đang học` : ''; })()}</span><span class="t-bar" style="display:block;"><i style="width:${c.chapters.length ? Math.round(done / c.chapters.length * 100) : 0}%"></i></span></span></button>`;
           }).join('')}</div><div id="courses-guides" style="margin-top:16px;"></div>`;
         renderCourseGuides();
         root.querySelectorAll('[data-group]').forEach(b => b.onclick = () => { cs.group = b.dataset.group; renderCourses(); });
@@ -3980,8 +4489,9 @@
       root.innerHTML = `<div class="card-soft">Đang tải chương…</div>`;
       let ch;
       try { ch = await getJSON(`courses/${c.id}/${meta.id}.json`); } catch (e) { root.innerHTML = loadErr(e); return; }
+      { const k0 = `${c.id}/${meta.id}`, o0 = state.courseProgress[k0] || {}; if (!o0.seen) { state.courseProgress[k0] = { ...o0, seen: true }; saveState(); } }
       const sec = (h, inner) => `<article class="card" style="height:auto; margin-bottom:14px;"><h3 class="card-title" style="font-size:16px; margin-bottom:10px;">${h}</h3>${inner}</article>`;
-      root.innerHTML = `<div class="bar-row"><button class="btn btn-outline btn-sm" id="ch-back">← ${esc(c.title_en)}</button>${langBar}</div>
+      root.innerHTML = `<div class="bar-row"><button class="btn btn-ghost btn-sm" id="ch-back">${ic('chevron-left', 'sm')} ${esc(c.title_vi)}</button>${langBar}</div>
         <article class="card" style="height:auto; margin-bottom:14px;">
           <div class="card-eyebrow" style="align-self:flex-start;">Chương ${idx + 1} · ${esc(c.title_en)}</div>
           <h2 class="card-title" style="font-size:20px;">${esc(ch.title_en)}</h2><div style="color:var(--muted); margin-bottom:8px;">${esc(ch.title_vi)}</div>
@@ -4013,14 +4523,68 @@
           root.querySelector(`[data-cf="${i}"]`).innerHTML = `${right ? '✔ Đúng' : `✘ Đáp án: <strong>${String.fromCharCode(65 + q.answer)}</strong>`}<br>${pick(q.explain)}`;
         });
         const pct = Math.round(ok / ch.quiz.length * 100), key = `${c.id}/${meta.id}`, old = state.courseProgress[key] || {};
-        state.courseProgress[key] = { done: true, best: Math.max(old.best || 0, pct) };
+        state.courseProgress[key] = { done: true, seen: true, best: Math.max(old.best || 0, pct) };
         saveState(); addXP(20, `Ôn tập chương: ${ok}/${ch.quiz.length}`);
       };
     }
 
     /* ---------------- Phòng thi thử: thi trọn đề từ ngân hàng ---------------- */
     var MOCK = null;
-    function initLearningSub(sub) { if (sub === 'theory') renderTheory(); if (sub === 'bank') renderBank(); }
+    const SKILL_IC = { listening: 'headphones', reading: 'book-text', writing: 'pen-line', speaking: 'mic' };
+    function renderSkillBar() {
+      const bar = document.getElementById('skill-bar'); if (!bar) return;
+      bar.innerHTML = `<div class="skill-tabs">${SKILLS.map(k => `<button type="button" role="tab" aria-selected="${learn.skill === k}" class="skill-tab ${learn.skill === k ? 'on' : ''}" data-skill="${k}">${ic(SKILL_IC[k])}<span>${SKILL_VI[k].split(' · ')[0]}</span></button>`).join('')}</div>
+        <select class="chip-select" id="skill-exam" aria-label="Kỳ thi">${['ielts', 'cambridge'].map(x => `<option value="${x}" ${learn.exam === x ? 'selected' : ''}>${EXAM_VI[x]}</option>`).join('')}</select>`;
+      bar.querySelectorAll('[data-skill]').forEach(b => b.onclick = () => { learn.skill = b.dataset.skill; if (learn.bankKind !== 'full') learn.bankKind = learn.skill; renderSkillBar(); initLearningSub(currentPracticeSub()); });
+      bar.querySelector('#skill-exam').onchange = e => { learn.exam = e.target.value; renderSkillBar(); initLearningSub(currentPracticeSub()); };
+    }
+    function currentPracticeSub() { const a = document.querySelector('.sub-tabs[data-group="practice"] .sub-tab.active'); return a ? a.dataset.sub : 'theory'; }
+    function initLearningSub(sub) {
+      renderSkillBar();
+      if (learn.bankKind !== 'full') learn.bankKind = learn.skill;
+      if (sub === 'theory') renderTheory();
+      if (sub === 'bank') renderBank();
+      if (sub === 'fix') renderFix();
+      if (sub === 'studio') renderAdvanced();
+    }
+    function renderFix() {
+      const root = document.getElementById('fix-root'); if (!root) return;
+      const name = SKILL_VI[learn.skill].split(' · ')[0];
+      const all = (state.errorLogs || []).filter(e => e.skill === name);
+      const open = all.filter(e => !e.resolved), done = all.filter(e => e.resolved);
+      const item = e => `<div class="fix-item ${e.resolved ? 'resolved' : ''}"><div style="min-width:0; flex:1;"><div class="fix-q">${esc(e.orig)}</div><div class="fix-a">${ic('circle-check', 'sm')} ${esc(e.fix)}</div>${e.cause ? `<div class="muted" style="font-size:12px; margin-top:4px;">${esc(e.cause)}</div>` : ''}</div><button class="btn ${e.resolved ? 'btn-outline' : 'btn-soft'} btn-sm" data-fx="${e.id}">${e.resolved ? 'Mở lại' : 'Đã hiểu'}</button></div>`;
+      root.innerHTML = `<div class="stat-row" style="margin:0 0 16px; grid-template-columns:repeat(3,minmax(0,1fr));"><div><b>${open.length}</b><span>lỗi cần chữa</span></div><div><b>${done.length}</b><span>đã chữa</span></div><div><b>${all.length ? Math.round(done.length / all.length * 100) : 0}%</b><span>tỷ lệ hoàn thành</span></div></div>
+        ${all.length ? `${open.length ? `<div class="section-h"><h2>Cần chữa · ${name}</h2></div><div class="fix-list">${open.slice(0, 40).map(item).join('')}</div>` : `<div class="card-soft" style="text-align:center;">Bạn đã chữa hết lỗi ${name}. Làm thêm đề ở mục Thực hành nhé.</div>`}
+        ${done.length ? `<details class="lesson" style="margin-top:14px;"><summary><span>Đã chữa (${done.length})</span></summary><div class="lesson-body"><div class="fix-list">${done.slice(0, 40).map(item).join('')}</div></div></details>` : ''}`
+        : `<div class="empty-state">${ic('circle-check', 'lg')}<strong>Chưa có lỗi ${name} nào</strong><span>Câu sai trong đề luyện ${['listening', 'reading'].includes(learn.skill) ? 'sẽ tự vào đây' : 'và lỗi AI chỉ ra sẽ vào đây khi bạn bấm “Lưu lỗi”'}.</span><button class="btn btn-primary btn-sm" type="button" id="fix-go">${ic('file-text', 'sm')} Làm đề ${name}</button></div>`}
+        <div style="margin-top:14px;"><button class="link-btn" type="button" id="fix-all">Mở Sổ lỗi đầy đủ ${ic('chevron-right', 'sm')}</button></div>`;
+      root.querySelectorAll('[data-fx]').forEach(b => b.onclick = () => { const it = state.errorLogs.find(x => x.id === +b.dataset.fx); if (!it) return; it.resolved = !it.resolved; saveState(); if (it.resolved) addXP(5, 'Chữa xong 1 lỗi!'); renderFix(); renderErrors(); });
+      const g = root.querySelector('#fix-go'); if (g) g.onclick = () => switchTab('practice', 'bank');
+      root.querySelector('#fix-all').onclick = () => switchTab('profile', 'notes');
+    }
+    async function renderAdvanced() {
+      const adv = document.getElementById('adv-lr'), main = document.getElementById('studio-main');
+      if (!adv || !main) return;
+      const k = learn.skill;
+      if (k === 'writing' || k === 'speaking') {
+        adv.innerHTML = `<div class="adv-head"><span class="ic-box">${ic(k === 'writing' ? 'pen-line' : 'mic')}</span><div><h2 class="card-title">${k === 'writing' ? 'Nâng cao Writing: nâng cấp câu lên Band 7.5+' : 'Nâng cao Speaking: phản xạ, ghi âm & Speech-to-Text'}</h2><p class="muted">${k === 'writing' ? 'Viết lại câu, so với bản C1, rồi nói to để biến cấu trúc viết thành phản xạ.' : 'Trả lời câu hỏi Part 1/Part 2, ghi âm, xem độ trôi chảy và tự chấm theo checklist.'}</p></div></div>`;
+        main.style.display = '';
+        document.querySelectorAll('#studio-modes [data-studio]').forEach(b => { b.style.display = (k === 'writing') === (b.dataset.studio === 'write') ? '' : 'none'; });
+        const active = document.querySelector('#studio-modes .active');
+        if (k === 'writing') setStudioMode('write'); else if (!active || active.dataset.studio === 'write') setStudioMode('p1');
+        return;
+      }
+      main.style.display = 'none';
+      adv.innerHTML = `<div class="adv-head"><span class="ic-box">${ic(SKILL_IC[k])}</span><div><h2 class="card-title">Nâng cao ${SKILL_VI[k].split(' · ')[0]}: chiến lược & đề khó</h2><p class="muted">Cẩm nang chiến lược và các đề ở chặng 3 (mức band cao) để luyện bứt phá.</p></div></div><div id="theory-guides"></div><div class="section-h"><h2>Đề khó · Chặng 3</h2></div><div id="adv-tests"><div class="card-soft">Đang tải…</div></div>`;
+      renderTheoryGuides();
+      try {
+        const man = await getJSON('manifest.json');
+        const list = (man.tests || []).filter(t => t.exam === learn.exam && t.kind === k).sort((a, b) => (b.stage || 0) - (a.stage || 0)).slice(0, 6);
+        const box = document.getElementById('adv-tests');
+        box.innerHTML = list.length ? `<div class="tiles">${list.map(t => `<button type="button" class="tile" data-adv="${esc(t.id)}"><span class="t-badge ${t.stage === 3 ? 'amber' : ''}">Chặng ${t.stage || '?'}</span><span class="t-name">${esc(t.title)}</span><span class="t-sub">${esc(t.level || '')}</span></button>`).join('')}</div>` : '<div class="card-soft">Chưa có đề cho kỹ năng này.</div>';
+        box.querySelectorAll('[data-adv]').forEach(b => b.onclick = () => { learn.bankKind = k; switchTab('practice', 'bank'); });
+      } catch (e) { document.getElementById('adv-tests').innerHTML = loadErr(e); }
+    }
     async function renderMock() {
       const root = document.getElementById('mock-root'); if (!root) return;
       root.innerHTML = '<div class="card-soft">Đang tải danh sách đề…</div>';
@@ -4028,16 +4592,25 @@
         const man = await getJSON('manifest.json');
         const stage = currentStage();
         const full = (man.tests || []).filter(t => t.kind === 'full');
+        const INFO = {
+          ielts: { ic: 'clipboard-check', parts: [['Listening', '30 phút'], ['Reading', '60 phút'], ['Writing', '60 phút'], ['Speaking', '11–14 phút']], total: 'khoảng 2 giờ 45 phút', note: 'Nghe chỉ phát 1 lần. Hết giờ tự nộp, xong phần này mới sang phần sau.' },
+          cambridge: { ic: 'award', parts: [['Reading & Use of English', '90 phút'], ['Writing', '90 phút'], ['Listening', '~40 phút'], ['Speaking', '15 phút']], total: 'khoảng 4 giờ', note: 'Nghe được phát 2 lần. Hết giờ tự nộp, xong phần này mới sang phần sau.' }
+        };
+        const hist = state.mockHistory || [];
         const card = ex => {
-          const list = full.filter(t => t.exam === ex);
-          return `<article class="card" style="height:auto;">
-            <div class="card-eyebrow" style="align-self:flex-start;">${EXAM_VI[ex]}</div>
-            <h3 class="card-title" style="margin-bottom:6px;">${ex === 'ielts' ? 'IELTS Academic · 4 phần liên tục' : 'C1 Advanced · 4 bài thi liên tục'}</h3>
-            <p class="card-sub" style="margin-bottom:10px;">${ex === 'ielts' ? 'Listening 30p → Reading 60p → Writing 60p → Speaking 11–14p. Nghe chỉ phát 1 lần.' : 'Reading &amp; Use of English 90p → Writing 90p → Listening ~40p (nghe 2 lần) → Speaking 15p.'} Hết giờ tự nộp; xong phần này mới sang phần sau.</p>
-            ${list.length ? `<div class="tiles">${list.map(t => `<button type="button" class="tile ${t.stage === stage ? 'on' : ''}" data-mock="${esc(t.id)}"><span class="t-badge ${t.stage === stage ? 'amber' : ''}">${t.stage === stage ? 'Đúng chặng' : 'Chặng ' + t.stage}</span><span class="t-name">${esc(t.title)}</span><span class="t-sub">${esc(t.level || '')}<br><strong style="color:var(--primary);">▶ Bắt đầu thi</strong></span></button>`).join('')}</div>` : '<div class="card-soft">Chưa có đề trọn bộ.</div>'}
+          const list = full.filter(t => t.exam === ex), I = INFO[ex];
+          return `<article class="card exam-card">
+            <div class="exam-head"><span class="ic-box navy" style="width:44px;height:44px;">${ic(I.ic, 'lg')}</span><div style="min-width:0;"><h2 class="card-title" style="font-size:18px;">${EXAM_VI[ex]}</h2><p class="muted">${I.parts.length} phần liên tục · ${I.total} · ${list.length} đề</p></div></div>
+            <div class="exam-parts">${I.parts.map(([n, t], k) => `<div><span class="ep-n">${k + 1}</span><span style="min-width:0;"><b>${n}</b><span>${t}</span></span></div>`).join('')}</div>
+            <p class="muted" style="font-size:12.5px; margin:10px 0 14px;">${ic('circle-alert', 'sm')} ${I.note}</p>
+            ${list.length ? `<div class="tiles">${list.map(t => { const h = hist.find(x => x.title === t.title); return `<button type="button" class="tile ${t.stage === stage ? 'on' : ''}" data-mock="${esc(t.id)}"><span style="display:flex; gap:6px; flex-wrap:wrap;"><span class="t-badge ${t.stage === stage ? 'amber' : ''}">${t.stage === stage ? 'Đúng chặng' : 'Chặng ' + t.stage}</span>${h ? '<span class="t-badge done">Đã thi</span>' : ''}</span><span class="t-name">${esc(t.title)}</span><span class="t-sub">${esc(t.level || '')}${h ? `<br>Lần gần nhất: ${esc(h.date)}${h.total != null ? ' · ' + esc(String(h.total)) : ''}` : ''}<br><strong style="color:var(--primary);">${ic('play', 'sm')} ${h ? 'Thi lại' : 'Bắt đầu thi'}</strong></span></button>`; }).join('')}</div>` : '<div class="card-soft">Chưa có đề trọn bộ.</div>'}
           </article>`;
         };
-        root.innerHTML = `<div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">Phòng thi thử dùng chính các đề trong <strong>Ôn luyện › Bộ đề</strong>, nhưng chạy liên tục như ngày thi thật. Muốn luyện riêng một kỹ năng hoặc một dạng bài, hãy vào Ôn luyện 4 kỹ năng.</div><div class="grid-2">${card('ielts')}${card('cambridge')}</div>`;
+        root.innerHTML = `<div class="card-soft" style="margin-bottom:16px; font-size:13px; display:flex; gap:10px; align-items:flex-start;">${ic('lightbulb', 'sm')}<span>Phòng thi dùng chính các đề trọn bộ trong <strong>Ôn luyện › Thực hành</strong> nhưng chạy liên tục như ngày thi thật. Luyện riêng từng kỹ năng ở mục Ôn luyện.</span></div><div class="dash-row" style="align-items:start;">${card('ielts')}${card('cambridge')}</div>`;
+        const mq = n => full.filter(t => t.exam === n).length;
+        const e1 = document.getElementById('mq-ielts'), e2 = document.getElementById('mq-cambridge');
+        if (e1) e1.textContent = `${mq('ielts')} đề trọn bộ · 4 phần · khoảng 2 giờ 45 phút`;
+        if (e2) e2.textContent = `${mq('cambridge')} đề trọn bộ · 4 bài thi · khoảng 4 giờ`;
         root.querySelectorAll('[data-mock]').forEach(b => b.onclick = () => startMock(full.find(t => t.id === b.dataset.mock)));
       } catch (e) { root.innerHTML = loadErr(e); }
     }
@@ -4163,11 +4736,11 @@
     function currentOverall() { const k = state.profile.skills; return roundHalf((k.L + k.R + k.W + k.S) / 4); }
     function currentCefr() { return state.profile.cefr || bandToCefr(currentOverall()); }
     const GOALS = [
-      { id: 'ielts', title: 'IELTS Academic', desc: 'Mục tiêu band 5.5 – 8.5', icon: '⭐', min: 4, max: 9, step: 0.5, ph: '7.0', unit: 'band' },
-      { id: 'cambridge', title: 'Cambridge C1 Advanced', desc: 'Grade C · B · A (180 – 210)', icon: '🎓', select: [['180', 'Grade C (180–192)'], ['193', 'Grade B (193–199)'], ['200', 'Grade A (200–210)']] },
-      { id: 'toeic', title: 'TOEIC Listening & Reading', desc: 'Mục tiêu 550 – 990', icon: '📊', min: 10, max: 990, step: 5, ph: '785', unit: 'điểm' },
+      { id: 'ielts', title: 'IELTS Academic', desc: 'Mục tiêu band 5.5 – 8.5', icon: '<svg class="ic sm" aria-hidden="true"><use href="#i-star"/></svg>', min: 4, max: 9, step: 0.5, ph: '7.0', unit: 'band' },
+      { id: 'cambridge', title: 'Cambridge C1 Advanced', desc: 'Grade C · B · A (180 – 210)', icon: '<svg class="ic sm" aria-hidden="true"><use href="#i-graduation-cap"/></svg>', select: [['180', 'Grade C (180–192)'], ['193', 'Grade B (193–199)'], ['200', 'Grade A (200–210)']] },
+      { id: 'toeic', title: 'TOEIC Listening & Reading', desc: 'Mục tiêu 550 – 990', icon: '<svg class="ic sm" aria-hidden="true"><use href="#i-chart-column"/></svg>', min: 10, max: 990, step: 5, ph: '785', unit: 'điểm' },
       { id: 'vstep', title: 'VSTEP', desc: 'Bậc 3 – 5', icon: '🇻🇳', min: 3, max: 5, step: 1, ph: '4', unit: 'bậc' },
-      { id: 'general', title: 'Học tổng quát', desc: 'Nâng tiếng Anh và nghiệp vụ sư phạm, không thi', icon: '🌱' }
+      { id: 'general', title: 'Học tổng quát', desc: 'Nâng tiếng Anh và nghiệp vụ sư phạm, không thi', icon: '<svg class="ic sm" aria-hidden="true"><use href="#i-sparkles"/></svg>' }
     ];
     function goalToBand(goal, val) {
       const v = parseFloat(val);
@@ -4225,8 +4798,8 @@
         m.innerHTML = obSteps(0) + `<div class="ob-title">Bạn muốn đánh giá trình độ tiếng Anh bằng cách nào?</div>
           <p class="ob-sub">Chọn một cách. Hệ thống quy đổi sang CEFR và xếp lộ trình 3 chặng cho bạn.</p>
           <div class="ob-grid2">
-            <button class="ob-choice" data-ob="test"><div class="fi teal" style="width:44px;height:44px;border-radius:13px;display:grid;place-items:center;">✓</div><h3>Làm bài kiểm tra 4 kỹ năng</h3><p>Nghe, đọc, viết, nói rút gọn. Ước lượng band từng kỹ năng và điểm yếu cần ưu tiên.</p><div class="meta">~15 PHÚT · MIỄN PHÍ</div></button>
-            <button class="ob-choice" data-ob="cert"><div class="fi butter" style="width:44px;height:44px;border-radius:13px;display:grid;place-items:center;">🏅</div><h3>Nhập điểm / chứng chỉ có sẵn</h3><p>IELTS, TOEIC, VSTEP hoặc Cambridge (KET → CPE). Tự quy đổi sang CEFR.</p><div class="meta">~1 PHÚT</div></button>
+            <button class="ob-choice" data-ob="test"><div class="fi teal" style="width:44px;height:44px;border-radius:13px;display:grid;place-items:center;"><svg class="ic lg" aria-hidden="true"><use href="#i-zap"/></svg></div><h3>Làm bài kiểm tra 4 kỹ năng</h3><p>Nghe, đọc, viết, nói rút gọn. Ước lượng band từng kỹ năng và điểm yếu cần ưu tiên.</p><div class="meta">~15 PHÚT · MIỄN PHÍ</div></button>
+            <button class="ob-choice" data-ob="cert"><div class="fi butter" style="width:44px;height:44px;border-radius:13px;display:grid;place-items:center;"><svg class="ic lg" aria-hidden="true"><use href="#i-award"/></svg></div><h3>Nhập điểm / chứng chỉ có sẵn</h3><p>IELTS, TOEIC, VSTEP hoặc Cambridge (KET → CPE). Tự quy đổi sang CEFR.</p><div class="meta">~1 PHÚT</div></button>
           </div>`;
         m.querySelector('[data-ob="test"]').onclick = () => { OB.pendingTest = true; closeOb(); openPlacementTest(); };
         m.querySelector('[data-ob="cert"]').onclick = () => { OB.cert = null; openOb('cert'); };
@@ -4353,7 +4926,7 @@
         <div class="guide-body">${m.content}</div>
         <div class="card-soft" style="margin-top:14px;"><strong style="font-size:12px;">Tài liệu tham khảo</strong><ul class="src-list">${m.refs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>
         <article class="card" style="height:auto; margin-top:14px; border-color:var(--border-strong);">
-          <div class="card-eyebrow" style="align-self:flex-start;">⚡ Thực hành tình huống</div>
+          <div class="card-eyebrow" style="align-self:flex-start;">Thực hành tình huống</div>
           <p style="font-weight:600; margin:8px 0 12px;">${esc(m.practice.q)}</p>
           <div style="display:flex; flex-direction:column; gap:8px;">${m.practice.options.map((o, i) => `<button type="button" class="pb-option ${answered ? (i === m.practice.correct ? 'correct' : i === d.pick ? 'wrong' : '') : ''}" data-pick="${i}" ${answered ? 'disabled' : ''}><span class="k">${keys[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
           ${answered ? `<div class="card-soft" style="margin-top:12px;"><strong>${d.ok ? 'Chính xác!' : 'Chưa đúng.'}</strong> ${esc(m.practice.explain)} <button type="button" class="btn btn-sm" style="padding:0; color:var(--primary);" id="guide-retry">Làm lại</button></div>` : ''}
@@ -4384,7 +4957,7 @@
       try {
         const g = await loadGuides();
         const list = g.modules.filter(m => m.category === 'exam' && (m.exam === 'toeic' || m.exam === learn.exam || learn.exam === 'cambridge' && m.exam === 'ielts'));
-        el.innerHTML = `<details class="lesson" style="margin-bottom:14px;"><summary><span>📘 Cẩm nang chiến lược nhanh (${list.length})</span><span class="badge badge-amber">IELTS · TOEIC</span></summary><div class="lesson-body"><div class="grid-2">${list.map(guideCardHTML).join('')}</div></div></details>`;
+        el.innerHTML = `<details class="lesson" style="margin-bottom:14px;"><summary><span><svg class="ic sm" aria-hidden="true"><use href="#i-compass"/></svg> Cẩm nang chiến lược nhanh (${list.length})</span><span class="badge badge-amber">IELTS · TOEIC</span></summary><div class="lesson-body"><div class="grid-2">${list.map(guideCardHTML).join('')}</div></div></details>`;
         el.querySelectorAll('[data-guide]').forEach(b => b.onclick = () => openGuide(b.dataset.guide));
       } catch { el.innerHTML = ''; }
     }
@@ -4394,7 +4967,7 @@
         const g = await loadGuides();
         const list = g.modules.filter(m => m.category === 'pedagogy');
         const done = list.filter(m => (state.guideDone[m.id] || {}).done).length;
-        el.innerHTML = `<details class="lesson guide-fold" style="margin-bottom:14px;"><summary><span>📘 Cẩm nang nhanh TESOL · ${list.length} chủ đề<br><span style="font-size:12px; font-weight:400; color:var(--muted);">${done}/${list.length} đã học · bấm để mở</span></span><span class="badge badge-jade">${done}/${list.length}</span></summary>
+        el.innerHTML = `<details class="lesson guide-fold" style="margin-bottom:14px;"><summary><span><svg class="ic sm" aria-hidden="true"><use href="#i-book-marked"/></svg> Cẩm nang nhanh TESOL · ${list.length} chủ đề<br><span style="font-size:12px; font-weight:400; color:var(--muted);">${done}/${list.length} đã học · bấm để mở</span></span><span class="badge badge-jade">${done}/${list.length}</span></summary>
           <div class="lesson-body"><p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Bản tóm lược 30–40 phút mỗi chủ đề, có tình huống thực hành. Muốn học sâu, vào các học phần song ngữ bên dưới.</p>
           <div class="grid-2">${list.map(guideCardHTML).join('')}</div></div></details>`;
         el.querySelectorAll('[data-guide]').forEach(b => b.onclick = () => openGuide(b.dataset.guide));
