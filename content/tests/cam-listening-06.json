@@ -1,0 +1,624 @@
+{
+ "id": "cam-listening-06",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 06",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A community orchard (Questions 1–2)",
+    "context": "You hear two neighbours talking about a community orchard they have been helping to plant.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "You've spent most of your Saturday mornings down at the new orchard, haven't you? How's it all shaping up?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Better than I'd dared hope, honestly. When the council finally cleared that strip behind the tennis courts, I half expected a big turnout — there's been a huge waiting list for allotments around here for years, so people were bound to be keen. What really caught me off guard was how heated the debate got over which apple varieties to plant. I'd imagined we'd just grab whatever looked sturdy at the garden centre, whereas several neighbours turned up with pages of research on obscure heritage types from the county."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Sounds like you've got a passionate crowd, at least! And the perimeter fence went up quickly enough, didn't it?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "It did, and the local school donated enough to cover replacing the odd sapling that doesn't survive the frost. Even so, I'm less worried about keeping helpers coming or funding new trees than I am about watering. Right now we're hauling cans back and forth from a single tap by the park pavilion, and if we get a dry July, that simply isn't going to be enough."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man about the orchard project?",
+        "options": [
+         "how many volunteers turned up at the start",
+         "how strongly neighbours felt about selecting the trees",
+         "how rapidly the council prepared the piece of land"
+        ],
+        "answer": "B",
+        "explain": "'What really caught me off guard was how heated the debate got over which apple varieties to plant.' He says he 'half expected a big turnout', and he does not express surprise at how quickly the land was cleared."
+       },
+       {
+        "n": 2,
+        "q": "What concern does the man raise about the months ahead?",
+        "options": [
+         "Volunteers may stop attending once the weather warms up.",
+         "There may not be enough money to replace damaged trees.",
+         "Supplying sufficient water could prove difficult."
+        ],
+        "answer": "C",
+        "explain": "'the real… [concern is] watering. Right now we're hauling cans back and forth from a single tap… and if we get a dry July, that simply isn't going to be enough.' He explicitly says he is less worried about helpers or funding replacements."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · A stargazing weekend (Questions 3–4)",
+    "context": "You hear two friends talking about a weekend trip to a dark-sky reserve.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "So, was the dark-sky reserve worth the four-hour drive? You'd been talking about that trip for months."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Oh, completely. I nearly splurged on a proper telescope beforehand, because half the blogs insisted you couldn't appreciate anything without one, and I'm so relieved I held off. Once our eyes adjusted after half an hour, just lying back on a blanket and looking straight up with no kit at all was astonishing. Honestly, I'd have been far better off spending that money on decent thermal socks — the wind off the moor went right through me."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Did you end up doing that guided night walk you booked?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Yes, and that turned out surprisingly well too. I'd assumed the ranger would bombard us with dry coordinates and telescope jargon, which always loses me. Instead, he wove in sailors' tales and folklore — even a couple of restless teenagers in the group were mesmerised. My only reservation was that thirty of us trying to squeeze onto one narrow ridge felt a bit crowded. Next time I'd just wander out independently with a friend."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What does the woman say about equipment for the trip?",
+        "options": [
+         "She was glad she had avoided buying expensive viewing gear.",
+         "She regretted leaving her binoculars at home.",
+         "She found that warm clothing was largely unnecessary."
+        ],
+        "answer": "A",
+        "explain": "'I nearly splurged on a proper telescope beforehand… and I'm so relieved I held off.' She actually wishes she had spent money on thermal socks because the wind went right through her, and binoculars are not mentioned."
+       },
+       {
+        "n": 4,
+        "q": "How did the woman feel about the guided walk?",
+        "options": [
+         "bored by the ranger's overly technical explanations",
+         "disappointed by how short the stories were",
+         "slightly put off by the number of people taking part"
+        ],
+        "answer": "C",
+        "explain": "'My only reservation was that thirty of us trying to squeeze onto one narrow ridge felt a bit crowded.' She had expected technical jargon, but instead the ranger's stories mesmerised the group."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Creating unusual ice cream flavours (Questions 5–6)",
+    "context": "You hear part of a radio interview with Rosa Bell, an artisan ice cream maker.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Rosa, your workshop is famous for adventurous combinations on the chalkboard — toasted buckwheat, blue cheese, even smoked garlic. Where do you draw the line when inventing flavours?"
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "It's a funny psychology. Everyone queues up to try a tiny taster spoon of something wild like smoked garlic, and it gets people laughing and chatting. Yet when it's time to order a proper cone and part with their cash, most folks retreat to something familiar with a gentle twist, like salted caramel with a hint of rosemary. So the true test for me isn't whether a flavour causes a stir — it's whether someone finishes a whole scoop and comes back for it next week."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "You've mentioned you also had a painful lesson last summer while working on a seasonal sorbet."
+     },
+     {
+      "sp": "Rosa",
+      "v": "f2",
+      "text": "I did! I poured weeks into balancing the acidity and sweetness of an elderflower and ripe pear sorbet, testing dozens of batches until it was spot-on, only to discover my local grower could barely supply enough pears to last a single weekend. Now I never fall in love with a recipe concept until I've confirmed that the raw ingredients can actually be sourced reliably."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What point does Rosa make about her boldest flavours?",
+        "options": [
+         "Customers seldom purchase a full serving of them.",
+         "People refuse to sample them without a recommendation.",
+         "They sell best to tourists rather than local regulars."
+        ],
+        "answer": "A",
+        "explain": "'Everyone queues up to try a tiny taster spoon… Yet when it's time to order a proper cone… most folks retreat to something familiar'. Tourists are not mentioned, and people gladly sample them."
+       },
+       {
+        "n": 6,
+        "q": "What lesson did Rosa learn from developing the pear sorbet?",
+        "options": [
+         "Fruit should be frozen at the start of the season.",
+         "Ingredient supply should be checked before perfecting a recipe.",
+         "Customers prefer simpler fruit combinations in summer."
+        ],
+        "answer": "B",
+        "explain": "'Now I never fall in love with a recipe concept until I've confirmed that the raw ingredients can actually be sourced reliably.' She had wasted weeks perfecting the sorbet before learning supply was tiny."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Inspecting suspension bridges (Questions 7–14)",
+    "context": "You hear a structural engineer called Tariq Patel talking about his work inspecting suspension bridges.",
+    "script": [
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Good evening, everyone. I'm Tariq Patel, and for the past ten years I've been part of a specialist team inspecting suspension bridges across the country. People often assume I must have started out designing towering skyscrapers or straight after leaving university climbed straight onto a bridge deck. In truth, I spent my first four years maintaining dockyard cranes along the coast, which is where I learned to stay calm sixty metres above the ground in biting wind."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "When commuters think about bridge safety, they usually picture heavy lorries rattling overhead or dramatic earthquakes. What keeps structural engineers awake, however, is far quieter. Each main suspension cable is actually thousands of thin steel wires squeezed tightly together, and the biggest threat we hunt for inside them is moisture. Once water slips past the protective wrapping, corrosion starts eating away out of sight."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Naturally we use plenty of modern technology — laser scanners, ultrasonic probes, and miniature cameras fed into tight gaps. Yet one of my most trusted tools looks laughably low-tech. When checking bolts and steel plates along a walkway, I still tap them firmly with a rubber mallet. A healthy bolt gives a crisp, ringing note; a loose or cracked one sounds dull and flat right away."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Weather shapes our entire timetable. People imagine we stop working the moment it starts raining, when in fact a steady drizzle just means wearing better waterproofs and moving a little slower. The one condition that forces us to call off an inspection climb immediately is the slightest risk of lightning. When you're strapped to the tallest metal structure for ten miles around, there is zero room for gambling."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "We also share the towers with some surprisingly stubborn residents. Peregrine falcons love nesting on the high concrete ledges because nothing can disturb them up there — except us, of course. Nowadays, before we hoist scaffolding anywhere near a tower in spring, we bring in an ornithologist to check whether chicks have hatched and advise us which sections have to remain off-limits until they fledge."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Recording every measurement accurately is crucial, and most junior engineers arrive waving rugged digital tablets loaded with 3D bridge models. They're fantastic on a mild afternoon in the office, less so when icy rain streaks the screen or cold drains the battery halfway up a pylon. That's why I still insist every member of my crew keeps a weatherproof sketchbook in their jacket pocket for quick diagrams and figures."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Out on the footpath, most drivers and cyclists barely glance up at people dangling beside the cables. Yet there is a quiet perk that makes the job feel timeless. Back in the depot archive, we regularly consult the handwritten logs left behind by engineers a century ago. Seeing a note in neat fountain-pen ink describing the very same joint you just tightened gives you a genuine sense of continuity."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "If you're tempted by this line of work, don't assume you have to be fearless or some kind of extreme athlete. Sure, a decent head for heights helps, but the single most essential personal quality I look for when hiring is patience. Rushing up a cable or guessing a measurement because you're cold and ready for lunch is precisely how vital warning signs get missed."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before joining a bridge inspection team, Tariq spent four years maintaining ________.",
+        "answer": [
+         "dockyard cranes"
+        ],
+        "explain": "'I spent my first four years maintaining dockyard cranes along the coast'. Skyscrapers are only what people mistakenly assume."
+       },
+       {
+        "n": 8,
+        "q": "The greatest danger engineers watch for inside the main steel cables is ________.",
+        "answer": [
+         "moisture"
+        ],
+        "explain": "'the biggest threat we hunt for inside them is moisture'. Lorries and earthquakes are what commuters tend to worry about."
+       },
+       {
+        "n": 9,
+        "q": "Alongside high-tech scanners, Tariq taps bolts with a ________ to listen for faults.",
+        "answer": [
+         "rubber mallet"
+        ],
+        "explain": "'I still tap them firmly with a rubber mallet. A healthy bolt gives a crisp, ringing note'."
+       },
+       {
+        "n": 10,
+        "q": "An inspection climb is called off straight away if there is any risk of ________.",
+        "answer": [
+         "lightning"
+        ],
+        "explain": "'The one condition that forces us to call off an inspection climb immediately is the slightest risk of lightning.' Drizzle only slows them down."
+       },
+       {
+        "n": 11,
+        "q": "In spring, the team consults an ________ before putting scaffolding near nesting falcons.",
+        "answer": [
+         "ornithologist"
+        ],
+        "explain": "'before we hoist scaffolding anywhere near a tower in spring, we bring in an ornithologist to check whether chicks have hatched'."
+       },
+       {
+        "n": 12,
+        "q": "Tariq insists everyone on his crew carries a ________ because tablets can fail outdoors.",
+        "answer": [
+         "sketchbook"
+        ],
+        "explain": "'I still insist every member of my crew keeps a weatherproof sketchbook in their jacket pocket'."
+       },
+       {
+        "n": 13,
+        "q": "Reading the ________ written by earlier engineers gives Tariq a feeling of connection to the past.",
+        "answer": [
+         "handwritten logs"
+        ],
+        "explain": "'we regularly consult the handwritten logs left behind by engineers a century ago… gives you a genuine sense of continuity'."
+       },
+       {
+        "n": 14,
+        "q": "According to Tariq, the most crucial quality needed when joining the crew is ________.",
+        "answer": [
+         "patience"
+        ],
+        "explain": "'the single most essential personal quality I look for when hiring is patience.' He says you do not have to be fearless or an extreme athlete."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Scientific illustration (Questions 15–20)",
+    "context": "You hear an interview with Dr Nadia Novak, a freelance scientific illustrator who works for museums and academic journals.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "My guest tonight is Dr Nadia Novak, whose finely detailed drawings of beetles, ferns and deep-sea creatures appear in museums and science journals around the world. Nadia, with ultra-sharp macro photography available on almost any budget, aren't people surprised that scientific illustration still exists?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "All the time! Some assume museums commission us out of nostalgia because an ink plate looks classy on a gallery wall, which misses the real point. A camera captures everything in front of the lens indiscriminately — harsh shadows, grains of dust, a torn wing on that one unlucky insect. A drawing strips away the clutter. It brings together the defining anatomical features shared across an entire species, so a researcher comparing specimens can identify what they've got in seconds."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "And your own route into the field wasn't the conventional art-school one, was it?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Not at all. I was in the final stretch of a doctorate in botany, surrounded by spreadsheets and sequencing data, when my supervisor complained that none of our photos clearly showed the microscopic pollen structures my thesis depended on. Out of sheer frustration, I stayed up late sketching them carefully by hand. A journal editor spotted the plates and rang to ask if I'd illustrate a paper for another department. Before long I'd turned down a perfectly decent laboratory post to do this full-time."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "I imagine working directly from living creatures in the wild must be the highlight."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Occasionally I get out into the field, and it's lovely, though far less common than people think. Most weeks I'm sitting beneath a microscope examining specimens pinned or pressed a hundred years ago. People wonder if the dim conservation lighting in museum vaults makes my job impossible, or if I'm terrified of breaking a priceless beetle, yet you get used to careful handling. The genuine challenge is that dried specimens shrink and fade. I can never simply copy what sits under the lens; I have to piece things together from old field notes, archival sketches and conversations with taxonomists to depict how the organism actually looked alive."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Do you still stick strictly to traditional dip-pen ink and watercolour?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I still love the bite of real ink on heavy board, and a handful of older curators genuinely prefer archiving an original sheet. That said, I'd be daft to shun digital tablets altogether. Being able to build delicate shading on separate layers and nudge a limb two millimetres to the left after a biologist spots a subtle error saves days of repainting from scratch. Where I draw the line is automated surface textures — software plugins can make a leaf look superficially glossy while completely misrepresenting the real cell structure."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "As a freelancer juggling several commissions at once, what gets under your skin most?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Friends expect it to be short turnaround times or biologists nitpicking over the exact angle of a single bristle. Actually, I thrive on that scrutiny — accuracy is the reason they're paying me. What genuinely exasperates me is when an editorial team changes its mind about who the artwork is for right at the finish line. I'll pour forty hours into a crisp, specialist diagram, only to get an email the evening before printing asking me to 'soften it up so schoolkids can enjoy it'."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Finally, with artificial intelligence now churning out remarkably lifelike wildlife images, are you worried about your profession?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I think automated tools will certainly eat into generic decorative posters and simplified classroom icons — and fair enough, if beauty is all someone needs. But a generator doesn't actually understand which tiny notch on an ant's jaw separates two closely related species; worse, when it's uncertain, it invents plausible-looking nonsense. As long as science cares about accountability and getting anatomy right, there'll remain a firm place for trained human judgment asking awkward questions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "Why does Nadia say scientific illustrations are still needed despite modern photography?",
+        "options": [
+         "Academic journals charge less to print drawings than photos.",
+         "Galleries prefer the traditional appearance of hand-inked plates.",
+         "Drawings highlight key species traits without distracting flaws.",
+         "Cameras cannot focus on subjects that are constantly moving."
+        ],
+        "answer": "C",
+        "explain": "'A drawing strips away the clutter. It brings together the defining anatomical features shared across an entire species'. Nostalgia/gallery appeal is dismissed as missing the point."
+       },
+       {
+        "n": 16,
+        "q": "How did Nadia originally get started as a scientific illustrator?",
+        "options": [
+         "She drew structures that photographs failed to show in her own research.",
+         "She answered a vacancy advertised by a university publishing house.",
+         "She studied illustration briefly after turning down a lab job.",
+         "She was encouraged by a fine-art tutor to switch careers."
+        ],
+        "answer": "A",
+        "explain": "'my supervisor complained that none of our photos clearly showed the microscopic pollen structures… I stayed up late sketching them… A journal editor spotted the plates'. She turned down the lab post only after commissions started coming in."
+       },
+       {
+        "n": 17,
+        "q": "What point does Nadia make about working with preserved museum specimens?",
+        "options": [
+         "Strict conservation lighting prevents her from judging true colours.",
+         "Fragile samples regularly make her anxious about causing damage.",
+         "They are much easier to draw accurately than living creatures.",
+         "She must combine evidence from multiple sources to reconstruct them."
+        ],
+        "answer": "D",
+        "explain": "'dried specimens shrink and fade. I can never simply copy what sits under the lens; I have to piece things together from old field notes, archival sketches and conversations with taxonomists'."
+       },
+       {
+        "n": 18,
+        "q": "What is Nadia's view of digital drawing tablets?",
+        "options": [
+         "Curators are slowly forcing her to abandon paper originals.",
+         "They are practical for making revisions, though some tools distort reality.",
+         "Automated texture effects make leaves appear more scientifically exact.",
+         "They have mostly replaced the need for careful biological checking."
+        ],
+        "answer": "B",
+        "explain": "'nudge a limb two millimetres to the left after a biologist spots a subtle error saves days of repainting… Where I draw the line is automated surface textures… completely misrepresenting the real cell structure.'"
+       },
+       {
+        "n": 19,
+        "q": "What does Nadia find most frustrating about her freelance work?",
+        "options": [
+         "Clients altering the target audience after the work is largely finished.",
+         "Scientists insisting on tiny anatomical adjustments.",
+         "Unreasonably tight deadlines on unfamiliar subjects.",
+         "Poor lighting when sketching live specimens outdoors."
+        ],
+        "answer": "A",
+        "explain": "'What genuinely exasperates me is when an editorial team changes its mind about who the artwork is for right at the finish line.' She welcomes scientists' scrutiny."
+       },
+       {
+        "n": 20,
+        "q": "What is Nadia's attitude towards the future of scientific illustration?",
+        "options": [
+         "Illustrators will mainly produce decorative icons for textbooks.",
+         "Most research journals will soon rely on automated image tools.",
+         "Fewer young graduates will bother training for such a niche career.",
+         "Human expertise will stay essential wherever anatomical accuracy matters."
+        ],
+        "answer": "D",
+        "explain": "'As long as science cares about accountability and getting anatomy right, there'll remain a firm place for trained human judgment asking awkward questions.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Joining an amateur choir (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about joining a local amateur choir.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "When my company relocated me to this coastal town, I didn't know a soul within fifty miles. I'd sung in a choir at school years earlier, though reviving that wasn't really the goal — I just wanted a regular way to meet people that felt less awkward than hovering beside strangers at a pub quiz. What completely bowled me over was the mix of ages. I'd imagined mostly twenty-somethings like myself; instead, during the tea break I'm swapping baking recipes with retired headteachers and joking around with sixth-formers. Hearing how differently people view the same week has been brilliant."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "My partner assumed I signed up to get over nerves about speaking in front of clients, which makes sense given my job as a solicitor, though that wasn't it at all. I was working sixty-hour weeks, staring at contracts and refreshing my inbox until midnight, and my doctor warned me I needed a proper switch-off once a week. Rehearsal forces you to put your phone away completely. The strangest bonus, though, is how relaxed I've become about slipping up. I used to obsess over every tiny flaw in my work, yet watching our conductor shrug off wrong notes with a grin taught me that a minor error doesn't spoil the whole piece."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "After forty years running the family bakery, retiring felt marvellous for about a fortnight — and then the sudden quiet on Tuesday and Wednesday evenings drove me round the bend. When a flyer for the community choir landed on my doormat, it felt like pure timing, just the anchor I needed to fill my diary again. I figured we'd stick to gentle hymns and classic show tunes I already knew off by heart. Instead, our director slipped in driving West African chants and sleek modern jazz numbers. I still can't read a line of sheet music to save my life, yet I find myself humming those tracks all week in the supermarket."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "To be totally honest, I wouldn't have walked through the hall door on my own. My closest mate from university had applied for the choir, got awful butterflies at the last minute, and begged me to come along as moral support so he wouldn't bolt. Funny enough, he dropped out after a month and I stayed! What genuinely stunned me wasn't the music — it was the sheer physical lift after every session. I drag myself in on a grim, wet evening feeling thoroughly drained, and two hours of deep breathing and full-voiced harmonies sends me striding home full of beans, sleeping better than I do after the gym."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "Throughout my teens I spent every weekend sawing away on the violin in a youth orchestra, then packed the case under the bed once university exams and raising two kids took over. A decade later, I realised how deeply I missed creating sound alongside other people, and singing needed zero bulky gear to pick the habit back up. Because I'd been used to concentrating strictly on my own printed line, tackling inner harmony parts was a wake-up call. I have to tune in closely to every voice around me — and weirdly, in hospital team meetings now, I catch subtle hesitations and disagreements I used to talk right across."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for joining the choir.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to practise singing in another language"
+       },
+       {
+        "key": "B",
+        "text": "to occupy spare evenings after retirement"
+       },
+       {
+        "key": "C",
+        "text": "to overcome nerves about public speaking"
+       },
+       {
+        "key": "D",
+        "text": "to make friends after moving somewhere new"
+       },
+       {
+        "key": "E",
+        "text": "to encourage a hesitant friend"
+       },
+       {
+        "key": "F",
+        "text": "to achieve a long-standing ambition"
+       },
+       {
+        "key": "G",
+        "text": "to escape from a demanding job"
+       },
+       {
+        "key": "H",
+        "text": "to return to an interest from earlier life"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'my company relocated me… I didn't know a soul… I just wanted a regular way to meet people'. Singing at school is mentioned, though she says 'reviving that wasn't really the goal'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "G",
+        "explain": "'working sixty-hour weeks… my doctor warned me I needed a proper switch-off once a week.' He explicitly rejects the idea that it was about public-speaking nerves."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "B",
+        "explain": "'retiring felt marvellous for about a fortnight — and then the sudden quiet on Tuesday and Wednesday evenings drove me round the bend… just the anchor I needed to fill my diary again.'"
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "E",
+        "explain": "'My closest mate… got awful butterflies at the last minute, and begged me to come along as moral support so he wouldn't bolt.'"
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "H",
+        "explain": "'I spent every weekend… in a youth orchestra, then packed the case under the bed… I missed creating sound alongside other people, and singing needed zero bulky gear to pick the habit back up.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what unexpected effect joining the choir had on each speaker. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "becoming more tolerant of their own mistakes"
+       },
+       {
+        "key": "B",
+        "text": "developing a liking for unexpected styles of music"
+       },
+       {
+        "key": "C",
+        "text": "experiencing a noticeable boost in physical energy"
+       },
+       {
+        "key": "D",
+        "text": "paying closer attention to colleagues at work"
+       },
+       {
+        "key": "E",
+        "text": "going to professional concerts much more frequently"
+       },
+       {
+        "key": "F",
+        "text": "forming connections across different generations"
+       },
+       {
+        "key": "G",
+        "text": "gaining the courage to sing a solo performance"
+       },
+       {
+        "key": "H",
+        "text": "becoming fluent at reading sheet music"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "F",
+        "explain": "'What completely bowled me over was the mix of ages… swapping baking recipes with retired headteachers and joking around with sixth-formers.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'how relaxed I've become about slipping up. I used to obsess over every tiny flaw… taught me that a minor error doesn't spoil the whole piece.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "B",
+        "explain": "'I figured we'd stick to gentle hymns and classic show tunes… Instead, our director slipped in driving West African chants and sleek modern jazz numbers… humming those tracks all week'. She explicitly notes she still cannot read sheet music."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "'the sheer physical lift after every session… sends me striding home full of beans, sleeping better than I do after the gym.'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "D",
+        "explain": "'I have to tune in closely to every voice around me — and weirdly, in hospital team meetings now, I catch subtle hesitations and disagreements I used to talk right across.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

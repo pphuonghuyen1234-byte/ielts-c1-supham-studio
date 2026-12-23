@@ -1,0 +1,434 @@
+{
+ "title_en": "Sense relations and componential analysis",
+ "title_vi": "Quan hệ nghĩa và phân tích thành tố nghĩa",
+ "objectives": [
+  {
+   "en": "Identify and explain major sense relations between words, including synonymy, hyponymy, meronymy, antonymy, homonymy and polysemy.",
+   "vi": "Nhận diện và giải thích các quan hệ nghĩa chính giữa các từ, bao gồm đồng nghĩa, bao nghĩa, quan hệ bộ phận – toàn thể, trái nghĩa, đồng âm và đa nghĩa."
+  },
+  {
+   "en": "Distinguish between the main types of oppositeness (complementary, gradable, converse antonyms and multiple incompatibility) using diagnostic tests.",
+   "vi": "Phân biệt các loại quan hệ đối lập chính (trái nghĩa lưỡng phân/bổ sung, trái nghĩa có mức độ, trái nghĩa nghịch đảo và bất tương thích đa trị) bằng các phép thử ngôn ngữ."
+  },
+  {
+   "en": "Apply componential analysis with binary semantic features to represent word meanings, capture sense relations and explain semantic anomaly.",
+   "vi": "Áp dụng phân tích thành tố nghĩa với các nét nghĩa nhị phân để biểu diễn nghĩa của từ, khái quát các quan hệ nghĩa và giải thích hiện tượng bất thường ngữ nghĩa."
+  },
+  {
+   "en": "Design vocabulary teaching activities grounded in sense relations and semantic feature grids for Vietnamese learners of English.",
+   "vi": "Thiết kế các hoạt động dạy từ vựng dựa trên quan hệ nghĩa và bảng nét nghĩa phù hợp với người học tiếng Anh tại Việt Nam."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. What are sense relations?",
+   "h_vi": "1. Quan hệ nghĩa là gì?",
+   "en": "In Chapter 1, we distinguished **sense** (a word's meaning within the language system) from **reference** (its connection to entities in the world). **Sense relations** are the systematic relationships that hold *between* the senses of lexemes inside the vocabulary of a language, independently of any particular real-world situation or speaker.\n\nWords do not sit in our mental lexicon like random cards in a box. Instead, they form structured networks called **semantic fields** (or *lexical fields*) — groups of words that share a domain of meaning, such as kinship terms (*mother, uncle, cousin*), cooking verbs (*boil, fry, steam, bake*) or temperature adjectives (*freezing, cool, warm, boiling*). Within these networks, a word's meaning is partly defined by what it is *like* (similarity), what it *belongs to* (inclusion) and what it *contrasts with* (oppositeness). Linguists call these **paradigmatic** relations: words that can replace one another in the same grammatical slot, as opposed to **syntagmatic** relations, which describe how words combine next to each other in a sentence (collocations such as *heavy rain* or *make a decision*).",
+   "vi": "Trong Chương 1, chúng ta đã phân biệt **nghĩa nội tại** (*sense* — nghĩa của từ trong bản thân hệ thống ngôn ngữ) với **sở chỉ** (*reference* — mối liên hệ của từ với các thực thể trong thế giới thực). **Quan hệ nghĩa** (*sense relations*) là những mối liên hệ mang tính hệ thống tồn tại *giữa* nghĩa của các từ vị trong kho từ vựng của một ngôn ngữ, độc lập với mọi tình huống cụ thể hay người nói nào.\n\nCác từ không nằm rời rạc trong từ điển tinh thần như những tấm thẻ ngẫu nhiên trong hộp. Thay vào đó, chúng tạo thành các mạng lưới có cấu trúc gọi là **trường nghĩa** (hay *trường từ vựng*) — những nhóm từ cùng chia sẻ một phạm trù ý nghĩa, chẳng hạn như từ ngữ chỉ quan hệ họ hàng (*mother, uncle, cousin*), động từ nấu nướng (*boil, fry, steam, bake*) hay tính từ chỉ nhiệt độ (*freezing, cool, warm, boiling*). Trong các mạng lưới ấy, nghĩa của một từ được xác định một phần nhờ những từ *tương đồng* với nó, những từ *bao hàm* nó và những từ *đối lập* với nó. Các nhà ngôn ngữ học gọi đây là quan hệ **hệ hình** (*paradigmatic*): những từ có thể thay thế cho nhau ở cùng một vị trí ngữ pháp, đối lập với quan hệ **kết hợp** (*syntagmatic*) mô tả cách các từ kết hợp liền kề nhau trong câu (như các kết hợp từ *heavy rain* hay *make a decision*)."
+  },
+  {
+   "h_en": "2. Similarity and inclusion: synonymy, hyponymy and meronymy",
+   "h_vi": "2. Quan hệ tương đồng và bao hàm: đồng nghĩa, bao nghĩa và bộ phận – toàn thể",
+   "en": "**Synonymy** is the relation of sameness or near-sameness of sense (*couch / sofa*, *big / large*, *buy / purchase*, *begin / start*). At the sentence level, its parallel is **paraphrase** (*The child hid the toy* and *The toy was hidden by the child*). In practice, **absolute synonymy** — two words that are completely interchangeable in *every* context — is extremely rare. Near-synonyms usually differ along one or more dimensions: **formality or register** (*die / pass away / kick the bucket*), **regional variety** (*lift / elevator*, *flat / apartment*), **connotation** (*thrifty* feels positive, *stingy* feels negative) or **collocation** (*rancid butter* but not *#rancid eggs*; *rotten eggs* but not *#rotten butter*).\n\n**Hyponymy** is the relation of meaning inclusion between a more specific term (**hyponym**) and a more general term (**hypernym** or **superordinate**). Thus *rose, tulip* and *daisy* are hyponyms of *flower*, and are **co-hyponyms** of one another. The classic diagnostic test is **one-way entailment** using the frame *\"X is a kind of Y\"*: *\"Lan bought a tulip\"* entails *\"Lan bought a flower\"*, whereas *\"Lan bought a flower\"* does not entail *\"Lan bought a tulip\"*.\n\n**Meronymy** describes a **part–whole** relation (*wheel / car*, *finger / hand*, *chapter / book*). Learners often confuse it with hyponymy, so the frame *\"X is a part of Y\"* versus *\"X is a kind of Y\"* is essential: a *pedal* is a part of a *bicycle* (meronymy), not a kind of bicycle; a *rose* is a kind of *flower* (hyponymy), not a part of a flower.",
+   "vi": "**Đồng nghĩa** (*synonymy*) là quan hệ giống nhau hoặc gần giống nhau về nghĩa (*couch / sofa*, *big / large*, *buy / purchase*, *begin / start*). Ở cấp độ câu, hiện tượng tương ứng là **câu đồng nghĩa / diễn giải lại** (*paraphrase*), ví dụ *The child hid the toy* và *The toy was hidden by the child*. Trong thực tế, **đồng nghĩa tuyệt đối** — hai từ có thể thay thế hoàn toàn cho nhau trong *mọi* ngữ cảnh — cực kỳ hiếm gặp. Các từ cận nghĩa thường khác nhau ít nhất ở một phương diện: **mức độ trang trọng / phong cách** (*die / pass away / kick the bucket*), **biến thể vùng miền** (*lift / elevator*, *flat / apartment*), **nghĩa liên tưởng / sắc thái biểu cảm** (*thrifty* mang sắc thái tích cực, *stingy* mang sắc thái tiêu cực) hoặc **khả năng kết hợp từ** (*rancid butter* chứ không nói *#rancid eggs*; *rotten eggs* chứ không nói *#rotten butter*).\n\n**Bao nghĩa** (*hyponymy*) là quan hệ bao hàm nghĩa giữa một từ có nghĩa cụ thể hơn (**hạ vị** — *hyponym*) và một từ có nghĩa khái quát hơn (**thượng vị** — *hypernym* hay *superordinate*). Do đó, *rose, tulip* và *daisy* là các hạ vị của *flower*, đồng thời là các **đồng hạ vị** (*co-hyponyms*) của nhau. Phép thử kinh điển là **suy diễn một chiều** (*one-way entailment*) theo khuôn *\"X là một loại Y\"*: câu *\"Lan bought a tulip\"* suy ra *\"Lan bought a flower\"*, nhưng *\"Lan bought a flower\"* không suy ra *\"Lan bought a tulip\"*.\n\n**Quan hệ bộ phận – toàn thể** (*meronymy*) mô tả mối liên hệ giữa một bộ phận và tổng thể (*wheel / car*, *finger / hand*, *chapter / book*). Người học thường nhầm quan hệ này với bao nghĩa, nên phép thử *\"X là một bộ phận của Y\"* đối chiếu với *\"X là một loại Y\"* rất hữu ích: *pedal* là một bộ phận của *bicycle* (bộ phận – toàn thể), chứ không phải một loại xe đạp; ngược lại, *rose* là một loại *flower* (bao nghĩa), chứ không phải một bộ phận của bông hoa.",
+   "examples": [
+    "Synonymy (register difference): *start* (neutral) – *commence* (formal) – *kick off* (informal)",
+    "Synonymy (collocation): *tall* girl / building vs *high* mountain / wall; *make* a mistake vs *do* homework",
+    "Hyponymy chain: *poodle* → *dog* → *mammal* → *animal* → *living thing* (*\"is a kind of\"*)",
+    "Meronymy chain: *petal* → *flower* → *plant* (*\"is a part of\"*); *key* → *keyboard* → *computer*"
+   ]
+  },
+  {
+   "h_en": "3. Oppositeness: types of antonymy and incompatibility",
+   "h_vi": "3. Quan hệ đối lập: các loại từ trái nghĩa và bất tương thích",
+   "en": "Teachers often call any pair of \"opposites\" antonyms, yet semantics distinguishes several fundamentally different kinds of oppositeness (Hurford, Heasley & Smith, 2007; Saeed, 2016):\n\n**Complementary (binary) antonyms** divide a domain into two mutually exclusive halves with no middle ground (*alive / dead*, *pass / fail*, *true / false*, *married / single*). They are normally non-gradable (*#very dead* sounds odd unless used playfully). Asserting one entails denying the other, and denying one entails asserting the other: *not alive* means *dead*.\n\n**Gradable antonyms** represent opposite poles along a continuous scale (*hot / cold*, *tall / short*, *expensive / cheap*, *happy / sad*). They take degree modifiers (*very cold*, *extremely tall*) and comparatives (*hotter*, *cheaper*). Crucially, denying one does *not* entail the other: *The soup is not hot* does not mean it is *cold* — it may be *warm* or *lukewarm*. In neutral questions (*How tall is Minh?*), one term (the **unmarked** term, here *tall*) represents the entire dimension.\n\n**Converse (relational) antonyms** express the *same* situation or relationship viewed from opposite perspectives (*buy / sell*, *borrow / lend*, *teacher / student*, *parent / child*, *above / below*). If *A lends money to B*, then necessarily *B borrows money from A*. Similarly, **reversives** denote opposite directions of a change or action (*tie / untie*, *enter / exit*, *lock / unlock*, *increase / decrease*).\n\n**Multiple incompatibility** occurs when more than two co-hyponyms form a closed set of mutually exclusive terms: choosing one rules out all others. Typical sets include seasons (*spring, summer, autumn, winter*), suits in playing cards (*hearts, diamonds, clubs, spades*), days of the week and basic colour terms.",
+   "vi": "Trong giảng dạy phổ thông, giáo viên thường gọi chung mọi cặp từ \"ngược nghĩa\" là từ trái nghĩa, nhưng ngữ nghĩa học phân biệt nhiều kiểu đối lập có bản chất hoàn toàn khác nhau (Hurford, Heasley & Smith, 2007; Saeed, 2016):\n\n**Trái nghĩa lưỡng phân (bổ sung)** (*complementary / binary antonyms*) chia một phạm trù thành hai phần loại trừ lẫn nhau và không có vùng trung gian (*alive / dead*, *pass / fail*, *true / false*, *married / single*). Chúng thường không thể phân mức độ (*#very dead* nghe kỳ quặc trừ khi dùng hài hước). Khẳng định từ này kéo theo phủ định từ kia, và phủ định từ này kéo theo khẳng định từ kia: *not alive* đồng nghĩa với *dead*.\n\n**Trái nghĩa có mức độ (thang độ)** (*gradable antonyms*) biểu thị hai cực đối lập trên một thang liên tục (*hot / cold*, *tall / short*, *expensive / cheap*, *happy / sad*). Chúng kết hợp được với phó từ chỉ mức độ (*very cold*, *extremely tall*) và dạng so sánh (*hotter*, *cheaper*). Điểm mấu chốt là phủ định một từ *không* suy ra từ kia: *The soup is not hot* không có nghĩa là súp *cold* — nó có thể *warm* hoặc *lukewarm*. Trong câu hỏi trung tính (*How tall is Minh?*), một từ trong cặp (từ **không đánh dấu** — *unmarked*, ở đây là *tall*) đại diện cho cả chiều kích thước đó.\n\n**Trái nghĩa nghịch đảo (quan hệ)** (*converse / relational antonyms*) diễn tả *cùng một* sự việc hoặc quan hệ nhìn từ hai phía ngược nhau (*buy / sell*, *borrow / lend*, *teacher / student*, *parent / child*, *above / below*). Nếu *A cho B mượn tiền*, thì tất yếu *B mượn tiền từ A*. Tương tự, nhóm **từ đảo hướng** (*reversives*) biểu thị hai chiều ngược nhau của một hành động hoặc sự biến đổi (*tie / untie*, *enter / exit*, *lock / unlock*, *increase / decrease*).\n\n**Bất tương thích đa trị** (*multiple incompatibility*) xảy ra khi có hơn hai đồng hạ vị tạo thành một tập hợp đóng gồm các từ loại trừ nhau: chọn một từ tức là loại bỏ các từ còn lại. Các tập hợp tiêu biểu bao gồm bốn mùa (*spring, summer, autumn, winter*), bốn chất bài (*hearts, diamonds, clubs, spades*), các ngày trong tuần và các từ chỉ màu sắc cơ bản.",
+   "examples": [
+    "Complementary: *The exam was passed* ↔ *It was not failed* (no middle option)",
+    "Gradable cline: *freezing – cold – cool – lukewarm – warm – hot – boiling*",
+    "Converse: *Mr Nam taught Mai* ↔ *Mai was taught by Mr Nam*; *Mai is Mr Nam's student*",
+    "Multiple incompatibility: *If today is Tuesday, it cannot be Monday, Wednesday, or Friday*"
+   ]
+  },
+  {
+   "h_en": "4. Word-level ambiguity: homonymy and polysemy",
+   "h_vi": "4. Mơ hồ ở cấp độ từ: đồng âm và đa nghĩa",
+   "en": "A single spoken or written form can carry more than one meaning, creating **lexical ambiguity** (*He sat by the bank* — beside a river or outside a financial institution?). Semantics distinguishes two cases according to whether those meanings are historically and conceptually related.\n\n**Homonymy** involves *unrelated* senses that happen to share a linguistic form. Full homonyms share both spelling and pronunciation (*bank* 'river edge' vs *bank* 'financial institution'; *bat* 'flying mammal' vs *bat* 'wooden club'). Partial homonyms come in two types: **homophones** share pronunciation but differ in spelling (*flower / flour*, *write / right*, *sea / see*), while **homographs** share spelling but differ in pronunciation (*tear* /tɪə/ 'drop from the eye' vs /teə/ 'rip'; *lead* /liːd/ 'guide' vs /led/ 'heavy metal').\n\n**Polysemy** occurs when *one* lexeme has several **related** senses that branch out from a core meaning, typically via metaphor or metonymy. Consider *head*: the top part of the body, the leader of a school (*head teacher*), the top end of a table or bed, or the side of a coin. Other common polysemous words include *foot* (of a body, a mountain, a page), *mouth* (of a person, a river, a cave) and *run* (move quickly, operate a business, flow, stand for office). Dictionaries reflect this distinction by listing homonyms as separate numbered headwords (*bank¹*, *bank²*) and polysemous senses as sub-entries under one headword. Still, the boundary is sometimes fuzzy when historical links fade over time — for example, *pupil* ('student' and 'opening in the eye') shares a Latin origin (*pūpilla*), yet most modern speakers perceive the two senses as unrelated.",
+   "vi": "Một hình thức nói hoặc viết duy nhất có thể mang nhiều hơn một nghĩa, tạo ra hiện tượng **mơ hồ từ vựng** (*lexical ambiguity*), chẳng hạn *He sat by the bank* (ngồi bên bờ sông hay trước ngân hàng?). Ngữ nghĩa học phân biệt hai trường hợp dựa trên việc các nghĩa đó có liên hệ với nhau về mặt lịch sử và khái niệm hay không.\n\n**Đồng âm** (*homonymy*) liên quan đến những nghĩa *không có mối liên hệ* nhưng tình cờ trùng nhau về hình thức. Từ đồng âm hoàn toàn trùng cả cách viết lẫn cách phát âm (*bank* 'bờ sông' với *bank* 'ngân hàng'; *bat* 'con dơi' với *bat* 'gậy bóng chày'). Đồng âm bộ phận gồm hai kiểu: **đồng âm khác viết** (*homophones*) giống nhau về phát âm nhưng khác chính tả (*flower / flour*, *write / right*, *sea / see*), còn **đồng tự khác âm** (*homographs*) giống nhau về chính tả nhưng khác phát âm (*tear* /tɪə/ 'nước mắt' với /teə/ 'xé rách'; *lead* /liːd/ 'dẫn dắt' với /led/ 'kim loại chì').\n\n**Đa nghĩa** (*polysemy*) xảy ra khi *một* từ vị duy nhất có nhiều nghĩa **có liên hệ với nhau**, phát triển từ một nghĩa gốc thông qua ẩn dụ hoặc hoán dụ. Hãy xét từ *head*: phần đầu cơ thể, người đứng đầu trường học (*head teacher*), đầu bàn hay đầu giường, hoặc mặt ngửa của đồng xu. Các từ đa nghĩa phổ biến khác gồm *foot* (bàn chân, chân núi, cuối trang), *mouth* (miệng người, cửa sông, cửa hang) và *run* (chạy bộ, điều hành công ty, chảy, tranh cử). Từ điển phản ánh sự phân biệt này bằng cách ghi từ đồng âm thành các mục từ riêng có đánh số (*bank¹*, *bank²*) và ghi các nghĩa đa nghĩa thành các tiểu mục trong cùng một mục từ. Dù vậy, ranh giới này đôi khi vẫn mờ nhạt khi liên hệ lịch sử bị phai mờ theo thời gian — ví dụ *pupil* ('học sinh' và 'đồng tử mắt') có chung nguồn gốc Latin (*pūpilla*), song đa số người nói hiện đại vẫn cảm nhận hai nghĩa đó hoàn toàn tách rời.",
+   "examples": [
+    "Homophones: *their / there / they're*; *piece / peace*; *bare / bear*",
+    "Homographs: *wind* /wɪnd/ (moving air) vs /waɪnd/ (turn); *row* /rəʊ/ (line) vs /raʊ/ (argument)",
+    "Polysemy (metaphorical extension): *warm* coat → *warm* welcome → *warm* colours",
+    "Lexical ambiguity in a joke: *Why did the teacher wear sunglasses? Because her students were so bright!*"
+   ]
+  },
+  {
+   "h_en": "5. Componential analysis and semantic features",
+   "h_vi": "5. Phân tích thành tố nghĩa và nét nghĩa",
+   "en": "**Componential analysis** (also called *semantic feature analysis*) analyses the meaning of a word into smaller, universal building blocks called **semantic features** (or *components*). Each feature is typically marked with **binary notation**: `+` means the feature is present, `-` means it is absent, and `±` means it is unspecified (neither required nor excluded). For example, the difference between *man, woman, boy* and *girl* is neatly captured by three features: `[HUMAN]`, `[ADULT]` and `[MALE]`. Thus *woman* is `[+HUMAN, +ADULT, -MALE]`, while *child* is `[+HUMAN, -ADULT, ±MALE]` because it does not specify sex.\n\nComponential analysis provides a formal way to explain both sense relations and sentence acceptability. **Synonymy** occurs when two words share the exact same feature matrix. **Hyponymy** occurs when a hyponym contains all the features of its hypernym plus additional specifying features (*stallion* includes all features of *horse*, plus `[+ADULT, +MALE]`). **Antonymy** typically reflects an opposite value on a single feature (*man* `[+MALE]` vs *woman* `[-MALE]`). Furthermore, semantic features capture **selectional restrictions** — constraints on which words can combine meaningfully. Verbs like *laugh*, *apologise* and *think* require a `[+HUMAN]` (or `[+ANIMATE, +SENTIENT]`) subject, which explains why *#The table laughed* or *#The rock apologised* produces a **semantic anomaly**.\n\nHowever, componential analysis has well-known **limitations**. It works cleanly for closed, concrete domains such as kinship terms, domestic animals and some action verbs, but struggles with abstract words (*democracy, courage, fair*), gradient concepts (*tall, green*) and prototype effects (why a sparrow feels like a \"better\" bird than a penguin). Many features are also debatable — for instance, is `[WOMAN]` best described as `[-MALE]`, or does that imply a cultural bias? Teachers should therefore treat feature matrices as clarifying *tools*, not complete definitions of word meaning.",
+   "vi": "**Phân tích thành tố nghĩa** (*componential analysis*, còn gọi là *phân tích nét nghĩa*) tách nghĩa của một từ thành những đơn vị cấu thành nhỏ hơn gọi là **thành tố nghĩa** (hay *nét nghĩa* — *semantic features*). Mỗi nét nghĩa thường được biểu diễn bằng **ký hiệu nhị phân**: dấu `+` biểu thị có nét nghĩa đó, dấu `-` biểu thị không có, và dấu `±` biểu thị không xác định (không bắt buộc có cũng không loại trừ). Ví dụ, sự khác biệt giữa *man, woman, boy* và *girl* được mô tả gọn gàng bằng ba nét nghĩa: `[HUMAN]`, `[ADULT]` và `[MALE]`. Theo đó, *woman* là `[+HUMAN, +ADULT, -MALE]`, còn *child* là `[+HUMAN, -ADULT, ±MALE]` vì từ này không quy định giới tính.\n\nPhân tích thành tố nghĩa cung cấp một công cụ hình thức hóa để giải thích cả quan hệ nghĩa lẫn tính chấp nhận được của câu. **Đồng nghĩa** xảy ra khi hai từ chia sẻ chính xác cùng một ma trận nét nghĩa. **Bao nghĩa** xảy ra khi hạ vị chứa toàn bộ nét nghĩa của thượng vị cộng thêm những nét nghĩa chuyên biệt (*stallion* bao hàm mọi nét nghĩa của *horse*, cộng thêm `[+ADULT, +MALE]`). **Trái nghĩa** thường phản ánh hai giá trị đối lập ở duy nhất một nét nghĩa (*man* `[+MALE]` so với *woman* `[-MALE]`). Ngoài ra, các nét nghĩa còn giải thích được **ràng buộc chọn lựa** (*selectional restrictions*) — tức những giới hạn về việc từ nào có thể kết hợp hợp lý với từ nào. Các động từ như *laugh*, *apologise* và *think* đòi hỏi chủ ngữ mang nét nghĩa `[+HUMAN]` (hoặc `[+ANIMATE, +SENTIENT]`), nhờ đó lý giải vì sao *#The table laughed* hay *#The rock apologised* gây ra hiện tượng **bất thường ngữ nghĩa** (*semantic anomaly*).\n\nTuy nhiên, phân tích thành tố nghĩa cũng tồn tại những **hạn chế** rõ rệt. Phương pháp này hoạt động hiệu quả với các trường từ vựng đóng và cụ thể như quan hệ họ hàng, động vật nuôi hay một số động từ hành động, nhưng gặp khó khăn với từ trừu tượng (*democracy, courage, fair*), các khái niệm có tính thang độ (*tall, green*) và hiệu ứng nguyên mẫu (vì sao chim sẻ được cảm nhận là \"điển hình\" cho loài chim hơn chim cánh cụt). Nhiều nét nghĩa cũng gây tranh cãi — chẳng hạn việc mô tả *woman* bằng `[-MALE]` có thể tiềm ẩn thiên kiến văn hóa. Vì vậy, giáo viên nên xem ma trận nét nghĩa như một *công cụ* làm sáng tỏ điểm khác biệt, chứ không phải bản định nghĩa tuyệt đối cho toàn bộ nghĩa của từ."
+  },
+  {
+   "h_en": "6. Applying sense relations and feature grids in Vietnamese classrooms",
+   "h_vi": "6. Ứng dụng quan hệ nghĩa và bảng nét nghĩa trong lớp học Việt Nam",
+   "en": "Traditional vocabulary lists in many Vietnamese classrooms pair one English word with one Vietnamese gloss (*borrow = mượn*, *big = to*, *walk = đi bộ*). This encourages word-for-word translation and hides subtle differences between related items. Sense relations offer richer, more memorable alternatives aligned with Vietnam's 2018 General Education Curriculum:\n\n**Semantic mapping and hyponymy trees** help learners organize newly encountered words visually (for instance, grouping *vehicles* into *land, air* and *water* transport, and noticing *wheel, brake* and *engine* as meronyms). **Gradable clines** allow learners to place temperature, frequency or emotion adjectives on a continuum (*annoyed → angry → furious*) instead of translating all three as *tức giận*. **Feature grids** turn confusing near-synonyms into concrete discovery tasks: students tick `+` or `-` for verbs like *whisper, mumble, shout, scream* across features such as `[LOUD]`, `[CLEAR]` and `[FEAR/ANGER]`, then write contextual sentences illustrating each contrast.\n\nOne pedagogical caution deserves mention: research on vocabulary learning warns against introducing tightly related near-synonyms or direct opposites *all at once* during the very first exposure for beginners, as learners can mix up their forms (**cross-association**). Teach one item solidly in context first; then use hyponymy trees, clines and feature grids to *contrast, deepen and recycle* words learners have already partially met.",
+   "vi": "Cách lập danh sách từ vựng truyền thống ở nhiều lớp học tại Việt Nam thường ghép một từ tiếng Anh với duy nhất một nghĩa tiếng Việt (*borrow = mượn*, *big = to*, *walk = đi bộ*). Cách làm này vô tình khuyến khích dịch từng từ và che khuất những khác biệt tinh tế giữa các từ gần nghĩa. Các quan hệ nghĩa đem lại những phương án sinh động và dễ ghi nhớ hơn, hoàn toàn phù hợp với Chương trình Giáo dục phổ thông 2018:\n\n**Sơ đồ ngữ nghĩa và cây bao nghĩa** giúp người học hệ thống hóa từ mới một cách trực quan (chẳng hạn nhóm các từ chỉ *vehicles* thành phương tiện đường bộ, đường không và đường thủy, đồng thời phân biệt *wheel, brake, engine* là các bộ phận – toàn thể). **Thang mức độ** (*gradable clines*) cho phép học sinh sắp xếp các tính từ chỉ nhiệt độ, tần suất hoặc cảm xúc trên một trục liên tục (*annoyed → angry → furious*) thay vì dịch chung cả ba thành *tức giận*. **Bảng phân tích nét nghĩa** biến những cặp từ cận nghĩa dễ gây nhầm lẫn thành bài tập khám phá cụ thể: học sinh đánh dấu `+` hoặc `-` cho các động từ *whisper, mumble, shout, scream* theo các tiêu chí `[LOUD]`, `[CLEAR]` và `[FEAR/ANGER]`, sau đó tự đặt câu theo ngữ cảnh để minh họa từng nét khác biệt.\n\nCó một lưu ý sư phạm quan trọng: các nghiên cứu về thụ đắc từ vựng khuyến cáo không nên giới thiệu đồng loạt quá nhiều từ cận nghĩa hoặc cặp từ trái nghĩa *ngay trong lần học đầu tiên* ở trình độ mới bắt đầu, vì người học dễ lẫn lộn hình thức và nghĩa của chúng (**liên tưởng chéo** — *cross-association*). Giáo viên nên dạy chắc từng từ trong ngữ cảnh trước; sau đó mới dùng cây bao nghĩa, thang mức độ và bảng nét nghĩa để *đối chiếu, đào sâu và ôn luyện* những từ học sinh đã từng gặp."
+  }
+ ],
+ "table": {
+  "caption": "Componential analysis matrix (+ present, − absent, ± unspecified, — not applicable) · Ma trận phân tích thành tố nghĩa (+ có, − không, ± không xác định, — không áp dụng)",
+  "head": [
+   "Lexeme",
+   "[ANIMATE]",
+   "[HUMAN]",
+   "[EQUINE]",
+   "[ADULT]",
+   "[MALE]"
+  ],
+  "rows": [
+   [
+    "man",
+    "+",
+    "+",
+    "−",
+    "+",
+    "+"
+   ],
+   [
+    "woman",
+    "+",
+    "+",
+    "−",
+    "+",
+    "−"
+   ],
+   [
+    "boy",
+    "+",
+    "+",
+    "−",
+    "−",
+    "+"
+   ],
+   [
+    "girl",
+    "+",
+    "+",
+    "−",
+    "−",
+    "−"
+   ],
+   [
+    "child",
+    "+",
+    "+",
+    "−",
+    "−",
+    "±"
+   ],
+   [
+    "stallion",
+    "+",
+    "−",
+    "+",
+    "+",
+    "+"
+   ],
+   [
+    "mare",
+    "+",
+    "−",
+    "+",
+    "+",
+    "−"
+   ],
+   [
+    "foal",
+    "+",
+    "−",
+    "+",
+    "−",
+    "±"
+   ],
+   [
+    "table",
+    "−",
+    "−",
+    "−",
+    "—",
+    "—"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "Converse antonyms often trigger transfer errors when two distinct English verbs map onto related phrases sharing one Vietnamese stem, such as *borrow* (*mượn*) vs *lend* (*cho mượn*), or *bring* (*mang đến*) vs *take* (*mang đi*). Learners frequently produce *\"Can you borrow me your pen?\"* or *\"He borrowed his book to me\"*. Role-playing both sides of the transaction makes the perspective shift visible.",
+   "vi": "Các cặp trái nghĩa nghịch đảo rất dễ gây lỗi chuyển di khi hai động từ tiếng Anh riêng biệt tương ứng với những cụm từ chung một gốc tiếng Việt, ví dụ *borrow* (*mượn*) và *lend* (*cho mượn*), hay *bring* (*mang đến*) và *take* (*mang đi*). Học sinh thường nói *\"Can you borrow me your pen?\"* hoặc *\"He borrowed his book to me\"*. Cho học sinh đóng vai ở cả hai phía của giao dịch sẽ giúp các em thấy rõ sự thay đổi góc nhìn."
+  },
+  {
+   "en": "Languages partition semantic fields differently, creating **lexical gaps** between English and Vietnamese. One English word *rice* covers *lúa, thóc, gạo, cơm*, while *sibling* has no single everyday Vietnamese word (requiring *anh/chị/em*). Likewise, *cook* (*nấu, luộc, chiên, xào, hấp*) and *cut* (*cắt, thái, chặt, băm*) divide action verbs much more finely in Vietnamese; feature grids help learners stop translating every verb literally.",
+   "vi": "Các ngôn ngữ phân chia trường nghĩa khác nhau, tạo ra những **khoảng trống từ vựng** (*lexical gaps*) giữa tiếng Anh và tiếng Việt. Một từ *rice* tiếng Anh bao quát cả *lúa, thóc, gạo, cơm*, trong khi *sibling* lại không có một từ tiếng Việt đơn lẻ tương đương trong giao tiếp hằng ngày (phải diễn đạt là *anh/chị/em*). Tương tự, các động từ *nấu/luộc/chiên/xào/hấp* hay *cắt/thái/chặt/băm* trong tiếng Việt được phân biệt chi tiết hơn; bảng nét nghĩa giúp người học tránh thói quen dịch từng chữ."
+  },
+  {
+   "en": "Kinship terms provide a vivid local example for componential analysis. English distinguishes generation and `[±MALE]` (*uncle, aunt, cousin*), whereas Vietnamese encodes far richer features such as side of the family (`[PATERNAL]` vs `[MATERNAL]`: *chú/bác/cô* vs *cậu/dì*) and relative age (`[OLDER]` vs `[YOUNGER]`: *anh/chị* vs *em*, *bác* vs *chú*). Asking student teachers to draw a bilingual feature table makes abstract semantic theory immediately meaningful.",
+   "vi": "Hệ thống từ chỉ quan hệ họ hàng là ví dụ bản địa cực kỳ sinh động cho phân tích thành tố nghĩa. Tiếng Anh chủ yếu phân biệt thế hệ và `[±MALE]` (*uncle, aunt, cousin*), trong khi tiếng Việt mã hóa nhiều nét nghĩa tinh tế hơn như bên nội – bên ngoại (`[PATERNAL]` so với `[MATERNAL]`: *chú/bác/cô* với *cậu/dì*) và thứ bậc tuổi tác (`[OLDER]` so với `[YOUNGER]`: *anh/chị* với *em*, *bác* với *chú*). Cho sinh viên sư phạm tự lập bảng nét nghĩa song ngữ sẽ giúp lý thuyết ngữ nghĩa trở nên gần gũi và thuyết phục ngay lập tức."
+  },
+  {
+   "en": "Apparent synonymy causes persistent collocation errors in high-school writing. Because *big/large/great* all translate roughly as *to/lớn*, *tall/high* as *cao*, and *say/tell/speak/talk* as *nói*, learners write *#a tall mountain*, *#strong rain* or *#say me the truth*. Explicit syntagmatic pairing (teaching words inside typical collocations) prevents false synonymy.",
+   "vi": "Hiện tượng đồng nghĩa giả tạo gây ra những lỗi kết hợp từ dai dẳng trong bài viết của học sinh trung học. Vì *big/large/great* đều thường được dịch là *to/lớn*, *tall/high* là *cao*, và *say/tell/speak/talk* là *nói*, học sinh dễ viết *#a tall mountain*, *#strong rain* hoặc *#say me the truth*. Dạy rõ quan hệ kết hợp từ (đặt từ trong các cụm kết hợp tự nhiên) là giải pháp trực tiếp để tránh đồng nghĩa giả."
+  },
+  {
+   "en": "Vietnam's National High School Graduation Exam regularly tests closest/opposite meaning in context, where polysemous words (*break, mean, subject, interest, capital, spring*) appear in secondary senses. Students who memorize only the first dictionary gloss often choose distractors. Teaching how polysemous meanings radiate from a core sense builds flexible reading comprehension and dictionary skills.",
+   "vi": "Kỳ thi tốt nghiệp THPT tại Việt Nam thường xuyên kiểm tra từ đồng nghĩa/trái nghĩa theo ngữ cảnh, trong đó các từ đa nghĩa (*break, mean, subject, interest, capital, spring*) hay xuất hiện ở nghĩa phái sinh. Học sinh chỉ học thuộc nghĩa đầu tiên trong từ điển rất dễ chọn nhầm phương án nhiễu. Dạy cho học sinh cách các nghĩa đa nghĩa tỏa ra từ một nghĩa gốc sẽ rèn kỹ năng đọc hiểu linh hoạt và kỹ năng tra từ điển hiệu quả."
+  }
+ ],
+ "terms": [
+  {
+   "en": "sense relation",
+   "vi": "quan hệ nghĩa",
+   "def": "a systematic meaning relationship between lexemes within a language (e.g., synonymy, hyponymy, antonymy)"
+  },
+  {
+   "en": "semantic field",
+   "vi": "trường nghĩa (trường từ vựng)",
+   "def": "a group of words sharing a common domain of meaning, such as kinship or temperature terms"
+  },
+  {
+   "en": "synonymy",
+   "vi": "đồng nghĩa",
+   "def": "the relation of sameness or near-sameness of sense between words or expressions"
+  },
+  {
+   "en": "collocation",
+   "vi": "kết hợp từ",
+   "def": "the habitual co-occurrence of particular words next to each other in natural usage"
+  },
+  {
+   "en": "hyponymy",
+   "vi": "bao nghĩa (quan hệ thượng vị – hạ vị)",
+   "def": "a relation of meaning inclusion where the sense of a specific term (hyponym) is included in a general term (hypernym)"
+  },
+  {
+   "en": "meronymy",
+   "vi": "quan hệ bộ phận – toàn thể",
+   "def": "a sense relation linking a part to the whole it belongs to (e.g., wheel to car)"
+  },
+  {
+   "en": "complementary antonyms",
+   "vi": "trái nghĩa lưỡng phân (bổ sung)",
+   "def": "mutually exclusive, non-gradable opposites with no middle ground (e.g., alive/dead, pass/fail)"
+  },
+  {
+   "en": "gradable antonyms",
+   "vi": "trái nghĩa có mức độ (thang độ)",
+   "def": "opposites at the two ends of a continuous scale that allow comparatives and degree modifiers (e.g., hot/cold)"
+  },
+  {
+   "en": "converse antonyms",
+   "vi": "trái nghĩa nghịch đảo (quan hệ)",
+   "def": "opposites describing the same relation or event from reversed perspectives (e.g., buy/sell, borrow/lend)"
+  },
+  {
+   "en": "homonymy",
+   "vi": "đồng âm (đồng tự)",
+   "def": "unrelated meanings that share the same spoken and/or written form (homophones and homographs)"
+  },
+  {
+   "en": "polysemy",
+   "vi": "đa nghĩa",
+   "def": "a single lexeme having multiple related senses linked by metaphorical or metonymic extension"
+  },
+  {
+   "en": "componential analysis",
+   "vi": "phân tích thành tố nghĩa (nét nghĩa)",
+   "def": "breaking down word meanings into minimal, contrastive semantic features using binary notation (+/−)"
+  },
+  {
+   "en": "selectional restriction",
+   "vi": "ràng buộc chọn lựa",
+   "def": "semantic constraints determining which features surrounding words must have for a combination to be normal"
+  },
+  {
+   "en": "semantic anomaly",
+   "vi": "bất thường ngữ nghĩa",
+   "def": "meaninglessness or oddness caused by violating selectional restrictions (e.g., #The chair laughed)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why are *rancid* and *rotten* considered near-synonyms rather than absolute synonyms?",
+   "options": [
+    "They belong to different parts of speech",
+    "They are opposite ends of a temperature scale",
+    "They differ in collocation (*rancid butter* vs *rotten eggs*)",
+    "One is a hyponym of the other"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Although both mean 'spoiled/bad', they combine with different nouns in natural English, so they are not interchangeable in every context.",
+    "vi": "Dù cả hai đều mang nghĩa 'bị hỏng/ôi thiu', chúng kết hợp với các danh từ khác nhau trong tiếng Anh tự nhiên nên không thể thay thế cho nhau trong mọi ngữ cảnh."
+   }
+  },
+  {
+   "q": "Which sentence illustrates the one-way entailment test for **hyponymy**?",
+   "options": [
+    "*\"Lan bought a tulip\"* entails *\"Lan bought a flower\"*, but not vice versa",
+    "*\"Lan bought a flower\"* entails *\"Lan bought a tulip\"*, but not vice versa",
+    "*\"The wheel is part of a car\"* entails *\"The wheel is a kind of car\"*",
+    "*\"Minh is tall\"* entails *\"Minh is not short\"*"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Because *tulip* is a hyponym of *flower*, every tulip is necessarily a flower, whereas a flower could be a rose or a daisy instead.",
+    "vi": "Vì *tulip* là hạ vị của *flower*, mọi bông hoa tulip tất yếu là hoa, còn một bông hoa nói chung có thể là hoa hồng hoặc hoa cúc."
+   }
+  },
+  {
+   "q": "Which pair exemplifies **meronymy** rather than hyponymy?",
+   "options": [
+    "*poodle* – *dog*",
+    "*rose* – *flower*",
+    "*sofa* – *couch*",
+    "*pedal* – *bicycle*"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "A *pedal* is *a part of* a bicycle (meronymy), not *a kind of* bicycle. The first two pairs are hyponymy and the third is synonymy.",
+    "vi": "*Pedal* (bàn đạp) là *một bộ phận của* xe đạp (quan hệ bộ phận – toàn thể), không phải *một loại* xe đạp. Hai cặp đầu là bao nghĩa và cặp thứ ba là đồng nghĩa."
+   }
+  },
+  {
+   "q": "Which pair consists of **complementary (binary) antonyms**?",
+   "options": [
+    "*hot* – *cold*",
+    "*pass* – *fail*",
+    "*buy* – *sell*",
+    "*expensive* – *cheap*"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "In a pass/fail test, there is no middle ground: not passing entails failing, and vice versa. *Hot/cold* and *expensive/cheap* are gradable; *buy/sell* is converse.",
+    "vi": "Trong một kỳ thi chỉ có đỗ/trượt, không có mức trung gian: không đỗ suy ra trượt và ngược lại. *Hot/cold* và *expensive/cheap* là trái nghĩa có mức độ; *buy/sell* là nghịch đảo."
+   }
+  },
+  {
+   "q": "Which property is characteristic of **gradable antonyms** such as *warm / cool* or *tall / short*?",
+   "options": [
+    "They describe opposite directions of a physical action",
+    "Negating one always entails asserting the other",
+    "Negating one does not entail asserting the other (*not tall* ≠ *short*)",
+    "They cannot appear in comparative sentences"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Gradable antonyms sit on a continuum with a middle zone, so *not tall* may simply mean *average height*, and they readily form comparatives (*taller*).",
+    "vi": "Từ trái nghĩa có mức độ nằm trên một thang liên tục có vùng trung gian, nên *not tall* có thể chỉ nghĩa là *chiều cao trung bình*, và chúng dễ dàng tạo dạng so sánh (*taller*)."
+   }
+  },
+  {
+   "q": "If *\"Dr An supervised Minh's thesis\"* entails *\"Minh was supervised by Dr An\"* (i.e. *Minh is Dr An's supervisee*), the pair *supervisor / supervisee* illustrates",
+   "options": [
+    "converse (relational) antonyms",
+    "complementary antonyms",
+    "homophony",
+    "multiple incompatibility"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Converse antonyms present the exact same relationship from opposite perspectives, just like *teacher/student* or *parent/child*.",
+    "vi": "Từ trái nghĩa nghịch đảo trình bày cùng một mối quan hệ từ hai góc nhìn ngược nhau, tương tự cặp *teacher/student* hay *parent/child*."
+   }
+  },
+  {
+   "q": "The set {*spring, summer, autumn, winter*} is best classified as",
+   "options": [
+    "binary antonymy",
+    "polysemy",
+    "meronymy",
+    "multiple incompatibility"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "More than two mutually exclusive co-hyponyms form a closed incompatible set: if it is *summer*, it cannot be *spring*, *autumn* or *winter*.",
+    "vi": "Tập hợp đóng gồm hơn hai đồng hạ vị loại trừ lẫn nhau tạo nên quan hệ bất tương thích đa trị: nếu là *summer* thì không thể là *spring*, *autumn* hay *winter*."
+   }
+  },
+  {
+   "q": "The uses of *mouth* in *mouth of a person*, *mouth of a river* and *mouth of a cave* demonstrate",
+   "options": [
+    "homography",
+    "polysemy",
+    "absolute synonymy",
+    "complementary antonymy"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "These senses belong to a single lexeme and are clearly linked by metaphorical similarity (an opening).",
+    "vi": "Các nghĩa này thuộc cùng một từ vị và liên hệ rõ ràng với nhau qua phép ẩn dụ (một khe/lối mở)."
+   }
+  },
+  {
+   "q": "*tear* /tɪə/ ('drop from the eye') and *tear* /teə/ ('pull apart') are examples of",
+   "options": [
+    "homophones",
+    "converse antonyms",
+    "homographs",
+    "co-hyponyms"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "They share the same written spelling (*tear*) but have different pronunciations and unrelated meanings.",
+    "vi": "Hai từ có cùng cách viết chính tả (*tear*) nhưng phát âm khác nhau và có nghĩa không liên hệ với nhau."
+   }
+  },
+  {
+   "q": "In the componential analysis matrix from this chapter, which word is represented by `[+ANIMATE, -HUMAN, +EQUINE, +ADULT, -MALE]`?",
+   "options": [
+    "*mare*",
+    "*stallion*",
+    "*foal*",
+    "*woman*"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "*Mare* is an adult female horse (`+EQUINE, +ADULT, -MALE`). *Stallion* is `[+MALE]`, *foal* is `[-ADULT]`, and *woman* is `[+HUMAN]`.",
+    "vi": "*Mare* là ngựa cái trưởng thành (`+EQUINE, +ADULT, -MALE`). *Stallion* là `[+MALE]`, *foal* là `[-ADULT]`, còn *woman* là `[+HUMAN]`."
+   }
+  },
+  {
+   "q": "Why is the sentence *#The desk apologized to the student* semantically anomalous?",
+   "options": [
+    "It uses a homophone instead of a homograph",
+    "It violates the grammatical rule for past tense",
+    "It mixes two complementary antonyms",
+    "It violates the selectional restriction requiring a `[+HUMAN]` subject for *apologize*"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "*Apologize* requires a sentient/human agent, whereas *desk* is `[-ANIMATE, -HUMAN]`, creating a semantic anomaly.",
+    "vi": "Động từ *apologize* đòi hỏi chủ thể có ý thức/con người, trong khi *desk* mang nét nghĩa `[-ANIMATE, -HUMAN]`, dẫn đến bất thường ngữ nghĩa."
+   }
+  },
+  {
+   "q": "A Vietnamese student says: *\"He borrowed me his notes yesterday.\"* The most likely semantic source of this error is",
+   "options": [
+    "confusing homographs with polysemous words",
+    "difficulty distinguishing converse antonyms (*borrow / lend*) mapped onto phrases sharing *mượn*",
+    "treating a meronym as a hypernym",
+    "applying unmarked gradable antonymy incorrectly"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "*Borrow* and *lend* reverse the perspective of the same event, and Vietnamese uses *mượn* and *cho mượn*, leading learners to transfer *borrow* into the *lend* frame.",
+    "vi": "*Borrow* và *lend* đảo ngược góc nhìn của cùng một hành động, và tiếng Việt dùng *mượn* với *cho mượn*, khiến người học dễ chuyển di *borrow* vào cấu trúc của *lend*."
+   }
+  }
+ ],
+ "refs": [
+  "Hurford, J. R., Heasley, B., & Smith, M. B. (2007). *Semantics: A coursebook* (2nd ed.). Cambridge University Press. — Units 10–11 (sense relations: synonymy, hyponymy, antonymy, homonymy, and polysemy).",
+  "Saeed, J. I. (2016). *Semantics* (4th ed.). Wiley-Blackwell. — Chapter 3 (lexical relations and componential analysis).",
+  "Cruse, D. A. (2011). *Meaning in language: An introduction to semantics and pragmatics* (3rd ed.). Oxford University Press. — On sense relations, inclusion, and oppositeness.",
+  "Leech, G. (1981). *Semantics: The study of meaning* (2nd ed.). Penguin Books. — Chapter 6 (componential analysis and binary features).",
+  "Lyons, J. (1977). *Semantics* (Vol. 1). Cambridge University Press. — Chapters 8–9 (semantic fields and sense relations)."
+ ]
+}

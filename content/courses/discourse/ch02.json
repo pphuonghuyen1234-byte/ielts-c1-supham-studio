@@ -1,0 +1,347 @@
+{
+ "title_en": "Cohesion",
+ "title_vi": "Liên kết",
+ "objectives": [
+  {
+   "en": "Define cohesion and explain how cohesive ties create texture in a text, distinguishing cohesion from coherence.",
+   "vi": "Định nghĩa được liên kết (cohesion) và giải thích cách các mối nối liên kết tạo nên kết cấu văn bản (texture), đồng thời phân biệt liên kết với mạch lạc (coherence)."
+  },
+  {
+   "en": "Identify and classify the five major types of cohesion in English proposed by Halliday and Hasan (1976): reference, substitution, ellipsis, conjunction, and lexical cohesion.",
+   "vi": "Nhận diện và phân loại năm loại phương tiện liên kết chính trong tiếng Anh theo mô hình của Halliday và Hasan (1976): quy chiếu, thế, tỉnh lược, phép nối và liên kết từ vựng."
+  },
+  {
+   "en": "Analyse cohesive devices in authentic texts and explain how to teach them effectively to Vietnamese EFL learners.",
+   "vi": "Phân tích các phương tiện liên kết trong văn bản thực tế và đề xuất cách giảng dạy hiệu quả cho học sinh, sinh viên Việt Nam học tiếng Anh."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. What is cohesion?",
+   "h_vi": "1. Liên kết là gì?",
+   "en": "A sequence of sentences only feels like a unified text — rather than a random list — when the sentences are connected. Halliday and Hasan (1976) call this quality of 'being a text' **texture**, and **cohesion** is a central linguistic resource that creates it. Cohesion occurs when the interpretation of one element in a discourse depends on that of another element: one element *presupposes* the other, and the link between them forms a **cohesive tie**.\n\nCohesion is a semantic relation, but it is realised through the formal systems of language — partly through grammar and partly through vocabulary. Halliday and Hasan (1976) therefore group cohesive devices into **grammatical cohesion** (reference, substitution, ellipsis, and conjunction) and **lexical cohesion** (reiteration and collocation). Cohesion operates mainly across sentence boundaries, though cohesive links can also appear within a single sentence.\n\nIt is important to keep **cohesion** distinct from **coherence** (explored in detail in Chapter 3). Cohesion refers to the *explicit textual ties* visible on the surface of a text, whereas coherence refers to the underlying logical sense that readers construct using world knowledge and context. As Brown and Yule (1983) point out, formal cohesive ties alone do not guarantee that a text makes sense; conversely, two sentences with no explicit link can still be coherent if the reader infers the connection.",
+   "vi": "Một chuỗi câu chỉ tạo cảm giác là một văn bản thống nhất — chứ không phải một danh sách rời rạc — khi các câu có sự kết nối với nhau. Halliday và Hasan (1976) gọi phẩm chất 'là một văn bản' này là **kết cấu văn bản** (*texture*), và **liên kết** (*cohesion*) là một nguồn lực ngôn ngữ cốt lõi tạo nên nó. Liên kết xuất hiện khi việc hiểu một yếu tố trong diễn ngôn phụ thuộc vào một yếu tố khác: yếu tố này *giả định* sự tồn tại của yếu tố kia, và sự kết nối giữa chúng tạo thành một **mối nối liên kết** (*cohesive tie*).\n\nLiên kết là một quan hệ ngữ nghĩa, nhưng được hiện thực hóa thông qua các hệ thống hình thức của ngôn ngữ — một phần qua ngữ pháp và một phần qua từ vựng. Vì thế, Halliday và Hasan (1976) chia các phương tiện liên kết thành **liên kết ngữ pháp** (quy chiếu, thế, tỉnh lược và phép nối) và **liên kết từ vựng** (lặp lại từ vựng và kết hợp từ). Liên kết hoạt động chủ yếu vượt qua ranh giới câu, mặc dù các mối nối liên kết vẫn có thể xuất hiện ngay bên trong một câu đơn.\n\nĐiều quan trọng là cần phân biệt rõ **liên kết** (*cohesion*) với **mạch lạc** (*coherence*) — khái niệm sẽ được nghiên cứu sâu ở Chương 3. Liên kết chỉ những *mối nối văn bản tường minh* hiện diện trên bề mặt câu chữ, còn mạch lạc chỉ sự hợp lý về mặt logic ẩn bên dưới mà người đọc tự kiến tạo nhờ tri thức nền và ngữ cảnh. Như Brown và Yule (1983) lưu ý, chỉ riêng các mối nối hình thức không đảm bảo rằng một văn bản sẽ có nghĩa; ngược lại, hai câu không có từ nối tường minh vẫn có thể mạch lạc nếu người đọc suy luận được mối liên hệ giữa chúng.",
+   "examples": [
+    "Cohesive and coherent: *Lan missed the morning bus. **She** arrived twenty minutes late.* (**She** presupposes *Lan*.)",
+    "Cohesive on the surface but incoherent: *I bought a red bicycle. **It** tastes like cinnamon, and **therefore** Tuesday is heavy.*"
+   ]
+  },
+  {
+   "h_en": "2. Reference",
+   "h_vi": "2. Quy chiếu",
+   "en": "**Reference** uses closed-class grammatical items whose meaning cannot be interpreted independently; the reader or listener must look elsewhere to identify the intended referent. The first major distinction is between **exophoric reference** (pointing *outside* the text to the physical situation or shared cultural knowledge) and **endophoric reference** (pointing *inside* the text). Only endophoric reference creates textual cohesion.\n\nWithin endophoric reference, **anaphoric reference** points *backward* to something already mentioned (the most common pattern in English), while **cataphoric reference** points *forward* to something introduced later, often to build curiosity or focus attention.\n\nHalliday and Hasan (1976) classify reference into three types:\n- **Personal reference**: personal pronouns (*I, you, he, she, it, we, they*), object forms (*him, her, them*), and possessives (*my, his, their, hers*).\n- **Demonstrative reference**: *this, that, these, those*, spatial/temporal adverbs (*here, there, now, then*), and the definite article *the* when it signals an identifiable item in the text. Notably, *this* or *that* can refer to an entire preceding clause or idea (**extended reference**).\n- **Comparative reference**: expressions of identity, similarity, or difference (*same, identical, similar, other, different, such, more, better, less*), which relate an item to another standard mentioned in the text.",
+   "vi": "**Quy chiếu** (*reference*) sử dụng các từ ngữ pháp thuộc lớp đóng mà bản thân chúng không thể tự giải nghĩa độc lập; người đọc hoặc người nghe bắt buộc phải tìm ở vị trí khác để xác định đối tượng được nói tới (*vật quy chiếu*). Sự phân biệt lớn đầu tiên là giữa **quy chiếu ngoại hướng** (*exophoric reference* — trỏ ra *ngoài* văn bản, hướng tới tình huống vật lý cụ thể hoặc tri thức văn hóa chung) và **quy chiếu nội hướng** (*endophoric reference* — trỏ vào *bên trong* văn bản). Chỉ có quy chiếu nội hướng mới trực tiếp tạo nên sự liên kết văn bản.\n\nTrong quy chiếu nội hướng, **quy chiếu hồi chỉ** (*anaphoric reference*) trỏ *ngược về sau* tới một yếu tố đã được nhắc đến trước đó (mô hình phổ biến nhất trong tiếng Anh), còn **quy chiếu khứ chỉ** (*cataphoric reference*) trỏ *về phía trước* tới một yếu tố sẽ được giới thiệu sau, thường nhằm tạo sự tò mò hoặc nhấn mạnh.\n\nHalliday và Hasan (1976) phân chia quy chiếu thành ba loại chính:\n- **Quy chiếu nhân xưng**: các đại từ nhân xưng (*I, you, he, she, it, we, they*), đại từ tân ngữ (*him, her, them*) và từ sở hữu (*my, his, their, hers*).\n- **Quy chiếu chỉ định**: *this, that, these, those*, các trạng từ chỉ không gian/thời gian (*here, there, now, then*) và mạo từ xác định *the* khi nó đánh dấu một đối tượng đã được xác định trong văn bản. Đáng chú ý là *this* hoặc *that* còn có thể quy chiếu tới cả một mệnh đề hoặc ý niệm trước đó (**quy chiếu mở rộng**).\n- **Quy chiếu so sánh**: các từ diễn tả sự đồng nhất, tương đồng hoặc khác biệt (*same, identical, similar, other, different, such, more, better, less*), giúp đối chiếu một yếu tố với một chuẩn đã được nhắc tới trong văn bản.",
+   "examples": [
+    "Anaphoric personal: *The researchers interviewed fifty teachers. **They** found strong support for peer feedback.*",
+    "Cataphoric demonstrative: *Before **she** entered the hall, **Ms Nguyen** reviewed her notes.*",
+    "Extended demonstrative: *Class sizes rose to forty-five students. **This** made speaking practice far harder.*",
+    "Comparative: *The first draft lacked clear transitions; the **second** version solved the problem. I want a **similar** structure in your essay.*",
+    "Exophoric (not cohesive): *Could you pass me **that** marker?* (pointing to a marker on the desk)."
+   ]
+  },
+  {
+   "h_en": "3. Substitution and ellipsis",
+   "h_vi": "3. Thế và tỉnh lược",
+   "en": "**Substitution** replaces a word or phrase with a grammatical placeholder to avoid unnecessary repetition, while **ellipsis** leaves the element out completely — which is why Halliday and Hasan (1976) describe ellipsis as *'substitution by zero'*. Both are primarily lexico-grammatical relations: unlike reference (which points to the *same* specific entity), substitution and ellipsis typically point to *another instance* of the same grammatical class or structure.\n\nBoth devices appear at three grammatical levels:\n- **Nominal**: substituting a noun or noun head with *one, ones*, or *the same*; or omitting the noun head altogether after a determiner, numeral, or adjective.\n- **Verbal**: substituting a verb phrase with *do / does / did* (often combined with *so* or *too*); or omitting the verb phrase after an auxiliary verb.\n- **Clausal**: substituting an entire clause with *so* (affirmative) or *not* (negative) after verbs like *think, hope, expect, suppose*, or in *if so / if not*; or omitting the entire clause after a *wh-*word or auxiliary.",
+   "vi": "**Thế** (*substitution*) thay thế một từ hoặc cụm từ bằng một từ giữ chỗ ngữ pháp để tránh lặp lại không cần thiết, còn **tỉnh lược** (*ellipsis*) lược bỏ hoàn toàn yếu tố đó — vì thế Halliday và Hasan (1976) gọi tỉnh lược là *'phép thế bằng không'* (*substitution by zero*). Cả hai chủ yếu là quan hệ từ vựng – ngữ pháp: khác với quy chiếu (vốn trỏ về *cùng một* thực thể cụ thể), thế và tỉnh lược thường trỏ tới *một cá thể hoặc trường hợp khác* thuộc cùng một loại từ hay cấu trúc ngữ pháp.\n\nCả hai phương tiện đều xuất hiện ở ba cấp độ ngữ pháp:\n- **Danh ngữ (nominal)**: thay thế danh từ hoặc danh từ trung tâm bằng *one, ones* hoặc *the same*; hoặc lược bỏ hẳn danh từ trung tâm sau từ hạn định, số từ hay tính từ.\n- **Động ngữ (verbal)**: thay thế cụm động từ bằng *do / does / did* (thường đi kèm *so* hoặc *too*); hoặc lược bỏ cụm động từ ngay sau trợ động từ.\n- **Mệnh đề (clausal)**: thay thế toàn bộ một mệnh đề bằng *so* (khẳng định) hoặc *not* (phủ định) sau các động từ như *think, hope, expect, suppose*, hay trong cụm *if so / if not*; hoặc lược bỏ cả mệnh đề sau từ để hỏi *wh-* hoặc trợ động từ.",
+   "examples": [
+    "Nominal substitution vs reference: *I broke my blue pen, so I bought a black **one**.* (a *different* pen) vs *I lost my blue pen, and I still can't find **it**.* (the *same* pen).",
+    "Verbal substitution: *Minh promised to revise the bibliography, and Hoa **did** too.*",
+    "Clausal substitution: *Will the exam be postponed? — I hope **not**.*",
+    "Nominal ellipsis: *Six students volunteered, but only three **[students]** finished on time.*",
+    "Verbal ellipsis: *Have you read Halliday and Hasan? — Yes, I have **[read Halliday and Hasan]**.*",
+    "Clausal ellipsis: *The deadline was moved to Friday, though nobody explained why **[the deadline was moved to Friday]**.*"
+   ]
+  },
+  {
+   "h_en": "4. Conjunction",
+   "h_vi": "4. Phép nối",
+   "en": "**Conjunction** differs from reference, substitution, and ellipsis in an important way: a conjunctive item does not point back to replace or identify a specific earlier word. Instead, it explicitly signals *how* the following clause, sentence, or section relates logically to what came before. English expresses conjunctive relations through coordinating conjunctions (*and, but, so*), subordinating conjunctions (*because, although, while*), and especially conjunctive adverbials or discourse connectors (*however, moreover, therefore, meanwhile, for instance*).\n\nHalliday and Hasan (1976) organise conjunction into four broad categories:\n- **Additive**: adding information, exemplifying, or restating (*and, also, furthermore, in addition, moreover, for example, in other words*).\n- **Adversative**: signalling contrast, concession, or an unexpected turn (*but, yet, however, nevertheless, on the other hand, in contrast, instead*).\n- **Causal**: expressing reason, result, purpose, or condition (*so, therefore, thus, consequently, as a result, because of this, for this reason*).\n- **Temporal**: marking sequence or timing (*then, next, afterwards, meanwhile, previously, subsequently, finally*).\n\nNotice also the distinction between **external** conjunction (links between events in the real world, e.g., *He watered the plants. **Then** he locked the gate*) and **internal** conjunction (links between stages in the speaker's or writer's argument, e.g., *First, cohesion aids reading. **Second**, it shapes writing. **Finally**, it supports vocabulary learning*).",
+   "vi": "**Phép nối** (*conjunction*) khác với quy chiếu, thế và tỉnh lược ở một điểm rất quan trọng: từ nối không quay lại thay thế hay định danh một từ cụ thể nào đứng trước. Thay vào đó, nó báo hiệu tường minh *cách thức* mà mệnh đề, câu hoặc đoạn tiếp theo liên hệ về mặt logic với phần đi trước. Tiếng Anh thể hiện quan hệ nối thông qua liên từ đẳng lập (*and, but, so*), liên từ phụ thuộc (*because, although, while*), và đặc biệt là các trạng ngữ nối hay từ nối diễn ngôn (*however, moreover, therefore, meanwhile, for instance*).\n\nHalliday và Hasan (1976) sắp xếp phép nối vào bốn nhóm lớn:\n- **Nối bổ sung (additive)**: thêm thông tin, nêu ví dụ hoặc diễn đạt lại (*and, also, furthermore, in addition, moreover, for example, in other words*).\n- **Nối đối lập / tương phản (adversative)**: báo hiệu sự tương phản, nhượng bộ hoặc một bước ngoặt ngoài dự kiến (*but, yet, however, nevertheless, on the other hand, in contrast, instead*).\n- **Nối nhân quả (causal)**: diễn đạt nguyên nhân, kết quả, mục đích hoặc điều kiện (*so, therefore, thus, consequently, as a result, because of this, for this reason*).\n- **Nối thời gian (temporal)**: đánh dấu trình tự hoặc mối quan hệ về thời điểm (*then, next, afterwards, meanwhile, previously, subsequently, finally*).\n\nCần lưu ý thêm sự phân biệt giữa phép nối **ngoại tại** (*external* — nối các sự kiện trong thế giới thực, ví dụ: *He watered the plants. **Then** he locked the gate*) và phép nối **nội tại** (*internal* — nối các bước lập luận của người nói hoặc người viết, ví dụ: *First, cohesion aids reading. **Second**, it shapes writing. **Finally**, it supports vocabulary learning*).",
+   "examples": [
+    "Additive: *The textbook includes authentic dialogues. **In addition**, it provides audio transcripts for self-study.*",
+    "Adversative: *Many learners memorise long word lists; **however**, they still struggle to use those words in essays.*",
+    "Causal: *Attendance dropped sharply during the storm. **Consequently**, the lecture was recorded and uploaded online.*",
+    "Temporal: *Students drafted an outline first. **Subsequently**, they expanded each point into a full paragraph.*"
+   ]
+  },
+  {
+   "h_en": "5. Lexical cohesion",
+   "h_vi": "5. Liên kết từ vựng",
+   "en": "While grammatical cohesion relies on closed-class items like pronouns and connectors, **lexical cohesion** arises from the semantic relationships among *content words* — nouns, verbs, adjectives, and adverbs — running through a text. As McCarthy (1991) emphasises, lexical cohesion often does far more work to hold longer texts together than explicit connectors do, because related words weave continuous **lexical chains** from beginning to end.\n\nHalliday and Hasan (1976) divide lexical cohesion into two major types:\n1. **Reiteration**: returning to the same referent or concept through:\n   - *exact repetition* (*teacher … teacher*),\n   - *synonymy or near-synonymy* (*purchase … buy*; *difficult … challenging*),\n   - *superordinate / hyponymy* (a general category word replacing a more specific one, e.g., *sparrow … bird*; *mango … fruit*),\n   - *general words* (broad, often evaluative nouns such as *thing, stuff, issue, problem, place, matter*).\n2. **Collocation**: the association of words that regularly co-occur in the same semantic field or topic area, even without being synonyms or hyponyms (e.g., *exam – revision – invigilator – grade – script*; *flood – rainfall – evacuation – shelter*). McCarthy (1991) adds that writers also create *instantial* links: two words that are not normally synonyms can act as temporary equivalents inside one specific text (for example, referring to *a sudden ban on plastic bags* in the next sentence as *this bold experiment*).",
+   "vi": "Nếu như liên kết ngữ pháp dựa vào các từ lớp đóng như đại từ và từ nối, thì **liên kết từ vựng** (*lexical cohesion*) nảy sinh từ các quan hệ ngữ nghĩa giữa các *thực từ* — danh từ, động từ, tính từ và trạng từ — xuyên suốt văn bản. Như McCarthy (1991) nhấn mạnh, liên kết từ vựng thường đóng vai trò lớn hơn nhiều so với các từ nối tường minh trong việc giữ chặt những văn bản dài, bởi các từ có liên hệ ngữ nghĩa sẽ dệt nên những **chuỗi từ vựng** (*lexical chains*) liên tục từ đầu đến cuối.\n\nHalliday và Hasan (1976) chia liên kết từ vựng thành hai loại chính:\n1. **Lặp lại từ vựng (reiteration)**: quay trở lại cùng một đối tượng hoặc khái niệm thông qua:\n   - *lặp nguyên từ* (*teacher … teacher*),\n   - *đồng nghĩa hoặc gần nghĩa* (*purchase … buy*; *difficult … challenging*),\n   - *từ bao hàm / thượng vị – hạ vị* (một từ chỉ phạm trù rộng hơn thay cho từ cụ thể hơn, ví dụ: *sparrow … bird*; *mango … fruit*),\n   - *từ khái quát* (những danh từ rất rộng, thường mang sắc thái đánh giá như *thing, stuff, issue, problem, place, matter*).\n2. **Kết hợp từ (collocation)**: sự liên kết giữa các từ thường xuyên cùng xuất hiện trong một trường nghĩa hoặc chủ đề, dù chúng không phải từ đồng nghĩa hay quan hệ bao hàm (ví dụ: *exam – revision – invigilator – grade – script*; *flood – rainfall – evacuation – shelter*). McCarthy (1991) bổ sung rằng người viết còn tạo ra các mối nối *tức thời trong văn bản*: hai từ vốn không đồng nghĩa trong từ điển vẫn có thể đóng vai trò tương đương tạm thời bên trong một văn bản cụ thể (ví dụ, gọi *a sudden ban on plastic bags* ở câu sau là *this bold experiment*).",
+   "examples": [
+    "Reiteration (superordinate): *A stray **dog** wandered into the schoolyard. The frightened **animal** hid behind the bicycle shed.*",
+    "Reiteration (general word): *Power cuts disrupted the evening class twice. That **issue** needs urgent attention.*",
+    "Collocation chain (education): *curriculum → textbook → lesson plan → assessment → feedback → proficiency*."
+   ]
+  },
+  {
+   "h_en": "6. Teaching cohesion in the language classroom",
+   "h_vi": "6. Dạy liên kết trong lớp học ngôn ngữ",
+   "en": "Understanding cohesion gives teachers concrete tools for both **receptive** and **productive** skills. In **reading**, many comprehension failures happen not because learners lack vocabulary, but because they fail to track what *it, they, this*, or *the former* refers to, or miss a shift signalled by *yet, instead*, or *consequently*. In **writing**, cohesion distinguishes fluent paragraphs from choppy lists of isolated sentences — and helps students avoid two opposite extremes: repeating the same noun in every sentence, or plastering mechanical connectors at the start of every line.\n\nPractical classroom activities grounded in McCarthy (1991) include:\n- **Referent tracking**: give students a short text with highlighted pronouns and demonstratives, and ask them to draw arrows back to the exact word, phrase, or clause each item refers to.\n- **Jumbled-paragraph reconstruction**: cut a cohesive paragraph into sentence strips; learners use reference words, connectors, and lexical chains to restore the order and justify each decision aloud.\n- **De-connectorising and tightening**: take a student paragraph overloaded with *Besides, Moreover, Therefore*, remove half the connectors, and guide learners to strengthen links through pronouns, *this + summary noun*, and lexical substitution instead.\n- **Lexical-chain mapping**: have learners highlight words belonging to the same topic chain in different colours before writing their own paragraph on a parallel topic.",
+   "vi": "Hiểu rõ cơ chế liên kết cung cấp cho giáo viên những công cụ cụ thể để phát triển cả hai nhóm kỹ năng **tiếp nhận** và **sản sinh**. Trong **kỹ năng đọc**, nhiều lỗi đọc hiểu không phải vì người học thiếu từ vựng, mà vì họ không lần được dấu vết xem *it, they, this* hay *the former* đang quy chiếu tới đối tượng nào, hoặc bỏ lỡ bước chuyển ý được báo hiệu bởi *yet, instead* hay *consequently*. Trong **kỹ năng viết**, liên kết là yếu tố phân biệt một đoạn văn trôi chảy với một tập hợp các câu rời rạc — đồng thời giúp học sinh tránh hai thái cực đối lập: lặp mãi một danh từ ở mọi câu, hoặc gắn từ nối một cách máy móc ở đầu từng dòng.\n\nMột số hoạt động lớp học thiết thực dựa trên gợi ý của McCarthy (1991) bao gồm:\n- **Lần vết vật quy chiếu**: phát cho học sinh một văn bản ngắn có tô đậm các đại từ và từ chỉ định, yêu cầu các em vẽ mũi tên nối ngược về đúng từ, cụm từ hoặc mệnh đề mà mỗi yếu tố quy chiếu tới.\n- **Sắp xếp đoạn văn bị xáo trộn**: cắt một đoạn văn có liên kết chặt chẽ thành các băng giấy rời từng câu; người học dùng từ quy chiếu, từ nối và chuỗi từ vựng để khôi phục thứ tự và giải thích lý do của từng bước chọn.\n- **Lược bỏ từ nối thừa và làm chặt câu**: lấy một đoạn văn của học sinh bị lạm dụng *Besides, Moreover, Therefore*, bỏ bớt một nửa số từ nối, rồi hướng dẫn người học củng cố liên kết bằng đại từ, cấu trúc *this + danh từ khái quát* và phép thay thế từ vựng.\n- **Lập bản đồ chuỗi từ vựng**: yêu cầu người học đánh dấu các từ cùng thuộc một chuỗi chủ đề bằng các màu khác nhau trước khi tự viết đoạn văn theo một chủ đề tương tự.",
+   "examples": [
+    "Editing a choppy draft: *Students use smartphones in class. Smartphones can distract students. Smartphones can also help students.* → *Although **smartphones** can distract students in class, **these devices** can also support **them** when used purposefully.*"
+   ]
+  }
+ ],
+ "table": {
+  "caption": "The five main types of cohesion (Halliday & Hasan, 1976) · Năm loại liên kết chính",
+  "head": [
+   "Type",
+   "Domain",
+   "Subtypes / Forms",
+   "Short example"
+  ],
+  "rows": [
+   [
+    "Reference",
+    "Grammatical",
+    "Personal, demonstrative, comparative (anaphoric, cataphoric, exophoric)",
+    "Mai bought a novel. **She** loved **it**."
+   ],
+   [
+    "Substitution",
+    "Grammatical",
+    "Nominal (*one/ones*), verbal (*do*), clausal (*so/not*)",
+    "I need a pen. Do you have a blue **one**?"
+   ],
+   [
+    "Ellipsis",
+    "Grammatical",
+    "Nominal, verbal, clausal (zero replacement)",
+    "Who won the match? — Tuan **[did]**."
+   ],
+   [
+    "Conjunction",
+    "Grammatical–semantic",
+    "Additive, adversative, causal, temporal",
+    "It rained heavily; **consequently**, the match stopped."
+   ],
+   [
+    "Lexical cohesion",
+    "Lexical",
+    "Reiteration (repetition, synonym, superordinate, general word) & collocation",
+    "The **dog** barked. The **animal** was scared."
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "Vietnamese frequently permits **zero subjects** (*chủ ngữ ẩn*) where English requires an overt pronoun or dummy subject (*it / there*). For example, *Trời mưa nên nghỉ học* is natural in Vietnamese, leading learners to write *'It rained, so cancelled the class'* or *'Is very important to learn English'*. Explicit training in English personal and dummy-subject reference helps eliminate these gaps.",
+   "vi": "Tiếng Việt thường xuyên cho phép **chủ ngữ ẩn** (tỉnh lược đại từ chủ ngữ) ở những vị trí mà tiếng Anh bắt buộc phải có đại từ tường minh hoặc chủ ngữ giả (*it / there*). Chẳng hạn, câu *Trời mưa nên nghỉ học* rất tự nhiên trong tiếng Việt, khiến người học dễ viết sai thành *'It rained, so cancelled the class'* hoặc *'Is very important to learn English'*. Luyện tập tường minh về quy chiếu nhân xưng và chủ ngữ giả tiếng Anh giúp khắc phục đáng kể lỗi này."
+  },
+  {
+   "en": "In Vietnamese secondary school and exam-preparation essays (including IELTS), learners often **overuse sentence-initial connectors** translated directly from *Ngoài ra, Hơn nữa, Vì vậy, Và rồi* (*Besides that, Moreover, Therefore, And then*). This creates mechanical, 'connector-heavy' prose. Teachers should show students that mature English paragraphs rely heavily on *lexical chains*, *reference*, and *this + summary noun* (*this trend, this challenge*) rather than putting a connector on every sentence.",
+   "vi": "Trong các bài viết phổ thông và luyện thi tại Việt Nam (kể cả IELTS), người học thường **lạm dụng từ nối đầu câu** được dịch thẳng từ *Ngoài ra, Hơn nữa, Vì vậy, Và rồi* (*Besides that, Moreover, Therefore, And then*). Điều này khiến bài viết trở nên máy móc, nặng nề từ nối. Giáo viên nên cho học sinh thấy rằng đoạn văn tiếng Anh tự nhiên dựa rất nhiều vào *chuỗi từ vựng*, *quy chiếu* và cấu trúc *this + danh từ khái quát* (*this trend, this challenge*) thay vì gắn từ nối vào mọi câu."
+  },
+  {
+   "en": "Vietnamese learners sometimes avoid repeating key terminology in academic essays by hunting for inaccurate synonyms from a thesaurus — or, at the opposite extreme, repeat the exact same basic noun five times in one paragraph (*students … students … students*). Teaching the balance between **stable technical repetition** and purposeful **pronoun / superordinate / substitution** choices (e.g., *students → learners → they → young people*) improves both clarity and lexical range.",
+   "vi": "Người học Việt Nam đôi khi né tránh việc lặp lại thuật ngữ chính trong bài viết học thuật bằng cách tìm những từ đồng nghĩa thiếu chính xác trong từ điển — hoặc ngược lại, lặp nguyên xi một danh từ cơ bản năm lần liền trong một đoạn (*students … students … students*). Dạy học sinh cách cân bằng giữa **việc giữ ổn định thuật ngữ chuyên môn** và việc lựa chọn có chủ đích các **đại từ / từ bao hàm / phép thế** (ví dụ: *students → learners → they → young people*) sẽ giúp nâng cao đồng thời độ rõ ràng lẫn vốn từ vựng."
+  },
+  {
+   "en": "Reference questions are a staple of Vietnamese national high-school exams and university reading courses (e.g., *'The word **they** in paragraph 3 refers to…'*). Learners frequently guess the **closest noun** before the pronoun rather than checking number agreement, grammatical role, and semantic fit. Training students to substitute each candidate noun back into the sentence and test whether it makes sense is a reliable, teachable strategy.",
+   "vi": "Câu hỏi quy chiếu xuất hiện rất thường xuyên trong kỳ thi tốt nghiệp THPT quốc gia và các học phần đọc hiểu đại học ở Việt Nam (ví dụ: *'Từ **they** ở đoạn 3 quy chiếu tới…'*). Người học hay đoán theo **danh từ đứng gần đại từ nhất** thay vì kiểm tra sự hòa hợp số ít – số nhiều, vai trò ngữ pháp và sự hợp nghĩa. Rèn cho học sinh thói quen thay thử từng danh từ phương án vào ngay vị trí đại từ để kiểm tra nghĩa trong ngữ cảnh là một chiến lược cực kỳ đáng tin cậy và dễ dạy."
+  }
+ ],
+ "terms": [
+  {
+   "en": "cohesion",
+   "vi": "liên kết (văn bản)",
+   "def": "explicit grammatical and lexical links on the surface of a text that connect clauses and sentences"
+  },
+  {
+   "en": "texture",
+   "vi": "kết cấu văn bản",
+   "def": "the property of being a unified text rather than an unrelated list of sentences"
+  },
+  {
+   "en": "cohesive tie",
+   "vi": "mối nối liên kết",
+   "def": "a single instance of a cohesive link between a presupposing item and its presupposed source"
+  },
+  {
+   "en": "endophoric / exophoric reference",
+   "vi": "quy chiếu nội hướng / ngoại hướng",
+   "def": "pointing inside the text to another linguistic item / pointing outside the text to the physical or cultural situation"
+  },
+  {
+   "en": "anaphoric / cataphoric reference",
+   "vi": "quy chiếu hồi chỉ / khứ chỉ",
+   "def": "pointing backward to an item already mentioned / pointing forward to an item introduced later"
+  },
+  {
+   "en": "extended reference",
+   "vi": "quy chiếu mở rộng",
+   "def": "a pronoun or demonstrative (such as *this* or *that*) referring to an entire clause, event, or idea"
+  },
+  {
+   "en": "substitution",
+   "vi": "phép thế",
+   "def": "replacing a nominal, verbal, or clausal element with a grammatical placeholder (*one, do, so, not*)"
+  },
+  {
+   "en": "ellipsis",
+   "vi": "phép tỉnh lược",
+   "def": "omitting a recoverable grammatical element ('substitution by zero') to avoid repetition"
+  },
+  {
+   "en": "reiteration",
+   "vi": "sự lặp lại từ vựng",
+   "def": "lexical cohesion achieved via repetition, synonymy, superordinates/hyponymy, or general words"
+  },
+  {
+   "en": "collocation",
+   "vi": "kết hợp từ (cùng trường nghĩa)",
+   "def": "lexical cohesion formed by words that habitually co-occur in the same topic or semantic field"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In the sentence *'Before **he** opened the envelope, Nam took a deep breath.'*, the pronoun **he** is an example of",
+   "options": [
+    "anaphoric reference",
+    "exophoric reference",
+    "cataphoric reference",
+    "nominal substitution"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "*he* points forward to *Nam*, which is introduced later in the sentence; forward-pointing reference is cataphoric.",
+    "vi": "*he* trỏ về phía trước tới *Nam*, đối tượng chỉ được giới thiệu ở vế sau của câu; quy chiếu trỏ về trước là quy chiếu khứ chỉ (cataphoric)."
+   }
+  },
+  {
+   "q": "Which sentence contains **exophoric** reference?",
+   "options": [
+    "Please close **that** window over there.",
+    "Lan lost her keys, so **she** walked home.",
+    "Although **it** was late, we finished the report.",
+    "When **he** arrived, the guests stood up."
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "*that window over there* points outside the text to an object in the shared physical environment.",
+    "vi": "*that window over there* trỏ ra ngoài văn bản tới một sự vật có thật trong tình huống giao tiếp xung quanh."
+   }
+  },
+  {
+   "q": "*'I do not like this jacket. Could you show me a smaller **one**?'* Which cohesive device is **one**?",
+   "options": [
+    "Personal reference",
+    "Nominal ellipsis",
+    "Demonstrative reference",
+    "Nominal substitution"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "*one* replaces the noun *jacket* to refer to a different instance of the same class, which is nominal substitution.",
+    "vi": "*one* thay thế cho danh từ *jacket* để chỉ một chiếc áo khác cùng loại; đây là phép thế danh ngữ."
+   }
+  },
+  {
+   "q": "In Halliday and Hasan's (1976) framework, why is **ellipsis** often called *'substitution by zero'*?",
+   "options": [
+    "Because it can only be used with numbers",
+    "Because a grammatical element is omitted and recovered from the surrounding text",
+    "Because it deletes all conjunctions from a paragraph",
+    "Because it refers outside the text to real-world knowledge"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Instead of putting in a placeholder like *one* or *do*, ellipsis leaves an empty slot that the reader fills in from the text.",
+    "vi": "Thay vì điền một từ giữ chỗ như *one* hay *do*, phép tỉnh lược để trống vị trí đó để người đọc tự khôi phục từ văn cảnh xung quanh."
+   }
+  },
+  {
+   "q": "*'Minh promised to attend the workshop, and Hoa **did** too.'* Which type of cohesion does **did** illustrate?",
+   "options": [
+    "Comparative reference",
+    "Causal conjunction",
+    "Verbal substitution",
+    "Clausal ellipsis"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "*did* substitutes for the verb phrase *attended the workshop* (or *promised to attend*), making it verbal substitution.",
+    "vi": "*did* thay thế cho cụm động từ trước đó, nên đây là phép thế động ngữ."
+   }
+  },
+  {
+   "q": "*'The air quality fell sharply. **Consequently**, outdoor sports were cancelled.'* **Consequently** is what type of conjunction?",
+   "options": [
+    "Causal",
+    "Additive",
+    "Adversative",
+    "Temporal"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "*Consequently* signals a cause–effect (result) relationship between the two sentences.",
+    "vi": "*Consequently* báo hiệu quan hệ nguyên nhân – kết quả giữa hai câu."
+   }
+  },
+  {
+   "q": "*'A **sparrow** landed on the balcony. The little **bird** looked around nervously.'* Which type of lexical cohesion links *sparrow* and *bird*?",
+   "options": [
+    "Collocation",
+    "Superordinate (hyponymy)",
+    "Exact repetition",
+    "Demonstrative reference"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "*bird* is the more general category word (superordinate) encompassing *sparrow*.",
+    "vi": "*bird* là từ chỉ phạm trù rộng hơn (từ bao hàm / thượng vị) của *sparrow*."
+   }
+  },
+  {
+   "q": "Which pair of words best illustrates **collocation** rather than reiteration?",
+   "options": [
+    "*car* – *vehicle*",
+    "*big* – *large*",
+    "*issue* – *problem*",
+    "*syllabus* – *assessment*"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "*syllabus* and *assessment* are neither synonyms nor hyponyms; they cohere because they regularly co-occur in the field of education.",
+    "vi": "*syllabus* và *assessment* không phải từ đồng nghĩa hay quan hệ bao hàm; chúng liên kết với nhau vì thường cùng xuất hiện trong trường nghĩa giáo dục."
+   }
+  },
+  {
+   "q": "What is the main difference between **reference** (*it*) and **substitution** (*one*)?",
+   "options": [
+    "Reference points to the same specific entity, while substitution replaces an item with another instance of the same class",
+    "Reference is only used in speech, while substitution is only used in writing",
+    "Substitution always points forward, while reference always points backward",
+    "Reference is a lexical tie, while substitution is a phonological tie"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Saying *'Find **it**'* points to the exact same object mentioned before; saying *'Buy a new **one**'* introduces a different object from the same class.",
+    "vi": "Nói *'Find **it**'* là trỏ về chính xác cùng một đồ vật đã nhắc tới; còn *'Buy a new **one**'* chỉ một đồ vật khác thuộc cùng loại."
+   }
+  },
+  {
+   "q": "A Vietnamese learner writes: *'The weather was terrible, so cancelled our picnic.'* Which L1 feature best explains the missing word?",
+   "options": [
+    "Vietnamese does not have past-tense verbs",
+    "Vietnamese lacks causal conjunctions",
+    "Vietnamese frequently allows zero subjects where English requires an overt pronoun",
+    "Vietnamese uses more passive sentences than English"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Vietnamese often omits recoverable subjects in connected clauses, whereas English requires an explicit pronoun (*we*).",
+    "vi": "Tiếng Việt thường tỉnh lược chủ ngữ có thể suy ra từ ngữ cảnh trong các mệnh đề nối tiếp, trong khi tiếng Anh bắt buộc phải có đại từ chủ ngữ tường minh (*we*)."
+   }
+  }
+ ],
+ "refs": [
+  "Halliday, M. A. K., & Hasan, R. (1976). *Cohesion in English*. Longman. — Chapters 1–6.",
+  "McCarthy, M. (1991). *Discourse analysis for language teachers*. Cambridge University Press. — Chapters 2–3.",
+  "Brown, G., & Yule, G. (1983). *Discourse analysis*. Cambridge University Press. — Chapter 6."
+ ]
+}

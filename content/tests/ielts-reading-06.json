@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-06",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 06",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Underground rivers: the ancient qanat water system",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For thousands of years, people living in the hot, dry regions of Iran and the Middle East have faced a simple problem: how to bring fresh water to villages and farms when summer rivers dry up completely. In fierce desert heat, carrying water in open canals across flat land wastes a large proportion of it through evaporation, and shallow streams quickly turn dusty or salty. The traditional solution was remarkably clever: instead of moving water across the surface, builders created an underground channel with a gentle downward slope, known as a qanat."
+     },
+     {
+      "label": "",
+      "text": "Archaeological evidence indicates that the qanat system was first developed in ancient Persia roughly 3,000 years ago. From there, knowledge of the technique travelled outward with armies, merchants and migrating communities. Over the following centuries, similar underground channels were constructed across North Africa and into Spain, where they shaped the gardens and agriculture of southern cities. Further east, traders along the Silk Road introduced the same idea to Central Asia and western China, where the tunnels are still known today as karez."
+     },
+     {
+      "label": "",
+      "text": "Building a qanat required patient observation rather than heavy machinery. First, skilled specialists known as muqannis surveyed the lower slopes of mountains to locate reliable underground water. Once a promising spot was found, they dug a deep hole called the mother well until it reached the water table. From the edge of the village or farmland below, teams then excavated a long, gently sloping tunnel back towards the mother well. Along the route, they sank vertical shafts every twenty to fifty metres. These shafts served several purposes: they let workers lift out dug-up earth in baskets, bring fresh air down to the diggers below, and enter later for inspection and cleaning."
+     },
+     {
+      "label": "",
+      "text": "Accuracy was essential throughout the excavation. If the tunnel sloped too steeply, rushing water would erode the tunnel walls and eventually cause sections to collapse. If the floor was too flat, the water would barely move and mud would block the passage. Remarkably, once a qanat was completed, no engines or pumps were required at all; gravity does all the work, guiding cool water quietly for kilometres until it emerges in a stone basin at the edge of the settlement. Even so, constructing the tunnels was dangerous labour. Diggers faced loose gravel, sudden underground flooding and dim working conditions lit only by small oil lamps."
+     },
+     {
+      "label": "",
+      "text": "Compared with many modern irrigation methods, qanats offer clear environmental benefits. Because the water travels underground, it remains cool and loses very little volume to heat and wind. Just as importantly, a qanat draws only the water that naturally drains from the surrounding rock and soil, so it rarely lowers the water table to dangerous levels. Social rules helped protect this shared supply. In many Iranian villages, local families divided the water strictly by time rather than by volume, using a simple water clock overseen by a respected community official so that every farmer received a fair turn."
+     },
+     {
+      "label": "",
+      "text": "During the twentieth century, however, the ancient network entered a sharp decline. The spread of electric and diesel pumps made it possible to pull huge quantities of water rapidly from deep wells with relatively little effort. As groundwater levels fell across many dry basins, shallower qanats stopped flowing. At the same time, younger people increasingly left rural areas for factory and office jobs in growing cities, meaning fewer apprentices learned the demanding craft of tunnel maintenance. Without regular cleaning, fallen earth and plant roots quickly sealed channels that had functioned for centuries."
+     },
+     {
+      "label": "",
+      "text": "In recent decades, interest in surviving qanats has begun to revive. Heritage groups and water engineers now examine them as practical examples of sustainable design in regions experiencing hotter summers and unpredictable rainfall. In 2016, eleven historic Persian qanats were inscribed on the UNESCO World Heritage list in recognition of both their engineering skill and the communities built around them. While underground tunnels alone cannot supply fast-growing modern megacities, repairing existing systems continues to support small farms and reminds planners that ancient solutions can remain surprisingly relevant."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "In hot climates, open canals lose a significant amount of water through evaporation.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'carrying water in open canals across flat land wastes a large proportion of it through evaporation'. (Kênh hở làm bay hơi một lượng lớn nước.)"
+       },
+       {
+        "n": 2,
+        "q": "The qanat system was first invented in western China.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: the system 'was first developed in ancient Persia roughly 3,000 years ago' and later spread to western China along the Silk Road."
+       },
+       {
+        "n": 3,
+        "q": "Ancient Persian kings paid muqannis higher wages than other builders.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage mentions muqannis as 'skilled specialists' in paragraph 3, but says nothing about kings or how much they were paid."
+       },
+       {
+        "n": 4,
+        "q": "The vertical shafts along a qanat helped supply fresh air to people working underground.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: the shafts served to 'bring fresh air down to the diggers below'."
+       },
+       {
+        "n": 5,
+        "q": "Pumps are needed to move water along a completed qanat.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: 'no engines or pumps were required at all; gravity does all the work'."
+       },
+       {
+        "n": 6,
+        "q": "The water clocks used in Iranian villages were usually made of copper.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 mentions 'a simple water clock', but gives no information about what material it was made from."
+       },
+       {
+        "n": 7,
+        "q": "Eleven Persian qanats received UNESCO World Heritage status in 2016.",
+        "answer": "TRUE",
+        "explain": "Paragraph 7: 'In 2016, eleven historic Persian qanats were inscribed on the UNESCO World Heritage list'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Construction: builders first dig a deep hole called the ________ well to locate the water table.",
+        "answer": [
+         "mother"
+        ],
+        "explain": "Paragraph 3: 'they dug a deep hole called the mother well until it reached the water table'."
+       },
+       {
+        "n": 9,
+        "q": "Vertical shafts allow soil to be lifted out and bring fresh ________ to diggers.",
+        "answer": [
+         "air"
+        ],
+        "explain": "Paragraph 3: 'bring fresh air down to the diggers below'."
+       },
+       {
+        "n": 10,
+        "q": "Design: if the slope is too steep, rushing water may ________ the tunnel walls.",
+        "answer": [
+         "erode"
+        ],
+        "explain": "Paragraph 4: 'If the tunnel sloped too steeply, rushing water would erode the tunnel walls'."
+       },
+       {
+        "n": 11,
+        "q": "Once finished, ________ moves the water to the settlement without engines.",
+        "answer": [
+         "gravity"
+        ],
+        "explain": "Paragraph 4: 'gravity does all the work, guiding cool water quietly for kilometres'."
+       },
+       {
+        "n": 12,
+        "q": "Distribution: many villages divided access to water by ________ instead of by volume.",
+        "answer": [
+         "time"
+        ],
+        "explain": "Paragraph 5: 'local families divided the water strictly by time rather than by volume'."
+       },
+       {
+        "n": 13,
+        "q": "Decline: shallower qanats stopped flowing when ________ levels dropped due to modern pumps.",
+        "answer": [
+         "groundwater"
+        ],
+        "explain": "Paragraph 6: 'As groundwater levels fell across many dry basins, shallower qanats stopped flowing'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · How migratory birds find their way",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Every autumn and spring, billions of birds embark on journeys stretching thousands of kilometres across oceans, deserts and mountain chains. Some tiny songbirds weighing less than a coin fly from northern Europe to sub-Saharan Africa and return months later to the very same garden or nesting tree. Perhaps most surprising of all is that in many species, young birds make their first autumn migration completely alone, without experienced parents to show them the route."
+     },
+     {
+      "label": "B",
+      "text": "To travel accurately across such distances, birds consult cues in the sky. Daytime migrants often use the sun as a compass, combining its position with an internal biological clock so they can adjust as the sun moves from east to west throughout the day. Species that travel after dark rely on a different celestial guide. Experiments carried out inside planetariums, where artificial night skies can be rotated, have shown that young songbirds do not simply follow one bright star. Instead, they learn to read the pattern of stars rotating around the pole star, using this centre point to identify north."
+     },
+     {
+      "label": "C",
+      "text": "Sky-based navigation has an obvious weakness: thick clouds frequently hide both the sun and the stars. Remarkably, birds keep flying in the right direction because they possess a built-in magnetic sense that detects the Earth's weak magnetic field. While scientists are still uncovering the exact details of how this works, growing evidence points to light-sensitive proteins in the birds' eyes. These molecules may react differently depending on the angle of magnetic field lines, allowing a bird to perceive direction almost as a faint visual pattern overlaid on its normal sight."
+     },
+     {
+      "label": "D",
+      "text": "Once a bird has completed its first journey, instinct is increasingly supported by memory. Experienced travellers pay close attention to major physical landmarks below them, including coastlines, river valleys and mountains. Many follow these features as natural corridors, especially when strong winds push them slightly off course. Research on homing pigeons and certain seabirds has revealed a further local clue: distinctive natural scents carried on the wind. By remembering which smells arrive from which direction, these birds appear to build a rough 'odour map' of their home region."
+     },
+     {
+      "label": "E",
+      "text": "In the modern world, however, the ancient guidance systems of night-flying birds face a serious human-made obstacle. Brightly lit skyscrapers, sports stadiums and illuminated advertising boards can disorient migrating flocks, particularly during foggy or low-cloud conditions. Drawn towards the artificial glow, birds may circle tall buildings for hours until they collapse from exhaustion or collide fatally with glass windows. Conservation studies in several North American cities have demonstrated that a straightforward change—turning off or dimming unnecessary lights during peak migration weeks—can sharply reduce the number of collisions."
+     },
+     {
+      "label": "F",
+      "text": "Scientists' understanding of migration has expanded rapidly thanks to improvements in tracking technology. For decades, standard radio transmitters were simply too heavy for small songbirds, leaving huge gaps in knowledge about where they rested during long flights. Today, lightweight geolocators weighing less than a single gram can be attached comfortably to a bird's back. These miniature devices record changing daylight levels so researchers can estimate the bird's latitude and longitude each day. The main drawback is that geolocators do not broadcast information live; scientists must recapture the exact same bird the following season to retrieve the stored data."
+     },
+     {
+      "label": "G",
+      "text": "Taken together, decades of field observation and laboratory testing show that birds do not depend on a single master compass. Instead, navigation works as a flexible network of backup systems that reinforce one another throughout the voyage. When overcast skies erase the stars, magnetic cues keep a flock aligned; when familiar rivers appear near the end of the journey, visual memory and smell guide the final descent. Protecting these travellers therefore means preserving more than nesting sites alone: dark night skies and safe stopover wetlands are equally vital along the entire route."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "How artificial lighting puts night migrants at risk"
+       },
+       {
+        "key": "ii",
+        "text": "An invisible sense that works in cloudy weather"
+       },
+       {
+        "key": "iii",
+        "text": "Several navigation tools operating as backups"
+       },
+       {
+        "key": "iv",
+        "text": "Remarkable journeys made even by young birds"
+       },
+       {
+        "key": "v",
+        "text": "Why climate change is altering spring arrival dates"
+       },
+       {
+        "key": "vi",
+        "text": "Smaller devices that help researchers track tiny birds"
+       },
+       {
+        "key": "vii",
+        "text": "Reading moving light sources in the sky"
+       },
+       {
+        "key": "viii",
+        "text": "How ocean currents help seabirds save energy"
+       },
+       {
+        "key": "ix",
+        "text": "Using familiar scenery and smells to navigate"
+       },
+       {
+        "key": "x",
+        "text": "Training birds inside zoos to recognise city streets"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "Paragraph A describes huge seasonal journeys and highlights that 'young birds make their first autumn migration completely alone'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "vii",
+        "explain": "Paragraph B covers daytime use of the sun and night-time use of stars rotating around the pole star."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "ii",
+        "explain": "Paragraph C explains how birds rely on a 'built-in magnetic sense' when 'thick clouds frequently hide both the sun and the stars'."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ix",
+        "explain": "Paragraph D focuses on physical landmarks (coastlines, river valleys, mountains) and distinctive scents ('odour map')."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "i",
+        "explain": "Paragraph E discusses how brightly lit buildings and billboards disorient night migrants and cause collisions."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F explains how 'lightweight geolocators' now allow scientists to study small songbirds."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "iii",
+        "explain": "Paragraph G summarises navigation as 'a flexible network of backup systems that reinforce one another'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What did planetarium experiments reveal about young night-flying songbirds?",
+        "options": [
+         "They depend on the brightest single star in the sky.",
+         "They learn the pattern of stars turning around the pole star.",
+         "They fly only when the moon is completely full.",
+         "They follow warmth rising from large southern cities."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B: 'young songbirds do not simply follow one bright star. Instead, they learn to read the pattern of stars rotating around the pole star'."
+       },
+       {
+        "n": 22,
+        "q": "What limitation of lightweight geolocators is mentioned in paragraph F?",
+        "options": [
+         "They are still too heavy for most small songbirds.",
+         "They stop recording data whenever the sky is cloudy.",
+         "Researchers must catch the same bird again to obtain the data.",
+         "They can only track birds flying across open oceans."
+        ],
+        "answer": "C",
+        "explain": "Paragraph F: 'geolocators do not broadcast information live; scientists must recapture the exact same bird the following season to retrieve the stored data'."
+       },
+       {
+        "n": 23,
+        "q": "According to paragraph E, how can cities reduce bird collisions during peak migration weeks?",
+        "options": [
+         "By dimming or switching off unnecessary lights.",
+         "By building glass skyscrapers with steeper roofs.",
+         "By broadcasting loud warning calls from tall buildings.",
+         "By feeding tired birds inside city parks at night."
+        ],
+        "answer": "A",
+        "explain": "Paragraph E: 'turning off or dimming unnecessary lights during peak migration weeks—can sharply reduce the number of collisions'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "Research suggests that light-sensitive **(24)** inside birds' eyes may help them perceive the Earth's magnetic field. Experienced birds also combine instinct with memory, watching landmarks such as coastlines, river valleys and **(25)**, while some species rely on wind-borne scents. Today, tiny devices called **(26)** help scientists estimate the daily positions of small songbirds.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "proteins"
+        ],
+        "explain": "Paragraph C: 'growing evidence points to light-sensitive proteins in the birds' eyes'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "mountains"
+        ],
+        "explain": "Paragraph D: 'major physical landmarks below them, including coastlines, river valleys and mountains'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "geolocators"
+        ],
+        "explain": "Paragraph F: 'lightweight geolocators weighing less than a single gram'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The humble public bench: why seating matters in modern cities",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When people describe what makes a city liveable, they usually point to impressive features such as wide parks, fast metro networks or celebrated museums. Almost no one thinks to mention the ordinary public bench. Yet across many modern towns and cities, simple street seating is quietly disappearing—removed during renovations or replaced by awkward metal frames that discourage anyone from lingering. In my view, removing benches does not make urban streets safer or tidier. On the contrary, it weakens neighbourhood life and quietly excludes the very residents who rely on public space the most."
+     },
+     {
+      "label": "",
+      "text": "This attitude represents a striking reversal of earlier urban ideals. During the nineteenth century, as industrial cities grew denser and noisier, civic reformers invested heavily in public parks, tree-lined boulevards and seaside promenades equipped with generous rows of benches. Planners believed that free access to fresh air and places to rest would improve the health of factory workers living in cramped, poorly ventilated housing. Public seating also carried a quiet civic promise: anyone, regardless of income, had the right to pause in the city without needing to buy a drink or enter a shop."
+     },
+     {
+      "label": "",
+      "text": "Since the late twentieth century, however, many city councils and private property managers have treated resting in public with suspicion. Traditional wooden benches have been taken away or redesigned with sloped surfaces, narrow ledges and dividing metal armrests—features widely criticised as 'hostile design'. The stated goal is usually to discourage litter, late-night noise or rough sleeping. While city authorities face real pressures to keep streets orderly, removing benches rarely resolves the underlying social causes of homelessness or anti-social behaviour. Instead, it simply pushes those difficulties out of view while making everyday life harder for ordinary pedestrians."
+     },
+     {
+      "label": "",
+      "text": "Urban research makes clear just how much quiet work a bench actually performs. Older adults frequently plan their walking routes around dependable places to stop and catch their breath; when seating disappears, many leave their homes less often and become increasingly isolated. Parents pushing small children, pregnant women and shoppers carrying heavy bags likewise depend on short breaks along the pavement. Even the fear that free seating steals customers from businesses appears misplaced. Several surveys of local shopping streets have shown that adding well-placed benches encourages people to stay longer in the area, which tends to support nearby small shops and cafés rather than draw trade away from them."
+     },
+     {
+      "label": "",
+      "text": "Of course, installing benches anywhere without thought does not guarantee they will be welcomed or used. Observation of busy public squares reveals clear patterns in where people prefer to sit. The most popular seats generally have a solid backing such as a wall or hedge, offer a clear view of passing foot traffic, and provide shade during hot afternoons or shelter from cold winds. Small design adjustments matter as well: placing two seats slightly angled towards each other, rather than bolted in a rigid straight line, naturally makes casual conversation between strangers more comfortable."
+     },
+     {
+      "label": "",
+      "text": "City budgets are limited, and nobody denies that wooden or metal benches require regular cleaning, repainting and repair. Yet treating public seating as an optional luxury misses the basic purpose of a city. Streets designed purely for rapid movement and paid consumption quickly narrow who feels welcome outside. If urban planners genuinely want healthier, more sociable neighbourhoods, they should stop viewing places to sit as an inconvenience to manage and begin recognising them as essential public infrastructure—no less important than pavements or streetlights."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The writer believes that removing benches generally makes city streets safer and tidier.",
+        "answer": "NO",
+        "explain": "Paragraph 1: 'In my view, removing benches does not make urban streets safer or tidier.'"
+       },
+       {
+        "n": 28,
+        "q": "Nineteenth-century planners thought public seating would benefit the health of factory workers.",
+        "answer": "YES",
+        "explain": "Paragraph 2: 'Planners believed that free access to fresh air and places to rest would improve the health of factory workers'."
+       },
+       {
+        "n": 29,
+        "q": "Metal armrests make modern benches more expensive to manufacture than older wooden ones.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions dividing metal armrests as part of 'hostile design', but does not compare manufacturing costs."
+       },
+       {
+        "n": 30,
+        "q": "Removing public benches solves the underlying causes of rough sleeping.",
+        "answer": "NO",
+        "explain": "Paragraph 3: 'removing benches rarely resolves the underlying social causes of homelessness or anti-social behaviour'."
+       },
+       {
+        "n": 31,
+        "q": "Urban planners should treat seating as an essential part of public infrastructure.",
+        "answer": "YES",
+        "explain": "Paragraph 6: planners should 'begin recognising them as essential public infrastructure—no less important than pavements or streetlights'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "keep going out instead of staying indoors and feeling lonely."
+       },
+       {
+        "key": "B",
+        "text": "shift social problems out of sight without truly solving them."
+       },
+       {
+        "key": "C",
+        "text": "benefit nearby small shops and cafés."
+       },
+       {
+        "key": "D",
+        "text": "move pedestrians quickly past crowded shopping streets."
+       },
+       {
+        "key": "E",
+        "text": "offer shelter and a clear view of passing activity."
+       },
+       {
+        "key": "F",
+        "text": "avoid the need for regular cleaning and maintenance."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "In the writer's view, taking benches away from streets tends to",
+        "answer": "B",
+        "explain": "Paragraph 3: removing benches 'rarely resolves the underlying social causes… Instead, it simply pushes those difficulties out of view'."
+       },
+       {
+        "n": 33,
+        "q": "Dependable seating along walking routes helps older adults to",
+        "answer": "A",
+        "explain": "Paragraph 4: 'when seating disappears, many leave their homes less often and become increasingly isolated'."
+       },
+       {
+        "n": 34,
+        "q": "Surveys suggest that placing good benches along shopping streets can",
+        "answer": "C",
+        "explain": "Paragraph 4: well-placed benches encourage people to stay longer, 'which tends to support nearby small shops and cafés'."
+       },
+       {
+        "n": 35,
+        "q": "The most popular seats in busy public squares generally",
+        "answer": "E",
+        "explain": "Paragraph 5: popular seats 'have a solid backing… offer a clear view of passing foot traffic, and provide shade… or shelter from cold winds'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "In paragraph 1, why does the writer say benches are rarely mentioned when people describe a liveable city?",
+        "options": [
+         "Most cities already have far more benches than residents need.",
+         "Seating is only placed inside museums and large shopping centres.",
+         "People prefer riding the metro instead of spending time outside.",
+         "People usually focus on larger features such as parks, transport or museums."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 1: people 'usually point to impressive features such as wide parks, fast metro networks or celebrated museums. Almost no one thinks to mention the ordinary public bench.'"
+       },
+       {
+        "n": 37,
+        "q": "According to paragraph 2, what civic promise did public seating represent in the nineteenth century?",
+        "options": [
+         "Everyone could stop and rest in public without having to buy anything.",
+         "Factory workers would be guaranteed longer daily breaks outdoors.",
+         "Wealthy residents would share their private gardens with neighbours.",
+         "Local shops would hand out free drinks to tired pedestrians."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 2: 'anyone, regardless of income, had the right to pause in the city without needing to buy a drink or enter a shop'."
+       },
+       {
+        "n": 38,
+        "q": "What is the writer's main criticism of 'hostile design' in paragraph 3?",
+        "options": [
+         "It is used exclusively by private office managers.",
+         "It makes historic squares look too attractive to tourists.",
+         "It inconveniences ordinary pedestrians while failing to solve deeper problems.",
+         "It requires councils to hire extra street cleaners at night."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 3: it 'rarely resolves the underlying social causes' and instead makes 'everyday life harder for ordinary pedestrians'."
+       },
+       {
+        "n": 39,
+        "q": "Why does paragraph 5 mention placing two seats slightly angled towards each other?",
+        "options": [
+         "To save valuable space along narrow pavements.",
+         "To stop people from sleeping across the seats at night.",
+         "To protect painted wooden surfaces from direct sunlight.",
+         "To make casual conversation between strangers feel more comfortable."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5: 'placing two seats slightly angled towards each other… naturally makes casual conversation between strangers more comfortable'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the final paragraph?",
+        "options": [
+         "Public seating should be replaced by paid tables outside cafés.",
+         "Cities should treat benches as essential infrastructure worth maintaining alongside pavements and streetlights.",
+         "City councils should stop repairing older benches in order to save money.",
+         "Urban streets should be designed mainly to help people move faster."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6: planners should 'begin recognising them as essential public infrastructure—no less important than pavements or streetlights'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
