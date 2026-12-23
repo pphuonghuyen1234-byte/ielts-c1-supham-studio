@@ -9,7 +9,8 @@ play target layers mic pen-line file-text circle-check circle circle-dot chevron
 clock trophy map flag list-checks sparkles circle-alert book-marked notebook-pen history settings x log-out cloud cloud-off refresh-cw
 book-text message-square languages brain compass users globe scroll-text repeat puzzle git-branch audio-lines message-circle microscope
 square-check library baby award chart-column lightbulb rotate-ccw volume-2 bot zap menu panel-left-close panel-left-open plus
-square-pen gauge goal milestone school mic-vocal notebook check pause square list file-check-2 shapes route landmark""".split()
+square-pen gauge goal milestone school mic-vocal notebook check pause square list file-check-2 shapes route landmark
+upload trash-2 zoom-in zoom-out hard-drive lock music""".split()
 out = []
 miss = []
 for n in NAMES:

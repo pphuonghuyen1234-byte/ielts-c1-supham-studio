@@ -1298,7 +1298,7 @@
     .flash-card, .flash-face { border-radius: 20px !important; }
     .srs-row, #fc-srs-row { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
     @media (max-width: 767px) {
-      .sub-tabs[data-group="practice"] { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; overflow: visible; }
+      .sub-tabs[data-group="practice"] { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; overflow: visible; }
       .sub-tabs[data-group="practice"] .sub-tab { justify-content: center; padding: 8px 2px; font-size: 12px; }
     }
 
@@ -1393,10 +1393,86 @@
 
     .fc-banner { display: flex; flex-direction: row; align-items: center; gap: 12px; width: 100%; margin-bottom: 12px; cursor: pointer; color: var(--ink); border-color: var(--primary); background: var(--primary-soft); height: auto; }
     .fc-banner b { color: var(--heading); }
-  </style>
+      /* SÁCH CỦA TÔI */
+    .bk-intro { display: flex; flex-direction: row; gap: 12px; align-items: flex-start; height: auto; }
+    .bk-add { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 12px; }
+    .bk-add label.btn { cursor: pointer; }
+    .bk-check { display: inline-flex; gap: 8px; align-items: center; font-size: 13px; color: var(--ink); cursor: pointer; }
+    .bk-check.off { color: var(--muted); cursor: default; }
+    .bk-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; margin-top: 14px; }
+    .bk-card { height: auto; gap: 12px; }
+    .bk-head { display: flex; gap: 10px; align-items: center; }
+    .bk-title { font-size: 15.5px; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bk-head .muted .ic, .bk-foot .ic { vertical-align: -3px; }
+    .bk-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .bk-tile { display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--ink); font-size: 13px; cursor: pointer; min-width: 0; transition: border-color .15s, background .15s; }
+    .bk-tile:hover { border-color: var(--primary); }
+    .bk-tile.todo { background: var(--surface); border-style: dashed; color: var(--muted); }
+    .bk-tl { display: flex; gap: 6px; align-items: center; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bk-ts { font-size: 12.5px; color: var(--primary); font-weight: 600; }
+    .bk-tile.todo .bk-ts { color: var(--muted); font-weight: 500; }
+    .bk-foot { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+    .link-btn.danger { color: var(--rose-ink, #b42318); }
+    .bk-top { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+    .bk-name { flex: 1; min-width: 160px; font-size: 16px; font-weight: 600; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--ink); }
+    .bk-exam { padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--ink); }
+    .bk-wt { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bk-clock { display: inline-flex; gap: 6px; align-items: center; padding: 6px 12px; border-radius: 999px; background: var(--surface); font-variant-numeric: tabular-nums; }
+    .bk-clock.warn { background: #FDECEC; color: #B42318; }
+    .bk-split { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(320px, 1fr); gap: 14px; align-items: start; }
+    .bk-left { min-width: 0; position: sticky; top: 76px; }
+    .bk-right { height: auto; min-width: 0; }
+    .bk-loading { padding: 40px 16px; text-align: center; color: var(--muted); }
+    .bk-viewer { border: 1px solid var(--border); border-radius: 14px; background: var(--card); overflow: hidden; }
+    .bk-vbar { display: flex; gap: 6px; align-items: center; padding: 8px; border-bottom: 1px solid var(--border); background: var(--surface); flex-wrap: wrap; }
+    .bk-pgwrap { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; }
+    .bk-pgwrap input { width: 64px; padding: 5px 6px; border: 1px solid var(--border); border-radius: 8px; text-align: center; background: var(--card); color: var(--ink); }
+    .bk-vlabel { font-size: 12.5px; }
+    .bk-canvas-wrap { max-height: calc(100vh - 190px); overflow: auto; background: #E9EEF4; display: flex; justify-content: center; }
+    .bk-canvas-wrap canvas { display: block; max-width: none; background: #fff; }
+    .bk-sk { padding: 12px 0; border-top: 1px solid var(--border); }
+    .bk-sk h4 { display: flex; gap: 6px; align-items: center; font-size: 14.5px; margin: 0 0 10px; }
+    .bk-range { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 10px; }
+    .bk-range label { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); }
+    .bk-range input { width: 88px; padding: 7px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--ink); }
+    .bk-keylab { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; }
+    .bk-keylab textarea { font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; padding: 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--ink); resize: vertical; }
+    .bk-audio { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+    .bk-audio label.btn { cursor: pointer; }
+    .bk-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
+    .bk-sheet { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; }
+    .bk-q { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 2px 6px; align-items: center; }
+    .bk-q span { font-size: 12.5px; font-weight: 600; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+    .bk-q input { width: 100%; padding: 7px 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--ink); font-size: 14px; }
+    .bk-q input:focus { outline: 2px solid var(--primary); outline-offset: 0; border-color: var(--primary); }
+    .bk-q em { grid-column: 2; font-style: normal; font-size: 12px; color: #B42318; font-weight: 600; }
+    .bk-q em:empty { display: none; }
+    .bk-q.ok input { border-color: #16A34A; background: #EEF9F1; }
+    .bk-q.bad input { border-color: #DC2626; background: #FDF1F1; }
+    .bk-res { margin-bottom: 14px; padding: 14px; border-radius: 12px; background: var(--surface); }
+    .bk-res h3 { font-size: 16px; margin: 0; }
+    .bk-mob { display: none; }
+    [data-theme="mist"] .bk-canvas-wrap { background: #0E1726; }
+    [data-theme="mist"] .bk-q.ok input { background: rgba(22,163,74,.15); }
+    [data-theme="mist"] .bk-q.bad input { background: rgba(220,38,38,.15); }
+    @media (max-width: 1199px) { .bk-split { grid-template-columns: minmax(0, 1.2fr) minmax(300px, 1fr); } }
+    @media (max-width: 899px) {
+      .bk-split { grid-template-columns: minmax(0, 1fr); }
+      .bk-left { position: static; }
+      .bk-split.work .bk-left, .bk-split.work .bk-right { display: none; }
+      .bk-split.work.mp-book .bk-left, .bk-split.work.mp-sheet .bk-right { display: block; }
+      .bk-mob { display: flex; margin-bottom: 10px; }
+      .bk-canvas-wrap { max-height: 70vh; }
+    }
+    @media (max-width: 767px) {
+      .bk-list { grid-template-columns: minmax(0, 1fr); }
+      .bk-intro { flex-direction: column; }
+      .bk-sheet { grid-template-columns: minmax(0, 1fr); }
+    }
+</style>
 </head>
 <body>
-<!--ICONS:START--><svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><defs><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></g></defs><symbol id="i-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1" /> <rect width="7" height="5" x="14" y="3" rx="1" /> <rect width="7" height="9" x="14" y="12" rx="1" /> <rect width="7" height="5" x="3" y="16" rx="1" /></symbol><symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></symbol><symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2" /> <line x1="12" x2="15" y1="14" y2="11" /> <circle cx="12" cy="14" r="8" /></symbol><symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /></symbol><symbol id="i-presentation" viewBox="0 0 24 24"><path d="M2 3h20" /> <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /> <path d="m7 21 5-5 5 5" /></symbol><symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /></symbol><symbol id="i-pen-line" viewBox="0 0 24 24"><path d="M13 21h8" /> <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /></symbol><symbol id="i-circle-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1" /> <circle cx="12" cy="12" r="10" /></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 6v6l4 2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <line x1="12" x2="12" y1="8" y2="12" /> <line x1="12" x2="12.01" y1="16" y2="16" /></symbol><symbol id="i-book-marked" viewBox="0 0 24 24"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /> <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></symbol><symbol id="i-notebook-pen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /> <path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /> <path d="M12 7v5l4 2" /></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /> <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol><symbol id="i-log-out" viewBox="0 0 24 24"><path d="m16 17 5-5-5-5" /> <path d="M21 12H9" /> <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" /></symbol><symbol id="i-cloud-off" viewBox="0 0 24 24"><path d="M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057" /> <path d="M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78" /> <path d="m2 2 20 20" /></symbol><symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /> <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /> <path d="M8 16H3v5" /></symbol><symbol id="i-book-text" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /> <path d="M8 11h8" /> <path d="M8 7h6" /></symbol><symbol id="i-message-square" viewBox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></symbol><symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 18V5" /> <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /> <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /> <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /> <path d="M18 18a4 4 0 0 0 2-7.465" /> <path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-scroll-text" viewBox="0 0 24 24"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></symbol><symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4" /> <path d="M3 11v-1a4 4 0 0 1 4-4h14" /> <path d="m7 22-4-4 4-4" /> <path d="M21 13v1a4 4 0 0 1-4 4H3" /></symbol><symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" /></symbol><symbol id="i-git-branch" viewBox="0 0 24 24"><path d="M15 6a9 9 0 0 0-9 9V3" /> <circle cx="18" cy="6" r="3" /> <circle cx="6" cy="18" r="3" /></symbol><symbol id="i-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3" /> <path d="M6 6v11" /> <path d="M10 3v18" /> <path d="M14 8v7" /> <path d="M18 5v13" /> <path d="M22 10v3" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol><symbol id="i-microscope" viewBox="0 0 24 24"><path d="M6 18h8" /> <path d="M3 22h18" /> <path d="M14 22a7 7 0 1 0 0-14h-1" /> <path d="M9 14h2" /> <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" /> <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /></symbol><symbol id="i-square-check" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-library" viewBox="0 0 24 24"><path d="m16 6 4 14" /> <path d="M12 6v14" /> <path d="M8 8v12" /> <path d="M4 4v16" /></symbol><symbol id="i-baby" viewBox="0 0 24 24"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /> <path d="M15 12h.01" /> <path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /> <path d="M9 12h.01" /></symbol><symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></symbol><symbol id="i-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></symbol><symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></symbol><symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></symbol><symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></symbol><symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-panel-left-close" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> <path d="m16 15-3-3 3-3" /></symbol><symbol id="i-panel-left-open" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> <path d="m14 9 3 3-3 3" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol><symbol id="i-square-pen" viewBox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" /> <path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" /> <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol><symbol id="i-goal" viewBox="0 0 24 24"><path d="M12 13V2l8 4-8 4" /> <path d="M20.561 10.222a9 9 0 1 1-12.55-5.29" /> <path d="M8.002 9.997a5 5 0 1 0 8.9 2.02" /></symbol><symbol id="i-milestone" viewBox="0 0 24 24"><path d="M12 13v8" /> <path d="M12 3v3" /> <path d="M18.172 6a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" /></symbol><symbol id="i-school" viewBox="0 0 24 24"><path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M18 4.933V21" /> <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" /> <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" /> <path d="M6 4.933V21" /> <circle cx="12" cy="9" r="2" /></symbol><symbol id="i-mic-vocal" viewBox="0 0 24 24"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /> <path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2s-2.775-3.369-1.5-4.5" /> <circle cx="16" cy="7" r="5" /></symbol><symbol id="i-notebook" viewBox="0 0 24 24"><path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <rect width="16" height="20" x="4" y="2" rx="2" /> <path d="M16 2v20" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" /> <rect x="5" y="3" width="5" height="18" rx="1" /></symbol><symbol id="i-square" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M3 5h.01" /> <path d="M3 12h.01" /> <path d="M3 19h.01" /> <path d="M8 5h13" /> <path d="M8 12h13" /> <path d="M8 19h13" /></symbol><symbol id="i-file-check-2" viewBox="0 0 24 24"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="m14 20 2 2 4-4" /></symbol><symbol id="i-shapes" viewBox="0 0 24 24"><path d="M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z" /> <rect x="3" y="14" width="7" height="7" rx="1" /> <circle cx="17.5" cy="17.5" r="3.5" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></symbol></svg><!--ICONS:END-->
+<!--ICONS:START--><svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><defs><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></g></defs><symbol id="i-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1" /> <rect width="7" height="5" x="14" y="3" rx="1" /> <rect width="7" height="9" x="14" y="12" rx="1" /> <rect width="7" height="5" x="3" y="16" rx="1" /></symbol><symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></symbol><symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2" /> <line x1="12" x2="15" y1="14" y2="11" /> <circle cx="12" cy="14" r="8" /></symbol><symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /></symbol><symbol id="i-presentation" viewBox="0 0 24 24"><path d="M2 3h20" /> <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /> <path d="m7 21 5-5 5 5" /></symbol><symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /></symbol><symbol id="i-pen-line" viewBox="0 0 24 24"><path d="M13 21h8" /> <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /></symbol><symbol id="i-circle-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1" /> <circle cx="12" cy="12" r="10" /></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 6v6l4 2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <line x1="12" x2="12" y1="8" y2="12" /> <line x1="12" x2="12.01" y1="16" y2="16" /></symbol><symbol id="i-book-marked" viewBox="0 0 24 24"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /> <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></symbol><symbol id="i-notebook-pen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /> <path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /> <path d="M12 7v5l4 2" /></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /> <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol><symbol id="i-log-out" viewBox="0 0 24 24"><path d="m16 17 5-5-5-5" /> <path d="M21 12H9" /> <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" /></symbol><symbol id="i-cloud-off" viewBox="0 0 24 24"><path d="M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057" /> <path d="M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78" /> <path d="m2 2 20 20" /></symbol><symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /> <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /> <path d="M8 16H3v5" /></symbol><symbol id="i-book-text" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /> <path d="M8 11h8" /> <path d="M8 7h6" /></symbol><symbol id="i-message-square" viewBox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></symbol><symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 18V5" /> <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /> <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /> <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /> <path d="M18 18a4 4 0 0 0 2-7.465" /> <path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-scroll-text" viewBox="0 0 24 24"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></symbol><symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4" /> <path d="M3 11v-1a4 4 0 0 1 4-4h14" /> <path d="m7 22-4-4 4-4" /> <path d="M21 13v1a4 4 0 0 1-4 4H3" /></symbol><symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" /></symbol><symbol id="i-git-branch" viewBox="0 0 24 24"><path d="M15 6a9 9 0 0 0-9 9V3" /> <circle cx="18" cy="6" r="3" /> <circle cx="6" cy="18" r="3" /></symbol><symbol id="i-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3" /> <path d="M6 6v11" /> <path d="M10 3v18" /> <path d="M14 8v7" /> <path d="M18 5v13" /> <path d="M22 10v3" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol><symbol id="i-microscope" viewBox="0 0 24 24"><path d="M6 18h8" /> <path d="M3 22h18" /> <path d="M14 22a7 7 0 1 0 0-14h-1" /> <path d="M9 14h2" /> <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" /> <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /></symbol><symbol id="i-square-check" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-library" viewBox="0 0 24 24"><path d="m16 6 4 14" /> <path d="M12 6v14" /> <path d="M8 8v12" /> <path d="M4 4v16" /></symbol><symbol id="i-baby" viewBox="0 0 24 24"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /> <path d="M15 12h.01" /> <path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /> <path d="M9 12h.01" /></symbol><symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></symbol><symbol id="i-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></symbol><symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></symbol><symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></symbol><symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></symbol><symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-panel-left-close" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> <path d="m16 15-3-3 3-3" /></symbol><symbol id="i-panel-left-open" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> <path d="m14 9 3 3-3 3" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol><symbol id="i-square-pen" viewBox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" /> <path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" /> <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol><symbol id="i-goal" viewBox="0 0 24 24"><path d="M12 13V2l8 4-8 4" /> <path d="M20.561 10.222a9 9 0 1 1-12.55-5.29" /> <path d="M8.002 9.997a5 5 0 1 0 8.9 2.02" /></symbol><symbol id="i-milestone" viewBox="0 0 24 24"><path d="M12 13v8" /> <path d="M12 3v3" /> <path d="M18.172 6a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" /></symbol><symbol id="i-school" viewBox="0 0 24 24"><path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M18 4.933V21" /> <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" /> <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" /> <path d="M6 4.933V21" /> <circle cx="12" cy="9" r="2" /></symbol><symbol id="i-mic-vocal" viewBox="0 0 24 24"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /> <path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2s-2.775-3.369-1.5-4.5" /> <circle cx="16" cy="7" r="5" /></symbol><symbol id="i-notebook" viewBox="0 0 24 24"><path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <rect width="16" height="20" x="4" y="2" rx="2" /> <path d="M16 2v20" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" /> <rect x="5" y="3" width="5" height="18" rx="1" /></symbol><symbol id="i-square" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M3 5h.01" /> <path d="M3 12h.01" /> <path d="M3 19h.01" /> <path d="M8 5h13" /> <path d="M8 12h13" /> <path d="M8 19h13" /></symbol><symbol id="i-file-check-2" viewBox="0 0 24 24"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="m14 20 2 2 4-4" /></symbol><symbol id="i-shapes" viewBox="0 0 24 24"><path d="M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z" /> <rect x="3" y="14" width="7" height="7" rx="1" /> <circle cx="17.5" cy="17.5" r="3.5" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 3v12" /> <path d="m17 8-5-5-5 5" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /></symbol><symbol id="i-trash-2" viewBox="0 0 24 24"><path d="M10 11v6" /> <path d="M14 11v6" /> <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" /> <path d="M3 6h18" /> <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" /></symbol><symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /> <line x1="21" x2="16.65" y1="21" y2="16.65" /> <line x1="11" x2="11" y1="8" y2="14" /> <line x1="8" x2="14" y1="11" y2="11" /></symbol><symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /> <line x1="21" x2="16.65" y1="21" y2="16.65" /> <line x1="8" x2="14" y1="11" y2="11" /></symbol><symbol id="i-hard-drive" viewBox="0 0 24 24"><path d="M10 16h.01" /> <path d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" /> <path d="M21.946 12.013H2.054" /> <path d="M6 16h.01" /></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19" /> <circle cx="18" cy="16" r="3" /> <circle cx="6" cy="19" r="3" /></symbol></svg><!--ICONS:END-->
   <div class="app-shell">
     <!-- =================================================================
          SLIM LEFT SIDEBAR (5 LOGICAL SECTIONS)
@@ -1591,8 +1667,10 @@
             <button class="sub-tab" data-sub="fix"><svg class="ic sm" aria-hidden="true"><use href="#i-circle-alert"/></svg>Chữa lỗi</button>
             <button class="sub-tab" data-sub="studio"><svg class="ic sm" aria-hidden="true"><use href="#i-sparkles"/></svg>Nâng cao</button>
             <button class="sub-tab" data-sub="quick"><svg class="ic sm" aria-hidden="true"><use href="#i-layers"/></svg>Flashcards</button>
+            <button class="sub-tab" data-sub="books"><svg class="ic sm" aria-hidden="true"><use href="#i-library"/></svg>Sách của tôi</button>
           </div>
 
+          <div class="sub-pane" id="sub-books"><div id="books-root"></div></div>
           <div class="sub-pane active" id="sub-theory"><div id="theory-root"></div></div>
           <div class="sub-pane" id="sub-bank"><div id="bank-root"></div></div>
           <div class="sub-pane" id="sub-fix"><div id="fix-root"></div></div>
@@ -2408,7 +2486,7 @@
       theme: (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'mist' : 'warm', xp: 0, streak: 1, lastVisit: new Date().toDateString(),
       dailyMinutesDone: 0, dailyMinutesDate: new Date().toDateString(),
       profile: structuredClone(defaultProfile), checkedTasks: {}, masteredCards: {}, srsDue: {},
-      quizBest: 0, bookStatuses: {}, mockHistory: [], notebook: '', bandHistory: [], ownerId: null, updatedAt: 0, testResults: {}, courseProgress: {},
+      quizBest: 0, bookStatuses: {}, mockHistory: [], notebook: '', bandHistory: [], ownerId: null, updatedAt: 0, testResults: {}, courseProgress: {}, myBooks: [],
       errorLogs: [{ id: 1, skill: 'Grammar', orig: 'Despite of the heavy rain, they played.', fix: 'Despite the heavy rain, they played.', cause: 'Ngữ pháp B2', resolved: false }]
     };
 
@@ -2620,6 +2698,8 @@
       const root = document.getElementById('journal-root'); if (!root) return;
       let titles = {};
       try { const man = await getJSON('manifest.json'); (man.tests || []).forEach(t => titles[t.id] = t.title); } catch {}
+      (state.myBooks || []).forEach(b => (b.tests || []).forEach(t => titles[`book-${b.id}-t${t.n}`] = `${b.title} · Test ${t.n}`));
+      Object.entries(state.testResults || {}).forEach(([k, r]) => { const id = k.split(':')[0]; if (!titles[id] && r && r.book) { const m = id.match(/-t(\d+)$/); titles[id] = `${r.book}${m ? ' · Test ' + m[1] : ''}`; } });
       const ev = [];
       Object.entries(state.testResults || {}).forEach(([k, r]) => { if (!r || !r.date) return; const [id, sk] = k.split(':'); ev.push({ d: new Date(r.date), i: 'file-check-2', t: `${titles[id] || id}${sk ? ' · ' + (SKILL_VI[sk] || sk).split(' · ')[0] : ''}`, s: `${r.score != null ? r.score + '/' + r.total : ''}${r.band != null ? ' · band ' + r.band : ''}${r.pct != null ? ' · ' + r.pct + '%' : ''}` }); });
       (state.bandHistory || []).forEach(b => ev.push({ d: new Date(b.t), i: 'target', t: 'Cập nhật trình độ', s: `Overall ${b.o} · L ${b.L} · R ${b.R} · W ${b.W} · S ${b.S}${b.src ? ' · ' + b.src : ''}` }));
@@ -3600,6 +3680,7 @@
       Object.entries(newer.testResults || {}).forEach(([k, v]) => { const o = m.testResults[k]; if (!o || (v.date || '') >= (o.date || '')) m.testResults[k] = v; });
       m.courseProgress = { ...(older.courseProgress || {}) };
       Object.entries(newer.courseProgress || {}).forEach(([k, v]) => { const o = m.courseProgress[k] || {}; m.courseProgress[k] = { done: !!(v.done || o.done), best: Math.max(v.best || 0, o.best || 0), seen: !!(v.seen || o.seen || v.done || o.done) }; });
+      { const mb = new Map(); [...(older.myBooks || []), ...(newer.myBooks || [])].forEach(x => { if (!x || !x.id) return; const o = mb.get(x.id); if (!o || (x.updatedAt || 0) >= (o.updatedAt || 0)) mb.set(x.id, x); }); m.myBooks = [...mb.values()]; }
       m.onboarded = !!(a.onboarded || b.onboarded); m.guestOk = !!(a.guestOk || b.guestOk);
       m.certificates = unionBy(older.certificates, newer.certificates, c => `${c.name}|${c.value}`);
       m.guideDone = { ...(older.guideDone || {}), ...(newer.guideDone || {}) };
@@ -4652,6 +4733,8 @@
     }
     function currentPracticeSub() { const a = document.querySelector('.sub-tabs[data-group="practice"] .sub-tab.active'); return a ? a.dataset.sub : 'theory'; }
     function initLearningSub(sub) {
+      const sbar = document.getElementById('skill-bar'); if (sbar) sbar.style.display = sub === 'books' ? 'none' : '';
+      if (sub === 'books') return renderBooks();
       renderSkillBar();
       if (learn.bankKind !== 'full' && learn.bankKind !== 'forecast') learn.bankKind = learn.skill;
       if (sub === 'theory') renderTheory();
@@ -5134,6 +5217,320 @@
       };
     }
     document.querySelectorAll('[data-tab="admin"]').forEach(b => b.addEventListener('click', () => renderAdmin(true)));
+
+
+    /* =============================================================
+       SÁCH CỦA TÔI — người dùng tự mở PDF sách của mình (chỉ riêng họ xem được).
+       File PDF: IndexedDB trên máy này; tùy chọn lưu vào kho riêng Supabase
+       (bucket spa-books, thư mục = id tài khoản, RLS chỉ chủ tài khoản đọc/ghi).
+       Thiết lập (trang, đáp án) + kết quả: state.myBooks / state.testResults → đồng bộ tài khoản.
+       ============================================================= */
+    const BK = { view: 'lib', bookId: null, test: 0, skill: 'listening', pdf: null, pdfFor: null, page: 1, zoom: 1, timer: null, left: 0, start: 0, answers: [], submitted: false, mobPane: 'book', audioUrl: null, setupPage: 1 };
+    const BK_BUCKET = 'spa-books';
+    const BK_MIN = { listening: 30, reading: 60 };
+    const BK_IDB = (() => { let p = null; return () => p || (p = new Promise((res, rej) => { const r = indexedDB.open('c1-my-books', 1); r.onupgradeneeded = () => r.result.createObjectStore('files'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); })); })();
+    async function bkPut(key, blob) { const db = await BK_IDB(); return new Promise((res, rej) => { const tx = db.transaction('files', 'readwrite'); tx.objectStore('files').put(blob, key); tx.oncomplete = res; tx.onerror = () => rej(tx.error); }); }
+    async function bkGet(key) { const db = await BK_IDB(); return new Promise((res, rej) => { const tx = db.transaction('files', 'readonly'); const r = tx.objectStore('files').get(key); r.onsuccess = () => res(r.result || null); r.onerror = () => rej(r.error); }); }
+    async function bkDel(key) { const db = await BK_IDB(); return new Promise(res => { const tx = db.transaction('files', 'readwrite'); tx.objectStore('files').delete(key); tx.oncomplete = res; tx.onerror = res; }); }
+    const bkBooks = () => (state.myBooks || []).filter(b => !b.deleted);
+    const bkBook = id => bkBooks().find(b => b.id === id);
+    const bkKey = (b, n, sk) => `book-${b.id}-t${n}:${sk}`;
+    const bkNewTest = n => ({ n, listening: { from: '', to: '', key: [] }, reading: { from: '', to: '', key: [] } });
+    function bkTouch(b) { b.updatedAt = Date.now(); saveState(); }
+
+    let bkPdfLib = null;
+    function bkLoadPdfJs() {
+      if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+      return bkPdfLib || (bkPdfLib = new Promise((res, rej) => {
+        const s = document.createElement('script');
+        s.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+        s.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'; res(window.pdfjsLib); };
+        s.onerror = () => { bkPdfLib = null; rej(new Error('Không tải được bộ đọc PDF. Kiểm tra mạng rồi thử lại.')); };
+        document.head.appendChild(s);
+      }));
+    }
+    async function bkFile(b) {
+      let blob = await bkGet(b.id).catch(() => null);
+      if (blob) return blob;
+      if (b.cloudPath && sb && authUser) {
+        const { data, error } = await sb.storage.from(BK_BUCKET).download(b.cloudPath);
+        if (error) throw new Error('Không tải được sách từ tài khoản: ' + error.message);
+        await bkPut(b.id, data).catch(() => {});
+        return data;
+      }
+      return null;
+    }
+    async function bkOpenPdf(b) {
+      if (BK.pdf && BK.pdfFor === b.id) return BK.pdf;
+      const [lib, blob] = await Promise.all([bkLoadPdfJs(), bkFile(b)]);
+      if (!blob) throw new Error(b.cloudPath && !authUser ? 'Sách này lưu trong tài khoản. Hãy đăng nhập để mở.' : 'Máy này chưa có file sách. Bấm “Mở lại file” và chọn đúng file PDF.');
+      if (BK.pdf) try { BK.pdf.destroy(); } catch {}
+      BK.pdf = await lib.getDocument({ data: new Uint8Array(await blob.arrayBuffer()) }).promise;
+      BK.pdfFor = b.id;
+      if (!b.pages || b.pages !== BK.pdf.numPages) { b.pages = BK.pdf.numPages; bkTouch(b); }
+      return BK.pdf;
+    }
+    let bkRenderTask = null;
+    async function bkRenderPage(canvas, n) {
+      if (!BK.pdf || !canvas) return;
+      n = Math.min(Math.max(1, n), BK.pdf.numPages);
+      BK.page = n;
+      const page = await BK.pdf.getPage(n);
+      const wrap = canvas.parentElement, w = Math.max(280, wrap.clientWidth - 2);
+      const base = page.getViewport({ scale: 1 }), scale = w / base.width * BK.zoom, dpr = Math.min(2, window.devicePixelRatio || 1);
+      const vp = page.getViewport({ scale: scale * dpr });
+      if (bkRenderTask) try { bkRenderTask.cancel(); } catch {}
+      canvas.width = vp.width; canvas.height = vp.height; canvas.style.width = (vp.width / dpr) + 'px';
+      bkRenderTask = page.render({ canvasContext: canvas.getContext('2d'), viewport: vp });
+      try { await bkRenderTask.promise; } catch {}
+      const lab = document.getElementById('bk-pg'); if (lab) lab.value = n;
+    }
+    function bkViewerHTML(label) {
+      return `<div class="bk-viewer"><div class="bk-vbar"><button class="btn btn-outline btn-sm" type="button" data-pv="-1" aria-label="Trang trước">${ic('chevron-left', 'sm')}</button><span class="bk-pgwrap"><input id="bk-pg" type="number" min="1" inputmode="numeric" aria-label="Số trang"><span class="muted">/ ${BK.pdf ? BK.pdf.numPages : '…'}</span></span><button class="btn btn-outline btn-sm" type="button" data-pv="1" aria-label="Trang sau">${ic('chevron-right', 'sm')}</button><span style="flex:1"></span>${label ? `<span class="muted bk-vlabel">${label}</span>` : ''}<button class="btn btn-outline btn-sm" type="button" data-zm="-1" aria-label="Thu nhỏ">${ic('zoom-out', 'sm')}</button><button class="btn btn-outline btn-sm" type="button" data-zm="1" aria-label="Phóng to">${ic('zoom-in', 'sm')}</button></div><div class="bk-canvas-wrap"><canvas id="bk-canvas"></canvas></div></div>`;
+    }
+    function bkBindViewer(root) {
+      const cv = root.querySelector('#bk-canvas');
+      root.querySelectorAll('[data-pv]').forEach(x => x.onclick = () => bkRenderPage(cv, BK.page + +x.dataset.pv));
+      root.querySelectorAll('[data-zm]').forEach(x => x.onclick = () => { BK.zoom = Math.min(2.5, Math.max(0.6, BK.zoom + (+x.dataset.zm) * 0.2)); bkRenderPage(cv, BK.page); });
+      const pg = root.querySelector('#bk-pg'); if (pg) pg.onchange = () => bkRenderPage(cv, +pg.value || 1);
+    }
+
+    /* Đáp án: mỗi dòng một câu; chấp nhận "1 A", "1. A", "1) A"; nhiều đáp án đúng cách nhau bởi "/" */
+    function bkParseKey(text) {
+      const out = [];
+      String(text || '').split(/\r?\n/).forEach(line => {
+        const t = line.trim(); if (!t) return;
+        const m = t.match(/^(\d{1,2})\s*[.):\-]?\s+(.+)$/);
+        if (m && +m[1] >= 1 && +m[1] <= 40) out[+m[1] - 1] = m[2].trim(); else out.push(t);
+      });
+      return Array.from({ length: 40 }, (_, i) => out[i] || '');
+    }
+    const bkKeyText = key => (key || []).map((k, i) => k ? `${i + 1} ${k}` : '').filter(Boolean).join('\n');
+    const bkNorm = s => String(s ?? '').toLowerCase().replace(/[’']/g, "'").replace(/[.,;!?"]+$/g, '').replace(/\s+/g, ' ').trim();
+    function bkMatch(ans, key) {
+      const a = bkNorm(ans); if (!a || !key) return false;
+      const alts = String(key).split('/').map(x => x.trim()).filter(Boolean);
+      return alts.some(k => {
+        const full = bkNorm(k.replace(/[()]/g, '')), bare = bkNorm(k.replace(/\([^)]*\)/g, ' '));
+        const t = { t: 'true', true: 'true', f: 'false', false: 'false', ng: 'not given', 'not given': 'not given', y: 'yes', yes: 'yes', n: 'no', no: 'no' };
+        const fix = x => t[x] || x;
+        return fix(a) === fix(full) || fix(a) === fix(bare);
+      });
+    }
+
+    function renderBooks() {
+      const root = document.getElementById('books-root'); if (!root) return;
+      if (BK.view === 'setup' && bkBook(BK.bookId)) return renderBookSetup(root);
+      if (BK.view === 'work' && bkBook(BK.bookId)) return renderBookWork(root);
+      BK.view = 'lib'; bkStopTimer();
+      const books = bkBooks();
+      const logged = !!(sb && authUser);
+      root.innerHTML = `<div class="card bk-intro"><span class="ic-box navy">${ic('lock', 'sm')}</span><div style="min-width:0;flex:1;"><strong>Sách của tôi</strong><p class="muted" style="font-size:13px;margin-top:2px;">Mở file PDF sách bạn đang có (ví dụ Cambridge IELTS) để làm đề có đồng hồ, phiếu trả lời và chấm điểm. Sách chỉ mở được trên tài khoản của bạn: không ai khác xem được và web không chia sẻ file này.</p>
+          <div class="bk-add"><label class="btn btn-primary btn-sm" for="bk-file">${ic('upload', 'sm')} Mở PDF từ máy</label><input id="bk-file" type="file" accept="application/pdf,.pdf" hidden>
+          <label class="bk-check ${logged ? '' : 'off'}"><input type="checkbox" id="bk-cloud" ${logged ? 'checked' : 'disabled'}> Lưu vào tài khoản (chỉ mình bạn mở được)${logged ? '' : ' · cần đăng nhập'}</label></div></div></div>
+        ${books.length ? `<div class="bk-list">${books.map(bkCard).join('')}</div>` : `<div class="empty-state" style="margin-top:14px;">${ic('library', 'lg')}<strong>Chưa có sách nào</strong><span>Bấm “Mở PDF từ máy” và chọn file sách. Sau đó nhập trang và đáp án cho từng Test.</span></div>`}`;
+      root.querySelector('#bk-file').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) bkAddBook(f, root.querySelector('#bk-cloud').checked); };
+      root.querySelectorAll('[data-bk-setup]').forEach(x => x.onclick = () => { BK.bookId = x.dataset.bkSetup; BK.view = 'setup'; BK.test = 0; renderBooks(); });
+      root.querySelectorAll('[data-bk-del]').forEach(x => x.onclick = () => bkDelete(x.dataset.bkDel));
+      root.querySelectorAll('[data-bk-relink]').forEach(x => x.onclick = () => bkRelink(x.dataset.bkRelink));
+      root.querySelectorAll('[data-bk-up]').forEach(x => x.onclick = () => bkUploadCloud(x.dataset.bkUp));
+      root.querySelectorAll('[data-bk-go]').forEach(x => x.onclick = () => { const [id, n, sk] = x.dataset.bkGo.split('|'); bkStartTest(id, +n, sk); });
+      bkMarkLocal(books);
+    }
+    function bkCard(b) {
+      const tile = (t, sk) => { const c = t[sk] || {}, ready = c.key && c.key.filter(Boolean).length >= 10 && c.from; const r = state.testResults[bkKey(b, t.n, sk)];
+        return `<button class="bk-tile ${ready ? '' : 'todo'}" type="button" ${ready ? `data-bk-go="${b.id}|${t.n}|${sk}"` : `data-bk-setup="${b.id}"`}><span class="bk-tl">${ic(sk === 'listening' ? 'headphones' : 'book-open', 'sm')} Test ${t.n} · ${sk === 'listening' ? 'Nghe' : 'Đọc'}</span><span class="bk-ts">${r ? `${r.score}/${r.total}${r.band != null ? ' · ' + r.band.toFixed(1) : ''}` : ready ? 'Làm bài' : 'Cần thiết lập'}</span></button>`; };
+      return `<article class="card bk-card"><div class="bk-head"><span class="ic-box">${ic('book-marked', 'sm')}</span><div style="min-width:0;flex:1;"><h3 class="bk-title">${esc(b.title)}</h3><div class="muted" style="font-size:12.5px;">${b.pages ? b.pages + ' trang · ' : ''}<span data-bk-loc="${b.id}">${b.cloudPath ? ic('cloud', 'sm') + ' Trong tài khoản' : ic('hard-drive', 'sm') + ' Chỉ trên máy này'}</span></div></div>
+        <button class="btn btn-outline btn-sm" type="button" data-bk-setup="${b.id}">${ic('settings', 'sm')} Thiết lập</button></div>
+        <div class="bk-tiles">${(b.tests || []).map(t => tile(t, 'listening') + tile(t, 'reading')).join('')}</div>
+        <div class="bk-foot"><button class="link-btn" type="button" data-bk-relink="${b.id}">${ic('file-up', 'sm')} Mở lại file</button>${!b.cloudPath && sb && authUser ? `<button class="link-btn" type="button" data-bk-up="${b.id}">${ic('cloud', 'sm')} Lưu vào tài khoản</button>` : ''}<button class="link-btn danger" type="button" data-bk-del="${b.id}">${ic('trash-2', 'sm')} Xóa sách</button></div></article>`;
+    }
+    async function bkMarkLocal(books) {
+      for (const b of books) { const has = await bkGet(b.id).catch(() => null); const el = document.querySelector(`[data-bk-loc="${b.id}"]`); if (el && !has && !b.cloudPath) el.innerHTML = `${ic('circle-alert', 'sm')} Máy này chưa có file · bấm “Mở lại file”`; else if (el && has && b.cloudPath) el.innerHTML = `${ic('cloud', 'sm')} Trong tài khoản · đã có trên máy này`; }
+    }
+    async function bkAddBook(file, toCloud) {
+      if (!/pdf$/i.test(file.type) && !/\.pdf$/i.test(file.name)) return toast('Hãy chọn file PDF.');
+      if (file.size > 50 * 1024 * 1024 && toCloud) { toast('File lớn hơn 50 MB nên chỉ lưu trên máy này.'); toCloud = false; }
+      const id = 'b' + Date.now().toString(36);
+      const title = file.name.replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ').trim() || 'Sách của tôi';
+      try { await bkPut(id, file); } catch { return toast('Trình duyệt không cho lưu file (bộ nhớ đầy hoặc chế độ ẩn danh).'); }
+      const b = { id, title, exam: 'ielts', size: file.size, pages: 0, cloudPath: null, addedAt: Date.now(), updatedAt: Date.now(), tests: [1, 2, 3, 4].map(bkNewTest) };
+      state.myBooks = [...(state.myBooks || []), b]; saveState();
+      toast('Đã mở sách trên máy này.');
+      BK.bookId = id; BK.view = 'setup'; BK.test = 0; renderBooks();
+      if (toCloud) bkUploadCloud(id);
+    }
+    async function bkUploadCloud(id) {
+      const b = bkBook(id); if (!b || !sb || !authUser) return toast('Cần đăng nhập để lưu vào tài khoản.');
+      const blob = await bkGet(id).catch(() => null); if (!blob) return toast('Máy này chưa có file sách để tải lên.');
+      if (blob.size > 50 * 1024 * 1024) return toast('File lớn hơn 50 MB, không lưu vào tài khoản được.');
+      toast('Đang lưu sách vào tài khoản…');
+      const path = `${authUser.id}/${id}.pdf`;
+      const { error } = await sb.storage.from(BK_BUCKET).upload(path, blob, { upsert: true, contentType: 'application/pdf' });
+      if (error) return toast('Chưa lưu được: ' + error.message);
+      b.cloudPath = path; bkTouch(b); toast('Đã lưu. Đăng nhập trên máy khác là mở được sách này.');
+      if (BK.view === 'lib') renderBooks();
+    }
+    function bkRelink(id) {
+      const inp = document.createElement('input'); inp.type = 'file'; inp.accept = 'application/pdf,.pdf';
+      inp.onchange = async () => { const f = inp.files[0]; if (!f) return; await bkPut(id, f).catch(() => {}); if (BK.pdfFor === id) { BK.pdf = null; BK.pdfFor = null; } toast('Đã gắn lại file sách trên máy này.'); renderBooks(); };
+      inp.click();
+    }
+    async function bkDelete(id) {
+      const b = bkBook(id); if (!b) return;
+      if (!confirm(`Xóa “${b.title}” khỏi Sách của tôi?\nFile trên máy này${b.cloudPath ? ' và bản trong tài khoản' : ''} sẽ bị xóa và không khôi phục được. Kết quả các bài đã làm vẫn giữ trong Nhật ký.`)) return;
+      await bkDel(id); await bkDel(id + ':audio');
+      (b.tests || []).forEach(t => bkDel(`${id}:t${t.n}:audio`));
+      if (b.cloudPath && sb && authUser) { const { error } = await sb.storage.from(BK_BUCKET).remove([b.cloudPath]); if (error) toast('Chưa xóa được bản trong tài khoản: ' + error.message); }
+      Object.assign(b, { deleted: true, tests: [], cloudPath: null, updatedAt: Date.now() }); saveState();
+      if (BK.pdfFor === id) { BK.pdf = null; BK.pdfFor = null; }
+      toast('Đã xóa sách.'); renderBooks();
+    }
+
+    async function renderBookSetup(root) {
+      const b = bkBook(BK.bookId); bkStopTimer();
+      if (!b.tests || !b.tests.length) b.tests = [bkNewTest(1)];
+      const t = b.tests[BK.test] || b.tests[0];
+      const fld = sk => { const c = t[sk]; const cnt = (c.key || []).filter(Boolean).length;
+        return `<div class="bk-sk"><h4>${ic(sk === 'listening' ? 'headphones' : 'book-open', 'sm')} ${sk === 'listening' ? 'Listening' : 'Reading'} <span class="muted" style="font-weight:500;font-size:12.5px;">· ${BK_MIN[sk]} phút</span></h4>
+          <div class="bk-range"><label>Từ trang<input type="number" min="1" inputmode="numeric" data-f="${sk}.from" value="${esc(c.from)}"></label><label>đến trang<input type="number" min="1" inputmode="numeric" data-f="${sk}.to" value="${esc(c.to)}"></label><button class="btn btn-outline btn-sm" type="button" data-here="${sk}">Lấy trang đang xem</button></div>
+          <label class="bk-keylab">Đáp án 1–40 <span class="muted" data-cnt="${sk}">(${cnt}/40)</span><textarea rows="6" data-f="${sk}.key" placeholder="Mỗi dòng một câu, ví dụ:\n1 Jamieson\n2 (the) bridge\n3 B\n4 TRUE\nNhiều đáp án đúng: 5 12 / twelve">${esc(bkKeyText(c.key))}</textarea></label>
+          ${sk === 'listening' ? `<div class="bk-audio"><label class="btn btn-soft btn-sm" for="bk-aud">${ic('music', 'sm')} Chọn file nghe của Test ${t.n}</label><input id="bk-aud" type="file" accept="audio/*" hidden><span class="muted" id="bk-aud-st" style="font-size:12.5px;">Đang kiểm tra…</span></div>` : ''}</div>`; };
+      root.innerHTML = `<div class="bk-top"><button class="btn btn-ghost btn-sm" type="button" id="bk-back">${ic('chevron-left', 'sm')} Sách của tôi</button><input class="bk-name" id="bk-name" value="${esc(b.title)}" aria-label="Tên sách"><select id="bk-exam" class="bk-exam" aria-label="Loại sách"><option value="ielts" ${b.exam !== 'cambridge' ? 'selected' : ''}>IELTS</option><option value="cambridge" ${b.exam === 'cambridge' ? 'selected' : ''}>Cambridge</option></select></div>
+        <div class="bk-split"><div class="bk-left" id="bk-left"><div class="card-soft bk-loading">Đang mở sách…</div></div>
+        <div class="card bk-right"><div class="pill-bar" id="bk-tests">${b.tests.map((x, i) => `<button class="filter-pill ${i === BK.test ? 'active' : ''}" data-ti="${i}">Test ${x.n}</button>`).join('')}<button class="filter-pill" id="bk-addt" aria-label="Thêm Test">${ic('plus', 'sm')}</button></div>
+          <p class="muted" style="font-size:12.5px;margin:8px 0 12px;">Lật sách bên trái tới trang đề, bấm “Lấy trang đang xem”. Đáp án thường ở cuối sách: mở trang đáp án rồi gõ sang ô bên dưới. Dữ liệu này chỉ lưu trong tài khoản của bạn.</p>
+          ${fld('listening')}${fld('reading')}
+          <div class="bk-actions"><button class="btn btn-primary btn-sm" type="button" id="bk-save">${ic('check', 'sm')} Lưu thiết lập</button>${b.tests.length > 1 ? `<button class="link-btn danger" type="button" id="bk-rmt">${ic('trash-2', 'sm')} Bỏ Test ${t.n}</button>` : ''}</div></div></div>`;
+      root.querySelector('#bk-back').onclick = () => { bkSaveSetup(b, t, root, true); BK.view = 'lib'; renderBooks(); };
+      root.querySelector('#bk-name').onchange = e => { b.title = e.target.value.trim() || b.title; bkTouch(b); };
+      root.querySelector('#bk-exam').onchange = e => { b.exam = e.target.value; bkTouch(b); };
+      root.querySelectorAll('[data-ti]').forEach(x => x.onclick = () => { bkSaveSetup(b, t, root, true); BK.test = +x.dataset.ti; renderBooks(); });
+      root.querySelector('#bk-addt').onclick = () => { bkSaveSetup(b, t, root, true); b.tests.push(bkNewTest(Math.max(...b.tests.map(x => x.n)) + 1)); BK.test = b.tests.length - 1; bkTouch(b); renderBooks(); };
+      const rm = root.querySelector('#bk-rmt'); if (rm) rm.onclick = () => { if (!confirm(`Bỏ thiết lập Test ${t.n}?`)) return; b.tests.splice(BK.test, 1); BK.test = 0; bkTouch(b); renderBooks(); };
+      root.querySelector('#bk-save').onclick = () => { bkSaveSetup(b, t, root); };
+      root.querySelectorAll('textarea[data-f]').forEach(ta => ta.oninput = () => { const sk = ta.dataset.f.split('.')[0]; root.querySelector(`[data-cnt="${sk}"]`).textContent = `(${bkParseKey(ta.value).filter(Boolean).length}/40)`; });
+      root.querySelectorAll('[data-here]').forEach(x => x.onclick = () => { if (!BK.pdf) return toast('Sách chưa mở xong.'); const sk = x.dataset.here, from = root.querySelector(`[data-f="${sk}.from"]`), to = root.querySelector(`[data-f="${sk}.to"]`); if (!from.value) from.value = BK.page; else to.value = BK.page; toast(!to.value ? `Đã lấy trang ${BK.page} làm trang đầu. Lật tới trang cuối rồi bấm lần nữa.` : `Trang ${from.value}–${to.value}.`); });
+      const aud = root.querySelector('#bk-aud');
+      if (aud) {
+        const st = root.querySelector('#bk-aud-st'), ak = `${b.id}:t${t.n}:audio`;
+        bkGet(ak).then(x => { st.textContent = x ? `Đã có file nghe trên máy này (${(x.size / 1048576).toFixed(1)} MB).` : 'Chưa có. Không có file nghe vẫn làm được nếu bạn mở audio ở nơi khác.'; }).catch(() => { st.textContent = ''; });
+        aud.onchange = async () => { const f = aud.files[0]; if (!f) return; try { await bkPut(ak, f); st.textContent = `Đã gắn “${f.name}” (chỉ trên máy này).`; } catch { toast('Không lưu được file nghe.'); } };
+      }
+      const left = root.querySelector('#bk-left');
+      try {
+        await bkOpenPdf(b);
+        if (!document.body.contains(left)) return;
+        left.innerHTML = bkViewerHTML('');
+        bkBindViewer(left);
+        await bkRenderPage(left.querySelector('#bk-canvas'), BK.pdfFor === b.id && BK.page ? BK.page : 1);
+      } catch (e) { left.innerHTML = `<div class="empty-state">${ic('circle-alert', 'lg')}<strong>Chưa mở được sách</strong><span>${esc(e.message)}</span><button class="btn btn-primary btn-sm" type="button" id="bk-rl">${ic('file-up', 'sm')} Mở lại file</button></div>`; left.querySelector('#bk-rl').onclick = () => bkRelink(b.id); }
+    }
+    function bkSaveSetup(b, t, root, quiet) {
+      let changed = false;
+      root.querySelectorAll('[data-f]').forEach(el => {
+        const [sk, f] = el.dataset.f.split('.'); const v = f === 'key' ? bkParseKey(el.value) : (el.value ? Math.max(1, parseInt(el.value, 10) || 1) : '');
+        if (JSON.stringify(t[sk][f]) !== JSON.stringify(v)) { t[sk][f] = v; changed = true; }
+      });
+      ['listening', 'reading'].forEach(sk => { const c = t[sk]; if (c.from && c.to && +c.to < +c.from) [c.from, c.to] = [c.to, c.from]; if (c.from && !c.to) c.to = c.from; });
+      if (changed) bkTouch(b);
+      if (!quiet) toast(changed ? 'Đã lưu thiết lập.' : 'Không có gì thay đổi.');
+    }
+
+    function bkStopTimer() { if (BK.timer) { clearInterval(BK.timer); BK.timer = null; } if (BK.audioUrl) { URL.revokeObjectURL(BK.audioUrl); BK.audioUrl = null; } }
+    function bkStartTest(id, n, sk) {
+      const b = bkBook(id), t = b && b.tests.find(x => x.n === n); if (!t) return;
+      BK.lastResult = null;
+      Object.assign(BK, { view: 'work', bookId: id, test: b.tests.indexOf(t), skill: sk, submitted: false, mobPane: 'book', left: BK_MIN[sk] * 60, start: Date.now() });
+      let draft = null; try { draft = JSON.parse(localStorage.getItem('c1_bookdraft_' + bkKey(b, n, sk)) || 'null'); } catch {}
+      BK.answers = Array.isArray(draft) ? draft : Array(40).fill('');
+      renderBooks();
+    }
+    async function renderBookWork(root) {
+      const b = bkBook(BK.bookId), t = b.tests[BK.test], sk = BK.skill, c = t[sk];
+      bkStopTimer();
+      const from = +c.from || 1, to = +c.to || from;
+      root.innerHTML = `<div class="bk-top"><button class="btn btn-ghost btn-sm" type="button" id="bk-back">${ic('chevron-left', 'sm')} Thoát</button><div style="min-width:0;flex:1;"><strong class="bk-wt">${esc(b.title)} · Test ${t.n} · ${sk === 'listening' ? 'Listening' : 'Reading'}</strong></div><span class="bk-clock" id="bk-clock">${ic('timer', 'sm')} <b>--:--</b></span></div>
+        <div class="seg bk-mob" role="tablist"><button type="button" data-mp="book" class="${BK.mobPane === 'book' ? 'active' : ''}">${ic('book-open', 'sm')} Sách</button><button type="button" data-mp="sheet" class="${BK.mobPane === 'sheet' ? 'active' : ''}">${ic('list', 'sm')} Phiếu (<span id="bk-cnt">0</span>/40)</button></div>
+        <div class="bk-split work mp-${BK.mobPane}" id="bk-split"><div class="bk-left" id="bk-left"><div class="card-soft bk-loading">Đang mở sách…</div></div>
+        <div class="card bk-right"><div id="bk-result"></div><div id="bk-audio-slot"></div><div class="bk-sheet" id="bk-sheet">${BK.answers.map((a, i) => `<label class="bk-q" data-q="${i}"><span>${i + 1}</span><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-qi="${i}" value="${esc(a)}" ${BK.submitted ? 'disabled' : ''}><em data-qf="${i}"></em></label>`).join('')}</div>
+          <div class="bk-actions"><button class="btn btn-primary" type="button" id="bk-submit">${ic('check', 'sm')} Nộp bài</button><span class="muted" style="font-size:12px;">Bài đang làm tự lưu nháp trên máy này.</span></div></div></div>`;
+      const cnt = () => { const n = BK.answers.filter(x => String(x).trim()).length; const e = root.querySelector('#bk-cnt'); if (e) e.textContent = n; return n; };
+      cnt();
+      root.querySelector('#bk-back').onclick = () => { if (!BK.submitted && cnt() && !confirm('Thoát bài đang làm? Câu trả lời vẫn được lưu nháp trên máy này.')) return; bkStopTimer(); BK.view = 'lib'; renderBooks(); };
+      root.querySelectorAll('[data-mp]').forEach(x => x.onclick = () => { BK.mobPane = x.dataset.mp; root.querySelectorAll('[data-mp]').forEach(y => y.classList.toggle('active', y === x)); const sp = root.querySelector('#bk-split'); sp.classList.remove('mp-book', 'mp-sheet'); sp.classList.add('mp-' + BK.mobPane); if (BK.mobPane === 'book' && BK.pdf) bkRenderPage(root.querySelector('#bk-canvas'), BK.page); });
+      root.querySelectorAll('[data-qi]').forEach(inp => {
+        inp.oninput = () => { BK.answers[+inp.dataset.qi] = inp.value; cnt(); try { localStorage.setItem('c1_bookdraft_' + bkKey(b, t.n, sk), JSON.stringify(BK.answers)); } catch {} };
+        inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const nx = root.querySelector(`[data-qi="${+inp.dataset.qi + 1}"]`); if (nx) nx.focus(); } };
+      });
+      root.querySelector('#bk-submit').onclick = () => bkSubmit(b, t, sk, root);
+      if (BK.submitted) root.querySelector('#bk-submit').style.display = 'none';
+      // Đồng hồ đếm ngược
+      const clock = root.querySelector('#bk-clock b');
+      const tick = () => { const s = Math.max(0, BK.left); clock.textContent = `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; root.querySelector('#bk-clock').classList.toggle('warn', s <= 300); };
+      tick();
+      if (!BK.submitted) BK.timer = setInterval(() => { BK.left--; tick(); if (BK.left === 0) { bkStopTimer(); toast('Hết giờ! Bạn có thể nộp bài ngay.'); } }, 1000);
+      // File nghe (chỉ trên máy này)
+      if (sk === 'listening') {
+        const slot = root.querySelector('#bk-audio-slot'), ak = `${b.id}:t${t.n}:audio`;
+        const show = blob => { if (BK.audioUrl) URL.revokeObjectURL(BK.audioUrl); BK.audioUrl = URL.createObjectURL(blob); slot.innerHTML = `<audio controls preload="metadata" src="${BK.audioUrl}" style="width:100%;margin-bottom:12px;"></audio>`; };
+        const pick = () => { slot.innerHTML = `<div class="bk-audio" style="margin-bottom:12px;"><label class="btn btn-soft btn-sm" for="bk-aud2">${ic('music', 'sm')} Chọn file nghe</label><input id="bk-aud2" type="file" accept="audio/*" hidden><span class="muted" style="font-size:12.5px;">Hoặc mở audio của sách ở ứng dụng khác.</span></div>`; slot.querySelector('#bk-aud2').onchange = async e => { const f = e.target.files[0]; if (!f) return; bkPut(ak, f).catch(() => {}); show(f); }; };
+        bkGet(ak).then(x => x ? show(x) : pick()).catch(pick);
+      }
+      const left = root.querySelector('#bk-left');
+      try {
+        await bkOpenPdf(b);
+        if (!document.body.contains(left)) return;
+        left.innerHTML = bkViewerHTML(`Đề: trang ${from}${to > from ? '–' + to : ''}`);
+        bkBindViewer(left);
+        await bkRenderPage(left.querySelector('#bk-canvas'), from);
+      } catch (e) { left.innerHTML = `<div class="empty-state">${ic('circle-alert', 'lg')}<strong>Chưa mở được sách</strong><span>${esc(e.message)}</span><button class="btn btn-primary btn-sm" type="button" id="bk-rl">${ic('file-up', 'sm')} Mở lại file</button></div>`; left.querySelector('#bk-rl').onclick = () => bkRelink(b.id); }
+      if (BK.submitted && BK.lastResult) bkShowResult(root, BK.lastResult, b, t, sk);
+    }
+    function bkSubmit(b, t, sk, root) {
+      if (BK.submitted) return;
+      const key = t[sk].key || [], valid = key.map((k, i) => k ? i : -1).filter(i => i >= 0);
+      const answered = BK.answers.filter(x => String(x).trim()).length;
+      if (!answered && !confirm('Bạn chưa trả lời câu nào. Vẫn nộp để xem đáp án?\n(Bài trống không được cộng XP, không ghi vào Sổ lỗi.)')) return;
+      if (answered && answered < valid.length && !confirm(`Bạn đã trả lời ${answered}/${valid.length} câu. Nộp bài bây giờ?`)) return;
+      BK.submitted = true; bkStopTimer();
+      let score = 0; const wrong = [];
+      valid.forEach(i => {
+        const a = BK.answers[i], ok = bkMatch(a, key[i]), blank = !String(a || '').trim();
+        if (ok) score++; else if (!blank) wrong.push({ i, a, k: key[i] });
+        const row = root.querySelector(`[data-q="${i}"]`); if (row) { row.classList.add(ok ? 'ok' : 'bad'); row.querySelector('em').textContent = ok ? '' : key[i]; }
+      });
+      root.querySelectorAll('[data-qi]').forEach(x => x.disabled = true);
+      const total = valid.length || 40;
+      const enough = answered >= Math.ceil(total * 0.7);
+      const band = total === 40 && b.exam !== 'cambridge' ? bandFrom(sk === 'listening' ? IELTS_L : IELTS_R, score, 40) : null;
+      const pct = Math.round(score / total * 100);
+      const rk = bkKey(b, t.n, sk);
+      state.testResults[rk] = { score, total, band: enough ? band : null, pct, answered, date: new Date().toISOString(), book: b.title };
+      state.dailyMinutesDone += Math.min(180, Math.round((Date.now() - BK.start) / 60000));
+      // Ghi câu sai vào Sổ lỗi
+      state.errorLogs = state.errorLogs || [];
+      const have = new Set(state.errorLogs.map(e => e.src).filter(Boolean)); let n = 0;
+      wrong.forEach(w => { const src = `${rk}:${w.i + 1}`; if (have.has(src)) return; state.errorLogs.unshift({ id: Date.now() + n, src, skill: sk === 'listening' ? 'Listening' : 'Reading', orig: `${b.title} · Test ${t.n} · Câu ${w.i + 1} — bạn ghi: "${w.a}"`, fix: `Đáp án: ${w.k}`, cause: 'Từ Sách của tôi', resolved: false }); n++; });
+      try { localStorage.removeItem('c1_bookdraft_' + rk); } catch {}
+      saveState(); renderAllSummary(); if (n) renderErrors();
+      if (answered) addXP(Math.max(3, Math.round(30 * answered / total)), 'Hoàn thành đề trong sách');
+      if (n) toast(`Đã ghi ${n} câu sai vào Sổ lỗi.`);
+      BK.lastResult = { score, total, band, enough, pct, answered };
+      root.querySelector('#bk-submit').style.display = 'none';
+      bkShowResult(root, BK.lastResult, b, t, sk);
+      if (BK.mobPane !== 'sheet') root.querySelector('[data-mp="sheet"]').click();
+      const rr = root.querySelector('#bk-result'); if (rr) rr.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function bkShowResult(root, r, b, t, sk) {
+      const el = root.querySelector('#bk-result'); if (!el) return;
+      el.innerHTML = `<div class="bk-res"><h3>Kết quả: ${r.score}/${r.total} (${r.pct}%)${r.band != null && r.enough ? ` · Band ước tính <span style="color:var(--primary);">${r.band.toFixed(1)}</span>` : ''}</h3>
+        <p class="muted" style="font-size:12.5px;margin-top:4px;">${r.band != null ? 'Quy đổi theo bảng điểm thô → band thường dùng cho IELTS Academic, chỉ để tham khảo.' : 'Hiển thị tỉ lệ đúng để theo dõi tiến bộ.'} Câu sai có đáp án ghi đỏ ngay dưới ô.${r.band != null && !r.enough ? ' Cần trả lời ít nhất 70% số câu thì mới cập nhật band vào hồ sơ.' : ''}</p>
+        <div class="bk-actions">${r.band != null && r.enough ? `<button class="btn btn-soft btn-sm" type="button" id="bk-push">Cập nhật band ${sk === 'listening' ? 'Listening' : 'Reading'} vào hồ sơ</button>` : ''}<button class="btn btn-outline btn-sm" type="button" id="bk-again">${ic('rotate-ccw', 'sm')} Làm lại</button></div></div>`;
+      const p = el.querySelector('#bk-push'); if (p) p.onclick = () => { state.profile.skills[sk === 'listening' ? 'L' : 'R'] = r.band; recordBands(`Sách của tôi: ${b.title} · Test ${t.n}`); saveState(); updateCountdown(); renderAllSummary(); toast('Đã cập nhật hồ sơ!'); p.disabled = true; };
+      el.querySelector('#bk-again').onclick = () => { BK.lastResult = null; try { localStorage.removeItem('c1_bookdraft_' + bkKey(b, t.n, sk)); } catch {} bkStartTest(b.id, t.n, sk); };
+    }
+    window.addEventListener('resize', () => { if ((BK.view === 'setup' || BK.view === 'work') && BK.pdf) { clearTimeout(window._bkRs); window._bkRs = setTimeout(() => bkRenderPage(document.getElementById('bk-canvas'), BK.page), 200); } });
 
     function bootGate() {
       renderLevelCard();
