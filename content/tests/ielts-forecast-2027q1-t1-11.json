@@ -1,0 +1,83 @@
+{
+ "id": "ielts-forecast-2027q1-t1-11",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Making soft cheese",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The diagram below shows the process of making soft cheese.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — the stages in making soft cheese.",
+      "vi": "Mở bài: diễn đạt lại — các bước làm phô mai mềm."
+     },
+     {
+      "en": "Overview: five stages from mixing milk and water to separating cheese and waste water; alternating cooling and heating; liquid becomes thick.",
+      "vi": "Tổng quan: năm bước từ trộn sữa với nước đến tách phô mai và nước thải; làm lạnh và đun xen kẽ; chất lỏng đặc dần."
+     },
+     {
+      "en": "Body 1: mixing → cooling 5°C / 2 h → salt + fermentation 35°C / 6 h.",
+      "vi": "Thân bài 1: trộn → làm lạnh 5°C / 2 giờ → thêm muối + lên men 35°C / 6 giờ."
+     },
+     {
+      "en": "Body 2: evaporation 100°C / 8 h (steam out, thicker) → cooling 5°C / 6 h → filter: soft cheese vs waste water.",
+      "vi": "Thân bài 2: bay hơi 100°C / 8 giờ (hơi nước thoát ra, đặc hơn) → làm lạnh 5°C / 6 giờ → lọc: phô mai mềm và nước thải."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The flow chart shows the stages involved in making soft cheese.\n\nOverall, there are five main stages, beginning with the mixing of milk and water and ending with the separation of soft cheese from waste water. Throughout the process, the mixture is alternately cooled and heated, and it gradually changes from a liquid into a thick liquid.\n\nAt the start, milk and water are combined and stirred together. The mixture is then cooled to 5°C for two hours while being stirred continuously. Next, salt is added, and the liquid is heated to 35°C and kept at that temperature for six hours so that it can ferment.\n\nAfter fermentation, the mixture enters the evaporation stage, in which it is heated to 100°C for eight hours. As a result, water escapes in the form of steam, and the remaining liquid becomes noticeably thicker.\n\nIn the final stage, the thick liquid is cooled to 5°C for six hours and then filtered. The solid soft cheese, which is the finished product, is collected at the top, while the waste water is drained away through a filter at the bottom.",
+    "notes": {
+     "en": "All temperatures and durations reported accurately; cause–effect language (*as a result, so that*) explains why steps happen; paragraphing follows the cooling–heating sequence; about 185 words.",
+     "vi": "Báo cáo chính xác mọi nhiệt độ và thời gian; dùng ngôn ngữ nhân quả (*as a result, so that*) để giải thích từng bước; chia đoạn theo chuỗi làm lạnh – đun nóng; khoảng 185 từ."
+    },
+    "charts": [
+     {
+      "type": "flow",
+      "title": "Making soft cheese",
+      "steps": [
+       {
+        "t": "Mixing",
+        "note": "water + milk, stirred"
+       },
+       {
+        "t": "Cooling",
+        "note": "5°C for 2 hours, stirred"
+       },
+       {
+        "t": "Fermentation",
+        "note": "salt added · heated to 35°C for 6 hours"
+       },
+       {
+        "t": "Evaporation",
+        "note": "heated to 100°C for 8 hours · steam escapes · liquid becomes thick"
+       },
+       {
+        "t": "Cooling",
+        "note": "5°C for 6 hours"
+       }
+      ],
+      "branches": [
+       {
+        "title": "Filter (top)",
+        "steps": [
+         "Soft cheese"
+        ]
+       },
+       {
+        "title": "Filter (bottom)",
+        "steps": [
+         "Waste water"
+        ]
+       }
+      ],
+      "footnote": "Liquid → thick liquid · mix: stages 1–2 · heat: stages 3–4"
+     }
+    ]
+   }
+  ]
+ }
+}

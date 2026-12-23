@@ -1,0 +1,105 @@
+{
+ "id": "ielts-forecast-2027q1-t1-15",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Unemployment & emigration in Ireland 1988–2008",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The chart below shows the unemployment rate and the number of people leaving Ireland from 1988 to 2008.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: Ireland’s unemployment rate and the number of emigrants, 1988–2008.",
+      "vi": "Mở bài: tỷ lệ thất nghiệp và số người rời Ireland, 1988–2008."
+     },
+     {
+      "en": "Overview: both fell for most of the period; after 2004 they diverged — emigration rose sharply, unemployment stayed low.",
+      "vi": "Tổng quan: cả hai giảm trong phần lớn giai đoạn; sau 2004 tách hướng — di cư tăng mạnh, thất nghiệp vẫn thấp."
+     },
+     {
+      "en": "Body 1: 1988–1992 — 17% & 60,000 → 13% & 54,000 → 15% & 35,000.",
+      "vi": "Thân bài 1: 1988–1992 — 17% & 60.000 → 13% & 54.000 → 15% & 35.000."
+     },
+     {
+      "en": "Body 2: 1992–2004 steady fall to ~5% and ~27,000, then stable; 2004–2008 unemployment ~6%, emigration almost doubles to ~50,000.",
+      "vi": "Thân bài 2: 1992–2004 giảm đều xuống ~5% và ~27.000 rồi ổn định; 2004–2008 thất nghiệp ~6%, di cư gần gấp đôi lên ~50.000."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The chart illustrates the unemployment rate in Ireland and the number of people who left the country every two years between 1988 and 2008.\n\nOverall, both figures fell considerably for most of the period, suggesting a link between joblessness and emigration. However, while unemployment remained low after 2000, emigration rose sharply again in the final years.\n\nIn 1988, around 17% of the workforce was unemployed, and approximately 60,000 people left Ireland. Both figures dropped over the next two years, to 13% and 54,000 respectively. Unemployment then rose slightly to 15% in 1992, while emigration fell steeply to about 35,000.\n\nFrom 1992 to 2000, unemployment declined steadily to just over 5%, and the number of people leaving also continued to fall gradually, reaching about 27,000. For the following four years, both indicators remained broadly stable, with unemployment at roughly 5% and emigration at between 26,000 and 28,000.\n\nAfter 2004, however, the two trends diverged. Unemployment edged up only slightly, to about 6% in 2008, whereas the number of people leaving Ireland almost doubled, climbing to approximately 50,000 by the end of the period.",
+    "notes": {
+     "en": "Handles a dual-axis chart by reporting the two measures side by side; clearly marks the turning point (*after 2004, the two trends diverged*); careful hedging (*suggesting a link*); about 180 words. Note: the year range is 1988–2008 as shown on the chart.",
+     "vi": "Xử lý biểu đồ hai trục bằng cách báo cáo song song hai chỉ số; nêu rõ điểm chuyển (*after 2004, the two trends diverged*); diễn đạt thận trọng (*suggesting a link*); khoảng 180 từ. Lưu ý: giai đoạn là 1988–2008 theo trục năm của biểu đồ."
+    },
+    "charts": [
+     {
+      "type": "line",
+      "title": "Unemployment rate and people leaving Ireland, 1988–2008",
+      "unit": "Unemployment rate (%)",
+      "unit2": "People leaving",
+      "min": 0,
+      "max": 18,
+      "ticks": 9,
+      "min2": 0,
+      "max2": 72000,
+      "labels": [
+       "1988",
+       "1990",
+       "1992",
+       "1994",
+       "1996",
+       "1998",
+       "2000",
+       "2002",
+       "2004",
+       "2006",
+       "2008"
+      ],
+      "series": [
+       {
+        "name": "People leaving Ireland",
+        "axis": 2,
+        "area": true,
+        "values": [
+         60000,
+         54000,
+         35000,
+         36000,
+         30000,
+         29000,
+         27000,
+         26000,
+         27500,
+         39000,
+         50000
+        ],
+        "color": "#1F3A64"
+       },
+       {
+        "name": "Unemployment rate",
+        "values": [
+         16.8,
+         13,
+         15,
+         14,
+         11.6,
+         8,
+         5.2,
+         5.1,
+         5.1,
+         5.6,
+         6.1
+        ],
+        "dashed": true,
+        "color": "#E5C04A"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

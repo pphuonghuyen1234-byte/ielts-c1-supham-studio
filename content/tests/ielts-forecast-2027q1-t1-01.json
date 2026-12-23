@@ -1,0 +1,93 @@
+{
+ "id": "ielts-forecast-2027q1-t1-01",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Pineapples & pineapple products",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The diagram below shows the process of growing and preparing pineapples and pineapple products.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — how pineapples are grown and turned into three products.",
+      "vi": "Mở bài: diễn đạt lại — cách trồng dứa và chế biến thành ba sản phẩm."
+     },
+     {
+      "en": "Overview: two phases (12-month cultivation, then processing); fruit is sorted by size into three lines.",
+      "vi": "Tổng quan: hai giai đoạn (trồng 12 tháng rồi chế biến); quả được phân loại theo kích cỡ thành ba dây chuyền."
+     },
+     {
+      "en": "Body 1: cultivation — 26 cm spacing, 23–30°C, 7 months, ethylene, 5 more months, 30 cm / 2 kg.",
+      "vi": "Thân bài 1: giai đoạn trồng — cách nhau 26 cm, 23–30°C, 7 tháng, phun ethylene, thêm 5 tháng, cao 30 cm / nặng 2 kg."
+     },
+     {
+      "en": "Body 2: processing — small → juice, medium → canned, large → waxed, crated, exported. Use the passive voice and sequencers.",
+      "vi": "Thân bài 2: chế biến — nhỏ → nước ép, vừa → đóng hộp, lớn → phủ sáp, đóng thùng, xuất khẩu. Dùng câu bị động và từ nối trình tự."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The diagram illustrates how pineapples are grown and then turned into three different products: juice, canned fruit and fresh fruit for export.\n\nOverall, the process has two broad phases: a year-long period of cultivation in the field, followed by a processing stage in which the fruit is sorted by size and sent down one of three separate production lines.\n\nTo begin with, pineapple crowns are planted in rows 26 centimetres apart and left to grow in temperatures of between 23 and 30°C. After seven months, the young plants are sprayed with ethylene, which triggers flowering and fruit formation. They then need a further five months to mature, by which time each pineapple stands around 30 centimetres tall and weighs roughly 2 kilograms.\n\nOnce harvested, the fruit is washed and graded according to size. The smallest pineapples have their crowns cut off and their skins removed before being fed into an extractor to make juice. Medium-sized fruit undergoes the same initial preparation but is then sliced and cut into pieces to be canned. The largest pineapples, by contrast, receive minimal processing: they are simply coated in wax, packed into crates and shipped overseas.",
+    "notes": {
+     "en": "Clear two-phase overview; every stage and figure from the diagram is included; consistent passive voice (*are planted, is washed, are fed*); varied sequencers (*to begin with, once harvested, by contrast*); about 190 words.",
+     "vi": "Tổng quan rõ hai giai đoạn; đủ mọi bước và số liệu trong sơ đồ; dùng bị động nhất quán (*are planted, is washed, are fed*); từ nối trình tự đa dạng (*to begin with, once harvested, by contrast*); khoảng 190 từ."
+    },
+    "charts": [
+     {
+      "type": "flow",
+      "title": "Growing and preparing pineapples",
+      "steps": [
+       {
+        "t": "Crowns planted 26 cm apart",
+        "note": "temperature 23–30°C"
+       },
+       {
+        "t": "Plants grow for 7 months"
+       },
+       {
+        "t": "Sprayed with ethylene"
+       },
+       {
+        "t": "Grow for a further 5 months",
+        "note": "fruit about 30 cm tall, 2 kg"
+       },
+       {
+        "t": "Harvested, washed and sorted by size"
+       }
+      ],
+      "branches": [
+       {
+        "title": "Small fruit",
+        "steps": [
+         "Crown cut off",
+         "Skin peeled",
+         "Extractor",
+         "Juice"
+        ]
+       },
+       {
+        "title": "Medium fruit",
+        "steps": [
+         "Crown cut off",
+         "Skin peeled",
+         "Sliced / cut into pieces",
+         "Canned"
+        ]
+       },
+       {
+        "title": "Large fruit",
+        "steps": [
+         "Coated in wax",
+         "Packed in crates",
+         "Exported by ship"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

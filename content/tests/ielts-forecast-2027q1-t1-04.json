@@ -1,0 +1,78 @@
+{
+ "id": "ielts-forecast-2027q1-t1-04",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Women in the workforce & management",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The table below gives information on the percentage of women in the workforce and the proportion of female managers across five countries.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: compare women’s share of all jobs with their share of management in five countries.",
+      "vi": "Mở bài: so sánh tỷ lệ nữ trong lực lượng lao động với tỷ lệ nữ quản lý ở năm nước."
+     },
+     {
+      "en": "Overview: women under-represented in management everywhere except Australia; tiny gap in Australia and the US, huge gap in Sri Lanka and Japan.",
+      "vi": "Tổng quan: nữ quản lý thấp hơn ở mọi nước trừ Úc; chênh lệch rất nhỏ ở Úc và Mỹ, rất lớn ở Sri Lanka và Nhật."
+     },
+     {
+      "en": "Body 1: workforce figures — Japan 48%, US 46%, Australia 42%, Sri Lanka 41%, Egypt 20%.",
+      "vi": "Thân bài 1: tỷ lệ trong lực lượng lao động — Nhật 48%, Mỹ 46%, Úc 42%, Sri Lanka 41%, Ai Cập 20%."
+     },
+     {
+      "en": "Body 2: management — Australia 43% and US 43% vs Japan 17%, Sri Lanka 9%, Egypt 12%; stress the gaps.",
+      "vi": "Thân bài 2: quản lý — Úc 43% và Mỹ 43% so với Nhật 17%, Sri Lanka 9%, Ai Cập 12%; nhấn mạnh độ chênh."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The table compares the proportion of women in the workforce with the proportion of managers who are women in Australia, Egypt, Sri Lanka, Japan and the United States.\n\nOverall, in every country except Australia, women held a smaller share of management positions than of jobs in general. The gap was negligible in Australia and the US but very wide in Sri Lanka and Japan, while Egypt had the lowest female participation in the workforce.\n\nJapan had the highest share of women in its workforce, at 48%, followed by the US (46%), Australia (42%) and Sri Lanka (41%). Egypt lagged far behind, with women making up only a fifth of all workers.\n\nThe picture for management was very different. In Australia, women accounted for 43% of managers, actually one point more than their share of the workforce, and the US figure was the same at 43%. By contrast, only 17% of managers in Japan were women, despite women making up nearly half of its workforce. The disparity was even more striking in Sri Lanka, where women held just 9% of managerial roles compared with 41% of all jobs. In Egypt, the proportion fell from 20% of the workforce to 12% of managers.",
+    "notes": {
+     "en": "The key comparison (workforce vs management) drives the overview; figures are grouped rather than listed row by row; precise contrastive language (*by contrast, despite, even more striking*); about 200 words.",
+     "vi": "So sánh cốt lõi (lao động và quản lý) dẫn dắt phần tổng quan; số liệu được nhóm thay vì liệt kê từng dòng; ngôn ngữ đối chiếu chính xác (*by contrast, despite, even more striking*); khoảng 200 từ."
+    },
+    "charts": [
+     {
+      "type": "table",
+      "title": "Women in the workforce and in management (%)",
+      "columns": [
+       "Country",
+       "Women as % of workforce",
+       "Women as % of managers"
+      ],
+      "rows": [
+       [
+        "Australia",
+        42,
+        43
+       ],
+       [
+        "Egypt",
+        20,
+        12
+       ],
+       [
+        "Sri Lanka",
+        41,
+        9
+       ],
+       [
+        "Japan",
+        48,
+        17
+       ],
+       [
+        "United States",
+        46,
+        43
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "ielts-forecast-2027q1-t1-12",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Australian exports to four countries 1990–2012",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The graph below shows the percentage of Australian exports to four countries from 1990 to 2012.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: share of Australia’s exports going to Japan, the US, China and India, 1990–2012.",
+      "vi": "Mở bài: tỷ trọng xuất khẩu của Úc sang Nhật, Mỹ, Trung Quốc và Ấn Độ, 1990–2012."
+     },
+     {
+      "en": "Overview: Japan first at the start, overtaken by China; Japan and US declined, China and India rose.",
+      "vi": "Tổng quan: Nhật đứng đầu lúc đầu rồi bị Trung Quốc vượt; Nhật và Mỹ giảm, Trung Quốc và Ấn Độ tăng."
+     },
+     {
+      "en": "Body 1: 1990 figures, then Japan 26% → 18% (2000) → 17%; US fluctuating 11% → 8% → 11% → 5% → ~7%.",
+      "vi": "Thân bài 1: số liệu năm 1990, sau đó Nhật 26% → 18% (2000) → 17%; Mỹ dao động 11% → 8% → 11% → 5% → ~7%."
+     },
+     {
+      "en": "Body 2: China 2% → 5% (2000) → surge, overtakes Japan in the late 2000s → 28%; India <1% → 7% (2010) → 5%.",
+      "vi": "Thân bài 2: Trung Quốc 2% → 5% (2000) → tăng vọt, vượt Nhật cuối thập niên 2000 → 28%; Ấn Độ <1% → 7% (2010) → 5%."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The line graph shows the proportion of Australia's exports that went to Japan, the USA, China and India between 1990 and 2012.\n\nOverall, Japan was Australia's most important export market at the start of the period, but it was overtaken by China, whose share grew dramatically. The shares of exports going to Japan and the USA generally declined, whereas those of China and India increased.\n\nIn 1990, Japan received about 26% of Australian exports, more than double the figure for the USA (around 11%), while China and India accounted for only around 2% and 1% respectively. Over the following years, Japan's share fell steadily to 18% by 2000 and then levelled off at about 17% from 2010. The US figure fluctuated, dropping to 8% in 1995, returning to 11% in 2000 and then sliding to 5% in 2010, before recovering slightly to almost 7% in 2012.\n\nChina's share, by contrast, rose slowly to 5% in 2000 and then surged, overtaking Japan in the second half of the decade and reaching 25% in 2010 and nearly 28% in 2012. India's share remained below 1% until 2000, then climbed to a peak of about 7% in 2010 before falling back to 5%.",
+    "notes": {
+     "en": "Pairs countries with similar trends (falling vs rising); identifies the key crossover point; accurate verbs for trends (*levelled off, slid, surged*); about 200 words.",
+     "vi": "Ghép các nước có xu hướng giống nhau (giảm và tăng); chỉ ra điểm giao cắt quan trọng; động từ xu hướng chính xác (*levelled off, slid, surged*); khoảng 200 từ."
+    },
+    "charts": [
+     {
+      "type": "line",
+      "title": "Share of Australian exports, 1990–2012",
+      "unit": "% of exports",
+      "min": 0,
+      "max": 30,
+      "ticks": 6,
+      "labels": [
+       "1990",
+       "1995",
+       "2000",
+       "2005",
+       "2010",
+       "2012"
+      ],
+      "series": [
+       {
+        "name": "Japan",
+        "values": [
+         26.5,
+         20,
+         18,
+         18,
+         16.8,
+         16.8
+        ],
+        "color": "#D2555A"
+       },
+       {
+        "name": "US",
+        "values": [
+         11.4,
+         8,
+         11.4,
+         8.3,
+         5,
+         6.6
+        ],
+        "color": "#E0A03A"
+       },
+       {
+        "name": "China",
+        "values": [
+         1.6,
+         2.7,
+         5,
+         11.7,
+         25.1,
+         27.8
+        ],
+        "color": "#159C9A"
+       },
+       {
+        "name": "India",
+        "values": [
+         0.6,
+         0.6,
+         0.6,
+         5,
+         7.3,
+         5
+        ],
+        "color": "#8A97A8"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "id": "ielts-forecast-2027q1-t1-07",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Temperature & rainfall in two Australian cities",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The graph and chart below give information on the average daily maximum and minimum temperature in degrees Celsius and the average number of days with rainfall each month for two Australian cities.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: monthly maximum/minimum temperatures and rainy days in Brisbane and Canberra.",
+      "vi": "Mở bài: nhiệt độ cao nhất/thấp nhất theo tháng và số ngày mưa ở Brisbane và Canberra."
+     },
+     {
+      "en": "Overview: Brisbane warmer all year (especially in winter); both coolest in June–July; Brisbane wetter in summer, Canberra in winter.",
+      "vi": "Tổng quan: Brisbane ấm hơn quanh năm (nhất là mùa đông); cả hai lạnh nhất tháng 6–7; Brisbane mưa nhiều mùa hè, Canberra mùa đông."
+     },
+     {
+      "en": "Body 1: temperatures — Brisbane max 30°C (Feb) to ~19–22°C (Apr–Jul); Canberra max ~10°C in July; minima: Brisbane ≥ 10°C, Canberra down to 1°C.",
+      "vi": "Thân bài 1: nhiệt độ — Brisbane cao nhất 30°C (th.2) xuống ~19–22°C (th.4–7); Canberra cao nhất chỉ ~10°C tháng 7; thấp nhất: Brisbane ≥ 10°C, Canberra xuống 1°C."
+     },
+     {
+      "en": "Body 2: rainfall — Brisbane 12–14 days Dec–Apr vs Canberra 7–8; reversed Jun–Oct (Canberra ~10, Brisbane 7–8).",
+      "vi": "Thân bài 2: lượng mưa — Brisbane 12–14 ngày từ th.12 đến th.4 so với Canberra 7–8; đảo ngược từ th.6 đến th.10 (Canberra ~10, Brisbane 7–8)."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The line graph shows the average daily maximum and minimum temperatures in Brisbane and Canberra for each month of the year, while the bar chart compares the average number of days with rain in each city.\n\nOverall, Brisbane is warmer than Canberra all year round, especially in winter, although both cities are hottest at the beginning and end of the year and coolest in June and July. Brisbane is wetter in the summer months, whereas Canberra has more rainy days in winter and early spring.\n\nBrisbane's maximum temperatures peak at about 30°C in February and hover between roughly 19 and 22°C from April to July, before climbing back to 29°C in December. Canberra's maxima are similar in summer, at around 27°C, but drop much further, to only about 10°C in July. The contrast is even clearer at night: Brisbane's minimum never falls much below 10°C, whereas Canberra's drops from around 12°C in summer to just 1°C in June and July.\n\nTurning to rainfall, Brisbane has 12 to 14 rainy days a month from December to April, compared with only seven or eight in Canberra. This pattern reverses from June to October, when Canberra records about ten wet days in most months, while Brisbane has only seven or eight.",
+    "notes": {
+     "en": "Two different visuals integrated in one overview; seasonal grouping instead of month-by-month listing; present simple used correctly for general climate facts; about 210 words.",
+     "vi": "Kết hợp hai loại biểu đồ trong một đoạn tổng quan; nhóm theo mùa thay vì liệt kê từng tháng; dùng thì hiện tại đơn đúng cho số liệu khí hậu chung; khoảng 210 từ."
+    },
+    "charts": [
+     {
+      "type": "line",
+      "title": "Average daily temperatures in Brisbane and Canberra",
+      "unit": "°C",
+      "min": 0,
+      "max": 35,
+      "ticks": 7,
+      "labels": [
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr",
+       "May",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Oct",
+       "Nov",
+       "Dec"
+      ],
+      "series": [
+       {
+        "name": "Brisbane – maximum",
+        "values": [
+         28,
+         30,
+         24,
+         19.5,
+         22,
+         19.5,
+         19.3,
+         21,
+         23,
+         27,
+         28,
+         29
+        ],
+        "color": "#E0A03A"
+       },
+       {
+        "name": "Canberra – maximum",
+        "values": [
+         27,
+         27,
+         24,
+         18.5,
+         15,
+         11.3,
+         10.3,
+         13,
+         15.6,
+         20,
+         24,
+         27
+        ],
+        "color": "#D2555A"
+       },
+       {
+        "name": "Brisbane – minimum",
+        "values": [
+         21.4,
+         20,
+         18.7,
+         16.2,
+         12.4,
+         10.4,
+         9.9,
+         9.9,
+         14,
+         16.8,
+         18.7,
+         20
+        ],
+        "color": "#3D6FD1"
+       },
+       {
+        "name": "Canberra – minimum",
+        "values": [
+         12.3,
+         12.3,
+         11,
+         7.6,
+         3.2,
+         1.2,
+         1.2,
+         2.3,
+         3.6,
+         6.3,
+         9.1,
+         12.3
+        ],
+        "color": "#159C9A"
+       }
+      ]
+     },
+     {
+      "type": "bar",
+      "title": "Average number of days with rainfall",
+      "unit": "days",
+      "min": 0,
+      "max": 16,
+      "ticks": 8,
+      "labels": [
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr",
+       "May",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Oct",
+       "Nov",
+       "Dec"
+      ],
+      "series": [
+       {
+        "name": "Brisbane",
+        "values": [
+         13,
+         14,
+         14,
+         12,
+         10,
+         7,
+         7,
+         7,
+         7,
+         8,
+         10,
+         12
+        ],
+        "color": "#A9C8E8"
+       },
+       {
+        "name": "Canberra",
+        "values": [
+         7,
+         7,
+         8,
+         7,
+         7,
+         10,
+         10,
+         10,
+         8,
+         10,
+         7,
+         7
+        ],
+        "color": "#3D6FD1"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

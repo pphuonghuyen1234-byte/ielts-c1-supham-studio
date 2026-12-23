@@ -1,0 +1,134 @@
+{
+ "id": "ielts-forecast-2027q1-t1-02",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Train passengers & punctuality 2000–2009",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The first graph shows the number of train passengers from 2000 to 2009; the second compares the percentage of trains running on time with the target in the same period.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both graphs (passengers in billions; punctuality vs a 95% target).",
+      "vi": "Mở bài: diễn đạt lại cả hai biểu đồ (hành khách tính bằng tỷ; tỷ lệ đúng giờ so với mục tiêu 95%)."
+     },
+     {
+      "en": "Overview: passengers fluctuated but ended higher; punctuality was volatile, missed the target in several years, ended well above it.",
+      "vi": "Tổng quan: số hành khách dao động nhưng cuối kỳ cao hơn; tỷ lệ đúng giờ biến động mạnh, nhiều năm dưới mục tiêu, cuối kỳ vượt rõ."
+     },
+     {
+      "en": "Body 1: passengers — 37bn (2000) → 43bn (2002) → 37bn (2003) → peak ~48bn (2005) → 40bn (2008) → 44bn (2009).",
+      "vi": "Thân bài 1: hành khách — 37 tỷ (2000) → 43 tỷ (2002) → 37 tỷ (2003) → đỉnh ~48 tỷ (2005) → 40 tỷ (2008) → 44 tỷ (2009)."
+     },
+     {
+      "en": "Body 2: punctuality — 92% → above 95% from 2002 to 2004 → low of 92% (2006) → 97% in 2008–2009; compare with the target.",
+      "vi": "Thân bài 2: đúng giờ — 92% → trên 95% từ 2002 đến 2004 → đáy 92% (2006) → 97% năm 2008–2009; so sánh với mục tiêu."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The two line graphs show how many people travelled by train in a particular country between 2000 and 2009, and what percentage of trains ran on time over the same period compared with a target of 95%.\n\nOverall, passenger numbers fluctuated within a fairly narrow range but ended the decade higher than they began. Punctuality was far more volatile, falling short of the target in several years before finishing comfortably above it.\n\nIn 2000, about 37 billion journeys were made by rail. This figure rose to roughly 43 billion in 2002, dipped back to around 37 billion the following year and then climbed to a peak of nearly 48 billion in 2005. Numbers eased to about 40 billion by 2008 before recovering to approximately 44 billion in 2009.\n\nAs for punctuality, only 92% of trains ran on time in 2000, well short of the 95% standard. Performance improved steadily, reaching the target in 2002 and peaking at just over 96% in 2004. However, it then deteriorated sharply to a low of 92% in 2006. A strong recovery followed, and in both 2008 and 2009 some 97% of trains arrived on time, two percentage points above the target.",
+    "notes": {
+     "en": "Separate paragraphs for each graph; overview compares the two trends; accurate approximations (*roughly, nearly, just over*); precise reference to the target line; about 195 words.",
+     "vi": "Mỗi biểu đồ một đoạn; tổng quan so sánh hai xu hướng; ước lượng chính xác (*roughly, nearly, just over*); so sánh rõ với đường mục tiêu; khoảng 195 từ."
+    },
+    "charts": [
+     {
+      "type": "line",
+      "title": "Number of train passengers, 2000–2009",
+      "unit": "billion passengers",
+      "min": 0,
+      "max": 60,
+      "ticks": 6,
+      "labels": [
+       "2000",
+       "2001",
+       "2002",
+       "2003",
+       "2004",
+       "2005",
+       "2006",
+       "2007",
+       "2008",
+       "2009"
+      ],
+      "series": [
+       {
+        "name": "Passengers",
+        "values": [
+         37,
+         40,
+         43,
+         37,
+         42,
+         48,
+         45,
+         42,
+         40,
+         44
+        ]
+       }
+      ]
+     },
+     {
+      "type": "line",
+      "title": "Percentage of trains running on time compared with the target",
+      "unit": "%",
+      "min": 89,
+      "max": 98,
+      "ticks": 9,
+      "labels": [
+       "2000",
+       "2001",
+       "2002",
+       "2003",
+       "2004",
+       "2005",
+       "2006",
+       "2007",
+       "2008",
+       "2009"
+      ],
+      "series": [
+       {
+        "name": "Trains on time",
+        "values": [
+         92,
+         93.6,
+         95.1,
+         95.8,
+         96.1,
+         94,
+         92,
+         93,
+         97,
+         97
+        ],
+        "color": "#102B50"
+       },
+       {
+        "name": "Target (95%)",
+        "values": [
+         95,
+         95,
+         95,
+         95,
+         95,
+         95,
+         95,
+         95,
+         95,
+         95
+        ],
+        "dashed": true,
+        "color": "#C9A13B"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

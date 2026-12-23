@@ -164,7 +164,7 @@ def used_titles(exam):
 
 def next_test(exam, taken, kinds):
     man = rd('manifest.json')['tests']
-    have = {k: sum(1 for m in man if m['exam'] == exam and m['kind'] == k) for k in TARGET}
+    have = {k: sum(1 for m in man if m['exam'] == exam and m['kind'] == k and not m.get('collection')) for k in TARGET}
     for k in taken: have[k] += 1
     kind = min(kinds, key=lambda k: (have[k] / TARGET[k], list(TARGET).index(k)))
     prefix = 'ielts' if exam == 'ielts' else 'cam'
@@ -172,7 +172,7 @@ def next_test(exam, taken, kinds):
     ids = {m['id'] for m in man}
     while f'{prefix}-{kind}-{n:02d}' in ids or os.path.exists(os.path.join(C, 'tests', f'{prefix}-{kind}-{n:02d}.json')): n += 1
     tid = f'{prefix}-{kind}-{n:02d}'
-    ex = next((m for m in man if m['exam'] == exam and m['kind'] == kind), None) or next(m for m in man if m['exam'] == exam and m['kind'] == 'full')
+    ex = next((m for m in man if m['exam'] == exam and m['kind'] == kind and not m.get('collection')), None) or next(m for m in man if m['exam'] == exam and m['kind'] == 'full')
     stages = [m['stage'] for m in man if m['exam'] == exam]
     stage = min((1, 2, 3), key=lambda s: stages.count(s))
     return kind, tid, ex, stage
@@ -289,7 +289,7 @@ def main():
     done = []
     # Chọn việc theo chỗ còn thiếu nhiều nhất (so với mục tiêu) trên cả hai kỳ thi
     man = rd('manifest.json')['tests']
-    have = {(e, k): sum(1 for m in man if m['exam'] == e and m['kind'] == k) for e in ('ielts', 'cambridge') for k in TARGET}
+    have = {(e, k): sum(1 for m in man if m['exam'] == e and m['kind'] == k and not m.get('collection')) for e in ('ielts', 'cambridge') for k in TARGET}
     plan = []
     for _ in range(FULL_SETS):
         e = min(('ielts', 'cambridge'), key=lambda e: have[(e, 'full')])

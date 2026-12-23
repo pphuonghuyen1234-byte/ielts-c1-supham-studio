@@ -1,0 +1,133 @@
+{
+ "id": "ielts-forecast-2027q1-t1-03",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Price of bananas in four countries 1994–2004",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The graph below gives information about the price of bananas in four countries between 1994 and 2004.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: price per kilogram in Japan, France, Germany and the USA, 1994–2004.",
+      "vi": "Mở bài: giá chuối mỗi kg ở Nhật, Pháp, Đức và Mỹ, 1994–2004."
+     },
+     {
+      "en": "Overview: Japan highest almost throughout, USA usually lowest; USA and Germany stable, Japan and France erratic.",
+      "vi": "Tổng quan: Nhật gần như luôn cao nhất, Mỹ thường thấp nhất; Mỹ và Đức ổn định, Nhật và Pháp biến động."
+     },
+     {
+      "en": "Body 1: Japan — $1.90 → spike $2.90 (1995) → $1.90–2.20 → $1.60 (2001) → $2.50.",
+      "vi": "Thân bài 1: Nhật — 1,90$ → vọt lên 2,90$ (1995) → 1,90–2,20$ → 1,60$ (2001) → 2,50$."
+     },
+     {
+      "en": "Body 2: France (stable then volatile; above Japan in 2001; $1.00 in 2003), Germany ($1.20–1.50), USA (~$1.10).",
+      "vi": "Thân bài 2: Pháp (ổn định rồi biến động; vượt Nhật năm 2001; 1,00$ năm 2003), Đức (1,20–1,50$), Mỹ (~1,10$)."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The line graph compares the price of a kilogram of bananas in Japan, France, Germany and the USA from 1994 to 2004.\n\nOverall, bananas were most expensive in Japan for almost the entire period, while the USA was generally the cheapest market. Prices in the USA and Germany changed relatively little, whereas those in Japan and France were considerably more erratic.\n\nJapan started at about $1.90 per kilogram and saw a dramatic spike to $2.90 in 1995, the highest price recorded on the graph. The figure then fell back to around $2.00 and hovered between $1.90 and $2.20 until 2000, before dropping to roughly $1.60 in 2001. After this, it rose steadily to finish at $2.50.\n\nIn France, prices remained flat at around $1.65 until 1997 and then fluctuated markedly: they fell to $1.30 in 2000, briefly overtook Japan at $1.75 in 2001 and slumped to a low of $1.00 in 2003, before recovering to about $1.55. German prices moved between $1.20 and $1.50, ending at $1.20, slightly below where they began. In the USA, the price rose from just under $0.90 to about $1.15 in 1995 and stayed at around $1.10 for the rest of the decade, which meant that France was briefly the cheapest of the four in 2003.",
+    "notes": {
+     "en": "Overview identifies both the ranking and the stability of each line; countries grouped logically; exceptions noted (France above Japan in 2001, cheapest in 2003); about 210 words.",
+     "vi": "Tổng quan nêu cả thứ hạng lẫn độ ổn định của từng đường; nhóm các nước hợp lý; nêu ngoại lệ (Pháp vượt Nhật năm 2001, rẻ nhất năm 2003); khoảng 210 từ."
+    },
+    "charts": [
+     {
+      "type": "line",
+      "title": "Price of bananas, 1994–2004",
+      "unit": "US$ per kg",
+      "min": 0,
+      "max": 3,
+      "ticks": 6,
+      "labels": [
+       "1994",
+       "1995",
+       "1996",
+       "1997",
+       "1998",
+       "1999",
+       "2000",
+       "2001",
+       "2002",
+       "2003",
+       "2004"
+      ],
+      "series": [
+       {
+        "name": "Japan",
+        "values": [
+         1.9,
+         2.9,
+         2.02,
+         1.9,
+         2.02,
+         2.2,
+         2.07,
+         1.62,
+         2.07,
+         2.14,
+         2.5
+        ],
+        "color": "#3A8F5C"
+       },
+       {
+        "name": "France",
+        "values": [
+         1.67,
+         1.67,
+         1.67,
+         1.67,
+         1.57,
+         1.75,
+         1.3,
+         1.75,
+         1.67,
+         1.0,
+         1.55
+        ],
+        "color": "#E0A03A"
+       },
+       {
+        "name": "Germany",
+        "values": [
+         1.38,
+         1.29,
+         1.52,
+         1.46,
+         1.33,
+         1.52,
+         1.24,
+         1.38,
+         1.2,
+         1.2,
+         1.2
+        ],
+        "color": "#D2555A"
+       },
+       {
+        "name": "USA",
+        "values": [
+         0.88,
+         1.17,
+         1.17,
+         1.07,
+         1.17,
+         1.1,
+         1.1,
+         1.1,
+         1.1,
+         1.1,
+         1.1
+        ],
+        "color": "#8A97A8"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

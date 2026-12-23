@@ -1,0 +1,118 @@
+{
+ "id": "ielts-forecast-2027q1-t1-14",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Temperature zones: tropical vs temperate mountains",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The diagram shows differences in temperature zones between tropical mountains and temperate mountains.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: compare altitude zones on tropical and temperate mountains.",
+      "vi": "Mở bài: so sánh các vùng theo độ cao trên núi nhiệt đới và núi ôn đới."
+     },
+     {
+      "en": "Overview: tropical mountains higher with six zones vs four; every zone begins much higher in the tropics.",
+      "vi": "Tổng quan: núi nhiệt đới cao hơn, có sáu vùng so với bốn; mỗi vùng ở núi nhiệt đới bắt đầu cao hơn nhiều."
+     },
+     {
+      "en": "Body 1: tropical — warm 0–700 m, temperate 700–1,700, cool to 3,000, forest to 4,000, meadows, snow above ~4,350 m.",
+      "vi": "Thân bài 1: nhiệt đới — vùng ấm 0–700 m, ôn hòa 700–1.700, mát đến 3.000, rừng đến 4.000, đồng cỏ, tuyết trên ~4.350 m."
+     },
+     {
+      "en": "Body 2: temperate — cool 0–1,500 m (grains, potatoes, flax), thin forest to ~1,850, meadows to ~2,900, then permanent snow.",
+      "vi": "Thân bài 2: ôn đới — vùng mát 0–1.500 m (ngũ cốc, khoai tây, lanh), dải rừng mỏng đến ~1.850, đồng cỏ đến ~2.900, rồi tuyết vĩnh cửu."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The diagram compares the vegetation and temperature zones found at different altitudes on tropical mountains and temperate mountains.\n\nOverall, tropical mountains are higher and contain six distinct zones, compared with only four on temperate mountains. Each type of zone also begins at a considerably higher altitude in the tropics, so crops can be grown, and trees can survive, much further up the slopes.\n\nOn tropical mountains, the lowest 700 metres form a warm zone suitable for many tropical crops. Above this, a temperate zone used for coffee and cocoa plantations extends to about 1,700 metres, followed by a cool zone, where grain can be grown, up to around 3,000 metres. Forest then covers the slopes until roughly 4,000 metres, the limit for pines and firs, after which there is a narrow band of alpine meadows. Permanent snow lies above the snow line at about 4,350 metres.\n\nTemperate mountains, by contrast, have no warm or temperate zones. A cool zone used for grains, potatoes and flax stretches from the base to about 1,500 metres, topped by a thin forest belt that ends where spruce trees can no longer grow, at around 1,850 metres. Alpine meadows occupy the area up to the snow line at roughly 2,900 metres, above which the summit is covered in permanent snow.",
+    "notes": {
+     "en": "One paragraph per mountain type, moving upwards in altitude; comparison is made explicit in the overview and with *by contrast*; varied location verbs (*extends, covers, stretches, occupy*); about 215 words.",
+     "vi": "Mỗi loại núi một đoạn, đi từ thấp lên cao; so sánh thể hiện rõ ở tổng quan và bằng *by contrast*; động từ chỉ vị trí đa dạng (*extends, covers, stretches, occupy*); khoảng 215 từ."
+    },
+    "charts": [
+     {
+      "type": "zones",
+      "title": "Temperature zones on tropical and temperate mountains",
+      "unit": "altitude (m)",
+      "mountains": [
+       {
+        "name": "Tropical mountains",
+        "peak": 5400,
+        "zones": [
+         {
+          "name": "Warm zone",
+          "from": 0,
+          "to": 700,
+          "note": "many tropical crops"
+         },
+         {
+          "name": "Temperate zone",
+          "from": 700,
+          "to": 1700,
+          "note": "coffee & cocoa"
+         },
+         {
+          "name": "Cool zone",
+          "from": 1700,
+          "to": 3000,
+          "note": "grain possible"
+         },
+         {
+          "name": "Forest",
+          "from": 3000,
+          "to": 4000,
+          "note": "to limit of pines & firs"
+         },
+         {
+          "name": "Alpine meadows",
+          "from": 4000,
+          "to": 4350
+         },
+         {
+          "name": "Permanent snow",
+          "from": 4350,
+          "to": 5400
+         }
+        ]
+       },
+       {
+        "name": "Temperate mountains",
+        "peak": 4400,
+        "zones": [
+         {
+          "name": "Cool zone",
+          "from": 0,
+          "to": 1500,
+          "note": "grains, potatoes, flax"
+         },
+         {
+          "name": "Forest",
+          "from": 1500,
+          "to": 1850,
+          "note": "to limit of spruce"
+         },
+         {
+          "name": "Alpine meadows",
+          "from": 1850,
+          "to": 2900
+         },
+         {
+          "name": "Permanent snow",
+          "from": 2900,
+          "to": 4400
+         }
+        ]
+       }
+      ],
+      "footnote": "Độ cao làm tròn theo hình gốc (1 m ≈ 3,3 ft); ranh giới cây lá rộng nằm ở đáy vùng rừng."
+     }
+    ]
+   }
+  ]
+ }
+}

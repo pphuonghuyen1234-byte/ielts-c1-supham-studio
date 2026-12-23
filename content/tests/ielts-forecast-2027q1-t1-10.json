@@ -1,0 +1,70 @@
+{
+ "id": "ielts-forecast-2027q1-t1-10",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Drinking water made with solar power",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The process below shows how drinking water is made using solar power.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — producing drinking water with a solar-powered system.",
+      "vi": "Mở bài: diễn đạt lại — tạo nước uống bằng hệ thống dùng năng lượng mặt trời."
+     },
+     {
+      "en": "Overview: linear process in four stages — generating electricity, pumping, storing, filtering/collecting.",
+      "vi": "Tổng quan: quy trình tuyến tính gồm bốn giai đoạn — tạo điện, bơm, chứa, lọc và lấy nước."
+     },
+     {
+      "en": "Body 1: solar panel → converter → electricity → pump in an underground well → pipe → tank on a raised wooden platform.",
+      "vi": "Thân bài 1: tấm pin mặt trời → bộ chuyển đổi → điện → bơm trong giếng ngầm → ống → bể trên giá gỗ."
+     },
+     {
+      "en": "Body 2: filter removes impurities → outlet pipe and tap → moveable container.",
+      "vi": "Thân bài 2: bộ lọc loại tạp chất → ống ra và vòi → bình chứa di động."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The diagram illustrates how a solar-powered system is used to produce drinking water from an underground source.\n\nOverall, the process is a linear one with four main stages: generating electricity from sunlight, pumping water from a well, storing it in an elevated tank, and filtering it before it is collected.\n\nFirst, sunlight falls on a solar panel, which captures its energy. This energy passes to a converter, and the electricity produced is carried by a cable down to a pump located at the bottom of an underground well. Powered by this electricity, the pump draws water up a vertical pipe and along to a water tank. The tank is positioned on a raised wooden platform, so that water can later flow out of it without any further pumping.\n\nInside the tank, the water passes through a filter, which removes impurities and makes it safe to drink. The clean water then leaves the tank through an outlet pipe fitted with a tap. When the tap is opened, the water flows down into a moveable container placed on the ground beneath it, ready to be carried away and used.",
+    "notes": {
+     "en": "Overview names the stages, so the body can follow them in order; passive voice and relative clauses (*which captures, which removes*) keep the description compact; about 185 words.",
+     "vi": "Tổng quan nêu tên các giai đoạn để thân bài đi theo đúng thứ tự; câu bị động và mệnh đề quan hệ (*which captures, which removes*) giúp mô tả gọn; khoảng 185 từ."
+    },
+    "charts": [
+     {
+      "type": "flow",
+      "title": "How drinking water is produced",
+      "steps": [
+       {
+        "t": "Sunlight reaches the solar panel"
+       },
+       {
+        "t": "Converter",
+        "note": "produces electricity"
+       },
+       {
+        "t": "Electricity powers a pump",
+        "note": "pump sits in an underground well"
+       },
+       {
+        "t": "Water pumped up a pipe into a water tank",
+        "note": "tank stands on a wooden platform"
+       },
+       {
+        "t": "Water passes through a filter inside the tank"
+       },
+       {
+        "t": "Drinking water flows out through a tap",
+        "note": "into a moveable container"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

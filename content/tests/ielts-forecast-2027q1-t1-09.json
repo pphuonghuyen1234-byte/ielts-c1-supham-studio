@@ -1,0 +1,122 @@
+{
+ "id": "ielts-forecast-2027q1-t1-09",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · University library survey (pie charts)",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The charts below show the results of a survey conducted by a university library to find out the opinions of full-time and part-time students about its services.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: satisfaction of full-time and part-time students with IT support and opening hours.",
+      "vi": "Mở bài: mức hài lòng của sinh viên toàn thời gian và bán thời gian với hỗ trợ CNTT và giờ mở cửa."
+     },
+     {
+      "en": "Overview: full-time students more satisfied with both; opening hours rated far better than IT support; part-time students unhappy with IT.",
+      "vi": "Tổng quan: sinh viên toàn thời gian hài lòng hơn ở cả hai dịch vụ; giờ mở cửa được đánh giá tốt hơn nhiều; sinh viên bán thời gian không hài lòng với CNTT."
+     },
+     {
+      "en": "Body 1: IT support — FT 54/31/15 vs PT 20/35/45 (almost reversed).",
+      "vi": "Thân bài 1: hỗ trợ CNTT — toàn thời gian 54/31/15 so với bán thời gian 20/35/45 (gần như ngược lại)."
+     },
+     {
+      "en": "Body 2: opening hours — FT 87/12/1 vs PT 72/23/5.",
+      "vi": "Thân bài 2: giờ mở cửa — toàn thời gian 87/12/1 so với bán thời gian 72/23/5."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The pie charts show how satisfied full-time and part-time students were with two services offered by a university library: IT support and opening hours.\n\nOverall, full-time students were more satisfied than part-time students with both services. Opening hours received far more positive ratings than IT support from both groups, and IT support was a particular source of dissatisfaction for part-time students.\n\nRegarding IT support, more than half of full-time students (54%) said they were very happy, and a further 31% were quite happy, leaving only 15% who were not happy at all. Among part-time students, however, the situation was almost reversed: the largest group, 45%, were not at all happy, 35% were quite happy and just one in five were very happy.\n\nOpening hours were much more popular. An overwhelming 87% of full-time students were very happy with them and 12% were quite happy, meaning that only 1% were dissatisfied. Part-time students were also largely positive, with 72% very happy and 23% quite happy, although the proportion who were not happy at all was slightly higher, at 5%.",
+    "notes": {
+     "en": "Compares the two groups within each service, which is the most meaningful comparison; varied ways of expressing proportions (*more than half, one in five, an overwhelming 87%*); about 180 words.",
+     "vi": "So sánh hai nhóm trong từng dịch vụ — cách so sánh có ý nghĩa nhất; diễn đạt tỷ lệ đa dạng (*more than half, one in five, an overwhelming 87%*); khoảng 180 từ."
+    },
+    "charts": [
+     {
+      "type": "pie",
+      "title": "How happy are you with the IT support offered?",
+      "pies": [
+       {
+        "title": "Full-time students",
+        "slices": [
+         [
+          "Not at all",
+          15
+         ],
+         [
+          "Quite happy",
+          31
+         ],
+         [
+          "Very happy",
+          54
+         ]
+        ]
+       },
+       {
+        "title": "Part-time students",
+        "slices": [
+         [
+          "Not at all",
+          45
+         ],
+         [
+          "Quite happy",
+          35
+         ],
+         [
+          "Very happy",
+          20
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "pie",
+      "title": "How happy are you with the current opening hours?",
+      "pies": [
+       {
+        "title": "Full-time students",
+        "slices": [
+         [
+          "Not at all",
+          1
+         ],
+         [
+          "Quite happy",
+          12
+         ],
+         [
+          "Very happy",
+          87
+         ]
+        ]
+       },
+       {
+        "title": "Part-time students",
+        "slices": [
+         [
+          "Not at all",
+          5
+         ],
+         [
+          "Quite happy",
+          23
+         ],
+         [
+          "Very happy",
+          72
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

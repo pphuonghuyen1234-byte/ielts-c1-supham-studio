@@ -1,0 +1,119 @@
+{
+ "id": "ielts-forecast-2027q1-t1-06",
+ "exam": "ielts",
+ "title": "Dự đoán Q1/2027 · Task 1 · Medical care in three European countries",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The table shows information about medical care in three different European countries between 1980 and 2000.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "outline": [
+     {
+      "en": "Introduction: three indicators (doctors, beds, length of stay) in Austria, France and Sweden in 1980, 1990 and 2000.",
+      "vi": "Mở bài: ba chỉ số (bác sĩ, giường bệnh, số ngày nằm viện) ở Áo, Pháp, Thụy Điển năm 1980, 1990, 2000."
+     },
+     {
+      "en": "Overview: Sweden highest on every measure; beds rose everywhere; France the only country where doctors and stays both fell.",
+      "vi": "Tổng quan: Thụy Điển cao nhất ở mọi chỉ số; giường bệnh tăng ở cả ba nước; Pháp là nước duy nhất giảm cả bác sĩ lẫn ngày nằm viện."
+     },
+     {
+      "en": "Body 1: doctors and beds — Sweden 3.6→3.8 and 6.4→6.9; Austria 0.8→1.0 and 1.4→3.7; France 2.4→1.3 and 0.2→1.6.",
+      "vi": "Thân bài 1: bác sĩ và giường — Thụy Điển 3,6→3,8 và 6,4→6,9; Áo 0,8→1,0 và 1,4→3,7; Pháp 2,4→1,3 và 0,2→1,6."
+     },
+     {
+      "en": "Body 2: hospital stays — France 9→5; Sweden 23→18→21; Austria 18→6→18.",
+      "vi": "Thân bài 2: ngày nằm viện — Pháp 9→5; Thụy Điển 23→18→21; Áo 18→6→18."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The table presents three indicators of healthcare provision — the number of doctors and hospital beds per 1,000 people, and the average length of a hospital stay in days — in Austria, France and Sweden in 1980, 1990 and 2000.\n\nOverall, Sweden had the best-resourced system on every measure, with the most doctors and beds and the longest hospital stays. Bed numbers rose in all three countries, while France stood out as the only nation where both the number of doctors and the length of stays fell consistently.\n\nSweden had 3.6 doctors per 1,000 people in 1980, and despite a dip to 3.0 in 1990, this rose to 3.8 by 2000. Austria's figure increased slightly from 0.8 to 1.0, whereas France's almost halved, from 2.4 to 1.3. In terms of hospital beds, Sweden remained far ahead, with between 6.4 and 6.9 per 1,000 people. Austria's provision more than doubled from 1.4 to 3.7, and France's rose eightfold, from 0.2 to 1.6.\n\nTurning to hospital stays, French patients spent progressively less time in hospital, with the average falling from 9 days to 5. Swedish stays were the longest, dipping from 23 days to 18 before rising to 21. Austria's pattern was the most unusual: its average fell sharply from 18 days to 6 in 1990, then returned to 18 in 2000.",
+    "notes": {
+     "en": "Handles a dense table by combining two related indicators in one paragraph; proportional language (*almost halved, more than doubled, rose eightfold*); every country covered for every indicator; about 220 words.",
+     "vi": "Xử lý bảng nhiều số bằng cách gộp hai chỉ số liên quan vào một đoạn; dùng ngôn ngữ tỷ lệ (*almost halved, more than doubled, rose eightfold*); đủ mọi nước cho mọi chỉ số; khoảng 220 từ."
+    },
+    "charts": [
+     {
+      "type": "table",
+      "title": "Medical care in Austria, France and Sweden",
+      "groupFirst": true,
+      "columns": [
+       "Indicator",
+       "Country",
+       "1980",
+       "1990",
+       "2000"
+      ],
+      "rows": [
+       [
+        "Physicians (per 1,000 people)",
+        "Austria",
+        0.8,
+        0.9,
+        1.0
+       ],
+       [
+        "Physicians (per 1,000 people)",
+        "France",
+        2.4,
+        2.2,
+        1.3
+       ],
+       [
+        "Physicians (per 1,000 people)",
+        "Sweden",
+        3.6,
+        3.0,
+        3.8
+       ],
+       [
+        "Hospital beds (per 1,000 people)",
+        "Austria",
+        1.4,
+        3.1,
+        3.7
+       ],
+       [
+        "Hospital beds (per 1,000 people)",
+        "France",
+        0.2,
+        0.8,
+        1.6
+       ],
+       [
+        "Hospital beds (per 1,000 people)",
+        "Sweden",
+        6.4,
+        6.4,
+        6.9
+       ],
+       [
+        "Average stay in hospital (days)",
+        "Austria",
+        18,
+        6,
+        18
+       ],
+       [
+        "Average stay in hospital (days)",
+        "France",
+        9,
+        7,
+        5
+       ],
+       [
+        "Average stay in hospital (days)",
+        "Sweden",
+        23,
+        18,
+        21
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
