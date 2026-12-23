@@ -1,0 +1,329 @@
+{
+ "title_en": "Phrase structure",
+ "title_vi": "Cấu trúc cụm từ",
+ "objectives": [
+  {
+   "en": "Identify phrases as intermediate syntactic units between words and clauses using standard constituency tests.",
+   "vi": "Nhận diện cụm từ như những đơn vị cú pháp trung gian giữa từ và mệnh đề bằng các phép thử thành tố chuẩn."
+  },
+  {
+   "en": "Distinguish heads, complements and modifiers within English phrases, and analyse the internal structure of NP, VP, AdjP, AdvP and PP.",
+   "vi": "Phân biệt từ trung tâm, bổ ngữ và thành phần bổ nghĩa trong cụm từ tiếng Anh, đồng thời phân tích cấu trúc nội tại của cụm danh từ (NP), cụm động từ (VP), cụm tính từ (AdjP), cụm trạng từ (AdvP) và cụm giới từ (PP)."
+  },
+  {
+   "en": "Represent phrase structure with labelled brackets and tree diagrams, resolve structural ambiguity, and anticipate transfer errors among Vietnamese learners.",
+   "vi": "Biểu diễn cấu trúc cụm từ bằng ký hiệu ngoặc có nhãn và sơ đồ cây, giải thích hiện tượng mơ hồ cấu trúc, và dự đoán lỗi chuyển di ở người học Việt Nam."
+  }
+ ],
+ "sections": [
+  {
+   "h_en": "1. From words to phrases: constituency and tests",
+   "h_vi": "1. Từ từ đến cụm từ: tính thành tố và các phép thử thành tố",
+   "en": "Sentences are not flat strings of independent words; words group together into hierarchical units called **constituents**, and a **phrase** is a constituent built around a central word (even when it consists of a single word). In *The young teacher from Hanoi checked the essays*, the sequence *the young teacher from Hanoi* behaves as one unit, whereas *teacher from* does not.\n\nSyntacticians verify whether a string of words forms a phrase using **constituency tests** (Greenbaum & Nelson, 2009; Huddleston & Pullum, 2005):\n- **Substitution (pro-form test)**: replacing the sequence with a single word such as a pronoun or pro-form (*She* checked *them*; *there* for a place PP).\n- **Movement (fronting / clefting)**: moving the unit together to another position (*It was the young teacher from Hanoi who checked the essays*).\n- **Coordination**: linking the sequence with another constituent of the same type using *and* or *or* (*the young teacher from Hanoi and her colleague*).\n- **Fragment / stand-alone test**: using the sequence as a natural short answer to a *wh*-question (*Who checked the essays? — The young teacher from Hanoi*).",
+   "vi": "Câu không phải là một chuỗi phẳng gồm các từ đứng rời rạc; các từ kết hợp với nhau thành những đơn vị có tôn ti gọi là **thành tố** (constituents), và **cụm từ** (phrase) là một thành tố được tổ chức xung quanh một từ trung tâm (ngay cả khi cụm từ đó chỉ gồm một từ). Trong câu *The young teacher from Hanoi checked the essays*, chuỗi *the young teacher from Hanoi* vận hành như một đơn vị thống nhất, trong khi chuỗi *teacher from* thì không.\n\nCác nhà cú pháp học kiểm chứng xem một chuỗi từ có tạo thành cụm từ hay không bằng các **phép thử thành tố** (Greenbaum & Nelson, 2009; Huddleston & Pullum, 2005):\n- **Phép thay thế (thử bằng từ đại diện)**: thay toàn bộ chuỗi từ bằng một từ duy nhất như đại từ hoặc từ thay thế (*She* checked *them*; thay cụm giới từ chỉ nơi chốn bằng *there*).\n- **Phép di chuyển (đảo lên đầu / câu chẻ)**: chuyển cả cụm từ như một khối sang vị trí khác (*It was the young teacher from Hanoi who checked the essays*).\n- **Phép đẳng lập (phối hợp)**: nối chuỗi đó với một thành tố cùng loại bằng *and* hoặc *or* (*the young teacher from Hanoi and her colleague*).\n- **Phép trả lời độc lập (câu mảnh)**: dùng chuỗi từ làm câu trả lời ngắn tự nhiên cho câu hỏi *wh-* (*Who checked the essays? — The young teacher from Hanoi*).",
+   "examples": [
+    "*very proud of her students* passes substitution (*so*) and stand-alone (*How did she feel? — Very proud of her students*) → AdjP constituent.",
+    "*in the quiet library* passes movement (*In the quiet library, students prepared their notes*) and substitution (*there*) → PP constituent.",
+    "*checked the* fails all constituency tests because *the* belongs with *essays*, not with *checked*."
+   ]
+  },
+  {
+   "h_en": "2. Heads, complements and modifiers",
+   "h_vi": "2. Từ trung tâm, bổ ngữ và thành phần bổ nghĩa",
+   "en": "Every standard phrase has a **head**: the obligatory word that determines the phrase's grammatical category and core meaning. A phrase headed by a noun is a **noun phrase (NP)**; a phrase headed by an adjective is an **adjective phrase (AdjP)**, and so on. Because the head projects its category onto the whole phrase, phrases are said to be **endocentric** — except the **prepositional phrase (PP)** in traditional analyses where both the preposition and its object are obligatory.\n\nOptional or required words clustered around the head are **dependents**, which fall into two main syntactic types (Huddleston & Pullum, 2005):\n- **Complements**: closely bound dependents licensed or required by the specific head to complete its meaning. For instance, the noun *decision* or adjective *fond* licences a PP complement (*fond **of jazz***; *a decision **to leave***), and a preposition normally takes an NP complement (*under **the desk***).\n- **Modifiers** (pre-modifiers before the head, post-modifiers after the head): optional elements that add descriptive detail without being licensed by the head's subcategorisation (*a **tall** tree **near the gate***).",
+   "vi": "Mỗi cụm từ điển hình đều có một **từ trung tâm** (head): từ bắt buộc quyết định phạm trù ngữ pháp và nghĩa cốt lõi của cả cụm. Cụm từ có danh từ làm trung tâm là **cụm danh từ (NP)**; cụm từ có tính từ làm trung tâm là **cụm tính từ (AdjP)**, v.v. Vì từ trung tâm quy định phạm trù cho toàn cụm, các cụm từ này được gọi là cấu trúc **hướng tâm** (endocentric) — ngoại trừ **cụm giới từ (PP)** trong một số cách phân tích truyền thống khi cả giới từ lẫn bổ ngữ của nó đều bắt buộc.\n\nCác thành phần đi kèm xung quanh từ trung tâm là **thành tố phụ thuộc** (dependents), gồm hai loại cú pháp chính (Huddleston & Pullum, 2005):\n- **Bổ ngữ (complements)**: thành tố phụ thuộc gắn kết chặt chẽ, được chính từ trung tâm đòi hỏi hoặc cho phép để hoàn chỉnh nghĩa. Ví dụ, danh từ *decision* hay tính từ *fond* đòi hỏi bổ ngữ tương ứng (*fond **of jazz***; *a decision **to leave***), và giới từ thường đi với bổ ngữ là cụm danh từ (*under **the desk***).\n- **Thành phần bổ nghĩa / định ngữ (modifiers)** (tiền bổ nghĩa đứng trước trung tâm, hậu bổ nghĩa đứng sau trung tâm): thành tố tùy chọn bổ sung thông tin miêu tả mà không do đặc tính chọn lọc riêng của từ trung tâm quy định (*a **tall** tree **near the gate***).",
+   "examples": [
+    "*a student [of linguistics] [from Da Nang]* → *student* = head; *of linguistics* = complement (licensed by the relational idea of studying); *from Da Nang* = post-modifier.",
+    "*extremely [interested] [in syntax]* → *interested* = head; *extremely* = pre-modifier; *in syntax* = complement.",
+    "Notice ordering: complements normally sit closer to the head than post-modifiers (*a student of linguistics from Da Nang*, not ?*a student from Da Nang of linguistics*)."
+   ]
+  },
+  {
+   "h_en": "3. The five major phrase types",
+   "h_vi": "3. Năm loại cụm từ chính trong tiếng Anh",
+   "en": "Based on the word class of the head (see Chapter 1), English syntax recognises five major phrase types:\n1. **Noun Phrase (NP)**: headed by a noun or pronoun (*books*; *all three new dictionaries on the shelf*). Note that a single pronoun (*they*) or proper noun (*Hanoi*) counts as a full NP.\n2. **Verb Phrase (VP)**: headed by a lexical (main) verb, optionally preceded by auxiliary verbs and accompanied by its complements and modifiers. In phrase-structure descriptions (Greenbaum & Nelson, 2009), *has been reading* is a verb phrase (often called a *verbal group* in narrow terminology), while in generative syntax the VP includes the verb's object and adverbials (*has been reading the article carefully*).\n3. **Adjective Phrase (AdjP)**: headed by an adjective, often with degree adverbs as pre-modifiers (*quite clear*) and PPs or infinitive clauses as complements (*eager to help*).\n4. **Adverb Phrase (AdvP)**: headed by an adverb, usually pre-modified by another degree adverb (*remarkably well*; *too slowly*).\n5. **Prepositional Phrase (PP)**: headed by a preposition followed by a complement, typically an NP (*on the table*; *right behind the door*), though occasionally another PP or clause (*from behind the curtain*; *before leaving*).",
+   "vi": "Dựa trên từ loại của từ trung tâm (xem Chương 1), cú pháp học tiếng Anh phân biệt năm loại cụm từ chính:\n1. **Cụm danh từ (NP)**: có danh từ hoặc đại từ làm trung tâm (*books*; *all three new dictionaries on the shelf*). Cần lưu ý rằng một đại từ đơn (*they*) hoặc danh từ riêng (*Hanoi*) cũng được xem là một NP hoàn chỉnh.\n2. **Cụm động từ (VP)**: có động từ thực từ (động từ chính) làm trung tâm, có thể có các trợ động từ đứng trước cùng các bổ ngữ và thành tố bổ nghĩa đi kèm. Trong ngữ pháp mô tả theo Greenbaum & Nelson (2009), *has been reading* là một cụm động từ (theo nghĩa hẹp chỉ chuỗi động từ), còn trong cú pháp học tạo sinh, VP bao gồm cả tân ngữ và trạng ngữ đi sau động từ (*has been reading the article carefully*).\n3. **Cụm tính từ (AdjP)**: có tính từ làm trung tâm, thường có trạng từ chỉ mức độ làm tiền bổ nghĩa (*quite clear*) và PP hoặc cụm nguyên mẫu làm bổ ngữ (*eager to help*).\n4. **Cụm trạng từ (AdvP)**: có trạng từ làm trung tâm, thường được tiền bổ nghĩa bởi một trạng từ chỉ mức độ khác (*remarkably well*; *too slowly*).\n5. **Cụm giới từ (PP)**: có giới từ làm trung tâm, theo sau bởi bổ ngữ thường là một NP (*on the table*; *right behind the door*), đôi khi là một PP khác hoặc mệnh đề (*from behind the curtain*; *before leaving*).",
+   "examples": [
+    "NP: *[the tall boy with glasses]* (head: *boy*)",
+    "AdjP: *[much more confident about the exam]* (head: *confident*)",
+    "AdvP: *[surprisingly quickly]* (head: *quickly*)",
+    "PP: *[just outside the lecture hall]* (pre-modifier *just* + head *outside* + NP complement *the lecture hall*)"
+   ]
+  },
+  {
+   "h_en": "4. Internal structure of the Noun Phrase and Verb Phrase",
+   "h_vi": "4. Cấu trúc nội tại của Cụm danh từ và Cụm động từ",
+   "en": "The **Noun Phrase** has the richest internal architecture in English and follows a strict linear order: **(Determiner) + (Pre-modifier) + Head + (Post-modifier / Complement)**. Determiners (articles, demonstratives, possessives, quantifiers) occupy the leftmost slot and cannot co-occur freely (*the my book* is ungrammatical, though *all my books* combines a predeterminer with a central determiner). Pre-modifiers are typically AdjPs (*a **very old** house*) or nouns (*a **syntax** textbook*), ordered roughly from subjective opinion to size, age, colour, origin and material. Post-modifiers include PPs (*the book **on the desk***), participial clauses (*the student **sitting at the back***) and relative clauses (*the essay **that she wrote***).\n\nThe **Verb Phrase** (in its narrower structural sense of auxiliary + lexical verb) also observes a fixed sequence: **(Modal) + (Perfect *have*) + (Progressive *be*) + (Passive *be*) + Lexical Verb**, as in *must have been being interviewed*. Each auxiliary dictates the inflectional form of the word immediately following it: modal + base form, *have* + past participle (*-en/-ed*), progressive *be* + *-ing* participle, and passive *be* + past participle. Only the first verb in a finite VP carries tense.",
+   "vi": "**Cụm danh từ (NP)** có cấu trúc nội tại phong phú nhất trong tiếng Anh và tuân theo trật tự tuyến tính nghiêm ngặt: **(Từ hạn định) + (Tiền bổ nghĩa) + Danh từ trung tâm + (Hậu bổ nghĩa / Bổ ngữ)**. Từ hạn định (mạo từ, từ chỉ định, từ sở hữu, lượng từ) đứng ở vị trí ngoài cùng bên trái và không thể kết hợp tùy tiện (*the my book* là sai ngữ pháp, dù *all my books* kết hợp tiền hạn định với hạn định trung tâm). Tiền bổ nghĩa thường là cụm tính từ (*a **very old** house*) hoặc danh từ (*a **syntax** textbook*), sắp xếp tương đối theo trật tự từ đánh giá chủ quan đến kích cỡ, tuổi tác, màu sắc, nguồn gốc và chất liệu. Hậu bổ nghĩa gồm cụm giới từ (*the book **on the desk***), cụm phân từ (*the student **sitting at the back***) và mệnh đề quan hệ (*the essay **that she wrote***).\n\n**Cụm động từ (VP)** (xét theo cấu trúc hẹp gồm trợ động từ + động từ chính) cũng tuân theo trình tự cố định: **(Động từ tình thái) + (Hoàn thành *have*) + (Tiếp diễn *be*) + (Bị động *be*) + Động từ chính**, như trong *must have been being interviewed*. Mỗi trợ động từ quy định hình thái biến tố của động từ đứng ngay sau nó: tình thái + nguyên thể không *to*, *have* + quá khứ phân từ, *be* tiếp diễn + hiện tại phân từ *-ing*, và *be* bị động + quá khứ phân từ. Chỉ động từ đầu tiên trong cụm động từ hữu hạn mang dấu hiệu thì.",
+   "examples": [
+    "NP order: *[all (predet.) those (det.)] [lovely little wooden (pre-mods)] [boxes (head)] [on the shelf (post-mod PP)]*.",
+    "VP auxiliary chain: *could (modal) + have (perfect → -en) + been (progressive → -ing) + writing (lexical)*.",
+    "Note on **recursion**: an NP can contain a PP, which contains another NP (*[NP the key [PP to [NP the door [PP of [NP the room]]]]]*)."
+   ]
+  },
+  {
+   "h_en": "5. Representing structure: brackets, trees and ambiguity",
+   "h_vi": "5. Biểu diễn cấu trúc: ngoặc vuông, sơ đồ cây và tính mơ hồ cấu trúc",
+   "en": "Linguists represent hierarchical phrase structure in two equivalent ways: **labelled bracketing** and **phrase-structure tree diagrams**. Labelled bracketing is compact for written analysis (`[NP [Det the] [AdjP [AdvP very] [Adj old]] [N book]]`), while tree diagrams visually highlight **mother–daughter** relationships (e.g., NP dominates Det, AdjP, and N) and **recursion** (embedding one phrase inside another of the same or different category).\n\nTree diagrams are especially powerful for explaining **structural ambiguity** — when a single string of words has two distinct meanings because its constituents can be grouped in two different ways. Consider *old men and women*: if *old* modifies only *men*, the grouping is `[NP [NP old men] and [NP women]]`; if *old* modifies the coordinated noun phrase, the grouping is `[NP [AdjP old] [N men and women]]`. Similarly, in *The teacher saw the student with a telescope*, the PP *with a telescope* can attach inside the object NP (modifying *the student*) or directly under the VP (modifying the verb *saw* as an instrument).",
+   "vi": "Các nhà ngôn ngữ học biểu diễn cấu trúc tôn ti của cụm từ bằng hai cách tương đương: **ngoặc vuông có nhãn** (labelled bracketing) và **sơ đồ cây cấu trúc cụm từ** (tree diagrams). Ngoặc vuông có nhãn rất gọn khi trình bày trên văn bản (`[NP [Det the] [AdjP [AdvP very] [Adj old]] [N book]]`), còn sơ đồ cây thể hiện trực quan quan hệ **nút mẹ – nút con** (ví dụ, NP chi phối Det, AdjP và N) cũng như tính **đệ quy** (lồng một cụm từ vào trong một cụm từ cùng loại hoặc khác loại).\n\nSơ đồ cây đặc biệt hữu ích để giải thích **hiện tượng mơ hồ cấu trúc** (structural ambiguity) — khi cùng một chuỗi từ có hai cách hiểu khác nhau do các thành tố có thể được nhóm theo hai cấu trúc khác nhau. Xét cụm *old men and women*: nếu *old* chỉ bổ nghĩa cho *men*, cấu trúc là `[NP [NP old men] and [NP women]]`; nếu *old* bổ nghĩa cho cả hai danh từ phối hợp, cấu trúc là `[NP [AdjP old] [N men and women]]`. Tương tự, trong *The teacher saw the student with a telescope*, cụm giới từ *with a telescope* có thể gắn vào bên trong NP tân ngữ (bổ nghĩa cho *the student*) hoặc gắn trực tiếp dưới VP (bổ nghĩa công cụ cho hành động *saw*).",
+   "examples": [
+    "Ambiguity 1: *I bought a [book about syntax] [for beginners]* (PP2 modifies the whole NP or VP) vs *I bought a book about [syntax for beginners]* (PP2 inside NP2).",
+    "Ambiguity 2: *[small boys] and [girls]* (only boys are small) vs *small [boys and girls]* (both boys and girls are small)."
+   ]
+  }
+ ],
+ "table": {
+  "caption": "The five English phrase types and their internal slots · Năm loại cụm từ tiếng Anh và cấu trúc nội tại",
+  "head": [
+   "Phrase type",
+   "Head",
+   "Typical pre-head dependents",
+   "Typical post-head dependents",
+   "Example (head in bold)"
+  ],
+  "rows": [
+   [
+    "Noun Phrase (NP)",
+    "Noun / Pronoun",
+    "Determiner, AdjP, Noun",
+    "PP, Clause, AdjP (rare)",
+    "those two clever **students** from Hue"
+   ],
+   [
+    "Verb Phrase (VP)",
+    "Lexical verb",
+    "Auxiliary verbs, AdvP",
+    "NP, PP, AdvP, Clause (broad VP)",
+    "has carefully **checked** the test"
+   ],
+   [
+    "Adjective Phrase (AdjP)",
+    "Adjective",
+    "Degree AdvP",
+    "PP, *to*-infinitive / *that*-clause",
+    "extremely **proud** of her class"
+   ],
+   [
+    "Adverb Phrase (AdvP)",
+    "Adverb",
+    "Degree AdvP",
+    "PP, comparative clause",
+    "surprisingly **fluently** for a beginner"
+   ],
+   [
+    "Prepositional Phrase (PP)",
+    "Preposition",
+    "Degree/focus adverb (*right*, *just*)",
+    "NP (obligatory complement), PP, Clause",
+    "right **under** the wooden desk"
+   ]
+  ]
+ },
+ "vn_notes": [
+  {
+   "en": "In Vietnamese noun phrases, descriptive adjectives and relative-like modifiers follow the head noun (*quyển sách **mới** **rất hay** này*), whereas English places adjective pre-modifiers before the noun (*this **very interesting new** book*). Vietnamese learners therefore frequently produce post-posed adjectives such as *a book very good* or omit determiners (*book on table*), especially when translating from Vietnamese.",
+   "vi": "Trong cụm danh từ tiếng Việt, tính từ miêu tả và định ngữ thường đứng sau danh từ trung tâm (*quyển sách **mới** **rất hay** này*), trong khi tiếng Anh đặt tiền bổ nghĩa tính từ trước danh từ (*this **very interesting new** book*). Vì vậy, người học Việt Nam hay đặt nhầm tính từ ra sau danh từ như *a book very good* hoặc bỏ sót từ hạn định (*book on table*), nhất là khi dịch từ tiếng Việt."
+  },
+  {
+   "en": "Vietnamese expresses tense, aspect and passive meaning through separate pre-verbal particles (*đã*, *đang*, *sẽ*, *bị/được*) without changing verb endings. In English VPs, each auxiliary selects a specific inflectional form on the next verb, leading Vietnamese learners to produce errors like *is write*, *must to go* or *have study*.",
+   "vi": "Tiếng Việt biểu đạt thời, thể và bị động bằng các hư từ đứng trước động từ (*đã*, *đang*, *sẽ*, *bị/được*) mà không biến đổi hình thái động từ. Trong cụm động từ tiếng Anh, mỗi trợ động từ lại quy định một dạng biến tố cụ thể cho động từ theo sau, khiến người học Việt Nam dễ mắc lỗi như *is write*, *must to go* hay *have study*."
+  },
+  {
+   "en": "Vietnamese allows multiple modifiers before nouns only for classifiers and quantifiers (*ba **cái** bàn*), whereas English has no general noun classifiers but enforces strict determiner rules (*the/a/my* cannot be omitted before singular countable nouns). Teaching NP structure as fixed slots (Det + Pre-mod + Head + Post-mod) helps high school students self-correct missing articles and determiners.",
+   "vi": "Tiếng Việt dùng loại từ và lượng từ trước danh từ (*ba **cái** bàn*), còn tiếng Anh không có hệ thống loại từ bắt buộc nhưng lại có quy tắc chặt chẽ về từ hạn định (*the/a/my* không thể lược bỏ trước danh từ đếm được số ít). Dạy cấu trúc NP theo các ô cố định (Hạn định + Tiền bổ nghĩa + Trung tâm + Hậu bổ nghĩa) giúp học sinh phổ thông tự sửa lỗi thiếu mạo từ và từ hạn định."
+  },
+  {
+   "en": "In Vietnamese secondary-school classrooms, showing simple bracketed chunks (`[The girl in the red coat] [is waiting]`) before introducing full tree diagrams improves reading comprehension of long academic sentences, because learners stop translating word by word and learn to identify the head noun of complex NPs.",
+   "vi": "Ở lớp học phổ thông Việt Nam, việc cho học sinh tách câu bằng ngoặc vuông đơn giản (`[The girl in the red coat] [is waiting]`) trước khi giới thiệu sơ đồ cây giúp cải thiện rõ rệt kỹ năng đọc hiểu câu dài, vì người học ngừng dịch từng từ rời rạc và biết tìm danh từ trung tâm của các NP phức tạp."
+  }
+ ],
+ "terms": [
+  {
+   "en": "constituent",
+   "vi": "thành tố",
+   "def": "a word or group of words functioning as a single hierarchical unit within a larger structure"
+  },
+  {
+   "en": "constituency test",
+   "vi": "phép thử thành tố",
+   "def": "a diagnostic test (substitution, movement, coordination, stand-alone) used to verify whether a string forms a phrase"
+  },
+  {
+   "en": "head",
+   "vi": "từ trung tâm",
+   "def": "the obligatory word that determines the syntactic category and core meaning of a phrase"
+  },
+  {
+   "en": "complement",
+   "vi": "bổ ngữ",
+   "def": "a dependent licensed or required by a specific head to complete its meaning"
+  },
+  {
+   "en": "modifier",
+   "vi": "thành phần bổ nghĩa (định ngữ)",
+   "def": "an optional dependent that adds descriptive information to a head without being subcategorised by it"
+  },
+  {
+   "en": "determiner",
+   "vi": "từ hạn định",
+   "def": "a grammatical word (article, demonstrative, possessive, quantifier) introducing a noun phrase"
+  },
+  {
+   "en": "recursion",
+   "vi": "tính đệ quy",
+   "def": "the embedding of a phrase inside another phrase, allowing infinitely expandable structures"
+  },
+  {
+   "en": "structural ambiguity",
+   "vi": "tính mơ hồ cấu trúc",
+   "def": "two or more distinct meanings of a single expression arising from different constituent groupings"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In *The student in the front row asked a question*, which string fails standard constituency tests?",
+   "options": [
+    "the student in the front row",
+    "in the front row",
+    "student in the",
+    "a question"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "*student in the* cannot be replaced by a single pro-form, moved as a unit, or used as a stand-alone answer, because *the* belongs with *front row*.",
+    "vi": "*student in the* không thể thay thế bằng một từ đại diện, không di chuyển thành một khối và không đứng độc lập làm câu trả lời được vì *the* đi với *front row*."
+   }
+  },
+  {
+   "q": "What is the syntactic head of the phrase *extremely proud of her younger brother*?",
+   "options": [
+    "extremely",
+    "proud",
+    "of",
+    "brother"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "*proud* is the obligatory adjective that determines the category of the whole AdjP; *extremely* is a pre-modifier and *of her younger brother* is a PP complement.",
+    "vi": "*proud* là tính từ bắt buộc quyết định phạm trù AdjP của cả cụm; *extremely* là tiền bổ nghĩa và *of her younger brother* là bổ ngữ PP."
+   }
+  },
+  {
+   "q": "In *a teacher of English with ten years of experience*, what is the syntactic status of *of English*?",
+   "options": [
+    "A complement closely licensed by *teacher*",
+    "A determiner",
+    "A pre-modifier",
+    "An adverbial clause"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "*of English* completes the relational meaning of *teacher* (a complement) and therefore sits closer to the head than the optional post-modifier *with ten years of experience*.",
+    "vi": "*of English* hoàn chỉnh nghĩa quan hệ của *teacher* (bổ ngữ) nên đứng gần từ trung tâm hơn hậu bổ nghĩa tùy chọn *with ten years of experience*."
+   }
+  },
+  {
+   "q": "Which sentence demonstrates the **movement (clefting)** constituency test on a PP?",
+   "options": [
+    "She put the keys *there*.",
+    "Where did she put the keys? — *On the shelf.*",
+    "She put the keys *on the shelf and on the desk*.",
+    "*It was on the shelf* that she put the keys."
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Clefting (*It was [on the shelf] that...*) moves the entire PP constituent to the focus position; A is substitution, B is stand-alone, and C is coordination.",
+    "vi": "Câu chẻ (*It was [on the shelf] that...*) di chuyển toàn bộ thành tố PP lên vị trí tiêu điểm; phương án A là phép thay thế, B là phép trả lời độc lập, C là phép đẳng lập."
+   }
+  },
+  {
+   "q": "Which sequence represents a grammatical English Verb Phrase auxiliary order?",
+   "options": [
+    "has must be writing",
+    "is having been written",
+    "may have been being revised",
+    "will been have revised"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "English auxiliaries follow the strict order Modal (*may*) + Perfect *have* + Progressive *be* (*been*) + Passive *be* (*being*) + Lexical verb (*revised*).",
+    "vi": "Trợ động từ tiếng Anh tuân theo trật tự chặt chẽ: Tình thái (*may*) + Hoàn thành *have* + Tiếp diễn *be* (*been*) + Bị động *be* (*being*) + Động từ chính (*revised*)."
+   }
+  },
+  {
+   "q": "In the phrase *just inside the main entrance*, what phrase type is the whole expression?",
+   "options": [
+    "Noun Phrase (NP)",
+    "Prepositional Phrase (PP)",
+    "Adverb Phrase (AdvP)",
+    "Adjective Phrase (AdjP)"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "The head is the preposition *inside*, pre-modified by the focus adverb *just* and followed by the NP complement *the main entrance*, forming a PP.",
+    "vi": "Từ trung tâm là giới từ *inside*, có trạng từ nhấn mạnh *just* tiền bổ nghĩa và bổ ngữ NP *the main entrance* theo sau, tạo thành một PP."
+   }
+  },
+  {
+   "q": "Which labelled bracketing accurately represents the reading of *fresh fruit and vegetables* where BOTH fruit and vegetables are fresh?",
+   "options": [
+    "[NP [AdjP fresh] [N fruit and vegetables]]",
+    "[NP [NP fresh fruit] and [NP vegetables]]",
+    "[AdjP [Adj fresh] [NP fruit and vegetables]]",
+    "[NP [N fresh] [PP fruit and vegetables]]"
+   ],
+   "answer": 0,
+   "explain": {
+    "en": "Placing `[AdjP fresh]` outside the coordinated nominal `[fruit and vegetables]` gives it scope over both nouns.",
+    "vi": "Đặt `[AdjP fresh]` ở ngoài cụm danh từ phối hợp `[fruit and vegetables]` giúp *fresh* bổ nghĩa cho cả hai danh từ."
+   }
+  },
+  {
+   "q": "In *the report on the table in the corner of the office*, which syntactic property allows multiple PPs to nest inside one NP?",
+   "options": [
+    "Subcategorisation",
+    "Inflection",
+    "Ellipsis",
+    "Recursion"
+   ],
+   "answer": 3,
+   "explain": {
+    "en": "Recursion allows a PP to contain an NP which in turn contains another PP, creating indefinitely deep phrase embedding.",
+    "vi": "Tính đệ quy cho phép một PP chứa một NP, rồi NP đó lại chứa một PP khác, tạo nên các cấu trúc lồng nhau nhiều tầng."
+   }
+  },
+  {
+   "q": "A Vietnamese learner writes *He has buy a book very interesting*. Which two phrase-structure rules were violated?",
+   "options": [
+    "Modal selection in VP and post-modifier PP placement",
+    "Perfect auxiliary inflection in VP and pre-nominal AdjP placement in NP",
+    "Determiner omission in NP and progressive aspect in VP",
+    "Prepositional complementation in PP and coordination in NP"
+   ],
+   "answer": 1,
+   "explain": {
+    "en": "Perfect *have* requires a past participle (*bought*, not *buy*), and in English NPs an AdjP modifier (*very interesting*) normally precedes the head noun (*a very interesting book*).",
+    "vi": "Trợ động từ hoàn thành *have* đòi hỏi quá khứ phân từ (*bought* chứ không phải *buy*), và trong NP tiếng Anh, AdjP bổ nghĩa (*very interesting*) thường đứng trước danh từ trung tâm (*a very interesting book*)."
+   }
+  },
+  {
+   "q": "Why does *They saw the boy with binoculars* exhibit structural ambiguity?",
+   "options": [
+    "Because *binoculars* can function as either a verb or a noun",
+    "Because *with* has no complement inside the PP",
+    "Because the PP *with binoculars* can attach either inside the object NP or directly inside the VP",
+    "Because *saw* is an auxiliary verb that selects two determiners"
+   ],
+   "answer": 2,
+   "explain": {
+    "en": "Attaching *with binoculars* inside the object NP means the boy had binoculars; attaching it under the VP means *they* used binoculars to see him.",
+    "vi": "Nếu *with binoculars* gắn vào trong NP tân ngữ thì cậu bé có ống nhòm; nếu gắn trực tiếp dưới VP thì *they* dùng ống nhòm để nhìn thấy cậu bé."
+   }
+  }
+ ],
+ "refs": [
+  "Huddleston, R., & Pullum, G. K. (2005). *A student's introduction to English grammar*. Cambridge University Press. — Chapters 5–7.",
+  "Greenbaum, S., & Nelson, G. (2009). *An introduction to English grammar* (3rd ed.). Pearson Longman. — Chapter 4 (The structures of phrases).",
+  "Burton-Roberts, N. (2016). *Analysing sentences: An introduction to English syntax* (4th ed.). Routledge. — Chapters 2–3, 6–7."
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "id": "cam-listening-05",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 05",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A pottery class (Questions 1–2)",
+    "context": "You hear two friends talking about a pottery class they have started attending.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Well, that was definitely harder than it looked on television. My bowl collapsed twice before I even got it off the wheel."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Mine looks more like an ashtray than a mug, so you're not alone. Still, I'm glad you talked me into signing up. When I first saw the advert, I assumed it would be full of people who'd been doing it for years and I'd feel completely out of place."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Oh, everyone's a beginner, which is a relief. What about the instructor, though? I was a bit surprised at how little he actually stepped in to fix our mistakes."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Yeah, I noticed that too. At first I wondered if he was just ignoring us, especially when my clay went flying across the bench. But actually, having to rescue it myself taught me far more than watching him do it perfectly. I'm really glad he leaves us to figure things out."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "True — though I wouldn't mind a tiny bit more guidance before we glaze them next week."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I'm sure he'll show us the basics for that."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What made the man hesitant about joining the pottery class?",
+        "options": [
+         "He thought the course would be too expensive.",
+         "He feared the other students would be more experienced.",
+         "He was worried about making a mess during the lessons."
+        ],
+        "answer": "B",
+        "explain": "The man says he assumed the class 'would be full of people who'd been doing it for years and I'd feel completely out of place'. He does not mention the cost, and his clay flying across the bench happened only after the class began."
+       },
+       {
+        "n": 2,
+        "q": "How does the man now feel about the instructor's teaching style?",
+        "options": [
+         "He wishes the instructor would demonstrate more techniques.",
+         "He believes the instructor ignores beginners unfairly.",
+         "He appreciates being encouraged to solve problems independently."
+        ],
+        "answer": "C",
+        "explain": "Although he initially wondered if the instructor was ignoring them, he concludes that 'having to rescue it myself taught me far more than watching him do it perfectly. I'm really glad he leaves us to figure things out.' It is the woman who asks for a bit more guidance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · A workplace mentoring scheme (Questions 3–4)",
+    "context": "You hear two colleagues talking about a new mentoring scheme at their company.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Have you had your first meeting with your mentor yet? I've been matched with someone from the finance department, which threw me a bit since I work in marketing."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Funny you should say that — I was paired with someone from legal. At first I thought human resources had mixed up the forms, but they actually do it deliberately. Apparently, the idea is that talking to someone outside your own team helps you see how the wider business operates."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "I can see the logic, I suppose. Did you get much out of the session?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "More than I expected, honestly. We barely discussed my daily tasks, which was a relief because I get enough of that in team meetings. Instead, she asked me what kind of projects I'd like to be leading in three years' time. Nobody's ever put that question to me before, and it made me realise I haven't really got a plan."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Maybe I'll go into mine with a more open mind, then."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "Why are staff matched with mentors from different departments?",
+        "options": [
+         "to broaden their understanding of the company",
+         "to encourage them to apply for a different role",
+         "to fix a mistake made by human resources"
+        ],
+        "answer": "A",
+        "explain": "The woman explains that human resources pairs staff across departments 'deliberately' because 'talking to someone outside your own team helps you see how the wider business operates'. She only initially thought the forms had been mixed up."
+       },
+       {
+        "n": 4,
+        "q": "What does the woman say she found most valuable about her first session?",
+        "options": [
+         "receiving practical advice on her current workload",
+         "being prompted to think about her long-term goals",
+         "hearing about the history of the legal department"
+        ],
+        "answer": "B",
+        "explain": "She notes they 'barely discussed my daily tasks' and instead her mentor asked what projects she would like to lead 'in three years' time', which 'made me realise I haven't really got a plan'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Narrating audiobooks (Questions 5–6)",
+    "context": "You hear part of a radio interview with Tom Davies, an actor who narrates audiobooks.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Tom, many listeners assume narrating an audiobook is just reading aloud into a microphone. How does it compare with acting on stage?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "People underestimate how physically tiring it is. You're sitting completely still in a small, padded booth for six hours a day, yet you still have to keep your voice warm and expressive. On stage, I've got movement, lighting and other actors to bounce off. In the booth, there's nowhere to hide — if your concentration slips for even a second, the microphone picks it up immediately."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And how do you handle novels with lots of different characters?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Early in my career I made the mistake of giving everyone a wildly exaggerated accent, which just distracted listeners from the story. Now I keep it far more subtle — maybe a slight shift in pace or a different rhythm of speech. That's usually enough for the ear to tell who's talking without turning a serious drama into a cartoon."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What does Tom say is challenging about working in a recording booth?",
+        "options": [
+         "The equipment rarely captures quiet speech accurately.",
+         "He has to stand in an uncomfortable position for hours.",
+         "He must maintain full focus without usual theatrical support."
+        ],
+        "answer": "C",
+        "explain": "Tom says he sits still without 'movement, lighting and other actors to bounce off', and 'if your concentration slips for even a second, the microphone picks it up immediately'. The microphone is very sensitive, and he sits rather than stands."
+       },
+       {
+        "n": 6,
+        "q": "How has Tom's approach to voicing characters changed over time?",
+        "options": [
+         "He now uses smaller vocal adjustments to distinguish them.",
+         "He now asks the author to choose an accent for each one.",
+         "He now reads every character in exactly the same voice."
+        ],
+        "answer": "A",
+        "explain": "Tom used to give characters 'a wildly exaggerated accent', whereas now he keeps it 'far more subtle — maybe a slight shift in pace or a different rhythm of speech' so listeners can still tell who is speaking."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Indoor vertical farming (Questions 7–14)",
+    "context": "You hear an agricultural engineer called Samira Patel talking about her work at an indoor vertical farm.",
+    "script": [
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "Good afternoon, everyone. I'm Samira Patel, and I'm an agricultural engineer at GreenStack. When I tell people I work on a farm, they usually picture muddy boots and rolling green fields. In fact, my workplace is a converted warehouse just off the ring road on the edge of the city. Inside, metal racks rise eight metres from the floor, stacked with trays of fresh greens."
+     },
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "The first thing visitors notice is that there isn't a single handful of soil anywhere in the building. Soil is heavy, messy, and can bring pests indoors. Instead, each tiny seedling starts its life tucked inside a small block of recycled cotton or what look like damp sponges. Those hold the plant steady while leaving the bottom completely free."
+     },
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "Because there's no soil to soak up moisture, we have to feed the plants in a different way. Beneath each tray, a network of nozzles sprays the hanging roots with a fine mist containing dissolved minerals. That approach uses roughly ninety per cent less water than an outdoor field, because anything the leaves don't absorb simply drains down and gets reused."
+     },
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "You'll also notice straight away that the growing rooms don't look like a normal greenhouse. We rely entirely on LED light bars instead of sunlight. You might expect us to use bright white lights, but leaves mainly absorb red and blue wavelengths. When you mix those together, the whole hall glows an intense purple, which always catches new visitors off guard."
+     },
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "Early in my career I assumed our main challenge would be making the plants grow as quickly and as large as possible. In reality, supermarkets can buy huge, fast-growing lettuces anywhere. When chefs and buyers visit us to sign a contract, the first thing they judge is taste. So we adjust the humidity and light schedule just to make the leaves slightly crisper and sweeter."
+     },
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "Of course, vertical farming isn't a magic solution to every food problem. People often ask whether the trays or the nutrient mix push our prices up. They're relatively cheap. Our biggest single expense by far is electricity, mainly because those banks of LEDs stay switched on for sixteen hours a day. Whenever energy prices jump, our margins shrink overnight."
+     },
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "We've experimented with dozens of crops over the last four years. Leafy salads grow reliably, and we spent six months testing dwarf strawberries, though pollinating them by hand proved too slow to make sense. Surprisingly, our most profitable crop by a long way has been basil. Because it travels badly from abroad, local restaurants are happy to pay well for bunches picked the very same morning."
+     },
+     {
+      "sp": "Samira",
+      "v": "f2",
+      "text": "If you're thinking of moving into this sector, you might imagine you need a degree in plant biology. That certainly helps, and we do employ two botanists. However, with thousands of metres of pipework keeping every rack fed, the skill that genuinely makes a candidate stand out to us is plumbing. Software engineers are easy to find; someone who can fix a leaking valve in ten minutes is worth their weight in gold."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Samira's indoor farm is located inside a former ________ on the outskirts of the city.",
+        "answer": [
+         "warehouse"
+        ],
+        "explain": "'my workplace is a converted warehouse just off the ring road on the edge of the city'."
+       },
+       {
+        "n": 8,
+        "q": "Young plants are held in place by damp ________ instead of soil.",
+        "answer": [
+         "sponges"
+        ],
+        "explain": "'each tiny seedling starts its life tucked inside a small block of recycled cotton or what look like damp sponges'."
+       },
+       {
+        "n": 9,
+        "q": "Plant roots receive minerals through a fine ________ sprayed from underneath the trays.",
+        "answer": [
+         "mist"
+        ],
+        "explain": "'a network of nozzles sprays the hanging roots with a fine mist containing dissolved minerals'."
+       },
+       {
+        "n": 10,
+        "q": "The growing rooms appear ________ inside because of the mix of red and blue LED lights.",
+        "answer": [
+         "purple"
+        ],
+        "explain": "'leaves mainly absorb red and blue wavelengths. When you mix those together, the whole hall glows an intense purple'. White lights are what visitors wrongly expect."
+       },
+       {
+        "n": 11,
+        "q": "When choosing suppliers, supermarkets and chefs pay the most attention to the ________ of the crops.",
+        "answer": [
+         "taste"
+        ],
+        "explain": "'When chefs and buyers visit us to sign a contract, the first thing they judge is taste.' Size and speed are less important."
+       },
+       {
+        "n": 12,
+        "q": "Samira identifies ________ as the farm's largest operating cost.",
+        "answer": [
+         "electricity"
+        ],
+        "explain": "'Our biggest single expense by far is electricity, mainly because those banks of LEDs stay switched on for sixteen hours a day.' Trays and nutrient mix are described as 'relatively cheap'."
+       },
+       {
+        "n": 13,
+        "q": "Of all the crops tested, ________ has proved the most profitable.",
+        "answer": [
+         "basil"
+        ],
+        "explain": "'Surprisingly, our most profitable crop by a long way has been basil.' Strawberries were too slow to pollinate by hand."
+       },
+       {
+        "n": 14,
+        "q": "Samira says that applicants with experience in ________ stand out most during recruitment.",
+        "answer": [
+         "plumbing"
+        ],
+        "explain": "'the skill that genuinely makes a candidate stand out to us is plumbing'. Plant biology helps, but she says plumbing is far rarer and harder to find."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a dictionary editor (Questions 15–20)",
+    "context": "You hear an interview with David Okafor, who works as a senior editor for a major English dictionary.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "David, lots of people imagine dictionary editors as strict judges deciding which words are 'proper' English and which aren't. Is that how you see the job?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Not at all — that's actually the biggest myth about us. If I were trying to police the language, I'd be fighting a losing battle. Our real responsibility is to act like recorders or journalists. We track how people genuinely speak and write across different regions and professions, and then reflect that accurately. Even if a particular use makes me wince personally, my feelings don't belong on the page."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "With social media inventing new slang every week, how do you decide which words make it into the dictionary?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Frequency alone isn't enough, otherwise we'd be stuffed with jokes that vanish after a fortnight. We run huge digital databases — billions of words from news sites, novels, podcasts, even recipes. What we look for is staying power: a word needs to appear steadily over several years and turn up in different kinds of writing. A buzzword that only trends among teenagers on one platform usually gets put on a watchlist while we wait to see if it settles in."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "What's the hardest part of writing a definition for a familiar everyday word?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Surprisingly, the simpler the word, the harder it gets. Defining 'photosynthesis' is straightforward because scientists agree on what it means. Try defining 'run' or 'table' without falling into a circle — you quickly realise how many subtle senses they carry. And we try hard not to use rare or academic vocabulary to explain an ordinary term. If a reader has to look up three other words just to understand my definition, I've failed."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "You must get plenty of letters from angry readers whenever an update is announced."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Oh, hundreds! People feel deeply protective of the English they grew up with. Usually they're upset about us adding an informal phrase, or accepting a meaning they consider 'wrong'. I actually find those emails reassuring in a way. They're rarely rude just for the sake of it — they show how much ordinary people care about words and clarity. I'd worry far more if nobody bothered to write in at all."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Do you miss the days when a new edition meant a heavy printed volume sitting on every bookshelf?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Nostalgically, yes — there was something magical about turning a thin paper page and stumbling across a word you weren't even looking for. That accidental discovery is harder to recreate when you type straight into a search box. On the other hand, online publishing frees us from the nightmare of cutting older terms just to save space. I wouldn't go back to print for practical reasons, even though I still keep a tattered paper copy on my desk at home."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Finally, with automated language tools getting smarter every year, do you worry about the future of your profession?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Software is brilliant at spotting patterns in massive collections of text — we already rely on it to flag emerging phrases far faster than a human ever could. Where it still falls short is recognising irony, regional humour or whether a term is genuinely offensive in a particular community. So rather than replacing editors, I expect these tools will simply take over the repetitive sorting, leaving us free to do the thoughtful judgement calls."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What does David say is the main responsibility of dictionary editors?",
+        "options": [
+         "deciding which new words deserve to be encouraged",
+         "preserving traditional meanings from rapid change",
+         "documenting how the language is actually used",
+         "correcting common mistakes made in the media"
+        ],
+        "answer": "C",
+        "explain": "David says policing the language is 'the biggest myth' and that their real job is to act like 'recorders or journalists' who 'track how people genuinely speak and write'."
+       },
+       {
+        "n": 16,
+        "q": "Before adding a new word to the dictionary, what do editors look for?",
+        "options": [
+         "evidence that it continues to be used across varied contexts",
+         "confirmation from language professors at major universities",
+         "proof that it has appeared in at least one bestselling book",
+         "popularity among younger speakers on social media"
+        ],
+        "answer": "A",
+        "explain": "'What we look for is staying power: a word needs to appear steadily over several years and turn up in different kinds of writing.' Buzzwords on one social media platform are only put on a watchlist."
+       },
+       {
+        "n": 17,
+        "q": "According to David, what makes defining everyday words difficult?",
+        "options": [
+         "deciding which scientific terms to include alongside it",
+         "keeping the explanation shorter than a single line",
+         "avoiding outdated examples from classic literature",
+         "explaining it clearly without relying on complicated language"
+        ],
+        "answer": "D",
+        "explain": "He explains that everyday words carry many subtle senses and 'we try hard not to use rare or academic vocabulary to explain an ordinary term. If a reader has to look up three other words… I've failed.'"
+       },
+       {
+        "n": 18,
+        "q": "How does David react to complaints from readers about new updates?",
+        "options": [
+         "He tries to ignore them whenever possible.",
+         "He welcomes them as proof of public interest in language.",
+         "He believes most come from people who never read dictionaries.",
+         "He often removes newly added words after reading them."
+        ],
+        "answer": "B",
+        "explain": "'I actually find those emails reassuring in a way… they show how much ordinary people care about words and clarity. I'd worry far more if nobody bothered to write in at all.'"
+       },
+       {
+        "n": 19,
+        "q": "What disadvantage of online dictionaries does David mention?",
+        "options": [
+         "It makes it impossible to check spelling accurately.",
+         "It encourages editors to remove too many historical words.",
+         "It takes much longer for readers to look up a specific entry.",
+         "It reduces the chance of finding unfamiliar words unexpectedly."
+        ],
+        "answer": "D",
+        "explain": "He misses 'stumbling across a word you weren't even looking for. That accidental discovery is harder to recreate when you type straight into a search box.' In fact, online dictionaries avoid having to cut older words."
+       },
+       {
+        "n": 20,
+        "q": "What is David's prediction about automated language tools?",
+        "options": [
+         "Automated tools will soon write better definitions than humans.",
+         "Human editors will spend more time sorting raw data manually.",
+         "Technology will handle routine analysis while editors judge nuance.",
+         "Dictionaries will stop tracking informal or regional expressions."
+        ],
+        "answer": "C",
+        "explain": "He says software struggles with irony, humour and offence, so it will 'take over the repetitive sorting, leaving us free to do the thoughtful judgement calls'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Trying a home exchange (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about going on holiday by swapping homes with another family.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "When we realised we had six weeks off together last summer, we looked at apartment prices on the coast and nearly gave up. Swapping our flat meant the accommodation cost virtually nothing, which was the only way we could afford such a long stretch away. I didn't expect the lead-up to be quite so frantic, though. I spent three evenings clearing out wardrobes, labelling every light switch and scrubbing the oven so strangers wouldn't judge us. By the time we locked the front door, I honestly needed a holiday just to recover from getting ready. At least the actual trip went smoothly."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "Our two labradors are getting on in years, and putting them in kennels makes them miserable, so we'd barely been abroad in a decade. A friend suggested home-swapping with another dog-loving couple who could take care of ours while we took care of theirs, and it solved everything. What really blew us away wasn't even the house itself, though it was lovely — it was the thick binder the owners left on the kitchen table. They'd listed every hidden bakery, quiet walking route and reliable mechanic within twenty miles. No travel website comes close to that kind of insider detail."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "My partner and I had been talking seriously about relocating to Lisbon for a year, and everyone told us not to make a decision based on a quick weekend in a hotel. So we arranged a month-long exchange in a residential block to see if daily life there actually suited us. As a research exercise it worked brilliantly, though I was taken aback by how self-conscious I felt inside the flat itself. Using someone else's crockery, opening their kitchen drawers, sleeping under their framed family photos — I spent the whole month tiptoeing around in case I broke a mug or scratched the table."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "It was my mum's seventieth, and I wanted my brothers, their kids and my parents all under one roof rather than scattered across five pricey hotel rooms. Finding a family farmhouse big enough to fit all nine of us through an exchange site was a total game changer. I'd half expected us to keep to ourselves, since we were only staying a week. Instead, the people living across the lane dropped off baskets of fruit from their orchard, lent us extra bikes for the teenagers and even organised a farewell barbecue on our last night. That warmth really made the week unforgettable."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "I'm not planning to emigrate anywhere, and we usually pick shorter trips, so cost wasn't the main factor for us. I'd just grown thoroughly bored of anonymous hotel breakfasts and souvenir shops. Swapping with a family in Lyon gave us a chance to shop at the street market, greet the same baker every morning and experience the city at an ordinary pace. I'll admit I was slightly nervous driving home afterwards — you imagine arriving back to a broken dish or muddy carpets. Instead, the laundry was folded, the fridge was stocked with milk, and the whole flat was honestly spotless — cleaner than when we handed over the keys!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for choosing a home exchange.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to live like a local rather than a tourist"
+       },
+       {
+        "key": "B",
+        "text": "to keep the cost of a long trip down"
+       },
+       {
+        "key": "C",
+        "text": "to have someone look after their pets"
+       },
+       {
+        "key": "D",
+        "text": "to travel with a large group of relatives"
+       },
+       {
+        "key": "E",
+        "text": "to escape extreme weather at home"
+       },
+       {
+        "key": "F",
+        "text": "to practise a foreign language with neighbours"
+       },
+       {
+        "key": "G",
+        "text": "to test whether they wanted to move abroad"
+       },
+       {
+        "key": "H",
+        "text": "to stay in a neighbourhood with no hotels"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "'Swapping our flat meant the accommodation cost virtually nothing, which was the only way we could afford such a long stretch away.'"
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "'putting them in kennels makes them miserable… home-swapping with another dog-loving couple who could take care of ours… solved everything.'"
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "G",
+        "explain": "'talking seriously about relocating to Lisbon… arranged a month-long exchange… to see if daily life there actually suited us.'"
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "'I wanted my brothers, their kids and my parents all under one roof… big enough to fit all nine of us.'"
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'bored of anonymous hotel breakfasts and souvenir shops… a chance to shop at the street market, greet the same baker every morning and experience the city at an ordinary pace.' She rules out moving abroad and cost."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised or stood out most for each speaker. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how much local advice their hosts left behind"
+       },
+       {
+        "key": "B",
+        "text": "how easy it was to build trust with strangers"
+       },
+       {
+        "key": "C",
+        "text": "how stressful the preparation felt beforehand"
+       },
+       {
+        "key": "D",
+        "text": "how quickly their children adapted to the house"
+       },
+       {
+        "key": "E",
+        "text": "how awkward it felt using someone else's things"
+       },
+       {
+        "key": "F",
+        "text": "how tidy the hosts left their home on return"
+       },
+       {
+        "key": "G",
+        "text": "how generous the neighbours turned out to be"
+       },
+       {
+        "key": "H",
+        "text": "how hard it was to agree on travel dates"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'I didn't expect the lead-up to be quite so frantic… I honestly needed a holiday just to recover from getting ready.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'What really blew us away… was the thick binder the owners left on the kitchen table. They'd listed every hidden bakery, quiet walking route and reliable mechanic.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'I was taken aback by how self-conscious I felt inside the flat itself. Using someone else's crockery… I spent the whole month tiptoeing around.'"
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "G",
+        "explain": "'the people living across the lane dropped off baskets of fruit… lent us extra bikes… and even organised a farewell barbecue.' He had expected to keep to themselves."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "F",
+        "explain": "'the laundry was folded, the fridge was stocked with milk, and the whole flat was honestly spotless — cleaner than when we handed over the keys!'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

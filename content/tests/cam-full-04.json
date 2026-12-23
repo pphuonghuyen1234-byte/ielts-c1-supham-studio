@@ -1,0 +1,1518 @@
+{
+ "id": "cam-full-04",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 04",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A rooftop walkway (Questions 1–2)",
+    "context": "You hear two friends talking about a new botanical walkway built across the rooftops of a city centre.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I finally made it up to the new rooftop walkway yesterday. Honestly, I'd braced myself for it to be horribly overcrowded, like every other free attraction."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "And was it? I walked past the lift entrance last Saturday and the queue stretched round the block."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Because I went on a Tuesday evening, it was actually surprisingly peaceful. What really threw me, though, was how wind-swept it felt — none of the promotional photos mention that half the taller plants are struggling to stay upright."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Oh, that explains why they've installed those glass screens along the north side. Still, the planting design is clever. Putting low coastal grasses up there gives the city skyline a completely different texture."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I'll give them that. Though I doubt it'll replace a proper park — there's nowhere to kick off your shoes and just sprawl out."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man most about the rooftop walkway?",
+        "options": [
+         "How long he had to queue to enter.",
+         "How exposed it was to the weather.",
+         "How few plants had been put in."
+        ],
+        "answer": "B",
+        "explain": "He says 'What really threw me, though, was how wind-swept it felt' and notes that 'half the taller plants are struggling to stay upright'."
+       },
+       {
+        "n": 2,
+        "q": "What do the speakers agree about?",
+        "options": [
+         "The glass screens spoil the view.",
+         "The walkway is better than a traditional park.",
+         "The planting style has visual merit."
+        ],
+        "answer": "C",
+        "explain": "The woman praises 'the planting design is clever' and the texture it gives the skyline; the man replies 'I'll give them that'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Restoring vintage watches (Questions 3–4)",
+    "context": "You hear part of a radio interview with a watchmaker who repairs mechanical watches.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "With smartwatches everywhere, people keep predicting the end of mechanical watch repair. Have you noticed work drying up?"
+     },
+     {
+      "sp": "Watchmaker",
+      "v": "m2",
+      "text": "Quite the opposite. My waiting list is longer than it was a decade ago. The real crisis isn't demand — it's that almost no one trains apprentices anymore. When my generation retires, owners of heirloom pieces will have a tough time finding anyone who can cut a replacement gear by hand."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Is that what keeps customers loyal — the financial value of antique pieces?"
+     },
+     {
+      "sp": "Watchmaker",
+      "v": "m2",
+      "text": "Rarely. Most people walk in with something worth far less than the cost of servicing it. They keep it going because a grandparent wore it every day for forty years. To them, stopping it from ticking feels like erasing a piece of family history."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 3,
+        "q": "What problem facing his profession does the watchmaker highlight?",
+        "options": [
+         "A shortage of new specialists being trained.",
+         "A sharp fall in customer enquiries.",
+         "Competition from smartwatch manufacturers."
+        ],
+        "answer": "A",
+        "explain": "He states clearly that 'The real crisis isn't demand — it's that almost no one trains apprentices anymore'."
+       },
+       {
+        "n": 4,
+        "q": "According to the watchmaker, why do most customers pay for repairs?",
+        "options": [
+         "To increase the resale value of the watch.",
+         "To preserve a personal connection to relatives.",
+         "To avoid buying a new smartwatch."
+        ],
+        "answer": "B",
+        "explain": "He explains that customers pay more than the watch's worth because 'a grandparent wore it' and stopping it 'feels like erasing a piece of family history'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Overnight shifts at a weather station (Questions 5–6)",
+    "context": "You hear a meteorologist talking about working night shifts at a coastal weather station.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "When I volunteered for the overnight roster, my colleagues thought I'd lost my mind. They pictured endless cups of burnt coffee staring at flat radar screens. And honestly, the first month did throw my body clock into chaos — sleeping in bright July sunlight took heavy blackout blinds and earplugs. What nobody anticipates, though, is the sharp focus you get at three in the morning. There are no committee emails, no phone calls from journalists asking for soundbites. It's just you, the wind gauges, and the Atlantic. When a sudden pressure drop appears out west and you alert the coastguard twenty minutes ahead of the automated model, you feel genuinely useful."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 5,
+        "q": "Why did the woman initially find the night shifts difficult?",
+        "options": [
+         "The monitoring equipment was unreliable.",
+         "She disliked drinking poor-quality coffee.",
+         "It was hard to adjust her sleeping routine."
+        ],
+        "answer": "C",
+        "explain": "She says 'the first month did throw my body clock into chaos' and sleeping in daylight required blinds and earplugs."
+       },
+       {
+        "n": 6,
+        "q": "What does she appreciate most about working overnight?",
+        "options": [
+         "The freedom from everyday interruptions.",
+         "The higher rate of pay.",
+         "The chance to speak directly to journalists."
+        ],
+        "answer": "A",
+        "explain": "She praises 'the sharp focus you get at three in the morning' with 'no committee emails, no phone calls from journalists'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Studying migratory shorebirds (Questions 7–14)",
+    "context": "You hear an ecologist called Hannah Sato giving a talk about studying migratory shorebirds.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Every spring and autumn, millions of shorebirds make astonishing journeys between Arctic breeding grounds and southern winter quarters. Along the way, they gather on wide coastal mudflats twice a year to feed on worms and tiny shellfish buried in the silt."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "For decades, tracking where individual birds went was mostly guesswork. Today, however, we're fitting the birds with lightweight trackers that weigh less than two grams. Even on a small sandpiper, a tag that tiny doesn't seem to interfere with its flight."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "The data have overturned several old assumptions. We've always known birds use the sun and stars to navigate, yet experiments reveal that many also rely partly on the Earth's magnetic fields to stay on course during overcast nights."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "What worries conservationists most is not the length of the flights themselves, but the fact that survival depends on a chain of safe stopover sites where they can refuel. Lose just one key estuary along the route and an entire population can crash within a few years."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Unfortunately, many of those estuaries are threatened by rapid coastal development and land reclamation for ports and housing. Once concrete covers the tide line, the feeding grounds vanish for good."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Monitoring vast flocks across soft tidal mud used to mean hours of wading with binoculars. Lately, our team has started using silent drones fitted with high-resolution cameras to count flocks accurately without disturbing resting birds."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "We're also advising energy companies on the careful siting of offshore wind farms along key flight paths. Adjusting the position of just a few turbines can dramatically lower collision risks."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Ultimately, no single nation can protect a bird that crosses twelve borders in a single month. That's why our main priority now is strengthening international treaties between countries along the entire route."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Migratory shorebirds stop on extensive coastal ________ to feed during their journeys.",
+        "answer": [
+         "mudflats"
+        ],
+        "explain": "'gather on wide coastal mudflats twice a year to feed'."
+       },
+       {
+        "n": 8,
+        "q": "Researchers now attach ________ weighing under two grams to study individual birds.",
+        "answer": [
+         "lightweight trackers"
+        ],
+        "explain": "'fitting the birds with lightweight trackers that weigh less than two grams'."
+       },
+       {
+        "n": 9,
+        "q": "When the sky is cloudy, many birds navigate using the Earth's ________.",
+        "answer": [
+         "magnetic fields"
+        ],
+        "explain": "'rely partly on the Earth's magnetic fields to stay on course during overcast nights'."
+       },
+       {
+        "n": 10,
+        "q": "The survival of bird populations relies on a connected network of ________.",
+        "answer": [
+         "stopover sites"
+        ],
+        "explain": "'survival depends on a chain of safe stopover sites where they can refuel'."
+       },
+       {
+        "n": 11,
+        "q": "Key estuaries are under serious threat from land reclamation and fast ________.",
+        "answer": [
+         "coastal development"
+        ],
+        "explain": "'threatened by rapid coastal development and land reclamation'."
+       },
+       {
+        "n": 12,
+        "q": "Hannah's team uses quiet ________ with cameras to count birds without frightening them.",
+        "answer": [
+         "drones"
+        ],
+        "explain": "'using silent drones fitted with high-resolution cameras to count flocks'."
+       },
+       {
+        "n": 13,
+        "q": "Energy firms receive advice about locating offshore ________ safely.",
+        "answer": [
+         "wind farms"
+        ],
+        "explain": "'careful siting of offshore wind farms along key flight paths'."
+       },
+       {
+        "n": 14,
+        "q": "Hannah believes the top priority is reinforcing ________ across the birds' migration route.",
+        "answer": [
+         "international treaties"
+        ],
+        "explain": "'main priority now is strengthening international treaties between countries'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Designing acoustic concert halls (Questions 15–20)",
+    "context": "You hear an interview with Thomas Brennan, an acoustic engineer who designs concert halls.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Thomas, many people assume a great concert hall is built by following a textbook formula. Is it really that straightforward?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "If only! We have sophisticated software that models how sound waves bounce off every panel, and that helps us avoid disasters like dead spots or harsh echoes. Still, two halls with almost identical measurements can feel utterly different to sit inside. Psychology plays a part too — a room wrapped in warm timber often sounds richer to listeners simply because their eyes expect it to."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "What happens when a city wants to turn an old industrial building into a performance venue?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "Those are my favourite challenges, though clients underestimate how expensive sound isolation is. You can hang reflectors for a reasonable sum, but keeping out the rumble of an underground train beneath the foundations? That means effectively building a concrete box on rubber springs inside the original shell."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Do musicians always agree with acoustic engineers about what makes a hall successful?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "Not initially. Audiences love a lush, lingering reverberation — it makes strings sound majestic. Players on stage, however, need crispness so they can hear their colleagues across the platform and stay in time. If we ignore the stage acoustic, the orchestra sounds hesitant, and then nobody enjoys the evening."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "And once the hall opens, is your job done?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "Far from it. We spend months attending rehearsals with notebooks, tweaking adjustable curtains and canopy heights. The biggest variable is actually the audience itself — bodies and winter coats soak up huge amounts of sound, so an empty rehearsal sounds completely different from opening night."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Looking ahead, what worries you most about modern hall design?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "The pressure to build multi-purpose venues that do everything: symphony concerts on Tuesday, amplified pop gigs on Friday, corporate conferences on Saturday. A room tuned for unamplified violins wants reverberation; a rock band wants dryness. When you try to compromise halfway, you risk ending up with a hall that fails to truly delight anyone."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What point does Thomas make about computer modelling in the first part of the interview?",
+        "options": [
+         "It has removed the need for traditional materials.",
+         "It makes acoustic engineers largely unnecessary.",
+         "It guarantees identical sound in similarly sized rooms.",
+         "It prevents major errors but cannot explain every listener response."
+        ],
+        "answer": "D",
+        "explain": "Software 'helps us avoid disasters like dead spots or harsh echoes', yet identical rooms feel different because visual cues and psychology also affect perception."
+       },
+       {
+        "n": 16,
+        "q": "What does Thomas say is often overlooked when converting old industrial buildings?",
+        "options": [
+         "The price of hanging acoustic reflectors.",
+         "The cost of blocking out external vibrations.",
+         "The difficulty of preserving historic ceilings.",
+         "The lack of space for large orchestras."
+        ],
+        "answer": "B",
+        "explain": "'clients underestimate how expensive sound isolation is' — keeping out the rumble of trains requires building a box on rubber springs."
+       },
+       {
+        "n": 17,
+        "q": "Why do musicians sometimes disagree with audiences about acoustics?",
+        "options": [
+         "They need clear immediate sound to play together accurately.",
+         "They prefer amplified sound during rehearsals.",
+         "They want stronger echoes from the back of the hall.",
+         "They dislike sitting under overhead canopies."
+        ],
+        "answer": "A",
+        "explain": "'Players on stage, however, need crispness so they can hear their colleagues across the platform and stay in time.'"
+       },
+       {
+        "n": 18,
+        "q": "Thomas mentions winter coats in order to illustrate",
+        "options": [
+         "how uncomfortable unheated venues can be.",
+         "why rehearsals should happen during summer.",
+         "how strongly a full audience alters a room's acoustics.",
+         "why modern curtains are made of heavy fabric."
+        ],
+        "answer": "C",
+        "explain": "'bodies and winter coats soak up huge amounts of sound, so an empty rehearsal sounds completely different from opening night.'"
+       },
+       {
+        "n": 19,
+        "q": "What does Thomas do during the months after a new hall opens?",
+        "options": [
+         "Trains local engineers to rewrite the software.",
+         "Redesigns the seating to hold larger crowds.",
+         "Records commercial albums with visiting orchestras.",
+         "Fine-tunes movable features while listening to rehearsals."
+        ],
+        "answer": "D",
+        "explain": "'We spend months attending rehearsals with notebooks, tweaking adjustable curtains and canopy heights.'"
+       },
+       {
+        "n": 20,
+        "q": "Why is Thomas concerned about multi-purpose venues?",
+        "options": [
+         "Corporate events usually pay far less than concerts.",
+         "Trying to suit conflicting needs can weaken the overall quality.",
+         "Rock bands frequently damage delicate wooden panels.",
+         "Classical audiences refuse to attend pop venues."
+        ],
+        "answer": "B",
+        "explain": "'When you try to compromise halfway, you risk ending up with a hall that fails to truly delight anyone.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Starting an independent food business (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about starting small-scale food businesses.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "m1",
+      "text": "I'd planted way too many chilli bushes in my allotment one summer, and rather than let half of them rot, I simmered them into hot sauce for the neighbours. They kept coming back asking to buy jars. Turning it into a proper company was exciting, though I nearly threw in the towel when the food-safety inspector explained every legal detail we had to print on the tiny neck label."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "f1",
+      "text": "My late grandmother used to blend dried mint, fennel and citrus peel whenever anyone caught a cold. I started drying batches to honour those old notebooks she'd left me, and soon local cafés were ordering boxes. What caught me off guard wasn't sourcing the herbs — it was finding compostable pouches that didn't split in transit. Three suppliers let me down before I found a reliable one."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "m2",
+      "text": "After relocating from Seoul to a small coastal town, I couldn't find genuinely tangy fermented pickles anywhere within a hundred miles. So I bought four ceramic crocks and began making my own. Sales took off online, yet I quickly realised most local buyers wanted much gentler flavours than I'd grown up with. Toning down the garlic and heat felt strange at first, even though it doubled my orders."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "f2",
+      "text": "When the publishing firm I worked for closed down, I suddenly had redundancy pay and nothing tying me to a desk. I'd been dabbling in farmhouse cheese making for years, so I figured it was now or never. I assumed the dawn milking runs would exhaust me; in reality, it's the endless spreadsheets, invoices and VAT forms at midnight that drain my energy."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "m1",
+      "text": "I spent fifteen years staring at financial software, and I craved something tactile where I could smell and shape what I produced. Roasting cocoa beans and grinding small-batch chocolate bars gave me that immediately. The oddest twist is who actually buys it: I imagined regular neighbourhood treats, yet over seventy per cent of our revenue comes from holidaymakers picking up souvenir gift boxes."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the reason each speaker gives for starting their business.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a desire to do hands-on creative work"
+       },
+       {
+        "key": "B",
+        "text": "a wish to revive family recipes"
+       },
+       {
+        "key": "C",
+        "text": "encouragement from a celebrity chef"
+       },
+       {
+        "key": "D",
+        "text": "a wish to follow a healthy diet"
+       },
+       {
+        "key": "E",
+        "text": "a lack of authentic ingredients locally"
+       },
+       {
+        "key": "F",
+        "text": "an unexpected surplus of home-grown produce"
+       },
+       {
+        "key": "G",
+        "text": "a wish to reduce working hours"
+       },
+       {
+        "key": "H",
+        "text": "the opportunity created by losing a job"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "F",
+        "explain": "'planted way too many chilli bushes... rather than let half of them rot, I simmered them into hot sauce'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "B",
+        "explain": "'started drying batches to honour those old notebooks she'd left me'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'couldn't find genuinely tangy fermented pickles anywhere within a hundred miles'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "H",
+        "explain": "'When the publishing firm I worked for closed down, I suddenly had redundancy pay... figured it was now or never.'"
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'craved something tactile where I could smell and shape what I produced'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised or challenged each speaker most.",
+      "options": [
+       {
+        "key": "A",
+        "text": "the burden of administrative paperwork"
+       },
+       {
+        "key": "B",
+        "text": "unpredictable weather ruining crops"
+       },
+       {
+        "key": "C",
+        "text": "customers favouring milder flavours"
+       },
+       {
+        "key": "D",
+        "text": "strict rules on product labelling"
+       },
+       {
+        "key": "E",
+        "text": "hostility from supermarket chains"
+       },
+       {
+        "key": "F",
+        "text": "how much income depended on tourists"
+       },
+       {
+        "key": "G",
+        "text": "obtaining dependable packaging"
+       },
+       {
+        "key": "H",
+        "text": "early-morning physical exhaustion"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'nearly threw in the towel when the food-safety inspector explained every legal detail we had to print on the tiny neck label'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "G",
+        "explain": "'finding compostable pouches that didn't split in transit. Three suppliers let me down'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "C",
+        "explain": "'most local buyers wanted much gentler flavours than I'd grown up with'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "'in reality, it's the endless spreadsheets, invoices and VAT forms at midnight that drain my energy'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "F",
+        "explain": "'over seventy per cent of our revenue comes from holidaymakers picking up souvenir gift boxes'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The mystery of rogue waves",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For centuries, sailors returned from deep-ocean voyages describing monstrous walls of water that towered far above the surrounding swell. For just as long, most scientists politely (1) ________ these accounts as maritime folklore. Standard wave theory predicted that a thirty-metre wave ought to appear only once in ten thousand years, so few oceanographers (2) ________ the stories seriously. That changed on New Year's Day 1995, when a single steep peak nearly twenty-six metres high (3) ________ the Draupner oil platform in the North Sea. Crucially, the rig carried a downward-pointing laser gauge, which (4) ________ that the legendary 'rogue wave' was entirely real."
+     },
+     {
+      "label": "",
+      "text": "Since then, satellite radar data have revealed dozens of similar giants across the world's oceans. Physicists now understand that several smaller wave trains travelling at slightly different speeds can suddenly (5) ________ their energy in one spot, creating a towering wall of water that vanishes almost as rapidly as it forms. Such events turn out to be far more (6) ________ than anyone once imagined, giving marine engineers a much sharper (7) ________ of the forces ship hulls must endure. Even with modern forecasting, however, predicting the exact moment and location of an individual rogue wave remains far (8) ________ straightforward."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "refused",
+         "neglected",
+         "dismissed",
+         "declined"
+        ],
+        "answer": "C",
+        "explain": "*dismiss something as* (folklore, myth) is the natural collocation meaning to reject as unworthy of belief."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "made",
+         "gave",
+         "held",
+         "took"
+        ],
+        "answer": "D",
+        "explain": "Fixed phrase: *take someone/something seriously*."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "beat",
+         "struck",
+         "knocked",
+         "bumped"
+        ],
+        "answer": "B",
+        "explain": "*struck* is the precise verb for a wave, storm or disaster hitting a structure violently."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "confirmed",
+         "insisted",
+         "admitted",
+         "persuaded"
+        ],
+        "answer": "A",
+        "explain": "Scientific instruments *confirm* that a phenomenon exists or is genuine."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "assemble",
+         "collect",
+         "concentrate",
+         "store"
+        ],
+        "answer": "C",
+        "explain": "*concentrate their energy in one spot* accurately describes energy focusing into a single peak."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "familiar",
+         "common",
+         "regular",
+         "ordinary"
+        ],
+        "answer": "B",
+        "explain": "*far more common than* means occurring much more frequently."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "grip",
+         "hold",
+         "catch",
+         "grasp"
+        ],
+        "answer": "D",
+        "explain": "*a grasp of* (forces, concepts) is a standard collocation meaning clear understanding."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "from",
+         "off",
+         "away",
+         "out"
+        ],
+        "answer": "A",
+        "explain": "Fixed expression: *far from* + adjective (*far from straightforward* = not at all straightforward)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Why we love miniature worlds",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Scroll through social media today and you are likely to encounter videos of painstakingly crafted miniature kitchens, bookshops and railway stations. Psychologists suspect their appeal lies in (9) ________ experts call a comforting sense of scale: in an unpredictable world, a tiny room where every teacup sits neatly in place feels reassuring. Yet model making is (10) ________ from a modern obsession. Museums across Europe preserve seventeenth-century cabinets commissioned by wealthy collectors (11) ________ fascination with tiny silver cutlery rivalled their pride in oil paintings."
+     },
+     {
+      "label": "",
+      "text": "Today's miniaturists are just as resourceful. On online forums, enthusiasts swap tips for assembling delicate chandeliers (12) ________ out of discarded beads and copper wire. Many prefer repurposing everyday household scraps (13) ________ than ordering plastic kits online, noting that imperfect textures—(14) ________ as faded wallpaper or chipped floorboards—lend a room convincing warmth. Hobbyists also describe losing track of time (15) ________ glancing at a phone for hours. Perhaps the deepest satisfaction lies in (16) ________ entirely absorbed in a task whose scale is small enough to finish."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "what"
+        ],
+        "explain": "Nominal relative clause: *in what experts call…* (= in the thing that experts call)."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "far"
+        ],
+        "explain": "Fixed phrase: *far from* (= certainly not)."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "whose"
+        ],
+        "explain": "Possessive relative pronoun referring to *collectors*: *collectors whose fascination…*"
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "made"
+        ],
+        "explain": "Past participle introducing a reduced relative clause: *chandeliers made out of discarded beads*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "rather"
+        ],
+        "explain": "Contrast linker: *rather than* + -ing verb."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "such"
+        ],
+        "explain": "Exemplification phrase: *such as*."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "without"
+        ],
+        "explain": "Preposition + gerund expressing absence: *without glancing at a phone*."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "being"
+        ],
+        "explain": "Gerund passive after preposition *in*: *lies in being entirely absorbed*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Life around deep-sea vents",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Until the late 1970s, oceanographers assumed that the crushing (17) ________ (DEPTH) of the ocean floor were almost completely lifeless. Without sunlight to drive photosynthesis, long-term (18) ________ (SURVIVE) seemed limited to occasional scavengers feeding on scraps sinking from above. That view collapsed with the startling (19) ________ (DISCOVER) of hydrothermal vents along mid-ocean ridges. Here, seawater seeps through cracks in the crust, absorbs intense (20) ________ (HOT) from underlying magma, and bursts back out rich in dissolved minerals."
+     },
+     {
+      "label": "",
+      "text": "Instead of sunlight, local bacteria rely on (21) ________ (CHEMIST) energy, converting toxic hydrogen sulphide into nutrients that support towering tube worms, pale crabs and blind shrimp. Finding thriving (22) ________ (ORGAN) in near-total darkness forced biologists to rewrite textbooks. This (23) ________ (REMARK) ecosystem does not merely expand our map of biodiversity; many researchers believe vents may hold vital clues about the earliest (24) ________ (ORIGIN) of life on Earth."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "DEPTH",
+        "answer": [
+         "depths"
+        ],
+        "explain": "Plural noun matching the plural verb *were*: *the crushing depths*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "SURVIVE",
+        "answer": [
+         "survival"
+        ],
+        "explain": "Noun after adjective *long-term*: *long-term survival*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "DISCOVER",
+        "answer": [
+         "discovery"
+        ],
+        "explain": "Singular noun after *the startling*: *the startling discovery of*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "HOT",
+        "answer": [
+         "heat"
+        ],
+        "explain": "Uncountable noun derived from adjective *hot*: *intense heat*."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "CHEMIST",
+        "answer": [
+         "chemical"
+        ],
+        "explain": "Adjective modifying *energy*: *chemical energy*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "ORGAN",
+        "answer": [
+         "organisms"
+        ],
+        "explain": "Plural noun meaning living things: *thriving organisms*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "REMARK",
+        "answer": [
+         "remarkable"
+        ],
+        "explain": "Adjective modifying *ecosystem*: *This remarkable ecosystem*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "ORIGIN",
+        "answer": [
+         "origins"
+        ],
+        "explain": "Plural noun commonly used in *the origins of life*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Key word transformations",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "The flight was delayed because of thick fog over the runway.",
+        "key": "ACCOUNT",
+        "second": "The flight was delayed ________ thick fog over the runway.",
+        "answer": [
+         "on account of",
+         "on account of the"
+        ],
+        "explain": "Fixed prepositional phrase meaning *because of*: *on account of*."
+       },
+       {
+        "n": 26,
+        "first": "I deeply regret not taking the opportunity to study abroad.",
+        "key": "WISH",
+        "second": "I ________ the opportunity to study abroad.",
+        "answer": [
+         "wish i had taken"
+        ],
+        "explain": "*wish* + past perfect expresses regret about the past: *wish I had taken*."
+       },
+       {
+        "n": 27,
+        "first": "The hotel was very noisy, and the rooms were also freezing cold.",
+        "key": "ONLY",
+        "second": "Not ________ very noisy, but the rooms were also freezing cold.",
+        "answer": [
+         "only was the hotel"
+        ],
+        "explain": "Negative inversion after *Not only*: *Not only was the hotel very noisy, but…*"
+       },
+       {
+        "n": 28,
+        "first": "Even though it rained heavily, the outdoor concert went ahead.",
+        "key": "SPITE",
+        "second": "The outdoor concert went ahead ________ rain.",
+        "answer": [
+         "in spite of heavy",
+         "in spite of the heavy"
+        ],
+        "explain": "*in spite of* + noun phrase replaces *even though* + clause."
+       },
+       {
+        "n": 29,
+        "first": "There is no reason to accept such poor service from the company.",
+        "key": "PUT",
+        "second": "There is no reason to ________ such poor service from the company.",
+        "answer": [
+         "put up with"
+        ],
+        "explain": "Three-word phrasal verb: *put up with* = tolerate / accept."
+       },
+       {
+        "n": 30,
+        "first": "It was a mistake for you to lend him your laptop without a receipt.",
+        "key": "SHOULD",
+        "second": "You ________ him your laptop without a receipt.",
+        "answer": [
+         "should not have lent",
+         "should never have lent"
+        ],
+        "explain": "Modal for past criticism/regret: *should not have + past participle*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · Confessions of a crossword setter",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When strangers hear that I compile cryptic crosswords for a national newspaper, their first assumption is that I possess an encyclopaedic memory for obscure Victorian poetry and Latin verbs. In truth, I am a terrible trivia player. What draws me to setting is not showing off what I know, but engineering small puzzles that make complete strangers feel momentarily brilliant when the penny drops."
+     },
+     {
+      "label": "",
+      "text": "A well-crafted clue is a tiny confidence trick with strict rules of honour. On the surface, it should read like a perfectly sensible fragment of news or conversation — misleading the solver's imagination down a false path. Beneath that innocent exterior, however, the grammar must be ruthlessly fair. Every letter of the answer has to be justified by precise wordplay, whether an anagram, a hidden word or a pun. If a solver finishes a grid and feels annoyed rather than amused, the fault lies entirely with me."
+     },
+     {
+      "label": "",
+      "text": "Newcomers to the craft often make the mistake of assuming that harder equals better. I fell into that trap myself during my first year, packing grids with rare geological terms and convoluted double-anagrams just to prove I was clever. An older editor cured me of it in a single afternoon by crossing out half my clues and scribbling in the margin: 'You are playing tennis against yourself.' It stung at the time, yet it taught me the essential truth of the job: difficulty should come from misdirection, never from obscurity."
+     },
+     {
+      "label": "",
+      "text": "Like most setters today, I keep grid-filling software on my laptop. It spares me hours of staring at blank squares trying to intersect awkward consonants. Yet the software knows nothing about rhythm, wit or cultural resonance. It will happily suggest an ugly string of archaic abbreviations simply because the letters fit. My job begins after the grid is built — pruning out dull words and replacing them with ones that lend themselves to playful clues."
+     },
+     {
+      "label": "",
+      "text": "The best feedback I ever receive arrives in brief emails from readers commuting on rainy mornings, telling me they stared blankly at 14 Down for twenty minutes before grinning on the platform as the answer clicked into place. That quiet flash of delight — invisible to everyone else in the carriage — is worth far more than any literary prize."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article by a cryptic crossword compiler. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, what does the writer say motivates him to create crosswords?",
+        "options": [
+         "Demonstrating his broad knowledge of classic literature.",
+         "Giving solvers a sudden sense of achievement.",
+         "Outsmarting experienced trivia competitors.",
+         "Preserving fading Latin and Victorian expressions."
+        ],
+        "answer": "B",
+        "explain": "He enjoys 'engineering small puzzles that make complete strangers feel momentarily brilliant when the penny drops'."
+       },
+       {
+        "n": 32,
+        "q": "What does the writer mean by calling a clue 'a tiny confidence trick with strict rules of honour'?",
+        "options": [
+         "Setters must hide answers outside the published grid.",
+         "Only humorous clues are permitted by newspapers.",
+         "Clues should avoid sounding like natural English.",
+         "Clues should mislead solvers initially while remaining logically fair."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 2 contrasts misleading the reader on the surface with remaining 'ruthlessly fair' underneath, justifying every letter."
+       },
+       {
+        "n": 33,
+        "q": "What lesson did the editor teach the writer in the third paragraph?",
+        "options": [
+         "Clues should challenge through clever framing rather than rare words.",
+         "Geological vocabulary is unsuitable for newspaper puzzles.",
+         "First-year setters should avoid using anagrams.",
+         "Puzzles are more enjoyable when they take less time to solve."
+        ],
+        "answer": "A",
+        "explain": "The editor taught him that 'difficulty should come from misdirection, never from obscurity'."
+       },
+       {
+        "n": 34,
+        "q": "The editor's remark 'You are playing tennis against yourself' suggests the writer was",
+        "options": [
+         "copying clues from rival newspapers.",
+         "spending too much time working alone.",
+         "writing clues to impress himself rather than engage readers.",
+         "refusing to accept help with difficult answers."
+        ],
+        "answer": "C",
+        "explain": "He had been 'packing grids with rare geological terms... just to prove I was clever', ignoring the solver."
+       },
+       {
+        "n": 35,
+        "q": "How does the writer view grid-filling software?",
+        "options": [
+         "It produces funnier wordplay than humans can.",
+         "It handles mechanical chores but lacks editorial taste.",
+         "It has eliminated the need for manual editing.",
+         "It struggles to place awkward consonants accurately."
+        ],
+        "answer": "B",
+        "explain": "Software saves time intersecting letters, yet 'knows nothing about rhythm, wit or cultural resonance' and picks dull archaic words."
+       },
+       {
+        "n": 36,
+        "q": "In the final paragraph, the writer expresses",
+        "options": [
+         "frustration that commuters rarely reply to newspapers.",
+         "regret that crossword writing wins few major awards.",
+         "surprise that people solve puzzles on public transport.",
+         "deep satisfaction at giving readers private moments of joy."
+        ],
+        "answer": "D",
+        "explain": "'That quiet flash of delight... is worth far more than any literary prize.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Preservation versus innovation in city architecture",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Historic city centres are not museums to be sealed under glass; they survive because each generation leaves its own confident mark on them. Insisting that every new building mimic nineteenth-century stonework produces hollow pastiche rather than honest architecture. Striking glass or steel extensions placed boldly beside older façades create dialogue between eras and draw visitors back downtown. Where planners truly go wrong is neglecting public consultation until scaffolding goes up — surprise breeds hostility far more readily than bold design itself."
+     },
+     {
+      "label": "B",
+      "text": "Architects frequently dismiss opposition to radical glass towers as nostalgia, yet residents have good reason to guard the character of their streets. A skyline stitched together over centuries gives people emotional continuity and attracts global tourism; replace it with interchangeable steel boxes and every city starts looking identical. Contemporary projects certainly have a place, provided they are confined to former docklands or outer districts rather than inserted abruptly into fragile historic cores where they overwhelm neighbouring roofs."
+     },
+     {
+      "label": "C",
+      "text": "Much of the fiercest debate misses a third possibility: quiet adaptive reuse. Converting a derelict grain silo into flats or turning an old woollen mill into studio space preserves familiar streetscapes while meeting urgent modern needs. Such projects rarely win headline prizes, and their budgets are harder to estimate than blank-slate construction. Even so, keeping embodied carbon locked inside sturdy old walls makes far more environmental sense than knocking down buildings simply to appear up to date."
+     },
+     {
+      "label": "D",
+      "text": "Successful urban renewal rarely comes from choosing purely between worship of the past and shock tactics. Cities that hold genuine appeal tend to welcome daring contemporary structures when they respect the scale and materials of their neighbours — an extension in pale brick rather than mirrored glass, for instance. Unfortunately, planning committees often ignore local voices during early briefings, leaving citizens feeling steamrollered by developers' ambitions. Trust takes years to earn and one poorly handled tower to lose."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which architecture critics discuss historic preservation and modern design. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer shares A's view that residents are often alienated by a lack of early involvement in planning?",
+        "answer": "D",
+        "explain": "A says 'neglecting public consultation until scaffolding goes up' breeds hostility; D notes committees 'often ignore local voices during early briefings'."
+       },
+       {
+        "n": 38,
+        "q": "Which writer has a different view from the others about placing striking modern buildings directly inside historic centres?",
+        "answer": "B",
+        "explain": "A actively welcomes bold extensions beside older façades; C accepts modern needs within old structures; D welcomes daring structures that respect scale. B argues contemporary projects should be 'confined to former docklands or outer districts' instead of historic cores."
+       },
+       {
+        "n": 39,
+        "q": "Which writer puts the strongest emphasis on sustainability when judging building projects?",
+        "answer": "C",
+        "explain": "C explicitly argues that 'keeping embodied carbon locked inside sturdy old walls makes far more environmental sense than knocking down buildings'."
+       },
+       {
+        "n": 40,
+        "q": "Which writer argues against copying historical architectural styles in new buildings?",
+        "answer": "A",
+        "explain": "A criticises insisting that new buildings 'mimic nineteenth-century stonework' as producing 'hollow pastiche rather than honest architecture'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Diving beneath the ice",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When friends heard I was flying to northern Finland to dive beneath a frozen lake, most assumed I had finally lost my senses. I was not entirely convinced otherwise as I stood beside a triangular hole carved through half a metre of grey ice."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "Our guide, Mikko, noticed my hesitation and smiled calmly. Before anyone enters the water, he explained, every diver wears a thick neoprene drysuit and connects themselves to a heavy safety rope tended constantly by a partner standing above on the surface."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "At first, sinking downwards felt like stepping into an inkwell. Then my eyes adjusted, and the gloom broke apart into something unexpectedly luminous. Pale turquoise shafts filtered down through cracks in the ceiling, turning the underside of the lake into an inverted glacier."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "Because the surface is completely sealed, there are no wind-driven currents to stir up silt. Visibility stretches astonishingly far, and the silence is absolute — deeper even than in a soundproof studio."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "Twenty minutes later, Mikko signalled with two gentle tugs on the line. Climbing back into air that felt almost shockingly dry, I realised my teeth were chattering — less from the cold than from sheer adrenaline."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "On the flight home, looking down over patchwork clouds, I kept returning to those suspended silver bubbles clinging like mercury beneath the frozen roof."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about trying ice diving in Finland. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Beneath that calm mirror, my own exhaled air flattened into wide liquid pools before skittering away toward the jagged edges of the opening we had left behind."
+       },
+       {
+        "key": "B",
+        "text": "That afternoon we sat around a wood-burning stove swapping stories over mugs of hot berry juice. Nobody mentioned checking their phones once."
+       },
+       {
+        "key": "C",
+        "text": "The air temperature hovered around minus twelve degrees, turning the damp zipper of my hood stiff before I had even reached the edge of the opening."
+       },
+       {
+        "key": "D",
+        "text": "That reassurance steadied my nerves enough to take the final step off the wooden ladder and let the black water close smoothly over my mask."
+       },
+       {
+        "key": "E",
+        "text": "In summer, the same lake attracts hundreds of canoeists and fishermen who camp along its pine-covered western shoreline."
+       },
+       {
+        "key": "F",
+        "text": "Moments like that quietly redraw your map of what feels intimidating — reminding you that some of the quietest wonders sit just beyond comfort."
+       },
+       {
+        "key": "G",
+        "text": "Even the faint hiss of my regulator felt intrusive in a landscape so untouched that time itself seemed briefly suspended."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "C",
+        "explain": "Builds directly on standing beside the hole in half a metre of ice, describing the freezing air temperature before entering."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "D",
+        "explain": "'That reassurance' refers back to Mikko's explanation of the drysuit and safety rope, leading directly into entering the water."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "A",
+        "explain": "'Beneath that calm mirror' links to 'the underside of the lake into an inverted glacier', introducing the exhaled air bubbles later echoed in the conclusion."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "G",
+        "explain": "Expands on 'the silence is absolute', noting that even the hiss of the regulator felt intrusive."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "B",
+        "explain": "Follows climbing out of the water and chattering teeth, transitioning naturally to warming up indoors before the flight home."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "F",
+        "explain": "Provides the reflective closing thought about overcoming intimidation. E (summer canoeists) is the extra irrelevant paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Life on board a research ship",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "As a marine chemist, I spent six weeks taking water samples off Greenland. Before sailing, everyone warned me about seasickness, yet rough swells hardly bothered me once I learned to keep my eyes fixed on the horizon. What truly tested my patience was the sudden collapse of our schedule whenever pack ice closed a fjord. Hours of preparation would evaporate in minutes while the captain waited safely miles offshore. Ironically, those forced pauses turned out to be invaluable: sitting idle in the mess hall with geologists and engineers sparked collaborations I would never have found inside my university department."
+     },
+     {
+      "label": "B",
+      "text": "My role as chief cook sounds far removed from oceanography, yet I quickly realised morale rises and falls on what comes out of the galley. During a fierce Southern Ocean storm, when every table bolted to the deck still rattled violently, I somehow had to keep pots upright and feed forty exhausted scientists. There is no popping out to a supermarket when you run low on onions, so meticulous planning three months in advance is essential. The best compliment I ever heard was an oceanographer telling me warm bread at midnight kept her team awake through their hardest survey shift."
+     },
+     {
+      "label": "C",
+      "text": "Operating deep-sea robotic submersibles meant living inside a windowless shipping container full of glowing monitors for twelve hours a day. It was slightly comical travelling all the way to the mid-Atlantic only to stare at screens instead of the sea! Even so, guiding mechanical arms two kilometres beneath the keel remains the sharpest thrill of my career. I did miss genuine solitude, though — sharing a tiny cabin meant hearing my bunkmate's breathing and footsteps constantly, with nowhere quiet to disappear when tired."
+     },
+     {
+      "label": "D",
+      "text": "I joined the expedition purely to gather acoustic recordings of migrating whales, assuming modern hydrophones would run effortlessly on autopilot. Reality humbled me quickly: freezing spray corroded delicate plugs, and background noise from our own generator nearly ruined the first week of data. Solving those glitches taught me more practical electronics than four years of lectures. By the voyage's end, standing on the upper deck watching mist rise beside a pod of fin whales made every sleepless repair session feel ridiculously small by comparison."
+     },
+     {
+      "label": "E",
+      "text": "Most outsiders picture polar expeditions as non-stop adventure, whereas daily life aboard feels strangely repetitive — eat, calibrate sensors, log spreadsheets, sleep, repeat. What rescued me from monotony was the ship's remarkable sense of fairness. Rank vanished whenever heavy crates needed lifting from the hold; senior professors scrubbed decks right alongside graduate interns. Coming back ashore felt surprisingly disorientating, partly because land-based offices suddenly seemed so slow and hierarchical compared to our floating community."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read about five people's experiences working on board oceanographic research vessels. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "gained unexpected cross-disciplinary contacts during work delays",
+        "answer": "A",
+        "explain": "'those forced pauses turned out to be invaluable: sitting idle... with geologists and engineers sparked collaborations'."
+       },
+       {
+        "n": 48,
+        "q": "appreciated how little status mattered during shared physical tasks",
+        "answer": "E",
+        "explain": "'Rank vanished whenever heavy crates needed lifting... senior professors scrubbed decks right alongside graduate interns'."
+       },
+       {
+        "n": 49,
+        "q": "had to improvise around equipment faults caused by harsh conditions",
+        "answer": "D",
+        "explain": "'freezing spray corroded delicate plugs, and background noise from our own generator nearly ruined the first week of data'."
+       },
+       {
+        "n": 50,
+        "q": "stresses the need to prepare supplies long before departure",
+        "answer": "B",
+        "explain": "'meticulous planning three months in advance is essential' because there is no supermarket."
+       },
+       {
+        "n": 51,
+        "q": "found the lack of personal privacy wearing at times",
+        "answer": "C",
+        "explain": "'I did miss genuine solitude... sharing a tiny cabin meant hearing my bunkmate's breathing... with nowhere quiet to disappear'."
+       },
+       {
+        "n": 52,
+        "q": "felt slightly unsettled after returning to ordinary working life",
+        "answer": "E",
+        "explain": "'Coming back ashore felt surprisingly disorientating... land-based offices suddenly seemed so slow and hierarchical'."
+       },
+       {
+        "n": 53,
+        "q": "found that an expected physical problem failed to affect them much",
+        "answer": "A",
+        "explain": "'everyone warned me about seasickness, yet rough swells hardly bothered me'."
+       },
+       {
+        "n": 54,
+        "q": "notes the irony of travelling to a remote ocean only to work indoors",
+        "answer": "C",
+        "explain": "'It was slightly comical travelling all the way to the mid-Atlantic only to stare at screens instead of the sea!'"
+       },
+       {
+        "n": 55,
+        "q": "takes pride in sustaining colleagues' spirits through demanding conditions",
+        "answer": "B",
+        "explain": "'morale rises and falls on what comes out of the galley... warm bread at midnight kept her team awake'."
+       },
+       {
+        "n": 56,
+        "q": "learned more practical technical skills at sea than at university",
+        "answer": "D",
+        "explain": "'Solving those glitches taught me more practical electronics than four years of lectures.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a seminar on ways in which local authorities could reduce the negative effects of **mass tourism** on historic coastal towns. You have made the notes below.\n\n**Ways to reduce the impact of mass tourism:**\n- introducing a daily tourist tax\n- limiting daily visitor numbers\n- promoting off-season travel\n\n*Some opinions expressed in the seminar:* 'A small fee won't stop crowds from arriving.' 'Strict caps could hurt family-run cafés.' 'Winter trips depend on better indoor attractions.'\n\nWrite an essay discussing **two** of the approaches in your notes. You should **explain which approach you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: acknowledge the strain of mass tourism and name the two approaches.",
+      "vi": "Mở bài: nêu áp lực của du lịch đại chúng và chỉ rõ hai giải pháp sẽ phân tích."
+     },
+     {
+      "en": "Approach 1 (tourist tax): raises funds for upkeep, though unlikely to deter wealthier crowds.",
+      "vi": "Giải pháp 1 (thuế du lịch): tạo nguồn quỹ bảo tồn nhưng khó ngăn được lượng khách có thu nhập cao."
+     },
+     {
+      "en": "Approach 2 (promoting off-season travel): eases summer peaks and sustains local incomes year-round, despite weather challenges.",
+      "vi": "Giải pháp 2 (quảng bá du lịch trái mùa): giảm tải mùa cao điểm và duy trì thu nhập ổn định quanh năm, dù gặp rào cản thời tiết."
+     },
+     {
+      "en": "Conclusion: explain why promoting off-season travel is more effective overall.",
+      "vi": "Kết luận: giải thích vì sao quảng bá du lịch trái mùa hiệu quả hơn về lâu dài."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 5, Organisation 4–5, Language 5)",
+    "model": "Historic coastal towns face an awkward dilemma: tourism sustains their economies, yet overwhelming summer crowds strain infrastructure and erode local identity. Two widely debated responses are introducing a daily tourist tax and actively promoting off-season travel.\n\nCharging visitors a nightly or daily levy is straightforward to administer and generates vital revenue for maintaining historic pavements, public transport and waste services. Nevertheless, critics rightly point out that modest charges rarely deter crowds altogether. Travellers who have already spent heavily on flights and accommodation seldom cancel a trip over a few extra euros, meaning congestion in narrow streets remains largely unchanged during peak months.\n\nPromoting off-season travel tackles the imbalance more directly by spreading demand across the calendar. Rather than discouraging visitors entirely, towns can attract them in autumn and spring with cultural festivals, culinary markets and sheltered museum exhibitions. Admittedly, persuading holidaymakers to visit coastal areas outside summer requires investment in indoor attractions and reliable off-peak transport. Even so, steady visitor numbers protect family-run cafés and guesthouses from the severe boom-and-bust cycle that currently forces many to close for half the year.\n\nOn balance, I consider promoting off-season travel the more effective measure. A tax helps pay for the damage caused by congestion, whereas redistributing visitors prevents much of that congestion in the first place while safeguarding year-round livelihoods. Used imaginatively, modest tourism revenues could even fund the cultural programmes needed to make quieter months genuinely appealing.",
+    "notes": {
+     "en": "Discusses exactly two strategies and gives a clear, well-reasoned preference; integrates seminar ideas in original phrasing; sophisticated vocabulary (*erode local identity, boom-and-bust cycle, modest charges*); around 250 words.",
+     "vi": "Bàn đúng hai giải pháp và đưa ra lựa chọn thuyết phục; diễn đạt lại ý kiến từ hội thảo bằng ngôn ngữ riêng; từ vựng học thuật tinh tế (*erode local identity, boom-and-bust cycle, modest charges*); khoảng 250 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Report (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You recently volunteered at an **international documentary film festival** held in your city. The festival director has asked you to write a **report** evaluating how well the event ran, outlining any difficulties experienced by audiences or volunteers, and recommending improvements for next year. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThis report evaluates the recent International Documentary Film Festival based on observations from the volunteer team and informal feedback from attendees. It also outlines practical recommendations for next year's edition.\n\n**Strengths**\nOverall, the festival was warmly received. Film quality was consistently high, and the post-screening question-and-answer sessions with visiting directors proved particularly popular, frequently selling out in advance. Ticket scanning at the main cinema operated smoothly thanks to clear signage and an efficient mobile app.\n\n**Operational difficulties**\nTwo recurring problems, however, affected both guests and staff. Firstly, turnarounds between back-to-back screenings were far too tight. Ten-minute gaps left little time for audiences to exit before the next queue entered, causing frustration and delaying later films. Secondly, volunteers lacked a central briefing point and reliable communication channels; when a subtitle file failed on Friday evening, staff on separate floors struggled to inform waiting spectators promptly.\n\n**Recommendations**\nTo ensure a smoother festival next year, I recommend the following steps:\n- Extend intervals between screenings to at least twenty minutes, allowing orderly clearing and short venue checks.\n- Establish a dedicated volunteer desk equipped with two-way radios so urgent updates reach every floor immediately.\n- Publish a concise troubleshooting guide covering common technical faults prior to opening night.\n\n**Conclusion**\nAddressing these minor organisational weaknesses would greatly enhance the experience for audiences and volunteers alike without adding significantly to overall costs.",
+    "notes": {
+     "en": "Clear report headings and impersonal, objective tone; balanced evaluation linking concrete problems directly to practical recommendations; strong C1 phrasing (*back-to-back screenings, orderly clearing, troubleshooting guide*); around 240 words.",
+     "vi": "Bố cục report rõ ràng với tiêu đề hợp lý, văn phong khách quan trang trọng; liên kết chặt chẽ giữa khó khăn thực tế và đề xuất khả thi; cụm từ C1 tự nhiên (*back-to-back screenings, orderly clearing, troubleshooting guide*); khoảng 240 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "What kind of places do you enjoy visiting when you have a free weekend?",
+      "model": "I tend to gravitate towards quiet coastal towns or botanical gardens rather than busy shopping districts. Spending a couple of hours walking somewhere leafy really clears my head after a week spent in front of a screen."
+     },
+     {
+      "q": "Do you think it is better to master one skill thoroughly or learn a little about many things?",
+      "model": "I'd say a balance works best, though leaning towards curiosity helps. Knowing one field deeply gives you confidence and career stability, yet dabbling in unrelated hobbies often sparks fresh ideas you'd never discover otherwise."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a potter shaping clay carefully on a spinning wheel in a quiet workshop; (2) an illustrator sketching on a digital tablet inside a bustling open-plan studio; (3) a florist arranging bright bouquets on a long wooden table for a wedding.",
+     "points": [
+      "Compare **two** of the situations.",
+      "Why might people find this kind of creative work satisfying?",
+      "What skills are most important for doing it well?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "I'll compare the potter in the workshop and the digital illustrator in the busy studio. Both are clearly deeply absorbed in creating something original, yet their working environments couldn't be more different. The potter is working alone with a raw physical material, which I imagine brings a tactile, almost meditative satisfaction when a piece finally takes shape. By contrast, the illustrator seems surrounded by colleagues and technology, where the reward probably comes from rapid feedback and seeing designs adapt quickly on screen. In terms of skills, the potter relies heavily on patience and fine muscular control, whereas the illustrator needs strong visual versatility and the ability to concentrate amidst constant background noise."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these creative tasks would you least enjoy trying? Why?",
+      "model": "Probably arranging wedding flowers under time pressure. I'm hopeless at matching colours harmoniously, and I'd constantly worry the bouquets would wilt before the ceremony."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways in which independent local shops could attract more young customers.** Talk together about how effective these might be: *loyalty apps · hosting evening workshops · collaborating with social media creators · offering eco-friendly packaging · redesigning shop interiors*.",
+      "model": "Shall we begin with evening workshops? I think hosting something hands-on — like coffee tasting or tote-bag printing — turns a shop into a destination rather than just a place to spend money. — Definitely, although small shops might struggle with space. What about loyalty apps? They're cheap to run, yet younger shoppers already have dozens of apps clogging their phones. — Fair point. Collaborating with local creators could give much quicker visibility..."
+     },
+     {
+      "q": "Now you have a minute to decide **which two ideas would offer the best long-term results**.",
+      "model": "So we seem to agree on eco-friendly packaging, since young shoppers increasingly care about sustainability and notice the difference. — Yes, and I'd pair it with evening workshops because building a genuine community around a shop keeps customers returning long after a viral post fades."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think young people today value handmade items more or less than previous generations did?",
+      "model": "Paradoxically, probably more — partly as a reaction to mass production. When everything online looks identical and ships overnight, owning a slightly imperfect mug or scarf made locally feels refreshingly personal, even if high prices keep it out of reach for everyday shopping."
+     },
+     {
+      "q": "How important is it for city centres to keep independent shops rather than only major chains?",
+      "model": "Crucial, in my view. Large chains bring reliability and competitive prices, of course, but when every high street hosts the exact same brands, cities lose their distinct personality. Independent owners also reinvest more of their earnings locally and offer tailored advice you seldom find in automated stores."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-05",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 05",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Glasshouses: bringing warm-climate plants to cold lands",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When European explorers began returning from Asia, Africa and the Americas in the sixteenth and seventeenth centuries, wealthy landowners became eager to display unfamiliar fruits and flowering plants on their estates. Orange and lemon trees were especially prized, yet they could not endure frost. To protect them, gardeners built early structures known as orangeries: solid buildings with thick brick or stone walls, narrow windows and charcoal fires burning inside during cold nights. Because relatively little sunlight reached the trees through those small openings, most plants barely survived the winter rather than growing well."
+     },
+     {
+      "label": "",
+      "text": "Over the following century, builders experimented with ways to bring more natural light indoors. Roofs were slanted towards the winter sun, and wall areas were gradually replaced with panes of glass. However, early glass was expensive to manufacture, uneven in thickness and heavy to support. Because the material was fragile, it had to be fixed into thick wooden frames, and those bulky timbers cast deep shadows across the plants beneath them, reducing the light the glass was meant to provide."
+     },
+     {
+      "label": "",
+      "text": "The biggest barrier in Britain was not engineering skill but government taxation. For decades, a heavy tax on glass meant that only the richest families could afford large glasshouses, and makers often produced thicker panes than necessary to avoid paying extra duties calculated by weight. When the government abolished the glass tax in 1845, the industry changed rapidly. At the same time, factories developed improved methods for rolling larger, thinner sheets of glass at lower cost. Combined with strong cast iron, these advances allowed engineers to construct buildings that were far taller, brighter and more spacious than anything built before."
+     },
+     {
+      "label": "",
+      "text": "One of the most inventive figures of this era was Joseph Paxton, a gardener at Chatsworth House who had never trained as an architect. Charged with caring for an enormous collection of exotic species, Paxton designed a huge glasshouse with a 'ridge-and-furrow' roof composed of angled glass panels. The zigzag shape captured low morning and evening sunlight far more effectively than a flat roof, while also helping rainwater run off quickly into narrow channels. Paxton also studied the underside of a giant tropical water lily leaf, which remained rigid despite being very thin thanks to a network of light ribs. That natural structure directly influenced the framing of his roofs."
+     },
+     {
+      "label": "",
+      "text": "Paxton put these ideas to work on a grand scale for the Great Exhibition of 1851 in London. His vast exhibition hall, quickly nicknamed the Crystal Palace, had to be designed, manufactured and erected in just a few months. Rather than building uniquely crafted walls on site, Paxton specified identical, factory-made iron and glass parts. Because every component followed standard dimensions, workers could bolt them together rapidly on site, much like assembling an enormous kit. The finished hall covered more than nine hectares and let in daylight along its entire length."
+     },
+     {
+      "label": "",
+      "text": "Keeping warm-climate plants healthy required more than bright light. Gardeners also needed steady warmth and fresh air without choking smoke. By the mid-nineteenth century, hot-water pipes had largely replaced smoky open fires in major conservatories. Warm water travelled steadily along iron tubing beneath the floor, spreading even heat without drying out the leaves or covering them in black soot. Meanwhile, adjustable roof vents could be opened on sunny afternoons to release trapped heat and humidity, stopping delicate tropical specimens from scorching."
+     },
+     {
+      "label": "",
+      "text": "Today, most historic glasshouses are open to the public rather than reserved for private wealth. Botanical gardens around the world maintain them for conservation, scientific research and education. Inside controlled glass environments, researchers preserve threatened species whose natural habitats are shrinking, test how plants respond to rising temperatures, and allow urban visitors to experience rainforests and deserts far from home. What began as a way to keep a few aristocratic orange trees alive has evolved into a vital tool for understanding plant life."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "In the seventeenth century, orangeries allowed orange trees to grow rapidly during winter.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: 'most plants barely survived the winter rather than growing well.' (Cây hầu như chỉ sống sót qua mùa đông chứ không phát triển tốt.)"
+       },
+       {
+        "n": 2,
+        "q": "Early glasshouse builders used thick wooden frames because wood was cheaper than iron.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 mentions thick wooden frames because glass was heavy and fragile, and Paragraph 3 mentions cast iron later, but the passage never compares the price of wood and iron."
+       },
+       {
+        "n": 3,
+        "q": "In Britain, government taxes made glass harder for builders to afford before 1845.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: 'a heavy tax on glass meant that only the richest families could afford large glasshouses' before the tax was abolished in 1845."
+       },
+       {
+        "n": 4,
+        "q": "Joseph Paxton received formal training as an architect before working at Chatsworth House.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: Paxton was 'a gardener at Chatsworth House who had never trained as an architect'."
+       },
+       {
+        "n": 5,
+        "q": "The leaf of a giant water lily gave Paxton an idea for supporting a roof structure.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: the water lily leaf stayed rigid thanks to 'a network of light ribs', and 'That natural structure directly influenced the framing of his roofs.'"
+       },
+       {
+        "n": 6,
+        "q": "The Crystal Palace was built mainly from bricks made in London factories.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5: Paxton specified 'identical, factory-made iron and glass parts', not bricks."
+       },
+       {
+        "n": 7,
+        "q": "More visitors went to the Crystal Palace than to any other building in nineteenth-century Europe.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 describes the size and construction speed of the Crystal Palace, without mentioning visitor numbers or comparing them with other buildings."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Early orangeries used ________ fires to keep trees warm during cold nights.",
+        "answer": [
+         "charcoal"
+        ],
+        "explain": "Paragraph 1: 'narrow windows and charcoal fires burning inside during cold nights'."
+       },
+       {
+        "n": 9,
+        "q": "Heavy wooden frames created deep ________ inside early glasshouses.",
+        "answer": [
+         "shadows"
+        ],
+        "explain": "Paragraph 2: 'those bulky timbers cast deep shadows across the plants beneath them'."
+       },
+       {
+        "n": 10,
+        "q": "Paxton's zigzag roof design allowed ________ to run off rapidly.",
+        "answer": [
+         "rainwater"
+        ],
+        "explain": "Paragraph 4: 'while also helping rainwater run off quickly into narrow channels'."
+       },
+       {
+        "n": 11,
+        "q": "Standard-sized parts allowed workers to ________ the Crystal Palace together quickly.",
+        "answer": [
+         "bolt"
+        ],
+        "explain": "Paragraph 5: 'workers could bolt them together rapidly on site'."
+       },
+       {
+        "n": 12,
+        "q": "Open fires were replaced by hot-water ________, which prevented leaves from being coated in soot.",
+        "answer": [
+         "pipes"
+        ],
+        "explain": "Paragraph 6: 'hot-water pipes had largely replaced smoky open fires in major conservatories'."
+       },
+       {
+        "n": 13,
+        "q": "Modern botanical gardens use glasshouses partly to protect ________ species.",
+        "answer": [
+         "threatened"
+        ],
+        "explain": "Paragraph 7: 'researchers preserve threatened species whose natural habitats are shrinking'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · What old rubbish reveals: the archaeology of waste",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When people picture archaeology, they usually imagine golden masks, royal tombs or towering stone temples. Yet those dramatic monuments tell us mostly about how rulers and wealthy elites wanted to be remembered. To discover how ordinary families actually lived, archaeologists turn far more often to rubbish. Broken cooking pots, discarded tools, cold hearth ashes and leftover bones were thrown away without any thought of future observers. Because nobody edits their garbage to impress history, ancient waste frequently offers a more honest record of daily life than grand inscriptions or official histories."
+     },
+     {
+      "label": "B",
+      "text": "Across the world, specialists carefully excavate ancient rubbish heaps known as middens. On some coastlines, communities piled discarded shells in the same spot for centuries, gradually creating mounds several metres tall that remain clearly visible in the landscape today. Elsewhere, waste accumulated inside abandoned pits, beneath house floors or within sheltered caves. Places that are unusually dry, completely frozen or permanently waterlogged are especially valuable to researchers, because extreme conditions can preserve organic waste such as wooden handles, leather shoes and woven cloth that normally disappear."
+     },
+     {
+      "label": "C",
+      "text": "Food remains inside a midden carry surprising amounts of detail. Animal bones and shells show not only which species people hunted or farmed, but also how they butchered meat and whether meals varied between rich and poor neighbourhoods. They can even reveal the calendar of a community's movements. If a coastal site contains the bones of young seabirds that hatch only in spring, archaeologists have strong evidence that people camped there during that season. Similarly, tiny burnt seeds recovered by sieving soil help trace when communities moved from gathering wild plants to cultivating crops."
+     },
+     {
+      "label": "D",
+      "text": "Waste heaps also serve as natural clocks. Unless disturbed by animals or later digging, rubbish settles in distinct layers, with the oldest material lying at the bottom and the newest resting near the top, a principle known as stratigraphy. Within those layers, styles of everyday pottery changed gradually, much like fashions in clothing or furniture today. By recording when a specific painted pattern, glaze or handle shape appeared and faded out, archaeologists can estimate the age of surrounding items accurately even when laboratory dating methods are unavailable."
+     },
+     {
+      "label": "E",
+      "text": "Still, reading the past through rubbish requires caution, because not every discarded item survives equally well. Objects made of stone, metal or fired clay can endure in the ground for thousands of years. By contrast, wooden bowls, reed baskets, paper and woollen garments usually decay rapidly in warm, damp soil. As a result, excavations naturally favour hard, durable goods while hiding softer everyday possessions. Archaeologists must therefore avoid assuming that a society owned only the objects that survive; a large portion of daily technology has simply vanished."
+     },
+     {
+      "label": "F",
+      "text": "In the 1970s, researchers in the United States proved that these archaeological techniques work just as well on contemporary society, launching a field playfully called 'garbology'. Instead of digging up ancient caves, students sorted and weighed household rubbish from modern neighbourhoods. When the researchers compared bin contents with surveys asking residents about their habits, striking gaps appeared. People regularly underestimated how much sugar, alcohol or fast food they consumed and overstated their intake of fresh vegetables. What households said they did often differed sharply from what their empty packaging revealed."
+     },
+     {
+      "label": "G",
+      "text": "Examining modern landfills has also challenged popular assumptions about decomposition. Because waste is packed tightly under heavy soil layers where air and water cannot easily reach, materials break down far more slowly than many people expect. Archaeologists drilling into decades-old dumps have pulled up still-readable newspapers, recognisable food scraps and intact packaging from the 1960s and 1970s. Studying which items persist longest gives city planners practical guidance for designing better recycling programmes, improving composting and cutting the volume of rubbish buried underground."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "An honest record of ordinary life"
+       },
+       {
+        "key": "ii",
+        "text": "Places where old waste accumulates and survives"
+       },
+       {
+        "key": "iii",
+        "text": "Tracing diets and the times of year people lived there"
+       },
+       {
+        "key": "iv",
+        "text": "Reading time through layers and changing styles"
+       },
+       {
+        "key": "v",
+        "text": "An incomplete picture caused by decay"
+       },
+       {
+        "key": "vi",
+        "text": "Using archaeological methods to check modern habits"
+       },
+       {
+        "key": "vii",
+        "text": "Practical insights from studying modern landfills"
+       },
+       {
+        "key": "viii",
+        "text": "The dangers of collecting ancient pottery"
+       },
+       {
+        "key": "ix",
+        "text": "How ancient governments taxed household waste"
+       },
+       {
+        "key": "x",
+        "text": "Why written histories always ignore poor families"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A explains that rubbish 'frequently offers a more honest record of daily life' than monuments. Heading x is a trap: it does not say written histories always ignore poor families."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B describes coastlines, pits, house floors, caves and dry, frozen or waterlogged conditions where old waste accumulates and survives."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C explains how bones, shells and burnt seeds reveal what people ate and which season they stayed at a coastal site."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D covers stratigraphy (layers from oldest to newest) and changing pottery fashions to estimate dates."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E warns that soft materials decay rapidly, leaving only hard goods and an incomplete picture of daily possessions."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F describes 'garbology', using archaeological sorting of modern bins to compare what people claim with what they actually consume."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "vii",
+        "explain": "Paragraph G explains slow breakdown inside landfills and how those findings give city planners 'practical guidance' for recycling and reducing buried waste."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "According to paragraph C, finding the bones of young seabirds in a coastal midden helps archaeologists understand",
+        "options": [
+         "how deep the sea was in the past.",
+         "what tools villagers used for hunting.",
+         "which season people lived at the site.",
+         "why the community stopped farming crops."
+        ],
+        "answer": "C",
+        "explain": "Paragraph C: young seabirds 'hatch only in spring', giving 'strong evidence that people camped there during that season'."
+       },
+       {
+        "n": 22,
+        "q": "What warning does the writer give in paragraph E about interpreting archaeological finds?",
+        "options": [
+         "Stone tools are often confused with natural rocks.",
+         "Surviving objects may not represent everything a society used.",
+         "Damp climates destroy pottery faster than wood.",
+         "Woollen clothing should be cleaned before it is studied."
+        ],
+        "answer": "B",
+        "explain": "Paragraph E: archaeologists 'must therefore avoid assuming that a society owned only the objects that survive', because softer items rot away."
+       },
+       {
+        "n": 23,
+        "q": "What did garbology researchers in the 1970s discover when they compared interviews with rubbish bins?",
+        "options": [
+         "People refused to answer questions about their diets.",
+         "Most households threw away fewer vegetables than they bought.",
+         "Modern packaging broke down faster than expected.",
+         "People reported eating healthier food than they actually did."
+        ],
+        "answer": "D",
+        "explain": "Paragraph F: people 'underestimated how much sugar, alcohol or fast food they consumed and overstated their intake of fresh vegetables'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "Archaeologists call ancient rubbish heaps **(24)**. By studying the order of layers, a principle known as **(25)**, they can tell which objects are older. In modern dumps, tightly packed waste lacks air and **(26)**, so even newspapers can survive for decades.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "middens"
+        ],
+        "explain": "Paragraph B: 'specialists carefully excavate ancient rubbish heaps known as middens'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "stratigraphy"
+        ],
+        "explain": "Paragraph D: 'the oldest material lying at the bottom and the newest resting near the top, a principle known as stratigraphy'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "water"
+        ],
+        "explain": "Paragraph G: 'packed tightly under heavy soil layers where air and water cannot easily reach'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Pen or keyboard: what happens when we take notes by hand?",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Walk into almost any university lecture hall today and you will hear a steady chorus of tapping keyboards. Laptops and tablets have largely replaced paper notebooks, and it is easy to see why students favour them. Typing is quicker than writing with a pen, digital notes are neat and easy to search before an exam, and files can be backed up in the cloud. Yet convenience during a lecture does not always translate into stronger learning afterwards. I want to suggest that the older habit of writing by hand still holds distinct advantages for genuine understanding."
+     },
+     {
+      "label": "",
+      "text": "Interest in this question grew sharply after a widely cited study published in 2014. Researchers asked university students to watch recorded lectures while taking notes either on laptops or in paper notebooks, and later tested them on what they had heard. On factual questions with straightforward answers, both groups performed about equally well. However, on conceptual questions that required connecting ideas and explaining principles, the students who wrote by hand consistently scored higher. Notably, this gap appeared even though the laptop users were instructed not to check messages or browse the internet."
+     },
+     {
+      "label": "",
+      "text": "Why should the choice of tool make such a difference? When the researchers examined the notebooks and typed documents, they noticed a clear contrast in how the students recorded information. Because typing is fast, laptop users often tried to capture the lecturer's exact words, effectively acting like human recording machines without pausing to weigh meaning. Handwriting is much slower, making word-for-word copying almost impossible. As a result, paper note-takers were forced to listen actively, identify the main points and put them into their own words. That extra mental effort—processing information while writing it down—appeared to build stronger memories."
+     },
+     {
+      "label": "",
+      "text": "It would be a mistake, however, to react by banning laptops from every classroom. Digital devices remain essential for students who rely on larger text, voice-to-text software or other accessibility tools, and for technical courses that involve live coding, spreadsheets or complex data. Typing also carries an obvious practical advantage when the main goal is simply to preserve an accurate, complete record of dates, quotations or technical definitions for later reference. In those situations, capturing every syllable is genuinely useful."
+     },
+     {
+      "label": "",
+      "text": "It is also worth noting that recent attempts to repeat the 2014 study have produced more modest results. Several follow-up experiments found only small differences between typing and handwriting on short tests, suggesting that the benefit depends heavily on how students actually treat their notes afterwards. A learner who types passively and never revisits the file gains little; equally, a student who writes hastily by hand and cannot read their own notes before an exam faces a similar obstacle. The medium alone cannot guarantee high marks."
+     },
+     {
+      "label": "",
+      "text": "In my view, the debate should move beyond arguing that one tool is universally superior to the other. What matters most is active engagement with the material during and after class. Universities would serve students better by teaching effective note-taking strategies directly—encouraging learners to pause, summarise and link new ideas to what they already know—rather than simply policing what sits on their desks. A fast keyboard is wonderful for capturing words, but genuine learning still happens in the mind of the person choosing which words to keep."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The writer argues that typing is faster but does not always lead to better learning.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'Typing is quicker than writing with a pen... Yet convenience during a lecture does not always translate into stronger learning afterwards.'"
+       },
+       {
+        "n": 28,
+        "q": "In the 2014 study, students who wrote by hand did worse on simple factual questions than laptop users.",
+        "answer": "NO",
+        "explain": "Paragraph 2: 'On factual questions with straightforward answers, both groups performed about equally well.'"
+       },
+       {
+        "n": 29,
+        "q": "Students who take notes by hand spend more money on stationery than laptop users.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage never mentions the cost of stationery or compares spending between the two groups."
+       },
+       {
+        "n": 30,
+        "q": "The writer thinks universities should ban laptops from all lecture halls.",
+        "answer": "NO",
+        "explain": "Paragraph 4: 'It would be a mistake, however, to react by banning laptops from every classroom.'"
+       },
+       {
+        "n": 31,
+        "q": "Universities should spend more time teaching students how to take notes effectively.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'Universities would serve students better by teaching effective note-taking strategies directly.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "write down the lecturer's exact words."
+       },
+       {
+        "key": "B",
+        "text": "summarise ideas in their own words."
+       },
+       {
+        "key": "C",
+        "text": "rely on digital accessibility tools."
+       },
+       {
+        "key": "D",
+        "text": "face problems reading their own notes later."
+       },
+       {
+        "key": "E",
+        "text": "check social media during every lecture."
+       },
+       {
+        "key": "F",
+        "text": "perform better on every type of exam."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Because typing is quick, laptop users often",
+        "answer": "A",
+        "explain": "Paragraph 3: 'Because typing is fast, laptop users often tried to capture the lecturer's exact words'."
+       },
+       {
+        "n": 33,
+        "q": "The slower speed of handwriting encourages students to",
+        "answer": "B",
+        "explain": "Paragraph 3: 'paper note-takers were forced to listen actively, identify the main points and put them into their own words'."
+       },
+       {
+        "n": 34,
+        "q": "Laptops remain essential for learners who need to",
+        "answer": "C",
+        "explain": "Paragraph 4: 'Digital devices remain essential for students who rely on larger text, voice-to-text software or other accessibility tools'."
+       },
+       {
+        "n": 35,
+        "q": "Students who write very quickly and messily by hand may",
+        "answer": "D",
+        "explain": "Paragraph 5: 'a student who writes hastily by hand and cannot read their own notes before an exam faces a similar obstacle'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "In the second paragraph, what did the 2014 study show about conceptual questions?",
+        "options": [
+         "Students using paper notebooks scored higher than laptop users.",
+         "Laptop users scored higher only when the internet was switched off.",
+         "Both groups achieved almost identical scores.",
+         "Students answered conceptual questions more quickly on laptops."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 2: 'on conceptual questions that required connecting ideas and explaining principles, the students who wrote by hand consistently scored higher.'"
+       },
+       {
+        "n": 37,
+        "q": "According to paragraph 3, why does handwriting appear to improve memory?",
+        "options": [
+         "People can write faster than they can speak.",
+         "Processing and rephrasing ideas takes extra mental effort.",
+         "Paper notebooks look more organised than digital files.",
+         "Handwriters never need to review their notes before exams."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 3: 'That extra mental effort—processing information while writing it down—appeared to build stronger memories.'"
+       },
+       {
+        "n": 38,
+        "q": "Why does the writer mention dates, quotations and technical definitions in paragraph 4?",
+        "options": [
+         "To show that laptops are useless for humanities courses.",
+         "To argue that exams test too many facts.",
+         "To give examples of information where typing has a practical advantage.",
+         "To explain why handwriting is slower during lectures."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 4: 'Typing also carries an obvious practical advantage when the main goal is simply to preserve an accurate, complete record of dates, quotations or technical definitions'."
+       },
+       {
+        "n": 39,
+        "q": "What does the writer say about recent attempts to repeat the 2014 study?",
+        "options": [
+         "They proved that handwriting never helps students learn.",
+         "They were conducted only with high school pupils.",
+         "They showed that laptop users read faster than handwriters.",
+         "They produced smaller differences between the two methods."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5: 'recent attempts to repeat the 2014 study have produced more modest results... found only small differences between typing and handwriting'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the final paragraph?",
+        "options": [
+         "Active thinking during note-taking matters more than the device used.",
+         "Every university should supply paper notebooks to new students.",
+         "Typing should only be used for writing final essays.",
+         "Lecturers should speak more slowly so everyone can copy every word."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 6: 'What matters most is active engagement with the material... genuine learning still happens in the mind of the person choosing which words to keep.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
