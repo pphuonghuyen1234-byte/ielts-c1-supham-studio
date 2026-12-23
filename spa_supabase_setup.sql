@@ -123,6 +123,7 @@ begin
          case when jsonb_typeof(g.state -> 'testResults') = 'object' then (select count(*)::int from jsonb_object_keys(g.state -> 'testResults')) else 0 end,
          coalesce((g.state ->> 'xp')::int, 0), coalesce((g.state ->> 'streak')::int, 0)
   from auth.users u left join public.spa_profiles p on p.id = u.id left join public.spa_progress g on g.user_id = u.id
+  where not exists (select 1 from public.spa_admins x where x.user_id = u.id)   -- tách tài khoản quản trị khỏi danh sách học viên (24/12/2026)
   order by u.created_at desc;
 end; $$;
 revoke execute on function public.spa_is_admin() from public, anon;

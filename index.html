@@ -868,6 +868,13 @@
     .pb-option .k { width: 24px; height: 24px; border-radius: 7px; flex-shrink: 0; display: grid; place-items: center; font-size: 12px; font-weight: 800; background: var(--card); border: 1px solid var(--border); }
     .admin-table { width: 100%; border-collapse: collapse; font-size: 13px; }
     .admin-table th, .admin-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    /* Chế độ quản trị: tài khoản trong spa_admins chỉ thấy khu Quản trị, không thấy phần học */
+    .mob-btn[data-admin] { display: none; }
+    body.admin-mode .mob-btn[data-admin] { display: flex; }
+    body.admin-mode .side-btn:not([data-tab="admin"]), body.admin-mode .mob-btn:not([data-admin]),
+    body.admin-mode .sidebar-footer [data-open-diag], body.admin-mode .search-btn, body.admin-mode #notif-btn,
+    body.admin-mode .hdr-keep, body.admin-mode .ob-shell { display: none !important; }
+    .admin-tag { display: inline-flex; align-self: flex-start; width: fit-content; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--primary); background: var(--primary-soft); border-radius: var(--radius-pill); padding: 2px 8px; }
     .admin-table th { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
     @media (max-width: 820px) {
       .c1-grid3, .ob-grid2, .concept-grid { grid-template-columns: minmax(0, 1fr); }
@@ -2032,9 +2039,11 @@
           <div class="sub-tabs" data-group="admin">
             <button class="sub-tab active" data-sub="adm-users"><svg class="ic sm" aria-hidden="true"><use href="#i-users"/></svg>Người dùng</button>
             <button class="sub-tab" data-sub="adm-lib"><svg class="ic sm" aria-hidden="true"><use href="#i-library"/></svg>Thư viện đề</button>
+            <button class="sub-tab" data-sub="adm-acct"><svg class="ic sm" aria-hidden="true"><use href="#i-user"/></svg>Tài khoản</button>
           </div>
           <div class="sub-pane active" id="sub-adm-users"><div id="admin-root"><div class="card-soft">Đang tải…</div></div></div>
           <div class="sub-pane" id="sub-adm-lib"><div id="adminlib-root"></div></div>
+          <div class="sub-pane" id="sub-adm-acct"><div id="adminacct-root"></div></div>
         </section>
 
         <section class="tab-pane" id="tab-profile">
@@ -2212,6 +2221,18 @@
     <button class="mob-btn" data-tab="profile">
       <svg class="ic lg" aria-hidden="true"><use href="#i-user"/></svg>
       <span>Hồ sơ</span>
+    </button>
+    <button class="mob-btn" data-tab="admin" data-sub="adm-users" data-admin="1">
+      <svg class="ic lg" aria-hidden="true"><use href="#i-users"/></svg>
+      <span>Người dùng</span>
+    </button>
+    <button class="mob-btn" data-tab="admin" data-sub="adm-lib" data-admin="1">
+      <svg class="ic lg" aria-hidden="true"><use href="#i-library"/></svg>
+      <span>Thư viện đề</span>
+    </button>
+    <button class="mob-btn" data-tab="admin" data-sub="adm-acct" data-admin="1">
+      <svg class="ic lg" aria-hidden="true"><use href="#i-user"/></svg>
+      <span>Tài khoản</span>
     </button>
   </nav>
 
@@ -2731,9 +2752,16 @@
     setTimeout(async () => { try { const man = await getJSON('manifest.json'); const f = (man.tests || []).filter(t => t.kind === 'full'); const n = ex => f.filter(t => t.exam === ex).length; const e1 = document.getElementById('mq-ielts'), e2 = document.getElementById('mq-cambridge'); if (e1) e1.textContent = `${n('ielts')} đề trọn bộ · 4 phần · khoảng 2 giờ 45 phút`; if (e2) e2.textContent = `${n('cambridge')} đề trọn bộ · 4 bài thi · khoảng 4 giờ`; } catch {} }, 900);
 
     /* NAVIGATION & SUB-TABS */
+    function navActive() {
+      const tab = (document.querySelector('.tab-pane.active') || {}).id?.replace('tab-', '');
+      const cur = (document.querySelector(`.sub-tabs[data-group="${tab}"] .sub-tab.active`) || {}).dataset?.sub;
+      document.querySelectorAll('.side-btn, .mob-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab && (!b.dataset.sub || b.dataset.sub === cur)));
+    }
     function switchTab(tab, sub) {
+      // tài khoản quản trị chỉ ở khu Quản trị; học viên không vào được khu Quản trị
+      if (document.body.classList.contains('admin-mode')) { if (tab !== 'admin') { tab = 'admin'; sub = sub && String(sub).startsWith('adm-') ? sub : null; } }
+      else if (tab === 'admin' && document.getElementById('side-admin').style.display === 'none') tab = 'dashboard';
       document.querySelectorAll('.tab-pane').forEach(p => p.classList.toggle('active', p.id === `tab-${tab}`));
-      document.querySelectorAll('.side-btn, .mob-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
       if (TAB_META[tab]) {
         document.getElementById('top-title').textContent = TAB_META[tab][0];
         document.getElementById('top-sub').textContent = TAB_META[tab][1];
@@ -2747,9 +2775,11 @@
       }
       if (tab === 'practice' && sub && typeof initLearningSub === 'function') initLearningSub(sub);
       if (tab === 'profile' && sub === 'journal' && typeof renderJournal === 'function') renderJournal();
+      navActive();
+      if (tab === 'admin' && typeof renderAdminPane === 'function') renderAdminPane();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-    document.querySelectorAll('.side-btn, .mob-btn').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+    document.querySelectorAll('.side-btn, .mob-btn').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab, b.dataset.sub)));
     document.getElementById('brand-home').addEventListener('click', e => { e.preventDefault(); switchTab('dashboard'); });
     document.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.jump, b.dataset.sub)));
     document.querySelectorAll('[data-jump="exam"]').forEach(b => b.addEventListener('click', () => { if (typeof renderMock === 'function') renderMock(); }));
@@ -2758,6 +2788,7 @@
         grp.querySelectorAll('.sub-tab').forEach(x => x.classList.toggle('active', x === btn));
         grp.parentElement.querySelectorAll('.sub-pane').forEach(p => p.classList.toggle('active', p.id === `sub-${btn.dataset.sub}`));
         if (grp.dataset.group === 'practice' && typeof initLearningSub === 'function') initLearningSub(btn.dataset.sub);
+        navActive();
       }));
     });
 
@@ -2821,7 +2852,7 @@
       const txp = document.getElementById('today-xp'); if (txp) txp.textContent = `★ ${state.xp} XP · ${state.streak} ngày`;
       document.getElementById('side-name').textContent = p.name || 'Ứng viên C1';
       const lvl = Math.floor(state.xp / 100) + 1;
-      document.getElementById('side-level').textContent = `Cấp ${lvl} · ${lvl < 3 ? 'Khởi động' : lvl < 6 ? 'Vững vàng' : 'Ứng viên C1'}`;
+      document.getElementById('side-level').textContent = document.body.classList.contains('admin-mode') ? 'Quản trị viên' : `Cấp ${lvl} · ${lvl < 3 ? 'Khởi động' : lvl < 6 ? 'Vững vàng' : 'Ứng viên C1'}`;
       document.getElementById('side-avatar').textContent = initials(p.name);
       renderProfileHead(); renderProgress();
       document.getElementById('daily-min-done').textContent = `${state.dailyMinutesDone} / ${p.dailyMin}p`;
@@ -3727,7 +3758,7 @@
         state = next;
         try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch {}
         rerenderAll(); renderAccount();
-        hideGate(); checkAdmin(); maybeOnboard(); renderAutoBackupStatus();
+        hideGate(); await checkAdmin(); if (!isAdmin) maybeOnboard(); renderAutoBackupStatus();
         await pushNow();
       } catch (e) { setSync('error', viError(e)); renderAccount(); }
     }
@@ -3911,6 +3942,7 @@
       sb.auth.onAuthStateChange((event, session) => {
         // gọi Supabase bên trong callback có thể treo, nên đẩy ra ngoài bằng setTimeout
         setTimeout(() => {
+          if (!session && document.body.classList.contains('admin-mode')) { isAdmin = false; checkAdmin(); }
           if (event === 'PASSWORD_RECOVERY') openAuth('recover');
           else if ((event === 'SIGNED_IN' || event === 'INITIAL_SESSION') && session && (!authUser || authUser.id !== session.user.id)) onSignedIn(session.user);
           else if (event === 'SIGNED_OUT' && authUser) { authUser = null; acctProfile = null; setSync('local'); renderAccount(); }
@@ -3919,9 +3951,9 @@
       setSync('local'); renderAccount();
     }
 
-    const goAccount = () => { if (cloudConfigured() && !authUser) openAuth('signup'); else switchTab('profile', 'account'); };
+    const goAccount = () => { if (cloudConfigured() && !authUser) openAuth('signup'); else if (document.body.classList.contains('admin-mode')) switchTab('admin', 'adm-acct'); else switchTab('profile', 'account'); };
     document.getElementById('side-user-chip').addEventListener('click', goAccount);
-    document.getElementById('top-sync-chip').addEventListener('click', () => switchTab('profile', 'account'));
+    document.getElementById('top-sync-chip').addEventListener('click', goAccount);
     document.getElementById('pf-sync-chip').addEventListener('click', () => switchTab('profile', 'account'));
 
     /* =====================================================================
@@ -5189,7 +5221,7 @@
       isAdmin = false;
       if (sb && authUser) { try { const { data, error } = await sb.rpc('spa_is_admin'); isAdmin = !error && data === true; } catch {} }
       document.getElementById('side-admin').style.display = isAdmin ? '' : 'none';
-      if (!isAdmin && document.getElementById('tab-admin').classList.contains('active')) switchTab('dashboard');
+      setAdminMode(isAdmin);
     }
     async function renderAdmin(reload = true) {
       const root = document.getElementById('admin-root');
@@ -5230,8 +5262,35 @@
         const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'c1-studio-nguoi-dung.csv'; a.click(); URL.revokeObjectURL(a.href);
       };
     }
-    document.querySelectorAll('[data-tab="admin"]').forEach(b => b.addEventListener('click', () => renderAdmin(true)));
-    document.querySelectorAll('.sub-tabs[data-group="admin"] .sub-tab').forEach(b => b.addEventListener('click', () => { if (b.dataset.sub === 'adm-lib') renderAdminLib(); }));
+    // Giao diện quản trị tách khỏi giao diện học viên. Gợi ý lưu trên máy chỉ để tránh nháy giao diện khi mở lại trang;
+    // quyền thật luôn được máy chủ kiểm tra (spa_is_admin, các hàm spa_admin_*).
+    const ADMIN_HINT_KEY = 'spa_admin_hint';
+    function setAdminMode(on) {
+      const was = document.body.classList.contains('admin-mode');
+      document.body.classList.toggle('admin-mode', !!on);
+      try { if (on && authUser) localStorage.setItem(ADMIN_HINT_KEY, authUser.id); else if (!on) localStorage.removeItem(ADMIN_HINT_KEY); } catch {}
+      if (on) {
+        if (typeof closeOb === 'function') closeOb();
+        document.getElementById('side-level').textContent = 'Quản trị viên';
+        if (!was || !document.getElementById('tab-admin').classList.contains('active')) switchTab('admin', 'adm-users');
+      } else if (was || document.getElementById('tab-admin').classList.contains('active')) { switchTab('dashboard'); renderAllSummary(); }
+    }
+    function renderAdminPane() {
+      const sub = (document.querySelector('.sub-tabs[data-group="admin"] .sub-tab.active') || {}).dataset?.sub;
+      if (sub === 'adm-lib') renderAdminLib(); else if (sub === 'adm-acct') renderAdminAcct(); else renderAdmin(true);
+    }
+    function renderAdminAcct() {
+      const root = document.getElementById('adminacct-root');
+      if (!isAdmin || !authUser) { root.innerHTML = '<div class="card-soft">Chỉ tài khoản quản trị mới xem được trang này.</div>'; return; }
+      root.innerHTML = `<div class="card" style="max-width:520px;"><span class="admin-tag">${ic('shield', 'sm')} QUẢN TRỊ VIÊN</span>
+        <h3 class="card-title" style="margin-top:8px;">Tài khoản quản trị</h3>
+        <p class="card-sub" style="margin:4px 0 12px;">Tài khoản này chỉ dùng để quản lý người học và thư viện đề, nên không có lộ trình, điểm XP hay bài làm như tài khoản học viên. Muốn tự luyện, hãy dùng một tài khoản học viên riêng.</p>
+        <div class="auth-form"><div><label class="field-label">Email</label><input class="field-input" value="${esc(authUser.email || '')}" disabled/></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;"><button class="btn btn-outline btn-sm" id="adm-pass" type="button">Đổi mật khẩu</button><button class="btn btn-rose btn-sm" id="adm-logout" type="button">${ic('log-out', 'sm')} Đăng xuất</button></div></div></div>`;
+      document.getElementById('adm-pass').onclick = () => openAuth('recover');
+      document.getElementById('adm-logout').onclick = signOut;
+    }
+    document.querySelectorAll('.sub-tabs[data-group="admin"] .sub-tab').forEach(b => b.addEventListener('click', renderAdminPane));
 
 
 
@@ -5692,7 +5751,9 @@
     function bootGate() {
       renderLevelCard();
       if (state.profile.goalExam === 'cambridge') learn.exam = 'cambridge';
-      if (!state.guestOk && !state.ownerId) showGate(); else maybeOnboard();
+      let adminHint = false; try { adminHint = !!state.ownerId && localStorage.getItem(ADMIN_HINT_KEY) === state.ownerId; } catch {}
+      if (adminHint) document.body.classList.add('admin-mode');
+      else if (!state.guestOk && !state.ownerId) showGate(); else maybeOnboard();
     }
 
 
