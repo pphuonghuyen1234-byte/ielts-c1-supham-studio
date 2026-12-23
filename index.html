@@ -3953,25 +3953,27 @@
       const root = document.getElementById('bank-root');
       const stage = currentStage();
       if (!['full', 'forecast', ...SKILLS].includes(learn.bankKind)) learn.bankKind = 'full';
-      if (learn.bankKind === 'forecast' && (learn.skill !== 'writing' || learn.exam !== 'ielts')) learn.bankKind = learn.skill;
       if (!SKILLS.includes(learn.skill)) learn.skill = 'reading';
       root.innerHTML = '<div class="card-soft">Đang tải bộ đề…</div>';
       let all;
       try { all = await loadBank(learn.exam); } catch (e) { root.innerHTML = loadErr(e); return; }
       const kind = learn.bankKind;
-      const isFc = m => m.collection === 'forecast-2027q1';
-      const count = k => k === 'forecast' ? all.filter(x => isFc(x.meta)).length : all.filter(x => x.meta.kind === k && !isFc(x.meta)).length;
-      const kinds = [[learn.skill, 'Đề ' + skillLabel(learn.exam, learn.skill).split(' · ')[0]], ...(learn.skill === 'writing' && count('forecast') ? [['forecast', 'Dự đoán Q1/2027']] : []), ['full', 'Bộ đề tổng 4 kỹ năng']];
+      const isFc = m => !!m.collection;
+      const fcList = all.filter(x => isFc(x.meta) && x.meta.kind === learn.skill);
+      const fcLabel = fcList.length ? (fcList[0].meta.collectionLabel || 'Đề dự đoán') : '';
+      if (kind === 'forecast' && !fcList.length) { learn.bankKind = learn.skill; return renderBank(); }
+      const count = k => k === 'forecast' ? fcList.length : all.filter(x => x.meta.kind === k && !isFc(x.meta)).length;
+      const kinds = [[learn.skill, 'Đề ' + skillLabel(learn.exam, learn.skill).split(' · ')[0]], ...(fcList.length ? [['forecast', fcLabel]] : []), ['full', 'Bộ đề tổng 4 kỹ năng']];
       root.innerHTML = `<div class="bar-row">
           <div class="seg" data-bar="bk-kind">${kinds.map(([v, l]) => `<button type="button" data-v="${v}" class="${kind === v ? 'active' : ''}">${l} (${count(v)})</button>`).join('')}</div>
         </div>
-        ${learn.skill === 'writing' && kind !== 'forecast' && count('forecast') ? `<button type="button" class="card fc-banner" id="fc-banner"><span class="ic-box">${ic('sparkles')}</span><span style="flex:1; min-width:0; text-align:left;"><b>Mới: ${count('forecast')} đề dự đoán IELTS Writing Quý 1/2027</b><span class="muted" style="display:block; font-size:12.5px;">Task 1 và Task 2 · có biểu đồ, dàn ý song ngữ và bài mẫu Band 8.0</span></span>${ic('chevron-right')}</button>` : ''}
-        <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">${kind === 'forecast' ? 'Bộ đề dự đoán Writing Quý 1/2027: mỗi đề là một bài (Task 1 hoặc Task 2), làm trong 20 hoặc 40 phút. Nộp bài để xem dàn ý, bài mẫu Band 8.0 và tự chấm hoặc nhờ AI chấm. Hình và số liệu được vẽ lại theo đề; bài mẫu do C1 Studio tự soạn.' : kind === 'full' ? 'Bộ đề tổng: mỗi bộ đủ 4 kỹ năng. Làm từng phần ở đây, hoặc bấm <strong>Thi cả bộ liên tục</strong> để thi như ngày thi thật.' : `Đề lẻ ${SKILL_VI[kind]}: mỗi đề là một bài ${skillLabel(learn.exam, kind).split(' · ')[0]} hoàn chỉnh.`} Bạn đang ở <strong>Chặng ${stage}</strong>; đề đúng chặng được xếp lên đầu.</div>
+        ${kind !== 'forecast' && count('forecast') ? `<button type="button" class="card fc-banner" id="fc-banner"><span class="ic-box">${ic('sparkles')}</span><span style="flex:1; min-width:0; text-align:left;"><b>Mới: ${count('forecast')} đề ${learn.skill === 'writing' ? 'dự đoán IELTS Writing Quý 1/2027' : 'Speaking dự đoán tuần 21–28/12'}</b><span class="muted" style="display:block; font-size:12.5px;">${learn.skill === 'writing' ? 'Task 1 và Task 2 · có biểu đồ, dàn ý song ngữ và bài mẫu Band 8.0' : 'Đủ Part 1, 2, 3 · 16 chủ đề Part 1, 8 cue card, câu trả lời mẫu cho mọi câu hỏi'}</span></span>${ic('chevron-right')}</button>` : ''}
+        <div class="card-soft" style="margin-bottom:14px; font-size:12.5px;">${kind === 'forecast' && learn.skill === 'speaking' ? 'Bộ Focus Speaking 21–28/12: mỗi đề gồm 2 chủ đề Part 1, 1 cue card Part 2 và nhóm câu hỏi Part 3 cùng chủ đề. Ghi âm từng phần, xem câu trả lời mẫu, rồi tự chấm hoặc nhờ AI chấm từ bản ghi.' : kind === 'forecast' ? 'Bộ đề dự đoán Writing Quý 1/2027: mỗi đề là một bài (Task 1 hoặc Task 2), làm trong 20 hoặc 40 phút. Nộp bài để xem dàn ý, bài mẫu Band 8.0 và tự chấm hoặc nhờ AI chấm. Hình và số liệu được vẽ lại theo đề; bài mẫu do C1 Studio tự soạn.' : kind === 'full' ? 'Bộ đề tổng: mỗi bộ đủ 4 kỹ năng. Làm từng phần ở đây, hoặc bấm <strong>Thi cả bộ liên tục</strong> để thi như ngày thi thật.' : `Đề lẻ ${SKILL_VI[kind]}: mỗi đề là một bài ${skillLabel(learn.exam, kind).split(' · ')[0]} hoàn chỉnh.`} Bạn đang ở <strong>Chặng ${stage}</strong>; đề đúng chặng được xếp lên đầu.</div>
         <div id="bank-list"></div>`;
       root.querySelectorAll('[data-bar="bk-kind"] button').forEach(b => b.onclick = () => { learn.bankKind = b.dataset.v; renderBank(); });
       const fb = root.querySelector('#fc-banner'); if (fb) fb.onclick = () => { learn.bankKind = 'forecast'; renderBank(); };
       const listEl = document.getElementById('bank-list');
-      const bank = all.filter(x => kind === 'forecast' ? isFc(x.meta) : x.meta.kind === kind && !isFc(x.meta))
+      const bank = kind === 'forecast' ? fcList : all.filter(x => x.meta.kind === kind && !isFc(x.meta))
         .sort((a, b) => (Math.abs(a.meta.stage - stage) - Math.abs(b.meta.stage - stage)) || (a.meta.added < b.meta.added ? 1 : a.meta.added > b.meta.added ? -1 : 0));
       if (!bank.length) { listEl.innerHTML = '<div class="card-soft">Chưa có đề cho mục này. Đề mới được bổ sung hằng ngày.</div>'; return; }
       const isNewOf = meta => meta.status === 'new' || (Date.now() - new Date(meta.added + 'T00:00:00').getTime()) < 7 * 86400000;
@@ -3983,7 +3985,10 @@
         const sorted = bank.slice().sort((a, b) => a.meta.id < b.meta.id ? -1 : 1);
         const grp = n => sorted.filter(x => x.meta.task === n);
         const tile = ({ meta }) => { const r = state.testResults[`${meta.id}:writing`]; return `<button type="button" class="tile" data-open="${esc(meta.id)}" data-sec="writing"><span style="display:flex; justify-content:space-between; align-items:center; gap:6px;"><span class="t-ic">${ic(VIS_IC[meta.vis] || 'file-text')}</span>${r ? `<span class="t-badge done">${r.band != null ? 'Band ' + Number(r.band).toFixed(1) : 'Đã làm'}</span>` : ''}</span><span class="t-name">${esc(meta.title.split(' · ').slice(2).join(' · '))}</span><span class="t-sub">${VIS_VI[meta.vis] || ''} · ${meta.task === 1 ? '20 phút · 150 từ' : '40 phút · 250 từ'}</span></button>`; };
-        listEl.innerHTML = `<div class="section-h"><h2>Task 1 · ${grp(1).length} đề</h2></div><div class="tiles">${grp(1).map(tile).join('')}</div>
+        if (learn.skill === 'speaking') {
+          const stile = ({ meta }) => { const r = state.testResults[`${meta.id}:speaking`]; const tp = meta.topics || []; return `<button type="button" class="tile" data-open="${esc(meta.id)}" data-sec="speaking"><span style="display:flex; justify-content:space-between; align-items:center; gap:6px;"><span class="t-ic">${ic('mic')}</span>${r ? `<span class="t-badge done">${r.band != null ? 'Band ' + Number(r.band).toFixed(1) : 'Đã làm'}</span>` : ''}</span><span class="t-name">${esc(meta.title.split(' · ').slice(1).join(' · '))}</span><span class="t-sub">P1: ${esc(tp.slice(0, 2).join(', '))}<br>P3: ${esc(tp[2] || '')}</span></button>`; };
+          listEl.innerHTML = `<div class="section-h"><h2>${esc(fcLabel)} · ${sorted.length} đề nói đủ 3 phần</h2></div><div class="tiles">${sorted.map(stile).join('')}</div>`;
+        } else listEl.innerHTML = `<div class="section-h"><h2>Task 1 · ${grp(1).length} đề</h2></div><div class="tiles">${grp(1).map(tile).join('')}</div>
           <div class="section-h" style="margin-top:18px;"><h2>Task 2 · ${grp(2).length} đề</h2></div><div class="tiles">${grp(2).map(tile).join('')}</div>`;
       } else if (kind === 'full') {
         listEl.innerHTML = `<div class="grid-2">${bank.map(({ meta, test }) => {
@@ -4648,7 +4653,7 @@
     function currentPracticeSub() { const a = document.querySelector('.sub-tabs[data-group="practice"] .sub-tab.active'); return a ? a.dataset.sub : 'theory'; }
     function initLearningSub(sub) {
       renderSkillBar();
-      if (learn.bankKind !== 'full' && !(learn.bankKind === 'forecast' && learn.skill === 'writing')) learn.bankKind = learn.skill;
+      if (learn.bankKind !== 'full' && learn.bankKind !== 'forecast') learn.bankKind = learn.skill;
       if (sub === 'theory') renderTheory();
       if (sub === 'bank') renderBank();
       if (sub === 'fix') renderFix();

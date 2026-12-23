@@ -569,7 +569,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "process"
+   "vis": "process",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-02",
@@ -584,7 +585,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "line"
+   "vis": "line",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-03",
@@ -599,7 +601,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "line"
+   "vis": "line",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-04",
@@ -614,7 +617,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "table"
+   "vis": "table",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-05",
@@ -629,7 +633,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "diagram"
+   "vis": "diagram",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-06",
@@ -644,7 +649,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "table"
+   "vis": "table",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-07",
@@ -659,7 +665,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "line"
+   "vis": "line",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-08",
@@ -674,7 +681,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "map"
+   "vis": "map",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-09",
@@ -689,7 +697,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "pie"
+   "vis": "pie",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-10",
@@ -704,7 +713,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "process"
+   "vis": "process",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-11",
@@ -719,7 +729,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "process"
+   "vis": "process",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-12",
@@ -734,7 +745,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "line"
+   "vis": "line",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-13",
@@ -749,7 +761,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "map"
+   "vis": "map",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-14",
@@ -764,7 +777,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "diagram"
+   "vis": "diagram",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-15",
@@ -779,7 +793,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "line"
+   "vis": "line",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t1-16",
@@ -794,7 +809,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 1,
-   "vis": "line"
+   "vis": "line",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t2-01",
@@ -809,7 +825,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 2,
-   "vis": "essay"
+   "vis": "essay",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t2-02",
@@ -824,7 +841,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 2,
-   "vis": "essay"
+   "vis": "essay",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t2-03",
@@ -839,7 +857,8 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 2,
-   "vis": "essay"
+   "vis": "essay",
+   "collectionLabel": "Dự đoán Q1/2027"
   },
   {
    "id": "ielts-forecast-2027q1-t2-04",
@@ -854,7 +873,168 @@
    "source": "claude",
    "collection": "forecast-2027q1",
    "task": 2,
-   "vis": "essay"
+   "vis": "essay",
+   "collectionLabel": "Dự đoán Q1/2027"
+  },
+  {
+   "id": "ielts-speaking-focus-2612-01",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · A holiday place",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-01.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Work and Study",
+    "The area you live in",
+    "Travel and Holidays"
+   ]
+  },
+  {
+   "id": "ielts-speaking-focus-2612-02",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · A person you are happy to know",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-02.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Old Buildings",
+    "Home",
+    "Happiness and People"
+   ]
+  },
+  {
+   "id": "ielts-speaking-focus-2612-03",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · Someone who wears unusual clothes",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-03.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Science",
+    "Hometown",
+    "Clothes and Fashion"
+   ]
+  },
+  {
+   "id": "ielts-speaking-focus-2612-04",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · A book you enjoyed",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-04.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Machine",
+    "Recycling and rubbish",
+    "Books and Reading"
+   ]
+  },
+  {
+   "id": "ielts-speaking-focus-2612-05",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · A family member to work with",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-05.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Headphones",
+    "Social Media",
+    "Family Businesses and Work"
+   ]
+  },
+  {
+   "id": "ielts-speaking-focus-2612-06",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · An interesting video",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-06.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Saying 'Thank you'",
+    "Teachers",
+    "Social Media and Online Videos"
+   ]
+  },
+  {
+   "id": "ielts-speaking-focus-2612-07",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · An activity that wastes your time",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-07.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Making lists",
+    "Praising",
+    "Time Management and Pressure"
+   ]
+  },
+  {
+   "id": "ielts-speaking-focus-2612-08",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "Focus Speaking 21–28/12 · An interesting conversation",
+   "level": "Dự đoán 21–28/12",
+   "stage": 2,
+   "file": "tests/ielts-speaking-focus-2612-08.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "claude",
+   "collection": "speaking-focus-2612",
+   "collectionLabel": "Dự đoán 21–28/12",
+   "vis": "speaking",
+   "topics": [
+    "Talents",
+    "Websites",
+    "Communication and Conversations"
+   ]
   }
  ],
  "targets": {

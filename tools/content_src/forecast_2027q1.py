@@ -406,7 +406,7 @@ def build():
             test = {'id': tid, 'exam': 'ielts', 'title': title, 'writing': {'minutes': task['minutes'], 'tasks': [task]}}
             json.dump(test, open(os.path.join(ROOT, 'content', 'tests', tid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
             entries.append({'id': tid, 'exam': 'ielts', 'kind': 'writing', 'title': title, 'level': 'Dự đoán Q1/2027', 'stage': 2 if is1 else 3,
-                            'file': f'tests/{tid}.json', 'added': '2026-12-23', 'status': 'new', 'source': 'claude', 'collection': 'forecast-2027q1',
+                            'file': f'tests/{tid}.json', 'added': '2026-12-23', 'status': 'new', 'source': 'claude', 'collection': 'forecast-2027q1', 'collectionLabel': 'Dự đoán Q1/2027',
                             'task': 1 if is1 else 2, 'vis': it.get('vis', 'essay')})
             wc = len(it['model'].split())
             print(tid, wc, 'words')
