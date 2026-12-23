@@ -1,0 +1,1468 @@
+{
+ "id": "ielts-full-08",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 08",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones Meadowbrook Campsite to book a pitch for a short holiday.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good afternoon, Meadowbrook Campsite. How can I help you?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Hello. I'd like to book a camping pitch for next month, if you still have spaces available."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Certainly. Let me take a few details for the booking form. Could I have your full name, please?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Yes, it's Daniel Aldridge."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Could you spell your surname for me?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Of course. A, L, D, R, I, D, G, E. Aldridge."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thanks, Mr Aldridge. And what's your home address?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "It's 19 Bramwell Street. That's B, R, A, M, W, E, double L."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Great. Now, when would you like to arrive?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "We originally thought about coming in late June, but my wife can't take time off until the following month. So we'd like to arrive on the twelfth of July."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Let me check. Yes, we have availability from the twelfth of July. How many nights will you be staying?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "We'd love to stay five nights, but we have to be back on Sunday, so it'll be four nights."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Fine. What kind of pitch would you prefer? We have standard grass pitches near the stream, or an electric pitch closer to the main path."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "We'll take an electric pitch, please, so we can charge our phones and run a small cool box."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "No problem. The standard rate for that booking would be £128, but because you're booking more than three weeks in advance, you get a discount, so the total comes to £116."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Oh, that's a nice surprise. Can we also rent any equipment when we get there?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Yes, we hire out folding chairs, lanterns and cooking gear. A lot of guests ask to hire a barbecue for their stay."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "That sounds great — let's reserve a barbecue as well. We've got our own chairs already."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "I'll add that to your note. Just so you know, we don't have a shop on the campsite itself anymore, so for fresh food and groceries the nearest shop is down in the village, about ten minutes away on foot."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "That's handy. What time can we check in on the twelfth?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Check-in is from 2 o'clock in the afternoon. You can arrive earlier to explore the area, but the pitch won't be ready before 2."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Understood. Oh, and is there anything special we should pack for the shower block?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "We provide soap and hairdryers, and there's plenty of hot water, so you just need to bring your own towels."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Perfect. Thank you very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Meadowbrook Campsite — Booking form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Daniel ________",
+        "answer": [
+         "Aldridge"
+        ],
+        "explain": "Daniel spells his surname out letter by letter: A-L-D-R-I-D-G-E."
+       },
+       {
+        "n": 2,
+        "q": "Address: 19 ________ Street",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "The street name is spelled B-R-A-M-W-E-double L."
+       },
+       {
+        "n": 3,
+        "q": "Arrival date: 12th ________",
+        "answer": [
+         "July"
+        ],
+        "explain": "Late June was their original plan (distractor), but they will arrive on the twelfth of July."
+       },
+       {
+        "n": 4,
+        "q": "Length of stay: ________ nights",
+        "answer": [
+         "four",
+         "4"
+        ],
+        "explain": "They would love five nights (distractor), but have to return on Sunday, so they book four nights."
+       },
+       {
+        "n": 5,
+        "q": "Type of pitch: ________ pitch",
+        "answer": [
+         "electric"
+        ],
+        "explain": "Daniel chooses an electric pitch rather than a standard grass pitch near the stream."
+       },
+       {
+        "n": 6,
+        "q": "Total cost (with discount): £________",
+        "answer": [
+         "116"
+        ],
+        "explain": "£128 is the standard rate; with the early-booking discount the total is £116."
+       },
+       {
+        "n": 7,
+        "q": "Extra item requested: a ________",
+        "answer": [
+         "barbecue"
+        ],
+        "explain": "They already have chairs and ask to reserve a barbecue."
+       },
+       {
+        "n": 8,
+        "q": "Nearest grocery shop: in the ________",
+        "answer": [
+         "village"
+        ],
+        "explain": "There is no longer a shop on site; the nearest shop is down in the village."
+       },
+       {
+        "n": 9,
+        "q": "Check-in starts at: ________ pm",
+        "answer": [
+         "2"
+        ],
+        "explain": "Check-in opens at 2 o'clock in the afternoon; pitches are not ready before 2."
+       },
+       {
+        "n": 10,
+        "q": "Guests should bring their own: ________",
+        "answer": [
+         "towels"
+        ],
+        "explain": "Soap and hairdryers are provided, so guests just need to bring their own towels."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A coordinator welcomes a group of new volunteers to Willow Creek Heritage Mill.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good morning, everyone, and welcome to Willow Creek Heritage Mill. Thank you for offering to volunteer with us this summer. Before we put on our aprons, let me give you a quick introduction to the mill's history and show you around the site."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "First, a bit of background. People sometimes assume this was a sawmill for cutting timber, or that it produced paper. In fact, throughout the 1890s it was one of the busiest sites in the county for grinding grain into flour, supplying local bakeries across the valley."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The mill continued working well into the twentieth century, before finally closing in 1962. There was a minor flood a few years earlier, and the railway station stayed open until the 1970s, so neither of those caused the closure. Simply put, newer electric factories could produce flour much more cheaply, and the old watermill could no longer compete."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "It reopened as a museum in 1995. According to our visitor surveys, families do enjoy the children's baking workshops at weekends and the interactive display about flour, but what visitors say they enjoy most of all is the working waterwheel demonstration, which runs every hour on the hour."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "We're also planning a few updates. People have asked about larger parking spaces and river boat trips, though those aren't possible at the moment. What we will introduce next spring is opening on Mondays, so that retired visitors and school groups have an extra day to come."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Now, let's look at the map of the grounds so you know where to direct visitors. Here in front of us is the Miller's Cottage, which now houses our gift shop selling flour, postcards and local jam. The café used to be downstairs here, but it moved into a new building near the gate."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Across the courtyard is the Old Barn. It's dark inside, which makes it ideal for the audio-visual display showing interviews with former mill workers. East Orchard is the quiet grassy area under the apple trees, and that's where we've set up our picnic area for visitors who bring their own lunch."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "If you walk past the pond, you'll reach the Stone Bridge. It offers the clearest view of the whole waterwheel, so we've marked it on the map as a photography viewpoint. Down by the water is the Riverbank Shed, which displays our old tool collection used by carpenters and engineers a century ago. Finally, in the North Courtyard behind the main wall, volunteers have created a lovely herb garden that smells wonderful in summer. The first-aid room is back inside the ticket office, just beside the main entrance."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "In the 1890s, Willow Creek Mill was mainly used for",
+        "options": [
+         "cutting timber.",
+         "grinding grain.",
+         "making paper."
+        ],
+        "answer": "B",
+        "explain": "The coordinator states it was one of the busiest sites 'for grinding grain into flour'. Timber and paper are false assumptions."
+       },
+       {
+        "n": 12,
+        "q": "Why did the mill close in 1962?",
+        "options": [
+         "A serious flood damaged the waterwheel.",
+         "The local railway line closed down.",
+         "Newer electric factories were cheaper."
+        ],
+        "answer": "C",
+        "explain": "'newer electric factories could produce flour much more cheaply'. The flood was earlier and minor, and the railway closed later."
+       },
+       {
+        "n": 13,
+        "q": "What do visitors enjoy most at the museum today?",
+        "options": [
+         "the interactive flour display",
+         "the working waterwheel demonstration",
+         "the children's baking workshops"
+        ],
+        "answer": "B",
+        "explain": "Visitor surveys show that what they enjoy most of all is 'the working waterwheel demonstration'."
+       },
+       {
+        "n": 14,
+        "q": "What change will take place next spring?",
+        "options": [
+         "The mill will open on Mondays.",
+         "A larger car park will be built.",
+         "Guided boat trips will start."
+        ],
+        "answer": "A",
+        "explain": "'What we will introduce next spring is opening on Mondays.' Parking and boat trips are not possible right now."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What is located at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a picnic area"
+       },
+       {
+        "key": "B",
+        "text": "a first-aid room"
+       },
+       {
+        "key": "C",
+        "text": "a gift shop"
+       },
+       {
+        "key": "D",
+        "text": "a tool collection"
+       },
+       {
+        "key": "E",
+        "text": "a photography viewpoint"
+       },
+       {
+        "key": "F",
+        "text": "a herb garden"
+       },
+       {
+        "key": "G",
+        "text": "an audio-visual display"
+       },
+       {
+        "key": "H",
+        "text": "a café"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Miller's Cottage",
+        "answer": "C",
+        "explain": "The Miller's Cottage 'now houses our gift shop'. The café moved elsewhere."
+       },
+       {
+        "n": 16,
+        "q": "Old Barn",
+        "answer": "G",
+        "explain": "The Old Barn houses 'the audio-visual display showing interviews with former mill workers'."
+       },
+       {
+        "n": 17,
+        "q": "East Orchard",
+        "answer": "A",
+        "explain": "Under the apple trees in East Orchard is 'our picnic area'."
+       },
+       {
+        "n": 18,
+        "q": "Stone Bridge",
+        "answer": "E",
+        "explain": "The Stone Bridge is marked as 'a photography viewpoint'."
+       },
+       {
+        "n": 19,
+        "q": "Riverbank Shed",
+        "answer": "D",
+        "explain": "The Riverbank Shed displays the 'old tool collection'."
+       },
+       {
+        "n": 20,
+        "q": "North Courtyard",
+        "answer": "F",
+        "explain": "Volunteers created 'a lovely herb garden' in the North Courtyard."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two students, Liam and Hannah, discuss their project on food waste in university dining halls with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Liam, Hannah. Tell me how your study of food waste in the university dining halls has been going."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Pretty well overall, Dr Patel. The kitchen staff were really welcoming from the very first day, so getting permission wasn't an issue at all, and the catering department even lent us accurate digital scales."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "The tricky part was actually weighing the leftover food during busy mealtimes. Students were queueing up to put their trays down, so we got in people's way and had to rush."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "And convincing students to fill in our short feedback forms was harder than we expected. Most of them just wanted to rush off to their afternoon lectures."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "At least you didn't have to start early in the morning — lunch and dinner were enough, right?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Yes, exactly. Breakfast wasn't part of our plan."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "And why did you focus on Hall B instead of Hall A?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Well, Hall A serves the most popular meals, so we considered it first. It's actually further from our flat, too, though that wasn't the main reason. We chose Hall B simply because it's smaller and much easier for two people to monitor properly."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Smart choice. Did anything surprise you in the waste bins?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "We assumed people would leave a lot of cooked vegetables, and they did, and very little meat, which wasn't a surprise either. What shocked us was how much bread and rice went straight into the bin untouched — almost a third of the total weight."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Interesting finding. Before you jump into writing up the final analysis, make sure you separate your weekday and weekend figures. Saturday and Sunday numbers look completely different because fewer students stay on campus. Don't worry about collecting more data next month or building fancy graphics just yet."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Good idea. So for next week, I'll contact the student union to see if they want to help share our results, while Liam finishes entering the weights into the spreadsheet."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Sounds like a solid division of work. What recommendations are you planning to give to each group?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "For the kitchen managers, we're suggesting they ask diners to rate dishes online after meals, so they stop cooking unpopular recipes in huge batches."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "For the serving staff at the counter, the best step is to offer smaller portion sizes automatically, with the option to come back for more if someone's still hungry."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "For first-year students, who often overestimate how hungry they are, we think the halls should put up clearer posters reminding people to take only what they'll eat."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "And finally, for the university council, we want to ask them to provide composting bins outside the halls so that any food waste left over isn't just sent to landfill."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO difficulties did the students face while collecting data?",
+        "options": [
+         "getting permission from kitchen staff",
+         "weighing leftovers during busy mealtimes",
+         "persuading students to complete feedback forms",
+         "borrowing accurate weighing scales",
+         "having to arrive very early in the morning"
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "They struggled with weighing food during busy mealtimes and getting students to fill in forms. Permission, scales and early mornings were not problems."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students choose Hall B for their study?",
+        "options": [
+         "It served the most popular meals.",
+         "It was small enough to monitor easily.",
+         "It was the closest hall to their accommodation."
+        ],
+        "answer": "B",
+        "explain": "'We chose Hall B simply because it's smaller and much easier for two people to monitor properly.'"
+       },
+       {
+        "n": 24,
+        "q": "What surprised the students most about the leftover food?",
+        "options": [
+         "how much bread and rice was thrown away",
+         "how many cooked vegetables were left",
+         "how little meat ended up in the bins"
+        ],
+        "answer": "A",
+        "explain": "'What shocked us was how much bread and rice went straight into the bin untouched'."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel advise the students to do before writing their analysis?",
+        "options": [
+         "collect another month of measurements",
+         "design detailed charts for the appendix",
+         "separate weekday and weekend figures"
+        ],
+        "answer": "C",
+        "explain": "'make sure you separate your weekday and weekend figures' because weekend attendance is very different."
+       },
+       {
+        "n": 26,
+        "q": "What will Hannah do next week?",
+        "options": [
+         "contact the student union",
+         "enter weights into the spreadsheet",
+         "interview the catering director"
+        ],
+        "answer": "A",
+        "explain": "Hannah says 'I'll contact the student union', while Liam enters the weights into the spreadsheet."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which recommendation do the students plan to make to each group? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "put up clearer posters"
+       },
+       {
+        "key": "B",
+        "text": "offer smaller portion sizes"
+       },
+       {
+        "key": "C",
+        "text": "stop serving hot meals on Fridays"
+       },
+       {
+        "key": "D",
+        "text": "provide composting bins outside halls"
+       },
+       {
+        "key": "E",
+        "text": "charge students extra for leftovers"
+       },
+       {
+        "key": "F",
+        "text": "ask diners to rate dishes online"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Kitchen managers",
+        "answer": "F",
+        "explain": "They suggest kitchen managers 'ask diners to rate dishes online after meals'."
+       },
+       {
+        "n": 28,
+        "q": "Serving staff",
+        "answer": "B",
+        "explain": "Serving staff should 'offer smaller portion sizes automatically'."
+       },
+       {
+        "n": 29,
+        "q": "First-year students",
+        "answer": "A",
+        "explain": "To help first-years take sensible amounts, halls should 'put up clearer posters'."
+       },
+       {
+        "n": 30,
+        "q": "The university council",
+        "answer": "D",
+        "explain": "They want the council to 'provide composting bins outside the halls'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on the history, production and modern health impact of salt.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning, everyone. Today we're going to look at something sitting on almost every kitchen table: ordinary salt. Although it's cheap and plentiful today, salt once shaped empires, trade routes and daily diets across the world."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Let's start with its early economic importance. For centuries, salt was so valuable that many early governments raised large amounts of money by placing a tax on salt. Controlling the supply of salt also gave rulers political power over the regions that depended on it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Because salt deposits were only found in certain places, merchants had to carry it over long distances. These ancient trade routes directly encouraged the building of new roads, connecting coastal towns and inland markets. In ancient Rome, historians once claimed soldiers were paid directly in salt; nowadays most scholars think they probably used money from their salary to buy salt instead."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "So how is salt actually produced? One of the oldest methods is solar evaporation, which relies on natural wind and sunlight to remove water from seawater. First, seawater is pumped into wide, shallow ponds built along flat coastlines. As the water slowly evaporates over several weeks, sparkling white salt crystals form on the bottom, ready to be raked up and washed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Before refrigerators existed, salt was essential for keeping food safe during winter and long sea voyages. It works by drawing moisture out of meat and fish, which stops the growth of bacteria that would otherwise cause food to spoil."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Salt isn't only taken from the sea, of course. Huge layers of rock salt lie buried beneath the earth where ancient seas dried up millions of years ago. This type of salt is brought to the surface through underground mining, and much of it is used today to melt ice on winter highways rather than for cooking."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, let's consider modern health concerns. Our bodies do need a small amount of salt to function properly, but most people in industrialised countries consume far more than recommended, mostly hidden inside processed snacks and ready meals. Doctors warn that eating too much salt over time can raise blood pressure, increasing the risk of heart disease. In response, many food producers and chefs are now cutting back on salt and adding flavour with spices and herbs instead."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Salt: history, production and health",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Early governments collected money by putting a ________ on salt.",
+        "answer": [
+         "tax"
+        ],
+        "explain": "'raised large amounts of money by placing a tax on salt'."
+       },
+       {
+        "n": 32,
+        "q": "Salt trade routes led to the construction of new ________.",
+        "answer": [
+         "roads"
+        ],
+        "explain": "'directly encouraged the building of new roads'."
+       },
+       {
+        "n": 33,
+        "q": "Roman soldiers probably bought salt using their ________.",
+        "answer": [
+         "salary"
+        ],
+        "explain": "'used money from their salary to buy salt instead'."
+       },
+       {
+        "n": 34,
+        "q": "Solar evaporation relies on wind and ________.",
+        "answer": [
+         "sunlight"
+        ],
+        "explain": "'relies on natural wind and sunlight'."
+       },
+       {
+        "n": 35,
+        "q": "Seawater is pumped into wide, shallow ________.",
+        "answer": [
+         "ponds"
+        ],
+        "explain": "'pumped into wide, shallow ponds'."
+       },
+       {
+        "n": 36,
+        "q": "As water evaporates, salt ________ appear at the bottom.",
+        "answer": [
+         "crystals"
+        ],
+        "explain": "'sparkling white salt crystals form on the bottom'."
+       },
+       {
+        "n": 37,
+        "q": "In food preservation, salt prevents the growth of ________.",
+        "answer": [
+         "bacteria"
+        ],
+        "explain": "'stops the growth of bacteria that would otherwise cause food to spoil'."
+       },
+       {
+        "n": 38,
+        "q": "Rock salt is brought to the surface by underground ________.",
+        "answer": [
+         "mining"
+        ],
+        "explain": "'brought to the surface through underground mining'."
+       },
+       {
+        "n": 39,
+        "q": "Excess salt in the diet can increase blood ________.",
+        "answer": [
+         "pressure"
+        ],
+        "explain": "'eating too much salt over time can raise blood pressure'."
+       },
+       {
+        "n": 40,
+        "q": "Chefs often add flavour with spices and ________ instead of salt.",
+        "answer": [
+         "herbs"
+        ],
+        "explain": "'adding flavour with spices and herbs instead'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The story of indigo: a blue dye across the centuries",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Blue has long been one of the hardest colours to produce naturally. While yellow, brown and red dyes can be extracted easily from everyday roots, bark and berries, very few plants give a lasting blue. For thousands of years, the most prized source was indigo, a dye made mainly from the leaves of the tropical plant Indigofera tinctoria. Archaeologists have discovered fragments of indigo-dyed linen in ancient Egyptian tombs, and by Roman times, merchants were regularly importing dried cakes of indigo all the way from India to decorate clothing and household fabrics."
+     },
+     {
+      "label": "",
+      "text": "Transforming green leaves into deep blue pigment required patience and skill. Harvested leaves were placed in large stone vats and soaked in water until they fermented, creating a strong-smelling, greenish liquid. Workers then beat or stirred the liquid with paddles to let oxygen mix through it. This simple chemical reaction caused the liquid to turn blue and made heavy particles of dye sink to the bottom as a thick paste. Finally, the water was drained off, and the paste was pressed, dried in the shade and cut into small solid blocks so it could be transported easily along trade routes."
+     },
+     {
+      "label": "",
+      "text": "When European trading ships began bringing large quantities of Indian indigo to Europe in the sixteenth century, the new dye sparked fierce disagreement. Local farmers in France, Germany and England depended heavily on woad, a native plant that produced a much weaker blue dye. Fearing economic ruin, several European governments briefly banned the import of indigo, spreading claims that it was harmful to workers or damaged woven cloth. The real motive, however, was protecting the local woad trade. Because indigo produced a richer, brighter blue that resisted washing and sunlight far better, the bans eventually collapsed."
+     },
+     {
+      "label": "",
+      "text": "Natural indigo remained big business until the end of the nineteenth century, when modern chemistry changed everything. In 1897, after years of research following the work of German chemist Adolf von Baeyer, the company BASF began producing affordable synthetic indigo in factories. The artificial version was chemically identical to plant dye, yet far cheaper, purer and easier to supply in massive amounts. Within just two decades, factory-made indigo had replaced almost all natural indigo worldwide. Its low cost and reliability helped make denim jeans an everyday item of clothing across the globe."
+     },
+     {
+      "label": "",
+      "text": "Today, however, the story of blue dye is entering a new chapter. Critics point out that conventional synthetic indigo dyeing relies on harsh chemical agents and consumes huge quantities of fresh water, which can pollute nearby rivers if factories fail to treat waste properly. As a result, small craft studios and environmentally conscious fashion brands are showing renewed interest in naturally grown indigo. At the same time, biotechnology researchers are developing cleaner laboratory processes that produce indigo dye using bacteria fed on plant sugars. Although synthetic dye still dominates global production, the future of this ancient colour will likely combine traditional craft knowledge with modern science."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Most plants can easily be used to create a lasting blue dye.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states that 'very few plants give a lasting blue'."
+       },
+       {
+        "n": 2,
+        "q": "Roman merchants bought dried indigo that came from India.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'merchants were regularly importing dried cakes of indigo all the way from India'."
+       },
+       {
+        "n": 3,
+        "q": "Indigo dye was normally transported as a liquid inside wooden barrels.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: it was 'pressed, dried in the shade and cut into small solid blocks so it could be transported easily'."
+       },
+       {
+        "n": 4,
+        "q": "Some European governments banned indigo mainly to protect local woad farmers.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: 'The real motive, however, was protecting the local woad trade.'"
+       },
+       {
+        "n": 5,
+        "q": "Woad gave a richer blue colour than Indian indigo.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3 describes woad as producing 'a much weaker blue dye', whereas indigo was 'richer, brighter'."
+       },
+       {
+        "n": 6,
+        "q": "Synthetic indigo was invented specifically to dye trousers for factory workers.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 4 says synthetic indigo helped make denim jeans everyday clothing, but not why it was invented."
+       },
+       {
+        "n": 7,
+        "q": "Within twenty years of 1897, synthetic dye replaced nearly all natural indigo.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: 'Within just two decades, factory-made indigo had replaced almost all natural indigo worldwide.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "The first step in making natural indigo was soaking leaves in water until they ________.",
+        "answer": [
+         "fermented"
+        ],
+        "explain": "Paragraph 2: 'soaked in water until they fermented'."
+       },
+       {
+        "n": 9,
+        "q": "Workers stirred the liquid so that ________ could mix through it and turn it blue.",
+        "answer": [
+         "oxygen"
+        ],
+        "explain": "Paragraph 2: 'to let oxygen mix through it'."
+       },
+       {
+        "n": 10,
+        "q": "Before drying, the dye settled at the bottom of the vat as a thick ________.",
+        "answer": [
+         "paste"
+        ],
+        "explain": "Paragraph 2: 'sink to the bottom as a thick paste'."
+       },
+       {
+        "n": 11,
+        "q": "Cheap factory-made indigo helped turn ________ into everyday clothing worldwide.",
+        "answer": [
+         "denim jeans"
+        ],
+        "explain": "Paragraph 4: 'helped make denim jeans an everyday item of clothing'."
+       },
+       {
+        "n": 12,
+        "q": "Untreated chemical waste from traditional dyeing can pollute nearby ________.",
+        "answer": [
+         "rivers"
+        ],
+        "explain": "Paragraph 5: 'can pollute nearby rivers'."
+       },
+       {
+        "n": 13,
+        "q": "Biotechnology researchers are making cleaner indigo dye using ________.",
+        "answer": [
+         "bacteria"
+        ],
+        "explain": "Paragraph 5: 'produce indigo dye using bacteria fed on plant sugars'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Urban foxes: adapting to life among people",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For generations, the red fox (Vulpes vulpes) was thought of as a shy countryside creature, rarely glimpsed except at dusk along quiet hedgerows. Since the 1930s, however, foxes have steadily moved into towns and cities across Britain, mainland Europe and Australia. In large cities such as London, ecologists now estimate that fox numbers per square kilometre are several times higher than in many rural areas. Far from disappearing as suburbs expand, foxes have become one of the most successful urban mammals."
+     },
+     {
+      "label": "B",
+      "text": "The main attraction of city life is an abundant, reliable food supply. Whereas a rural fox may spend hours searching fields for mice, beetles and rabbits, an urban fox can find discarded takeaway meals, fallen fruit, pet food left outdoors and compost heaps within a short walk. Cities also offer plenty of safe shelter. Railway embankments, overgrown parks, quiet cemeteries and the sheltered gaps beneath garden sheds provide warm, undisturbed places for resting during the day and raising cubs in spring."
+     },
+     {
+      "label": "C",
+      "text": "Living close to humans has reshaped fox behaviour — and perhaps even their bodies. Wildlife researchers have observed that urban foxes show far less fear of traffic and pedestrians than their country relatives. Many navigate pavements after dark, wait patiently at quiet street crossings, and adjust their activity to avoid the busiest rush hours. Remarkably, a recent museum study of fox skulls suggested that city foxes may be developing slightly shorter snouts, a physical shift possibly linked to eating softer food and experiencing less aggressive competition."
+     },
+     {
+      "label": "D",
+      "text": "Not every city resident welcomes these bushy-tailed neighbours. Common complaints include foxes digging up flower beds, tearing open plastic rubbish bags and disturbing light sleepers with loud barking calls during the winter mating season. Some pet owners also worry about small animals such as rabbits or backyard chickens kept outdoors. Yet wildlife specialists emphasise that serious attacks on people or domestic pets are extremely rare, and that a healthy fox will almost always run away if approached."
+     },
+     {
+      "label": "E",
+      "text": "In fact, urban foxes bring benefits that are frequently overlooked. By hunting rats, mice and large garden slugs or beetles, they help control pest populations naturally, reducing the need for chemical poisons that can harm other wildlife. Just as importantly, for children growing up in dense apartment blocks who seldom visit the countryside, spotting a fox trotting across a local park can be one of their first real encounters with wild nature, sparking curiosity about the animals that share our streets."
+     },
+     {
+      "label": "F",
+      "text": "According to conservation groups, learning to live peacefully beside urban foxes depends on sensible everyday habits rather than drastic control measures. Local councils advise residents to secure rubbish bins with tight-fitting lids, clear away fallen fruit and pet food before nightfall, and reinforce outdoor animal pens with strong wire mesh. In neighbourhoods where people consistently follow these simple precautions, nuisance complaints fall sharply — clear evidence that cities can make room for both humans and wildlife."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "How cities provide food and shelter"
+       },
+       {
+        "key": "ii",
+        "text": "Practical ways to avoid conflict"
+       },
+       {
+        "key": "iii",
+        "text": "The growing presence of foxes in cities"
+       },
+       {
+        "key": "iv",
+        "text": "Concerns raised by local residents"
+       },
+       {
+        "key": "v",
+        "text": "Changes in fox habits and appearance"
+       },
+       {
+        "key": "vi",
+        "text": "Unexpected benefits of having foxes nearby"
+       },
+       {
+        "key": "vii",
+        "text": "New laws banning people from feeding wildlife"
+       },
+       {
+        "key": "viii",
+        "text": "Why rural fox populations are disappearing"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "Paragraph A traces how foxes moved into cities from the 1930s and now reach high densities in places like London."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B explains the abundant food supply and safe hiding places found in cities."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "v",
+        "explain": "Paragraph C covers changes in behaviour near traffic/people and possible physical changes such as shorter snouts."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D lists resident complaints about flower beds, rubbish bags, noise and outdoor pets."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vi",
+        "explain": "Paragraph E highlights pest control and introducing city children to wild nature."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "ii",
+        "explain": "Paragraph F describes everyday precautions like securing bins and using strong wire mesh."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph A, fox density in cities such as London is",
+        "options": [
+         "lower than it was in the 1930s.",
+         "several times higher than in many rural areas.",
+         "too small to be accurately measured.",
+         "decreasing as new suburbs are built."
+        ],
+        "answer": "B",
+        "explain": "Paragraph A: 'fox numbers per square kilometre are several times higher than in many rural areas'."
+       },
+       {
+        "n": 21,
+        "q": "What does paragraph C suggest about urban foxes' snouts?",
+        "options": [
+         "They are growing longer to help them hunt mice.",
+         "They help foxes hear approaching cars more clearly.",
+         "They have stayed identical to those of rural foxes.",
+         "They may be getting shorter because of softer food and less aggression."
+        ],
+        "answer": "D",
+        "explain": "'slightly shorter snouts, a physical shift possibly linked to eating softer food and experiencing less aggressive competition'."
+       },
+       {
+        "n": 22,
+        "q": "What do wildlife specialists say about foxes attacking people or pets?",
+        "options": [
+         "Serious attacks happen very rarely.",
+         "They are becoming common in winter.",
+         "Healthy foxes often chase pedestrians.",
+         "Most attacks involve large domestic dogs."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D: 'serious attacks on people or domestic pets are extremely rare'."
+       },
+       {
+        "n": 23,
+        "q": "Why do local councils advise people to secure rubbish bins and clear away food?",
+        "options": [
+         "To drive all foxes back into the countryside",
+         "To encourage children to feed foxes in parks instead",
+         "To reduce nuisance problems and help people coexist with foxes",
+         "To increase the number of rats in gardens"
+        ],
+        "answer": "C",
+        "explain": "Paragraph F explains that following simple precautions lowers complaints so humans and wildlife can share cities peacefully."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Although urban foxes sometimes cause minor **(24)** by tearing rubbish bags or calling loudly at night, they also play a positive role by controlling **(25)**. Councils recommend securing bins and protecting outdoor animal pens with strong **(26)** so that residents and foxes can live peacefully side by side.",
+      "options": [
+       {
+        "key": "A",
+        "text": "pests"
+       },
+       {
+        "key": "B",
+        "text": "poisons"
+       },
+       {
+        "key": "C",
+        "text": "complaints"
+       },
+       {
+        "key": "D",
+        "text": "wire"
+       },
+       {
+        "key": "E",
+        "text": "hedgerows"
+       },
+       {
+        "key": "F",
+        "text": "winter"
+       },
+       {
+        "key": "G",
+        "text": "parks"
+       },
+       {
+        "key": "H",
+        "text": "fruit"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "C",
+        "explain": "Paragraph D refers to common 'complaints' about flower beds, rubbish bags and loud calls."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "A",
+        "explain": "Paragraph E: 'they help control pest populations naturally'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "D",
+        "explain": "Paragraph F: 'reinforce outdoor animal pens with strong wire mesh'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The power of small habits: why tiny routines stick",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Every January, millions of people announce ambitious resolutions: running ten kilometres a day, studying a new language for two hours every evening, or giving up sugar completely. By February, most of these plans have quietly been abandoned. Psychologists argue that the problem is rarely a lack of willpower. Instead, it is a misunderstanding of how the human brain manages everyday behaviour. According to diary studies led by Wendy Wood at the University of Southern California, roughly 40 to 45 per cent of our daily actions are not deliberate choices at all; they are automatic habits triggered by familiar surroundings, freeing mental energy for more demanding decisions."
+     },
+     {
+      "label": "",
+      "text": "Contrary to a popular self-help myth that habits form in exactly 21 days, research shows that building automatic behaviour usually takes much longer — and varies sharply from person to person. In a widely cited 2009 study, Phillippa Lally and her colleagues at University College London followed 96 volunteers who tried to adopt one simple daily habit, such as eating fruit with lunch or going for a short walk after dinner. On average, participants needed 66 days before the action felt automatic, yet individual times ranged widely from 18 days to 254. Crucially, missing a single day made almost no measurable difference to long-term progress, offering reassurance to anyone who slips up occasionally."
+     },
+     {
+      "label": "",
+      "text": "Understanding the structure of a habit helps explain why routines persist. Science writer Charles Duhigg helped popularise a simple three-stage model known as the habit loop: a cue triggers a routine, which leads to a reward. Checking your phone when it vibrates (cue) leads to opening an app (routine) and receiving a tiny burst of novelty (reward). Over time, the brain begins to anticipate the reward as soon as the cue appears, making the action almost effortless."
+     },
+     {
+      "label": "",
+      "text": "If you want to build a helpful habit deliberately, vague intentions such as 'I will read more' rarely succeed. Psychologist Peter Gollwitzer at New York University has shown that 'implementation intentions' — simple if–then plans linking an action to a specific time and place — sharply boost follow-through rates. Writing down 'If it is 7 pm and I have finished dinner, then I will read ten pages at the kitchen table' removes the need to negotiate with yourself later when you feel tired."
+     },
+     {
+      "label": "",
+      "text": "Two other strategies are equally practical. Stanford researcher BJ Fogg encourages what he calls 'tiny habits': shrinking a new behaviour until it feels almost ridiculously easy — such as doing just two push-ups — and anchoring it immediately after an existing routine like brushing your teeth. Once the anchor is firmly established, the habit often grows naturally. Alongside this, changing the physical environment can make good choices the path of least resistance. Leaving a guitar on a stand in the living room, rather than zipped inside a cupboard, makes practising far more likely than relying on motivation alone."
+     },
+     {
+      "label": "",
+      "text": "Taken together, this body of research sends an encouraging message. Lasting change seldom comes from dramatic bursts of effort or heroic self-control. In my view, schools, workplaces and individuals would achieve far better results by designing supportive surroundings and focusing on small, repeatable routines. Consistency matters far more than intensity: a modest habit maintained for a year will almost always outperform an ambitious resolution abandoned after three weeks."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Most simple actions we carry out each day are carefully planned decisions.",
+        "answer": "NO",
+        "explain": "Paragraph 1 cites studies showing 40 to 45 per cent of daily actions are automatic habits, not deliberate choices."
+       },
+       {
+        "n": 28,
+        "q": "Every new habit takes exactly 66 days to become automatic.",
+        "answer": "NO",
+        "explain": "Paragraph 2 says 66 days was only the average; individual times ranged from 18 to 254 days."
+       },
+       {
+        "n": 29,
+        "q": "Skipping one day permanently ruins a person's progress in forming a habit.",
+        "answer": "NO",
+        "explain": "Paragraph 2: 'missing a single day made almost no measurable difference to long-term progress'."
+       },
+       {
+        "n": 30,
+        "q": "Small, steady routines are more effective than ambitious plans that end quickly.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'a modest habit maintained for a year will almost always outperform an ambitious resolution abandoned after three weeks'."
+       },
+       {
+        "n": 31,
+        "q": "People who exercise in the morning keep their habits longer than evening exercisers.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage mentions a walk after dinner as an example, but never compares morning and evening exercisers."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct person, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Wendy Wood"
+       },
+       {
+        "key": "B",
+        "text": "Phillippa Lally"
+       },
+       {
+        "key": "C",
+        "text": "Peter Gollwitzer"
+       },
+       {
+        "key": "D",
+        "text": "BJ Fogg"
+       },
+       {
+        "key": "E",
+        "text": "Charles Duhigg"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "estimated the percentage of everyday actions that are habitual",
+        "answer": "A",
+        "explain": "Wendy Wood's diary studies estimated 40 to 45 per cent of daily actions are automatic habits."
+       },
+       {
+        "n": 33,
+        "q": "showed that habit formation time differs greatly between individuals",
+        "answer": "B",
+        "explain": "Phillippa Lally's 2009 study found individual times ranged from 18 to 254 days."
+       },
+       {
+        "n": 34,
+        "q": "found that linking actions to a specific time and place increases follow-through",
+        "answer": "C",
+        "explain": "Peter Gollwitzer studied 'implementation intentions' — if–then plans specifying when and where to act."
+       },
+       {
+        "n": 35,
+        "q": "recommended connecting very small new actions to existing routines",
+        "answer": "D",
+        "explain": "BJ Fogg encourages shrinking a behaviour and anchoring it after an existing routine."
+       },
+       {
+        "n": 36,
+        "q": "helped popularise a three-part model of cue, routine and reward",
+        "answer": "E",
+        "explain": "Charles Duhigg helped popularise the three-stage 'habit loop'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "According to paragraph 1, why does the brain rely on automatic habits?",
+        "options": [
+         "To avoid following any fixed routines",
+         "To save mental energy for more complex decisions",
+         "To make people abandon New Year resolutions",
+         "To remember facts for longer periods"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1: 'freeing mental energy for more demanding decisions'."
+       },
+       {
+        "n": 38,
+        "q": "What is the main advantage of an 'if–then' plan?",
+        "options": [
+         "It guarantees that a habit forms within 21 days.",
+         "It makes people feel more ambitious.",
+         "It replaces rewards with punishments.",
+         "It avoids having to decide when and where to act later."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4: 'removes the need to negotiate with yourself later when you feel tired'."
+       },
+       {
+        "n": 39,
+        "q": "Why does the writer mention leaving a guitar on a stand in the living room?",
+        "options": [
+         "To illustrate how changing surroundings can support a habit",
+         "To suggest that musical instruments improve willpower",
+         "To warn readers against buying bulky objects",
+         "To show that motivation is unnecessary for learning music"
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5 uses this example to show that 'changing the physical environment can make good choices the path of least resistance'."
+       },
+       {
+        "n": 40,
+        "q": "Which sentence best summarises the writer's main message?",
+        "options": [
+         "Most people fail because they lack natural talent.",
+         "Ambitious goals are the only way to achieve big changes.",
+         "Consistent small routines and supportive surroundings outperform willpower alone.",
+         "Technology makes it impossible to break bad habits."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 stresses supportive surroundings, small repeatable routines and consistency over dramatic willpower."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of full-time university students who worked part-time during term time across four subject areas in 2015 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Full-time students working part-time during term time (%), 2015 vs 2023",
+     "unit": "%",
+     "labels": [
+      "Business",
+      "Humanities",
+      "Engineering",
+      "Medicine"
+     ],
+     "series": [
+      {
+       "name": "2015",
+       "values": [
+        38,
+        32,
+        22,
+        10
+       ]
+      },
+      {
+       "name": "2023",
+       "values": [
+        54,
+        46,
+        30,
+        14
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart title and time period.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề biểu đồ và hai mốc thời gian."
+     },
+     {
+      "en": "Overview: part-time work rose in every subject; Business remained highest and Medicine lowest.",
+      "vi": "Tổng quan: tỷ lệ làm thêm tăng ở cả bốn ngành; Kinh doanh luôn cao nhất và Y khoa luôn thấp nhất."
+     },
+     {
+      "en": "Body 1: Business and Humanities — highest figures and largest rises.",
+      "vi": "Thân bài 1: Kinh doanh và Nhân văn — số liệu cao nhất và mức tăng lớn nhất."
+     },
+     {
+      "en": "Body 2: Engineering and Medicine — lower figures and smaller increases.",
+      "vi": "Thân bài 2: Kỹ thuật và Y khoa — số liệu thấp hơn và mức tăng nhỏ hơn."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of full-time university students in four subject areas who held part-time jobs during term time in 2015 and 2023.\n\nOverall, term-time employment increased across all four disciplines over the eight-year period. Business consistently recorded the highest percentage of working students, whereas Medicine had by far the lowest figure in both years.\n\nLooking first at the two subjects with the highest rates, 38% of Business students worked part-time in 2015, compared with 32% in Humanities. By 2023, both figures had risen substantially: Business jumped by 16 percentage points to reach 54%, while Humanities rose by 14 percentage points to 46%.\n\nBy contrast, students studying more technically demanding or practical degrees were less likely to work during term time. In Engineering, the share grew modestly from 22% in 2015 to 30% in 2023, an increase of 8 percentage points. Medicine saw the smallest absolute rise, climbing from 10% to 14%, leaving its 2023 figure nearly four times lower than that of Business.",
+    "notes": {
+     "en": "Clear overview without figures; accurate distinction between percentage and percentage points; logical grouping of subjects; varied comparative structures (*by far the lowest, jumped by, nearly four times lower*); about 175 words.",
+     "vi": "Đoạn tổng quan rõ ràng và không chèn số liệu; phân biệt chính xác phần trăm và điểm phần trăm; nhóm ngành hợp lý; cấu trúc so sánh đa dạng (*by far the lowest, jumped by, nearly four times lower*); khoảng 175 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In some cities, governments are considering reducing funding for public libraries because so much information is now available online. Others argue that public libraries remain essential for local communities.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both views + state your position (libraries remain essential and deserve continued funding).",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm + nêu rõ lập trường (thư viện vẫn thiết yếu và xứng đáng được duy trì ngân sách)."
+     },
+     {
+      "en": "Body 1: arguments for cutting funding — online information, e-books, tight city budgets.",
+      "vi": "Thân bài 1: lý lẽ ủng hộ giảm kinh phí — thông tin trực tuyến, sách điện tử, ngân sách thành phố eo hẹp."
+     },
+     {
+      "en": "Body 2: arguments for keeping libraries — free internet/computers, quiet study spaces, community activities.",
+      "vi": "Thân bài 2: lý lẽ ủng hộ duy trì thư viện — máy tính và internet miễn phí, không gian học tập yên tĩnh, hoạt động cộng đồng."
+     },
+     {
+      "en": "Conclusion: restate opinion — modernise libraries rather than close them.",
+      "vi": "Kết bài: khẳng định lại quan điểm — nên hiện đại hóa thư viện thay vì cắt giảm."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "With vast quantities of information now available at the touch of a screen, some city authorities question whether public libraries still justify their high running costs. While it is understandable that governments look for savings in tight budgets, I strongly believe that libraries remain vital community institutions and should continue to receive public funding.\n\nThose who favour reducing library budgets point to the rapid shift towards digital media. Today, students and researchers can read journal articles, e-books and news reports from home without travelling to a physical building. Because heating, lighting and staffing large library buildings are expensive, some officials argue that this money could be redirected to other pressing services, such as healthcare or public transport. From a purely financial perspective, fewer visitors borrowing printed books can make traditional libraries appear outdated.\n\nHowever, this view overlooks the many practical services that libraries provide beyond printed books. First, they help bridge the digital divide by offering free access to computers, printers and reliable internet connections for low-income families and job seekers who cannot afford them at home. Second, libraries are among the very few quiet, safe indoor spaces where people can study, read or work without having to buy anything, unlike cafés. Finally, many libraries host free storytelling sessions for young children, language clubs for newcomers and basic technology workshops for older residents, strengthening social ties across the neighbourhood.\n\nIn conclusion, although the internet has changed how we access information, it has not replaced the social and educational role of public libraries. Rather than cutting their funding, cities should invest in modernising them so that they can continue serving every member of the community.",
+    "notes": {
+     "en": "Balanced discussion of both sides with a clear opinion maintained throughout; strong topic sentences and cohesive links; accurate topic vocabulary (*digital divide, running costs, social ties*); natural range of complex sentences; about 290 words.",
+     "vi": "Bàn luận cân bằng hai mặt của vấn đề và giữ vững quan điểm rõ ràng xuyên suốt; câu chủ đề mạch lạc và liên kết tự nhiên; từ vựng chủ đề chính xác (*digital divide, running costs, social ties*); câu phức đa dạng và tự nhiên; khoảng 290 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you live in a house or an apartment?",
+      "model": "I live in a small apartment on the third floor, about fifteen minutes from my university by bus. It's not very big, but it gets plenty of sunlight in the morning, which I really like."
+     },
+     {
+      "q": "What do you like most about your neighbourhood?",
+      "model": "Probably the convenience and the friendly atmosphere. There's a small local market just around the corner where I can buy fresh fruit every day, and most of the neighbours greet each other whenever they pass in the street."
+     },
+     {
+      "q": "Do you enjoy cooking at home?",
+      "model": "Yes, I do, especially at weekends when I'm not in a rush. Cooking helps me relax after a long week of classes, and it's also much cheaper and healthier than ordering takeaway food."
+     },
+     {
+      "q": "What kind of meals do you usually eat on weekdays?",
+      "model": "On weekdays I tend to keep things pretty simple because I don't have much time. Usually I'll make a quick stir-fry with rice and vegetables, or a bowl of noodles with an egg on top."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a place near water that you enjoy visiting.",
+     "points": [
+      "where this place is",
+      "who you usually go there with",
+      "what you do when you are there"
+     ],
+     "final": "and explain why you enjoy visiting this place.",
+     "model": "I'd like to talk about a large lake park on the western edge of my city. It's about twenty minutes away by motorbike, and there's a wide walking path that goes all the way around the water.\n\nI usually go there late on Sunday afternoons, either with two close friends from my course or sometimes by myself if I want to clear my head. When I go with friends, we normally grab an iced tea from a little stall near the entrance, walk slowly around the lake and catch up on everything that happened during the week. When I'm alone, I like to sit on a bench under the trees with a notebook or listen to music while watching people jog and families fly kites on the grass.\n\nThe main reason I enjoy visiting this place is that it feels completely different from the noisy, crowded streets in the centre of the city. Looking out over the calm water, especially around sunset when the sky turns orange, makes me feel much less stressed. It's also completely free to visit, so I can go whenever I need a short break without spending any money."
+    },
+    "questions": [
+     {
+      "q": "Do you think this place will change much in the future?",
+      "model": "Probably a little, as the city keeps growing around it. I just hope the local council protects the green areas and doesn't build too many shops right beside the water."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do people enjoy spending time near lakes, rivers or the sea?",
+      "model": "I think water naturally has a calming effect on most people. In busy cities, we're surrounded by traffic noise and concrete, so hearing gentle waves or seeing open sky reflected in a lake feels refreshing. It also offers lots of outdoor activities, like swimming, walking or simply having a picnic with family."
+     },
+     {
+      "q": "Do you think cities today have enough free public spaces for residents?",
+      "model": "In many rapidly growing cities, probably not. Land is extremely expensive, so developers often prefer to build apartments or shopping malls rather than parks. That said, some older cities do a great job of preserving riverside paths and public squares, which really improves people's quality of life."
+     },
+     {
+      "q": "How can local governments encourage people to keep parks and beaches clean?",
+      "model": "They need a combination of practical facilities and education. First, placing enough recycling and rubbish bins in obvious spots makes it easy for visitors to do the right thing. Fines can deter careless littering too, but I think long-term habits improve most when schools and community groups involve people in local clean-up days."
+     }
+    ]
+   }
+  ]
+ }
+}

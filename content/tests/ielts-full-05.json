@@ -1,0 +1,1527 @@
+{
+ "id": "ielts-full-05",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 05",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones an outdoor centre on the coast to book a weekend kayaking course.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Good afternoon, Bayview Outdoor Centre. Mark speaking. How can I help you?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hi there. I saw your weekend water-sports courses online and I'd like to make a booking, if you still have spaces."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Of course. Let me open the booking form. Could I take your full name first?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's Hannah Thornton."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "And could you spell your surname for me?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Sure. T, H, O, R, N, T, O, N. Thornton."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Lovely, thank you. What's your home address?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "18 Millbrook Lane. That's M, I, double L, B, R, double O, K. Millbrook."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Got that. And your postcode?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "EX4 2RP."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Great. Now, which weekend course are you interested in?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Well, my friend suggested trying river canoeing, and I did think about it, but I've always wanted to go out on the coast, so I'd really like to book the sea kayaking course."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "That's a very popular one for beginners. Let me check the dates. Our May weekend is completely full, I'm afraid, but we do have two places left starting on the twelfth of June."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "The twelfth of June works really well for me. July would be too late because I'm moving house then."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Perfect, I'll put you down for June. Would you like accommodation on site? We have spaces in the tent field, which is quite basic, or a bed in a shared cabin, which has heating and hot showers nearby."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh, I'll go for the shared cabin, please. I'm not a big fan of camping if it rains!"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Wise choice on this coast! So, with the cabin included, the standard fee for the weekend is £150, but because you're booking more than a month ahead, there's an early-booking rate of £135."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh, that's great news. What about equipment? Do I need to buy anything special?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "No, we provide the kayak, paddle, life jacket and a wetsuit in your size. We only ask that you bring a towel and a dry change of clothes for afterwards."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "That sounds easy enough. Where should I go when I arrive on Saturday morning?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Don't walk up to the main reception office, because your instructor will meet everyone down by the water at the main jetty. It's just past the car park."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "At the main jetty. Fine. And I'm coming by public transport from Exeter station. Is there a bus?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Yes, catch the number 14 bus directly outside the station. It stops right at the village green, five minutes from the centre. Avoid the number 8 because it goes up to the cliffs instead."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Number 14. Thanks so much for your help, Mark!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Bayview Outdoor Centre — Course Booking Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Hannah ________",
+        "answer": [
+         "Thornton"
+        ],
+        "explain": "Hannah spells her surname letter by letter: T-H-O-R-N-T-O-N."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Lane",
+        "answer": [
+         "Millbrook"
+        ],
+        "explain": "She spells it out: 'M, I, double L, B, R, double O, K'."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "EX4 2RP",
+         "EX42RP"
+        ],
+        "explain": "The postcode is given as 'EX4 2RP'."
+       },
+       {
+        "n": 4,
+        "q": "Course chosen: ________",
+        "answer": [
+         "sea kayaking"
+        ],
+        "explain": "River canoeing was suggested by a friend (distractor), but she chooses 'the sea kayaking course'."
+       },
+       {
+        "n": 5,
+        "q": "Start date: 12th ________",
+        "answer": [
+         "June"
+        ],
+        "explain": "May is fully booked and July is too late; spaces are available starting on the twelfth of June."
+       },
+       {
+        "n": 6,
+        "q": "Accommodation: bed in a ________",
+        "answer": [
+         "shared cabin"
+        ],
+        "explain": "She rejects the tent field and chooses 'the shared cabin'."
+       },
+       {
+        "n": 7,
+        "q": "Total fee (early-booking rate): £________",
+        "answer": [
+         "135"
+        ],
+        "explain": "£150 is the standard fee, but booking early reduces it to £135."
+       },
+       {
+        "n": 8,
+        "q": "Must bring: a ________ (and dry clothes)",
+        "answer": [
+         "towel"
+        ],
+        "explain": "The centre provides the boat, paddle, life jacket and wetsuit; participants bring 'a towel and a dry change of clothes'."
+       },
+       {
+        "n": 9,
+        "q": "Meeting point: the ________",
+        "answer": [
+         "main jetty"
+        ],
+        "explain": "Mark tells her not to go to the reception office, as the instructor waits at 'the main jetty'."
+       },
+       {
+        "n": 10,
+        "q": "Transport: take the number ________ bus from the station",
+        "answer": [
+         "14"
+        ],
+        "explain": "Number 8 goes to the cliffs (distractor); the number 14 bus goes to the village green near the centre."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A volunteer coordinator talks to a group of new volunteers at Bramwell Lighthouse and Coastal Centre.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good morning, everyone, and welcome to Bramwell Lighthouse. I'm Claire, the volunteer coordinator. Thank you for offering your time this season. Before I hand out your name badges, let me tell you a little about the lighthouse and how things work here."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The tower itself was built back in 1862 to warn ships away from the rocky reef below. For over a century, families actually lived here and kept the lamps burning every night. That changed in 1994, when the light became fully automated and the last full-time keepers moved out. The trust took over the buildings in 2001 to open them to the public."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Now, about your duties. Some of you will help in the shop later in the year, and our afternoon team leads guided walks along the headland. However, for our morning shift volunteers, the main job is welcoming school groups when their coaches arrive and helping the teachers get organised."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "One important safety point about the cliff path that runs around the west side of the site. It's open every day of the week, including Mondays, and the route is mostly flat, so you don't need to worry about steep steps. What we do warn visitors about is that the grass and stone edges become very slippery after rain, so please remind people to wear proper shoes."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Also, make a note of next Saturday in your diaries. We originally hoped to run a local history talk, but our speaker is away. Instead, the coastal rescue team will be visiting to give a rescue boat demonstration just off the beach. We're expecting quite a crowd, so extra volunteers would be very helpful. The photography workshop isn't until the following month."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Right, let's look at the site map on the wall so you know where to direct visitors. First, the Keeper's Cottage directly behind us has been turned into a children's craft room, where young visitors can make model boats. Right next to it, up the short staircase, is the Signal Room. That now houses a permanent exhibition of rescue equipment from the last hundred years."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Out through the archway you'll enter the East Courtyard. There are plenty of benches out there, and visitors will find our small café serving hot drinks and sandwiches. On the far side of the courtyard is the Old Store. We don't keep supplies there anymore; it's where we've placed the bike racks so cyclists can lock up safely."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Walking south towards the sea brings you to the South Deck. That's our telescope viewing area, which is fantastic if people want to look for seals or passing ships. Finally, the low building by the gate is the Foghorn Shed. People sometimes think it's the gift shop, but the shop is inside the main tower lobby. The Foghorn Shed is actually our first-aid station, and there's always a trained officer on duty there. Let's head outside and have a look around."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "When did Bramwell Lighthouse stop having full-time keepers?",
+        "options": [
+         "in 1862",
+         "in 1994",
+         "in 2001"
+        ],
+        "answer": "B",
+        "explain": "The tower was built in 1862 and opened to the public in 2001, but in 1994 it 'became fully automated and the last full-time keepers moved out'."
+       },
+       {
+        "n": 12,
+        "q": "What is the main task for morning shift volunteers?",
+        "options": [
+         "welcoming school groups",
+         "leading guided walks",
+         "working in the shop"
+        ],
+        "answer": "A",
+        "explain": "Claire says 'for our morning shift volunteers, the main job is welcoming school groups'. Walks are for the afternoon team."
+       },
+       {
+        "n": 13,
+        "q": "What warning should volunteers give visitors about the cliff path?",
+        "options": [
+         "It is closed on Mondays.",
+         "It has very steep steps.",
+         "It gets slippery after rain."
+        ],
+        "answer": "C",
+        "explain": "The path is open every day and mostly flat, but 'becomes very slippery after rain'."
+       },
+       {
+        "n": 14,
+        "q": "What special event is taking place next Saturday?",
+        "options": [
+         "a local history talk",
+         "a rescue boat demonstration",
+         "a photography workshop"
+        ],
+        "answer": "B",
+        "explain": "The history talk was cancelled and the photography workshop is next month; 'the coastal rescue team will be visiting to give a rescue boat demonstration'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What is currently located in each of the following parts of the site? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a small café"
+       },
+       {
+        "key": "B",
+        "text": "bike racks"
+       },
+       {
+        "key": "C",
+        "text": "a first-aid station"
+       },
+       {
+        "key": "D",
+        "text": "a gift shop"
+       },
+       {
+        "key": "E",
+        "text": "a children's craft room"
+       },
+       {
+        "key": "F",
+        "text": "an exhibition of rescue equipment"
+       },
+       {
+        "key": "G",
+        "text": "a telescope viewing area"
+       },
+       {
+        "key": "H",
+        "text": "lockers for visitors' bags"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "The Keeper's Cottage",
+        "answer": "E",
+        "explain": "It 'has been turned into a children's craft room'."
+       },
+       {
+        "n": 16,
+        "q": "The Signal Room",
+        "answer": "F",
+        "explain": "It 'houses a permanent exhibition of rescue equipment'."
+       },
+       {
+        "n": 17,
+        "q": "The East Courtyard",
+        "answer": "A",
+        "explain": "In the East Courtyard 'visitors will find our small café'."
+       },
+       {
+        "n": 18,
+        "q": "The Old Store",
+        "answer": "B",
+        "explain": "It is 'where we've placed the bike racks'."
+       },
+       {
+        "n": 19,
+        "q": "The South Deck",
+        "answer": "G",
+        "explain": "Claire describes it as 'our telescope viewing area'."
+       },
+       {
+        "n": 20,
+        "q": "The Foghorn Shed",
+        "answer": "C",
+        "explain": "The gift shop is in the main tower lobby (distractor); the Foghorn Shed is 'our first-aid station'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two urban studies students, Ben and Priya, meet their tutor, Dr Carter, to discuss their research project on local street food markets.",
+    "script": [
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "Come in, Ben, Priya. How did the fieldwork go at the street food markets last week?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Overall really well, Dr Carter, though interviewing the stallholders was harder than we expected."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, luckily the weather stayed dry and our recorder worked without a hitch, but most stalls were far too busy during lunchtime to talk to us."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "And even when we went back later in the afternoon, quite a few traders were reluctant to discuss money. They were worried about sharing their daily income figures with strangers."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "That's a very common challenge in field research. Did the market close earlier than advertised?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "No, they all stayed open until six as planned. We just had to catch people between four and five."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "What stood out most from your customer questionnaires?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "We already knew the stallholders would be quite young, and the waste-recycling rate was pretty low, just as we'd expected. What genuinely surprised me was how many customers had travelled in from completely different parts of the city just to eat there."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yeah, over forty per cent came from outside the neighbourhood. By the way, we've decided to leave out the harbour market from our final comparison."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "Why's that? Is it too far away for you to visit?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "No, it's only twenty minutes on the tram, and it's quite different in layout from the central market. The issue is that it mostly sells packaged souvenirs and snacks to tourists, rather than everyday street food for locals."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "Good judgement — keeping the comparison focused makes sense. I glanced at the draft charts you emailed yesterday. The colour scheme is nice and clear, and you've already included the exact percentages."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Is there anything we should change?"
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "Yes, figures three and four are really showing two halves of the same customer survey. It would be much easier for the reader if you combined them into a single chart."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Easy fix. Before we submit next Friday, I've offered to check all the references in our bibliography to make sure the formatting is right. Priya's going to write the abstract, and we've already spoken to the market manager."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "Sounds well organised. Now, let's look at the four recommendations you plan to make to the city council. First, extending evening opening hours until nine o'clock."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Traders really liked that idea."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "I can see why, though there are flats right above the square, so it could easily lead to noise complaints from residents. You should definitely mention that risk. What about shared composting bins?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "We think that would cut food waste sharply."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "Actually, the council is already piloting a very similar scheme at the Northside market, so note that in your report. Third, adding covered seating areas for rainy days."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "That seems expensive, doesn't it?"
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "It is, which is why you'll need to provide more detailed cost estimates before the council would take it seriously. And finally, free Wi-Fi for traders."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "A couple of people mentioned card payments dropping out."
+     },
+     {
+      "sp": "Dr Carter",
+      "v": "m2",
+      "text": "Hmm, right now you only have two comments on that, so you'll need stronger supporting data if you want to keep it in — maybe ask all twenty traders next time, or frame it carefully."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO challenges did Ben and Priya face when interviewing stallholders?",
+        "options": [
+         "Bad weather interrupted their interviews.",
+         "Stalls were too busy during lunchtime.",
+         "Some traders did not want to talk about their income.",
+         "Their audio recorder stopped working.",
+         "The markets closed earlier than advertised."
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "Ben says stalls were 'far too busy during lunchtime' (B) and Priya says traders were 'worried about sharing their daily income figures' (C). Weather, recorder and closing times were not problems."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Priya most about the customer survey results?",
+        "options": [
+         "how many customers came from other parts of the city",
+         "how young the stallholders were",
+         "how little waste was recycled"
+        ],
+        "answer": "A",
+        "explain": "Priya expected young traders and low recycling; she was surprised by 'how many customers had travelled in from completely different parts of the city'."
+       },
+       {
+        "n": 24,
+        "q": "Why did the students decide to exclude the harbour market?",
+        "options": [
+         "It was too far away to reach easily.",
+         "It was almost identical to the central market.",
+         "It mainly serves tourists rather than locals."
+        ],
+        "answer": "C",
+        "explain": "Ben explains it is close and different in layout, but 'mostly sells packaged souvenirs and snacks to tourists'."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Carter advise the students to do with their charts?",
+        "options": [
+         "Add percentages to the bars.",
+         "Combine two of the charts into one.",
+         "Change the colour scheme."
+        ],
+        "answer": "B",
+        "explain": "The colours and percentages are fine; he suggests combining figures three and four 'into a single chart'."
+       },
+       {
+        "n": 26,
+        "q": "Before submitting the report, Ben will",
+        "options": [
+         "check the formatting of the references.",
+         "write the abstract.",
+         "interview the market manager."
+        ],
+        "answer": "A",
+        "explain": "Priya is writing the abstract and they already spoke to the manager; Ben says he will 'check all the references'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What comment does Dr Carter make about each recommendation for the city council? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "It needs more detailed cost estimates."
+       },
+       {
+        "key": "B",
+        "text": "It is already being tested elsewhere."
+       },
+       {
+        "key": "C",
+        "text": "It should be removed completely."
+       },
+       {
+        "key": "D",
+        "text": "It needs stronger supporting data."
+       },
+       {
+        "key": "E",
+        "text": "It may cause noise complaints."
+       },
+       {
+        "key": "F",
+        "text": "It has been rejected by traders."
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Extended evening opening hours",
+        "answer": "E",
+        "explain": "Dr Carter notes the flats above the square and says 'it could easily lead to noise complaints from residents'."
+       },
+       {
+        "n": 28,
+        "q": "Shared composting bins",
+        "answer": "B",
+        "explain": "He says 'the council is already piloting a very similar scheme at the Northside market'."
+       },
+       {
+        "n": 29,
+        "q": "Covered seating areas",
+        "answer": "A",
+        "explain": "He advises that 'you'll need to provide more detailed cost estimates'."
+       },
+       {
+        "n": 30,
+        "q": "Free Wi-Fi for traders",
+        "answer": "D",
+        "explain": "Because they only have two comments, 'you'll need stronger supporting data'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A university lecture on the harvesting, properties and uses of cork.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Today we're going to examine one of the world's most remarkable natural materials: cork. Despite being light, soft and easy to cut, cork is actually the outer bark of a single species of tree — the cork oak, which grows mainly in the warm, dry regions around the western Mediterranean. Around half of the world's supply comes from just one country, Portugal, though Spain, Morocco and Algeria are also significant producers."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "What makes cork harvesting unusual is that the tree is never cut down. Instead, skilled workers carefully peel the thick outer bark away from the trunk by hand, using a traditional sharp axe. This requires years of practice, because cutting too deeply would damage the living layer underneath."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Patience is essential in this industry. A young cork oak cannot be harvested for the first time until it is roughly twenty-five years old, and that initial crop is rough and uneven. After that, the bark regrows naturally and can be harvested once every nine years. A healthy tree can live for two hundred years, yielding many harvests over its lifetime."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Interestingly, harvesting actually boosts the tree's environmental value. While regenerating its bark, a recently stripped cork oak absorbs much more carbon than a tree that is left unharvested. For that reason, well-managed cork forests play an important role in storing greenhouse gases."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Now let's look at why cork performs so well. Under a microscope, a piece of cork looks like a honeycomb of millions of tiny sealed cells. Because these cells are mostly filled with air, the material is extraordinarily light — roughly five times lighter than water."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "This unusual cell structure also gives cork several other useful properties. It is naturally elastic, meaning it bounces back to its original shape after being compressed. More surprisingly, it naturally resists fire and water, which explains why it has long been prized in demanding conditions."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "For centuries, the most famous application of cork has been as a stopper for wine bottles. When pushed tightly into the neck of a glass bottle, cork expands slightly to form an effective seal, preventing leaks while allowing tiny amounts of oxygen to help certain wines age slowly."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Yet bottle stoppers are only part of the picture. Today, cork granules are pressed into sheets and used in footwear, floor tiles and even parts of spacecraft. In sustainable architecture, cork boards are widely used for insulation in buildings, helping to keep rooms warm in winter and quiet all year round."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Still, the industry has faced serious pressure in recent decades. The growing popularity of cheaper alternatives — such as plastic stoppers and metal screw caps — reduced global demand for natural wine corks and lowered the price farmers could earn."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Why does that matter? Because cork forests are among the richest ecosystems in Europe, supporting rare animals like the Iberian lynx and imperial eagle. If the cork harvest stops paying for itself, landowners may replace these ancient woods with other crops. Keeping a market for cork therefore protects wildlife while also providing steady jobs for rural communities."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Cork: harvesting, properties and uses",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Main producer: about half of all cork comes from ________.",
+        "answer": [
+         "Portugal"
+        ],
+        "explain": "The lecturer says 'Around half of the world's supply comes from just one country, Portugal'."
+       },
+       {
+        "n": 32,
+        "q": "Workers strip the bark carefully by hand using an ________.",
+        "answer": [
+         "axe"
+        ],
+        "explain": "'using a traditional sharp axe'."
+       },
+       {
+        "n": 33,
+        "q": "After the first harvest, bark can be removed every ________ years.",
+        "answer": [
+         "nine"
+        ],
+        "explain": "'can be harvested once every nine years'."
+       },
+       {
+        "n": 34,
+        "q": "Environmental effect: regrowing bark makes the tree absorb more ________.",
+        "answer": [
+         "carbon"
+        ],
+        "explain": "'absorbs much more carbon than a tree that is left unharvested'."
+       },
+       {
+        "n": 35,
+        "q": "Structure: tiny sealed cells filled with ________ make cork very light.",
+        "answer": [
+         "air"
+        ],
+        "explain": "'Because these cells are mostly filled with air, the material is extraordinarily light'."
+       },
+       {
+        "n": 36,
+        "q": "Cork is elastic and naturally resists both ________ and water.",
+        "answer": [
+         "fire"
+        ],
+        "explain": "'it naturally resists fire and water'."
+       },
+       {
+        "n": 37,
+        "q": "Wine stoppers expand in the bottle neck, preventing ________.",
+        "answer": [
+         "leaks"
+        ],
+        "explain": "'preventing leaks while allowing tiny amounts of oxygen'."
+       },
+       {
+        "n": 38,
+        "q": "Construction: cork boards are popular for ________ in buildings.",
+        "answer": [
+         "insulation"
+        ],
+        "explain": "'widely used for insulation in buildings'."
+       },
+       {
+        "n": 39,
+        "q": "Challenge: demand dropped because of screw caps and ________ stoppers.",
+        "answer": [
+         "plastic"
+        ],
+        "explain": "'cheaper alternatives — such as plastic stoppers and metal screw caps'."
+       },
+       {
+        "n": 40,
+        "q": "Social value: the industry provides rural communities with steady ________.",
+        "answer": [
+         "jobs"
+        ],
+        "explain": "'providing steady jobs for rural communities'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The bicycle boom of the 1890s",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Today it is easy to think of the bicycle as a simple, ordinary machine. In the early 1890s, however, it caused a social revolution across Europe and North America. Before that decade, cycling had been an expensive and risky hobby enjoyed almost entirely by young men. Early bicycles, known as penny-farthings, had a giant front wheel and a tiny back wheel. Sitting high above the ground, riders could easily be thrown forward over the handlebars if they hit a small stone or pothole."
+     },
+     {
+      "label": "",
+      "text": "Everything changed with the arrival of the 'safety bicycle', a design closely resembling the bikes we ride today. Both wheels were the same size, a chain drove the rear wheel, and the rider's feet could touch the ground easily. Around the same time, John Boyd Dunlop invented the air-filled rubber tyre, which replaced solid rubber and made riding far smoother. Although these new machines were still costly at first, mass production quickly brought prices down so that office workers, teachers and shop assistants could afford them."
+     },
+     {
+      "label": "",
+      "text": "The impact on everyday life was enormous. For the first time, ordinary people in industrial cities had an independent way to travel several miles at weekends, escaping crowded streets for the fresh air of the countryside. Cycling clubs sprang up in almost every town, organising group rides and picnics. Local inns and cafés benefited from the steady stream of hungry cyclists arriving from the city. Meanwhile, cycling groups began campaigning loudly for smoother, paved roads — a movement that later helped pave the way for the motor car."
+     },
+     {
+      "label": "",
+      "text": "Perhaps the most striking social change involved women. Earlier penny-farthings had been virtually impossible to ride in long Victorian dresses, but the low frame of the safety bicycle allowed women to cycle comfortably and independently. Many abandoned heavy skirts and tight corsets in favour of looser jackets and wide trousers known as 'bloomers', a fashion choice that sparked fierce debate in newspapers of the era. Writing in 1896, the American reformer Susan B. Anthony famously declared that the bicycle had done more to free women than anything else in the world."
+     },
+     {
+      "label": "",
+      "text": "The boom also reshaped industries and towns. Bicycle factories developed precision engineering techniques — such as ball bearings and lightweight steel tubes — that were later adapted for cars and aeroplanes; indeed, the Wright brothers ran a bicycle shop before building the first powered aircraft. In cities, improved access to outlying areas encouraged the growth of suburbs, as workers no longer needed to live within walking distance of their factory or office."
+     },
+     {
+      "label": "",
+      "text": "By the turn of the century, the wild excitement of the 1890s boom had begun to cool, partly because overproduction pushed many small bike makers out of business and partly because wealthier buyers turned their attention to the new automobile. Yet the bicycle never disappeared. In less than ten years, it had broadened people's horizons, transformed fashion and left a permanent mark on the design of modern roads."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Before the 1890s, cycling was popular among people of all ages.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 says cycling had been 'an expensive and risky hobby enjoyed almost entirely by young men'."
+       },
+       {
+        "n": 2,
+        "q": "Penny-farthings had a large front wheel and a much smaller rear wheel.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: they 'had a giant front wheel and a tiny back wheel'."
+       },
+       {
+        "n": 3,
+        "q": "The safety bicycle became cheaper over time because of mass production.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'mass production quickly brought prices down'."
+       },
+       {
+        "n": 4,
+        "q": "John Boyd Dunlop worked in a bicycle factory before inventing his tyre.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 credits Dunlop with the air-filled tyre, but never mentions where he worked."
+       },
+       {
+        "n": 5,
+        "q": "Cycling clubs helped local businesses such as inns and cafés.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: 'Local inns and cafés benefited from the steady stream of hungry cyclists'."
+       },
+       {
+        "n": 6,
+        "q": "Everyone in the 1890s supported women wearing bloomers.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4 says bloomers 'sparked fierce debate in newspapers of the era'."
+       },
+       {
+        "n": 7,
+        "q": "The Wright brothers used money from selling bicycles to buy their first car.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 states they ran a bicycle shop before building an aircraft; it says nothing about buying a car."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "On a safety bicycle, both wheels were the ________.",
+        "answer": [
+         "same size"
+        ],
+        "explain": "Paragraph 2: 'Both wheels were the same size'."
+       },
+       {
+        "n": 9,
+        "q": "Riders enjoyed a smoother journey thanks to the air-filled ________ invented by Dunlop.",
+        "answer": [
+         "rubber tyre"
+        ],
+        "explain": "Paragraph 2: 'invented the air-filled rubber tyre'."
+       },
+       {
+        "n": 10,
+        "q": "Organisations of cyclists demanded better ________, which later benefited motorists.",
+        "answer": [
+         "paved roads"
+        ],
+        "explain": "Paragraph 3: 'campaigning loudly for smoother, paved roads'."
+       },
+       {
+        "n": 11,
+        "q": "Many female cyclists stopped wearing long dresses and tight ________.",
+        "answer": [
+         "corsets"
+        ],
+        "explain": "Paragraph 4: 'abandoned heavy skirts and tight corsets'."
+       },
+       {
+        "n": 12,
+        "q": "Techniques such as lightweight ________ were later used in cars and planes.",
+        "answer": [
+         "steel tubes"
+        ],
+        "explain": "Paragraph 5: 'ball bearings and lightweight steel tubes'."
+       },
+       {
+        "n": 13,
+        "q": "Better transport encouraged the expansion of ________ around cities.",
+        "answer": [
+         "suburbs"
+        ],
+        "explain": "Paragraph 5: 'encouraged the growth of suburbs'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Vertical farming: growing food in the sky",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Inside a converted warehouse on the edge of Rotterdam, rows of bright green lettuce stretch up six metres towards the ceiling. There is no soil, no sunlight and no rain. Instead, the plants grow in narrow trays bathed in pink and blue LED lamps, while nutrient-rich water circulates continuously around their roots. Known as vertical farming, this method stacks crops in indoor layers so that a single building can produce as much food as dozens of hectares of open farmland."
+     },
+     {
+      "label": "B",
+      "text": "Supporters argue that vertical farms could help solve several urgent problems facing modern agriculture. Because water is captured, filtered and reused inside a closed system, these facilities use up to ninety per cent less water than conventional fields. Growing crops indoors also protects them from droughts, sudden frosts and insect pests, which means pesticides are rarely required. Most importantly, harvests continue reliably all year round rather than depending on a single growing season."
+     },
+     {
+      "label": "C",
+      "text": "Locating farms directly inside or beside large cities offers another clear advantage: shorter supply chains. Traditional salad leaves may travel thousands of kilometres by refrigerated lorry before reaching a supermarket shelf, losing flavour and nutrients along the way. By contrast, herbs and greens grown in an urban tower can be picked in the morning and delivered to restaurants or shops the same afternoon, reducing both spoilage and transport emissions."
+     },
+     {
+      "label": "D",
+      "text": "Despite these attractions, vertical farming has a major weakness: energy consumption. Sunlight is free, whereas running thousands of high-powered lights, ventilation fans and cooling units around the clock is extraordinarily expensive. In recent years, sharp increases in electricity prices have forced several high-profile indoor farming companies to scale back or shut down completely. Unless these farms can run on cheap renewable power, their running costs remain far higher than those of outdoor fields."
+     },
+     {
+      "label": "E",
+      "text": "There are also strict limits on what can realistically be grown indoors. At present, vertical farms work best for fast-growing, high-value plants such as lettuce, spinach, basil and strawberries. Staple crops that provide most of the world's calories — including wheat, rice, maize and potatoes — take far longer to mature, occupy too much space and sell at prices too low to cover the cost of artificial lighting. Nobody expects vertical towers to replace broad rural grain fields."
+     },
+     {
+      "label": "F",
+      "text": "For this reason, most agricultural researchers now view vertical farming as a useful partner to traditional agriculture rather than a replacement for it. In dry regions where fresh water is scarce, or in crowded cities that rely heavily on imported salad crops, indoor farms can strengthen local food security and offer consumers fresher produce. Future breakthroughs in LED efficiency and solar energy may gradually bring costs down, allowing these sky-high gardens to play a steady, if specialised, role in feeding tomorrow's cities."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Benefits of growing food close to consumers"
+       },
+       {
+        "key": "ii",
+        "text": "Why electricity bills are a major obstacle"
+       },
+       {
+        "key": "iii",
+        "text": "A new way of stacking crops indoors"
+       },
+       {
+        "key": "iv",
+        "text": "How indoor farms conserve resources and ensure steady harvests"
+       },
+       {
+        "key": "v",
+        "text": "Types of crops suited — and unsuited — to indoor towers"
+       },
+       {
+        "key": "vi",
+        "text": "A realistic view of vertical farming's future role"
+       },
+       {
+        "key": "vii",
+        "text": "Why shoppers dislike food grown under artificial light"
+       },
+       {
+        "key": "viii",
+        "text": "Government subsidies for urban warehouses"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "Paragraph A introduces vertical farming inside a Rotterdam warehouse with stacked trays and LED lamps."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "iv",
+        "explain": "Paragraph B covers saving water, avoiding pesticides and achieving year-round harvests."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "i",
+        "explain": "Paragraph C focuses on shorter supply chains, fresher produce and lower transport emissions."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "explain": "Paragraph D discusses high energy consumption and rising electricity prices causing closures."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E contrasts fast-growing greens and berries with staple crops like wheat and rice."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F concludes that vertical farming will complement, not replace, traditional farming."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph B, vertical farms rarely need pesticides because",
+        "options": [
+         "the LED lamps kill insects automatically.",
+         "the water contains natural chemicals.",
+         "growing indoors keeps insect pests away.",
+         "only bitter plants are grown inside."
+        ],
+        "answer": "C",
+        "explain": "Paragraph B says growing indoors 'protects them from droughts, sudden frosts and insect pests, which means pesticides are rarely required'."
+       },
+       {
+        "n": 21,
+        "q": "What happened to several vertical farming companies when electricity prices rose?",
+        "options": [
+         "They reduced their operations or closed.",
+         "They switched to growing potatoes.",
+         "They moved their warehouses to the countryside.",
+         "They stopped using cooling units."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D states sharp price rises 'forced several high-profile indoor farming companies to scale back or shut down completely'."
+       },
+       {
+        "n": 22,
+        "q": "Why are staple crops such as wheat unsuitable for vertical farming?",
+        "options": [
+         "They cannot grow without real rainwater.",
+         "Supermarkets refuse to buy indoor grain.",
+         "They require too much soil to fit on trays.",
+         "They grow too slowly and sell for too little."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E explains staple crops 'take far longer to mature, occupy too much space and sell at prices too low to cover the cost of artificial lighting'."
+       },
+       {
+        "n": 23,
+        "q": "What do most agricultural researchers currently believe about vertical farming?",
+        "options": [
+         "It will soon replace all outdoor farms.",
+         "It will support traditional farming in specific situations.",
+         "It should only be used for growing flowers.",
+         "It is too damaging to the environment to continue."
+        ],
+        "answer": "B",
+        "explain": "Paragraph F says most view it 'as a useful partner to traditional agriculture rather than a replacement for it'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Vertical farms use closed water systems and protect plants from severe weather, making them especially valuable in **(24)** parts of the world. Placing farms near cities also lowers food **(25)** because greens can be delivered on the same day they are picked. However, future growth depends on making artificial lighting more **(26)** and using cheaper renewable energy.",
+      "options": [
+       {
+        "key": "A",
+        "text": "dry"
+       },
+       {
+        "key": "B",
+        "text": "cold"
+       },
+       {
+        "key": "C",
+        "text": "expensive"
+       },
+       {
+        "key": "D",
+        "text": "efficient"
+       },
+       {
+        "key": "E",
+        "text": "spoilage"
+       },
+       {
+        "key": "F",
+        "text": "flavour"
+       },
+       {
+        "key": "G",
+        "text": "imports"
+       },
+       {
+        "key": "H",
+        "text": "pests"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph F: 'In dry regions where fresh water is scarce'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "E",
+        "explain": "Paragraph C: 'reducing both spoilage and transport emissions'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "D",
+        "explain": "Paragraph F: 'Future breakthroughs in LED efficiency' suggests more efficient lighting."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · More is less? The puzzle of having too much choice",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Walk into a modern supermarket in search of toothpaste and you may face forty different varieties: whitening, herbal, sensitive, charcoal, gel, mint or extra-fresh. From mobile phone contracts to streaming libraries, modern societies tend to treat choice as an unquestioned good. If six options are better than two, the thinking goes, then sixty options must be better still. Yet over the past twenty-five years, psychologists and economists have discovered that abundance can sometimes backfire — leaving consumers confused, anxious and oddly dissatisfied."
+     },
+     {
+      "label": "",
+      "text": "The most famous demonstration of this effect took place in a California grocery store in 2000. Sheena Iyengar and Mark Lepper set up a tasting booth offering gourmet jams. On some days shoppers saw twenty-four flavours; on others, only six. The larger display certainly drew a bigger crowd: sixty per cent of passers-by stopped to look, compared with forty per cent at the smaller table. When it came to buying, however, the pattern reversed sharply. Only three per cent of visitors to the large display actually purchased a jar, whereas thirty per cent of those who saw just six jams bought one. Confronted with too many options, most people simply walked away empty-handed."
+     },
+     {
+      "label": "",
+      "text": "Why should extra freedom make decisions harder? In my view, the answer lies partly in the fear of making a mistake. American psychologist Barry Schwartz expanded on this idea in his influential book The Paradox of Choice. When only two options exist and one turns out to be disappointing, we blame the product. When fifty options are available, we tend to blame ourselves for failing to pick the best one. Worse still, we spend time imagining how much better the rejected options might have been, which weakens our enjoyment of the choice we actually made."
+     },
+     {
+      "label": "",
+      "text": "Even more intriguing is how different personality types respond. Schwartz distinguishes between 'maximisers' — people who feel driven to search exhaustively for the absolute best option — and 'satisficers', who stop looking once they find something good enough. Research by economist George Loewenstein and his colleagues suggests that maximisers often end up securing objectively better outcomes, such as higher-paying jobs after university, yet they report feeling less happy and more stressed about the decisions they made. Searching for perfection, it seems, carries a quiet psychological price."
+     },
+     {
+      "label": "",
+      "text": "Still, it would be a mistake to claim that too much choice always paralyses people. Later researchers tried to repeat Iyengar and Lepper's jam experiment and obtained mixed results. In a large review published in 2010, Benjamin Scheibehenne and colleagues examined dozens of choice experiments and concluded that the average effect of having too many options was close to zero. Choice overload appears most likely when people know little about the product, when there is no obvious favourite, or when comparing options feels confusing and time-consuming. When shoppers already know what they like, a wide selection is usually welcomed."
+     },
+     {
+      "label": "",
+      "text": "For businesses and designers, the practical lesson is clear. I do not believe the goal should be to strip away freedom or offer everyone the same boring item. Instead, smart organisation matters more than raw numbers. Grouping products into clear categories, highlighting popular choices and offering honest filters can keep the richness of modern variety without exhausting the human mind. Good choice is not simply about how many doors stand open, but how easily we can walk through the right one."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Modern societies generally assume that having more options is beneficial.",
+        "answer": "YES",
+        "explain": "Paragraph 1 says 'modern societies tend to treat choice as an unquestioned good'."
+       },
+       {
+        "n": 28,
+        "q": "Shoppers today spend more money on toothpaste than they did in the past.",
+        "answer": "NOT GIVEN",
+        "explain": "Toothpaste varieties are mentioned as an example, but spending over time is never discussed."
+       },
+       {
+        "n": 29,
+        "q": "Fear of making the wrong decision is one reason why having many options feels difficult.",
+        "answer": "YES",
+        "explain": "Paragraph 3: 'In my view, the answer lies partly in the fear of making a mistake.'"
+       },
+       {
+        "n": 30,
+        "q": "Too much choice always stops consumers from making a purchase.",
+        "answer": "NO",
+        "explain": "Paragraph 5: 'it would be a mistake to claim that too much choice always paralyses people'."
+       },
+       {
+        "n": 31,
+        "q": "Businesses should stop offering variety and sell only one standard version of each product.",
+        "answer": "NO",
+        "explain": "Paragraph 6: 'I do not believe the goal should be to strip away freedom or offer everyone the same boring item.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct researcher(s), A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Sheena Iyengar and Mark Lepper"
+       },
+       {
+        "key": "B",
+        "text": "Barry Schwartz"
+       },
+       {
+        "key": "C",
+        "text": "George Loewenstein and colleagues"
+       },
+       {
+        "key": "D",
+        "text": "Benjamin Scheibehenne and colleagues"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "conducted a well-known supermarket experiment using jars of jam",
+        "answer": "A",
+        "explain": "Paragraph 2 describes Iyengar and Lepper's jam tasting booth in California."
+       },
+       {
+        "n": 33,
+        "q": "showed that trying to find the best possible choice can lower happiness despite better outcomes",
+        "answer": "C",
+        "explain": "Paragraph 4: Loewenstein and colleagues found maximisers achieved better jobs yet felt less happy and more stressed."
+       },
+       {
+        "n": 34,
+        "q": "reviewed many previous studies and found mixed evidence for choice overload",
+        "answer": "D",
+        "explain": "Paragraph 5: Scheibehenne and colleagues reviewed dozens of experiments in 2010."
+       },
+       {
+        "n": 35,
+        "q": "argued that having many options makes people blame themselves after a disappointing purchase",
+        "answer": "B",
+        "explain": "Paragraph 3: Schwartz explained that with fifty options 'we tend to blame ourselves'."
+       },
+       {
+        "n": 36,
+        "q": "introduced the terms 'maximisers' and 'satisficers'",
+        "answer": "B",
+        "explain": "Paragraph 4: 'Schwartz distinguishes between maximisers ... and satisficers'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "In the 2000 jam experiment, how did the larger display affect shoppers?",
+        "options": [
+         "It attracted fewer people and fewer sales.",
+         "It led to higher sales among first-time visitors.",
+         "It convinced shoppers to buy two jars instead of one.",
+         "It attracted more interest but far fewer purchases."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 2: 60% stopped to look at the large display, yet only 3% bought a jar (compared to 30% at the small display)."
+       },
+       {
+        "n": 38,
+        "q": "What is a 'satisficer' most likely to do when shopping?",
+        "options": [
+         "Compare every single product in the store.",
+         "Choose the first option that meets their basic needs.",
+         "Ask a friend to make the decision for them.",
+         "Leave the shop without buying anything."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 4 defines satisficers as people 'who stop looking once they find something good enough'."
+       },
+       {
+        "n": 39,
+        "q": "When is choice overload MOST likely to happen, according to paragraph 5?",
+        "options": [
+         "When buyers are unfamiliar with the product.",
+         "When one option is clearly better than the others.",
+         "When customers already know their preferences.",
+         "When the product is very inexpensive."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5: overload occurs most 'when people know little about the product, when there is no obvious favourite, or when comparing options feels confusing'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main suggestion in the final paragraph?",
+        "options": [
+         "Consumers should ignore popular products.",
+         "Supermarkets should sell fewer brands by law.",
+         "Companies should organise options so decisions feel easier.",
+         "Shoppers need longer opening hours to compare items."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 argues 'smart organisation matters more than raw numbers' — grouping products, highlighting popular items and offering clear filters."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of total sales from four product categories at a chain of local bookshops in 2012, 2017 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Share of total sales at a bookshop chain by category (%)",
+     "unit": "%",
+     "labels": [
+      "Fiction",
+      "Non-fiction",
+      "Children's books",
+      "Stationery & gifts"
+     ],
+     "series": [
+      {
+       "name": "2012",
+       "values": [
+        42,
+        28,
+        18,
+        12
+       ]
+      },
+      {
+       "name": "2017",
+       "values": [
+        35,
+        27,
+        23,
+        15
+       ]
+      },
+      {
+       "name": "2022",
+       "values": [
+        30,
+        26,
+        26,
+        18
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the task prompt, mentioning the four categories and the years 2012, 2017 and 2022.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ bốn nhóm sản phẩm và ba mốc thời gian 2012, 2017 và 2022."
+     },
+     {
+      "en": "Overview: fiction declined but stayed the largest category; non-fiction was relatively stable; children's books and stationery & gifts both grew steadily.",
+      "vi": "Tổng quan: sách hư cấu giảm nhưng vẫn chiếm tỷ trọng lớn nhất; sách phi hư cấu tương đối ổn định; sách thiếu nhi và văn phòng phẩm & quà tặng đều tăng đều."
+     },
+     {
+      "en": "Body 1: report the downward and stable categories (Fiction and Non-fiction) with accurate percentages.",
+      "vi": "Thân bài 1: trình bày hai nhóm giảm và ổn định (sách hư cấu và phi hư cấu) kèm số liệu phần trăm chính xác."
+     },
+     {
+      "en": "Body 2: report the rising categories (Children's books and Stationery & gifts) and highlight how children's books matched non-fiction by 2022.",
+      "vi": "Thân bài 2: trình bày hai nhóm tăng (sách thiếu nhi và văn phòng phẩm & quà tặng), nhấn mạnh sách thiếu nhi đã bắt kịp sách phi hư cấu vào năm 2022."
+     }
+    ],
+    "modelBand": "Band 7",
+    "model": "The bar chart compares the proportion of total revenue generated by four product categories at a local bookshop chain in three years: 2012, 2017 and 2022.\n\nOverall, sales shifted away from fiction towards children's books and non-book items over the ten-year period. Although fiction fell noticeably, it remained the single largest category throughout, while non-fiction changed very little.\n\nIn 2012, fiction accounted for 42% of all sales, making it easily the dominant category. However, this figure dropped steadily to 35% in 2017 and then to 30% in 2022. Non-fiction started in second place at 28% and experienced only a slight decline, edging down to 27% in 2017 and 26% by 2022.\n\nIn contrast, the remaining two categories saw consistent growth. Children's books rose from 18% of total sales in 2012 to 23% in 2017, reaching 26% in 2022 — matching the share of non-fiction. Similarly, stationery and gifts grew by half over the decade, increasing from 12% in 2012 to 15% in 2017, and finishing at 18% in 2022. Despite this rise, it stayed the smallest category in all three years.",
+    "notes": {
+     "en": "Contains a clear overview without listing detailed numbers; groups categories logically by trend (declining/stable vs rising); uses accurate comparisons (*matching the share of, grew by half*); clear paragraphing and natural cohesive devices; around 185 words.",
+     "vi": "Có đoạn tổng quan rõ ràng, không liệt kê số liệu chi tiết; nhóm các hạng mục hợp lý theo xu hướng (giảm/ổn định so với tăng); dùng so sánh chính xác (*matching the share of, grew by half*); chia đoạn rõ và từ nối tự nhiên; khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people think that young people should be required to do a period of unpaid community service before leaving school.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the idea of mandatory unpaid community service and state a clear position (partly agree — valuable benefits, but should remain short and well-organised).",
+      "vi": "Mở bài: diễn đạt lại ý tưởng lao động cộng đồng bắt buộc không lương và nêu lập trường rõ ràng (đồng ý một phần — mang lại nhiều lợi ích nhưng cần ngắn gọn và tổ chức tốt)."
+     },
+     {
+      "en": "Body 1: reasons why community service helps students — empathy, teamwork, practical skills, and real-world experience outside exams.",
+      "vi": "Thân bài 1: lý do hoạt động cộng đồng giúp học sinh — sự đồng cảm, kỹ năng làm việc nhóm, kỹ năng thực tiễn và trải nghiệm đời thực ngoài thi cử."
+     },
+     {
+      "en": "Body 2: concerns about making it compulsory — academic pressure, quality of supervision, and resentment if forced; suggest a flexible model.",
+      "vi": "Thân bài 2: những băn khoăn khi bắt buộc — áp lực học tập, chất lượng giám sát và tâm lý miễn cưỡng nếu bị ép buộc; đề xuất mô hình linh hoạt."
+     },
+     {
+      "en": "Conclusion: summarise both points and reaffirm that a well-structured, short programme can benefit both teenagers and society.",
+      "vi": "Kết bài: tóm tắt hai ý và khẳng định một chương trình ngắn gọn, tổ chức tốt sẽ có lợi cho cả thanh thiếu niên lẫn xã hội."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "In recent years, there has been growing debate about whether teenagers should complete unpaid community service as part of their school education. While making any activity compulsory carries certain risks, I largely agree with this idea, provided the programme is relatively short and well-organised.\n\nThere are strong reasons why community service can benefit young people. First, schools tend to focus heavily on examinations, leaving limited time for students to develop practical life skills. Helping at a local charity, planting trees in public parks or assisting elderly residents teaches teamwork, communication and responsibility in ways that classroom lessons rarely achieve. Second, working alongside people from different backgrounds encourages empathy and helps teenagers understand the challenges facing their own neighbourhoods. For many students, these experiences also build confidence and can even guide their future career choices.\n\nHowever, forcing students to volunteer does raise valid concerns. Teenagers preparing for final exams are already under considerable academic pressure, and adding too many hours of unpaid work could leave them exhausted or stressed. Moreover, if young people feel resentful because they have no choice, they may approach the task with little enthusiasm, reducing its benefit for both themselves and the community. To avoid this problem, schools could allow pupils to choose a cause that genuinely interests them and limit the requirement to a manageable number of hours per year.\n\nIn conclusion, I strongly believe that unpaid community service can play a valuable role in secondary education. As long as students are given reasonable flexibility and are not overloaded, a brief period of helping others prepares them to become more capable and caring citizens.",
+    "notes": {
+     "en": "Clear, balanced position throughout; directly answers *to what extent*; well-developed topic sentences with concrete examples (*charity, planting trees, elderly residents*); natural cohesion (*provided, moreover, to avoid this problem*); accurate academic vocabulary; about 285 words.",
+     "vi": "Lập trường rõ ràng, cân bằng xuyên suốt; trả lời đúng câu hỏi *to what extent*; câu chủ đề phát triển tốt kèm ví dụ cụ thể (*charity, planting trees, elderly residents*); liên kết tự nhiên (*provided, moreover, to avoid this problem*); từ vựng học thuật chính xác; khoảng 285 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What do you like about the neighbourhood where you live now?",
+      "model": "I really like how quiet and convenient it is. There's a small local market just five minutes from my front door, and my neighbours are generally very friendly, so it feels like a proper community."
+     },
+     {
+      "q": "Has your neighbourhood changed much in recent years?",
+      "model": "Yes, quite a lot. Several small cafés and a new bakery have opened recently, and the main road has much better streetlights than before. On the downside, traffic has definitely got heavier at rush hour."
+     },
+     {
+      "q": "Do you enjoy cooking?",
+      "model": "I do when I have enough time, especially at the weekend. I'm not a fantastic cook, but I enjoy trying simple recipes from YouTube because it helps me switch off after studying all day."
+     },
+     {
+      "q": "What is a dish you often make for yourself?",
+      "model": "Usually a quick stir-fry with noodles, vegetables and an egg. It only takes about fifteen minutes to prepare, it's pretty healthy, and I can use whatever is left in the fridge."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a place in your town or city where you like to relax.",
+     "points": [
+      "where this place is",
+      "what it looks like",
+      "what you usually do there"
+     ],
+     "final": "and explain why you find it relaxing.",
+     "model": "I'd like to talk about a small lakeside park located about ten minutes by bicycle from my house. It's not one of the big famous parks in the city centre, so it tends to be much quieter and mostly used by local people.\n\nThe park is built around a long, narrow lake lined with tall shade trees and wooden benches. There's a paved walking path all the way around the water, and at one end there's a tiny coffee stall where you can buy iced tea or coffee for a very reasonable price. In the late afternoon, when the sun starts to go down, the light reflects beautifully off the lake.\n\nWhenever I go there, I usually take a walk around the path first to stretch my legs, and then I find a quiet bench facing the water. Sometimes I bring a paperback novel or listen to a podcast, though honestly I often just sit and watch families feeding the fish or older people exercising together.\n\nI find it so relaxing mainly because it feels completely separate from the noise and speed of traffic nearby. After a busy week looking at screens, being surrounded by greenery and cool air always helps clear my head and gives me energy for the next day."
+    },
+    "questions": [
+     {
+      "q": "Do many young people visit this place?",
+      "model": "Yes, quite a few come in the early evening to jog or chat with friends, though it never feels uncomfortably crowded."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why is it important for cities to have green spaces like parks?",
+      "model": "I think they're essential for both physical and mental health. Practically speaking, trees help cool the city down during hot summers and give people a free place to exercise. Just as importantly, having access to nature helps reduce everyday stress, especially for families living in small apartments with no private garden."
+     },
+     {
+      "q": "Do you think people today have less free time to relax than in the past?",
+      "model": "It often feels that way, even though technology was supposed to save us time. Many jobs now expect employees to answer emails or messages late in the evening, which blurs the line between work and rest. That said, some household tasks like washing clothes or shopping are much faster than they were for our grandparents."
+     },
+     {
+      "q": "Should governments spend money building more leisure centres, or focusing on public parks?",
+      "model": "Ideally a city should invest in both, because they serve different needs. Leisure centres with swimming pools and gyms are great during bad weather or extreme heat, while parks are completely free and open to everyone regardless of age or income. If budgets are tight, though, improving public parks probably benefits the widest range of residents."
+     }
+    ]
+   }
+  ]
+ }
+}

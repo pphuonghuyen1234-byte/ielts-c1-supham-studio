@@ -1,0 +1,1509 @@
+{
+ "id": "ielts-full-07",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 07",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a camping equipment hire shop to book gear for a weekend trip.",
+    "script": [
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Hello, Meadow Outdoor Hire. How can I help you today?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hi there. I'd like to hire some camping equipment for a weekend trip with two friends."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Of course. Let me take down a few details to start your booking. Could I have your full name, please?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes, it's Hannah Calder."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Could you spell your surname for me?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Sure. C, A, L, D, E, R. Calder."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Great, thank you. And what's the best phone number to reach you on?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's 07482 391504."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Let me read that back: 07482 391504. Lovely. Now, what sort of tent are you looking for?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Well, there are three of us, so a small dome tent would be too tight. Do you have something a bit roomier?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "We do. Our family tent sleeps four comfortably, with space for bags inside."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "The family tent sounds ideal. We'll go with that one."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "When would you like to collect it? Most weekend bookings pick up on Thursday evening."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "I'm working late on Thursday, so could I collect it on Friday instead?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Yes, Friday is completely fine. We're open from nine until six. Did you also need sleeping bags?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes, please. We'll need 3 sleeping bags. We already have sleeping mats of our own."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Noted. And would you like to add any extras? A lantern is already included free with the tent, and we also hire folding chairs and a portable gas stove."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "We won't bother with chairs, thanks, as we'll just bring blankets, but a stove would be really useful for making breakfast."
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "No problem, I'll add one to the order. So the total hire fee comes to £85 for the weekend, and we ask for a refundable deposit of £60."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "£60 deposit, okay. Can I pay that in cash when I arrive?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Sorry, for security reasons we don't take cash for deposits. You'll need to pay by card."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "That's fine, I'll bring mine. Oh, and where should I drop everything off on Monday?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Our main entrance is being repainted next week, so please bring the equipment round to the north entrance instead. There's a short-stay loading bay right outside."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "The north entrance. Got it. By the way, do you know if there's still space at Riverside Campsite?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "m1",
+      "text": "Actually, I heard they're already fully booked for this weekend. If you haven't reserved yet, I'd recommend Pinewood Campsite. It's about ten minutes further up the valley, and it's much quieter."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Pinewood Campsite. I'll call them straight away. Thanks for your help!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Meadow Outdoor Hire — Booking Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Customer name: Hannah ________",
+        "answer": [
+         "Calder"
+        ],
+        "explain": "Hannah spells her surname out letter by letter: C-A-L-D-E-R."
+       },
+       {
+        "n": 2,
+        "q": "Phone number: ________",
+        "answer": [
+         "07482 391504",
+         "07482391504"
+        ],
+        "explain": "The assistant repeats the number clearly: '07482 391504'."
+       },
+       {
+        "n": 3,
+        "q": "Tent type: ________ tent",
+        "answer": [
+         "family"
+        ],
+        "explain": "A small dome tent is too tight for three people, so Hannah chooses the 'family tent'."
+       },
+       {
+        "n": 4,
+        "q": "Collection day: ________",
+        "answer": [
+         "Friday"
+        ],
+        "explain": "Thursday is suggested first, but Hannah is working late and asks to collect on 'Friday'."
+       },
+       {
+        "n": 5,
+        "q": "Sleeping bags needed: ________",
+        "answer": [
+         "3"
+        ],
+        "explain": "She says 'We'll need 3 sleeping bags.' They already have sleeping mats."
+       },
+       {
+        "n": 6,
+        "q": "Extra item hired: portable gas ________",
+        "answer": [
+         "stove"
+        ],
+        "explain": "A lantern is included free and folding chairs are declined; she adds a 'stove'."
+       },
+       {
+        "n": 7,
+        "q": "Refundable deposit: £________",
+        "answer": [
+         "60"
+        ],
+        "explain": "£85 is the total hire fee; the refundable deposit is £60."
+       },
+       {
+        "n": 8,
+        "q": "Deposit payment method: ________",
+        "answer": [
+         "card"
+        ],
+        "explain": "The shop does not accept cash for deposits; customers must pay by 'card'."
+       },
+       {
+        "n": 9,
+        "q": "Monday return point: ________ entrance",
+        "answer": [
+         "north"
+        ],
+        "explain": "The main entrance is being repainted, so items must be returned to the 'north entrance'."
+       },
+       {
+        "n": 10,
+        "q": "Recommended campsite: ________ Campsite",
+        "answer": [
+         "Pinewood"
+        ],
+        "explain": "Riverside Campsite is fully booked; the assistant recommends 'Pinewood Campsite'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "An event organiser gives a recorded guide to visitors attending the Bayside Food and Craft Festival.",
+    "script": [
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "Hello and welcome to the Bayside Food and Craft Festival! I'm Claire, one of the event organisers, and I'd like to share a few practical details before you start exploring."
+     },
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "Regular visitors may remember that last year's festival took place inside the town hall because of bad weather. We also considered moving it to the central park this summer, but in the end we're thrilled to be back outdoors along the old harbour wall, right beside the boats."
+     },
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "If you're travelling by train today, please ignore any older leaflets mentioning a free shuttle bus — that service isn't running this year. You don't need to buy a combined ticket either, since festival entry is completely free. Simply leave the station through the front doors and follow the blue signs down to the water. It takes about ten minutes on foot."
+     },
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "A quick note about money: the cash machine near the main stage is currently out of order, so don't rely on getting notes there. Fortunately, that shouldn't be a problem because most stalls accept card payments, and as I said, entry itself doesn't cost anything."
+     },
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "We have plenty of activities running all afternoon. You can drop in freely to the live music concert and to the children's painting tent whenever you like. The only activity where you must reserve a place in advance is the bread-making workshop, as the ovens can only hold twelve people at a time. You can still check at the information desk to see if any afternoon slots are left."
+     },
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "Now let me briefly explain where everything is located across the festival site. Starting in Market Square, you'll find our craft makers selling local pottery — handmade bowls, mugs and plates produced right here in the county. Walking west towards the water, West Pier hosts the seafood barbecue, so follow your nose if you're feeling hungry for freshly grilled fish and prawns."
+     },
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "If you misplace a bag, a jacket or your sunglasses today, please go to the Customs House, which is serving as our lost property office. Just behind that building is Lighthouse Garden, a peaceful green corner where we've set up the acoustic music stage for quieter guitar and violin performances."
+     },
+     {
+      "sp": "Organiser",
+      "v": "f2",
+      "text": "For visitors who cycled here, there is secure bicycle parking right beside the North Gate, monitored by volunteers all day. Finally, if you enjoy dairy produce, don't miss the Salt Shed at the far end of the harbour, where local farms are running free cheese tasting sessions throughout the afternoon. First-aid volunteers are stationed beside the information desk, and you'll find water refill taps opposite the toilets. Have a wonderful day!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Where is this year's festival taking place?",
+        "options": [
+         "inside the town hall",
+         "along the old harbour wall",
+         "in the central park"
+        ],
+        "answer": "B",
+        "explain": "The town hall was last year and the central park was only considered; this year it is 'along the old harbour wall'."
+       },
+       {
+        "n": 12,
+        "q": "What should visitors who arrive by train do?",
+        "options": [
+         "Take the free shuttle bus.",
+         "Buy a combined entry ticket.",
+         "Follow the blue signs from the station."
+        ],
+        "answer": "C",
+        "explain": "The shuttle bus is not running and entry is free; visitors should 'follow the blue signs down to the water'."
+       },
+       {
+        "n": 13,
+        "q": "What does the organiser say about paying at the festival?",
+        "options": [
+         "Most stalls accept card payments.",
+         "There is a working cash machine near the stage.",
+         "Entry must be paid in cash."
+        ],
+        "answer": "A",
+        "explain": "The cash machine is out of order and entry is free, while 'most stalls accept card payments'."
+       },
+       {
+        "n": 14,
+        "q": "Which activity requires booking in advance?",
+        "options": [
+         "the live music concert",
+         "the bread-making workshop",
+         "the children's painting tent"
+        ],
+        "answer": "B",
+        "explain": "Only the 'bread-making workshop' must be reserved in advance because of limited oven space."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which attraction or facility is found in each area? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "cheese tasting"
+       },
+       {
+        "key": "B",
+        "text": "local pottery"
+       },
+       {
+        "key": "C",
+        "text": "acoustic music stage"
+       },
+       {
+        "key": "D",
+        "text": "seafood barbecue"
+       },
+       {
+        "key": "E",
+        "text": "lost property office"
+       },
+       {
+        "key": "F",
+        "text": "first-aid point"
+       },
+       {
+        "key": "G",
+        "text": "bicycle parking"
+       },
+       {
+        "key": "H",
+        "text": "free water refill station"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Market Square",
+        "answer": "B",
+        "explain": "Craft makers in Market Square are 'selling local pottery'."
+       },
+       {
+        "n": 16,
+        "q": "West Pier",
+        "answer": "D",
+        "explain": "'West Pier hosts the seafood barbecue'."
+       },
+       {
+        "n": 17,
+        "q": "Customs House",
+        "answer": "E",
+        "explain": "The Customs House is 'serving as our lost property office'."
+       },
+       {
+        "n": 18,
+        "q": "Lighthouse Garden",
+        "answer": "C",
+        "explain": "In Lighthouse Garden, 'we've set up the acoustic music stage'."
+       },
+       {
+        "n": 19,
+        "q": "North Gate",
+        "answer": "G",
+        "explain": "There is 'secure bicycle parking right beside the North Gate'."
+       },
+       {
+        "n": 20,
+        "q": "Salt Shed",
+        "answer": "A",
+        "explain": "At the Salt Shed, farms are running 'free cheese tasting sessions'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two geography students, Ben and Chloe, discuss their riverbank erosion project with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Ben, Chloe. How did the fieldwork along the River Lark go last week?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Pretty well overall, though we did run into a couple of unexpected problems on Saturday."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Yes, our measuring equipment held up fine in the drizzle, and nobody in the group fell ill, which was a relief. The main issue was that the water level was much higher than expected after Thursday's heavy rain."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Because of that, the footpath near Site 4 was flooded, so we couldn't reach that planned site at all. At least all the photographs we took at the other sites came out really sharp and clear."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good thinking not to take any risks near deep water. Remind me, why did you choose the River Lark in the first place? It's not the longest river around here, is it?"
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "No, it's quite short. And we knew you hadn't published any recent data on it either. Really, we picked it because there's a direct bus route straight to the valley, so it was easy for everyone to get there without a car."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "A very sensible practical reason. And what did your measurements show?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Well, just like the textbook predicted, tree roots clearly helped slow down the flow near the banks, and there weren't many pebbles around the slower bend. What really caught us off guard was that erosion was actually faster on the straight section than on the outer curve."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "We think that's partly because cattle have been walking down to drink there and wearing away the grass."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "That's a strong observation. Before you hand in the final report, you don't need to compare it with another river, and there's no time to arrange interviews with local farmers. What you should include, though, is a brief discussion of the weather conditions in the days before your measurements, so readers understand the high river level."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Good idea. And could we check the date for our group presentation? We had Tuesday morning written down, or was it moved?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Tuesday morning is the lab session for first-years, and the following Monday is a bank holiday. Your slot is next Thursday afternoon, at two o'clock in Room 204."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Thanks for clarifying! Now, about the draft sections we emailed you yesterday — what changes do we need to make?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Overall the writing style is already formal enough, and the page layout looks neat. Starting with the background section, your ideas are sound, but you need to add more references to published studies on soil erosion."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Okay, we'll find three or four extra journal articles."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Next, look closely at your data tables. One of the average flow rates looks far too high, so please check the calculations carefully before you build your final graphs."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Oh, good catch. What about our maps and diagrams?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "They're very clear visually, but a couple of river depth symbols don't match the key, so just check the labels. Finally, your executive summary is well written, yet it runs to nearly two pages. Try to shorten the text so it fits comfortably on one page."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did the students experience during their fieldwork?",
+        "options": [
+         "Their measuring equipment broke in the rain.",
+         "The water level was higher than expected.",
+         "One group member became ill.",
+         "They could not reach one of their planned sites.",
+         "Their photographs were not clear."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Chloe says the water level was 'much higher than expected', and Ben explains the flooded path meant they 'couldn't reach that planned site at all'. The equipment, health and photographs were all fine."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did Ben and Chloe choose the River Lark for their study?",
+        "options": [
+         "It is the longest river in the region.",
+         "Dr Patel had already studied it.",
+         "It was easy to reach by public transport."
+        ],
+        "answer": "C",
+        "explain": "Chloe says they picked it 'because there's a direct bus route straight to the valley, so it was easy for everyone to get there without a car'."
+       },
+       {
+        "n": 24,
+        "q": "What surprised the students most about their results?",
+        "options": [
+         "Erosion was faster on the straight section.",
+         "Tree roots helped slow down the water.",
+         "Very few pebbles were found near the bend."
+        ],
+        "answer": "A",
+        "explain": "Ben says 'What really caught us off guard was that erosion was actually faster on the straight section than on the outer curve.'"
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel advise them to include in the final report?",
+        "options": [
+         "a comparison with another river",
+         "interviews with local farmers",
+         "a short discussion of recent weather conditions"
+        ],
+        "answer": "C",
+        "explain": "Dr Patel rules out comparing rivers and interviewing farmers, and recommends 'a brief discussion of the weather conditions'."
+       },
+       {
+        "n": 26,
+        "q": "When will Ben and Chloe give their group presentation?",
+        "options": [
+         "next Thursday afternoon",
+         "next Tuesday morning",
+         "the following Monday"
+        ],
+        "answer": "A",
+        "explain": "Tuesday morning is for first-years and Monday is a bank holiday; their slot is 'next Thursday afternoon'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Patel say the students need to do for each part of their draft report? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "check the labels"
+       },
+       {
+        "key": "B",
+        "text": "shorten the text"
+       },
+       {
+        "key": "C",
+        "text": "add more references"
+       },
+       {
+        "key": "D",
+        "text": "change the layout"
+       },
+       {
+        "key": "E",
+        "text": "check the calculations"
+       },
+       {
+        "key": "F",
+        "text": "use a more formal style"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Background section",
+        "answer": "C",
+        "explain": "Dr Patel says 'you need to add more references to published studies'."
+       },
+       {
+        "n": 28,
+        "q": "Data tables",
+        "answer": "E",
+        "explain": "One average flow rate looks too high, so 'check the calculations carefully'."
+       },
+       {
+        "n": 29,
+        "q": "Maps and diagrams",
+        "answer": "A",
+        "explain": "Some depth symbols do not match the key, so 'just check the labels'."
+       },
+       {
+        "n": 30,
+        "q": "Executive summary",
+        "answer": "B",
+        "explain": "It runs to nearly two pages, so 'shorten the text so it fits comfortably on one page'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A university lecture on bioacoustics and how sound recording is used in wildlife conservation.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Welcome back, everyone. Today we're looking at a fast-growing field within ecology called bioacoustics — the study of sounds produced by living things and their environments. In conservation, listening carefully to a habitat can tell us far more than we might see during a brief daytime visit."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "For decades, recording wildlife in the field meant carrying heavy tape machines and large handheld microphones through difficult terrain. A scientist could only gather a few hours of audio before having to hike back out. Today, however, tiny automated devices can be attached to a tree and left alone for months at a time, powered by small solar panels or long-life batteries."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The applications are remarkably wide. In dense tropical rainforests, where visibility is often only a few metres, animals can be extremely hard to spot. By recording after sunset, ecologists can track populations of rare species such as tree frogs simply by counting their distinct evening calls."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Bioacoustics works underwater too. Sound travels much further in the ocean than light does, so researchers lower waterproof recorders to the seabed. These units monitor the songs of migrating whales, while also measuring how much low-frequency noise is created by passing ships, which can interfere with whale communication."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "In addition to counting wildlife, audio networks are increasingly used to protect threatened forests. In parts of Southeast Asia and South America, acoustic sensors listen continuously for sounds linked to illegal logging, especially the buzz of chainsaws. Once a suspicious sound is detected, the system sends an automatic alert to local forest rangers."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Of course, collecting continuous audio generates an enormous challenge: data overload. A single forest project can record thousands of hours of sound in a week, far too much for humans to listen to manually. To solve this, conservation groups now rely on specialised software that learns to recognise particular species and flags relevant clips automatically."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Even with good technology, there are practical limitations. Weather is a major issue: heavy rain or strong wind produces loud background noise that can easily mask quieter bird songs. Position matters too. Researchers have discovered that placing a recorder at the wrong height in the forest canopy can cause them to miss species that live higher up or closer to the ground."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Historically, the single biggest barrier for smaller conservation teams was the high cost of reliable recording units, which often ran into thousands of dollars each. Thankfully, open-source designs have reduced prices dramatically over the past few years. As the equipment has become cheaper and easier to operate, more projects now invite local residents and volunteers to help install units and swap memory cards. That combination of affordable tools and community involvement may prove crucial for protecting ecosystems over the coming decade."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Bioacoustics in Wildlife Conservation",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Early field studies used heavy tape machines and handheld ________.",
+        "answer": [
+         "microphones"
+        ],
+        "explain": "The lecturer mentions 'heavy tape machines and large handheld microphones'."
+       },
+       {
+        "n": 32,
+        "q": "Modern automated recorders can run on solar panels or long-life ________.",
+        "answer": [
+         "batteries"
+        ],
+        "explain": "They are 'powered by small solar panels or long-life batteries'."
+       },
+       {
+        "n": 33,
+        "q": "Rainforests: evening recordings help researchers count rare tree ________.",
+        "answer": [
+         "frogs"
+        ],
+        "explain": "Ecologists 'track populations of rare species such as tree frogs' by their calls."
+       },
+       {
+        "n": 34,
+        "q": "Oceans: underwater units monitor whales and noise from passing ________.",
+        "answer": [
+         "ships"
+        ],
+        "explain": "The units measure low-frequency noise 'created by passing ships'."
+       },
+       {
+        "n": 35,
+        "q": "Forest protection: sensors detect illegal logging by listening for ________.",
+        "answer": [
+         "chainsaws"
+        ],
+        "explain": "Acoustic sensors listen for 'the buzz of chainsaws'."
+       },
+       {
+        "n": 36,
+        "q": "Data analysis: conservation groups use specialised ________ to handle huge files.",
+        "answer": [
+         "software"
+        ],
+        "explain": "They 'rely on specialised software that learns to recognise particular species'."
+       },
+       {
+        "n": 37,
+        "q": "Weather limits: loud rain and strong ________ can mask animal sounds.",
+        "answer": [
+         "wind"
+        ],
+        "explain": "'heavy rain or strong wind produces loud background noise'."
+       },
+       {
+        "n": 38,
+        "q": "Placement: recorders must be set at the right ________ in the trees.",
+        "answer": [
+         "height"
+        ],
+        "explain": "'placing a recorder at the wrong height in the forest canopy' can miss species."
+       },
+       {
+        "n": 39,
+        "q": "Past barrier: the high ________ of equipment limited small teams.",
+        "answer": [
+         "cost"
+        ],
+        "explain": "The biggest barrier was 'the high cost of reliable recording units'."
+       },
+       {
+        "n": 40,
+        "q": "Future trend: local people and ________ increasingly help maintain recorders.",
+        "answer": [
+         "volunteers"
+        ],
+        "explain": "Projects invite 'local residents and volunteers to help install units'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Seeds in the ice: safeguarding the world's crops",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Over the past ten thousand years, farmers have gradually bred hundreds of thousands of local varieties of rice, wheat, maize and beans, each shaped to thrive in a particular valley, hillside or coastal plain. During the twentieth century, however, modern agriculture shifted sharply towards a narrow selection of uniform, high-yielding crops. Today, a surprisingly small number of plant varieties supply most of the calories eaten worldwide. While this uniformity has helped feed a growing global population, it also brings serious risk: when millions of fields share almost identical genetics, a single pest or disease can spread with devastating speed. History offers a stark warning. In the 1840s, a fungus swept across Ireland's genetically similar potato fields, destroying the main food source for millions of people and triggering a catastrophic famine."
+     },
+     {
+      "label": "",
+      "text": "To guard against such losses, scientists collect and store seeds from both traditional farm crops and their wild relatives. These wild plants rarely look impressive — they may produce tiny grains or bitter fruit — yet they often carry valuable genetic traits, such as resistance to extreme heat, salty soil or insect attacks. Plant breeders can later cross a hardy wild relative with a modern commercial crop to create tougher varieties suited to changing weather patterns."
+     },
+     {
+      "label": "",
+      "text": "Today there are more than 1,700 gene banks around the world holding millions of seed samples, and the most famous of them sits deep inside a frozen mountain on the Arctic island of Spitsbergen. Opened in 2008, the Svalbard Global Seed Vault does not replace national collections; instead, it functions as a safety backup. Countries deposit duplicate boxes of their seeds inside three vast underground chambers blasted into solid rock. Mechanical cooling keeps the air at minus 18 degrees Celsius, and even if the power supply failed completely, the surrounding permafrost would keep the vault cold for decades. Because of its strict security and remote location, the vault is never open to the general public, and staff unlock the heavy steel doors only a few times a year to receive new deliveries or carry out maintenance."
+     },
+     {
+      "label": "",
+      "text": "The value of such a backup became unmistakable in 2015. When a civil war damaged the International Center for Agricultural Research in the Dry Areas in Aleppo, Syria, scientists were unable to access or safely maintain their local collection. Using copies stored safely in Svalbard, they withdrew tens of thousands of wheat, barley and lentil samples and began rebuilding their gene bank in Lebanon and Morocco — the first large-scale withdrawal in the vault's history."
+     },
+     {
+      "label": "",
+      "text": "Still, freezing seeds is not a permanent solution on its own. Even in ideal cold storage, seeds slowly lose their ability to sprout over time. Gene bank staff must therefore take small samples out of storage every decade or so and test them for germination. Whenever the percentage of living seeds drops too low, the variety has to be planted out in a field or greenhouse so fresh seeds can be harvested and returned to the freezer."
+     },
+     {
+      "label": "",
+      "text": "Alongside giant international facilities, a quieter grassroots movement is growing in towns and villages: the community seed library. Often housed inside a public library or community hall, these small collections allow home gardeners and smallholder farmers to borrow seeds in spring, grow the plants, and return fresh seeds after harvest, completely free of charge. Because the crops are grown outdoors year after year, they continue to adapt naturally to the local soil and climate. Saving seeds in the ice preserves diversity for emergencies; growing them in back gardens keeps that diversity alive."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Modern agriculture grows thousands of different crop varieties in equal amounts.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 says modern agriculture shifted 'towards a narrow selection of uniform, high-yielding crops'."
+       },
+       {
+        "n": 2,
+        "q": "Wild relatives of crops may help farmers deal with harsh weather and insects.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 states they carry 'resistance to extreme heat, salty soil or insect attacks'."
+       },
+       {
+        "n": 3,
+        "q": "Countries must pay an annual fee to store duplicate seeds at Svalbard.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage explains how Svalbard operates, but never mentions storage fees."
+       },
+       {
+        "n": 4,
+        "q": "Seeds inside the Svalbard vault are normally kept at minus 18 degrees Celsius.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3 states 'Mechanical cooling keeps the air at minus 18 degrees Celsius'."
+       },
+       {
+        "n": 5,
+        "q": "Tourists are allowed to visit the underground chambers at Svalbard every summer.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3 states 'the vault is never open to the general public'."
+       },
+       {
+        "n": 6,
+        "q": "People can borrow seeds from community seed libraries without paying.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6 notes gardeners can borrow and return seeds 'completely free of charge'."
+       },
+       {
+        "n": 7,
+        "q": "Community seed libraries are more common in Europe than in Asia.",
+        "answer": "NOT GIVEN",
+        "explain": "No comparison between Europe and Asia appears in the passage."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "In the 1840s, a ________ destroyed most of Ireland's potato crop.",
+        "answer": [
+         "fungus"
+        ],
+        "explain": "Paragraph 1: 'In the 1840s, a fungus swept across Ireland's genetically similar potato fields'."
+       },
+       {
+        "n": 9,
+        "q": "If the electricity stopped working, the ________ around the Svalbard vault would keep it frozen.",
+        "answer": [
+         "permafrost"
+        ],
+        "explain": "Paragraph 3: 'the surrounding permafrost would keep the vault cold for decades'."
+       },
+       {
+        "n": 10,
+        "q": "Rather than replacing national gene banks, the Svalbard vault works as a ________.",
+        "answer": [
+         "safety backup"
+        ],
+        "explain": "Paragraph 3: 'it functions as a safety backup'."
+       },
+       {
+        "n": 11,
+        "q": "Researchers withdrew seeds in 2015 after a ________ damaged a collection in Syria.",
+        "answer": [
+         "civil war"
+        ],
+        "explain": "Paragraph 4: 'When a civil war damaged the International Center... in Aleppo, Syria'."
+       },
+       {
+        "n": 12,
+        "q": "Staff periodically remove stored seeds to test them for ________.",
+        "answer": [
+         "germination"
+        ],
+        "explain": "Paragraph 5: 'test them for germination'."
+       },
+       {
+        "n": 13,
+        "q": "Crops grown through seed libraries adjust naturally to local soil and ________.",
+        "answer": [
+         "climate"
+        ],
+        "explain": "Paragraph 6: 'continue to adapt naturally to the local soil and climate'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · The rise of repair cafés: fixing things together",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Every year, the world throws away tens of millions of tonnes of electrical appliances, clothing, bicycles and furniture. Much of this waste is not truly worn out; instead, a single broken switch, torn seam or dead battery makes an item seem cheaper to replace than to fix. Globally, electronic waste alone is rising faster than recycling capacity, filling landfill sites and releasing harmful metals into soil and groundwater. Making brand-new products also demands huge quantities of raw materials and energy, meaning that throwing away a repairable toaster carries a hidden environmental cost."
+     },
+     {
+      "label": "B",
+      "text": "In 2009, a former journalist named Martine Postma decided to challenge this throwaway habit in Amsterdam. She rented a neighbourhood space, put out coffee and tea, and invited local volunteers with practical skills — electricians, seamstresses, carpenters and bicycle mechanics — to help residents mend broken belongings free of charge. The event was an instant success. Crucially, a repair café is not a drop-off shop: visitors sit beside the volunteer, watch how the fault is found, and help with simple steps so they leave with both a working object and new confidence. From that single afternoon, the idea spread to more than 3,000 communities across Europe, North America, Asia and Australia."
+     },
+     {
+      "label": "C",
+      "text": "Yet volunteers regularly run into barriers that skill alone cannot solve. Over the past two decades, many manufacturers have designed products that are extremely hard to open or mend. Smartphones are often sealed with strong glue rather than screws; plastic cases on vacuum cleaners snap if forced apart; and some companies refuse to sell affordable spare parts or publish repair manuals for independent technicians. Critics call this 'planned obsolescence' — building items so that replacement becomes the default option once a minor fault occurs."
+     },
+     {
+      "label": "D",
+      "text": "Despite those frustrations, surveys of regular visitors suggest that the appeal of repair cafés goes well beyond saving money or protecting the planet. Many attendees describe a warm, welcoming atmosphere where generations mix easily: retired engineers pass on practical tricks to university students, and neighbours who have lived on the same street for years finally strike up a conversation over a broken lamp. Researchers who have studied community workshops conclude that these strengthened social ties are one of the main reasons both visitors and volunteers keep coming back month after month."
+     },
+     {
+      "label": "E",
+      "text": "Campaigners argue that volunteer enthusiasm must now be matched by firmer government action. In recent years, both the European Union and several states in the United States have introduced 'right to repair' rules. Under these laws, manufacturers of items such as washing machines, televisions and laptops must keep replacement parts available for up to ten years, use standard tools where possible, and provide clear repair instructions. The aim is to make fixing a normal, realistic choice again for ordinary consumers."
+     },
+     {
+      "label": "F",
+      "text": "Not everyone welcomed the rise of free community repair events at first. A few owners of small commercial repair shops worried that cafés might draw paying customers away from their businesses. In practice, however, relations between the two groups are often cooperative. Volunteers handle simple jobs that most people would never pay a professional to fix, and when a device needs specialist welding or expensive diagnostic testing, repair cafés routinely refer the owner to a trusted local shop. Rather than competing with professional tradespeople, many cafés help rebuild a culture that values their work."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "The scale of the waste problem"
+       },
+       {
+        "key": "ii",
+        "text": "How the movement began in Amsterdam"
+       },
+       {
+        "key": "iii",
+        "text": "Why people keep coming back"
+       },
+       {
+        "key": "iv",
+        "text": "Designing products that are hard to fix"
+       },
+       {
+        "key": "v",
+        "text": "New laws giving consumers a choice"
+       },
+       {
+        "key": "vi",
+        "text": "Balancing volunteer effort with business interests"
+       },
+       {
+        "key": "vii",
+        "text": "The high cost of shipping spare parts abroad"
+       },
+       {
+        "key": "viii",
+        "text": "University courses in repair skills"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A outlines the huge volume of discarded appliances and the environmental cost of throwaway habits."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B describes Martine Postma's first event in Amsterdam in 2009 and how the model works."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iv",
+        "explain": "Paragraph C focuses on glue, snapping cases, restricted spare parts and planned obsolescence."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iii",
+        "explain": "Paragraph D explains the social atmosphere and community ties that keep participants returning."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E discusses 'right to repair' laws introduced in the EU and US."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F examines the relationship between free volunteer cafés and commercial repair shops."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What happens when someone brings a broken item to a repair café?",
+        "options": [
+         "They leave it overnight for a technician to fix.",
+         "They sit with a volunteer and take part in the repair.",
+         "They pay a small fee to buy replacement parts online.",
+         "They attend a formal lecture before using the tools."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B states: 'visitors sit beside the volunteer, watch how the fault is found, and help with simple steps'."
+       },
+       {
+        "n": 21,
+        "q": "What problem do volunteers face with many modern products?",
+        "options": [
+         "They are usually made of dangerous materials.",
+         "They do not last long enough to reach a café.",
+         "Customers rarely remember how to operate them.",
+         "Manufacturers make them difficult to open and repair."
+        ],
+        "answer": "D",
+        "explain": "Paragraph C describes devices sealed with glue, fragile plastic cases and unavailable spare parts or manuals."
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph D, why do repair cafés remain popular with regulars?",
+        "options": [
+         "They build social connections as well as fixing objects.",
+         "They offer free meals to local university students.",
+         "They are cheaper than buying second-hand items online.",
+         "They allow retired engineers to earn extra income."
+        ],
+        "answer": "A",
+        "explain": "Researchers conclude that 'strengthened social ties are one of the main reasons both visitors and volunteers keep coming back'."
+       },
+       {
+        "n": 23,
+        "q": "What does paragraph F say about small commercial repair shops?",
+        "options": [
+         "Most of them have closed since repair cafés opened.",
+         "They supply volunteers with free tools every month.",
+         "Repair cafés often send more complicated jobs to them.",
+         "They refuse to accept customers referred by volunteers."
+        ],
+        "answer": "C",
+        "explain": "Paragraph F says when specialist work is needed, 'repair cafés routinely refer the owner to a trusted local shop'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Although repair cafés reduce waste and strengthen community **(24)**, volunteers are often blocked when manufacturers restrict access to manuals and spare **(25)**. Campaigners therefore argue that governments need to pass clearer **(26)** so that repairing becomes a practical choice.",
+      "options": [
+       {
+        "key": "A",
+        "text": "rules"
+       },
+       {
+        "key": "B",
+        "text": "ties"
+       },
+       {
+        "key": "C",
+        "text": "parts"
+       },
+       {
+        "key": "D",
+        "text": "profits"
+       },
+       {
+        "key": "E",
+        "text": "tools"
+       },
+       {
+        "key": "F",
+        "text": "prices"
+       },
+       {
+        "key": "G",
+        "text": "skills"
+       },
+       {
+        "key": "H",
+        "text": "brands"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "B",
+        "explain": "Paragraph D mentions 'strengthened social ties'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "C",
+        "explain": "Paragraph C says companies 'refuse to sell affordable spare parts'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "A",
+        "explain": "Paragraph E refers to 'right to repair' rules and laws."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Colour words and the eye: does language shape what we see?",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Walk into a paint shop in London and you may be offered forty names for shades of blue, yet English itself only acquired the word 'orange' in the sixteenth century, after the fruit arrived from Asia. Before that, people simply spoke of 'yellow-red'. Facts like these raise an old and fascinating question: if different languages carve up the rainbow in different ways, do speakers of those languages actually see different colours? In the past, commentators often exaggerated the answer, claiming that a person without a word for blue would literally be blind to the sky. Careful research suggests the truth is subtler — and more interesting."
+     },
+     {
+      "label": "",
+      "text": "In the first half of the twentieth century, the American linguist Benjamin Lee Whorf famously argued that the vocabulary and grammar of a person's native language powerfully shape how that speaker thinks about reality. His strong claims inspired decades of lively argument, though in 1969 two researchers at the University of California, Brent Berlin and Paul Kay, pushed back sharply. Comparing colour terms across nearly one hundred languages, they argued that naming is far from random. Languages with only two basic colour words almost always divide the world into dark and light; those with three add red; and later words generally appear in a fairly predictable sequence, reflecting features shared by human eyes and brains everywhere."
+     },
+     {
+      "label": "",
+      "text": "For a time, Berlin and Kay's universal view seemed to settle the matter. Yet psychologists soon discovered clever ways to test whether language still nudges perception in subtle situations. In 2007, Lera Boroditsky and her colleagues studied speakers of Russian, a language that treats light blue ('goluboy') and dark blue ('siniy') as two completely separate basic colours, much as English separates red and pink. Volunteers viewed three blue squares on a screen and had to match the odd one out as quickly as possible. When the squares fell on opposite sides of the Russian word boundary, Russian speakers responded significantly faster than when all three fell inside the same word category. English speakers showed no such speed boost."
+     },
+     {
+      "label": "",
+      "text": "Crucially, however, Boroditsky's team added a clever twist: they asked participants to repeat a list of digits aloud while sorting the colours. Because that verbal task occupied the brain's language areas, the Russian advantage completely vanished. In my view, this is one of the strongest pieces of evidence in the whole debate. It shows that language does not rewire the human retina; rather, words act like mental labels that guide attention and quick decision-making in real time."
+     },
+     {
+      "label": "",
+      "text": "Cross-cultural memory experiments tell a similar story. Working with speakers of Berinmo in Papua New Guinea, the psychologist Jules Davidoff found that participants remembered and sorted colours more accurately along the boundaries of their own language's terms than along English boundaries. Likewise, in studies of the Himba people in Namibia — who group some shades of blue and green together while using separate everyday names for subtle shades of green — English observers are often surprised by how effortlessly Himba participants spot tiny differences among leafy greens that look almost identical to outsiders."
+     },
+     {
+      "label": "",
+      "text": "Modern researchers increasingly avoid taking extreme sides. Terry Regier, who has analysed large global datasets using computer models, proposes that colour systems emerge from both shared visual biology and practical communication needs: languages create categories that help speakers talk efficiently about the things that matter most in their environment. Language, then, does not build a prison around our eyes. What it does do is hand us a set of habits — deciding which shades we group together, which boundaries we react to quickly, and which subtle differences we are most likely to remember."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Earlier writers often overstated how strongly language affects colour vision.",
+        "answer": "YES",
+        "explain": "Paragraph 1 states 'commentators often exaggerated the answer', suggesting people without a word for blue would be blind to the sky."
+       },
+       {
+        "n": 28,
+        "q": "Berlin and Kay believed languages invent colour words in a completely random order.",
+        "answer": "NO",
+        "explain": "Paragraph 2 says they argued that 'naming is far from random' and follows 'a fairly predictable sequence'."
+       },
+       {
+        "n": 29,
+        "q": "Russian speakers recognise shades of blue more accurately in dim light than English speakers.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses a screen-matching speed task, never dim lighting conditions."
+       },
+       {
+        "n": 30,
+        "q": "The writer believes colour words influence attention and memory more than the physical eye.",
+        "answer": "YES",
+        "explain": "Paragraph 4 says language 'does not rewire the human retina; rather, words act like mental labels that guide attention'."
+       },
+       {
+        "n": 31,
+        "q": "The evidence proves that learning another language permanently changes the human retina.",
+        "answer": "NO",
+        "explain": "The writer explicitly states the opposite in Paragraph 4: 'language does not rewire the human retina'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct researcher(s), A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Brent Berlin and Paul Kay"
+       },
+       {
+        "key": "B",
+        "text": "Benjamin Lee Whorf"
+       },
+       {
+        "key": "C",
+        "text": "Lera Boroditsky and colleagues"
+       },
+       {
+        "key": "D",
+        "text": "Jules Davidoff"
+       },
+       {
+        "key": "E",
+        "text": "Terry Regier"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "proposed that basic colour words tend to appear in a predictable sequence",
+        "answer": "A",
+        "explain": "Paragraph 2: Berlin and Kay found colour words 'generally appear in a fairly predictable sequence'."
+       },
+       {
+        "n": 33,
+        "q": "argued that a language's grammar and vocabulary strongly shape thought",
+        "answer": "B",
+        "explain": "Paragraph 2: Whorf 'famously argued that the vocabulary and grammar of a person's native language powerfully shape how that speaker thinks'."
+       },
+       {
+        "n": 34,
+        "q": "showed that Russian speakers matched blues faster across a language boundary",
+        "answer": "C",
+        "explain": "Paragraph 3: Boroditsky and her colleagues conducted the 2007 Russian blue squares experiment."
+       },
+       {
+        "n": 35,
+        "q": "studied colour sorting and memory among Berinmo speakers",
+        "answer": "D",
+        "explain": "Paragraph 5: Jules Davidoff worked 'with speakers of Berinmo in Papua New Guinea'."
+       },
+       {
+        "n": 36,
+        "q": "suggested colour categories reflect both biology and communication needs",
+        "answer": "E",
+        "explain": "Paragraph 6: Terry Regier proposes they 'emerge from both shared visual biology and practical communication needs'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why does the writer mention the word 'orange' in the first paragraph?",
+        "options": [
+         "To prove that modern English has too many colour words.",
+         "To explain why Asian fruit became popular in Europe.",
+         "To show that colour words never change over time.",
+         "To show that a common colour name entered English relatively recently."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 1 explains English 'only acquired the word \"orange\" in the sixteenth century', showing how colour vocabularies evolve."
+       },
+       {
+        "n": 38,
+        "q": "What happened when Russian speakers repeated numbers aloud during the 2007 study?",
+        "options": [
+         "Their speed advantage between light and dark blue disappeared.",
+         "They became even faster at spotting matching shades.",
+         "English speakers began to outperform them.",
+         "They could no longer tell blue squares from green ones."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'Because that verbal task occupied the brain's language areas, the Russian advantage completely vanished.'"
+       },
+       {
+        "n": 39,
+        "q": "Why are English observers often surprised by Himba participants in colour studies?",
+        "options": [
+         "Himba speakers cannot see shades of red or yellow.",
+         "Himba speakers easily distinguish greens that look very similar to outsiders.",
+         "Himba speakers use exactly the same blue terms as Russian speakers.",
+         "Himba speakers refuse to use names when sorting colours."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 5 notes English observers are surprised by 'how effortlessly Himba participants spot tiny differences among leafy greens'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the final paragraph?",
+        "options": [
+         "Biology has no influence on how humans name colours.",
+         "Different cultures literally see different rainbows.",
+         "Language guides how we group, react to and remember colours.",
+         "Computer models will soon replace colour experiments with people."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 concludes language hands us habits that decide 'which shades we group together, which boundaries we react to quickly, and which subtle differences we are most likely to remember'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the average monthly attendance (in thousands) at three public sports facilities in a town over one year.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Monthly attendance at public sports facilities (thousands)",
+     "unit": "thousand",
+     "labels": [
+      "Jan",
+      "Mar",
+      "May",
+      "Jul",
+      "Sep",
+      "Nov"
+     ],
+     "series": [
+      {
+       "name": "Swimming pool",
+       "values": [
+        18,
+        22,
+        34,
+        46,
+        32,
+        20
+       ]
+      },
+      {
+       "name": "Fitness gym",
+       "values": [
+        38,
+        34,
+        30,
+        27,
+        33,
+        36
+       ]
+      },
+      {
+       "name": "Tennis courts",
+       "values": [
+        8,
+        12,
+        20,
+        28,
+        21,
+        10
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the title and units.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề và đơn vị tính."
+     },
+     {
+      "en": "Overview: swimming pool and tennis courts peaked sharply in July, whereas fitness gym attendance followed the opposite pattern.",
+      "vi": "Tổng quan: hồ bơi và sân tennis đạt đỉnh mạnh vào tháng 7, trong khi phòng gym đi theo xu hướng ngược lại."
+     },
+     {
+      "en": "Body 1: swimming pool and tennis courts — seasonal rise to July peak, then fall to November.",
+      "vi": "Thân bài 1: hồ bơi và sân tennis — tăng theo mùa lên đỉnh tháng 7 rồi giảm về tháng 11."
+     },
+     {
+      "en": "Body 2: fitness gym — highest in winter months, lowest in July when outdoor/pool use overtook it.",
+      "vi": "Thân bài 2: phòng gym — cao nhất vào mùa lạnh, thấp nhất vào tháng 7 khi hồ bơi và sân tennis vượt lên."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The line graph illustrates the average number of visitors per month, measured in thousands, to three public sports facilities — a swimming pool, a fitness gym and tennis courts — in a town during a single year.\n\nOverall, attendance at the swimming pool and the tennis courts followed a very similar seasonal pattern, peaking sharply in mid-summer before falling back in autumn. In contrast, the fitness gym showed the opposite trend, attracting its largest crowds in the colder months and dropping to its lowest point in July.\n\nAt the start of the year in January, 18,000 people used the swimming pool and only 8,000 used the tennis courts. Both facilities saw steady increases through spring, rising sharply to peaks of 46,000 and 28,000 respectively in July. Thereafter, numbers declined steeply, returning to 20,000 for the pool and 10,000 for the tennis courts by November.\n\nThe fitness gym began as by far the busiest venue in January, with 38,000 visits. Attendance then fell gradually to a low of 27,000 in July, making it briefly less popular than both the pool and the tennis courts. From September onwards, however, gym membership use recovered strongly to reach 36,000 in November.",
+    "notes": {
+     "en": "Clear overview highlighting the contrasting seasonal trends with no raw numbers; data grouped logically by pattern; accurate comparisons (*by far the busiest, less popular than both*); varied trend vocabulary; about 195 words.",
+     "vi": "Có đoạn tổng quan rõ ràng, nêu nổi bật hai xu hướng theo mùa đối lập mà không nhồi số liệu; dữ liệu nhóm hợp lý theo quy luật; so sánh chính xác (*by far the busiest, less popular than both*); từ vựng mô tả xu hướng đa dạng; khoảng 195 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people think that zoos are cruel and should be closed down, while others believe that zoos play an important role in protecting endangered animals and educating the public.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both sides + clear position (traditional zoos should be phased out or reformed into conservation-focused wildlife sanctuaries).",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm + lập trường rõ ràng (nên cải tổ các sở thú truyền thống thành khu bảo tồn tập trung vào bảo vệ động vật)."
+     },
+     {
+      "en": "Body 1: reasons against zoos — restricted space, stress/unnatural behaviour, entertainment over welfare.",
+      "vi": "Thân bài 1: lý lẽ phản đối sở thú — không gian hạn chế, căng thẳng/hành vi không tự nhiên, đặt giải trí trên phúc lợi động vật."
+     },
+     {
+      "en": "Body 2: reasons supporting zoos — breeding programmes for endangered species, veterinary research, raising public awareness especially among children.",
+      "vi": "Thân bài 2: lý lẽ ủng hộ sở thú — chương trình nhân giống loài nguy cấp, nghiên cứu thú y, nâng cao nhận thức cộng đồng đặc biệt là trẻ em."
+     },
+     {
+      "en": "Conclusion: balance both views — keep and fund well-run conservation parks while closing poor-quality zoos.",
+      "vi": "Kết bài: cân bằng hai quan điểm — giữ và đầu tư các trung tâm bảo tồn đạt chuẩn, đồng thời đóng cửa những sở thú kém chất lượng."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Whether zoos deserve a place in the modern world has long divided public opinion. While critics argue that keeping wild animals in captivity is cruel and ethically wrong, supporters maintain that well-managed zoos are essential for conservation and education. In my view, poorly run zoos created purely for entertainment should be closed, but modern institutions that genuinely prioritise animal welfare and conservation still have an important role to play.\n\nThose who oppose zoos make a compelling moral argument. Wild species such as elephants, bears and large cats normally travel vast distances every day to hunt, forage and socialise. When confined to small enclosures, they often display signs of boredom and stress, including pacing repeatedly along fences. Opponents also point out that many older zoos focus more on attracting ticket-paying tourists than on recreating natural habitats, and argue that documentaries and virtual technology now allow people to learn about wildlife without depriving animals of their freedom.\n\nOn the other hand, supporters highlight the practical benefits that responsible zoos provide. As deforestation and climate change destroy natural habitats, breeding programmes have helped pull several endangered species back from the brink of extinction. In addition, veterinary research carried out in zoos improves medical care for animals both in captivity and in the wild. There is also an educational dimension: seeing a living tiger or sea turtle in person often creates a far stronger emotional connection for children than watching one on a screen, potentially inspiring future support for environmental protection.\n\nIn conclusion, the debate should not treat all zoos as identical. Rather than closing every facility indiscriminately, governments should enforce strict welfare standards, shut down venues that treat animals as mere attractions, and redirect funding towards spacious wildlife sanctuaries and genuine conservation programmes.",
+    "notes": {
+     "en": "Discusses both views fairly in separate body paragraphs and maintains a nuanced, consistent position throughout; strong topic sentences; natural cohesive devices; precise vocabulary (*confined to small enclosures, pull back from the brink of extinction, indiscriminately*); varied complex sentences; about 295 words.",
+     "vi": "Phân tích công bằng cả hai quan điểm trong hai đoạn thân bài riêng biệt và giữ vững lập trường tinh tế, nhất quán; câu chủ đề rõ ràng; liên kết tự nhiên; từ vựng chính xác (*confined to small enclosures, pull back from the brink of extinction, indiscriminately*); câu phức đa dạng; khoảng 295 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Where are you from?",
+      "model": "I'm from Da Nang, a coastal city in central Vietnam. It's famous for its long sandy beaches, relaxed pace of life, and friendly local atmosphere."
+     },
+     {
+      "q": "What do you like most about living in your hometown?",
+      "model": "Probably how easy it is to reach nature. In less than fifteen minutes you can drive from the city centre to the sea or up into the green hills nearby."
+     },
+     {
+      "q": "Do you enjoy cooking?",
+      "model": "Yes, I really enjoy it, especially on weekends when I'm not rushed. I'm definitely not a professional chef, though — I mostly stick to simple Vietnamese dishes that my mum taught me."
+     },
+     {
+      "q": "Do you prefer eating at home or in restaurants?",
+      "model": "Most days I prefer eating at home because it's healthier and much cheaper. That said, eating out once a week with friends is a great way to try new food and catch up."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful object you borrowed from someone.",
+     "points": [
+      "what the object was",
+      "who you borrowed it from",
+      "why you needed it"
+     ],
+     "final": "and explain how you felt about borrowing it.",
+     "model": "I'd like to talk about a digital camera that I borrowed from my older cousin, Minh, about six months ago.\n\nIt was a proper mirrorless camera with a really good lens, definitely much better than the camera on my phone. At the time, my university club was organising a photography exhibition about traditional crafts in our town, and my task was to take portraits of local woodcarvers and potters working in their shops.\n\nI needed something that could perform well in dim indoor lighting, and I simply couldn't afford to buy a camera like that just for one project. Minh uses his camera for weekend trips, so I asked him nervously if I could borrow it for four days. To my surprise, he agreed immediately and even gave me a quick ten-minute lesson on adjusting the focus and light settings.\n\nTo be honest, I felt a mixture of gratitude and anxiety while I had it. I was thrilled with how crisp my photos turned out, and our exhibition went really well. At the same time, I was constantly careful not to drop it or leave it anywhere, because it was quite expensive. Returning it without a single scratch was a huge relief!"
+    },
+    "questions": [
+     {
+      "q": "Do you often lend things to other people?",
+      "model": "Yes, quite often, as long as it's someone I trust. I regularly swap books or lend chargers to classmates, though I'm a little more careful with expensive electronics."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do you think people sometimes prefer buying an item instead of borrowing it?",
+      "model": "Mostly for convenience and freedom. When you own something, you can use it whenever you like without arranging pick-up times or worrying about accidentally damaging another person's property. On top of that, people often feel a bit awkward asking favours, even from close friends."
+     },
+     {
+      "q": "Are tool libraries and sharing apps a good idea for modern cities?",
+      "model": "I think they're a fantastic idea, particularly for things people only use once or twice a year, like electric drills, ladders or camping gear. Sharing reduces both household clutter and manufacturing waste. The main challenge is maintaining the items properly so they stay safe and reliable for the next borrower."
+     },
+     {
+      "q": "How do you think people's attitudes towards owning things have changed in recent years?",
+      "model": "Younger generations seem much more open to renting or subscribing instead of owning outright — whether that's bicycles, software or even formal clothes for a wedding. Living in smaller city apartments has certainly encouraged that shift, although some older people still strongly value the security of owning things permanently."
+     }
+    ]
+   }
+  ]
+ }
+}

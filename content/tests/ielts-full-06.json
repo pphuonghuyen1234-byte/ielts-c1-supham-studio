@@ -1,0 +1,1499 @@
+{
+ "id": "ielts-full-06",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 06",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones a holiday park to book a family cabin for a weekend break.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good afternoon, Willowbrook Holiday Park. Claire speaking. How can I help you?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Hello. I'd like to book one of your family cabins for a short break next month, if you have anything free."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Of course. Let me take a few details for the booking form first. Could I have your full name, please?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "It's Mark Alderton."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Could you spell your surname for me?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Yes, it's A, L, D, E, R, T, O, N. Alderton."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thank you, Mr Alderton. And your home address?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "It's 19 Fernhill Avenue. That's F, E, R, N, H, I, double L. Fernhill."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "And your postcode?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "CB4 9PL."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Great. Now, which type of cabin were you hoping for? We have Oak Cabins and Pine Cabins."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "We stayed in an Oak Cabin a few years ago and loved it, so we'd prefer that one if possible."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Let me check… I'm afraid all the Oak Cabins are fully booked until May. We do have a Pine Cabin available, though, and it's the same size with a nice view of the trees."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "That sounds lovely. I'll take the Pine Cabin then."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "And when would you like to arrive?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "We were thinking of late March at first, but my wife has to work that weekend, so we'd like to come from the eighteenth of April instead."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "The eighteenth of April… yes, that's available. How many nights?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Just three nights, please. We'll check out on the Monday morning."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Let me give you the price. The normal weekend rate is £280, but because you're booking before the end of the month, you get our early-booking rate, which brings the total cost to £240."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Oh, that's great news. Do I need to pay it all today?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "No, just a deposit of £60 to hold the booking, and you pay the rest when you arrive."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "And what do we need to bring with us?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "All bedding and kitchen equipment are already inside the cabin, so you don't need to worry about sheets or pillows. Please bring your own towels, though, as we don't provide those."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Fine, I'll make a note of that. Oh, are there any activities on the site? My children love being on the water."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Yes, you can hire kayaks by the lake every day from nine until five. Life jackets are included in the hire fee."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "They'll be thrilled. Thanks very much for your help."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "You're welcome. I'll send a confirmation email shortly."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Willowbrook Holiday Park — Booking form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Mark ________",
+        "answer": [
+         "Alderton"
+        ],
+        "explain": "The surname is spelled letter by letter: A-L-D-E-R-T-O-N."
+       },
+       {
+        "n": 2,
+        "q": "Address: 19 ________ Avenue",
+        "answer": [
+         "Fernhill"
+        ],
+        "explain": "Mark spells the street name: F-E-R-N-H-I-double L."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "CB4 9PL",
+         "CB49PL"
+        ],
+        "explain": "Mark states the postcode clearly as 'CB4 9PL'."
+       },
+       {
+        "n": 4,
+        "q": "Cabin type: ________ Cabin",
+        "answer": [
+         "Pine"
+        ],
+        "explain": "Oak Cabins are fully booked until May, so Mark books a Pine Cabin."
+       },
+       {
+        "n": 5,
+        "q": "Arrival date: 18th ________",
+        "answer": [
+         "April"
+        ],
+        "explain": "Late March is a distractor; his wife has to work then, so they arrive on the 18th of April."
+       },
+       {
+        "n": 6,
+        "q": "Number of nights: ________",
+        "answer": [
+         "three",
+         "3"
+        ],
+        "explain": "Mark asks for 'Just three nights, please'."
+       },
+       {
+        "n": 7,
+        "q": "Total cost: £________",
+        "answer": [
+         "240"
+        ],
+        "explain": "£280 is the normal weekend rate, but the early-booking total cost is £240."
+       },
+       {
+        "n": 8,
+        "q": "Deposit required: £________",
+        "answer": [
+         "60"
+        ],
+        "explain": "The receptionist says 'just a deposit of £60 to hold the booking'."
+       },
+       {
+        "n": 9,
+        "q": "Guests must bring: their own ________",
+        "answer": [
+         "towels"
+        ],
+        "explain": "Bedding and kitchen equipment are provided; guests need to bring their own towels."
+       },
+       {
+        "n": 10,
+        "q": "Equipment available to hire: ________",
+        "answer": [
+         "kayaks"
+        ],
+        "explain": "The receptionist mentions that guests 'can hire kayaks by the lake'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A manager welcomes a group of visitors to Meadowbrook Heritage Farm.",
+    "script": [
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Hello everyone, and welcome to Meadowbrook Heritage Farm. I'm David, the site manager, and I'd like to give you a quick introduction before you start exploring."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Some local guidebooks claim this land was once a horse-riding centre, and a few older residents remember the quarry next door. Our site itself, however, operated as a dairy farm for over a hundred years before closing in 1995. Ten years later, a community trust bought it and turned it into the heritage attraction you see today."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "If you're thinking of visiting again, we're open throughout the year except on Mondays, when we carry out maintenance and give the animals a quiet day. Tickets can be bought online or at the entrance, and parking is free for all visitors, so there's no need to buy a display ticket for your car."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "For families with younger children, we used to run tractor rides around the fields, though those are suspended this month while the path is repaired. Instead, we've added a daily bread-making workshop in the bakery corner, which is proving really popular. Pony grooming is also available, but only at weekends."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "One highlight you shouldn't miss is our sheepdog demonstration. People often gather in the paddock right after opening, hoping to catch it first thing, or just before lunch. In fact, the dogs only come out in the afternoon, at two o'clock, so make sure you're back near the main arena by then."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Now, let me point out a few key spots on your map. Just behind me is the Old Barn. Inside, you'll find a collection of pottery and craft displays made by local artists. Next to it is the Courtyard, which is a sheltered square where you can sit down at the tea room for hot drinks and homemade cakes."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "If you walk past the duck pond, you'll reach East Field. That's where our orchard is located, with over thirty rare varieties of apple trees planted by our volunteers. Beyond the orchard, the River Path runs along the water, and halfway down there's a quiet wildlife viewing point where herons and kingfishers are often spotted."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Heading back towards the entrance, don't forget the Stables. We no longer keep horses there, because we converted the building into an exhibition of old farm machinery, including a restored 1920s plough. Oh, and if anyone cycled here today, the bicycle racks are right by the North Gate. The gift shop is inside the main ticket office, and the picnic shelter is down in the South Meadow if you brought your own lunch."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What was Meadowbrook Heritage Farm used for before 1995?",
+        "options": [
+         "a horse-riding centre",
+         "a dairy farm",
+         "a stone quarry"
+        ],
+        "answer": "B",
+        "explain": "David says the site 'operated as a dairy farm for over a hundred years before closing in 1995'. The other two are mentioned as distractors."
+       },
+       {
+        "n": 12,
+        "q": "What information does David give about visiting arrangements?",
+        "options": [
+         "Car parking does not cost anything.",
+         "The farm stays open every day of the week.",
+         "Tickets must be booked online in advance."
+        ],
+        "answer": "A",
+        "explain": "'parking is free for all visitors'. The farm is closed on Mondays, and tickets can also be bought at the entrance."
+       },
+       {
+        "n": 13,
+        "q": "Which activity for children is running every day this month?",
+        "options": [
+         "tractor rides",
+         "pony grooming",
+         "a bread-making workshop"
+        ],
+        "answer": "C",
+        "explain": "Tractor rides are suspended and pony grooming is only at weekends, while the 'daily bread-making workshop' runs every day."
+       },
+       {
+        "n": 14,
+        "q": "When does the sheepdog demonstration take place?",
+        "options": [
+         "just before lunch",
+         "in the afternoon",
+         "shortly after opening"
+        ],
+        "answer": "B",
+        "explain": "'the dogs only come out in the afternoon, at two o'clock'. The other times are distractors."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature is located at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a tea room"
+       },
+       {
+        "key": "B",
+        "text": "a gift shop"
+       },
+       {
+        "key": "C",
+        "text": "an exhibition of old farm machinery"
+       },
+       {
+        "key": "D",
+        "text": "pottery and craft displays"
+       },
+       {
+        "key": "E",
+        "text": "bicycle racks"
+       },
+       {
+        "key": "F",
+        "text": "a wildlife viewing point"
+       },
+       {
+        "key": "G",
+        "text": "an orchard with rare apple trees"
+       },
+       {
+        "key": "H",
+        "text": "a picnic shelter"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Old Barn",
+        "answer": "D",
+        "explain": "Inside the Old Barn there is 'a collection of pottery and craft displays'."
+       },
+       {
+        "n": 16,
+        "q": "Courtyard",
+        "answer": "A",
+        "explain": "In the Courtyard 'you can sit down at the tea room'."
+       },
+       {
+        "n": 17,
+        "q": "East Field",
+        "answer": "G",
+        "explain": "East Field is where the 'orchard is located, with over thirty rare varieties of apple trees'."
+       },
+       {
+        "n": 18,
+        "q": "River Path",
+        "answer": "F",
+        "explain": "Halfway down the River Path is 'a quiet wildlife viewing point'."
+       },
+       {
+        "n": 19,
+        "q": "Stables",
+        "answer": "C",
+        "explain": "The Stables were converted into 'an exhibition of old farm machinery'."
+       },
+       {
+        "n": 20,
+        "q": "North Gate",
+        "answer": "E",
+        "explain": "'the bicycle racks are right by the North Gate'. The gift shop is at the ticket office and the picnic shelter is in the South Meadow."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two business students, Ben and Priya, discuss their case study presentation on a local bakery with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "So, Ben and Priya, you've been preparing your case study on Cornerstone Bakery. How did the interview with the owner go?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Really well, thanks. We actually picked the bakery because it's been trading for over forty years in the same street, even though three chain cafés opened nearby. We wanted to see how an independent business survives that kind of competition."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "A friend of mine works there, which helped us get the interview, though that wasn't the main reason we selected it."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Was there anything unexpected in what the owner told you?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Definitely. I knew bakers got up early, of course, but I had no idea the morning shift starts at three o'clock every single day. That really shocked me."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "And I assumed nearly all their income came from walk-in shoppers. In fact, over half of their sales actually come from supplying local cafés and restaurants. We hadn't expected that at all."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "On the other hand, the size of the staff was about what we guessed — around twelve people — and their social media spending is very low, just like we predicted. They didn't have any plans to change their logo either."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Interesting. And what did the owner say is the biggest challenge they face right now?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Surprisingly, it's not finding customers or keeping up with trends. It's the rising cost of ingredients, especially butter and flour. Energy bills were up too, of course, but ingredients are what's really squeezing their profit."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Right. That's a strong focus for your analysis. How are you splitting up the remaining tasks before Thursday's presentation?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Priya's going to finish the slide design tomorrow, since she's much better at graphics than I am. I'm going to contact the owner again to double-check a couple of delivery figures before we include them."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "And then we'll practise the whole talk together on Wednesday evening."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Good plan. Now, looking at your draft slides. Your background slide has far too much text — remember the audience won't read full paragraphs while you're speaking, so cut it down to a few short bullet points."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Fair enough. What about the financial data?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "That's actually very well organised. The bar chart makes the trend immediately clear, so don't change it."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "I was a bit worried about our customer survey section."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Yes, you only questioned fifteen customers, which is really too small to draw firm conclusions. You should try to collect responses from a larger group, or at least clearly state that limitation."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And our future recommendations at the end?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "They're creative ideas, like starting a delivery subscription, but you haven't estimated how much they would cost to set up. Add a brief note on the likely expenses. Oh, and in your conclusion, make sure you link the bakery's story back to the wider theory we covered in week four, so the talk feels properly academic."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO facts about the bakery surprised the students?",
+        "options": [
+         "how many staff work there",
+         "how early the morning shift begins",
+         "how much money is spent on social media",
+         "what share of sales comes from local cafés",
+         "the owner's plans to redesign the logo"
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Ben was shocked that the shift starts at 3 a.m. (B), and Priya did not expect over half of sales to come from supplying local cafés and restaurants (D). Staff size and social media matched their guesses, and there were no logo plans."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did Ben and Priya choose Cornerstone Bakery for their case study?",
+        "options": [
+         "It had survived competition from chain cafés.",
+         "It had recently won a business award.",
+         "Ben's friend recommended the owner."
+        ],
+        "answer": "A",
+        "explain": "Priya explains they wanted to see how an independent business survived when three chain cafés opened nearby."
+       },
+       {
+        "n": 24,
+        "q": "What is currently the bakery's biggest challenge?",
+        "options": [
+         "attracting younger customers",
+         "finding reliable delivery drivers",
+         "the increasing price of ingredients"
+        ],
+        "answer": "C",
+        "explain": "Priya says 'the rising cost of ingredients, especially butter and flour' is what is squeezing their profit."
+       },
+       {
+        "n": 25,
+        "q": "What is Ben's next task?",
+        "options": [
+         "designing the presentation slides",
+         "checking some delivery numbers with the owner",
+         "writing the script for the Wednesday rehearsal"
+        ],
+        "answer": "B",
+        "explain": "Priya is finishing the slide design; Ben says he will 'contact the owner again to double-check a couple of delivery figures'."
+       },
+       {
+        "n": 26,
+        "q": "What does Dr Patel advise them to include in the conclusion?",
+        "options": [
+         "a link to the course theory",
+         "a summary of the interview questions",
+         "a comparison with another local shop"
+        ],
+        "answer": "A",
+        "explain": "Dr Patel tells them to 'link the bakery's story back to the wider theory we covered in week four'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Patel say about each section of the draft presentation? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "needs a larger sample"
+       },
+       {
+        "key": "B",
+        "text": "is missing a source"
+       },
+       {
+        "key": "C",
+        "text": "needs fewer words"
+       },
+       {
+        "key": "D",
+        "text": "should be moved to the end"
+       },
+       {
+        "key": "E",
+        "text": "is well organised"
+       },
+       {
+        "key": "F",
+        "text": "should consider costs"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Background slide",
+        "answer": "C",
+        "explain": "Dr Patel says it has 'far too much text' and tells them to 'cut it down to a few short bullet points'."
+       },
+       {
+        "n": 28,
+        "q": "Financial data",
+        "answer": "E",
+        "explain": "'That's actually very well organised. The bar chart makes the trend immediately clear.'"
+       },
+       {
+        "n": 29,
+        "q": "Customer survey",
+        "answer": "A",
+        "explain": "Fifteen customers is 'really too small'; they should 'collect responses from a larger group'."
+       },
+       {
+        "n": 30,
+        "q": "Future recommendations",
+        "answer": "F",
+        "explain": "They haven't estimated setup expenses and should 'add a brief note on the likely expenses'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A university lecture on bioluminescence in the deep sea.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning, everyone. Today we're going to explore one of nature's most remarkable abilities: bioluminescence — the power of living organisms to create their own light. Although we sometimes see fireflies on warm summer evenings on land, the vast majority of bioluminescent species actually live in the ocean, particularly in the dark waters of the deep sea."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "So how does it work? At its simplest, bioluminescence is produced by a chemical reaction inside a living organism. When a light-emitting molecule called luciferin combines with oxygen in the presence of an enzyme, energy is released as visible light. Most deep-sea animals produce blue light, rather than red or yellow, because blue wavelengths travel furthest through seawater."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Why do so many ocean creatures invest energy in glowing? There are three main functions: defence, hunting and communication. Starting with defence, take the lanternfish. It carries rows of tiny light organs along its underside that match the faint sunlight filtering down from above. This hides its dark silhouette and helps it avoid being seen by predators swimming below. Other animals use a dramatic distraction instead. Some species of deep-sea squid release a glowing cloud into the water when threatened, confusing their attackers long enough to slip away into the dark."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "When it comes to hunting, the most famous example is the deep-sea anglerfish. Extending from its forehead is a flexible rod tipped with glowing bacteria. The anglerfish hangs this lure right in front of its mouth, attracting curious smaller fish directly into its jaws."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Light is also essential for communication in a world without sunlight. Tiny sea creatures such as ostracods produce brief, rhythmic flashes of light to attract a partner during the breeding season, with each species using its own distinctive pattern."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Now, scientists are also fascinated by the efficiency of this biological light. Unlike a traditional light bulb, which wastes most of its energy getting hot, bioluminescence produces almost no heat. Nearly all the chemical energy is converted directly into light, which is why biologists often refer to it as 'cold light'."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "This natural phenomenon has led to important practical breakthroughs. In the 1960s, researchers first studied a glowing protein known as GFP in a species of jellyfish found off the coast of North America. Today, GFP is widely used in medical research, where scientists attach it to specific cells so they can watch how diseases develop or test whether new treatments are working."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Looking to the future, designers and engineers are imagining even broader uses. Some laboratories are developing glowing plants that could light up homes without electricity, and urban planners are even exploring glowing trees as a sustainable way to light city streets at night. While that idea is still years away from everyday reality, it shows just how much we still have to learn from the dark depths of the ocean."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Bioluminescence in the deep sea",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Bioluminescence is caused by a chemical ________ inside a living creature.",
+        "answer": [
+         "reaction"
+        ],
+        "explain": "'bioluminescence is produced by a chemical reaction inside a living organism'."
+       },
+       {
+        "n": 32,
+        "q": "Most deep-sea creatures produce ________ light because it travels furthest underwater.",
+        "answer": [
+         "blue"
+        ],
+        "explain": "'Most deep-sea animals produce blue light… because blue wavelengths travel furthest through seawater'."
+       },
+       {
+        "n": 33,
+        "q": "Defence: the lanternfish uses light underneath its body to hide from ________ below.",
+        "answer": [
+         "predators"
+        ],
+        "explain": "'helps it avoid being seen by predators swimming below'."
+       },
+       {
+        "n": 34,
+        "q": "Some squid release a glowing ________ to confuse attackers.",
+        "answer": [
+         "cloud"
+        ],
+        "explain": "'release a glowing cloud into the water when threatened'."
+       },
+       {
+        "n": 35,
+        "q": "Hunting: the anglerfish hangs a glowing lure in front of its ________.",
+        "answer": [
+         "mouth"
+        ],
+        "explain": "'hangs this lure right in front of its mouth'."
+       },
+       {
+        "n": 36,
+        "q": "Communication: tiny sea creatures flash light to attract a ________.",
+        "answer": [
+         "partner"
+        ],
+        "explain": "'produce brief, rhythmic flashes of light to attract a partner'."
+       },
+       {
+        "n": 37,
+        "q": "Efficiency: unlike a light bulb, bioluminescence generates almost no ________.",
+        "answer": [
+         "heat"
+        ],
+        "explain": "'bioluminescence produces almost no heat'."
+       },
+       {
+        "n": 38,
+        "q": "Applications: the protein GFP was first studied in a species of ________.",
+        "answer": [
+         "jellyfish"
+        ],
+        "explain": "'first studied a glowing protein known as GFP in a species of jellyfish'."
+       },
+       {
+        "n": 39,
+        "q": "GFP is now commonly used in ________ research to monitor cells.",
+        "answer": [
+         "medical"
+        ],
+        "explain": "'Today, GFP is widely used in medical research'."
+       },
+       {
+        "n": 40,
+        "q": "Future ideas: engineers are investigating glowing ________ to illuminate city streets.",
+        "answer": [
+         "trees"
+        ],
+        "explain": "'urban planners are even exploring glowing trees as a sustainable way to light city streets'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Keeping the lights burning: the story of coastal lighthouses",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For thousands of years, sailors approaching rocky coastlines at night faced constant danger from hidden reefs and shallow sandbanks. The earliest solution was simple: open fires built on high cliffs or stone towers to mark safe harbour entrances. Perhaps the most famous ancient beacon was the Pharos of Alexandria, built in Egypt in the third century BCE, which burned wood and resin at the top of a soaring stone tower. Yet open fires had serious drawbacks. Rain and sea spray could easily put them out, strong winds blew sparks away, and keeping them burning required enormous quantities of wood or coal. By the eighteenth century, inventors began replacing open fires with oil lamps placed behind curved metal reflectors, creating a steadier light that was easier to protect from bad weather."
+     },
+     {
+      "label": "",
+      "text": "Building a lighthouse on a wave-battered rock far out at sea was an even harder challenge. A famous example is the Eddystone Lighthouse off the southern coast of England. Two early wooden towers built on the dangerous reef were destroyed — one washed away in a fierce storm in 1703 and another lost to fire in 1755. When the civil engineer John Smeaton was hired to design a replacement, he studied how oak trees resist high winds, noting their wide base and gently curving trunk. He copied this shape in stone, cutting each block so that it interlocked firmly with its neighbours like pieces of a puzzle. Smeaton also developed a special mortar that hardened under water, binding the lower courses tightly against the pounding waves. His tower, completed in 1759, stood strong for more than a century."
+     },
+     {
+      "label": "",
+      "text": "Still, even a sturdy tower was limited by the weakness of its lamp. That problem was solved in the 1820s by a French physicist, Augustin-Jean Fresnel. Instead of using heavy metal mirrors that absorbed much of the light, Fresnel designed a dome-shaped glass lens made from concentric rings of prisms. Each ring bent the scattered rays from the lamp into a single, powerful horizontal beam. On a clear night, the light from a Fresnel lens could be seen more than 20 miles away. Because it captured light so efficiently, it also dramatically reduced the amount of fuel a lighthouse needed. Within a few decades, Fresnel lenses had been installed in coastal towers across the globe."
+     },
+     {
+      "label": "",
+      "text": "Until the late twentieth century, these bright beams depended entirely on dedicated lighthouse keepers. Their job was far more demanding than simply watching the sea. Keepers spent their days cleaning the soot from glass panes, polishing brass fittings, refilling oil tanks and winding the heavy clockwork weights that kept the lenses slowly turning throughout the night. At onshore stations, keepers often lived beside the tower with their families, tending small vegetable gardens and listening for ships in fog. At isolated rock towers offshore, however, families were not permitted; small teams of men lived in cramped circular rooms and worked on rotation, staying for weeks at a time until a relief boat could safely reach them through the rough water."
+     },
+     {
+      "label": "",
+      "text": "The arrival of electricity, solar power and satellite navigation transformed coastal safety. Starting in the 1960s, maritime authorities began automating lighthouses, installing long-lasting bulbs, automatic sensors and backup generators so that towers could run without anyone living inside them. By the end of the century, traditional keepers had almost vanished worldwide. Even so, lighthouses have not been abandoned. Electronic navigation systems can occasionally fail during power cuts or heavy interference, so many countries still maintain working lighthouse beams as a reliable visual backup. Meanwhile, hundreds of historic towers have found new lives, preserved as maritime museums or converted into coastal guesthouses for visitors drawn by the sound of the waves."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The Pharos of Alexandria used glass lenses to guide ships safely.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states the Pharos burned wood and resin; glass lenses were invented in the 1820s."
+       },
+       {
+        "n": 2,
+        "q": "Early open beacon fires were easily damaged by wet weather.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'Rain and sea spray could easily put them out'."
+       },
+       {
+        "n": 3,
+        "q": "John Smeaton modelled the shape of the Eddystone Lighthouse on a tree.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: he 'studied how oak trees resist high winds… He copied this shape in stone'."
+       },
+       {
+        "n": 4,
+        "q": "John Smeaton had previously worked as a ship captain before designing lighthouses.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage calls him a civil engineer, but does not mention any past career as a ship captain."
+       },
+       {
+        "n": 5,
+        "q": "The Fresnel lens increased the amount of fuel a lighthouse used.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'it also dramatically reduced the amount of fuel a lighthouse needed'."
+       },
+       {
+        "n": 6,
+        "q": "Families lived together with keepers on isolated offshore rock towers.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: at offshore rock towers 'families were not permitted'; only small teams worked there on rotation."
+       },
+       {
+        "n": 7,
+        "q": "Many countries continue to operate lighthouses in case electronic systems stop working.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5: 'many countries still maintain working lighthouse beams as a reliable visual backup'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Keeping early open beacons burning demanded large amounts of wood or ________.",
+        "answer": [
+         "coal"
+        ],
+        "explain": "Paragraph 1: 'required enormous quantities of wood or coal'."
+       },
+       {
+        "n": 9,
+        "q": "Smeaton created a special ________ that could set beneath the sea.",
+        "answer": [
+         "mortar"
+        ],
+        "explain": "Paragraph 2: 'developed a special mortar that hardened under water'."
+       },
+       {
+        "n": 10,
+        "q": "Fresnel built his lens using concentric rings of ________.",
+        "answer": [
+         "prisms"
+        ],
+        "explain": "Paragraph 3: 'a dome-shaped glass lens made from concentric rings of prisms'."
+       },
+       {
+        "n": 11,
+        "q": "In clear weather, a Fresnel beam was visible from over ________ away.",
+        "answer": [
+         "20 miles"
+        ],
+        "explain": "Paragraph 3: 'could be seen more than 20 miles away'."
+       },
+       {
+        "n": 12,
+        "q": "Small teams of offshore keepers worked on ________ until a relief boat arrived.",
+        "answer": [
+         "rotation"
+        ],
+        "explain": "Paragraph 4: 'worked on rotation, staying for weeks at a time'."
+       },
+       {
+        "n": 13,
+        "q": "Today, many historic lighthouses operate as museums or ________.",
+        "answer": [
+         "coastal guesthouses"
+        ],
+        "explain": "Paragraph 5: 'preserved as maritime museums or converted into coastal guesthouses'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Built to last: the secret of ancient Roman concrete",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Modern reinforced concrete is the backbone of today's cities, used in everything from apartment blocks to highway bridges. Yet despite its strength, modern concrete rarely survives intact for more than fifty to a hundred years, especially in harsh coastal environments where seawater corrodes the internal steel bars. By contrast, structures built by the ancient Romans — including the unreinforced dome of the Pantheon in Rome and dozens of harbour piers around the Mediterranean — are still standing after nearly two thousand years. Understanding how ancient builders achieved such remarkable durability has become an exciting puzzle for modern materials scientists."
+     },
+     {
+      "label": "B",
+      "text": "At first glance, the Roman recipe appears simple. Builders combined water with slaked lime, chunks of local rock or broken brick known as aggregate, and a fine volcanic ash called pozzolana, gathered near the Bay of Naples. The mixture was poured into wooden frames and left to set, allowing engineers to form thick walls, curved arches and huge open domes that stone blocks alone could never support. Importantly, the raw lime used in Roman construction was heated in kilns at much lower temperatures than modern Portland cement, which needs extreme heat of around 1,450 degrees Celsius."
+     },
+     {
+      "label": "C",
+      "text": "One of the earliest clues to Roman longevity came from underwater studies of ancient piers and breakwaters. Rather than being worn away by ocean waves, Roman marine concrete actually grew stronger after centuries beneath the surface. Chemical analysis revealed that seawater filtered through the porous material and reacted with the volcanic ash to create new, interlocking mineral crystals. These crystals gradually filled tiny cracks and reinforced the concrete from the inside, creating a dense barrier that prevented further water damage."
+     },
+     {
+      "label": "D",
+      "text": "Another breakthrough arrived in 2023, when an international research team closely examined ancient walls on land. For years, engineers had noticed tiny white lumps scattered through Roman concrete, known as lime clasts, and had assumed they were simply the result of sloppy mixing or poor-quality materials. Using high-resolution imaging, the scientists discovered the opposite: Roman builders likely added dry quicklime directly to the mixture, creating intense bursts of heat in a process called 'hot mixing'. That method left behind tiny, calcium-rich pockets throughout the wall. When rainwater enters a new crack, it dissolves the calcium, which then hardens again to seal the gap — meaning the concrete can effectively repair itself."
+     },
+     {
+      "label": "E",
+      "text": "Beyond historical curiosity, these findings carry urgent environmental value. Today, manufacturing Portland cement is responsible for roughly 8 per cent of global carbon dioxide emissions, largely because of the fossil fuels burned to heat kilns and the chemical changes inside limestone. If modern construction firms can adapt Roman-inspired mixes — combining lower firing temperatures with longer-lasting, self-healing chemistry — they could dramatically cut the emissions linked to producing and replacing damaged buildings and bridges."
+     },
+     {
+      "label": "F",
+      "text": "However, turning ancient recipes into everyday building practice is not straightforward. Deposits of high-quality volcanic ash are concentrated in specific regions and cannot easily be shipped worldwide at low cost. Roman concrete also hardens much more slowly than modern mixtures, which clashes with the fast schedules expected on commercial construction sites. Finally, national building codes demand years of safety tests before any unfamiliar material can be approved for public structures. For now, Roman concrete remains both an inspiration from the past and a difficult challenge for modern engineering."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A surprising puzzle of durability"
+       },
+       {
+        "key": "ii",
+        "text": "How builders combined everyday materials"
+       },
+       {
+        "key": "iii",
+        "text": "When ocean water makes concrete stronger"
+       },
+       {
+        "key": "iv",
+        "text": "Self-repairing walls discovered by modern researchers"
+       },
+       {
+        "key": "v",
+        "text": "Potential benefits for the climate"
+       },
+       {
+        "key": "vi",
+        "text": "Obstacles to widespread modern use"
+       },
+       {
+        "key": "vii",
+        "text": "Why ancient Rome abandoned brick construction"
+       },
+       {
+        "key": "viii",
+        "text": "The rising cost of repairing old harbours"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Contrasts short-lived modern concrete with 2,000-year-old Roman structures and calls it 'an exciting puzzle'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Explains the Roman recipe: water, slaked lime, rock/brick aggregate and volcanic ash."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Describes how seawater reacted with volcanic ash so marine concrete 'grew stronger' over centuries."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Details the 2023 'hot mixing' study showing calcium-rich pockets let concrete 'effectively repair itself'."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Discusses cement's 8% share of global CO2 emissions and how Roman-inspired mixes could cut them."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Lists practical barriers: limited volcanic ash, slow setting times, and strict safety tests."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph A, how does modern concrete compare with ancient Roman concrete?",
+        "options": [
+         "It requires more volcanic ash to stay strong.",
+         "It cannot be used to construct tall bridges.",
+         "It breaks down much faster in coastal areas.",
+         "It is rarely reinforced with internal steel bars."
+        ],
+        "answer": "C",
+        "explain": "Paragraph A says modern concrete rarely lasts beyond 50–100 years, 'especially in harsh coastal environments where seawater corrodes the internal steel bars'."
+       },
+       {
+        "n": 21,
+        "q": "What happened when seawater entered ancient Roman piers?",
+        "options": [
+         "It formed crystals with the volcanic ash that strengthened the concrete.",
+         "It washed away the lime until only brick remained.",
+         "It slowed down the drying process of the wooden frames.",
+         "It caused large cracks to expand across the harbour wall."
+        ],
+        "answer": "A",
+        "explain": "Paragraph C: seawater 'reacted with the volcanic ash to create new, interlocking mineral crystals' that filled tiny cracks."
+       },
+       {
+        "n": 22,
+        "q": "What did the 2023 study conclude about the white lumps in Roman walls?",
+        "options": [
+         "They proved that workers mixed the ingredients carelessly.",
+         "They were added mainly to give buildings a decorative colour.",
+         "They weakened the walls whenever rainwater soaked in.",
+         "They were an intentional result of hot mixing that helps heal cracks."
+        ],
+        "answer": "D",
+        "explain": "Paragraph D explains scientists found the opposite of sloppy mixing: calcium-rich pockets left by hot mixing dissolve and seal gaps."
+       },
+       {
+        "n": 23,
+        "q": "Which barrier to using Roman concrete today is mentioned in paragraph F?",
+        "options": [
+         "It is too fragile for dry inland cities.",
+         "It sets more slowly than modern mixtures.",
+         "It requires hotter kilns than Portland cement.",
+         "It is banned inside historic European towns."
+        ],
+        "answer": "B",
+        "explain": "Paragraph F notes that 'Roman concrete also hardens much more slowly than modern mixtures, which clashes with the fast schedules expected on commercial construction sites'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Engineers interested in sustainable building are studying Roman concrete because it can be made using lower **(24)** and may reduce the **(25)** linked to cement production. Before it can be adopted widely, however, it must pass strict safety **(26)**.",
+      "options": [
+       {
+        "key": "A",
+        "text": "temperatures"
+       },
+       {
+        "key": "B",
+        "text": "emissions"
+       },
+       {
+        "key": "C",
+        "text": "tests"
+       },
+       {
+        "key": "D",
+        "text": "water"
+       },
+       {
+        "key": "E",
+        "text": "profits"
+       },
+       {
+        "key": "F",
+        "text": "stones"
+       },
+       {
+        "key": "G",
+        "text": "workers"
+       },
+       {
+        "key": "H",
+        "text": "cracks"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph E mentions 'combining lower firing temperatures with longer-lasting, self-healing chemistry'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph E states this could 'dramatically cut the emissions'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph F states building codes 'demand years of safety tests before any unfamiliar material can be approved'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Why we talk to ourselves: the science of inner speech",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Nearly all of us hold quiet conversations inside our heads every day — running through what we plan to say in a difficult phone call, reminding ourselves to pick up groceries, or commenting on a mistake we just made. Occasionally, those words slip out under our breath. For a long time, talking aloud to oneself was dismissed as a childish habit or even a sign of eccentricity. Today, however, psychologists regard both silent inner speech and muttered self-talk as ordinary, valuable tools that help the brain organise thought and behaviour."
+     },
+     {
+      "label": "",
+      "text": "The modern study of inner speech owes a great deal to the Russian psychologist Lev Vygotsky. Writing in the 1930s, Vygotsky observed that young children often speak aloud to themselves while building towers or completing puzzles. Rather than being meaningless chatter, this 'private speech' served to guide their actions, step by step. As children grow older, he argued, this external commentary does not vanish completely; instead, it moves underground and becomes compressed into silent inner speech, turning into an internal compass for focus and self-control."
+     },
+     {
+      "label": "",
+      "text": "Recent laboratory experiments confirm that speaking to ourselves still supports concentration in adulthood. In a widely cited study, psychologists Gary Lupyan and Daniel Swingley asked participants to look for familiar objects, such as a banana or a hammer, hidden among dozens of pictures on a computer screen. People located the items significantly faster when they repeated the object's name out loud than when they searched in silence. Saying the word seemed to sharpen visual attention and activate stored memories of what the object looked like, helping the eye lock onto the target."
+     },
+     {
+      "label": "",
+      "text": "Beyond finding lost keys, the exact words we choose in our self-talk can influence our emotions. Psychologist Ethan Kross and his colleagues have explored what they call 'distanced self-talk', in which people refer to themselves as 'you' or use their own name rather than saying 'I'. In tests where volunteers prepared for a stressful public speech, those who coached themselves as if advising a close friend showed lower anxiety and performed more confidently. Stepping back linguistically creates a small mental space between an immediate feeling and a person's reaction to it."
+     },
+     {
+      "label": "",
+      "text": "Interestingly, not everyone experiences inner speech in the same way. Researcher Russell Hurlburt developed a method called Descriptive Experience Sampling, giving volunteers beepers that went off at random moments during the day. Whenever a beep sounded, participants recorded exactly what was happening inside their minds at that instant. Some described an almost constant stream of internal words, whereas others reported vivid images, bodily sensations or abstract ideas with surprisingly little language at all. Expanding on this idea, psychologist Charles Fernyhough has argued that when people do experience inner speech, it often resembles a lively dialogue between different perspectives rather than a single monotonous voice."
+     },
+     {
+      "label": "",
+      "text": "Taken together, these studies show that talking to ourselves is neither a weakness nor a guaranteed cure for every problem. When internal commentary becomes stuck in harsh, repetitive criticism, it can drain energy and feed unnecessary worry. Yet when guided thoughtfully — to plan a task, steady nerves or weigh up two viewpoints — it can be one of the most accessible skills we own. In my view, schools could usefully spend a little time helping students notice how they speak to themselves and reshape unhelpful habits before demanding exams."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "People used to view talking aloud to oneself as unusual or childish.",
+        "answer": "YES",
+        "explain": "Paragraph 1: it 'was dismissed as a childish habit or even a sign of eccentricity'."
+       },
+       {
+        "n": 28,
+        "q": "Vygotsky believed that private speech disappears completely as people grow up.",
+        "answer": "NO",
+        "explain": "Paragraph 2: 'this external commentary does not vanish completely; instead, it moves underground'."
+       },
+       {
+        "n": 29,
+        "q": "People who regularly practise distanced self-talk earn higher salaries at work.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses lower anxiety and public speaking, never income or salaries."
+       },
+       {
+        "n": 30,
+        "q": "Every person experiences thoughts as a continuous stream of words.",
+        "answer": "NO",
+        "explain": "Paragraph 5: others reported 'vivid images, bodily sensations or abstract ideas with surprisingly little language at all'."
+       },
+       {
+        "n": 31,
+        "q": "Schools could benefit students by teaching them to adjust unhelpful self-talk.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'In my view, schools could usefully spend a little time helping students notice how they speak to themselves and reshape unhelpful habits'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each finding or idea with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Lev Vygotsky"
+       },
+       {
+        "key": "B",
+        "text": "Gary Lupyan and Daniel Swingley"
+       },
+       {
+        "key": "C",
+        "text": "Ethan Kross"
+       },
+       {
+        "key": "D",
+        "text": "Russell Hurlburt"
+       },
+       {
+        "key": "E",
+        "text": "Charles Fernyhough"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "showed that naming an object aloud helps people spot it faster",
+        "answer": "B",
+        "explain": "Lupyan and Swingley's experiment found people 'located the items significantly faster when they repeated the object's name out loud'."
+       },
+       {
+        "n": 33,
+        "q": "linked silent adult thinking to young children speaking aloud while playing",
+        "answer": "A",
+        "explain": "Vygotsky argued children's 'private speech' becomes compressed into silent inner speech."
+       },
+       {
+        "n": 34,
+        "q": "found that referring to oneself as 'you' can reduce nervousness",
+        "answer": "C",
+        "explain": "Ethan Kross studied 'distanced self-talk', which led to 'lower anxiety' during stressful speeches."
+       },
+       {
+        "n": 35,
+        "q": "used random beeps to record differences in people's inner experiences",
+        "answer": "D",
+        "explain": "Russell Hurlburt gave volunteers beepers to record what happened inside their minds at random moments."
+       },
+       {
+        "n": 36,
+        "q": "suggested inner speech often takes the form of a conversation between viewpoints",
+        "answer": "E",
+        "explain": "Charles Fernyhough argued inner speech 'often resembles a lively dialogue between different perspectives'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "In Lupyan and Swingley's study, repeating an object's name out loud helped because it",
+        "options": [
+         "stopped participants from feeling bored.",
+         "made the screen images appear larger.",
+         "removed all distracting pictures nearby.",
+         "sharpened attention and recalled how the object looks."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 3: 'Saying the word seemed to sharpen visual attention and activate stored memories of what the object looked like'."
+       },
+       {
+        "n": 38,
+        "q": "According to paragraph 4, why does distanced self-talk help during stressful tasks?",
+        "options": [
+         "It encourages people to speak more slowly to an audience.",
+         "It creates a brief mental gap between feeling and reaction.",
+         "It replaces difficult words with simpler vocabulary.",
+         "It stops people from preparing too much in advance."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 4: 'Stepping back linguistically creates a small mental space between an immediate feeling and a person's reaction to it.'"
+       },
+       {
+        "n": 39,
+        "q": "What did Hurlburt's beeper study reveal?",
+        "options": [
+         "People vary greatly in how much language occurs in their thoughts.",
+         "Most volunteers forgot what they were thinking when beeped.",
+         "Visual images are more accurate than inner words.",
+         "Adults stop using inner speech during the daytime."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5 contrasts people with 'an almost constant stream of internal words' and others with 'very little language at all'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion about talking to ourselves?",
+        "options": [
+         "It should be avoided whenever people feel anxious.",
+         "It works best only for young children learning new games.",
+         "It is a practical skill when directed in a positive way.",
+         "It can solve every emotional difficulty without outside help."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 calls it 'neither a weakness nor a guaranteed cure', but 'when guided thoughtfully… one of the most accessible skills we own'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of tourists in two age groups who visited four types of attraction in a European country in 2021.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Tourists visiting four types of attraction by age group (%), 2021",
+     "unit": "%",
+     "labels": [
+      "Beaches",
+      "Historic sites",
+      "Theme parks",
+      "National parks"
+     ],
+     "series": [
+      {
+       "name": "Aged 18–34",
+       "values": [
+        64,
+        38,
+        52,
+        41
+       ]
+      },
+      {
+       "name": "Aged 55+",
+       "values": [
+        42,
+        71,
+        18,
+        58
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart title and specify the two age groups and year.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ hai nhóm tuổi và năm khảo sát."
+     },
+     {
+      "en": "Overview: younger tourists preferred beaches and theme parks, while older tourists favoured historic sites and national parks.",
+      "vi": "Tổng quan: nhóm khách trẻ thích bãi biển và công viên giải trí hơn, trong khi nhóm lớn tuổi ưu tiên di tích lịch sử và công viên quốc gia."
+     },
+     {
+      "en": "Body 1: attractions dominated by the 18–34 group (beaches and theme parks), with clear figures.",
+      "vi": "Thân bài 1: các điểm thu hút nhóm 18–34 (bãi biển và công viên giải trí) kèm số liệu so sánh rõ ràng."
+     },
+     {
+      "en": "Body 2: attractions dominated by the 55+ group (historic sites and national parks), noting the biggest gap.",
+      "vi": "Thân bài 2: các điểm thu hút nhóm 55+ (di tích lịch sử và công viên quốc gia), nhấn mạnh khoảng cách lớn nhất."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of tourists aged 18–34 and those aged 55 and over who visited four different kinds of attraction in a European country in 2021.\n\nOverall, younger and older travellers showed opposite preferences. Beaches and theme parks were more popular with the 18–34 group, whereas historic sites and national parks attracted a noticeably larger share of visitors aged 55+.\n\nLooking first at attractions favoured by younger tourists, beaches topped the list for the 18–34 age group at 64%, compared with 42% of older visitors. The widest gap between the two groups was seen at theme parks, which were visited by just over half of younger tourists (52%), almost three times the figure for those aged 55+ (18%).\n\nBy contrast, historic sites were the most popular choice among older travellers, drawing 71% of this group — nearly double the percentage of younger tourists, at 38%. National parks were also visited more frequently by the over-55s, at 58%, while 41% of tourists aged 18–34 chose this type of attraction.",
+    "notes": {
+     "en": "Clear, concise overview with no statistics; logical grouping by which age group dominated; accurate comparisons (*almost three times, nearly double, the widest gap*); about 175 words.",
+     "vi": "Đoạn tổng quan rõ ràng, súc tích và không nhồi số liệu; nhóm dữ liệu logic theo nhóm tuổi nổi trội; so sánh chính xác (*almost three times, nearly double, the widest gap*); khoảng 175 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people argue that international tourism brings important economic benefits to local communities. Others believe that it can damage traditional cultures and the natural environment.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both viewpoints and state a balanced opinion (tourism helps economically, but needs careful management).",
+      "vi": "Mở bài: diễn đạt lại cả hai quan điểm và nêu lập trường cân bằng (du lịch mang lại lợi ích kinh tế nhưng cần quản lý chặt chẽ)."
+     },
+     {
+      "en": "Body 1: economic advantages — jobs, small businesses, funds for public infrastructure.",
+      "vi": "Thân bài 1: lợi ích kinh tế — tạo việc làm, thúc đẩy doanh nghiệp nhỏ, có nguồn thu đầu tư hạ tầng công cộng."
+     },
+     {
+      "en": "Body 2: cultural and environmental risks — loss of local identity, overcrowding, pollution and habitat damage.",
+      "vi": "Thân bài 2: rủi ro văn hóa và môi trường — mai một bản sắc địa phương, quá tải du khách, ô nhiễm và hư hại cảnh quan thiên nhiên."
+     },
+     {
+      "en": "Conclusion: conclude that tourism should be encouraged only through sustainable rules that protect culture and nature.",
+      "vi": "Kết bài: khẳng định chỉ nên phát triển du lịch theo hướng bền vững để vừa tạo thu nhập vừa bảo vệ văn hóa và thiên nhiên."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "International tourism has grown into one of the world's largest industries, yet opinions about its impact remain divided. While many people emphasise the financial opportunities it creates for local residents, others worry about its harmful effects on traditional ways of life and the environment. In my view, tourism is genuinely valuable for local economies, but it brings lasting benefits only when governments manage it carefully.\n\nSupporters of international tourism rightly point to its strong economic contribution. Foreign visitors spend money on accommodation, food, transport and souvenirs, which directly supports small family businesses as well as larger hotels. In many coastal towns and historic cities, tourism provides steady employment for thousands of people who might otherwise have to move away to find work. Furthermore, the tax revenue generated by the industry allows local authorities to improve roads, public transport and healthcare facilities, raising the standard of living for the entire community.\n\nOn the other hand, uncontrolled tourism can create serious cultural and environmental problems. When destinations become crowded, traditional shops and markets are often replaced by international chain stores, causing places to lose their distinctive character. Local festivals may also be simplified into shows designed purely to entertain visitors rather than preserving their real meaning. Environmentally, a sudden rise in tourist numbers increases plastic waste, water demand and traffic pollution, and fragile sites such as coral reefs or mountain trails can be quickly damaged by careless behaviour.\n\nIn conclusion, although international tourism offers vital income and jobs, its negative effects cannot be ignored. Rather than discouraging visitors completely, authorities should promote sustainable practices — such as limiting daily numbers at sensitive sites and supporting locally owned businesses — so that communities can prosper without sacrificing their culture or nature.",
+    "notes": {
+     "en": "Addresses both views evenly and states a clear, balanced opinion throughout; well-structured paragraphs with topic sentences and concrete examples (*coral reefs, family businesses, local festivals*); natural linking and precise vocabulary (*tax revenue, distinctive character, sustainable practices*); about 295 words.",
+     "vi": "Bàn luận cân đối cả hai quan điểm và giữ lập trường rõ ràng, nhất quán; đoạn văn chặt chẽ với câu chủ đề và ví dụ cụ thể (*coral reefs, family businesses, local festivals*); liên kết tự nhiên và từ vựng chính xác (*tax revenue, distinctive character, sustainable practices*); khoảng 295 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What kind of neighbourhood do you live in?",
+      "model": "I live in a fairly quiet residential area just outside the city centre. There are plenty of small cafés, a local market every morning and a tree-lined park where people go walking in the evening, so it feels quite friendly and safe."
+     },
+     {
+      "q": "What do you like most about living there?",
+      "model": "Probably the convenience. Everything I need for daily life — like the supermarket, bus stop and pharmacy — is within a five-minute walk, which saves me a lot of time during the week."
+     },
+     {
+      "q": "Do you enjoy cooking?",
+      "model": "Yes, I quite enjoy it, especially at the weekend when I'm not in a rush. During weekdays I usually make something quick and simple, like stir-fried noodles, because I get home fairly late."
+     },
+     {
+      "q": "Who usually does the cooking in your family?",
+      "model": "When I'm home with my parents, my mother does most of the cooking because she loves trying out traditional dishes. However, my father and I always help prepare the vegetables and clear up afterwards."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful skill you learned from a family member.",
+     "points": [
+      "what the skill is",
+      "who taught you this skill",
+      "how you learned it"
+     ],
+     "final": "and explain why this skill is useful to you.",
+     "model": "I'd like to talk about how to repair clothes by hand, which is a practical skill my grandmother taught me when I was about twelve.\n\nAt the time, I had torn the pocket of my favourite school jacket, and I assumed I would just have to throw it away or ask my parents to buy a new one. My grandmother laughed and took out a small tin full of colourful threads, needles and spare buttons. She sat me down by the window and showed me step by step how to thread a needle, tie a neat knot and make small, even stitches so the repair wouldn't show too much. It took me a couple of afternoons to get the hang of it — I pricked my finger more than once — but she was extremely patient and kept encouraging me.\n\nSince then, this simple skill has turned out to be surprisingly useful. Now that I live away from home, I can easily sew on a loose button or fix a small hole instead of spending money on new clothes. It also feels good to take care of things and make them last longer rather than wasting them. Whenever I mend a shirt, it still reminds me of those quiet afternoons with her."
+    },
+    "questions": [
+     {
+      "q": "Have you taught this skill to anyone else?",
+      "model": "Actually, yes — last month I showed my roommate how to sew a button back onto his coat before a job interview. He was amazed at how quick and easy it was."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do people sometimes lose traditional practical skills today?",
+      "model": "I think convenience plays a huge role. Nowadays it's often cheaper and faster to replace a broken item or order takeaway than to mend clothes or cook from scratch. On top of that, younger people spend more time studying or using technology, so they simply have fewer opportunities to pick up these habits from older relatives."
+     },
+     {
+      "q": "Should practical life skills be taught in schools, or is that the responsibility of parents?",
+      "model": "In an ideal world, families would teach them at home, because everyday skills like budgeting or cooking fit naturally into family life. However, not all parents have the time or knowledge to do that. So I think schools can play a supportive role by offering short, hands-on workshops so every young person learns the basics."
+     },
+     {
+      "q": "Do you think older generations still have valuable things to teach younger people?",
+      "model": "Definitely. Even though technology changes very fast, human qualities like patience, careful planning and fixing things instead of wasting them are timeless. Older relatives also carry family stories and cultural traditions that young people can't easily learn from a textbook or the internet."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1083,6 +1083,54 @@
    "added": "2026-12-23",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "ielts-full-05",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 05",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-full-05.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-full-06",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 06",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-full-06.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-full-07",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 07",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-full-07.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-full-08",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 08",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-full-08.json",
+   "added": "2026-12-23",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {
