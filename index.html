@@ -1449,7 +1449,7 @@
     .bk-q em:empty { display: none; }
     .bk-q.ok input { border-color: #16A34A; background: #EEF9F1; }
     .bk-q.bad input { border-color: #DC2626; background: #FDF1F1; }
-    .bk-res { margin-bottom: 14px; padding: 14px; border-radius: 12px; background: var(--surface); }
+    .bk-res { margin-top: 14px; padding: 14px; border-radius: 12px; background: var(--surface); }
     .bk-res h3 { font-size: 16px; margin: 0; }
     .bk-mob { display: none; }
     [data-theme="mist"] .bk-canvas-wrap { background: #0E1726; }
@@ -1469,6 +1469,15 @@
       .bk-intro { flex-direction: column; }
       .bk-sheet { grid-template-columns: minmax(0, 1fr); }
     }
+    .adl-fields { min-width: 0; }
+    .adl-f { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); margin: 8px 0 10px; }
+    .adl-f input, .bk-range select { padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--ink); font-size: 14px; }
+    .adl-row { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .adl-acts { display: flex; gap: 4px 14px; flex-wrap: wrap; }
+    .adl-att { margin-top: 8px; border: 1px solid var(--border); border-radius: 10px; padding: 6px 10px; font-size: 13px; max-height: 280px; overflow: auto; }
+    .adl-att > div { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 12px; padding: 4px 0; }
+    #lib-tiles { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+    @media (max-width: 899px) { #adl-form .bk-split { grid-template-columns: minmax(0, 1fr) !important; } }
 </style>
 </head>
 <body>
@@ -1667,7 +1676,7 @@
             <button class="sub-tab" data-sub="fix"><svg class="ic sm" aria-hidden="true"><use href="#i-circle-alert"/></svg>Chữa lỗi</button>
             <button class="sub-tab" data-sub="studio"><svg class="ic sm" aria-hidden="true"><use href="#i-sparkles"/></svg>Nâng cao</button>
             <button class="sub-tab" data-sub="quick"><svg class="ic sm" aria-hidden="true"><use href="#i-layers"/></svg>Flashcards</button>
-            <button class="sub-tab" data-sub="books"><svg class="ic sm" aria-hidden="true"><use href="#i-library"/></svg>Sách của tôi</button>
+            <button class="sub-tab" data-sub="books"><svg class="ic sm" aria-hidden="true"><use href="#i-library"/></svg>Đề lớp · Sách</button>
           </div>
 
           <div class="sub-pane" id="sub-books"><div id="books-root"></div></div>
@@ -2020,7 +2029,12 @@
              TAB 6: HỒ SƠ CỦA TÔI (HỌC LỰC · TIẾN ĐỘ · SỔ LỖI · TÀI KHOẢN)
              ============================================================= -->
         <section class="tab-pane" id="tab-admin">
-          <div id="admin-root"><div class="card-soft">Đang tải…</div></div>
+          <div class="sub-tabs" data-group="admin">
+            <button class="sub-tab active" data-sub="adm-users"><svg class="ic sm" aria-hidden="true"><use href="#i-users"/></svg>Người dùng</button>
+            <button class="sub-tab" data-sub="adm-lib"><svg class="ic sm" aria-hidden="true"><use href="#i-library"/></svg>Thư viện đề</button>
+          </div>
+          <div class="sub-pane active" id="sub-adm-users"><div id="admin-root"><div class="card-soft">Đang tải…</div></div></div>
+          <div class="sub-pane" id="sub-adm-lib"><div id="adminlib-root"></div></div>
         </section>
 
         <section class="tab-pane" id="tab-profile">
@@ -5217,6 +5231,8 @@
       };
     }
     document.querySelectorAll('[data-tab="admin"]').forEach(b => b.addEventListener('click', () => renderAdmin(true)));
+    document.querySelectorAll('.sub-tabs[data-group="admin"] .sub-tab').forEach(b => b.addEventListener('click', () => { if (b.dataset.sub === 'adm-lib') renderAdminLib(); }));
+
 
 
     /* =============================================================
@@ -5260,13 +5276,18 @@
       }
       return null;
     }
-    async function bkOpenPdf(b) {
-      if (BK.pdf && BK.pdfFor === b.id) return BK.pdf;
-      const [lib, blob] = await Promise.all([bkLoadPdfJs(), bkFile(b)]);
-      if (!blob) throw new Error(b.cloudPath && !authUser ? 'Sách này lưu trong tài khoản. Hãy đăng nhập để mở.' : 'Máy này chưa có file sách. Bấm “Mở lại file” và chọn đúng file PDF.');
+    async function bkOpenDoc(id, loader) {
+      if (BK.pdf && BK.pdfFor === id) return BK.pdf;
+      const [lib, blob] = await Promise.all([bkLoadPdfJs(), loader()]);
+      if (!blob) throw new Error('Không có file PDF.');
       if (BK.pdf) try { BK.pdf.destroy(); } catch {}
+      BK.pdf = null; BK.pdfFor = null;
       BK.pdf = await lib.getDocument({ data: new Uint8Array(await blob.arrayBuffer()) }).promise;
-      BK.pdfFor = b.id;
+      BK.pdfFor = id;
+      return BK.pdf;
+    }
+    async function bkOpenPdf(b) {
+      await bkOpenDoc(b.id, async () => { const x = await bkFile(b); if (!x) throw new Error(b.cloudPath && !authUser ? 'Sách này lưu trong tài khoản. Hãy đăng nhập để mở.' : 'Máy này chưa có file sách. Bấm “Mở lại file” và chọn đúng file PDF.'); return x; });
       if (!b.pages || b.pages !== BK.pdf.numPages) { b.pages = BK.pdf.numPages; bkTouch(b); }
       return BK.pdf;
     }
@@ -5321,11 +5342,11 @@
     function renderBooks() {
       const root = document.getElementById('books-root'); if (!root) return;
       if (BK.view === 'setup' && bkBook(BK.bookId)) return renderBookSetup(root);
-      if (BK.view === 'work' && bkBook(BK.bookId)) return renderBookWork(root);
+      if (BK.view === 'work' && BK.ctx) return renderWork(root);
       BK.view = 'lib'; bkStopTimer();
       const books = bkBooks();
       const logged = !!(sb && authUser);
-      root.innerHTML = `<div class="card bk-intro"><span class="ic-box navy">${ic('lock', 'sm')}</span><div style="min-width:0;flex:1;"><strong>Sách của tôi</strong><p class="muted" style="font-size:13px;margin-top:2px;">Mở file PDF sách bạn đang có (ví dụ Cambridge IELTS) để làm đề có đồng hồ, phiếu trả lời và chấm điểm. Sách chỉ mở được trên tài khoản của bạn: không ai khác xem được và web không chia sẻ file này.</p>
+      root.innerHTML = `<div id="lib-class"></div><div class="card bk-intro"><span class="ic-box navy">${ic('lock', 'sm')}</span><div style="min-width:0;flex:1;"><strong>Sách của tôi</strong><p class="muted" style="font-size:13px;margin-top:2px;">Mở file PDF sách bạn đang có (ví dụ Cambridge IELTS) để làm đề có đồng hồ, phiếu trả lời và chấm điểm. Sách chỉ mở được trên tài khoản của bạn: không ai khác xem được và web không chia sẻ file này.</p>
           <div class="bk-add"><label class="btn btn-primary btn-sm" for="bk-file">${ic('upload', 'sm')} Mở PDF từ máy</label><input id="bk-file" type="file" accept="application/pdf,.pdf" hidden>
           <label class="bk-check ${logged ? '' : 'off'}"><input type="checkbox" id="bk-cloud" ${logged ? 'checked' : 'disabled'}> Lưu vào tài khoản (chỉ mình bạn mở được)${logged ? '' : ' · cần đăng nhập'}</label></div></div></div>
         ${books.length ? `<div class="bk-list">${books.map(bkCard).join('')}</div>` : `<div class="empty-state" style="margin-top:14px;">${ic('library', 'lg')}<strong>Chưa có sách nào</strong><span>Bấm “Mở PDF từ máy” và chọn file sách. Sau đó nhập trang và đáp án cho từng Test.</span></div>`}`;
@@ -5336,6 +5357,7 @@
       root.querySelectorAll('[data-bk-up]').forEach(x => x.onclick = () => bkUploadCloud(x.dataset.bkUp));
       root.querySelectorAll('[data-bk-go]').forEach(x => x.onclick = () => { const [id, n, sk] = x.dataset.bkGo.split('|'); bkStartTest(id, +n, sk); });
       bkMarkLocal(books);
+      renderClassLib(root.querySelector('#lib-class'));
     }
     function bkCard(b) {
       const tile = (t, sk) => { const c = t[sk] || {}, ready = c.key && c.key.filter(Boolean).length >= 10 && c.from; const r = state.testResults[bkKey(b, t.n, sk)];
@@ -5438,97 +5460,232 @@
     }
 
     function bkStopTimer() { if (BK.timer) { clearInterval(BK.timer); BK.timer = null; } if (BK.audioUrl) { URL.revokeObjectURL(BK.audioUrl); BK.audioUrl = null; } }
-    function bkStartTest(id, n, sk) {
-      const b = bkBook(id), t = b && b.tests.find(x => x.n === n); if (!t) return;
-      BK.lastResult = null;
-      Object.assign(BK, { view: 'work', bookId: id, test: b.tests.indexOf(t), skill: sk, submitted: false, mobPane: 'book', left: BK_MIN[sk] * 60, start: Date.now() });
-      let draft = null; try { draft = JSON.parse(localStorage.getItem('c1_bookdraft_' + bkKey(b, n, sk)) || 'null'); } catch {}
-      BK.answers = Array.isArray(draft) ? draft : Array(40).fill('');
+    function bkStartWork(ctx) {
+      bkStopTimer();
+      let draft = null; try { draft = JSON.parse(localStorage.getItem('c1_bookdraft_' + ctx.rk) || 'null'); } catch {}
+      Object.assign(BK, { view: 'work', ctx, submitted: false, lastResult: null, mobPane: 'book', left: ctx.minutes * 60, start: Date.now(), answers: Array.isArray(draft) ? draft : Array(40).fill('') });
       renderBooks();
     }
-    async function renderBookWork(root) {
-      const b = bkBook(BK.bookId), t = b.tests[BK.test], sk = BK.skill, c = t[sk];
+    function bkStartTest(id, n, sk) {
+      const b = bkBook(id), t = b && b.tests.find(x => x.n === n); if (!t) return;
+      const c = t[sk], from = +c.from || 1;
+      bkStartWork({ kind: 'book', id: b.id, title: `${b.title} · Test ${t.n}`, book: b.title, skill: sk, from, to: +c.to || from, minutes: BK_MIN[sk], rk: bkKey(b, t.n, sk), exam: b.exam,
+        open: () => bkOpenPdf(b), relink: () => bkRelink(b.id), audioKey: `${b.id}:t${t.n}:audio`, cause: 'Từ Sách của tôi',
+        getKey: async () => t[sk].key || [] });
+    }
+    async function renderWork(root) {
+      const x = BK.ctx, sk = x.skill;
       bkStopTimer();
-      const from = +c.from || 1, to = +c.to || from;
-      root.innerHTML = `<div class="bk-top"><button class="btn btn-ghost btn-sm" type="button" id="bk-back">${ic('chevron-left', 'sm')} Thoát</button><div style="min-width:0;flex:1;"><strong class="bk-wt">${esc(b.title)} · Test ${t.n} · ${sk === 'listening' ? 'Listening' : 'Reading'}</strong></div><span class="bk-clock" id="bk-clock">${ic('timer', 'sm')} <b>--:--</b></span></div>
-        <div class="seg bk-mob" role="tablist"><button type="button" data-mp="book" class="${BK.mobPane === 'book' ? 'active' : ''}">${ic('book-open', 'sm')} Sách</button><button type="button" data-mp="sheet" class="${BK.mobPane === 'sheet' ? 'active' : ''}">${ic('list', 'sm')} Phiếu (<span id="bk-cnt">0</span>/40)</button></div>
-        <div class="bk-split work mp-${BK.mobPane}" id="bk-split"><div class="bk-left" id="bk-left"><div class="card-soft bk-loading">Đang mở sách…</div></div>
+      root.innerHTML = `<div class="bk-top"><button class="btn btn-ghost btn-sm" type="button" id="bk-back">${ic('chevron-left', 'sm')} Thoát</button><div style="min-width:0;flex:1;"><strong class="bk-wt">${esc(x.title)} · ${sk === 'listening' ? 'Listening' : 'Reading'}</strong></div><span class="bk-clock" id="bk-clock">${ic('timer', 'sm')} <b>--:--</b></span></div>
+        <div class="seg bk-mob" role="tablist"><button type="button" data-mp="book" class="${BK.mobPane === 'book' ? 'active' : ''}">${ic('book-open', 'sm')} Đề</button><button type="button" data-mp="sheet" class="${BK.mobPane === 'sheet' ? 'active' : ''}">${ic('list', 'sm')} Phiếu (<span id="bk-cnt">0</span>/40)</button></div>
+        <div class="bk-split work mp-${BK.mobPane}" id="bk-split"><div class="bk-left" id="bk-left"><div class="card-soft bk-loading">Đang mở đề…</div></div>
         <div class="card bk-right"><div id="bk-result"></div><div id="bk-audio-slot"></div><div class="bk-sheet" id="bk-sheet">${BK.answers.map((a, i) => `<label class="bk-q" data-q="${i}"><span>${i + 1}</span><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-qi="${i}" value="${esc(a)}" ${BK.submitted ? 'disabled' : ''}><em data-qf="${i}"></em></label>`).join('')}</div>
           <div class="bk-actions"><button class="btn btn-primary" type="button" id="bk-submit">${ic('check', 'sm')} Nộp bài</button><span class="muted" style="font-size:12px;">Bài đang làm tự lưu nháp trên máy này.</span></div></div></div>`;
-      const cnt = () => { const n = BK.answers.filter(x => String(x).trim()).length; const e = root.querySelector('#bk-cnt'); if (e) e.textContent = n; return n; };
+      const cnt = () => { const n = BK.answers.filter(v => String(v).trim()).length; const e = root.querySelector('#bk-cnt'); if (e) e.textContent = n; return n; };
       cnt();
-      root.querySelector('#bk-back').onclick = () => { if (!BK.submitted && cnt() && !confirm('Thoát bài đang làm? Câu trả lời vẫn được lưu nháp trên máy này.')) return; bkStopTimer(); BK.view = 'lib'; renderBooks(); };
-      root.querySelectorAll('[data-mp]').forEach(x => x.onclick = () => { BK.mobPane = x.dataset.mp; root.querySelectorAll('[data-mp]').forEach(y => y.classList.toggle('active', y === x)); const sp = root.querySelector('#bk-split'); sp.classList.remove('mp-book', 'mp-sheet'); sp.classList.add('mp-' + BK.mobPane); if (BK.mobPane === 'book' && BK.pdf) bkRenderPage(root.querySelector('#bk-canvas'), BK.page); });
+      root.querySelector('#bk-back').onclick = () => { if (!BK.submitted && cnt() && !confirm('Thoát bài đang làm? Câu trả lời vẫn được lưu nháp trên máy này.')) return; bkStopTimer(); BK.view = 'lib'; BK.ctx = null; renderBooks(); };
+      root.querySelectorAll('[data-mp]').forEach(btn => btn.onclick = () => { BK.mobPane = btn.dataset.mp; root.querySelectorAll('[data-mp]').forEach(y => y.classList.toggle('active', y === btn)); const sp = root.querySelector('#bk-split'); sp.classList.remove('mp-book', 'mp-sheet'); sp.classList.add('mp-' + BK.mobPane); if (BK.mobPane === 'book' && BK.pdf) bkRenderPage(root.querySelector('#bk-canvas'), BK.page); });
       root.querySelectorAll('[data-qi]').forEach(inp => {
-        inp.oninput = () => { BK.answers[+inp.dataset.qi] = inp.value; cnt(); try { localStorage.setItem('c1_bookdraft_' + bkKey(b, t.n, sk), JSON.stringify(BK.answers)); } catch {} };
+        inp.oninput = () => { BK.answers[+inp.dataset.qi] = inp.value; cnt(); try { localStorage.setItem('c1_bookdraft_' + x.rk, JSON.stringify(BK.answers)); } catch {} };
         inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const nx = root.querySelector(`[data-qi="${+inp.dataset.qi + 1}"]`); if (nx) nx.focus(); } };
       });
-      root.querySelector('#bk-submit').onclick = () => bkSubmit(b, t, sk, root);
+      root.querySelector('#bk-submit').onclick = () => bkSubmit(root);
       if (BK.submitted) root.querySelector('#bk-submit').style.display = 'none';
-      // Đồng hồ đếm ngược
       const clock = root.querySelector('#bk-clock b');
       const tick = () => { const s = Math.max(0, BK.left); clock.textContent = `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; root.querySelector('#bk-clock').classList.toggle('warn', s <= 300); };
       tick();
-      if (!BK.submitted) BK.timer = setInterval(() => { BK.left--; tick(); if (BK.left === 0) { bkStopTimer(); toast('Hết giờ! Bạn có thể nộp bài ngay.'); } }, 1000);
-      // File nghe (chỉ trên máy này)
+      if (!BK.submitted) BK.timer = setInterval(() => { BK.left--; tick(); if (BK.left === 0) { clearInterval(BK.timer); BK.timer = null; toast('Hết giờ! Bạn có thể nộp bài ngay.'); } }, 1000);
       if (sk === 'listening') {
-        const slot = root.querySelector('#bk-audio-slot'), ak = `${b.id}:t${t.n}:audio`;
+        const slot = root.querySelector('#bk-audio-slot');
         const show = blob => { if (BK.audioUrl) URL.revokeObjectURL(BK.audioUrl); BK.audioUrl = URL.createObjectURL(blob); slot.innerHTML = `<audio controls preload="metadata" src="${BK.audioUrl}" style="width:100%;margin-bottom:12px;"></audio>`; };
-        const pick = () => { slot.innerHTML = `<div class="bk-audio" style="margin-bottom:12px;"><label class="btn btn-soft btn-sm" for="bk-aud2">${ic('music', 'sm')} Chọn file nghe</label><input id="bk-aud2" type="file" accept="audio/*" hidden><span class="muted" style="font-size:12.5px;">Hoặc mở audio của sách ở ứng dụng khác.</span></div>`; slot.querySelector('#bk-aud2').onchange = async e => { const f = e.target.files[0]; if (!f) return; bkPut(ak, f).catch(() => {}); show(f); }; };
-        bkGet(ak).then(x => x ? show(x) : pick()).catch(pick);
+        if (x.audioLoad) { slot.innerHTML = `<div class="muted" style="font-size:12.5px;margin-bottom:12px;">Đang tải file nghe…</div>`; x.audioLoad().then(show).catch(e => { slot.innerHTML = `<div class="muted" style="font-size:12.5px;margin-bottom:12px;">${esc(e.message)}</div>`; }); }
+        else if (x.audioKey) {
+          const pick = () => { slot.innerHTML = `<div class="bk-audio" style="margin-bottom:12px;"><label class="btn btn-soft btn-sm" for="bk-aud2">${ic('music', 'sm')} Chọn file nghe</label><input id="bk-aud2" type="file" accept="audio/*" hidden><span class="muted" style="font-size:12.5px;">Hoặc mở audio ở ứng dụng khác.</span></div>`; slot.querySelector('#bk-aud2').onchange = e => { const f = e.target.files[0]; if (!f) return; bkPut(x.audioKey, f).catch(() => {}); show(f); }; };
+          bkGet(x.audioKey).then(v => v ? show(v) : pick()).catch(pick);
+        }
       }
       const left = root.querySelector('#bk-left');
       try {
-        await bkOpenPdf(b);
+        await x.open();
         if (!document.body.contains(left)) return;
-        left.innerHTML = bkViewerHTML(`Đề: trang ${from}${to > from ? '–' + to : ''}`);
+        left.innerHTML = bkViewerHTML(`Đề: trang ${x.from}${x.to > x.from ? '–' + x.to : ''}`);
         bkBindViewer(left);
-        await bkRenderPage(left.querySelector('#bk-canvas'), from);
-      } catch (e) { left.innerHTML = `<div class="empty-state">${ic('circle-alert', 'lg')}<strong>Chưa mở được sách</strong><span>${esc(e.message)}</span><button class="btn btn-primary btn-sm" type="button" id="bk-rl">${ic('file-up', 'sm')} Mở lại file</button></div>`; left.querySelector('#bk-rl').onclick = () => bkRelink(b.id); }
-      if (BK.submitted && BK.lastResult) bkShowResult(root, BK.lastResult, b, t, sk);
+        await bkRenderPage(left.querySelector('#bk-canvas'), x.from);
+      } catch (e) { left.innerHTML = `<div class="empty-state">${ic('circle-alert', 'lg')}<strong>Chưa mở được đề</strong><span>${esc(e.message)}</span>${x.relink ? `<button class="btn btn-primary btn-sm" type="button" id="bk-rl">${ic('file-up', 'sm')} Mở lại file</button>` : ''}</div>`; const rl = left.querySelector('#bk-rl'); if (rl) rl.onclick = x.relink; }
+      if (BK.submitted && BK.lastResult) bkShowResult(root, BK.lastResult);
     }
-    function bkSubmit(b, t, sk, root) {
-      if (BK.submitted) return;
-      const key = t[sk].key || [], valid = key.map((k, i) => k ? i : -1).filter(i => i >= 0);
-      const answered = BK.answers.filter(x => String(x).trim()).length;
+    async function bkSubmit(root) {
+      const x = BK.ctx; if (BK.submitted || BK.busy) return;
+      const answered = BK.answers.filter(v => String(v).trim()).length;
       if (!answered && !confirm('Bạn chưa trả lời câu nào. Vẫn nộp để xem đáp án?\n(Bài trống không được cộng XP, không ghi vào Sổ lỗi.)')) return;
-      if (answered && answered < valid.length && !confirm(`Bạn đã trả lời ${answered}/${valid.length} câu. Nộp bài bây giờ?`)) return;
-      BK.submitted = true; bkStopTimer();
+      if (answered && answered < 40 && !confirm(`Bạn đã trả lời ${answered} câu. Nộp bài bây giờ?`)) return;
+      const btn = root.querySelector('#bk-submit'); BK.busy = true; btn.disabled = true;
+      let key;
+      try { key = await x.getKey(BK.answers.map(v => String(v || '').slice(0, 120))); }
+      catch (e) { BK.busy = false; btn.disabled = false; return toast('Chưa nộp được: ' + e.message); }
+      BK.busy = false; BK.submitted = true; bkStopTimer();
+      key = Array.isArray(key) ? key : [];
+      const valid = key.map((k, i) => k ? i : -1).filter(i => i >= 0 && i < 40);
       let score = 0; const wrong = [];
       valid.forEach(i => {
         const a = BK.answers[i], ok = bkMatch(a, key[i]), blank = !String(a || '').trim();
         if (ok) score++; else if (!blank) wrong.push({ i, a, k: key[i] });
         const row = root.querySelector(`[data-q="${i}"]`); if (row) { row.classList.add(ok ? 'ok' : 'bad'); row.querySelector('em').textContent = ok ? '' : key[i]; }
       });
-      root.querySelectorAll('[data-qi]').forEach(x => x.disabled = true);
-      const total = valid.length || 40;
-      const enough = answered >= Math.ceil(total * 0.7);
-      const band = total === 40 && b.exam !== 'cambridge' ? bandFrom(sk === 'listening' ? IELTS_L : IELTS_R, score, 40) : null;
+      root.querySelectorAll('[data-qi]').forEach(e => e.disabled = true);
+      const total = valid.length || 40, enough = answered >= Math.ceil(total * 0.7);
+      const band = total === 40 && x.exam !== 'cambridge' ? bandFrom(x.skill === 'listening' ? IELTS_L : IELTS_R, score, 40) : null;
       const pct = Math.round(score / total * 100);
-      const rk = bkKey(b, t.n, sk);
-      state.testResults[rk] = { score, total, band: enough ? band : null, pct, answered, date: new Date().toISOString(), book: b.title };
+      state.testResults[x.rk] = { score, total, band: enough ? band : null, pct, answered, date: new Date().toISOString(), book: x.book };
       state.dailyMinutesDone += Math.min(180, Math.round((Date.now() - BK.start) / 60000));
-      // Ghi câu sai vào Sổ lỗi
       state.errorLogs = state.errorLogs || [];
       const have = new Set(state.errorLogs.map(e => e.src).filter(Boolean)); let n = 0;
-      wrong.forEach(w => { const src = `${rk}:${w.i + 1}`; if (have.has(src)) return; state.errorLogs.unshift({ id: Date.now() + n, src, skill: sk === 'listening' ? 'Listening' : 'Reading', orig: `${b.title} · Test ${t.n} · Câu ${w.i + 1} — bạn ghi: "${w.a}"`, fix: `Đáp án: ${w.k}`, cause: 'Từ Sách của tôi', resolved: false }); n++; });
-      try { localStorage.removeItem('c1_bookdraft_' + rk); } catch {}
+      wrong.forEach(w => { const src = `${x.rk}:${w.i + 1}`; if (have.has(src)) return; state.errorLogs.unshift({ id: Date.now() + n, src, skill: x.skill === 'listening' ? 'Listening' : 'Reading', orig: `${x.title} · Câu ${w.i + 1} — bạn ghi: "${w.a}"`, fix: `Đáp án: ${w.k}`, cause: x.cause, resolved: false }); n++; });
+      try { localStorage.removeItem('c1_bookdraft_' + x.rk); } catch {}
       saveState(); renderAllSummary(); if (n) renderErrors();
-      if (answered) addXP(Math.max(3, Math.round(30 * answered / total)), 'Hoàn thành đề trong sách');
+      if (answered) addXP(Math.max(3, Math.round(30 * answered / total)), x.kind === 'lib' ? 'Hoàn thành đề của lớp' : 'Hoàn thành đề trong sách');
       if (n) toast(`Đã ghi ${n} câu sai vào Sổ lỗi.`);
       BK.lastResult = { score, total, band, enough, pct, answered };
-      root.querySelector('#bk-submit').style.display = 'none';
-      bkShowResult(root, BK.lastResult, b, t, sk);
+      if (x.afterGrade) x.afterGrade(BK.lastResult).catch(() => {});
+      btn.style.display = 'none';
+      bkShowResult(root, BK.lastResult);
       if (BK.mobPane !== 'sheet') root.querySelector('[data-mp="sheet"]').click();
       const rr = root.querySelector('#bk-result'); if (rr) rr.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
-    function bkShowResult(root, r, b, t, sk) {
-      const el = root.querySelector('#bk-result'); if (!el) return;
+    function bkShowResult(root, r) {
+      const x = BK.ctx, sk = x.skill, el = root.querySelector('#bk-result'); if (!el) return;
       el.innerHTML = `<div class="bk-res"><h3>Kết quả: ${r.score}/${r.total} (${r.pct}%)${r.band != null && r.enough ? ` · Band ước tính <span style="color:var(--primary);">${r.band.toFixed(1)}</span>` : ''}</h3>
         <p class="muted" style="font-size:12.5px;margin-top:4px;">${r.band != null ? 'Quy đổi theo bảng điểm thô → band thường dùng cho IELTS Academic, chỉ để tham khảo.' : 'Hiển thị tỉ lệ đúng để theo dõi tiến bộ.'} Câu sai có đáp án ghi đỏ ngay dưới ô.${r.band != null && !r.enough ? ' Cần trả lời ít nhất 70% số câu thì mới cập nhật band vào hồ sơ.' : ''}</p>
         <div class="bk-actions">${r.band != null && r.enough ? `<button class="btn btn-soft btn-sm" type="button" id="bk-push">Cập nhật band ${sk === 'listening' ? 'Listening' : 'Reading'} vào hồ sơ</button>` : ''}<button class="btn btn-outline btn-sm" type="button" id="bk-again">${ic('rotate-ccw', 'sm')} Làm lại</button></div></div>`;
-      const p = el.querySelector('#bk-push'); if (p) p.onclick = () => { state.profile.skills[sk === 'listening' ? 'L' : 'R'] = r.band; recordBands(`Sách của tôi: ${b.title} · Test ${t.n}`); saveState(); updateCountdown(); renderAllSummary(); toast('Đã cập nhật hồ sơ!'); p.disabled = true; };
-      el.querySelector('#bk-again').onclick = () => { BK.lastResult = null; try { localStorage.removeItem('c1_bookdraft_' + bkKey(b, t.n, sk)); } catch {} bkStartTest(b.id, t.n, sk); };
+      const p = el.querySelector('#bk-push'); if (p) p.onclick = () => { state.profile.skills[sk === 'listening' ? 'L' : 'R'] = r.band; recordBands(`${x.kind === 'lib' ? 'Đề của lớp' : 'Sách của tôi'}: ${x.title}`); saveState(); updateCountdown(); renderAllSummary(); toast('Đã cập nhật hồ sơ!'); p.disabled = true; };
+      el.querySelector('#bk-again').onclick = () => { try { localStorage.removeItem('c1_bookdraft_' + x.rk); } catch {} bkStartWork(x); };
+    }
+
+    /* =============================================================
+       ĐỀ CỦA LỚP — admin đăng đề (bảng spa_library + kho spa-library riêng tư).
+       Học viên không đọc được cột đáp án; đáp án chỉ trả về qua spa_library_submit (có ghi lượt làm).
+       ============================================================= */
+    const LIB_BUCKET = 'spa-library';
+    const LIB_COLS = 'id,title,exam,skill,page_from,page_to,minutes,pdf_path,audio_path,published,created_at,updated_at';
+    async function libBlob(path, stamp) {
+      const ck = `lib:${path}:${stamp}`;
+      const hit = await bkGet(ck).catch(() => null); if (hit) return hit;
+      const { data, error } = await sb.storage.from(LIB_BUCKET).download(path);
+      if (error) throw new Error('Không tải được file đề: ' + (error.message || 'lỗi mạng'));
+      bkPut(ck, data).catch(() => {});
+      return data;
+    }
+    function libCtx(row) {
+      const ctx = { kind: 'lib', id: 'lib:' + row.id + ':' + row.updated_at, title: row.title, book: row.title, skill: row.skill, from: row.page_from, to: row.page_to, minutes: row.minutes, rk: `lib-${row.id}:${row.skill}`, exam: row.exam, cause: 'Từ Đề của lớp',
+        open: () => bkOpenDoc(ctx.id, () => libBlob(row.pdf_path, row.updated_at)),
+        audioLoad: row.audio_path ? () => libBlob(row.audio_path, row.updated_at) : null,
+        getKey: async answers => {
+          const { data, error } = await sb.rpc('spa_library_submit', { p_id: row.id, p_answers: answers });
+          if (error) throw new Error(viError(error));
+          const r = Array.isArray(data) ? data[0] : data; ctx.attemptId = r && r.attempt_id;
+          return (r && r.answer_key) || [];
+        },
+        afterGrade: async r => { if (ctx.attemptId) await sb.from('spa_library_attempts').update({ score: r.score, total: r.total, band: r.band }).eq('id', ctx.attemptId); } };
+      return ctx;
+    }
+    async function renderClassLib(box) {
+      if (!box) return;
+      if (!(sb && authUser)) { box.innerHTML = `<div class="card bk-intro" style="margin-bottom:14px;"><span class="ic-box">${ic('school', 'sm')}</span><div><strong>Đề của lớp</strong><p class="muted" style="font-size:13px;margin-top:2px;">Đăng nhập để làm các đề giáo viên đăng.</p></div></div>`; return; }
+      box.innerHTML = `<div class="card bk-card" style="margin-bottom:14px;"><div class="bk-head"><span class="ic-box">${ic('school', 'sm')}</span><div style="flex:1;min-width:0;"><h3 class="bk-title">Đề của lớp</h3><div class="muted" style="font-size:12.5px;">Đề giáo viên đăng · chỉ xem trên web</div></div></div><div class="bk-tiles" id="lib-tiles"><div class="muted" style="font-size:13px;">Đang tải…</div></div></div>`;
+      const { data, error } = await sb.from('spa_library').select(LIB_COLS).eq('published', true).order('created_at', { ascending: false }).limit(100);
+      const tiles = box.querySelector('#lib-tiles'); if (!tiles) return;
+      if (error) { tiles.innerHTML = `<div class="muted" style="font-size:13px;">Chưa tải được đề: ${esc(error.message)}</div>`; return; }
+      BK.libRows = data || [];
+      if (!BK.libRows.length) { tiles.style.display = 'block'; tiles.innerHTML = `<div class="muted" style="font-size:13px;">Giáo viên chưa đăng đề nào.</div>`; return; }
+      tiles.innerHTML = BK.libRows.map(r => { const res = state.testResults[`lib-${r.id}:${r.skill}`];
+        return `<button class="bk-tile" type="button" data-lib="${r.id}"><span class="bk-tl">${ic(r.skill === 'listening' ? 'headphones' : 'book-open', 'sm')} ${esc(r.title)}</span><span class="bk-ts">${res ? `${res.score}/${res.total}${res.band != null ? ' · ' + res.band.toFixed(1) : ''}` : `Làm bài · ${r.minutes} phút`}</span></button>`; }).join('');
+      tiles.querySelectorAll('[data-lib]').forEach(b => b.onclick = () => { const r = BK.libRows.find(x => x.id === b.dataset.lib); if (r) bkStartWork(libCtx(r)); });
+    }
+
+    /* Quản trị › Thư viện đề */
+    const ADL = { edit: null, file: null, audio: null, rows: [], attempts: [], open: null };
+    async function renderAdminLib() {
+      const root = document.getElementById('adminlib-root'); if (!root) return;
+      if (!isAdmin || !sb) { root.innerHTML = '<div class="card-soft">Chỉ tài khoản quản trị mới dùng được mục này.</div>'; return; }
+      root.innerHTML = '<div class="card-soft">Đang tải thư viện đề…</div>';
+      const [lib, att] = await Promise.all([
+        sb.from('spa_library').select(LIB_COLS).order('created_at', { ascending: false }).limit(300),
+        sb.from('spa_library_attempts').select('library_id,user_id,score,total,band,created_at').order('created_at', { ascending: false }).limit(3000)]);
+      if (lib.error) { root.innerHTML = `<div class="card-soft">Không tải được: ${esc(lib.error.message)}</div>`; return; }
+      ADL.rows = lib.data || []; ADL.attempts = att.data || [];
+      if (!adminRows) { const { data } = await sb.rpc('spa_admin_users'); adminRows = data || []; }
+      const name = id => { const u = (adminRows || []).find(r => r.id === id); return u ? (u.full_name || u.email || 'Học viên') : 'Học viên'; };
+      const e = ADL.edit || {};
+      root.innerHTML = `<article class="card" style="height:auto;margin-bottom:16px;" id="adl-form"><div class="section-h" style="margin:0 0 6px;"><h2 style="margin:0;">${e.id ? 'Sửa đề' : 'Đăng đề mới'}</h2>${e.id ? `<button class="link-btn" type="button" id="adl-cancel">Hủy sửa</button>` : ''}</div>
+          <div class="bk-split" style="grid-template-columns:minmax(0,1fr) minmax(300px,1fr);"><div class="bk-left" id="adl-view"><div class="card-soft bk-loading">${e.id ? 'Đang mở đề…' : 'Chọn file PDF để xem trước và lấy số trang.'}</div></div>
+          <div class="adl-fields">
+            <div class="bk-add" style="margin-top:0;"><label class="btn btn-outline btn-sm" for="adl-pdf">${ic('upload', 'sm')} ${e.id ? 'Thay file PDF' : 'Chọn file PDF'}</label><input id="adl-pdf" type="file" accept="application/pdf,.pdf" hidden><label class="btn btn-outline btn-sm" for="adl-aud">${ic('music', 'sm')} File nghe</label><input id="adl-aud" type="file" accept="audio/*" hidden></div>
+            <div class="muted" id="adl-files" style="font-size:12.5px;margin:6px 0 4px;">${e.id ? `PDF hiện tại${e.audio_path ? ' · có file nghe' : ''}` : 'Chưa chọn file'}</div>
+            <label class="adl-f">Tên đề<input id="adl-title" maxlength="200" value="${esc(e.title || '')}" placeholder="Ví dụ: Đề luyện Listening tuần 1"></label>
+            <div class="bk-range"><label>Kỳ thi<select id="adl-exam"><option value="ielts">IELTS</option><option value="cambridge" ${e.exam === 'cambridge' ? 'selected' : ''}>Cambridge</option></select></label><label>Kỹ năng<select id="adl-skill"><option value="listening">Listening</option><option value="reading" ${e.skill === 'reading' ? 'selected' : ''}>Reading</option></select></label><label>Phút<input id="adl-min" type="number" min="5" max="240" value="${e.minutes || 30}"></label></div>
+            <div class="bk-range"><label>Từ trang<input id="adl-from" type="number" min="1" value="${e.page_from || 1}"></label><label>đến trang<input id="adl-to" type="number" min="1" value="${e.page_to || 1}"></label><button class="btn btn-outline btn-sm" type="button" id="adl-here">Lấy trang đang xem</button></div>
+            <label class="bk-keylab">Đáp án 1–40 <span class="muted" id="adl-cnt"></span><textarea id="adl-key" rows="7" placeholder="Mỗi dòng một câu, ví dụ:\n1 Jamieson\n2 (the) bridge\n3 B">${esc(bkKeyText(e.key || []))}</textarea></label>
+            <label class="bk-check" style="margin-top:12px;align-items:flex-start;"><input type="checkbox" id="adl-rights" ${e.id ? 'checked' : ''}> <span>Tôi có quyền chia sẻ tài liệu này cho học viên (đề tự soạn, được tác giả cho phép hoặc có giấy phép mở). Không đăng sách hay đề có bản quyền của nhà xuất bản.</span></label>
+            <div class="bk-actions"><button class="btn btn-primary btn-sm" type="button" id="adl-pub">${ic('check', 'sm')} ${e.id ? 'Lưu & hiện cho học viên' : 'Đăng cho học viên'}</button><button class="btn btn-outline btn-sm" type="button" id="adl-draft">Lưu nháp</button></div>
+          </div></div></article>
+        <article class="card" style="height:auto;"><div class="section-h" style="margin:0 0 8px;"><h2 style="margin:0;">Đề đã đăng (${ADL.rows.length})</h2></div>
+          ${ADL.rows.length ? ADL.rows.map(r => { const at = ADL.attempts.filter(a => a.library_id === r.id && a.score != null); const avg = at.length ? (at.reduce((s, a) => s + a.score, 0) / at.length).toFixed(1) : null;
+            return `<div class="adl-row"><div style="min-width:0;flex:1;"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><strong>${esc(r.title)}</strong><span class="badge ${r.published ? 'badge-jade' : 'badge-slate'}">${r.published ? 'Đang hiện' : 'Nháp / đã ẩn'}</span></div>
+              <div class="muted" style="font-size:12.5px;">${r.exam === 'cambridge' ? 'Cambridge' : 'IELTS'} · ${r.skill === 'listening' ? 'Listening' : 'Reading'} · trang ${r.page_from}–${r.page_to} · ${r.minutes} phút · ${at.length} lượt làm${avg ? ` · TB ${avg}/40` : ''}</div>
+              ${ADL.open === r.id ? `<div class="adl-att">${at.length ? at.map(a => `<div><span>${esc(name(a.user_id))}</span><span>${a.score}/${a.total}${a.band != null ? ' · ' + Number(a.band).toFixed(1) : ''}</span><span class="muted">${new Date(a.created_at).toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span></div>`).join('') : '<div class="muted">Chưa có ai nộp bài.</div>'}</div>` : ''}</div>
+              <div class="adl-acts"><button class="link-btn" type="button" data-adl-att="${r.id}">${ADL.open === r.id ? 'Ẩn danh sách' : 'Xem từng người'}</button><button class="link-btn" type="button" data-adl-pub="${r.id}">${r.published ? 'Ẩn' : 'Hiện'}</button><button class="link-btn" type="button" data-adl-edit="${r.id}">Sửa</button><button class="link-btn danger" type="button" data-adl-del="${r.id}">Xóa</button></div></div>`; }).join('') : `<div class="muted" style="font-size:13px;">Chưa có đề nào.</div>`}</article>`;
+      const $ = s => root.querySelector(s);
+      const cnt = () => { $('#adl-cnt').textContent = `(${bkParseKey($('#adl-key').value).filter(Boolean).length}/40)`; }; cnt();
+      $('#adl-key').oninput = cnt;
+      $('#adl-skill').onchange = ev => { $('#adl-min').value = ev.target.value === 'listening' ? 30 : 60; };
+      const view = $('#adl-view');
+      const showPdf = async (id, loader) => { view.innerHTML = '<div class="card-soft bk-loading">Đang mở…</div>'; try { await bkOpenDoc(id, loader); view.innerHTML = bkViewerHTML(''); bkBindViewer(view); await bkRenderPage(view.querySelector('#bk-canvas'), +$('#adl-from').value || 1); } catch (er) { view.innerHTML = `<div class="card-soft bk-loading">${esc(er.message)}</div>`; } };
+      if (ADL.file) showPdf('adl:new:' + ADL.file.name + ADL.file.size, async () => ADL.file);
+      else if (e.id) showPdf('lib:' + e.id + ':' + e.updated_at, () => libBlob(e.pdf_path, e.updated_at));
+      const files = () => { $('#adl-files').textContent = [ADL.file ? `PDF: ${ADL.file.name} (${(ADL.file.size / 1048576).toFixed(1)} MB)` : (e.id ? 'PDF hiện tại' : 'Chưa chọn PDF'), ADL.audio ? `Nghe: ${ADL.audio.name}` : (e.audio_path ? 'có file nghe' : '')].filter(Boolean).join(' · '); };
+      files();
+      $('#adl-pdf').onchange = ev => { const f = ev.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) return toast('File lớn hơn 50 MB.'); ADL.file = f; files(); showPdf('adl:new:' + f.name + f.size, async () => f); };
+      $('#adl-aud').onchange = ev => { const f = ev.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) return toast('File nghe lớn hơn 50 MB.'); ADL.audio = f; files(); };
+      $('#adl-here').onclick = () => { if (!BK.pdf) return toast('Chưa mở file PDF.'); const fr = $('#adl-from'), to = $('#adl-to'); if (!ADL.hereStep) { fr.value = BK.page; to.value = BK.page; ADL.hereStep = 1; toast(`Trang đầu: ${BK.page}. Lật tới trang cuối rồi bấm lần nữa.`); } else { to.value = Math.max(BK.page, +fr.value); ADL.hereStep = 0; toast(`Trang ${fr.value}–${to.value}.`); } };
+      const cancel = $('#adl-cancel'); if (cancel) cancel.onclick = () => { ADL.edit = null; ADL.file = null; ADL.audio = null; renderAdminLib(); };
+      $('#adl-pub').onclick = () => adlSave(root, true);
+      $('#adl-draft').onclick = () => adlSave(root, false);
+      root.querySelectorAll('[data-adl-att]').forEach(b => b.onclick = () => { ADL.open = ADL.open === b.dataset.adlAtt ? null : b.dataset.adlAtt; renderAdminLib(); });
+      root.querySelectorAll('[data-adl-pub]').forEach(b => b.onclick = async () => { const r = ADL.rows.find(x => x.id === b.dataset.adlPub); const { error } = await sb.from('spa_library').update({ published: !r.published }).eq('id', r.id); if (error) return toast('Lỗi: ' + error.message); toast(r.published ? 'Đã ẩn đề với học viên.' : 'Đề đã hiện cho học viên.'); renderAdminLib(); });
+      root.querySelectorAll('[data-adl-edit]').forEach(b => b.onclick = async () => { const r = ADL.rows.find(x => x.id === b.dataset.adlEdit); const { data, error } = await sb.rpc('spa_library_admin_key', { p_id: r.id }); if (error) return toast('Không đọc được đáp án: ' + error.message); ADL.edit = { ...r, key: data || [] }; ADL.file = null; ADL.audio = null; await renderAdminLib(); const fm = document.getElementById('adl-form'); if (fm) fm.scrollIntoView({ behavior: 'smooth' }); });
+      root.querySelectorAll('[data-adl-del]').forEach(b => b.onclick = async () => { const r = ADL.rows.find(x => x.id === b.dataset.adlDel); if (!confirm(`Xóa đề “${r.title}”? File đề và toàn bộ lượt làm của học viên sẽ bị xóa, không khôi phục được.`)) return; const paths = [r.pdf_path, r.audio_path].filter(Boolean); const { error } = await sb.from('spa_library').delete().eq('id', r.id); if (error) return toast('Lỗi: ' + error.message); await sb.storage.from(LIB_BUCKET).remove(paths); if (ADL.edit && ADL.edit.id === r.id) ADL.edit = null; toast('Đã xóa đề.'); renderAdminLib(); });
+    }
+    async function adlSave(root, publish) {
+      const $ = s => root.querySelector(s), e = ADL.edit || {};
+      const title = $('#adl-title').value.trim(), key = bkParseKey($('#adl-key').value), n = key.filter(Boolean).length;
+      let from = Math.max(1, parseInt($('#adl-from').value, 10) || 1), to = Math.max(1, parseInt($('#adl-to').value, 10) || from); if (to < from) [from, to] = [to, from];
+      const minutes = Math.min(240, Math.max(5, parseInt($('#adl-min').value, 10) || 30));
+      if (!title) return toast('Nhập tên đề.');
+      if (!e.id && !ADL.file) return toast('Chọn file PDF đề.');
+      if (n < 1) return toast('Nhập đáp án (mỗi dòng một câu).');
+      if (!$('#adl-rights').checked) return toast('Hãy xác nhận bạn có quyền chia sẻ tài liệu này.');
+      if (BK.pdf && BK.pdfFor && to > BK.pdf.numPages) return toast(`File chỉ có ${BK.pdf.numPages} trang.`);
+      const btns = root.querySelectorAll('#adl-pub, #adl-draft'); btns.forEach(b => b.disabled = true);
+      const id = e.id || (crypto.randomUUID ? crypto.randomUUID() : null);
+      if (!id) { btns.forEach(b => b.disabled = false); return toast('Trình duyệt quá cũ, không tạo được mã đề.'); }
+      const up = [];
+      try {
+        toast('Đang tải file lên…');
+        let pdf_path = e.pdf_path, audio_path = e.audio_path || null;
+        if (ADL.file) { pdf_path = `${id}/de-${Date.now()}.pdf`; const r = await sb.storage.from(LIB_BUCKET).upload(pdf_path, ADL.file, { contentType: 'application/pdf' }); if (r.error) throw r.error; up.push(pdf_path); }
+        if (ADL.audio) { const ext = (ADL.audio.name.split('.').pop() || 'mp3').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 5) || 'mp3'; audio_path = `${id}/nghe-${Date.now()}.${ext}`; const r = await sb.storage.from(LIB_BUCKET).upload(audio_path, ADL.audio, { contentType: ADL.audio.type || 'audio/mpeg' }); if (r.error) throw r.error; up.push(audio_path); }
+        const row = { title, exam: $('#adl-exam').value, skill: $('#adl-skill').value, page_from: from, page_to: to, minutes, answer_key: key, pdf_path, audio_path, published: publish, rights_confirmed: true };
+        const res = e.id ? await sb.from('spa_library').update(row).eq('id', e.id) : await sb.from('spa_library').insert({ id, ...row });
+        if (res.error) throw res.error;
+        const old = [ADL.file && e.pdf_path, ADL.audio && e.audio_path].filter(Boolean);
+        if (old.length) await sb.storage.from(LIB_BUCKET).remove(old);
+        toast(publish ? 'Đã đăng. Học viên đăng nhập là thấy đề.' : 'Đã lưu nháp (học viên chưa thấy).');
+        ADL.edit = null; ADL.file = null; ADL.audio = null; renderAdminLib();
+      } catch (er) {
+        if (up.length) await sb.storage.from(LIB_BUCKET).remove(up);
+        btns.forEach(b => b.disabled = false);
+        toast('Chưa lưu được: ' + (er.message || er));
+      }
     }
     window.addEventListener('resize', () => { if ((BK.view === 'setup' || BK.view === 'work') && BK.pdf) { clearTimeout(window._bkRs); window._bkRs = setTimeout(() => bkRenderPage(document.getElementById('bk-canvas'), BK.page), 200); } });
 
