@@ -1400,7 +1400,23 @@
 
     .fc-banner { display: flex; flex-direction: row; align-items: center; gap: 12px; width: 100%; margin-bottom: 12px; cursor: pointer; color: var(--ink); border-color: var(--primary); background: var(--primary-soft); height: auto; }
     .fc-banner b { color: var(--heading); }
-      /* SÁCH CỦA TÔI */
+      .adl-conv { margin-top: 14px; padding: 12px; border: 1px dashed var(--border-strong, var(--border)); border-radius: 12px; }
+    .adl-convh { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-bottom: 8px; }
+    .adl-tsum { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+    .adl-warn { display: flex; gap: 8px; padding: 8px 10px; border-radius: 10px; background: #FFF6E5; color: #8A5300; font-size: 12.5px; margin-bottom: 8px; }
+    [data-theme="mist"] .adl-warn { background: rgba(163,98,10,.18); color: #F2C46B; }
+    .adl-prev { max-height: 420px; overflow: auto; border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; font-size: 13px; }
+    .adl-pp { padding: 6px 0; border-bottom: 1px solid var(--border); }
+    .adl-pg { margin: 8px 0 4px; }
+    .adl-gh { display: flex; gap: 6px 10px; align-items: center; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
+    .adl-pgn { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; }
+    .adl-pgn input[type=number] { padding: 3px 6px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--ink); }
+    .adl-it { padding: 2px 0 2px 8px; }
+    .adl-it b { font-variant-numeric: tabular-nums; margin-right: 4px; }
+    .adl-ok { color: #15803D; font-weight: 600; }
+    .adl-bad { color: #B42318; font-weight: 600; }
+    .srcpage:not(:empty) { margin-bottom: 10px; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    /* SÁCH CỦA TÔI */
     .bk-intro { display: flex; flex-direction: row; gap: 12px; align-items: flex-start; height: auto; }
     .bk-add { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 12px; }
     .bk-add label.btn { cursor: pointer; }
@@ -4210,11 +4226,11 @@
       if (skill === 'listening') {
         return `<div class="tp-block" data-blk="${i}">${head}
           ${blk.context ? `<div class="qinstr">${md(blk.context)}</div>` : ''}
-          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+          ${blk.script ? `<div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
             <button class="btn btn-primary btn-sm" data-play="${i}">▶ Phát bản ghi</button>
             <button class="btn btn-outline btn-sm" data-stop="${i}">■ Dừng</button>
             <span class="badge badge-slate" data-pstat="${i}">Chưa nghe</span>
-          </div>
+          </div>` : ''}
           <div class="tp-script" data-script="${i}" style="display:none;" class="card-soft"></div>
           ${groups}</div>`;
       }
@@ -4250,7 +4266,7 @@
           : md(it.q) + (it.root ? ` <strong style="letter-spacing:.04em;">(${esc(it.root)})</strong>` : '');
         return `<div class="qitem" data-item="${k}">${num}${q}<div style="margin-top:6px;">${ctl}</div><div class="qfeed" data-feed="${k}"></div></div>`;
       }).join('');
-      return `<div class="qgroup">${g.title ? `<strong style="display:block; margin-bottom:4px;">${md(g.title)}</strong>` : ''}<div class="qinstr">${md(g.instruction || '')}${g.wordLimit ? ` <strong>${esc(g.wordLimit)}</strong>` : ''}</div>${g.stem ? `<div class="card-soft" style="margin-bottom:8px; font-size:13px;">${md(g.stem)}</div>` : ''}${opts}${items}</div>`;
+      return `<div class="qgroup">${g.title ? `<strong style="display:block; margin-bottom:4px;">${md(g.title)}</strong>` : ''}<div class="qinstr">${md(g.instruction || '')}${g.wordLimit ? ` <strong>${esc(g.wordLimit)}</strong>` : ''}</div>${g.stem ? `<div class="card-soft" style="margin-bottom:8px; font-size:13px;">${md(g.stem)}</div>` : ''}${g.page && g.needsImage ? `<button class="btn btn-outline btn-sm" type="button" data-srcpage="${+g.page}" style="margin-bottom:8px;">Xem trang gốc (tr. ${+g.page})</button><div class="srcpage"></div>` : ''}${opts}${items}</div>`;
     }
 
     /* Listening: đọc bản ghi bằng giọng máy, mỗi người nói một giọng */
@@ -4446,6 +4462,11 @@
         if (st.answered === 0 && !confirm('Bạn chưa trả lời câu nào. Vẫn nộp để xem đáp án và giải thích?\n(Bài trống không được cộng XP, không ghi vào Sổ lỗi và không cập nhật band.)')) return;
         if (st.answered > 0 && st.answered < st.total && !confirm(`Bạn đã trả lời ${st.answered}/${st.total} câu, còn ${st.total - st.answered} câu bỏ trống. Nộp bài bây giờ?`)) return;
       }
+      if (TP.lib && !TP.keyReady) {
+        const sbtn = document.getElementById('tp-submit'); sbtn.disabled = true; const lbl = sbtn.textContent; sbtn.textContent = 'Đang chấm…';
+        libFetchKeyForTP().then(() => { sbtn.disabled = false; sbtn.textContent = lbl; submitTP(true); }).catch(e => { sbtn.disabled = false; sbtn.textContent = lbl; toast('Chưa nộp được: ' + e.message); });
+        return;
+      }
       TP.submitted = true;
       if (TP.stopAudio) TP.stopAudio();
       let marks = 0, max = 0; const wrong = [];
@@ -4467,7 +4488,7 @@
       });
       inner.querySelectorAll('[data-qk]').forEach(e => e.disabled = true);
       const isIelts = TP.exam === 'ielts' && !TP.typePractice;
-      const band = isIelts ? bandFrom(TP.skill === 'listening' ? IELTS_L : IELTS_R, marks, max) : null;
+      const band = isIelts && (!TP.lib || max >= 35) ? bandFrom(TP.skill === 'listening' ? IELTS_L : IELTS_R, marks, max) : null;
       const pct = max ? Math.round(marks / max * 100) : 0;
       const logged = logWrongAnswers(wrong);
       const enough = st.answered >= Math.ceil(st.total * 0.7);
@@ -4490,7 +4511,8 @@
     }
     function saveResult(r) {
       const key = TP.typePractice ? TP.testId : `${TP.testId}:${TP.skill}`;
-      state.testResults[key] = { ...r, date: new Date().toISOString() };
+      state.testResults[key] = { ...r, date: new Date().toISOString(), ...(TP.lib ? { book: TP.lib.title } : {}) };
+      if (TP.lib && TP.attemptId && sb) sb.from('spa_library_attempts').update({ score: r.score, total: r.total, band: r.band }).eq('id', TP.attemptId).then(() => {}, () => {});
       state.dailyMinutesDone += Math.round((Date.now() - TP.start) / 60000);
       saveState(); renderAllSummary();
       if (document.getElementById('sub-bank').classList.contains('active')) renderBank();
@@ -5625,7 +5647,7 @@
        Học viên không đọc được cột đáp án; đáp án chỉ trả về qua spa_library_submit (có ghi lượt làm).
        ============================================================= */
     const LIB_BUCKET = 'spa-library';
-    const LIB_COLS = 'id,title,exam,skill,page_from,page_to,minutes,pdf_path,audio_path,published,created_at,updated_at';
+    const LIB_COLS = 'id,title,exam,skill,page_from,page_to,minutes,pdf_path,audio_path,published,created_at,updated_at,test_json';
     async function libBlob(path, stamp) {
       const ck = `lib:${path}:${stamp}`;
       const hit = await bkGet(ck).catch(() => null); if (hit) return hit;
@@ -5657,8 +5679,8 @@
       BK.libRows = data || [];
       if (!BK.libRows.length) { tiles.style.display = 'block'; tiles.innerHTML = `<div class="muted" style="font-size:13px;">Giáo viên chưa đăng đề nào.</div>`; return; }
       tiles.innerHTML = BK.libRows.map(r => { const res = state.testResults[`lib-${r.id}:${r.skill}`];
-        return `<button class="bk-tile" type="button" data-lib="${r.id}"><span class="bk-tl">${ic(r.skill === 'listening' ? 'headphones' : 'book-open', 'sm')} ${esc(r.title)}</span><span class="bk-ts">${res ? `${res.score}/${res.total}${res.band != null ? ' · ' + res.band.toFixed(1) : ''}` : `Làm bài · ${r.minutes} phút`}</span></button>`; }).join('');
-      tiles.querySelectorAll('[data-lib]').forEach(b => b.onclick = () => { const r = BK.libRows.find(x => x.id === b.dataset.lib); if (r) bkStartWork(libCtx(r)); });
+        return `<button class="bk-tile" type="button" data-lib="${r.id}"><span class="bk-tl">${ic(r.skill === 'listening' ? 'headphones' : 'book-open', 'sm')} ${esc(r.title)}</span><span class="bk-ts">${res ? `${res.score}/${res.total}${res.band != null ? ' · ' + res.band.toFixed(1) : ''}` : `Làm bài · ${r.minutes} phút${r.test_json ? ' · trên máy' : ''}`}</span></button>`; }).join('');
+      tiles.querySelectorAll('[data-lib]').forEach(b => b.onclick = () => { const r = BK.libRows.find(x => x.id === b.dataset.lib); if (!r) return; if (r.test_json && (r.test_json.parts || []).length) openLibTest(r); else bkStartWork(libCtx(r)); });
     }
 
     /* Quản trị › Thư viện đề */
@@ -5684,18 +5706,22 @@
             <div class="bk-range"><label>Kỳ thi<select id="adl-exam"><option value="ielts">IELTS</option><option value="cambridge" ${e.exam === 'cambridge' ? 'selected' : ''}>Cambridge</option></select></label><label>Kỹ năng<select id="adl-skill"><option value="listening">Listening</option><option value="reading" ${e.skill === 'reading' ? 'selected' : ''}>Reading</option></select></label><label>Phút<input id="adl-min" type="number" min="5" max="240" value="${e.minutes || 30}"></label></div>
             <div class="bk-range"><label>Từ trang<input id="adl-from" type="number" min="1" value="${e.page_from || 1}"></label><label>đến trang<input id="adl-to" type="number" min="1" value="${e.page_to || 1}"></label><button class="btn btn-outline btn-sm" type="button" id="adl-here">Lấy trang đang xem</button></div>
             <label class="bk-keylab">Đáp án 1–40 <span class="muted" id="adl-cnt"></span><textarea id="adl-key" rows="7" placeholder="Mỗi dòng một câu, ví dụ:\n1 Jamieson\n2 (the) bridge\n3 B">${esc(bkKeyText(e.key || []))}</textarea></label>
+            <div class="adl-conv"><div class="adl-convh"><strong>Bài làm trên máy</strong><button class="btn btn-soft btn-sm" type="button" id="adl-conv">${ic('sparkles', 'sm')} ${ADL.test ? 'Chuyển lại' : 'Chuyển thành bài làm trên máy'}</button></div><div id="adl-test"></div></div>
             <label class="bk-check" style="margin-top:12px;align-items:flex-start;"><input type="checkbox" id="adl-rights" ${e.id ? 'checked' : ''}> <span>Tôi có quyền chia sẻ tài liệu này cho học viên (đề tự soạn, được tác giả cho phép hoặc có giấy phép mở). Không đăng sách hay đề có bản quyền của nhà xuất bản.</span></label>
             <div class="bk-actions"><button class="btn btn-primary btn-sm" type="button" id="adl-pub">${ic('check', 'sm')} ${e.id ? 'Lưu & hiện cho học viên' : 'Đăng cho học viên'}</button><button class="btn btn-outline btn-sm" type="button" id="adl-draft">Lưu nháp</button></div>
           </div></div></article>
         <article class="card" style="height:auto;"><div class="section-h" style="margin:0 0 8px;"><h2 style="margin:0;">Đề đã đăng (${ADL.rows.length})</h2></div>
           ${ADL.rows.length ? ADL.rows.map(r => { const at = ADL.attempts.filter(a => a.library_id === r.id && a.score != null); const avg = at.length ? (at.reduce((s, a) => s + a.score, 0) / at.length).toFixed(1) : null;
-            return `<div class="adl-row"><div style="min-width:0;flex:1;"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><strong>${esc(r.title)}</strong><span class="badge ${r.published ? 'badge-jade' : 'badge-slate'}">${r.published ? 'Đang hiện' : 'Nháp / đã ẩn'}</span></div>
+            return `<div class="adl-row"><div style="min-width:0;flex:1;"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><strong>${esc(r.title)}</strong><span class="badge ${r.published ? 'badge-jade' : 'badge-slate'}">${r.published ? 'Đang hiện' : 'Nháp / đã ẩn'}</span><span class="badge badge-slate">${r.test_json ? 'Làm trên máy' : 'PDF + phiếu'}</span></div>
               <div class="muted" style="font-size:12.5px;">${r.exam === 'cambridge' ? 'Cambridge' : 'IELTS'} · ${r.skill === 'listening' ? 'Listening' : 'Reading'} · trang ${r.page_from}–${r.page_to} · ${r.minutes} phút · ${at.length} lượt làm${avg ? ` · TB ${avg}/40` : ''}</div>
               ${ADL.open === r.id ? `<div class="adl-att">${at.length ? at.map(a => `<div><span>${esc(name(a.user_id))}</span><span>${a.score}/${a.total}${a.band != null ? ' · ' + Number(a.band).toFixed(1) : ''}</span><span class="muted">${new Date(a.created_at).toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span></div>`).join('') : '<div class="muted">Chưa có ai nộp bài.</div>'}</div>` : ''}</div>
               <div class="adl-acts"><button class="link-btn" type="button" data-adl-att="${r.id}">${ADL.open === r.id ? 'Ẩn danh sách' : 'Xem từng người'}</button><button class="link-btn" type="button" data-adl-pub="${r.id}">${r.published ? 'Ẩn' : 'Hiện'}</button><button class="link-btn" type="button" data-adl-edit="${r.id}">Sửa</button><button class="link-btn danger" type="button" data-adl-del="${r.id}">Xóa</button></div></div>`; }).join('') : `<div class="muted" style="font-size:13px;">Chưa có đề nào.</div>`}</article>`;
       const $ = s => root.querySelector(s);
       const cnt = () => { $('#adl-cnt').textContent = `(${bkParseKey($('#adl-key').value).filter(Boolean).length}/40)`; }; cnt();
       $('#adl-key').oninput = cnt;
+      $('#adl-key').onchange = () => adlBindTest(root);
+      $('#adl-conv').onclick = () => adlConvert(root);
+      adlBindTest(root);
       $('#adl-skill').onchange = ev => { $('#adl-min').value = ev.target.value === 'listening' ? 30 : 60; };
       const view = $('#adl-view');
       const showPdf = async (id, loader) => { view.innerHTML = '<div class="card-soft bk-loading">Đang mở…</div>'; try { await bkOpenDoc(id, loader); view.innerHTML = bkViewerHTML(''); bkBindViewer(view); await bkRenderPage(view.querySelector('#bk-canvas'), +$('#adl-from').value || 1); } catch (er) { view.innerHTML = `<div class="card-soft bk-loading">${esc(er.message)}</div>`; } };
@@ -5706,12 +5732,12 @@
       $('#adl-pdf').onchange = ev => { const f = ev.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) return toast('File lớn hơn 50 MB.'); ADL.file = f; files(); showPdf('adl:new:' + f.name + f.size, async () => f); };
       $('#adl-aud').onchange = ev => { const f = ev.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) return toast('File nghe lớn hơn 50 MB.'); ADL.audio = f; files(); };
       $('#adl-here').onclick = () => { if (!BK.pdf) return toast('Chưa mở file PDF.'); const fr = $('#adl-from'), to = $('#adl-to'); if (!ADL.hereStep) { fr.value = BK.page; to.value = BK.page; ADL.hereStep = 1; toast(`Trang đầu: ${BK.page}. Lật tới trang cuối rồi bấm lần nữa.`); } else { to.value = Math.max(BK.page, +fr.value); ADL.hereStep = 0; toast(`Trang ${fr.value}–${to.value}.`); } };
-      const cancel = $('#adl-cancel'); if (cancel) cancel.onclick = () => { ADL.edit = null; ADL.file = null; ADL.audio = null; renderAdminLib(); };
+      const cancel = $('#adl-cancel'); if (cancel) cancel.onclick = () => { ADL.edit = null; ADL.file = null; ADL.audio = null; ADL.test = null; ADL.testSet = false; ADL.warnings = []; renderAdminLib(); };
       $('#adl-pub').onclick = () => adlSave(root, true);
       $('#adl-draft').onclick = () => adlSave(root, false);
       root.querySelectorAll('[data-adl-att]').forEach(b => b.onclick = () => { ADL.open = ADL.open === b.dataset.adlAtt ? null : b.dataset.adlAtt; renderAdminLib(); });
       root.querySelectorAll('[data-adl-pub]').forEach(b => b.onclick = async () => { const r = ADL.rows.find(x => x.id === b.dataset.adlPub); const { error } = await sb.from('spa_library').update({ published: !r.published }).eq('id', r.id); if (error) return toast('Lỗi: ' + error.message); toast(r.published ? 'Đã ẩn đề với học viên.' : 'Đề đã hiện cho học viên.'); renderAdminLib(); });
-      root.querySelectorAll('[data-adl-edit]').forEach(b => b.onclick = async () => { const r = ADL.rows.find(x => x.id === b.dataset.adlEdit); const { data, error } = await sb.rpc('spa_library_admin_key', { p_id: r.id }); if (error) return toast('Không đọc được đáp án: ' + error.message); ADL.edit = { ...r, key: data || [] }; ADL.file = null; ADL.audio = null; await renderAdminLib(); const fm = document.getElementById('adl-form'); if (fm) fm.scrollIntoView({ behavior: 'smooth' }); });
+      root.querySelectorAll('[data-adl-edit]').forEach(b => b.onclick = async () => { const r = ADL.rows.find(x => x.id === b.dataset.adlEdit); const { data, error } = await sb.rpc('spa_library_admin_key', { p_id: r.id }); if (error) return toast('Không đọc được đáp án: ' + error.message); ADL.edit = { ...r, key: data || [] }; ADL.file = null; ADL.audio = null; ADL.test = r.test_json || null; ADL.testSet = false; ADL.warnings = []; await renderAdminLib(); const fm = document.getElementById('adl-form'); if (fm) fm.scrollIntoView({ behavior: 'smooth' }); });
       root.querySelectorAll('[data-adl-del]').forEach(b => b.onclick = async () => { const r = ADL.rows.find(x => x.id === b.dataset.adlDel); if (!confirm(`Xóa đề “${r.title}”? File đề và toàn bộ lượt làm của học viên sẽ bị xóa, không khôi phục được.`)) return; const paths = [r.pdf_path, r.audio_path].filter(Boolean); const { error } = await sb.from('spa_library').delete().eq('id', r.id); if (error) return toast('Lỗi: ' + error.message); await sb.storage.from(LIB_BUCKET).remove(paths); if (ADL.edit && ADL.edit.id === r.id) ADL.edit = null; toast('Đã xóa đề.'); renderAdminLib(); });
     }
     async function adlSave(root, publish) {
@@ -5724,6 +5750,8 @@
       if (n < 1) return toast('Nhập đáp án (mỗi dòng một câu).');
       if (!$('#adl-rights').checked) return toast('Hãy xác nhận bạn có quyền chia sẻ tài liệu này.');
       if (BK.pdf && BK.pdfFor && to > BK.pdf.numPages) return toast(`File chỉ có ${BK.pdf.numPages} trang.`);
+      if (ADL.test && publish) { const miss = [...new Set(libNums(ADL.test))].filter(q => !key[q - 1]); if (miss.length && !confirm(`Bản làm trên máy có ${miss.length} câu chưa có đáp án (${miss.slice(0, 10).join(', ')}${miss.length > 10 ? '…' : ''}). Những câu này sẽ bị tính sai. Vẫn đăng?`)) return; }
+      if (ADL.test && $('#adl-skill').value !== ADL.test.skill && !confirm('Kỹ năng đã đổi so với lúc chuyển đề. Vẫn lưu?')) return;
       const btns = root.querySelectorAll('#adl-pub, #adl-draft'); btns.forEach(b => b.disabled = true);
       const id = e.id || (crypto.randomUUID ? crypto.randomUUID() : null);
       if (!id) { btns.forEach(b => b.disabled = false); return toast('Trình duyệt quá cũ, không tạo được mã đề.'); }
@@ -5734,12 +5762,13 @@
         if (ADL.file) { pdf_path = `${id}/de-${Date.now()}.pdf`; const r = await sb.storage.from(LIB_BUCKET).upload(pdf_path, ADL.file, { contentType: 'application/pdf' }); if (r.error) throw r.error; up.push(pdf_path); }
         if (ADL.audio) { const ext = (ADL.audio.name.split('.').pop() || 'mp3').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 5) || 'mp3'; audio_path = `${id}/nghe-${Date.now()}.${ext}`; const r = await sb.storage.from(LIB_BUCKET).upload(audio_path, ADL.audio, { contentType: ADL.audio.type || 'audio/mpeg' }); if (r.error) throw r.error; up.push(audio_path); }
         const row = { title, exam: $('#adl-exam').value, skill: $('#adl-skill').value, page_from: from, page_to: to, minutes, answer_key: key, pdf_path, audio_path, published: publish, rights_confirmed: true };
+        if (ADL.testSet || !e.id) row.test_json = ADL.test && ADL.test.parts.length ? { ...ADL.test, skill: row.skill } : null;
         const res = e.id ? await sb.from('spa_library').update(row).eq('id', e.id) : await sb.from('spa_library').insert({ id, ...row });
         if (res.error) throw res.error;
         const old = [ADL.file && e.pdf_path, ADL.audio && e.audio_path].filter(Boolean);
         if (old.length) await sb.storage.from(LIB_BUCKET).remove(old);
         toast(publish ? 'Đã đăng. Học viên đăng nhập là thấy đề.' : 'Đã lưu nháp (học viên chưa thấy).');
-        ADL.edit = null; ADL.file = null; ADL.audio = null; renderAdminLib();
+        ADL.edit = null; ADL.file = null; ADL.audio = null; ADL.test = null; ADL.testSet = false; ADL.warnings = []; renderAdminLib();
       } catch (er) {
         if (up.length) await sb.storage.from(LIB_BUCKET).remove(up);
         btns.forEach(b => b.disabled = false);
@@ -5747,6 +5776,149 @@
       }
     }
     window.addEventListener('resize', () => { if ((BK.view === 'setup' || BK.view === 'work') && BK.pdf) { clearTimeout(window._bkRs); window._bkRs = setTimeout(() => bkRenderPage(document.getElementById('bk-canvas'), BK.page), 200); } });
+
+    /* ---------- Đề của lớp: chuyển PDF thành đề làm trên máy ---------- */
+    let pdfLibP = null;
+    function loadPdfLib() {
+      if (window.PDFLib) return Promise.resolve(window.PDFLib);
+      return pdfLibP || (pdfLibP = new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js'; s.onload = () => res(window.PDFLib); s.onerror = () => { pdfLibP = null; rej(new Error('Không tải được thư viện cắt trang PDF.')); }; document.head.appendChild(s); }));
+    }
+    async function pdfSubsetB64(blob, from, to) {
+      const L = await loadPdfLib();
+      const src = await L.PDFDocument.load(await blob.arrayBuffer(), { ignoreEncryption: true });
+      const total = src.getPageCount(); from = Math.max(1, Math.min(from, total)); to = Math.max(from, Math.min(to, total));
+      const out = await L.PDFDocument.create();
+      const pages = await out.copyPages(src, Array.from({ length: to - from + 1 }, (_, i) => from - 1 + i));
+      pages.forEach(p => out.addPage(p));
+      const bytes = await out.save();
+      let bin = ''; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+      return btoa(bin);
+    }
+    const LIB_TYPES = ['gap', 'mcq', 'multi', 'match', 'tfng', 'ynng'];
+    function libNormTest(raw, skill) {
+      const parts = (raw && raw.parts || []).map(p => ({
+        title: String(p.title || '').slice(0, 200), context: p.context ? String(p.context) : undefined, subtitle: p.subtitle ? String(p.subtitle) : undefined,
+        paragraphs: skill === 'reading' ? (p.paragraphs || []).filter(x => x && x.text).map(x => ({ label: x.label ? String(x.label).slice(0, 6) : undefined, text: String(x.text) })) : undefined,
+        groups: (p.groups || []).map(g => {
+          let type = LIB_TYPES.includes(g.type) ? g.type : 'gap';
+          const options = Array.isArray(g.options) ? g.options.filter(o => o && o.key).map(o => ({ key: String(o.key).trim(), text: String(o.text || '') })) : undefined;
+          if (type === 'match' && !(options && options.length)) type = 'gap';
+          const items = (g.items || []).map(it => {
+            const ns = (Array.isArray(it.n) ? it.n : [it.n]).map(x => parseInt(x, 10)).filter(x => x >= 1 && x <= 60);
+            if (!ns.length) return null;
+            const o = { n: type === 'multi' && ns.length > 1 ? ns : ns[0], q: String(it.q || '') };
+            if ((type === 'mcq' || type === 'multi') && Array.isArray(it.options)) o.options = it.options.map(String);
+            return o;
+          }).filter(Boolean);
+          return { type, title: g.title || undefined, instruction: String(g.instruction || ''), wordLimit: g.wordLimit || undefined, stem: g.stem || undefined, page: parseInt(g.page, 10) || undefined, needsImage: !!g.needsImage, options: type === 'match' ? options : undefined, items };
+        }).filter(g => g.items.length)
+      })).filter(p => p.groups.length);
+      return { v: 1, skill, parts };
+    }
+    const libNums = t => { const s = []; (t.parts || []).forEach(p => p.groups.forEach(g => g.items.forEach(it => (Array.isArray(it.n) ? it.n : [it.n]).forEach(n => s.push(n))))); return s; };
+    function libExpandGap(k) {
+      const out = new Set();
+      String(k).split('/').map(x => x.trim()).filter(Boolean).forEach(a => { out.add(a.replace(/[()]/g, '').replace(/\s+/g, ' ').trim()); out.add(a.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()); });
+      return [...out].filter(Boolean);
+    }
+    const LIB_TF = { t: 'TRUE', true: 'TRUE', f: 'FALSE', false: 'FALSE', ng: 'NOT GIVEN', 'not given': 'NOT GIVEN', y: 'YES', yes: 'YES', n: 'NO', no: 'NO' };
+    function libApplyKey(blocks, key) {
+      blocks.forEach(b => (b.groups || []).forEach(g => g.items.forEach(it => {
+        const ns = Array.isArray(it.n) ? it.n : [it.n];
+        if (g.type === 'multi') {
+          const letters = new Set(); ns.forEach(n => String(key[n - 1] || '').split(/[\s,&;/]+/).map(x => x.trim().toUpperCase()).filter(x => /^[A-Z]$/.test(x)).forEach(x => letters.add(x)));
+          it.answer = letters.size ? [...letters].sort() : ['?'];
+          return;
+        }
+        const k = String(key[ns[0] - 1] || '').trim();
+        if (!k) { it.answer = ['\u0000chưa có đáp án']; return; }
+        if (g.type === 'tfng' || g.type === 'ynng') it.answer = LIB_TF[k.toLowerCase()] || k.toUpperCase();
+        else if (g.type === 'mcq' || g.type === 'match') it.answer = k.split('/').map(x => x.trim()).filter(Boolean);
+        else it.answer = libExpandGap(k);
+      })));
+      return blocks;
+    }
+    function libTestBlocks(t) { return JSON.parse(JSON.stringify(t.parts || [])); }
+
+    async function openLibTest(row) {
+      const t = row.test_json, skill = row.skill;
+      const blocks = libTestBlocks(t);
+      let html = `<div class="card-soft" style="font-size:13px;">Đề của lớp · thời gian <strong>${row.minutes} phút</strong>. ${skill === 'listening' ? 'Bấm phát file nghe bên dưới rồi làm bài.' : ''} Gặp bản đồ, hình hay bảng thì bấm “Xem trang gốc”.</div>`;
+      if (skill === 'listening') html += `<div class="tp-block" id="lib-audio">${row.audio_path ? '<div class="muted" style="font-size:13px;">Đang tải file nghe…</div>' : '<div class="muted" style="font-size:13px;">Đề này chưa có file nghe trên web.</div>'}</div>`;
+      html += blocks.map((blk, i) => blockHTML(skill, blk, i)).join('');
+      const ctx = { id: 'lib:' + row.id + ':' + row.updated_at };
+      openTP({ title: row.title, exam: row.exam, skill, testId: `lib-${row.id}`, limit: row.minutes * 60, html, blocks, sec: t, strict: false, lib: row });
+      if (skill === 'listening' && row.audio_path) libBlob(row.audio_path, row.updated_at).then(b => { const box = document.getElementById('lib-audio'); if (!box || !TP || TP.lib !== row) return; const url = URL.createObjectURL(b); box.innerHTML = `<audio controls preload="metadata" src="${url}" style="width:100%;"></audio>`; }).catch(e => { const box = document.getElementById('lib-audio'); if (box) box.innerHTML = `<div class="muted" style="font-size:13px;">${esc(e.message)}</div>`; });
+      document.querySelectorAll('#tp-inner [data-srcpage]').forEach(btn => btn.onclick = async () => {
+        const box = btn.nextElementSibling; if (!box) return;
+        if (box.dataset.open) { box.innerHTML = ''; delete box.dataset.open; btn.textContent = `Xem trang gốc (tr. ${btn.dataset.srcpage})`; return; }
+        box.dataset.open = 1; box.innerHTML = '<div class="muted" style="font-size:13px;padding:8px;">Đang mở trang…</div>'; btn.textContent = 'Ẩn trang gốc';
+        try { await bkOpenDoc(ctx.id, () => libBlob(row.pdf_path, row.updated_at)); box.innerHTML = '<div class="bk-canvas-wrap" style="max-height:none;"><canvas></canvas></div>'; await bkRenderPage(box.querySelector('canvas'), +btn.dataset.srcpage); }
+        catch (e) { box.innerHTML = `<div class="muted" style="font-size:13px;padding:8px;">${esc(e.message)}</div>`; }
+      });
+    }
+    async function libFetchKeyForTP() {
+      const answers = Array(60).fill('');
+      TP.blocks.forEach(b => (b.groups || []).forEach(g => g.items.forEach(it => { const a = readAnswer(itemKey(it), g), ns = Array.isArray(it.n) ? it.n : [it.n]; if (Array.isArray(a)) ns.forEach((n, i) => { answers[n - 1] = a[i] || ''; }); else answers[ns[0] - 1] = String(a || '').slice(0, 120); })));
+      while (answers.length && !answers[answers.length - 1]) answers.pop();
+      const { data, error } = await sb.rpc('spa_library_submit', { p_id: TP.lib.id, p_answers: answers });
+      if (error) throw new Error(viError(error));
+      const r = Array.isArray(data) ? data[0] : data;
+      TP.attemptId = r && r.attempt_id;
+      libApplyKey(TP.blocks, (r && r.answer_key) || []);
+      TP.keyReady = true;
+    }
+
+    /* Admin: khối chuyển đổi trong form đăng đề */
+    function adlTestHTML() {
+      const t = ADL.test, key = bkParseKey((document.getElementById('adl-key') || {}).value || '');
+      if (!t) return `<div class="muted" style="font-size:13px;">Chưa chuyển. Học viên sẽ làm trên PDF + phiếu trả lời. Bấm nút trên để AI tách câu hỏi thành đề làm trên máy (khoảng 1–2 phút).</div>`;
+      const nums = libNums(t), uniq = [...new Set(nums)].sort((a, b) => a - b);
+      const noKey = uniq.filter(n => !key[n - 1]);
+      const missing = []; if (uniq.length) for (let i = 1; i <= Math.max(...uniq); i++) if (!uniq.includes(i)) missing.push(i);
+      const dup = nums.filter((n, i) => nums.indexOf(n) !== i);
+      const blocks = libApplyKey(libTestBlocks(t), key);
+      const warn = [...(ADL.warnings || []), missing.length ? `Thiếu câu: ${missing.join(', ')}` : '', dup.length ? `Câu bị lặp: ${[...new Set(dup)].join(', ')}` : '', noKey.length ? `Chưa có đáp án cho câu: ${noKey.join(', ')}` : ''].filter(Boolean);
+      return `<div class="adl-tsum"><span class="badge badge-jade">${uniq.length} câu · ${t.parts.length} ${t.skill === 'reading' ? 'bài đọc' : 'phần'}</span>${t.skill === 'reading' ? `<span class="muted" style="font-size:12.5px;">${t.parts.reduce((s, p) => s + (p.paragraphs || []).length, 0)} đoạn văn</span>` : ''}<button class="link-btn danger" type="button" id="adl-tdrop">Gỡ bản làm trên máy</button></div>
+        ${warn.length ? `<div class="adl-warn">${ic('circle-alert', 'sm')}<div>${warn.map(w => `<div>${esc(w)}</div>`).join('')}</div></div>` : ''}
+        <div class="adl-prev">${blocks.map((p, pi) => `<div class="adl-pp"><strong>${esc(p.title)}</strong>${p.paragraphs && p.paragraphs.length ? `<div class="muted" style="font-size:12px;">${esc(p.paragraphs.map(x => x.text).join(' ').slice(0, 160))}…</div>` : ''}
+          ${p.groups.map((g, gi) => `<div class="adl-pg"><div class="adl-gh"><span class="badge badge-slate">${g.type}</span> <span>${esc(g.instruction).slice(0, 140)}</span><label class="adl-pgn">Trang gốc <input type="number" min="1" data-gp="${pi}.${gi}" value="${g.page || ''}" style="width:64px;"></label><label class="adl-pgn"><input type="checkbox" data-gi="${pi}.${gi}" ${g.needsImage ? 'checked' : ''}> Hiện nút xem trang</label></div>
+            ${g.items.map(it => { const ns = Array.isArray(it.n) ? it.n : [it.n]; const a = it.answer, bad = Array.isArray(a) && String(a[0]).startsWith('\u0000');
+              return `<div class="adl-it"><b>${ns.join('–')}</b> <span>${esc(it.q).slice(0, 180)}</span>${it.options ? `<span class="muted"> · ${it.options.length} lựa chọn</span>` : ''} <span class="${bad ? 'adl-bad' : 'adl-ok'}">→ ${bad ? 'chưa có đáp án' : esc(Array.isArray(a) ? a.join(' / ') : a)}</span></div>`; }).join('')}</div>`).join('')}</div>`).join('')}</div>
+        <details class="lesson" style="margin-top:10px;"><summary><span>Sửa nâng cao (JSON)</span></summary><div class="lesson-body"><textarea id="adl-tjson" rows="10" style="width:100%;font:12px/1.45 ui-monospace,Menlo,monospace;">${esc(JSON.stringify(t, null, 1))}</textarea><button class="btn btn-outline btn-sm" type="button" id="adl-tjson-apply" style="margin-top:8px;">Áp dụng JSON</button></div></details>`;
+    }
+    function adlBindTest(root) {
+      const box = root.querySelector('#adl-test'); if (!box) return;
+      box.innerHTML = adlTestHTML();
+      const d = box.querySelector('#adl-tdrop'); if (d) d.onclick = () => { if (!confirm('Gỡ bản làm trên máy? Học viên sẽ làm bằng PDF + phiếu.')) return; ADL.test = null; ADL.testSet = true; ADL.warnings = []; adlBindTest(root); };
+      box.querySelectorAll('[data-gp]').forEach(inp => inp.onchange = () => { const [p, g] = inp.dataset.gp.split('.').map(Number); ADL.test.parts[p].groups[g].page = parseInt(inp.value, 10) || undefined; ADL.testSet = true; });
+      box.querySelectorAll('[data-gi]').forEach(inp => inp.onchange = () => { const [p, g] = inp.dataset.gi.split('.').map(Number); ADL.test.parts[p].groups[g].needsImage = inp.checked; ADL.testSet = true; });
+      const ap = box.querySelector('#adl-tjson-apply'); if (ap) ap.onclick = () => { try { const j = JSON.parse(box.querySelector('#adl-tjson').value); ADL.test = libNormTest(j, root.querySelector('#adl-skill').value); ADL.testSet = true; toast('Đã áp dụng.'); adlBindTest(root); } catch (e) { toast('JSON không hợp lệ: ' + e.message); } };
+    }
+    async function adlConvert(root) {
+      const $ = s => root.querySelector(s), e = ADL.edit || {}, btn = $('#adl-conv');
+      let from = Math.max(1, parseInt($('#adl-from').value, 10) || 1), to = Math.max(from, parseInt($('#adl-to').value, 10) || from);
+      if (to - from > 30) return toast('Chọn tối đa 31 trang đề mỗi lần chuyển.');
+      if (!ADL.file && !e.pdf_path) return toast('Chọn file PDF đề trước.');
+      const st = $('#adl-test');
+      btn.disabled = true; const old = btn.innerHTML; btn.innerHTML = `${ic('refresh-cw', 'sm')} Đang chuyển…`;
+      st.innerHTML = `<div class="muted" style="font-size:13px;">AI đang đọc trang ${from}–${to}. Việc này mất khoảng 1–2 phút, đừng đóng trang.</div>`;
+      try {
+        const blob = ADL.file || await libBlob(e.pdf_path, e.updated_at);
+        const pdf = await pdfSubsetB64(blob, from, to);
+        if (pdf.length > 26e6) throw new Error('Các trang đề quá nặng. Hãy chọn ít trang hơn.');
+        const { data } = await sb.auth.getSession(); const token = data && data.session && data.session.access_token;
+        if (!token) throw new Error('Phiên đăng nhập hết hạn. Đăng nhập lại nhé.');
+        const r = await fetch(SUPABASE_URL + '/functions/v1/spa-lib-convert', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token, apikey: SUPABASE_ANON_KEY }, body: JSON.stringify({ pdf, skill: $('#adl-skill').value, exam: $('#adl-exam').value, firstPage: from }) });
+        let j = {}; try { j = await r.json(); } catch {}
+        if (!r.ok) throw new Error(j.message || `Máy chủ báo lỗi ${r.status}.`);
+        ADL.test = libNormTest(j.test, $('#adl-skill').value); ADL.testSet = true; ADL.warnings = j.warnings || [];
+        if (!libNums(ADL.test).length) throw new Error('AI không tìm thấy câu hỏi nào trong các trang này. Kiểm tra lại số trang.');
+        toast(`Đã chuyển xong ${new Set(libNums(ADL.test)).size} câu. Xem lại rồi đăng nhé.`);
+      } catch (er) { toast('Chưa chuyển được: ' + er.message); if (!ADL.test) ADL.test = null; }
+      btn.disabled = false; btn.innerHTML = old;
+      adlBindTest(root);
+    }
 
     function bootGate() {
       renderLevelCard();
