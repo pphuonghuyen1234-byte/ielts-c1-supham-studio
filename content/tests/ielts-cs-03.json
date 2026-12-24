@@ -1,0 +1,1530 @@
+{
+ "id": "ielts-cs-03",
+ "exam": "ielts",
+ "title": "Bộ sát đề Cambridge · Test 3",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a railway station's lost property office.",
+    "script": [
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "Lost property office, Northgate Station. How can I help you?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Hello. I left a bag on a train yesterday and I'm hoping someone handed it in."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "I'll take some details and check. Which train were you on?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "The 17.42 from Leeds. It arrives here at about half past six."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "17.42 from Leeds. And where were you sitting?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "In coach C. I put the bag on the rack above my seat and completely forgot it when I got off."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "Can you describe the bag?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "It's a small backpack, dark green, made of canvas. It's got a leather strap at the top, and there's a badge on the front pocket with a picture of a lighthouse on it."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "A lighthouse. That's helpful. What was inside?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "My laptop, which is the main worry, a blue water bottle, and a library book — a history of the railways, actually, which is a bit embarrassing. Oh, and a pair of reading glasses in a black case."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "No wallet or keys?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "No, luckily I had those in my coat."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "Right, can I have your name?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Helena Marsh. M-A-R-S-H."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "And a phone number?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "It's 0161 498 3307."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "Thank you. I've had a look on the system and there is a green backpack logged from that service. I can't confirm the contents over the phone, but if it's yours, you can collect it here. We're open from eight until eight on weekdays, and until four on Saturdays. We're closed on Sundays."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I'll come tomorrow. Is there a charge?"
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "There's a handling fee of three pounds for items under a certain value, but for anything containing electronics it's five pounds, because we keep them in a secure store."
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "And please bring something with your address on it, like a utility bill or a bank statement, as well as photo identification. We need both."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "A bank statement should be fine. Where exactly is the office?"
+     },
+     {
+      "sp": "Officer",
+      "v": "m2",
+      "text": "It's on the lower level, next to the left-luggage lockers. Go down the escalator by platform two, and it's on your right, opposite the pharmacy."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Thank you so much."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "instruction": "Questions 1–10. Complete the form below. Write",
+      "title": "Northgate Station — Lost property report",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Train: the ________ from Leeds",
+        "answer": [
+         "17.42",
+         "17:42"
+        ],
+        "explain": "'The 17.42 from Leeds.' 6.30 is the arrival time."
+       },
+       {
+        "n": 2,
+        "q": "Seat: coach ________",
+        "answer": [
+         "C"
+        ],
+        "explain": "'In coach C.'"
+       },
+       {
+        "n": 3,
+        "q": "Item: small dark green backpack made of ________",
+        "answer": [
+         "canvas"
+        ],
+        "explain": "'Dark green, made of canvas.' The strap is leather."
+       },
+       {
+        "n": 4,
+        "q": "Distinguishing feature: badge showing a ________",
+        "answer": [
+         "lighthouse"
+        ],
+        "explain": "'A badge on the front pocket with a picture of a lighthouse.'"
+       },
+       {
+        "n": 5,
+        "q": "Contents: laptop, water bottle, library ________, glasses",
+        "answer": [
+         "book"
+        ],
+        "explain": "'A library book — a history of the railways.'"
+       },
+       {
+        "n": 6,
+        "q": "Name: Helena ________",
+        "answer": [
+         "Marsh"
+        ],
+        "explain": "Spelled M-A-R-S-H."
+       },
+       {
+        "n": 7,
+        "q": "Office closes at ________ p.m. on Saturdays",
+        "answer": [
+         "4",
+         "four"
+        ],
+        "explain": "'Until four on Saturdays.' Weekdays close at eight."
+       },
+       {
+        "n": 8,
+        "q": "Handling fee: £________",
+        "answer": [
+         "5",
+         "five"
+        ],
+        "explain": "Items with electronics cost five pounds; the bag contains a laptop. £3 is for other items."
+       },
+       {
+        "n": 9,
+        "q": "Bring: photo ID and a ________ showing address",
+        "answer": [
+         "bank statement"
+        ],
+        "explain": "She says 'A bank statement should be fine.'"
+       },
+       {
+        "n": 10,
+        "q": "Location: lower level, opposite the ________",
+        "answer": [
+         "pharmacy"
+        ],
+        "explain": "'On your right, opposite the pharmacy.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A coordinator briefs volunteers at a music festival.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Hi everyone, and thanks for volunteering at the Meadowlands Music Festival this year. I'm Zoe, the volunteer coordinator. I'll go through the main points now, and you'll get everything in writing by email tonight."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "First, your shifts. Every volunteer works three shifts of six hours over the weekend. In return you get a free ticket for the whole festival, and you can watch any performance when you're not on duty. You'll also get meals in the volunteers' tent during your shifts, and you can camp in the volunteer campsite, which has hot showers — something the public campsites don't have, so that's a real bonus. Unfortunately we can't pay travel expenses this year."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Now, what to bring. You'll be given two volunteer T-shirts, so please don't bring your own. What you do need is a waterproof jacket and comfortable boots, because if it rains the site turns to mud very quickly. And a reusable water bottle — there are free refill points everywhere."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Let me tell you about the different teams. You've already chosen your preferences, and I'll confirm them by email."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The Welcome team works at the main gates, checking tickets and giving out wristbands. It's the busiest team on Friday afternoon, when most people arrive, but it's very quiet after that."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The Green team is responsible for recycling. You'll be helping people sort their rubbish at the recycling points. It's not glamorous, but it makes a huge difference — last year we recycled sixty per cent of the waste on site. Green team volunteers also get first choice of shifts, as a thank you."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The Information team staffs the two help desks. You'll need to know the site map really well, so there's an extra training session on Thursday evening for this team only."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Then there's the Family Zone team. You'll run craft activities for children aged four to twelve. Everyone in this team must have a background check before the festival, so if you've chosen it and haven't sent your form back yet, please do so by Monday."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The Stage team helps the crew move equipment between performances. This involves a lot of lifting, and the shifts often run late into the night, finishing after midnight."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Finally, the Accessibility team assists visitors with disabilities, for example on the viewing platforms beside each stage. You'll work in pairs, and several of last year's volunteers in this team told us it was the most rewarding thing they'd ever done."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Right, any questions before we look at the site map?"
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 11–12. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         11,
+         12
+        ],
+        "q": "Which TWO benefits do volunteers receive?",
+        "options": [
+         "payment for travel",
+         "access to hot showers",
+         "a festival T-shirt of their choice",
+         "a ticket for the whole event",
+         "free accommodation in a hotel"
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Volunteers get a free festival ticket (D) and the volunteer campsite has hot showers (B). Travel is not paid, T-shirts are provided (not chosen), and there is no hotel."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 13–14. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         13,
+         14
+        ],
+        "q": "Which TWO things should volunteers bring?",
+        "options": [
+         "their own T-shirts",
+         "a waterproof jacket",
+         "a torch",
+         "a reusable water bottle",
+         "a sleeping bag"
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "'What you do need is a waterproof jacket… And a reusable water bottle.' They should not bring T-shirts."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 15–20. What does the coordinator say about each team? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "requires additional training"
+       },
+       {
+        "key": "B",
+        "text": "found especially satisfying by past volunteers"
+       },
+       {
+        "key": "C",
+        "text": "can choose their shifts before others"
+       },
+       {
+        "key": "D",
+        "text": "works mainly alone"
+       },
+       {
+        "key": "E",
+        "text": "must complete a check in advance"
+       },
+       {
+        "key": "F",
+        "text": "needs volunteers with musical experience"
+       },
+       {
+        "key": "G",
+        "text": "has an uneven workload"
+       },
+       {
+        "key": "H",
+        "text": "may finish work very late"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Welcome team",
+        "answer": "G",
+        "explain": "'The busiest team on Friday afternoon… very quiet after that.'"
+       },
+       {
+        "n": 16,
+        "q": "Green team",
+        "answer": "C",
+        "explain": "Green team volunteers 'get first choice of shifts'."
+       },
+       {
+        "n": 17,
+        "q": "Information team",
+        "answer": "A",
+        "explain": "'There's an extra training session on Thursday evening for this team only.'"
+       },
+       {
+        "n": 18,
+        "q": "Family Zone team",
+        "answer": "E",
+        "explain": "'Everyone in this team must have a background check before the festival.'"
+       },
+       {
+        "n": 19,
+        "q": "Stage team",
+        "answer": "H",
+        "explain": "'The shifts often run late into the night, finishing after midnight.'"
+       },
+       {
+        "n": 20,
+        "q": "Accessibility team",
+        "answer": "B",
+        "explain": "Former volunteers said 'it was the most rewarding thing they'd ever done'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two students discuss a history assignment with their tutor.",
+    "script": [
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "So, Ellie and Sam, your assignment is on whether historical novels can be useful sources for historians. How's it going?"
+     },
+     {
+      "sp": "Ellie",
+      "v": "f2",
+      "text": "We've chosen three novels set in the industrial revolution, and we've been comparing them with letters and factory records from the same period."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "Good. What have you found so far?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "The biggest surprise was how accurate the details of daily life were. The descriptions of food, clothes and working hours matched the records almost exactly."
+     },
+     {
+      "sp": "Ellie",
+      "v": "f2",
+      "text": "Where they're less reliable is on dates and on real events. One novel moves a famous strike forward by five years to fit the plot."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "That's typical. Novelists are interested in a good story, not chronology. Did you find any explanation for why the everyday details were so accurate?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "Two of the authors had actually worked in mills when they were young, so they were writing from memory."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "Which raises its own question, doesn't it? Memory isn't always reliable either."
+     },
+     {
+      "sp": "Ellie",
+      "v": "f2",
+      "text": "That's what I said, but Sam thinks a first-hand memory is still more valuable than a modern writer's research."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "You can present both views. That disagreement could actually make a good section of the essay. Now, how are you planning to structure it?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "We thought we'd start with a summary of each novel."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "I'd advise against that. Your reader doesn't need the plots in detail, and it uses up a lot of words. Organise it by theme instead — working conditions, family life, protest — and bring in the novels as evidence under each theme."
+     },
+     {
+      "sp": "Ellie",
+      "v": "f2",
+      "text": "OK, that makes sense. What about the factory records? Some of them are hard to read."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "The county archive has typed transcripts of many of them. Ask the archivist, she's very helpful. It'll save you weeks."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "Great. And for secondary reading, we've got quite a long list. Could you tell us which are the most useful?"
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "Let me see. Robertson's book on the novel and society is a classic, but it's quite old now, so read it for the general argument but don't rely on its statistics."
+     },
+     {
+      "sp": "Ellie",
+      "v": "f2",
+      "text": "What about Chen's article?"
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "That's essential. It's short and it deals directly with your question. Make sure you read it first."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "And the collection edited by Patel?"
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "Only one chapter is relevant, the one on women's work. You can skip the rest."
+     },
+     {
+      "sp": "Ellie",
+      "v": "f2",
+      "text": "There's also a website with extracts from workers' diaries."
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "Be careful with that one. It's run by enthusiasts rather than historians, and some of the extracts don't say where they come from. Only use extracts you can trace to an original document."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "And the documentary we watched?"
+     },
+     {
+      "sp": "Tutor",
+      "v": "m1",
+      "text": "It's entertaining, but it's not an academic source. Don't cite it in the essay."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–25. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What surprised the students most about the novels?",
+        "options": [
+         "their accurate descriptions of everyday life",
+         "their use of real historical figures",
+         "the way they described protests"
+        ],
+        "answer": "A",
+        "explain": "'The biggest surprise was how accurate the details of daily life were.'"
+       },
+       {
+        "n": 22,
+        "q": "In which area were the novels least reliable?",
+        "options": [
+         "clothing and food",
+         "dates of real events",
+         "working hours"
+        ],
+        "answer": "B",
+        "explain": "'Where they're less reliable is on dates and on real events.'"
+       },
+       {
+        "n": 23,
+        "q": "Why were two authors able to describe mill life accurately?",
+        "options": [
+         "They had studied factory records.",
+         "They interviewed former workers.",
+         "They had worked in mills themselves."
+        ],
+        "answer": "C",
+        "explain": "'Two of the authors had actually worked in mills when they were young.'"
+       },
+       {
+        "n": 24,
+        "q": "What does the tutor suggest about the students' disagreement?",
+        "options": [
+         "They should resolve it before writing.",
+         "It could be included in the essay.",
+         "Sam's view is more convincing."
+        ],
+        "answer": "B",
+        "explain": "'You can present both views. That disagreement could actually make a good section.'"
+       },
+       {
+        "n": 25,
+        "q": "How does the tutor advise them to organise the essay?",
+        "options": [
+         "by theme",
+         "by novel",
+         "by date"
+        ],
+        "answer": "A",
+        "explain": "'Organise it by theme instead — working conditions, family life, protest.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 26–30. What does the tutor say about each source? Choose FIVE answers from the box and write the correct letter, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "read this before the others"
+       },
+       {
+        "key": "B",
+        "text": "contains the most recent research"
+       },
+       {
+        "key": "C",
+        "text": "should not be referred to in the essay"
+       },
+       {
+        "key": "D",
+        "text": "some of its data is out of date"
+       },
+       {
+        "key": "E",
+        "text": "is difficult to obtain"
+       },
+       {
+        "key": "F",
+        "text": "read only part of it"
+       },
+       {
+        "key": "G",
+        "text": "check where material comes from"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Robertson's book",
+        "answer": "D",
+        "explain": "'Read it for the general argument but don't rely on its statistics.'"
+       },
+       {
+        "n": 27,
+        "q": "Chen's article",
+        "answer": "A",
+        "explain": "'That's essential… Make sure you read it first.'"
+       },
+       {
+        "n": 28,
+        "q": "Patel's collection",
+        "answer": "F",
+        "explain": "'Only one chapter is relevant… You can skip the rest.'"
+       },
+       {
+        "n": 29,
+        "q": "diary website",
+        "answer": "G",
+        "explain": "'Only use extracts you can trace to an original document.'"
+       },
+       {
+        "n": 30,
+        "q": "documentary",
+        "answer": "C",
+        "explain": "'It's not an academic source. Don't cite it in the essay.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on the history of public timekeeping.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Today I want to look at the history of public time — how communities measured time, and how the modern idea of a single, standard time came about."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "For most of history, time was local. People told the time by the position of the sun, and noon was simply the moment when the sun was highest in the sky. Because the sun appears to move from east to west, noon in a town a hundred kilometres to the east arrived several minutes earlier than in a town to the west. Nobody minded, because nobody travelled fast enough to notice."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "The first public clocks appeared on church towers in Europe in the late thirteenth century. Early mechanical clocks were extremely inaccurate — they could gain or lose fifteen minutes a day — so they had to be regularly corrected using a sundial. Many early clocks didn't even have a face. Instead, they struck a bell on the hour, which is where the word 'clock' comes from: it's related to the old French and Latin words for bell."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Accuracy improved dramatically in the seventeenth century, when the Dutch scientist Christiaan Huygens built the first pendulum clock. Suddenly clocks could keep time to within about a minute a day. This allowed towns to add minute hands to their public clocks, which had previously shown only the hour."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "But it was the railways that forced the change to standard time. When trains began running across Britain in the 1830s and 40s, local time became a serious problem. A timetable might show a train leaving one town at ten o'clock and arriving at another, but which ten o'clock? Different railway companies used different times, and passengers frequently missed connections. In 1840 the Great Western Railway decided to use London time at all its stations, and other companies soon followed. Time signals were sent along telegraph wires so that station clocks could be set accurately. Some towns resisted at first; for years the clock in Bristol had two minute hands, one showing local time and the other showing London time."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "By 1855, almost all public clocks in Britain showed London time, but it wasn't until 1880 that this became law. In large countries such as the United States, a single time was impossible, so the railways divided the country into time zones in 1883. The following year, an international conference in Washington chose the meridian at Greenwich in London as the starting point for the world's time zones."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Today our clocks are synchronised by atomic clocks, which are accurate to within a second over millions of years. And interestingly, the debate hasn't completely gone away: some scientists argue that daylight saving time, when clocks change twice a year, damages our sleep, and several countries are considering abolishing it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "instruction": "Questions 31–40. Complete the notes below. Write",
+      "title": "The history of public time",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Local time: noon was when the ________ was highest.",
+        "answer": [
+         "sun"
+        ],
+        "explain": "'Noon was simply the moment when the sun was highest in the sky.'"
+       },
+       {
+        "n": 32,
+        "q": "Early church clocks were corrected using a ________.",
+        "answer": [
+         "sundial"
+        ],
+        "explain": "'They had to be regularly corrected using a sundial.'"
+       },
+       {
+        "n": 33,
+        "q": "Many early clocks struck a ________ instead of having a face.",
+        "answer": [
+         "bell"
+        ],
+        "explain": "'They struck a bell on the hour.'"
+       },
+       {
+        "n": 34,
+        "q": "Huygens invented the ________ clock in the 17th century.",
+        "answer": [
+         "pendulum"
+        ],
+        "explain": "'Huygens built the first pendulum clock.'"
+       },
+       {
+        "n": 35,
+        "q": "Better accuracy meant public clocks could add ________ hands.",
+        "answer": [
+         "minute"
+        ],
+        "explain": "'This allowed towns to add minute hands.'"
+       },
+       {
+        "n": 36,
+        "q": "Different times caused passengers to miss ________.",
+        "answer": [
+         "connections"
+        ],
+        "explain": "'Passengers frequently missed connections.'"
+       },
+       {
+        "n": 37,
+        "q": "Time signals were sent along ________ wires.",
+        "answer": [
+         "telegraph"
+        ],
+        "explain": "'Time signals were sent along telegraph wires.'"
+       },
+       {
+        "n": 38,
+        "q": "Bristol's clock showed both local and ________ time.",
+        "answer": [
+         "London"
+        ],
+        "explain": "'One showing local time and the other showing London time.'"
+       },
+       {
+        "n": 39,
+        "q": "London time became law in ________.",
+        "answer": [
+         "1880"
+        ],
+        "explain": "'It wasn't until 1880 that this became law.' 1855 is when most clocks had changed."
+       },
+       {
+        "n": 40,
+        "q": "Some scientists say daylight saving time harms our ________.",
+        "answer": [
+         "sleep"
+        ],
+        "explain": "'Daylight saving time… damages our sleep.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Reading Passage 1 · Questions 1–13",
+    "subtitle": "Saving the kākāpō",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "The kākāpō is one of the strangest birds in the world. A large, moss-green parrot found only in New Zealand, it cannot fly, it is active mainly at night, and it can live for more than sixty years. Adults weigh up to four kilograms, making the kākāpō the heaviest parrot on Earth. When threatened, it does not run away but stands completely still, relying on its colour to blend in with the forest floor. For millions of years this strategy worked well, because New Zealand had no land mammals that hunted by smell."
+     },
+     {
+      "label": "",
+      "text": "That changed with human settlement. Polynesian settlers, who arrived around 750 years ago, hunted kākāpō for meat and feathers and brought with them the Pacific rat, which ate the birds' eggs and chicks. European settlers in the nineteenth century cleared large areas of forest and introduced cats, stoats and dogs. Against predators that could find them by smell, the kākāpō's habit of freezing was useless. By the 1970s, many people believed the species was extinct."
+     },
+     {
+      "label": "",
+      "text": "In 1977, however, a population of around 150 birds was discovered on Stewart Island, off the south coast of the South Island. The joy was short-lived: feral cats were killing the birds at an alarming rate. Conservationists made a difficult decision. Between 1982 and 1997, every surviving kākāpō they could find was captured and moved to small offshore islands from which predators had been removed. By 1995, the total population had fallen to just fifty-one birds."
+     },
+     {
+      "label": "",
+      "text": "Moving the birds to safety was only the first step, because kākāpō breed very rarely. Females nest only in years when certain trees, especially the rimu, produce large quantities of fruit, which happens every two to four years. In other years, there is simply not enough food to raise chicks. To increase the number of breeding opportunities, the recovery team began providing supplementary food in feeding stations, and researchers are now investigating how to predict fruiting years more accurately."
+     },
+     {
+      "label": "",
+      "text": "Today, the kākāpō may be the most intensively managed bird species anywhere. Every individual has a name and wears a small radio transmitter on its back, which allows rangers to track its location and activity. Nests are monitored by cameras, and if a mother leaves the nest at night to feed, an electric blanket is placed over the eggs to keep them warm. Eggs that are unlikely to survive are taken to an incubation centre, and chicks that are not gaining weight are hand-reared."
+     },
+     {
+      "label": "",
+      "text": "Genetic problems present another challenge. Because the population was once so small, many birds are closely related, and a high proportion of eggs are infertile. The team has used artificial insemination to introduce genes from less related males, and in 2019 every kākāpō was genetically sequenced, making it the first species to have the complete genome of every living individual recorded. This information helps rangers decide which birds should be allowed to breed together."
+     },
+     {
+      "label": "",
+      "text": "The results have been encouraging. The 2019 breeding season was the most successful on record, and by 2022 the population had passed 250 for the first time in decades. Nevertheless, the species faces new threats. In 2019, a fungal disease called aspergillosis killed nine birds, and climate change may alter the fruiting patterns on which breeding depends. The recovery team's long-term goal is to return kākāpō to large areas of the mainland, but that will only be possible if New Zealand succeeds in its ambitious plan to eliminate introduced predators across the whole country by 2050."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–6. Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The kākāpō is the heaviest parrot in the world.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'making the kākāpō the heaviest parrot on Earth'."
+       },
+       {
+        "n": 2,
+        "q": "Kākāpō usually escape from danger by running into the forest.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: 'it does not run away but stands completely still'."
+       },
+       {
+        "n": 3,
+        "q": "Polynesian settlers kept kākāpō as pets.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 says they hunted kākāpō for meat and feathers; pets are not mentioned."
+       },
+       {
+        "n": 4,
+        "q": "The birds found on Stewart Island were safe from predators.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'feral cats were killing the birds at an alarming rate'."
+       },
+       {
+        "n": 5,
+        "q": "The population was lower in 1995 than when the Stewart Island birds were found.",
+        "answer": "TRUE",
+        "explain": "About 150 birds were found in 1977; by 1995 the total was 51."
+       },
+       {
+        "n": 6,
+        "q": "Kākāpō females breed every year if food is provided.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: females nest only in years with heavy fruiting; supplementary food increases opportunities but breeding is still rare."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 7–13. Complete the table below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Breeding trigger: heavy fruiting of trees such as the ________",
+        "answer": [
+         "rimu"
+        ],
+        "explain": "Paragraph 4: 'certain trees, especially the rimu'."
+       },
+       {
+        "n": 8,
+        "q": "Tracking: each bird carries a radio ________",
+        "answer": [
+         "transmitter"
+        ],
+        "explain": "Paragraph 5: 'wears a small radio transmitter on its back'."
+       },
+       {
+        "n": 9,
+        "q": "Nests: an electric ________ keeps eggs warm when the mother is away",
+        "answer": [
+         "blanket"
+        ],
+        "explain": "Paragraph 5: 'an electric blanket is placed over the eggs'."
+       },
+       {
+        "n": 10,
+        "q": "Weak chicks are ________ by the team",
+        "answer": [
+         "hand-reared"
+        ],
+        "explain": "Paragraph 5: 'chicks that are not gaining weight are hand-reared'."
+       },
+       {
+        "n": 11,
+        "q": "Genetic problem: many eggs are ________",
+        "answer": [
+         "infertile"
+        ],
+        "explain": "Paragraph 6: 'a high proportion of eggs are infertile'."
+       },
+       {
+        "n": 12,
+        "q": "Population passed 250 in ________",
+        "answer": [
+         "2022"
+        ],
+        "explain": "Paragraph 7: 'by 2022 the population had passed 250'."
+       },
+       {
+        "n": 13,
+        "q": "New threat: a ________ disease called aspergillosis",
+        "answer": [
+         "fungal"
+        ],
+        "explain": "Paragraph 7: 'a fungal disease called aspergillosis'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 2 · Questions 14–26",
+    "subtitle": "Printing a home",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "On the edge of a small town in Texas stands a row of single-storey houses with gently curving walls. Their most unusual feature is not visible from the street: the walls were not built by bricklayers but printed by a machine. A large robotic arm, mounted on a frame that moves along rails, squeezed out layer after layer of a special concrete mixture, rather like icing being piped onto a cake. Each house took around three days to print. Supporters of the technology believe that scenes like this could transform the way the world builds homes."
+     },
+     {
+      "label": "B",
+      "text": "The basic idea is not new. Engineers experimented with automated concrete construction in the 1990s, and the first habitable 3D-printed houses appeared in the mid-2010s. What has changed is the scale and reliability of the machines. Modern printers can produce the walls of a house in a day or two, working continuously without breaks, and they waste far less material than conventional construction because concrete is placed only where it is needed. Some companies claim that printing can reduce the cost of a house's structure by up to a third."
+     },
+     {
+      "label": "C",
+      "text": "The technology has attracted particular interest as a possible answer to housing shortages. In Mexico, a charity working with a construction company has printed small homes for families who were previously living in makeshift shelters. In Kenya, printed schools have been built using a cement mixture designed to reduce carbon emissions. Advocates argue that printers could be transported to areas affected by disasters and used to replace destroyed homes much more quickly than traditional methods allow."
+     },
+     {
+      "label": "D",
+      "text": "Not everyone is convinced. Dr Fiona Grant, a structural engineer, points out that the walls are only one part of a house. 'Printing the walls might save a few days,' she says, 'but the roof, windows, plumbing and electrical systems still have to be installed by hand, and those are where most of the cost and time lie.' Architect Rafael Ortiz raises a different concern. Printed walls, he argues, tend to look similar, and if the technology spreads without careful design, it could produce monotonous neighbourhoods. 'The danger is that we print cheap boxes in the name of efficiency,' he says."
+     },
+     {
+      "label": "E",
+      "text": "Environmental questions are also unresolved. Concrete is responsible for around eight per cent of global carbon dioxide emissions, mainly because of the energy used to produce cement. Printing uses less concrete overall, but the mixtures suitable for printing often contain more cement than ordinary concrete, because they must harden quickly enough to support the next layer. Researchers such as materials scientist Dr Amina Yusuf are developing alternatives that replace some of the cement with clay, ash or local soil. 'If we can print with earth,' Yusuf says, 'we combine one of the oldest building materials with one of the newest building methods.'"
+     },
+     {
+      "label": "F",
+      "text": "Regulation presents a further obstacle. Building codes in most countries were written for traditional methods, and inspectors may not know how to assess a printed wall. In some places, companies have had to carry out expensive tests to prove that their structures are safe, which reduces the cost advantage. Insurance companies, too, can be cautious about a technology with a short track record. Economist Daniel Park argues that governments will need to update their rules if printing is to achieve its potential. 'The technology is moving faster than the paperwork,' he says."
+     },
+     {
+      "label": "G",
+      "text": "For now, 3D printing remains a small part of the construction industry, and it is unlikely to replace conventional methods entirely. Its most promising role may be in specific situations: affordable housing projects, remote locations where skilled labour is scarce, and buildings with unusual shapes that would be difficult or expensive to construct in other ways. As with many new technologies, its success may depend less on the machines themselves than on the people who decide how to use them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Is printing better for the environment?"
+       },
+       {
+        "key": "ii",
+        "text": "Helping those in need of shelter"
+       },
+       {
+        "key": "iii",
+        "text": "How the first printer was invented"
+       },
+       {
+        "key": "iv",
+        "text": "A future in particular niches"
+       },
+       {
+        "key": "v",
+        "text": "An old idea made practical"
+       },
+       {
+        "key": "vi",
+        "text": "Training a new generation of builders"
+       },
+       {
+        "key": "vii",
+        "text": "Practical and aesthetic objections"
+       },
+       {
+        "key": "viii",
+        "text": "Rules that have not kept up"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph B",
+        "answer": "v",
+        "explain": "B explains that the idea is old but machines are now faster, less wasteful and cheaper."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph C",
+        "answer": "ii",
+        "explain": "C gives examples of housing for families, schools and disaster relief."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph D",
+        "answer": "vii",
+        "explain": "D presents an engineer's and an architect's doubts."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph E",
+        "answer": "i",
+        "explain": "E discusses cement in printing mixtures and lower-carbon alternatives."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph F",
+        "answer": "viii",
+        "explain": "F is about building codes, inspectors and insurers."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph G",
+        "answer": "iv",
+        "explain": "G concludes that printing will suit particular situations rather than replace other methods."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 20–23. Look at the following statements and the list of people below. Match each statement with the correct person, A–D.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Fiona Grant"
+       },
+       {
+        "key": "B",
+        "text": "Rafael Ortiz"
+       },
+       {
+        "key": "C",
+        "text": "Amina Yusuf"
+       },
+       {
+        "key": "D",
+        "text": "Daniel Park"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "Traditional materials could be combined with new construction techniques.",
+        "answer": "C",
+        "explain": "Yusuf: 'we combine one of the oldest building materials with one of the newest building methods'."
+       },
+       {
+        "n": 21,
+        "q": "Official regulations need to change.",
+        "answer": "D",
+        "explain": "Park: governments 'will need to update their rules'; 'The technology is moving faster than the paperwork.'"
+       },
+       {
+        "n": 22,
+        "q": "Printed housing could lack variety.",
+        "answer": "B",
+        "explain": "Ortiz: printed walls tend to look similar and could produce 'monotonous neighbourhoods'."
+       },
+       {
+        "n": 23,
+        "q": "Most of the work on a house is not affected by printing.",
+        "answer": "A",
+        "explain": "Grant: the roof, windows, plumbing and electrics 'are where most of the cost and time lie'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 24–26. Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Printing wastes less material because concrete is put only where it is ________.",
+        "answer": [
+         "needed"
+        ],
+        "explain": "Paragraph B: 'concrete is placed only where it is needed'."
+       },
+       {
+        "n": 25,
+        "q": "Printing mixtures often contain extra cement so that they harden ________.",
+        "answer": [
+         "quickly"
+        ],
+        "explain": "Paragraph E: they 'must harden quickly enough to support the next layer'."
+       },
+       {
+        "n": 26,
+        "q": "Printing may be useful in remote places where ________ is scarce.",
+        "answer": [
+         "skilled labour"
+        ],
+        "explain": "Paragraph G: 'remote locations where skilled labour is scarce'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 3 · Questions 27–40",
+    "subtitle": "Can creativity be taught?",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Creativity is widely regarded as one of the most important skills of the twenty-first century. Employers say they want it, governments list it among the goals of their education systems, and countless books promise to unlock it. Yet there is little agreement about what creativity actually is, and still less about whether it can be taught. Is it a rare gift possessed by a few exceptional individuals, or a capacity that everyone has and that can be developed with practice?"
+     },
+     {
+      "label": "",
+      "text": "The romantic view of creativity, which dominated much of the nineteenth and twentieth centuries, emphasised inspiration and genius. Creative breakthroughs were imagined as sudden flashes of insight that came to people of unusual talent, often after long periods of struggle. Stories such as Archimedes shouting 'Eureka!' in his bath reinforced the idea that creativity was mysterious and could not be planned. If this view is correct, teaching creativity would be about as realistic as teaching someone to be lucky."
+     },
+     {
+      "label": "",
+      "text": "Most researchers today reject this picture. Studies of eminent scientists, artists and inventors suggest that breakthroughs usually follow years of deep immersion in a field. The psychologist John Hayes, examining the careers of famous composers, found that almost none produced a masterpiece until they had been composing for at least ten years. Apparent moments of sudden insight, on closer inspection, often turn out to be the result of long periods of work in which ideas were gradually assembled. Creativity, in this view, depends heavily on knowledge: you cannot recombine ideas in a new way if you do not possess the ideas in the first place."
+     },
+     {
+      "label": "",
+      "text": "At the same time, knowledge alone is not enough. Psychologists distinguish between convergent thinking, which seeks a single correct answer, and divergent thinking, which generates many possible answers. A classic test of divergent thinking asks people to list as many uses as they can for an everyday object such as a brick. Scores on such tests can be improved through training, and some studies have found that the effects last for months. However, critics argue that producing unusual uses for a brick is a long way from writing a novel or designing a new vaccine, and that the tests measure a narrow, artificial skill."
+     },
+     {
+      "label": "",
+      "text": "A more promising line of research focuses on the conditions that support creative work. The psychologist Teresa Amabile spent decades studying creativity in organisations and concluded that intrinsic motivation, the desire to do something because it is interesting or satisfying in itself, is the strongest predictor of creative output. In one well-known experiment, she asked two groups of writers to compose short poems. Before writing, one group was asked to think about external rewards for writing, such as money and recognition, while the other was asked to think about the pleasure of playing with words. Independent judges rated the poems of the second group as significantly more creative."
+     },
+     {
+      "label": "",
+      "text": "This has implications for schools. If creativity depends on intrinsic motivation, then education systems that focus heavily on tests and grades may actually suppress it. Some researchers have pointed to a decline in scores on creativity tests among schoolchildren in several countries since the 1990s, and although the causes are disputed, an increasing emphasis on standardised testing is one possible explanation. On the other hand, simply removing structure is not the answer. Studies of classroom projects suggest that students are most creative when they are given clear goals but considerable freedom in how to achieve them, along with time to explore and permission to make mistakes."
+     },
+     {
+      "label": "",
+      "text": "So can creativity be taught? The evidence suggests that it cannot be taught directly, in the way that one might teach a formula. But it can be cultivated. Teachers can help students to build deep knowledge, practise generating and evaluating ideas, and develop the confidence to take intellectual risks. Perhaps most importantly, they can create environments in which curiosity is rewarded rather than punished. As the educationalist Ken Robinson argued, children do not grow into creativity; they are too often educated out of it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–32. Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "There is general agreement about how creativity should be defined.",
+        "answer": "NO",
+        "explain": "Paragraph 1: 'there is little agreement about what creativity actually is'."
+       },
+       {
+        "n": 28,
+        "q": "According to the romantic view, creativity could be planned.",
+        "answer": "NO",
+        "explain": "Paragraph 2: it was seen as mysterious and 'could not be planned'."
+       },
+       {
+        "n": 29,
+        "q": "Sudden insights are usually the result of a long period of preparation.",
+        "answer": "YES",
+        "explain": "Paragraph 3: they 'often turn out to be the result of long periods of work'."
+       },
+       {
+        "n": 30,
+        "q": "Divergent thinking tests are the best way to identify creative adults.",
+        "answer": "NO",
+        "explain": "Paragraph 4: critics say the tests 'measure a narrow, artificial skill'."
+       },
+       {
+        "n": 31,
+        "q": "Amabile's research was carried out mainly with children.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 mentions organisations and writers; children are not mentioned."
+       },
+       {
+        "n": 32,
+        "q": "Removing all structure from lessons would increase creativity.",
+        "answer": "NO",
+        "explain": "Paragraph 6: 'simply removing structure is not the answer'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 33–36. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "Hayes's study of composers suggests that",
+        "options": [
+         "creativity declines with age.",
+         "masterpieces require many years of experience.",
+         "most composers worked alone.",
+         "talent is more important than practice."
+        ],
+        "answer": "B",
+        "explain": "Almost none produced a masterpiece 'until they had been composing for at least ten years'."
+       },
+       {
+        "n": 34,
+        "q": "Why does the writer mention a brick?",
+        "options": [
+         "to show how creativity is often measured",
+         "to explain why knowledge is important",
+         "to give an example of convergent thinking",
+         "to describe a famous invention"
+        ],
+        "answer": "A",
+        "explain": "Listing uses for a brick is 'a classic test of divergent thinking'."
+       },
+       {
+        "n": 35,
+        "q": "In Amabile's poetry experiment, the writers who produced more creative poems had",
+        "options": [
+         "been offered money.",
+         "more experience of writing.",
+         "focused on the enjoyment of writing.",
+         "been given more time."
+        ],
+        "answer": "C",
+        "explain": "The group that thought about 'the pleasure of playing with words' was rated more creative."
+       },
+       {
+        "n": 36,
+        "q": "What does the writer suggest about creativity scores among schoolchildren?",
+        "options": [
+         "They have risen since the 1990s.",
+         "Their decline is definitely caused by testing.",
+         "Testing may be one reason they have fallen.",
+         "They are not affected by schools."
+        ],
+        "answer": "C",
+        "explain": "'Although the causes are disputed, an increasing emphasis on standardised testing is one possible explanation.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 37–40. Complete the summary using the list of words, A–H, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "curiosity"
+       },
+       {
+        "key": "B",
+        "text": "knowledge"
+       },
+       {
+        "key": "C",
+        "text": "grades"
+       },
+       {
+        "key": "D",
+        "text": "talent"
+       },
+       {
+        "key": "E",
+        "text": "cultivated"
+       },
+       {
+        "key": "F",
+        "text": "measured"
+       },
+       {
+        "key": "G",
+        "text": "risks"
+       },
+       {
+        "key": "H",
+        "text": "rules"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Creativity cannot be taught like a formula, but it can be ________.",
+        "answer": "E",
+        "explain": "Paragraph 7: 'it cannot be taught directly… But it can be cultivated.'"
+       },
+       {
+        "n": 38,
+        "q": "Teachers can help students develop deep ________,",
+        "answer": "B",
+        "explain": "Paragraph 7: 'help students to build deep knowledge'."
+       },
+       {
+        "n": 39,
+        "q": "and the confidence to take intellectual ________.",
+        "answer": "G",
+        "explain": "Paragraph 7: 'the confidence to take intellectual risks'."
+       },
+       {
+        "n": 40,
+        "q": "Above all, schools should reward ________.",
+        "answer": "A",
+        "explain": "Paragraph 7: 'environments in which curiosity is rewarded rather than punished'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The diagram below shows how used paper is recycled to make new paper products.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "charts": [
+     {
+      "type": "flow",
+      "title": "Recycling used paper",
+      "steps": [
+       {
+        "t": "Used paper collected from homes and offices"
+       },
+       {
+        "t": "Taken to a recycling plant and sorted by grade"
+       },
+       {
+        "t": "Mixed with water and chemicals in a pulper",
+        "note": "fibres separated"
+       },
+       {
+        "t": "Pulp screened to remove plastic, staples and glue"
+       },
+       {
+        "t": "De-inked",
+        "note": "air bubbles carry ink to the surface"
+       },
+       {
+        "t": "Pulp bleached (optional) and mixed with new fibres"
+       },
+       {
+        "t": "Spread onto mesh; water drained and pressed out"
+       },
+       {
+        "t": "Dried on heated rollers and wound into large rolls"
+       }
+      ],
+      "branches": [
+       {
+        "title": "High-grade paper",
+        "steps": [
+         "Office and printing paper"
+        ]
+       },
+       {
+        "title": "Low-grade paper",
+        "steps": [
+         "Cardboard",
+         "Egg boxes"
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — how used paper is turned into new paper products.",
+      "vi": "Mở bài: diễn đạt lại — giấy đã qua sử dụng được biến thành sản phẩm giấy mới như thế nào."
+     },
+     {
+      "en": "Overview: eight main stages from collection to rolls; two main groups of end products; mainly a cleaning and reforming process.",
+      "vi": "Tổng quan: tám giai đoạn chính từ thu gom đến cuộn giấy; hai nhóm sản phẩm cuối; chủ yếu là quá trình làm sạch và tạo hình lại."
+     },
+     {
+      "en": "Body 1: collection, sorting, pulping, screening, de-inking.",
+      "vi": "Thân bài 1: thu gom, phân loại, nghiền bột, sàng lọc, khử mực."
+     },
+     {
+      "en": "Body 2: bleaching and adding new fibres, forming on mesh, pressing, drying, rolling; uses of high- and low-grade paper.",
+      "vi": "Thân bài 2: tẩy trắng và thêm sợi mới, tạo tấm trên lưới, ép, sấy, cuộn; công dụng của giấy loại cao và loại thấp."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The diagram illustrates the process by which waste paper is recycled and made into new paper products.\n\nOverall, there are eight main stages, beginning with the collection of used paper and ending with the production of large rolls of new paper. Most of the process involves cleaning the paper fibres and then reforming them into sheets, and the finished paper is used for two broad types of product depending on its quality.\n\nFirst, used paper is collected from homes and offices and transported to a recycling plant, where it is sorted according to its grade. It is then placed in a pulper and mixed with water and chemicals, which break the paper down and separate the fibres. Next, the pulp is screened to remove unwanted materials such as plastic, staples and glue, after which it is de-inked: air bubbles are passed through the mixture and carry the ink to the surface, where it can be removed.\n\nAt the next stage, the pulp may be bleached, and it is combined with some new fibres to strengthen it. The mixture is then spread onto a mesh so that water can drain away, and the remaining moisture is pressed out. Finally, the paper is dried on heated rollers and wound into large rolls. High-grade recycled paper is used for office and printing paper, while lower grades are turned into cardboard and egg boxes.",
+    "notes": {
+     "en": "Clear overview with number of stages, start and end points; consistent passive voice appropriate for a process; good sequencing devices (first, then, next, after which, at the next stage, finally); about 220 words.",
+     "vi": "Tổng quan rõ số giai đoạn, điểm bắt đầu và kết thúc; dùng câu bị động nhất quán, phù hợp với mô tả quy trình; từ nối trình tự tốt (first, then, next, after which, at the next stage, finally); khoảng 220 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Traffic congestion is becoming a serious problem in many cities around the world.\n\nWhat are the main causes of this problem, and what measures could be taken to solve it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase; preview — rising vehicle ownership and poor planning are the main causes; better public transport and pricing are key solutions.",
+      "vi": "Mở bài: diễn đạt lại; nêu trước — số lượng xe tăng và quy hoạch kém là nguyên nhân chính; giao thông công cộng tốt hơn và thu phí là giải pháp then chốt."
+     },
+     {
+      "en": "Body 1: causes — rising incomes and cheap motorbikes/cars; cities spreading outwards; inadequate public transport.",
+      "vi": "Thân bài 1: nguyên nhân — thu nhập tăng, xe máy/ô tô rẻ; đô thị mở rộng ra ngoại ô; giao thông công cộng chưa đáp ứng."
+     },
+     {
+      "en": "Body 2: solutions — invest in metro/bus rapid transit; congestion charges (e.g. London, Singapore); mixed-use planning and flexible working hours.",
+      "vi": "Thân bài 2: giải pháp — đầu tư metro/xe buýt nhanh; thu phí ùn tắc (London, Singapore); quy hoạch hỗn hợp và giờ làm linh hoạt."
+     },
+     {
+      "en": "Conclusion: combine investment with incentives; building more roads alone is not a solution.",
+      "vi": "Kết bài: kết hợp đầu tư với biện pháp khuyến khích; chỉ mở thêm đường không phải là giải pháp."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "In cities from Jakarta to Lagos, commuters now spend hours each week sitting in traffic. This problem has several interconnected causes, but I believe it can be significantly reduced if governments combine investment in public transport with measures that make driving less attractive.\n\nThe most fundamental cause is the rapid growth in the number of private vehicles. As incomes rise, more families can afford a car or motorbike, which offers comfort, convenience and a sense of status. At the same time, many cities have expanded outwards, with new housing built far from workplaces, so that long journeys become unavoidable. Where public transport is slow, overcrowded or unreliable, people naturally choose to drive, and the roads quickly fill beyond their capacity.\n\nTo tackle these problems, the first priority should be high-quality public transport. Metro lines and bus rapid transit systems, in which buses run in their own lanes, can move far more people than private cars using the same space. However, investment alone is rarely enough, because drivers seldom give up their vehicles voluntarily. Congestion charging, as used in London and Singapore, makes people pay to drive into the centre at busy times, and both cities have seen traffic fall noticeably as a result. In the longer term, planners should encourage mixed-use neighbourhoods where homes, shops and offices are close together, and employers can help by allowing flexible hours or remote work, which spreads demand across the day.\n\nIn conclusion, traffic congestion results mainly from rising vehicle ownership, urban sprawl and inadequate public transport. Simply building more roads tends to attract even more traffic, so a combination of better alternatives and financial incentives offers the most realistic solution.",
+    "notes": {
+     "en": "Both parts of the question (causes and solutions) are addressed in balanced paragraphs; each solution is linked to a cause; specific examples (London, Singapore, bus rapid transit) support the argument; about 310 words.",
+     "vi": "Trả lời đủ hai phần của đề (nguyên nhân và giải pháp) với các đoạn cân đối; mỗi giải pháp gắn với một nguyên nhân; ví dụ cụ thể (London, Singapore, xe buýt nhanh) củng cố lập luận; khoảng 310 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you enjoy reading?",
+      "model": "Yes, I do, although I read less than I'd like to during term time. I mostly read non-fiction, especially books about psychology and history, but in the holidays I try to get through a couple of novels."
+     },
+     {
+      "q": "Do you prefer reading on paper or on a screen?",
+      "model": "On paper, without a doubt. I find I remember more when I read a printed book, and it's nice to have a break from screens after a day of studying online."
+     },
+     {
+      "q": "What did you like to read when you were a child?",
+      "model": "Mainly comics and adventure stories. My older brother had a big collection of comics, and I used to borrow them without asking, which caused a few arguments."
+     },
+     {
+      "q": "Do you know your neighbours well?",
+      "model": "Fairly well. I live in a small building, and most of us have been there for several years, so we chat in the corridor and sometimes share food during festivals."
+     },
+     {
+      "q": "Is it important to have good relationships with neighbours?",
+      "model": "I think so, especially in an emergency. If you need someone to water your plants or keep an eye on your flat while you're away, it really helps to know the people next door."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a building that you think is beautiful.",
+     "points": [
+      "where it is",
+      "what it looks like",
+      "how often you see it"
+     ],
+     "final": "and explain why you think it is beautiful.",
+     "model": "The building I'd like to describe is the old central post office in the city where I study. It's right in the middle of the historic district, next to a cathedral and a busy square.\n\nIt was built more than a hundred years ago, and it's painted a soft yellow colour with white decorations around the windows and doors. From the outside it looks quite grand, with tall arched windows and a large clock above the main entrance. But the best part is inside: there's an enormous hall with a high curved ceiling made of iron and glass, so it's full of natural light. Along the walls there are two huge painted maps of the region from the time it was built, and the old wooden telephone booths are still there, although nobody uses them now.\n\nI pass it almost every week, because it's on my way to a café where I often study, and I sometimes go inside just to sit for a few minutes, as it's surprisingly peaceful despite all the tourists.\n\nI think it's beautiful for a couple of reasons. Partly it's the design itself — the combination of the light, the curved ceiling and the old details feels very elegant. But it's also the fact that it's still a working post office. A lot of historic buildings end up as museums, which is fine, but I like that people still use this one for ordinary everyday things like sending parcels. It makes the history feel alive rather than frozen."
+    }
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Should governments spend money preserving old buildings?",
+      "model": "Generally, yes, because historic buildings give a city its character and connect people to their past. That said, preservation can be extremely expensive, so I think governments need to prioritise buildings that have real historical or architectural value, and find new uses for them so they pay for themselves."
+     },
+     {
+      "q": "Do modern buildings in your country look too similar?",
+      "model": "In many new urban areas, I'd say they do. A lot of apartment blocks are built quickly to the same basic design, because it's cheaper. On the other hand, there are some very creative modern buildings, especially public ones like libraries and museums, so it's not all bad."
+     },
+     {
+      "q": "Who should decide what new buildings look like — architects or local residents?",
+      "model": "Ideally both. Architects have the technical knowledge, but residents are the ones who live with the result every day. I think public consultation should be a normal part of planning for any large building, even if the final decision rests with experts."
+     },
+     {
+      "q": "How might buildings change in the future because of climate change?",
+      "model": "I imagine we'll see much more emphasis on energy efficiency — better insulation, solar panels and natural ventilation. In hot countries, architects may return to traditional techniques, such as thick walls and shaded courtyards, which kept buildings cool long before air conditioning existed."
+     }
+    ]
+   }
+  ]
+ }
+}

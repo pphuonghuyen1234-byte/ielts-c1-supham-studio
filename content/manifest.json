@@ -1239,6 +1239,18 @@
    "added": "2026-12-24",
    "status": "new",
    "source": "claude"
+  },
+  {
+   "id": "ielts-cs-03",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "Bộ sát đề Cambridge · Test 3",
+   "level": "Band 6.5–8.0",
+   "stage": 3,
+   "file": "tests/ielts-cs-03.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "claude"
   }
  ],
  "targets": {
