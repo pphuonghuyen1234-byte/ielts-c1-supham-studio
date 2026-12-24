@@ -1,0 +1,1485 @@
+{
+ "id": "ielts-cs-04",
+ "exam": "ielts",
+ "title": "Bộ sát đề Cambridge · Test 4",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A college officer phones a homestay agency to arrange accommodation for a student.",
+    "script": [
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "Good morning, Hillcrest Homestays. This is Rachel."
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "Hello, I'm calling from Westbridge Language College. We have an exchange student arriving next month, and I'd like to arrange a homestay for her."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "Certainly. Can I start with the student's name?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "Yes, it's Ana Lucia Ferreira. Ferreira is F-E-R-R-E-I-R-A."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "And where is she from?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "She's from Brazil, from Porto Alegre. She's nineteen."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "How long will she be staying?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "Her course is twelve weeks, but she'd like to travel for a week afterwards, so the homestay would be for eleven weeks — she'll leave her room a week before the course ends to stay with a friend in London for the final week."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "So eleven weeks. And what type of room would she like?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "A single room, please. She's happy to share a bathroom."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "Fine. Does she have any dietary requirements?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "She's vegetarian. She eats eggs and cheese, but no meat or fish."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "OK. And are there any other preferences? For example, some students don't want to live with pets."
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "She said she loves dogs, so that's no problem. But she does have asthma, so a home where people smoke wouldn't be suitable."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "Non-smoking household. I'll note that. Now, location. How will she get to the college?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "She'll be cycling. The college lends bikes to international students, so ideally the family would live within five kilometres."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "That's fine, most of our families are within that distance. Now, the price. For a single room with breakfast and evening meal, it's 160 pounds a week. If she wants lunch on weekdays as well, that's an extra twenty pounds."
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "She'll eat lunch at the college canteen, so just breakfast and dinner."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "OK, so 160 a week. We also ask for a deposit of two weeks' rent, which is returned at the end of the stay."
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "Understood. Her flight arrives at Manchester Airport at 7.40 in the morning on the second of September. Could the family meet her?"
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "We can arrange an airport pick-up for an extra thirty-five pounds. Would you like that?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "Yes, please. And who should the family contact if there's a problem?"
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "I'll need an emergency contact at the college."
+     },
+     {
+      "sp": "Caller",
+      "v": "m2",
+      "text": "That's me. My name is David Okonjo, and I'm the welfare officer. My direct line is 0161 227 8045."
+     },
+     {
+      "sp": "Agent",
+      "v": "f1",
+      "text": "Thank you, David. I'll send you some family profiles by Friday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "instruction": "Questions 1–10. Complete the form below. Write",
+      "title": "Hillcrest Homestays — Booking form",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Student surname: ________",
+        "answer": [
+         "Ferreira"
+        ],
+        "explain": "Spelled F-E-R-R-E-I-R-A."
+       },
+       {
+        "n": 2,
+        "q": "Country: ________",
+        "answer": [
+         "Brazil"
+        ],
+        "explain": "'She's from Brazil, from Porto Alegre.'"
+       },
+       {
+        "n": 3,
+        "q": "Length of stay: ________ weeks",
+        "answer": [
+         "11",
+         "eleven"
+        ],
+        "explain": "The course is twelve weeks, but she leaves the room a week early, 'so the homestay would be for eleven weeks'."
+       },
+       {
+        "n": 4,
+        "q": "Diet: ________",
+        "answer": [
+         "vegetarian"
+        ],
+        "explain": "'She's vegetarian.'"
+       },
+       {
+        "n": 5,
+        "q": "Health: has ________ — must be a non-smoking home",
+        "answer": [
+         "asthma"
+        ],
+        "explain": "'She does have asthma, so a home where people smoke wouldn't be suitable.' Pets are fine."
+       },
+       {
+        "n": 6,
+        "q": "Travel to college: by ________",
+        "answer": [
+         "bike",
+         "bicycle"
+        ],
+        "explain": "'She'll be cycling. The college lends bikes.'"
+       },
+       {
+        "n": 7,
+        "q": "Weekly price: £________",
+        "answer": [
+         "160"
+        ],
+        "explain": "Breakfast and dinner only: £160. Lunch would add £20, but she eats at the canteen."
+       },
+       {
+        "n": 8,
+        "q": "Deposit: ________ weeks' rent",
+        "answer": [
+         "2",
+         "two"
+        ],
+        "explain": "'A deposit of two weeks' rent.'"
+       },
+       {
+        "n": 9,
+        "q": "Arrival: Manchester Airport at ________ a.m.",
+        "answer": [
+         "7.40",
+         "7:40"
+        ],
+        "explain": "'Her flight arrives at Manchester Airport at 7.40 in the morning.'"
+       },
+       {
+        "n": 10,
+        "q": "Emergency contact: David Okonjo, ________ officer",
+        "answer": [
+         "welfare"
+        ],
+        "explain": "'I'm the welfare officer.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A transport official explains a new city cycle-hire scheme.",
+    "script": [
+     {
+      "sp": "Speaker",
+      "v": "m1",
+      "text": "Good evening, and thank you for coming to this public meeting about the city's new cycle-hire scheme, which starts in April. I'm Tom Hargreaves from the city transport department, and I'll explain how the scheme will work."
+     },
+     {
+      "sp": "Speaker",
+      "v": "m1",
+      "text": "Let me start with the reasons for the scheme. You may have read that it's mainly about reducing pollution, and that's certainly a benefit, but our surveys showed that the main problem for residents was getting to and from the train station. More than half of commuters said the last part of their journey, from the station to their workplace, was the most frustrating. So the scheme is designed above all to fill that gap."
+     },
+     {
+      "sp": "Speaker",
+      "v": "m1",
+      "text": "There will be four hundred bikes at forty docking stations. A third of the bikes will be electric, which should help in the hillier northern districts. To use the scheme, you'll download an app and register a payment card. Alternatively, you can buy a membership card at the library or the main bus station, for those who don't have a smartphone."
+     },
+     {
+      "sp": "Speaker",
+      "v": "m1",
+      "text": "As for prices, there are three options. A single ride costs one pound fifty for the first thirty minutes. A monthly membership is twelve pounds, and gives you unlimited rides of up to forty-five minutes each. And for students and people over sixty-five, membership is half price. Electric bikes cost an extra fifty pence per ride, whichever option you choose."
+     },
+     {
+      "sp": "Speaker",
+      "v": "m1",
+      "text": "Now, I know safety is a concern for many of you. All the bikes have lights that come on automatically, and a bell. Helmets aren't provided, because of hygiene concerns, but we strongly recommend wearing one, and local shops are offering a discount on helmets to scheme members. We're also adding six kilometres of protected cycle lanes this year."
+     },
+     {
+      "sp": "Speaker",
+      "v": "m1",
+      "text": "Let me show you where some of the docking stations will be. Please look at the map on the screen. The first station, which will be the largest, is right outside the main entrance of the train station, with forty docking points. Then if you follow Market Street east, there's a station at the junction with Church Lane, opposite the old cinema. Further along, in Victoria Park, the station is beside the boating lake, not at the main gates as was originally planned, because residents asked us to keep the gates clear. North of the park, at the university, the station will be in front of the library. To the west of the station, at the hospital, it's at the staff car park rather than the main entrance, to avoid getting in the way of ambulances. And finally, on the riverside, the station will be next to the new footbridge."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What is the main purpose of the cycle-hire scheme?",
+        "options": [
+         "to reduce air pollution",
+         "to help commuters get from the station to work",
+         "to encourage tourists to visit the city"
+        ],
+        "answer": "B",
+        "explain": "Surveys showed the main problem was getting to and from the station; the scheme is designed 'above all to fill that gap'. Pollution is a secondary benefit."
+       },
+       {
+        "n": 12,
+        "q": "People without a smartphone can",
+        "options": [
+         "buy a card at certain locations.",
+         "pay with cash at the docking stations.",
+         "register by phone."
+        ],
+        "answer": "A",
+        "explain": "'You can buy a membership card at the library or the main bus station.'"
+       },
+       {
+        "n": 13,
+        "q": "How much does monthly membership cost for a student?",
+        "options": [
+         "£6",
+         "£12",
+         "£1.50"
+        ],
+        "answer": "A",
+        "explain": "Monthly membership is £12 and is 'half price' for students: £6."
+       },
+       {
+        "n": 14,
+        "q": "What extra charge applies to electric bikes?",
+        "options": [
+         "£1.50 per ride",
+         "50p per ride",
+         "50p per month"
+        ],
+        "answer": "B",
+        "explain": "'Electric bikes cost an extra fifty pence per ride.'"
+       },
+       {
+        "n": 15,
+        "q": "Why are helmets not provided?",
+        "options": [
+         "They are too expensive.",
+         "They might be stolen.",
+         "There are hygiene concerns."
+        ],
+        "answer": "C",
+        "explain": "'Helmets aren't provided, because of hygiene concerns.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. Where exactly will each docking station be located? Choose FIVE answers from the box and write the correct letter, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "beside a bridge"
+       },
+       {
+        "key": "B",
+        "text": "near water in a park"
+       },
+       {
+        "key": "C",
+        "text": "at a main entrance"
+       },
+       {
+        "key": "D",
+        "text": "in a car park"
+       },
+       {
+        "key": "E",
+        "text": "opposite an old entertainment venue"
+       },
+       {
+        "key": "F",
+        "text": "next to a bus stop"
+       },
+       {
+        "key": "G",
+        "text": "outside a library"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Market Street",
+        "answer": "E",
+        "explain": "'At the junction with Church Lane, opposite the old cinema.'"
+       },
+       {
+        "n": 17,
+        "q": "Victoria Park",
+        "answer": "B",
+        "explain": "'Beside the boating lake, not at the main gates.'"
+       },
+       {
+        "n": 18,
+        "q": "university",
+        "answer": "G",
+        "explain": "'In front of the library.'"
+       },
+       {
+        "n": 19,
+        "q": "hospital",
+        "answer": "D",
+        "explain": "'At the staff car park rather than the main entrance.'"
+       },
+       {
+        "n": 20,
+        "q": "riverside",
+        "answer": "A",
+        "explain": "'Next to the new footbridge.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two students review a geography field trip with their lecturer.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Right, Leo and Maria, let's review your field trip to Saltburn for the coastal erosion project. How did it go?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m1",
+      "text": "Really well, actually. The weather was better than forecast, so we managed to complete all the measurements in one day instead of two."
+     },
+     {
+      "sp": "Maria",
+      "v": "f1",
+      "text": "And the local council officer we met was incredibly helpful. She gave us data on cliff retreat going back fifty years, which we hadn't expected."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "That's a great resource. So what were the main findings?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m1",
+      "text": "The cliffs north of the town are retreating much faster than the southern section — nearly a metre a year compared with about twenty centimetres."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Did you find out why?"
+     },
+     {
+      "sp": "Maria",
+      "v": "f1",
+      "text": "The rock type is part of it. The northern cliffs are mostly clay, which is much softer. But the council officer said the bigger factor is the sea wall that was built in front of the town in the 1980s. It protects the town, but it seems to have changed the way waves hit the coast further north."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "That's a common problem with hard defences. They shift erosion along the coast rather than stopping it. Good, make that the central argument of your report. Now, what went less well?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m1",
+      "text": "The beach profiles. We used the method from the textbook, but on the northern beach the tide came in faster than we'd allowed for, so we only got three profiles instead of five."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Three is still usable, but you should say clearly in your methodology that the sample is limited and explain why."
+     },
+     {
+      "sp": "Maria",
+      "v": "f1",
+      "text": "We also interviewed some residents. We were going to use their answers as evidence, but now I'm not sure how reliable they are. A lot of them just said the council should build more walls."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Residents' views are valuable for understanding the conflict between protection and natural processes. But treat them as opinions, not as evidence about erosion rates."
+     },
+     {
+      "sp": "Leo",
+      "v": "m1",
+      "text": "OK. And there's the issue of the photographs. We took loads, but some are blurry."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Choose the clearest half-dozen and label them carefully. Quality matters more than quantity."
+     },
+     {
+      "sp": "Maria",
+      "v": "f1",
+      "text": "Then there's the comparison with the old maps. We found some nineteenth-century maps at the library, but the scale is different from modern ones."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "That's worth doing, but it's time-consuming. Leave it until the main report is drafted, and only include it if you have time. It would make an excellent appendix."
+     },
+     {
+      "sp": "Leo",
+      "v": "m1",
+      "text": "And the cost of the different sea defences? We found figures online."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Be careful there. Costs vary hugely, and many online figures are out of date. Use the council's own figures if you can get them, and give the year."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO things went better than expected on the field trip?",
+        "options": [
+         "They finished their measurements early.",
+         "They found all the equipment they needed.",
+         "They obtained long-term data from an official.",
+         "The residents agreed with their conclusions.",
+         "The tide stayed out for longer than usual."
+        ],
+        "answer": [
+         "A",
+         "C"
+        ],
+        "explain": "The good weather meant they finished in one day instead of two (A), and the council officer gave them fifty years of data (C). The tide came in faster, not slower."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–25. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "According to the council officer, the main reason for faster erosion in the north is",
+        "options": [
+         "the softer rock.",
+         "the sea wall in front of the town.",
+         "rising sea levels."
+        ],
+        "answer": "B",
+        "explain": "The rock type 'is part of it', but 'the bigger factor is the sea wall'."
+       },
+       {
+        "n": 24,
+        "q": "Why did the students only complete three beach profiles?",
+        "options": [
+         "The textbook method was too slow.",
+         "The weather became too bad.",
+         "The tide came in sooner than expected."
+        ],
+        "answer": "C",
+        "explain": "'The tide came in faster than we'd allowed for.'"
+       },
+       {
+        "n": 25,
+        "q": "What does the lecturer say about the residents' views?",
+        "options": [
+         "They should be presented as opinions.",
+         "They should be left out of the report.",
+         "They provide useful data on erosion."
+        ],
+        "answer": "A",
+        "explain": "'Treat them as opinions, not as evidence about erosion rates.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 26–30. What does the lecturer advise about each part of the report? Choose FIVE answers from the box and write the correct letter, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "remove this completely"
+       },
+       {
+        "key": "B",
+        "text": "make this the main focus"
+       },
+       {
+        "key": "C",
+        "text": "use a more reliable source"
+       },
+       {
+        "key": "D",
+        "text": "select only the best examples"
+       },
+       {
+        "key": "E",
+        "text": "ask the council for permission"
+       },
+       {
+        "key": "F",
+        "text": "acknowledge a limitation"
+       },
+       {
+        "key": "G",
+        "text": "do this last if time allows"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "the effect of the sea wall",
+        "answer": "B",
+        "explain": "'Make that the central argument of your report.'"
+       },
+       {
+        "n": 27,
+        "q": "beach profiles",
+        "answer": "F",
+        "explain": "'Say clearly in your methodology that the sample is limited and explain why.'"
+       },
+       {
+        "n": 28,
+        "q": "photographs",
+        "answer": "D",
+        "explain": "'Choose the clearest half-dozen… Quality matters more than quantity.'"
+       },
+       {
+        "n": 29,
+        "q": "old maps",
+        "answer": "G",
+        "explain": "'Leave it until the main report is drafted… It would make an excellent appendix.'"
+       },
+       {
+        "n": 30,
+        "q": "costs of sea defences",
+        "answer": "C",
+        "explain": "'Use the council's own figures if you can get them, and give the year.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture about bioluminescence.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Today's topic is bioluminescence — the production of light by living organisms. It's one of the most widespread and visually spectacular phenomena in nature, and yet most people on land rarely see it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Let's start with the chemistry. Bioluminescence happens when a molecule called luciferin reacts with oxygen. The reaction is controlled by an enzyme, usually called luciferase, and it releases energy in the form of light rather than heat. That's why bioluminescence is sometimes described as cold light. In fact, almost all the energy in a firefly's reaction becomes light, which makes it far more efficient than a traditional light bulb."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "On land, bioluminescence is relatively rare. Fireflies are the best-known example, along with some fungi and a few species of earthworm. In the ocean, however, it's extremely common. Studies using deep-sea cameras suggest that about three-quarters of the animals living in the open ocean can produce light. Below about two hundred metres, sunlight hardly penetrates at all, so for many creatures bioluminescence is the main source of light they ever encounter."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Interestingly, most marine bioluminescence is blue or green. That's because blue-green light travels furthest through seawater, and in fact many deep-sea animals can't see red light at all. There's one fascinating exception: a group of fish known as dragonfish produce red light. Because their prey can't see it, the dragonfish can use it like a secret searchlight to find food without being noticed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "So what do organisms use light for? The first function is finding food. The anglerfish is the famous example: it has a glowing lure that hangs in front of its mouth and attracts small fish. The second function is defence. Some squid, when attacked, release a cloud of glowing fluid instead of black ink, which confuses the predator while the squid escapes. Another defensive strategy is called counter-illumination. Animals living in the middle depths produce light on their undersides, which matches the faint light coming from above. This means a predator looking up from below can't see their silhouette."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "The third function is communication. Fireflies use patterns of flashes to attract mates, and each species has its own pattern. In some parts of Southeast Asia, thousands of male fireflies gather in trees and flash in perfect synchrony, which is one of the most remarkable sights in nature."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Finally, bioluminescence has important applications in science. The gene that produces a fluorescent protein in a particular jellyfish has been used for decades to track processes inside cells, work that was recognised with a Nobel Prize in 2008. More recently, engineers have experimented with bioluminescent bacteria as a way of detecting pollution in water, because the bacteria glow less when toxic chemicals are present."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "instruction": "Questions 31–40. Complete the notes below. Write",
+      "title": "Bioluminescence",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Luciferin reacts with ________, controlled by an enzyme.",
+        "answer": [
+         "oxygen"
+        ],
+        "explain": "'A molecule called luciferin reacts with oxygen.'"
+       },
+       {
+        "n": 32,
+        "q": "Energy is released as light, not ________ ('cold light').",
+        "answer": [
+         "heat"
+        ],
+        "explain": "'Releases energy in the form of light rather than heat.'"
+       },
+       {
+        "n": 33,
+        "q": "On land: fireflies, some ________ and a few earthworms.",
+        "answer": [
+         "fungi"
+        ],
+        "explain": "'Fireflies… along with some fungi and a few species of earthworm.'"
+       },
+       {
+        "n": 34,
+        "q": "About three-quarters of open-ocean animals produce light; below 200 m there is almost no ________.",
+        "answer": [
+         "sunlight"
+        ],
+        "explain": "'Below about two hundred metres, sunlight hardly penetrates at all.'"
+       },
+       {
+        "n": 35,
+        "q": "Dragonfish produce ________ light that prey cannot see.",
+        "answer": [
+         "red"
+        ],
+        "explain": "'Dragonfish produce red light.'"
+       },
+       {
+        "n": 36,
+        "q": "Anglerfish use a glowing ________ to attract prey.",
+        "answer": [
+         "lure"
+        ],
+        "explain": "'It has a glowing lure that hangs in front of its mouth.'"
+       },
+       {
+        "n": 37,
+        "q": "Some squid release glowing fluid instead of ________.",
+        "answer": [
+         "ink"
+        ],
+        "explain": "'A cloud of glowing fluid instead of black ink.'"
+       },
+       {
+        "n": 38,
+        "q": "Counter-illumination hides an animal's ________ from predators below.",
+        "answer": [
+         "silhouette"
+        ],
+        "explain": "'A predator looking up from below can't see their silhouette.'"
+       },
+       {
+        "n": 39,
+        "q": "Fireflies use flash patterns to attract ________.",
+        "answer": [
+         "mates"
+        ],
+        "explain": "'Fireflies use patterns of flashes to attract mates.'"
+       },
+       {
+        "n": 40,
+        "q": "Bacteria may detect ________ in water because they glow less.",
+        "answer": [
+         "pollution"
+        ],
+        "explain": "'Bioluminescent bacteria as a way of detecting pollution in water.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Reading Passage 1 · Questions 1–13",
+    "subtitle": "The glassmakers of Murano",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For more than seven hundred years, the small island of Murano, in the lagoon of Venice, has been one of the most famous centres of glassmaking in the world. Glass had been made in Venice since at least the tenth century, but in 1291 the city's government ordered all glass furnaces to be moved from the city centre to Murano. The official reason was the danger of fire: Venice's houses were largely built of wood, and the furnaces burned day and night. Historians have suggested a second motive as well. By concentrating the industry on a single island, the authorities could keep a close watch on its workers and protect its valuable secrets."
+     },
+     {
+      "label": "",
+      "text": "Those secrets were guarded with remarkable strictness. Glassmakers enjoyed high social status — their daughters were permitted to marry into noble families, and their children kept their privileges — but they were forbidden to leave the Venetian Republic. A glassmaker who moved abroad and set up a workshop risked severe punishment, and there are records of agents being sent to persuade, or force, runaway craftsmen to return. Despite these measures, Venetian techniques gradually spread across Europe, as some workers did escape and others were tempted by generous offers from foreign rulers."
+     },
+     {
+      "label": "",
+      "text": "Murano's glassmakers developed many innovations. In the fifteenth century, Angelo Barovier produced a remarkably clear glass known as cristallo, which resembled rock crystal. It was made by purifying the ash of plants that grew in salt marshes, which provided the soda needed to melt sand at a lower temperature. Cristallo was thin and light enough to be blown into delicate shapes, and it became fashionable among wealthy families throughout Europe."
+     },
+     {
+      "label": "",
+      "text": "Other techniques followed. Lattimo was an opaque white glass designed to imitate the expensive porcelain imported from China. Millefiori, meaning 'a thousand flowers', was produced by arranging thin rods of coloured glass in patterns, fusing them together and cutting them into slices that looked like tiny flowers. Murano was also the most important European producer of mirrors in the sixteenth and seventeenth centuries, using a method in which a sheet of glass was backed with a thin layer of tin and mercury."
+     },
+     {
+      "label": "",
+      "text": "Murano's dominance did not last. In the late seventeenth century, French and English glassmakers began to compete seriously. The French royal glassworks developed a method of casting large sheets of mirror glass, which allowed them to produce the famous Hall of Mirrors at the Palace of Versailles. In England, George Ravenscroft created lead crystal, a heavy, brilliant glass that was easier to cut and engrave than cristallo. By the time the Venetian Republic fell in 1797, Murano's industry was in serious decline."
+     },
+     {
+      "label": "",
+      "text": "A revival came in the nineteenth century. In 1861, a museum of glass was established on the island, and craftsmen began to study and reproduce historical techniques that had almost been forgotten. Antonio Salviati, a lawyer by profession, founded a company that produced both reproductions of old designs and large mosaics, and his workshops exhibited successfully at international exhibitions in London and Paris. In the twentieth century, Murano firms collaborated with leading designers and artists, and the island became associated with modern art glass as well as tradition."
+     },
+     {
+      "label": "",
+      "text": "Today, Murano faces new difficulties. Rising energy costs have made it expensive to keep furnaces burning, and cheap imitations sold to tourists in Venice have damaged the island's reputation. To fight back, the producers' association introduced a trademark guaranteeing that glass was genuinely made on Murano. Many workshops also allow visitors to watch the master glassblowers at work, hoping that people who see the skill involved will understand why authentic pieces cost more."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Glass was first made in Venice in 1291.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: glass had been made in Venice 'since at least the tenth century'; 1291 is when furnaces were moved."
+       },
+       {
+        "n": 2,
+        "q": "Fire risk was the reason officially given for moving the furnaces.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'The official reason was the danger of fire.'"
+       },
+       {
+        "n": 3,
+        "q": "Glassmakers' daughters were allowed to marry nobles.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'their daughters were permitted to marry into noble families'."
+       },
+       {
+        "n": 4,
+        "q": "No Venetian glassmaker ever succeeded in leaving the Republic.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'some workers did escape'."
+       },
+       {
+        "n": 5,
+        "q": "Barovier became wealthy from selling cristallo.",
+        "answer": "NOT GIVEN",
+        "explain": "Barovier's wealth is not mentioned."
+       },
+       {
+        "n": 6,
+        "q": "Lattimo was intended to look like Chinese porcelain.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: it was 'designed to imitate the expensive porcelain imported from China'."
+       },
+       {
+        "n": 7,
+        "q": "Lead crystal was more difficult to engrave than cristallo.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5: lead crystal 'was easier to cut and engrave than cristallo'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 8–13. Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Cristallo was made using the ash of plants from salt ________,",
+        "answer": [
+         "marshes"
+        ],
+        "explain": "Paragraph 3: 'plants that grew in salt marshes'."
+       },
+       {
+        "n": 9,
+        "q": "which supplied the ________ needed to melt sand more easily.",
+        "answer": [
+         "soda"
+        ],
+        "explain": "Paragraph 3: 'provided the soda needed to melt sand at a lower temperature'."
+       },
+       {
+        "n": 10,
+        "q": "Murano mirrors were backed with tin and ________.",
+        "answer": [
+         "mercury"
+        ],
+        "explain": "Paragraph 4: 'a thin layer of tin and mercury'."
+       },
+       {
+        "n": 11,
+        "q": "In the 19th century a ________ of glass helped revive old techniques.",
+        "answer": [
+         "museum"
+        ],
+        "explain": "Paragraph 6: 'a museum of glass was established on the island'."
+       },
+       {
+        "n": 12,
+        "q": "Salviati's company also made large ________.",
+        "answer": [
+         "mosaics"
+        ],
+        "explain": "Paragraph 6: 'produced both reproductions of old designs and large mosaics'."
+       },
+       {
+        "n": 13,
+        "q": "Today, a ________ guarantees that glass was made on Murano.",
+        "answer": [
+         "trademark"
+        ],
+        "explain": "Paragraph 7: 'the producers' association introduced a trademark'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 2 · Questions 14–26",
+    "subtitle": "Working against the clock: the health effects of night shifts",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Around one in five workers in industrialised countries works outside the standard daytime hours, whether in hospitals, factories, transport or the growing number of businesses that operate around the clock. For many of these people, night work is a normal part of life. Yet a substantial body of research now suggests that working at night carries real risks to health, and that these risks arise not simply from tiredness but from a fundamental conflict between modern work patterns and human biology."
+     },
+     {
+      "label": "B",
+      "text": "At the heart of the problem is the circadian rhythm, the internal clock that regulates many of the body's processes over roughly twenty-four hours. This clock is controlled by a small region of the brain called the suprachiasmatic nucleus, which responds mainly to light entering the eyes. In the evening, as light fades, the body releases the hormone melatonin, which promotes sleep. Body temperature, blood pressure and the release of digestive enzymes all follow daily cycles too. Night workers ask their bodies to be active at precisely the time when these systems are preparing for rest."
+     },
+     {
+      "label": "C",
+      "text": "The most immediate consequence is poor sleep. Even when night workers have the opportunity to sleep during the day, the quality of that sleep is often lower. Daytime sleep tends to be shorter and more frequently interrupted, partly because of noise and light, and partly because the body's internal clock is signalling that it is time to be awake. Over time, many shift workers accumulate a significant sleep debt, which affects concentration, mood and reaction times. Accidents at work and on the drive home are noticeably more common after night shifts."
+     },
+     {
+      "label": "D",
+      "text": "Longer-term studies have linked night work with a range of chronic conditions. Large studies of nurses, for example, have found higher rates of type 2 diabetes and heart disease among those who worked rotating night shifts for many years. One explanation involves eating patterns: the body processes food less efficiently at night, so meals eaten in the early hours lead to higher levels of blood sugar and fat in the blood than the same meals eaten during the day. In 2019, an international cancer research agency classified night-shift work as 'probably carcinogenic', although the evidence for a direct link to cancer remains debated."
+     },
+     {
+      "label": "E",
+      "text": "Not all workers are affected equally. Researchers distinguish between 'larks', who naturally wake early and feel most alert in the morning, and 'owls', who prefer to stay up late. Owls generally cope better with night shifts, while larks find them particularly difficult. Age matters too: older workers often find it harder to adjust to irregular schedules. Some scientists have suggested that employers could take these differences into account when allocating shifts, although this raises practical and ethical questions."
+     },
+     {
+      "label": "F",
+      "text": "There are ways to reduce the harm. Experts recommend that rotating shifts should move forward — from mornings to afternoons to nights — rather than backward, because the body adjusts more easily to a later schedule than to an earlier one. Bright light during the night shift and dark glasses on the journey home can help to shift the internal clock. Some hospitals now provide quiet rooms for short naps during long night shifts, and studies suggest that even a twenty-minute nap can improve alertness significantly."
+     },
+     {
+      "label": "G",
+      "text": "Ultimately, however, some researchers argue that the problem cannot be solved by individual strategies alone. 'We tell night workers to sleep better and eat more healthily,' says one occupational health specialist, 'but the real question is how much night work society actually needs.' As more services become available twenty-four hours a day, that question is likely to become more pressing."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Links with long-term illness"
+       },
+       {
+        "key": "ii",
+        "text": "Practical ways to limit the damage"
+       },
+       {
+        "key": "iii",
+        "text": "The body's internal timekeeper"
+       },
+       {
+        "key": "iv",
+        "text": "Why night work pays more"
+       },
+       {
+        "key": "v",
+        "text": "A question for society as a whole"
+       },
+       {
+        "key": "vi",
+        "text": "Short-term effects on rest and safety"
+       },
+       {
+        "key": "vii",
+        "text": "New technology for monitoring sleep"
+       },
+       {
+        "key": "viii",
+        "text": "Individual differences in coping"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph B",
+        "answer": "iii",
+        "explain": "B explains the circadian rhythm and how it controls the body's daily cycles."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph C",
+        "answer": "vi",
+        "explain": "C describes poor daytime sleep, sleep debt and accidents."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph D",
+        "answer": "i",
+        "explain": "D covers diabetes, heart disease and the cancer classification."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph E",
+        "answer": "viii",
+        "explain": "E explains that larks, owls and older workers are affected differently."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph F",
+        "answer": "ii",
+        "explain": "F lists forward rotation, light, dark glasses and naps."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph G",
+        "answer": "v",
+        "explain": "G argues the issue is how much night work society needs."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 20–23. Classify the following according to whether they are A — recommended in the passage, B — described as harmful, or C — described as uncertain.",
+      "options": [
+       {
+        "key": "A",
+        "text": "recommended in the passage"
+       },
+       {
+        "key": "B",
+        "text": "described as harmful"
+       },
+       {
+        "key": "C",
+        "text": "described as uncertain"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "a direct link between night work and cancer",
+        "answer": "C",
+        "explain": "Paragraph D: 'the evidence for a direct link to cancer remains debated'."
+       },
+       {
+        "n": 21,
+        "q": "shifts that rotate from mornings to afternoons to nights",
+        "answer": "A",
+        "explain": "Paragraph F: rotating shifts 'should move forward'."
+       },
+       {
+        "n": 22,
+        "q": "eating meals in the early hours of the morning",
+        "answer": "B",
+        "explain": "Paragraph D: they lead to higher blood sugar and fat levels."
+       },
+       {
+        "n": 23,
+        "q": "a short nap during a night shift",
+        "answer": "A",
+        "explain": "Paragraph F: 'even a twenty-minute nap can improve alertness significantly'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 24–26. Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 24,
+        "q": "The suprachiasmatic nucleus responds mainly to ________.",
+        "answer": [
+         "light"
+        ],
+        "explain": "Paragraph B: it 'responds mainly to light entering the eyes'."
+       },
+       {
+        "n": 25,
+        "q": "In the evening the body releases ________, which encourages sleep.",
+        "answer": [
+         "melatonin"
+        ],
+        "explain": "Paragraph B: 'the body releases the hormone melatonin, which promotes sleep'."
+       },
+       {
+        "n": 26,
+        "q": "People known as ________ usually find night shifts easier.",
+        "answer": [
+         "owls"
+        ],
+        "explain": "Paragraph E: 'Owls generally cope better with night shifts.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 3 · Questions 27–40",
+    "subtitle": "Science by the crowd",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In 2007, a Dutch schoolteacher named Hanny van Arkel was taking part in an online project called Galaxy Zoo, which asked volunteers to classify images of galaxies taken by a telescope. While working through the images, she noticed a strange blue-green cloud near one of the galaxies, unlike anything she had seen before. She posted a question about it on the project's forum. Professional astronomers investigated, and the object, which became known as Hanny's Voorwerp (Dutch for 'Hanny's object'), turned out to be a previously unknown type of gas cloud lit up by a burst of energy from a nearby black hole."
+     },
+     {
+      "label": "",
+      "text": "Van Arkel's discovery is one of the most celebrated examples of citizen science, in which members of the public contribute to scientific research. The idea is not new. For more than a century, amateur birdwatchers have taken part in organised counts that help scientists track bird populations, and amateur astronomers have long made important observations of comets and variable stars. What has changed in recent decades is the scale. The internet and smartphones have made it possible for millions of people to take part, often from their own homes."
+     },
+     {
+      "label": "",
+      "text": "The range of projects is now enormous. Volunteers count butterflies in their gardens, record the dates when trees come into leaf, transcribe handwritten weather records from old ships' logbooks, and identify animals in photographs taken by automatic cameras in remote forests. In one project, players of an online puzzle game called Foldit worked out the structure of an enzyme from a virus related to HIV, a problem that had puzzled scientists for over a decade, in just three weeks."
+     },
+     {
+      "label": "",
+      "text": "For scientists, the advantages are clear. Many research questions require more data than any professional team could collect. Climate scientists, for example, need detailed records of when plants flower and birds migrate over many years and across wide areas, which only large numbers of observers can provide. Human beings are also still better than computers at certain tasks, such as recognising unusual patterns in images, although artificial intelligence is rapidly catching up. Indeed, in many projects, volunteers' classifications are now used to train computer programs that can later process data automatically."
+     },
+     {
+      "label": "",
+      "text": "Nevertheless, citizen science raises questions about data quality. Volunteers vary greatly in skill and care, and some critics have doubted whether data collected by non-experts can be trusted. Project designers have developed a number of ways of dealing with this. In Galaxy Zoo, each image was classified by many different volunteers, and the results were combined, so that individual errors were cancelled out. Other projects test participants before allowing them to contribute, or ask experts to check a sample of the records. Studies comparing volunteer and professional data have generally found that, with good design and training, volunteers can be just as accurate."
+     },
+     {
+      "label": "",
+      "text": "There are also ethical issues. Some researchers have questioned whether it is fair for professional scientists to build careers on the unpaid work of volunteers, particularly when their names do not appear on the resulting publications. In response, many projects now credit volunteers in papers, and some have even listed thousands of participants as co-authors. Privacy is another concern: projects that ask people to record observations with their phones may collect information about where those people live and travel."
+     },
+     {
+      "label": "",
+      "text": "Perhaps the most important benefit of citizen science lies beyond the data. Surveys of participants suggest that taking part increases their understanding of how science works and their interest in the natural world. In an era when public trust in experts is often fragile, projects that invite ordinary people into the process of discovery may help to bridge the gap between scientists and society. As one project leader put it, the aim is not only to do science with the public, but to make the public feel that science belongs to them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 27–31. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 27,
+        "q": "What did Hanny van Arkel do when she noticed the unusual object?",
+        "options": [
+         "She contacted a telescope operator.",
+         "She asked about it on a forum.",
+         "She classified it as a galaxy.",
+         "She published an article about it."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1: 'She posted a question about it on the project's forum.'"
+       },
+       {
+        "n": 28,
+        "q": "According to the second paragraph, what is new about citizen science?",
+        "options": [
+         "the involvement of amateurs",
+         "the study of birds and stars",
+         "the number of people taking part",
+         "the support of professional scientists"
+        ],
+        "answer": "C",
+        "explain": "'What has changed in recent decades is the scale.'"
+       },
+       {
+        "n": 29,
+        "q": "The Foldit example shows that volunteers",
+        "options": [
+         "solved a long-standing problem quickly.",
+         "discovered a new virus.",
+         "designed a successful computer game.",
+         "replaced professional researchers."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: players solved in three weeks a problem that had puzzled scientists for over a decade."
+       },
+       {
+        "n": 30,
+        "q": "How are volunteers' classifications often used today?",
+        "options": [
+         "to replace professional observations",
+         "to teach computers to analyse data",
+         "to test new telescopes",
+         "to select future scientists"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 4: they 'are now used to train computer programs'."
+       },
+       {
+        "n": 31,
+        "q": "How did Galaxy Zoo reduce the effect of individual mistakes?",
+        "options": [
+         "by testing volunteers first",
+         "by asking experts to check every image",
+         "by combining many classifications of each image",
+         "by using only experienced participants"
+        ],
+        "answer": "C",
+        "explain": "Paragraph 5: each image was classified by many volunteers and results combined, 'so that individual errors were cancelled out'."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 32–36. Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 32,
+        "q": "Computers are already better than humans at recognising patterns in all types of images.",
+        "answer": "NO",
+        "explain": "Paragraph 4: humans 'are also still better than computers at certain tasks, such as recognising unusual patterns'."
+       },
+       {
+        "n": 33,
+        "q": "Well-designed projects can produce data as accurate as professional data.",
+        "answer": "YES",
+        "explain": "Paragraph 5: 'with good design and training, volunteers can be just as accurate'."
+       },
+       {
+        "n": 34,
+        "q": "Most volunteers would prefer to be paid for their work.",
+        "answer": "NOT GIVEN",
+        "explain": "Volunteers' preferences about payment are not reported."
+       },
+       {
+        "n": 35,
+        "q": "Some projects have recognised volunteers as authors of scientific papers.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'some have even listed thousands of participants as co-authors'."
+       },
+       {
+        "n": 36,
+        "q": "Citizen science projects pose no risk to participants' privacy.",
+        "answer": "NO",
+        "explain": "Paragraph 6: 'Privacy is another concern.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 37–40. Complete the summary using the list of words, A–H, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "society"
+       },
+       {
+        "key": "B",
+        "text": "funding"
+       },
+       {
+        "key": "C",
+        "text": "interest"
+       },
+       {
+        "key": "D",
+        "text": "technology"
+       },
+       {
+        "key": "E",
+        "text": "competition"
+       },
+       {
+        "key": "F",
+        "text": "understanding"
+       },
+       {
+        "key": "G",
+        "text": "governments"
+       },
+       {
+        "key": "H",
+        "text": "trust"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Taking part in projects increases participants' ________ of how science works.",
+        "answer": "F",
+        "explain": "Paragraph 7: it 'increases their understanding of how science works'."
+       },
+       {
+        "n": 38,
+        "q": "It also raises their ________ in nature.",
+        "answer": "C",
+        "explain": "Paragraph 7: 'and their interest in the natural world'."
+       },
+       {
+        "n": 39,
+        "q": "At a time when public ________ in experts is fragile,",
+        "answer": "H",
+        "explain": "Paragraph 7: 'public trust in experts is often fragile'."
+       },
+       {
+        "n": 40,
+        "q": "citizen science may help to connect scientists and ________.",
+        "answer": "A",
+        "explain": "Paragraph 7: it may 'bridge the gap between scientists and society'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The table below shows the number of international students (in thousands) enrolled in universities in five countries in 2010, 2015 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "charts": [
+     {
+      "type": "table",
+      "title": "International university students (thousands)",
+      "columns": [
+       "Country",
+       "2010",
+       "2015",
+       "2020"
+      ],
+      "rows": [
+       [
+        "United States",
+        690,
+        975,
+        915
+       ],
+       [
+        "United Kingdom",
+        405,
+        435,
+        550
+       ],
+       [
+        "Australia",
+        240,
+        290,
+        420
+       ],
+       [
+        "Canada",
+        95,
+        190,
+        320
+       ],
+       [
+        "Japan",
+        140,
+        150,
+        225
+       ]
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — international students in five countries, 2010, 2015, 2020.",
+      "vi": "Mở bài: diễn đạt lại — số sinh viên quốc tế ở năm nước, năm 2010, 2015, 2020."
+     },
+     {
+      "en": "Overview: the US had by far the most students throughout; every country grew overall; Canada grew fastest; the US was the only one to fall after 2015.",
+      "vi": "Tổng quan: Mỹ luôn đông nhất; mọi nước đều tăng tổng thể; Canada tăng nhanh nhất; Mỹ là nước duy nhất giảm sau 2015."
+     },
+     {
+      "en": "Body 1: US 690 → 975 → 915; UK 405 → 435 → 550.",
+      "vi": "Thân bài 1: Mỹ 690 → 975 → 915; Anh 405 → 435 → 550."
+     },
+     {
+      "en": "Body 2: Australia 240 → 420; Canada 95 → 320 (more than tripled), overtaking Japan; Japan 140 → 225.",
+      "vi": "Thân bài 2: Úc 240 → 420; Canada 95 → 320 (hơn gấp ba), vượt Nhật Bản; Nhật Bản 140 → 225."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The table compares the number of international students studying at universities in five countries in 2010, 2015 and 2020.\n\nOverall, the United States attracted far more international students than any other country in all three years. Every country had more international students in 2020 than in 2010, but the pace of growth varied considerably, with Canada expanding most rapidly. The United States was the only country where numbers fell in the second half of the period.\n\nIn 2010, there were 690,000 international students in the United States, increasing sharply to 975,000 in 2015 before dropping to 915,000 in 2020. The United Kingdom remained in second place throughout. Its figure rose only slightly between 2010 and 2015, from 405,000 to 435,000, but then climbed more steeply to 550,000.\n\nAustralia also saw steady growth, from 240,000 to 420,000 over the decade. The most dramatic change, however, was in Canada, where international enrolments more than tripled, from 95,000 to 320,000. As a result, Canada overtook Japan, which had started the period with 140,000 students and reached 225,000 by 2020.",
+    "notes": {
+     "en": "Overview identifies the leader, the overall trend, the fastest grower and the one exception; figures are grouped logically rather than listed year by year; accurate number language (more than tripled, overtook, remained in second place); about 190 words.",
+     "vi": "Tổng quan nêu nước dẫn đầu, xu hướng chung, nước tăng nhanh nhất và trường hợp ngoại lệ; số liệu được nhóm hợp lý thay vì liệt kê từng năm; ngôn ngữ số liệu chính xác (more than tripled, overtook, remained in second place); khoảng 190 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people think that museums and art galleries should be free for everyone to visit. Others believe visitors should pay an entrance fee.\n\nTo what extent do you agree or disagree that museums and galleries should be free?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase; position — largely agree that permanent collections should be free, with charges for special exhibitions.",
+      "vi": "Mở bài: diễn đạt lại; lập trường — phần lớn đồng ý trưng bày thường trực nên miễn phí, triển lãm đặc biệt có thể thu phí."
+     },
+     {
+      "en": "Body 1: reasons for free entry — public heritage, education, wider and more diverse visitors (e.g. UK national museums since 2001).",
+      "vi": "Thân bài 1: lý do miễn phí — di sản chung, giáo dục, thu hút khách đa dạng hơn (ví dụ bảo tàng quốc gia Anh từ 2001)."
+     },
+     {
+      "en": "Body 2: counter-argument — costs of conservation and staff; tourists could pay; answer — public funding, donations, paid special exhibitions and cafés/shops.",
+      "vi": "Thân bài 2: phản biện — chi phí bảo quản và nhân sự; du khách có thể trả tiền; trả lời — ngân sách công, quyên góp, triển lãm đặc biệt thu phí, quán cà phê/cửa hàng."
+     },
+     {
+      "en": "Conclusion: restate — free core access with optional paid extras.",
+      "vi": "Kết bài: khẳng định — miễn phí phần cốt lõi, các dịch vụ thêm có thể thu phí."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "Whether museums and galleries should charge for admission is a question that touches on both economics and the purpose of culture. In my view, permanent collections should be free to everyone, although it is reasonable to charge for special exhibitions and other additional services.\n\nThe strongest argument for free entry is that the objects in national museums belong, in a sense, to the public. Many of these collections were bought with public money or donated so that ordinary people could enjoy them, and an entrance fee turns a shared inheritance into a product for those who can afford it. Free admission also has clear educational benefits. Families can visit regularly and stay for an hour rather than feeling they must spend a whole day to get value for money, and schools can organise trips without asking parents to pay. When the United Kingdom abolished charges at its national museums in 2001, visitor numbers rose dramatically, and the increase was particularly large among groups who had rarely visited before.\n\nOpponents argue that museums are expensive to run. Conserving fragile objects, maintaining old buildings and employing expert staff all cost money, and it may seem unfair for taxpayers to fund attractions that are visited heavily by foreign tourists. These concerns are valid, but they do not require general admission fees. Museums can combine public funding with donations, sponsorship and income from cafés and shops, and they can charge for temporary exhibitions, which are often the most expensive part of their programme. Some also invite visitors to make a voluntary contribution.\n\nIn conclusion, I largely agree that museums and galleries should be free. Keeping core collections open to all protects their role as public educational institutions, while charging for optional extras helps to cover the costs.",
+    "notes": {
+     "en": "Clear 'to what extent' position (largely agree, with a qualification) maintained throughout; the opposing view is answered rather than just listed; a real-world example (UK, 2001) supports the argument; about 310 words.",
+     "vi": "Lập trường 'đồng ý ở mức độ nào' rõ ràng (phần lớn đồng ý, có điều kiện) và nhất quán; quan điểm đối lập được phản bác chứ không chỉ liệt kê; ví dụ thực tế (Anh, 2001) củng cố lập luận; khoảng 310 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you enjoy giving gifts to people?",
+      "model": "Yes, I really do, probably more than receiving them. I like the challenge of finding something that suits a particular person, even if it's quite small."
+     },
+     {
+      "q": "What was the last gift you bought for someone?",
+      "model": "I bought my sister a set of watercolour paints for her birthday last month. She'd mentioned that she wanted to try painting again, so I thought it would encourage her."
+     },
+     {
+      "q": "Is it better to give money or a present?",
+      "model": "It depends on the person. For close friends I prefer to choose a present, because it shows you've thought about them. But for weddings in my country, money is traditional and actually more useful for the couple."
+     },
+     {
+      "q": "Do you like walking?",
+      "model": "Yes, especially in the early evening when it's cooler. I find walking helps me think, so I often go for a walk when I'm stuck on an assignment."
+     },
+     {
+      "q": "Where do you usually go for a walk?",
+      "model": "There's a park near my flat with a path around a lake, so I usually go there. At weekends I sometimes take a bus out of the city to walk in the hills."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a book or film that changed the way you think about something.",
+     "points": [
+      "what the book or film is",
+      "when you read or watched it",
+      "what it is about"
+     ],
+     "final": "and explain how it changed your thinking.",
+     "model": "I'm going to talk about a non-fiction book I read about two years ago called Factfulness, by the Swedish doctor Hans Rosling, who wrote it with his son and daughter-in-law.\n\nI read it during my first year at university, because one of my lecturers recommended it in a statistics class. I'll be honest, I expected it to be quite dry, but it turned out to be one of the most readable books I've ever come across.\n\nThe book is about how most people have a far more negative picture of the world than the facts justify. Rosling starts by giving readers a short quiz about things like global poverty, life expectancy and girls' education, and most people, including highly educated experts, get most of the answers wrong — usually by assuming that things are worse than they really are. He then explains the mental habits that cause this, for example our tendency to divide the world into 'rich' and 'poor' countries, or to pay more attention to dramatic news than to slow, steady improvements.\n\nIt changed my thinking in a couple of ways. First, it made me realise that I'd been carrying around an outdated picture of the world, partly based on what I'd learned at school years earlier. Second, and more importantly, it taught me to ask for data before forming an opinion, and to be suspicious of very dramatic headlines. That doesn't mean ignoring real problems — Rosling is very clear about that — but it does mean looking at things in proportion. I think it's made me a calmer and more careful thinker, and I've recommended it to quite a few friends since."
+    }
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Do you think books can change people's opinions more than films?",
+      "model": "Possibly, because reading takes longer and you have time to reflect on the ideas. Films, on the other hand, can have a stronger emotional impact and reach a much larger audience, so in terms of influence on society, films may actually be more powerful."
+     },
+     {
+      "q": "Why do many people prefer watching films to reading books today?",
+      "model": "Mainly convenience. After a long day, watching something requires less effort than reading, and streaming services make films available instantly. There's also a social aspect, since people like to discuss the same series with their friends."
+     },
+     {
+      "q": "Should schools encourage students to read more for pleasure?",
+      "model": "Absolutely. Research suggests that children who read for pleasure do better in almost every subject, not just languages. The key is giving students some choice, because being forced to read books they find boring can put them off reading altogether."
+     },
+     {
+      "q": "How might reading habits change in the future?",
+      "model": "I expect audiobooks to become even more popular, because people can listen while commuting or exercising. Printed books will probably survive, though, for the same reason vinyl records have — people enjoy the physical object and the break from screens."
+     }
+    ]
+   }
+  ]
+ }
+}

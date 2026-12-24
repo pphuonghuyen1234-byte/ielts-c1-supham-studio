@@ -1251,6 +1251,18 @@
    "added": "2026-12-24",
    "status": "new",
    "source": "claude"
+  },
+  {
+   "id": "ielts-cs-04",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "Bộ sát đề Cambridge · Test 4",
+   "level": "Band 6.5–8.0",
+   "stage": 3,
+   "file": "tests/ielts-cs-04.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "claude"
   }
  ],
  "targets": {
