@@ -1,0 +1,114 @@
+{
+ "id": "ielts-writing-07",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 07",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of households in a European town that owned three different kitchen appliances between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Household ownership of three kitchen appliances in a European town (%), 2000–2020",
+     "unit": "%",
+     "labels": [
+      "2000",
+      "2005",
+      "2010",
+      "2015",
+      "2020"
+     ],
+     "series": [
+      {
+       "name": "Microwave ovens",
+       "values": [
+        52,
+        68,
+        79,
+        84,
+        86
+       ]
+      },
+      {
+       "name": "Dishwashers",
+       "values": [
+        24,
+        33,
+        44,
+        56,
+        65
+       ]
+      },
+      {
+       "name": "Espresso machines",
+       "values": [
+        8,
+        12,
+        19,
+        31,
+        46
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the task prompt, naming the three appliances, the location, and the 2000–2020 period.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ ba loại thiết bị nhà bếp, địa điểm (một thị trấn ở châu Âu) và giai đoạn 2000–2020."
+     },
+     {
+      "en": "Overview: all three appliances increased over time; microwave ovens stayed highest and espresso machines stayed lowest, though they grew fastest in relative terms.",
+      "vi": "Tổng quan: cả ba thiết bị đều tăng trong suốt giai đoạn; lò vi sóng luôn phổ biến nhất và máy pha espresso thấp nhất, dù có tốc độ tăng tương đối nhanh nhất."
+     },
+     {
+      "en": "Body 1: microwave ovens and dishwashers — compare their starting points, growth pace (fast then slowing vs steady), and final figures.",
+      "vi": "Thân bài 1: lò vi sóng và máy rửa bát — so sánh điểm xuất phát, nhịp độ tăng (nhanh rồi chững lại so với tăng đều) và số liệu cuối kỳ."
+     },
+     {
+      "en": "Body 2: espresso machines — highlight slow initial growth (2000–2010) followed by rapid expansion (2010–2020), and compare the 2020 gap with microwave ovens.",
+      "vi": "Thân bài 2: máy pha espresso — làm nổi bật giai đoạn tăng chậm ban đầu (2000–2010) tiếp nối bằng mức tăng nhanh (2010–2020), đồng thời so sánh khoảng cách năm 2020 với lò vi sóng."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The line graph illustrates the percentage of households in a European town that owned three kitchen appliances (microwave ovens, dishwashers, and espresso machines) between 2000 and 2020.\n\nOverall, the ownership of all three appliances increased significantly over the twenty-year period. Microwave ovens remained the most common item throughout, while espresso machines were the least widely owned, even though they experienced the fastest relative growth.\n\nIn 2000, microwave ovens were already present in 52% of households, more than double the figure for dishwashers (24%). Over the next decade, microwave ownership rose quickly to 68% in 2005 and 79% in 2010, before slowing down to reach 84% in 2015 and 86% in 2020. By contrast, dishwashers showed a steady increase throughout the whole period, growing by roughly 10 percentage points every five years. From 33% in 2005, ownership climbed to 44% in 2010 and 56% in 2015, ending at 65% in 2020, which was more than two and a half times its starting level.\n\nEspresso machines followed a noticeably different pattern. Only 8% of households owned one in 2000, and the figure rose slowly to 12% in 2005 and 19% in 2010. After that, however, growth became much faster, jumping to 31% in 2015 and finishing at 46% in 2020. Although this was still 40 percentage points lower than the figure for microwave ovens, ownership of espresso machines was nearly six times higher than it had been in 2000.",
+    "notes": {
+     "en": "Clear overview with no raw data; accurate use of *percentage points* versus proportional comparisons (*more than double, more than two and a half times, nearly six times higher*); logical grouping of the two established appliances in Body 1 and the fast-growing trend in Body 2; clean Band 6–6.5 language; about 235 words.",
+     "vi": "Đoạn tổng quan rõ ràng, không đưa số liệu thô; phân biệt chính xác *percentage points* (điểm phần trăm) với so sánh tỉ lệ (*more than double, more than two and a half times, nearly six times higher*); cách nhóm thông tin hợp lý giữa hai thiết bị phổ biến ở thân bài 1 và xu hướng tăng nhanh của máy pha espresso ở thân bài 2; ngôn ngữ mạch lạc ở mức Band 6–6.5; khoảng 235 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, people today are cooking fewer meals at home and relying more on takeaway food and ready-made meals from supermarkets.\n\nWhy do you think this is happening? Do you think this is a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the trend and directly answer both questions (driven by busy lifestyles and convenience; mostly a negative development).",
+      "vi": "Mở bài: diễn đạt lại xu hướng và trả lời trực tiếp cả hai câu hỏi (do lối sống bận rộn và sự tiện lợi; nhìn chung là một xu hướng tiêu cực)."
+     },
+     {
+      "en": "Body 1: reasons behind the change — longer working hours and commuting leave little energy to cook, while delivery apps and supermarket ready-made meals offer cheap, fast options (especially for people living alone).",
+      "vi": "Thân bài 1: nguyên nhân của sự thay đổi — giờ làm việc dài và đi lại mệt mỏi khiến ít người muốn nấu ăn, trong khi ứng dụng giao đồ ăn và thức ăn chế biến sẵn ở siêu thị rất nhanh, rẻ và tiện (đặc biệt với người sống một mình)."
+     },
+     {
+      "en": "Body 2: mostly negative impact — briefly acknowledge occasional convenience, then explain health risks (high salt, sugar, fat), higher everyday costs, and loss of family cooking habits (with a concrete example).",
+      "vi": "Thân bài 2: tác động chủ yếu là tiêu cực — thừa nhận ngắn gọn sự tiện lợi khi cần thiết, sau đó phân tích rủi ro sức khỏe (nhiều muối, đường, chất béo), chi phí hằng ngày cao hơn và sự mai một thói quen nấu ăn gia đình (kèm ví dụ cụ thể)."
+     },
+     {
+      "en": "Conclusion: summarise the main reasons and restate your overall evaluation of the trend.",
+      "vi": "Kết bài: tóm tắt các nguyên nhân chính và khẳng định lại đánh giá tổng thể về xu hướng này."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "In many parts of the world, fewer people are preparing meals at home and are instead buying ready-made food or ordering takeaways. This change is mainly caused by busier lifestyles and the easy availability of convenience food. In my opinion, although these options save time, this trend is largely a negative development.\n\nThere are two main reasons why home cooking has become less common. Firstly, many adults now work long hours and spend a lot of time commuting, so they arrive home feeling too tired to shop for fresh ingredients and cook. For a busy parent or office worker, heating a supermarket meal or ordering dinner on a phone app feels much easier. Secondly, the food industry has made prepared meals faster, cheaper, and more attractive than ever before. Delivery apps offer hundreds of choices at any hour, while supermarkets sell ready-to-eat dishes designed for people living alone who feel that cooking for one is not worth the effort.\n\nAdmittedly, buying takeaway or ready-made food can be helpful occasionally, such as when someone is ill or working late. However, relying on it every day creates clear drawbacks. From a health point of view, many packaged and restaurant meals contain high levels of salt, sugar, and fat, which can cause weight gain and long-term illnesses such as diabetes. In addition, ordering food regularly is usually much more expensive than cooking simple meals from basic ingredients. Finally, when families stop cooking together, younger people may not learn basic cooking skills or enjoy shared meals. For example, a young worker who orders fast food every evening can quickly spend a large part of their salary while eating a less balanced diet.\n\nIn conclusion, people cook less at home mainly because of busy schedules and the wide availability of convenient alternatives. Although these meals are useful from time to time, I believe this shift is mainly negative because of its effects on health, personal budgets, and family cooking habits.",
+    "notes": {
+     "en": "Directly addresses both parts of the two-question prompt in the introduction and conclusion; clear paragraphing with one central focus per body paragraph; realistic concession (*admittedly ... however*) strengthens the argument; everyday linking words (*firstly, secondly, in addition, finally, for example*) used accurately; Band 6–6.5 vocabulary and grammar; about 330 words.",
+     "vi": "Trả lời trực tiếp cả hai ý của đề bài ngay từ mở bài và nhất quán tới kết bài; chia đoạn mạch lạc với mỗi đoạn thân bài tập trung vào một nhiệm vụ rõ ràng; có cách nhượng bộ tự nhiên (*admittedly ... however*) giúp lập luận thuyết phục hơn; sử dụng chính xác các từ nối thông dụng (*firstly, secondly, in addition, finally, for example*); từ vựng và ngữ pháp phù hợp mức Band 6–6.5; khoảng 330 từ."
+    }
+   }
+  ]
+ }
+}

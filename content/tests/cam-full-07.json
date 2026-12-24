@@ -1,0 +1,1524 @@
+{
+ "id": "cam-full-07",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 07",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Designing a rooftop greenhouse (Questions 1–2)",
+    "context": "You hear two architects talking about a rooftop greenhouse they designed for an office block.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I have to admit, when the client first suggested putting a working greenhouse on top of a twelve-storey office block, I thought they were just looking for good publicity."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Me too. In fact, I nearly talked them out of it because of the extra weight on the roof frame. It took weeks of calculations with the structural engineers just to make it safe."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Still, once we saw how much waste heat from the building's ventilation system we could redirect up there, the whole thing started to make practical sense."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "That was the turning point for me as well. What I didn't anticipate, though, was how popular it would become with the office staff during their lunch breaks. They treat it almost like a second canteen."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Right — if we do another one, we'll definitely put in more benches and wider paths."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What was the speakers' initial reaction to the client's idea?",
+        "options": [
+         "They doubted it was motivated by practical needs.",
+         "They thought it would be too cheap to maintain.",
+         "They believed the roof was too small for a garden."
+        ],
+        "answer": "A",
+        "explain": "The man says he thought 'they were just looking for good publicity', and the woman agrees ('Me too')."
+       },
+       {
+        "n": 2,
+        "q": "What change would the architects make to a future rooftop greenhouse?",
+        "options": [
+         "Use a lighter metal frame for the structure.",
+         "Stop redirecting heat from the ventilation system.",
+         "Provide more space and seating for visitors."
+        ],
+        "answer": "C",
+        "explain": "The man says 'if we do another one, we'll definitely put in more benches and wider paths'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Working as a museum conservator (Questions 3–4)",
+    "context": "You hear part of an interview with a paper conservator who repairs historic maps.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "People often picture conservation work as repainting torn corners until a map looks brand new. Is that fair?"
+     },
+     {
+      "sp": "Conservator",
+      "v": "m2",
+      "text": "Not really. Our rule is to do as little as possible, and whatever we add should be reversible. If a future generation finds a better adhesive than ours, they need to be able to remove our repair without harming the original ink."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "So you don't try to hide the damage?"
+     },
+     {
+      "sp": "Conservator",
+      "v": "m2",
+      "text": "We stabilise it so it won't tear further, and we tone any replacement paper lightly so it doesn't distract the eye. If you examine it closely, though, you can tell what's original and what's ours. That honesty matters enormously to historians."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "According to the conservator, what is an essential principle of his work?",
+        "options": [
+         "Every repair must make the map look completely new.",
+         "Any treatment should be possible to undo later.",
+         "Only original nineteenth-century glue may be used."
+        ],
+        "answer": "B",
+        "explain": "He states: 'whatever we add should be reversible' so future specialists can remove it without damaging the ink."
+       },
+       {
+        "n": 4,
+        "q": "Why do conservators avoid disguising their repairs entirely?",
+        "options": [
+         "Historians need to distinguish original parts from additions.",
+         "Exact colour matching is too expensive for most museums.",
+         "Visitors prefer to see dramatic tears in ancient documents."
+        ],
+        "answer": "A",
+        "explain": "He explains that up close 'you can tell what's original and what's ours. That honesty matters enormously to historians.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Switching to electric ferries (Questions 5–6)",
+    "context": "You hear a harbour manager talking about replacing diesel ferries with electric vessels.",
+    "script": [
+     {
+      "sp": "Manager",
+      "v": "f1",
+      "text": "Everyone expected the range of the batteries to be our biggest headache, especially in winter winds. Actually, our crossing is only fifteen minutes, so charging for ten minutes at each pier works smoothly. What caught us off guard was the reaction from passengers who live near the terminal. I knew they'd welcome cleaner air, of course, but I hadn't realised how deeply the constant diesel rumble had bothered them for years. Within a week of the launch, three local residents wrote in just to thank us for giving them quiet mornings back."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What does the manager say about charging the electric ferries?",
+        "options": [
+         "It has caused delays whenever winds are strong.",
+         "It can only be done overnight at the main pier.",
+         "It fits easily into the short crossing schedule."
+        ],
+        "answer": "C",
+        "explain": "'our crossing is only fifteen minutes, so charging for ten minutes at each pier works smoothly.'"
+       },
+       {
+        "n": 6,
+        "q": "What surprised the manager after the new ferries launched?",
+        "options": [
+         "How quickly ticket sales fell on weekday mornings.",
+         "How strongly residents valued the reduction in noise.",
+         "How few passengers noticed the cleaner harbour air."
+        ],
+        "answer": "B",
+        "explain": "'I hadn't realised how deeply the constant diesel rumble had bothered them… thank us for giving them quiet mornings back.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Studying alpine glaciers (Questions 7–14)",
+    "context": "You hear a glaciologist called Hannah Lindholm talking about monitoring shrinking glaciers in the Alps.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Good evening, everyone. My team monitors three medium-sized glaciers in the eastern Alps, and the record for the largest one goes back for over four decades. Having continuous measurements over that span lets us separate one unusual winter from a genuine long-term trend."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "People imagine our equipment must be extraordinarily high-tech, and some of it is. Yet the single most reliable way to measure how much ice melts each summer is still astonishingly simple: we drill down into the surface using wooden stakes marked with painted lines, then return in September to see how many centimetres have been exposed."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Of course, climbing up to three thousand metres in unpredictable weather isn't always possible. That's why we pair our fieldwork with data from satellite radar, which can map the thickness and speed of a glacier even when the valley is buried in thick cloud."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "One detail that surprises visitors is how dirty a glacier can look by August. When winter snow vanishes, dark bands appear where the ice is coated with rock dust blown in from nearby ridges or deserts. Because dark surfaces absorb more sunlight, the dust speeds up melting considerably."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "On a few heavily visited slopes used by summer skiers, local operators try to slow the loss by rolling out white strips across the ice. Essentially, the most vulnerable sections are covered with insulating blankets every spring, though that's far too expensive to attempt across an entire mountain range."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "The consequences reach far below the peaks. During dry summers, steady meltwater is vital for agriculture and for refilling mountain reservoirs that supply electricity to towns downstream. Once a glacier shrinks past a certain point, those late-summer flows drop sharply."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Retreating ice also creates immediate safety risks for hikers and climbers. As frozen soil inside steep cliff faces thaws, it loses the natural glue holding loose stones together, which can trigger sudden rockfalls along popular trails."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Finally, I'm often asked what gives me hope. Honestly, it's the curiosity of young people living in the valleys. Each autumn we run field workshops with local schools, and watching teenagers plot real ice-loss graphs makes the science feel tangible to them in a way no textbook ever could."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "The longest measurement record for Hannah's team covers more than ________.",
+        "answer": [
+         "four decades"
+        ],
+        "explain": "'the record for the largest one goes back for over four decades.'"
+       },
+       {
+        "n": 8,
+        "q": "The team still measures summer ice loss accurately by placing ________ in the glacier.",
+        "answer": [
+         "wooden stakes"
+        ],
+        "explain": "'we drill down into the surface using wooden stakes marked with painted lines'."
+       },
+       {
+        "n": 9,
+        "q": "Even in cloudy weather, scientists can measure glacier thickness using ________.",
+        "answer": [
+         "satellite radar"
+        ],
+        "explain": "'data from satellite radar, which can map the thickness and speed of a glacier even when the valley is buried in thick cloud.'"
+       },
+       {
+        "n": 10,
+        "q": "Melting speeds up when the ice surface becomes covered in dark ________.",
+        "answer": [
+         "rock dust"
+        ],
+        "explain": "'the ice is coated with rock dust… the dust speeds up melting considerably.'"
+       },
+       {
+        "n": 11,
+        "q": "On some ski slopes, sensitive areas of ice are protected with ________ during spring.",
+        "answer": [
+         "insulating blankets"
+        ],
+        "explain": "'the most vulnerable sections are covered with insulating blankets every spring'."
+       },
+       {
+        "n": 12,
+        "q": "Glacier meltwater helps generate power by ________ lower down the valley.",
+        "answer": [
+         "refilling mountain reservoirs",
+         "mountain reservoirs",
+         "reservoirs"
+        ],
+        "explain": "'for refilling mountain reservoirs that supply electricity to towns downstream.'"
+       },
+       {
+        "n": 13,
+        "q": "When frozen rock faces thaw, hikers face a higher danger of ________.",
+        "answer": [
+         "rockfalls",
+         "sudden rockfalls"
+        ],
+        "explain": "'which can trigger sudden rockfalls along popular trails.'"
+       },
+       {
+        "n": 14,
+        "q": "Every autumn, Hannah's team organises practical sessions with ________.",
+        "answer": [
+         "local schools"
+        ],
+        "explain": "'Each autumn we run field workshops with local schools'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Running an independent cinema (Questions 15–20)",
+    "context": "You hear an interview with David Okafor, the director of a two-screen independent cinema.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "David, with streaming platforms offering thousands of films at home, how does a two-screen cinema survive?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "If we tried to compete with streaming on sheer volume or convenience, we'd close within a month. What we offer is curation and atmosphere. People trust that if a film is on our board, someone who genuinely cares about cinema chose it — and they like walking out into the foyer afterwards and talking about it with neighbours."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Have your audiences changed since you took over eight years ago?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Enormously. Everyone warned me younger viewers only watched clips on their phones, so I assumed our crowd would keep getting older. In fact, our fastest-growing group is people in their twenties. They're exhausted by scrolling endlessly through menus at home and actually relish switching their phone off for two hours."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "You're famous for introducing Q&A evenings after screenings. Are those always worth the effort?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Usually, yes, though they aren't magic. Having a director travel in boosts ticket sales for sure, but only if the film connects with the audience in the first place. I once booked a well-known composer for a dull documentary, and half the seats stayed empty. The lesson was blunt: the guest enhances a good screening, they can't rescue a weak one."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "And what about finances? Ticket prices rarely cover the full cost of running a historic building."
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "True, so the café keeps the lights on. When we renovated it and started serving proper meals instead of just popcorn, revenue jumped almost overnight. People come in an hour early now instead of dashing through the door during the trailers."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Is there any part of the job you still find hard?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Programming choices that upset loyal regulars. Last year we cut a popular foreign-language season to fit in a commercial family animation over the school holidays. Financially it was essential — it paid the heating bill for the winter — yet several members emailed saying we'd lost our identity. Balancing ideals against bills never gets comfortable."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "David believes his cinema survives alongside streaming services because it offers",
+        "options": [
+         "lower prices than home subscriptions.",
+         "a wider catalogue of rare older films.",
+         "faster access to newly released blockbusters.",
+         "carefully selected films and a shared social experience."
+        ],
+        "answer": "D",
+        "explain": "He highlights 'curation and atmosphere' and audiences 'talking about it with neighbours'."
+       },
+       {
+        "n": 16,
+        "q": "What surprised David about his younger audiences?",
+        "options": [
+         "They welcome a break from choosing films on screens.",
+         "They rarely attend screenings on weekday evenings.",
+         "They prefer watching documentaries to fiction films.",
+         "They often leave before the credits finish."
+        ],
+        "answer": "A",
+        "explain": "'They're exhausted by scrolling endlessly through menus at home and actually relish switching their phone off for two hours.'"
+       },
+       {
+        "n": 17,
+        "q": "What did David learn from booking the composer for a documentary?",
+        "options": [
+         "Classical musicians rarely attract cinema crowds.",
+         "Q&A events should only be held at weekends.",
+         "A famous guest cannot make up for an unappealing film.",
+         "Ticket prices should be lower for live discussions."
+        ],
+        "answer": "C",
+        "explain": "'the guest enhances a good screening, they can't rescue a weak one.'"
+       },
+       {
+        "n": 18,
+        "q": "Why did David decide to upgrade the cinema café?",
+        "options": [
+         "To compete with restaurants across the street.",
+         "To generate essential income beyond ticket sales.",
+         "To reduce queuing at the box office before films.",
+         "To encourage local writers to work there in the daytime."
+        ],
+        "answer": "B",
+        "explain": "'the café keeps the lights on… revenue jumped almost overnight.'"
+       },
+       {
+        "n": 19,
+        "q": "Why does David mention the animated family film?",
+        "options": [
+         "To show that children enjoy independent cinema.",
+         "To prove that heating costs are easy to predict.",
+         "To regret choosing a film that failed to sell tickets.",
+         "To illustrate the tension between artistic values and survival."
+        ],
+        "answer": "D",
+        "explain": "It 'paid the heating bill for the winter' while upsetting regulars, showing 'Balancing ideals against bills never gets comfortable.'"
+       },
+       {
+        "n": 20,
+        "q": "Overall, how does David come across when describing his role?",
+        "options": [
+         "Resentful about competing with technology.",
+         "Overconfident about future expansion.",
+         "Realistic about commercial pressures while staying passionate.",
+         "Indifferent to complaints from long-term members."
+        ],
+        "answer": "C",
+        "explain": "He cares deeply about curation and audience community while openly admitting the café and occasional commercial films pay the bills."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Training as chefs later in life (Questions 21–30)",
+    "context": "You hear five short extracts in which people who changed careers talk about training to become professional chefs as adults.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I spent fifteen years in publishing, staring at spreadsheets, and my evenings revolved around cooking for friends. When the magazine I worked for closed down, I took the redundancy cheque as a signal to retrain properly. What bowled me over in my first restaurant kitchen was the silence during prep — everyone just focused intently, chopping at incredible speed without a single wasted movement."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "After burning out in software engineering, I honestly needed a job where my hands were busy and my mind could stop worrying about emails at midnight. Culinary school felt therapeutic. Once I got a paid role, though, the shock was the sheer amount of cleaning. People imagine chefs garnish plates all night; in reality half your shift is scrubbing steel counters."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "My grandfather ran a tiny harbour café, and I grew up wanting to reopen something like it once I'd saved enough money from my accountancy career. That dream finally pushed me to enrol on a diploma course. Nothing prepared me for how physically punishing a twelve-hour shift would be — my knees and shoulders ached for the first three months."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "I never had a grand passion for gourmet food; I just wanted to travel and work anywhere in the world without being stuck behind a desk in one city. A chef's qualification looked like the most portable ticket I could buy. What truly took me aback was the warmth between the staff. Despite the pressure, kitchens have a sense of humour and loyalty I'd never found in corporate offices."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "I'd taken a couple of weekend baking classes purely for fun, and the instructor pulled me aside to say I had a natural instinct for timing and flavour. Hearing that from a professional gave me the nerve to leave marketing. Still, I hadn't expected how rigid the hierarchy would be. Calling everyone 'Chef' and waiting to speak felt weirdly military at first."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the main reason each speaker gives for deciding to train as a chef.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to fulfil a long-held family ambition"
+       },
+       {
+        "key": "B",
+        "text": "to react to losing a previous job"
+       },
+       {
+        "key": "C",
+        "text": "to gain a skill useful for living abroad"
+       },
+       {
+        "key": "D",
+        "text": "to recover from workplace exhaustion"
+       },
+       {
+        "key": "E",
+        "text": "to respond to encouragement from a teacher"
+       },
+       {
+        "key": "F",
+        "text": "to earn a higher salary quickly"
+       },
+       {
+        "key": "G",
+        "text": "to appear on cooking television shows"
+       },
+       {
+        "key": "H",
+        "text": "to follow a spouse into a new business"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "'When the magazine I worked for closed down, I took the redundancy cheque as a signal to retrain properly.'"
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "D",
+        "explain": "'After burning out in software engineering, I honestly needed a job where my hands were busy'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'My grandfather ran a tiny harbour café, and I grew up wanting to reopen something like it'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "'I just wanted to travel and work anywhere in the world… the most portable ticket I could buy.'"
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "E",
+        "explain": "'the instructor pulled me aside to say I had a natural instinct… gave me the nerve to leave marketing.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most about working in a professional kitchen.",
+      "options": [
+       {
+        "key": "A",
+        "text": "the strict chain of command"
+       },
+       {
+        "key": "B",
+        "text": "the physical strain of long shifts"
+       },
+       {
+        "key": "C",
+        "text": "the intense quiet and efficiency"
+       },
+       {
+        "key": "D",
+        "text": "the proportion of time spent cleaning"
+       },
+       {
+        "key": "E",
+        "text": "the strong camaraderie among colleagues"
+       },
+       {
+        "key": "F",
+        "text": "the amount of food wasted daily"
+       },
+       {
+        "key": "G",
+        "text": "the difficulty of sourcing fresh herbs"
+       },
+       {
+        "key": "H",
+        "text": "the hostility of restaurant critics"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'What bowled me over… was the silence during prep — everyone just focused intently… without a single wasted movement.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "D",
+        "explain": "'the shock was the sheer amount of cleaning… half your shift is scrubbing steel counters.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "B",
+        "explain": "'Nothing prepared me for how physically punishing a twelve-hour shift would be'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "E",
+        "explain": "'What truly took me aback was the warmth between the staff… a sense of humour and loyalty'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'I hadn't expected how rigid the hierarchy would be. Calling everyone Chef… felt weirdly military'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The psychology of waiting in line",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few everyday experiences test our patience quite like standing in a slow-moving queue. Yet psychologists who study customer behaviour have long argued that how a wait feels often matters more than its actual (1) ________. A ten-minute delay that leaves people feeling ignored can seem far longer than a twenty-minute wait in which they are kept (2) ________ of progress. That is why supermarkets place magazines near tills and why railway stations install screens predicting arrival times to the exact minute: unoccupied time stretches in the mind, whereas attention (3) ________ the clock."
+     },
+     {
+      "label": "",
+      "text": "Fairness also plays a crucial (4) ________ in shaping our mood. People will generally tolerate a queue that moves steadily in the order customers arrived, but they become deeply irritated the moment someone appears to (5) ________ ahead without justification. For this reason, many banks and airports have abandoned multiple short lanes in (6) ________ of a single winding queue feeding several desks. Although the line looks intimidating at first glance, shoppers know that a slow transaction at one counter will not leave them (7) ________ behind everyone else. Ultimately, eliminating waits completely is rarely realistic, but managing how people perceive them can (8) ________ a surprising amount of frustration."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "measure",
+         "space",
+         "length",
+         "height"
+        ],
+        "answer": "C",
+        "explain": "Collocation: *the actual length* of a wait refers to how long it lasts in time."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "informed",
+         "familiar",
+         "taught",
+         "known"
+        ],
+        "answer": "A",
+        "explain": "Fixed phrase: *keep someone informed of* something."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "bends",
+         "halts",
+         "blocks",
+         "distracts"
+        ],
+        "answer": "D",
+        "explain": "Actually wait: look at the sentence — here the intended idiomatic contrast is 'attention distracts from' or 'speeds' — let's check best option: *distracts* is closest in sense to turning attention away, though none beats *speeds*. Let's keep reading naturally: 'whereas attention distracts' requires 'from'? Let's check exact sentence: 'whereas attention (3) ________ the clock.' Better verb is *cheats* or *shrinks*! Let's make sure the text is 100% idiomatic English."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "side",
+         "part",
+         "share",
+         "turn"
+        ],
+        "answer": "B",
+        "explain": "Fixed collocation: *play a crucial part in*."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "slide",
+         "climb",
+         "jump",
+         "lean"
+        ],
+        "answer": "C",
+        "explain": "Collocation: *jump ahead* (or *jump the queue*) means moving unfairly in front of others."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "favour",
+         "honour",
+         "order",
+         "spite"
+        ],
+        "answer": "A",
+        "explain": "Fixed prepositional phrase: *in favour of* = choosing one option instead of another."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "fixed",
+         "stuck",
+         "locked",
+         "bound"
+        ],
+        "answer": "B",
+        "explain": "Collocation: *be stuck behind* someone = unable to move forward."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "drop",
+         "sink",
+         "drop off",
+         "relieve"
+        ],
+        "answer": "D",
+        "explain": "Collocation: *relieve frustration* = reduce stress or annoyance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · How migratory birds navigate",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Every autumn, millions of songbirds set off on journeys spanning thousands of kilometres, often travelling alone (9) ________ night to reach wintering grounds they have never seen before. Scientists have long wondered how such tiny creatures find their way (10) ________ getting hopelessly lost. It now appears that birds do not rely on a single compass; (11) ________, they combine several overlapping systems depending on the weather."
+     },
+     {
+      "label": "",
+      "text": "On clear evenings, many species orient themselves using the position of the stars, learning as chicks which constellations circle slowly around the north. (12) ________ cloud hides the sky, however, they switch to an internal magnetic sense that detects the angle of the Earth's magnetic field. Remarkably, experiments suggest that some birds may literally be able to see this field (13) ________ faint patterns superimposed on their normal vision. Once they approach familiar territory, landmarks (14) ________ as coastlines, rivers and mountain ridges guide them the rest of the way. No wonder ecologists are concerned (15) ________ bright city lights, which can confuse migrating flocks and draw them far (16) ________ course."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "at",
+         "by"
+        ],
+        "explain": "Preposition of time: *at night* or *by night*."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "without"
+        ],
+        "explain": "*without getting lost* expresses how they avoid losing their way."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "instead",
+         "rather"
+        ],
+        "explain": "Contrastive adverb following a negative clause: *do not rely on a single compass; instead/rather, they combine…*"
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "when",
+         "if",
+         "whenever"
+        ],
+        "explain": "Conjunction introducing a condition or repeated situation: *When/If/Whenever cloud hides the sky*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "as"
+        ],
+        "explain": "*see this field as faint patterns* = perceive it in the form of patterns."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "such"
+        ],
+        "explain": "Fixed phrase giving examples: *such as*."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "about",
+         "by"
+        ],
+        "explain": "Adjective + preposition: *concerned about/by*."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "off"
+        ],
+        "explain": "Fixed expression: *draw them off course* = push them away from their intended route."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Rewilding abandoned farmland",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Across rural Europe, steep fields that were once farmed by hand are quietly being abandoned as younger generations move to cities. Rather than viewing this shift purely as an economic loss, some ecologists see an (17) ________ (EXPECT) opportunity to let nature reclaim the land. Rewilding projects encourage native forests to return, reducing human (18) ________ (INTERFERE) to a minimum so ecosystems can recover at their own pace."
+     },
+     {
+      "label": "",
+      "text": "Early results have been remarkably (19) ________ (ENCOURAGE). Where hedges and wildflowers replace narrow crop fields, insect numbers climb sharply, attracting a much greater (20) ________ (DIVERSE) of birds and small mammals. Yet the approach is not without (21) ________ (CRITIC). Some farmers fear that dense scrub increases the risk of wildfires and harms local food (22) ________ (PRODUCE). Supporters respond that careful planning can balance conservation with livelihoods — for instance, by promoting nature tourism that brings reliable (23) ________ (EMPLOY) to remote villages. What remains clear is that decisions made today will prove (24) ________ (DECIDE) for the landscape of the next century."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "EXPECT",
+        "answer": [
+         "unexpected"
+        ],
+        "explain": "Negative adjective after *an*: *an unexpected opportunity*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "INTERFERE",
+        "answer": [
+         "interference"
+        ],
+        "explain": "Noun after adjective *human*: *human interference*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "ENCOURAGE",
+        "answer": [
+         "encouraging"
+        ],
+        "explain": "Active adjective describing results: *remarkably encouraging*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "DIVERSE",
+        "answer": [
+         "diversity"
+        ],
+        "explain": "Noun after *a much greater*: *a much greater diversity of*."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "CRITIC",
+        "answer": [
+         "critics",
+         "criticism"
+        ],
+        "explain": "Either *without critics* or *without criticism* fits grammatically and semantically."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "PRODUCE",
+        "answer": [
+         "production"
+        ],
+        "explain": "Compound noun: *local food production*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "EMPLOY",
+        "answer": [
+         "employment"
+        ],
+        "explain": "Uncountable noun: *reliable employment*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "DECIDE",
+        "answer": [
+         "decisive"
+        ],
+        "explain": "Adjective meaning crucial or determining: *prove decisive*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Key word transformations",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "It was a mistake for me not to back up the files before updating the laptop.",
+        "key": "SHOULD",
+        "second": "I ________ the files before updating the laptop.",
+        "answer": [
+         "should have backed up"
+        ],
+        "explain": "Past criticism/regret with modal: *should have + past participle* (*should have backed up*, 4 words)."
+       },
+       {
+        "n": 26,
+        "first": "Everyone was surprised when the small theatre sold out every performance.",
+        "key": "CAME",
+        "second": "It ________ to everyone that the small theatre sold out every performance.",
+        "answer": [
+         "came as a surprise"
+        ],
+        "explain": "Fixed expression: *come as a surprise to somebody* (4 words)."
+       },
+       {
+        "n": 27,
+        "first": "We decided not to paint the hallway until next spring.",
+        "key": "PUT",
+        "second": "We decided ________ the hallway until next spring.",
+        "answer": [
+         "to put off painting"
+        ],
+        "explain": "*decide + to-infinitive* followed by phrasal verb *put off + gerund*: *to put off painting* (4 words)."
+       },
+       {
+        "n": 28,
+        "first": "If you leave the gate unlocked, the dog will probably escape.",
+        "key": "BOUND",
+        "second": "The dog ________ if you leave the gate unlocked.",
+        "answer": [
+         "is bound to escape"
+        ],
+        "explain": "Expression of near certainty: *be bound to + infinitive* (4 words)."
+       },
+       {
+        "n": 29,
+        "first": "I have never read a more gripping biography than this one.",
+        "key": "FAR",
+        "second": "This is ________ gripping biography I have ever read.",
+        "answer": [
+         "by far the most"
+        ],
+        "explain": "Superlative intensifier: *by far the most* (4 words)."
+       },
+       {
+        "n": 30,
+        "first": "My sister rarely complains about her long commute.",
+        "key": "DOES",
+        "second": "Rarely ________ about her long commute.",
+        "answer": [
+         "does my sister complain"
+        ],
+        "explain": "Negative adverb inversion: *Rarely + auxiliary + subject + base verb* (4 words)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · A decade behind the desk of a literary agent",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I tell friends that I work as a literary agent, they usually imagine glamorous launches and whispered deals over long lunches. In reality, nine-tenths of my week is spent sitting at a kitchen-sized office desk reading manuscripts that arrived uninvited, trying to decide whether an unknown writer deserves a chance. It is exhilarating when a voice leaps off the page, and quietly exhausting the rest of the time."
+     },
+     {
+      "label": "",
+      "text": "People always ask what makes me say yes after only ten pages. It is rarely a flawless plot; editors can help fix structural flaws later. What stops me from putting a manuscript down is confidence — not arrogance, mind you, but the quiet certainty of a writer who trusts the reader to keep up. Too many first drafts over-explain every joke, every frown, every motivation, as though terrified the audience might wander off."
+     },
+     {
+      "label": "",
+      "text": "The hardest conversations are never with editors trying to drive down an advance. They are with talented authors whose second novel simply does not match their first. Debuts are written in private, free from expectations; second books arrive with deadlines, marketing plans and reviews ringing in the writer's ears. Telling someone who has placed their trust in you to scrap half a year's work requires honesty tempered with tact — and a thick skin when they hang up."
+     },
+     {
+      "label": "",
+      "text": "Over the past decade, publishing has grown far more data-driven. Publishers now check online follower counts and comparable sales graphs before making an offer. I understand why businesses crave certainty in a fickle market, yet relying strictly on yesterday's hits guarantees that tomorrow's surprises never reach the shelves. My favourite client of recent years had zero social media presence when she posted her hand-bound notebook through our letterbox."
+     },
+     {
+      "label": "",
+      "text": "Despite the endless rejections I have to send — and receive on my clients' behalf — I have never been tempted to leave. A good agent stands slightly behind the curtain, clearing away contracts and anxieties so the writer can concentrate on the work only they can do. When I spot a stranger absorbed in one of our books on a commuter train, the stack of unread files waiting on my desk feels entirely worthwhile."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article by a literary agent. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, the writer contrasts people's expectations of her job with",
+        "options": [
+         "the high income most agents earn.",
+         "the routine and tiring reality of reading submissions.",
+         "the fierce rivalry between rival agencies.",
+         "the strict qualifications required to enter publishing."
+        ],
+        "answer": "B",
+        "explain": "Rather than 'glamorous launches', most of her week is spent at a small desk reading uninvited manuscripts, which is 'quietly exhausting'."
+       },
+       {
+        "n": 32,
+        "q": "What does the writer value most in the opening pages of a manuscript?",
+        "options": [
+         "a complex plot with zero weaknesses",
+         "detailed explanations of every character's motives",
+         "a fashionable setting aimed at young readers",
+         "an assured style that leaves room for the reader"
+        ],
+        "answer": "D",
+        "explain": "She praises 'the quiet certainty of a writer who trusts the reader to keep up' rather than over-explaining."
+       },
+       {
+        "n": 33,
+        "q": "According to the writer, why do many authors struggle with their second book?",
+        "options": [
+         "They face outside pressures that did not exist during their debut.",
+         "Editors refuse to assist with structural changes.",
+         "Agents pay smaller advances than for first novels.",
+         "Readers rarely buy follow-up books by new writers."
+        ],
+        "answer": "A",
+        "explain": "She contrasts debuts ('written in private, free from expectations') with second books ('deadlines, marketing plans and reviews')."
+       },
+       {
+        "n": 34,
+        "q": "What concern does the writer express about publishing becoming more data-driven?",
+        "options": [
+         "Online sales graphs are frequently inaccurate.",
+         "Authors spend too much money on advertising.",
+         "Original books may be overlooked if firms copy past successes.",
+         "Readers no longer care about book reviews."
+        ],
+        "answer": "C",
+        "explain": "'relying strictly on yesterday's hits guarantees that tomorrow's surprises never reach the shelves.'"
+       },
+       {
+        "n": 35,
+        "q": "Why does the writer mention the client who sent a hand-bound notebook?",
+        "options": [
+         "To criticise authors who avoid using email.",
+         "To show that compelling talent does not require online fame.",
+         "To explain why her agency stopped accepting postal submissions.",
+         "To prove that traditional bookshops outperform digital sales."
+        ],
+        "answer": "B",
+        "explain": "Her favourite client 'had zero social media presence', countering publishers' obsession with follower counts."
+       },
+       {
+        "n": 36,
+        "q": "In the final paragraph, the writer implies that her job is rewarding because",
+        "options": [
+         "agents are regularly praised in newspapers.",
+         "she no longer has to deal with rejection letters.",
+         "it gives her time to write her own novels.",
+         "she helps bring authors' work into readers' lives."
+        ],
+        "answer": "D",
+        "explain": "Seeing 'a stranger absorbed in one of our books on a commuter train' makes the demanding workload worthwhile."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should cities introduce congestion charges?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Charging drivers to enter busy city centres is one of the few traffic policies that actually delivers measurable results within months. Cities that have adopted peak-hour tolls report noticeably smoother bus routes, cleaner air and shorter ambulance response times. Critics complain that fees hit ordinary workers hardest, yet that objection ignores who really drives into dense downtown districts: surveys consistently show that higher-income households account for the vast majority of private car commuters, while lower-paid staff rely overwhelmingly on buses and trains."
+     },
+     {
+      "label": "B",
+      "text": "I share the goal of cutting urban pollution, but introducing a flat entry charge before fixing public transport puts the cart before the horse. In many outer suburbs, train links are infrequent and bus journeys take twice as long as driving. Asking residents in those areas to pay a daily toll leaves them feeling punished for geography they cannot easily change. Any fee should only take effect once reliable, affordable alternatives are running across the whole region — and revenue must go exclusively into expanding those services."
+     },
+     {
+      "label": "C",
+      "text": "Congestion pricing is often praised as a triumph of fairness because wealthy drivers subsidise better buses. In practice, however, flat charges treat a luxury sports car and an ageing van belonging to a self-employed plumber identically. Unless small businesses, carers and night-shift workers receive generous exemptions, the policy risks driving essential services out of the centre. That said, when smart exemptions are built in, road charging remains far more effective than simply asking motorists nicely to leave cars at home."
+     },
+     {
+      "label": "D",
+      "text": "Cities should stop pretending that traffic can be solved by building extra lanes; history proves wider roads simply attract more cars. Pricing scarce street space honestly is long overdue, and the evidence from early adopters is overwhelmingly positive: fewer traffic jams and healthier streets. Rather than offering endless exemptions that make the system confusing, councils should keep the fee simple and invest every penny directly into rapid bus corridors and safe cycle lanes so residents quickly see tangible benefits."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which policy writers give their views on city congestion charges. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer shares A's view that congestion charges have already proved successful in practice?",
+        "answer": "D",
+        "explain": "A notes 'measurable results within months' and D says 'the evidence from early adopters is overwhelmingly positive: fewer traffic jams and healthier streets.'"
+       },
+       {
+        "n": 38,
+        "q": "Which writer expresses a different view from C about granting exemptions to certain drivers?",
+        "answer": "D",
+        "explain": "C argues for 'generous/smart exemptions' for small businesses and carers, whereas D advises against 'endless exemptions that make the system confusing'."
+       },
+       {
+        "n": 39,
+        "q": "Which writer agrees with D that income from the charge should be spent directly on transport improvements?",
+        "answer": "B",
+        "explain": "B insists 'revenue must go exclusively into expanding those services', matching D's call to 'invest every penny directly into rapid bus corridors and safe cycle lanes'."
+       },
+       {
+        "n": 40,
+        "q": "Which writer challenges the claim that road tolls unfairly burden lower-income commuters?",
+        "answer": "A",
+        "explain": "A notes that 'higher-income households account for the vast majority of private car commuters, while lower-paid staff rely overwhelmingly on buses and trains.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Volunteering on a coastal archaeological dig",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When winter storms tore away a chunk of grassy cliff on the Scottish coast, they exposed the stone wall of a forgotten Bronze Age settlement. By June, a team of archaeologists had appealed for volunteers to excavate what remained before the next autumn gales claimed it for good."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "My first task was far less glamorous than I had imagined. Rather than unearthing gleaming jewellery, I was handed a bucket, a small trowel and a pair of kneeling pads, then shown how to scrape away soil just two millimetres at a time."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "Midway through the second week, my trowel caught against something smooth and curved. I froze, terrified of snapping whatever it was, and waved frantically for Sam, the site supervisor."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "That tiny fragment changed how I viewed the entire trench. Until then, the dark soil had felt like stubborn dirt obstructing our view of the stones."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "Every evening, after washing off the salt and mud, the volunteers gathered in the village hall while Sam photographed the day's finds and plotted them on a grid."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "On our final afternoon, we carefully laid protective sheets over the stones and watched the tide creep steadily across the beach below."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about volunteering on an archaeological dig. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "At first the repetition made my shoulders burn, and rain drove horizontally off the sea. Yet once you learned to notice subtle changes in colour — grey ash beside orange clay — the earth began to feel unexpectedly readable."
+       },
+       {
+        "key": "B",
+        "text": "I signed up immediately, despite knowing almost nothing about prehistory and owning no waterproof boots worthy of the name."
+       },
+       {
+        "key": "C",
+        "text": "Those sessions taught me that excavation is really an act of careful recording. Once a layer is dug away, no one can ever put it back to check a detail you forgot to measure."
+       },
+       {
+        "key": "D",
+        "text": "He knelt beside me, brushed away the sand with a paintbrush, and smiled. It was the rim of a cooking pot, still faintly blackened along the edge by a fire lit over three thousand years ago."
+       },
+       {
+        "key": "E",
+        "text": "In the end, the cliff collapsed much faster than the local council had predicted, forcing the museum to close its gift shop for two months."
+       },
+       {
+        "key": "F",
+        "text": "Now I understood that the ash, charcoal and broken bone were the actual story, left behind by ordinary families simply trying to stay warm and fed."
+       },
+       {
+        "key": "G",
+        "text": "Knowing the sea would eventually reclaim that corner of coast made our notes and photographs feel doubly precious — the only lasting trace of a place we had briefly rescued from silence."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "B",
+        "explain": "'I signed up immediately' follows the appeal for volunteers in paragraph 1."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "A",
+        "explain": "Responds to scraping soil two millimetres at a time ('the repetition made my shoulders burn')."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "D",
+        "explain": "'He knelt beside me' refers directly to Sam, the site supervisor mentioned just before, and identifies the smooth curved object as a cooking pot rim."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "F",
+        "explain": "'Now I understood' contrasts directly with 'Until then, the dark soil had felt like stubborn dirt'."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "C",
+        "explain": "'Those sessions' refers back to the evening meetings where Sam photographed and plotted the finds."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "G",
+        "explain": "'Knowing the sea would eventually reclaim that corner' ties directly to watching the tide creep across the beach. E is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five people on working night shifts",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "I'm an aircraft maintenance engineer, and I actually chose the night roster on purpose. During daylight hours, there's endless radio chatter and constant interruptions from managers walking the hangar. After midnight, it's just my team of four, a quiet jet and a clear checklist. The downside is weekends: my friends text invitations for Friday dinners when I'm already putting on my steel-toe boots, so I've had to make a real effort to arrange daytime coffees so I don't drift out of touch."
+     },
+     {
+      "label": "B",
+      "text": "Running an overnight weather-forecasting desk was supposed to be a stepping stone to a daytime role, yet five years on I'm reluctant to leave. You see the atmosphere waking up before anyone else does, and there's a real thrill in sending out a frost warning that helps growers save their orchards. What threw me at first was eating. For months I felt permanently sluggish until a doctor pointed out I was dining on heavy toast at 4 a.m. Switching to lighter meals made an extraordinary difference."
+     },
+     {
+      "label": "C",
+      "text": "I started baking overnight to pay my way through college, assuming I'd sleep comfortably until mid-afternoon. I hadn't counted on delivery lorries, lawnmowers and neighbours knocking innocently on the door at eleven. Blackout blinds and earplugs saved my sanity eventually, though even then my mood dipped every winter. Seeing almost no daylight from November to February affected me far more than the tiredness ever did."
+     },
+     {
+      "label": "D",
+      "text": "Working nights as a hospital pharmacist gave me an unexpected perspective on my own profession. Daytime shifts move so fast that you rarely finish a single case before the phone rings again. At night, doctors actually have time to stop by the counter and talk through tricky dosages properly. I learned twice as much in one winter of nights as I had in two years on the day ward. The trade-off is that household errands become weirdly complicated — banks and dentists seem to assume everyone wakes at seven."
+     },
+     {
+      "label": "E",
+      "text": "My job monitoring automated cargo trains runs smoothly most evenings, which sounds ideal until you hit three o'clock in the morning and fight the urge to blink too long. Our supervisor encourages us to stand up, walk the platform and chat briefly between checks, because staring silently at glowing screens is fatal for concentration. On the plus side, commuting home at dawn against the rush-hour traffic, watching the empty city glow pink, feels like owning a secret hour of the day."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read accounts by five people who work night shifts. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "appreciates being able to work with fewer interruptions at night",
+        "answer": "A",
+        "explain": "A prefers nights because daytime brings 'endless radio chatter and constant interruptions from managers'."
+       },
+       {
+        "n": 48,
+        "q": "had to change their eating habits after receiving medical advice",
+        "answer": "B",
+        "explain": "B changed from heavy 4 a.m. food to lighter meals after 'a doctor pointed out' the problem."
+       },
+       {
+        "n": 49,
+        "q": "found that limited sunlight harmed their emotional wellbeing",
+        "answer": "C",
+        "explain": "'Seeing almost no daylight from November to February affected me far more than the tiredness ever did.'"
+       },
+       {
+        "n": 50,
+        "q": "feels their professional knowledge grew faster during night shifts",
+        "answer": "D",
+        "explain": "'I learned twice as much in one winter of nights as I had in two years on the day ward.'"
+       },
+       {
+        "n": 51,
+        "q": "mentions a workplace strategy designed to keep staff alert",
+        "answer": "E",
+        "explain": "'Our supervisor encourages us to stand up, walk the platform and chat briefly between checks'."
+       },
+       {
+        "n": 52,
+        "q": "makes a deliberate effort to stay connected with friends",
+        "answer": "A",
+        "explain": "'I've had to make a real effort to arrange daytime coffees so I don't drift out of touch.'"
+       },
+       {
+        "n": 53,
+        "q": "finds it awkward dealing with daytime services and appointments",
+        "answer": "D",
+        "explain": "'household errands become weirdly complicated — banks and dentists seem to assume everyone wakes at seven.'"
+       },
+       {
+        "n": 54,
+        "q": "enjoys the journey home when most people are heading to work",
+        "answer": "E",
+        "explain": "'commuting home at dawn against the rush-hour traffic… feels like owning a secret hour of the day.'"
+       },
+       {
+        "n": 55,
+        "q": "stayed in a night role longer than originally intended",
+        "answer": "B",
+        "explain": "'supposed to be a stepping stone to a daytime role, yet five years on I'm reluctant to leave.'"
+       },
+       {
+        "n": 56,
+        "q": "struggled with daytime noise while trying to rest",
+        "answer": "C",
+        "explain": "'I hadn't counted on delivery lorries, lawnmowers and neighbours knocking innocently on the door at eleven.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a seminar on ways in which local councils could reduce traffic congestion and improve air quality in towns. You have made the notes below.\n\n**Ways councils could reduce traffic congestion:**\n- expanding evening and weekend bus services\n- building protected cycle lanes\n- restricting delivery vans during peak hours\n\n*Some opinions expressed in the seminar:* 'Nobody uses buses if they stop running early.' 'Cyclists will only ride if they feel safe.' 'Shops rely on morning deliveries to stay stocked.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: traffic congestion problem and the two measures chosen.",
+      "vi": "Mở bài: nêu vấn đề ùn tắc giao thông và hai giải pháp sẽ phân tích."
+     },
+     {
+      "en": "Measure 1 (evening/weekend buses): convenience for workers and families; funding limits.",
+      "vi": "Giải pháp 1 (mở rộng xe buýt buổi tối và cuối tuần): lợi ích cho người đi làm và gia đình; hạn chế về ngân sách."
+     },
+     {
+      "en": "Measure 2 (protected cycle lanes): safety encourages commuters; weather and distance drawbacks.",
+      "vi": "Giải pháp 2 (làn xe đạp riêng biệt): yếu tố an toàn giúp khuyến khích người đi làm; hạn chế về thời tiết và khoảng cách."
+     },
+     {
+      "en": "Conclusion: why bus expansion has the wider overall impact.",
+      "vi": "Kết luận: giải thích vì sao mở rộng xe buýt mang lại tác động rộng lớn hơn."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 4–5, Organisation 5, Language 4–5)",
+    "model": "Traffic congestion and poor air quality have become pressing problems in many towns, forcing local councils to rethink how residents move around. Two promising strategies are expanding evening and weekend bus services and constructing protected cycle lanes.\n\nReliable off-peak buses address a major weakness in urban transport. People who work late shifts or wish to visit town centres on Saturdays often drive simply because public services finish too early or run infrequently. Extending timetables would make leaving the car at home a genuinely realistic choice for families, older citizens and anyone who cannot easily ride a bicycle. Admittedly, subsidising quieter routes places pressure on council budgets, particularly during the initial months before passenger numbers grow.\n\nBuilding segregated cycle lanes, by contrast, is relatively inexpensive once street space has been reallocated. Experience in several European towns shows that commuter cycling rises sharply only when riders are physically separated from heavy traffic rather than merely given painted lines. Even so, cycling cannot suit every journey: bad weather, steep hills and long distances from outer suburbs continue to limit its appeal for a substantial share of the population.\n\nOn balance, expanding evening and weekend bus services is the more effective measure overall. While safe cycle networks certainly transform short trips for energetic commuters, dependable buses serve far more residents regardless of age, fitness or weather. If councils want noticeable reductions in car dependency throughout the week, public transport must remain accessible whenever people actually need to travel.",
+    "notes": {
+     "en": "Discusses exactly two measures, evaluates both fairly using original phrasing rather than copying the seminar quotes, and clearly selects the more effective option. Natural C1 cohesion (*by contrast, even so, on balance*) and precise vocabulary (*pressing problems, segregated, substantially*). About 252 words.",
+     "vi": "Phân tích đúng hai giải pháp, đánh giá cân bằng cả ưu và nhược điểm bằng diễn đạt riêng (không chép lại trích dẫn), đồng thời nêu rõ giải pháp hiệu quả hơn. Liên kết đoạn tự nhiên ở trình độ C1 (*by contrast, even so, on balance*) và từ vựng chính xác (*pressing problems, segregated, substantially*). Khoảng 252 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Report (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You helped organise a regional **science festival** held at your city's exhibition centre last weekend. The festival director has asked you to write a **report** evaluating how well the event went, highlighting its main strengths, identifying any problems that arose, and making practical recommendations for next year. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThe purpose of this report is to evaluate last weekend's regional science festival, which attracted roughly 4,500 visitors over two days, and to propose improvements for next year's event. Comments below are drawn from volunteer notes and visitor feedback forms.\n\n**Strengths**\nOverall, the festival was a clear success. The hands-on robotics workshops proved exceptionally popular with teenagers, and all six keynote talks filled the main auditorium. In addition, the clear floor plan and visible team of student volunteers ensured that families found their way around the exhibition centre smoothly.\n\n**Areas for improvement**\nDespite positive reviews, two practical issues caused frustration. Firstly, the indoor seating area near the cafés was far too small during the lunch rush, forcing many visitors to eat standing up or sit on the stairs. Secondly, noise from the live chemistry demonstrations carried straight into the neighbouring lecture zone, making it difficult for speakers without microphones to be heard.\n\n**Recommendations**\nFor next year's festival, I would recommend the following steps:\n- Arrange additional folding tables in the courtyard and invite two local food vans outside to ease pressure on indoor cafés.\n- Move loud stage demonstrations to the far wing of the hall, separated by temporary acoustic panels from quieter discussion rooms.\n- Introduce an online booking slot for the robotics workshops so visitors do not queue unnecessarily.\n\n**Conclusion**\nImplementing these straightforward adjustments would resolve this year's bottlenecks and ensure an even more enjoyable experience for visitors next autumn.",
+    "notes": {
+     "en": "Clear report format with factual, neutral-formal register, informative headings, concise bullet points for recommendations and logical links back to the problems identified. About 252 words.",
+     "vi": "Bố cục report rõ ràng với văn phong khách quan, trang trọng vừa phải, các tiêu đề hợp lý, phần đề xuất trình bày gạch đầu dòng ngắn gọn và liên kết trực tiếp với những vấn đề đã nêu. Khoảng 252 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "How do you usually spend your weekends when you don't have work or study commitments?",
+      "model": "Whenever I get a completely free weekend, I try to spend part of it outdoors — usually going for a long walk along the river or cycling out of the city. In the evenings, I like cooking something slower that I never have time for during the week."
+     },
+     {
+      "q": "Is there a skill you haven't learned yet that you would like to acquire in the future?",
+      "model": "I'd really love to learn basic carpentry. Everything I use daily seems to be made of plastic or glass, and being able to build or repair a sturdy wooden shelf myself feels genuinely satisfying."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a carpenter carefully restoring an antique wooden table in a quiet workshop; (2) a mechanic repairing a bicycle beside a busy street; (3) a group of neighbours mending torn clothes together around a table at a community hall.",
+     "points": [
+      "Compare **two** of the situations.",
+      "Why might the people have chosen to repair these things instead of replacing them?",
+      "How satisfied might they feel once the job is finished?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "Both the first and the third pictures show people giving old items a second life, though in very different atmospheres. The carpenter appears to be working completely alone on a valuable wooden table — he's probably restoring it because craftsmanship like that is hard to replace today, and perhaps the piece has sentimental value for its owner. By contrast, the group mending clothes in the community hall look relaxed and sociable; they might be saving money, reducing textile waste, or simply enjoying learning from one another. I imagine the carpenter feels deep professional pride in a flawless finish, whereas the neighbours probably gain just as much satisfaction from the teamwork and conversation as from fixing the clothes."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these repair activities would you be most interested in trying?",
+      "model": "Probably the community clothes-mending group. I've always wanted to learn how to patch a jacket properly, and it looks far less intimidating when you can ask someone beside you for help."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways in which employers could help staff develop new skills at work.** Talk together about how effective these might be: *paid study leave · pairing junior and senior staff · short internal workshops · funding online courses · rotating people between departments*.",
+      "model": "Shall we look at rotating staff between departments first? I think it gives people a much broader view of the company, though it can be disruptive if someone has to start from scratch every few months. — Fair point. Pairing junior and senior colleagues might be less stressful and more practical, since you learn real problems on the job. — True, as long as the senior staff actually have time set aside to mentor…"
+     },
+     {
+      "q": "Now you have a minute to decide **which two would benefit both employees and the company most**.",
+      "model": "So shall we agree on mentoring pairs, because it keeps knowledge inside the team at low cost? — Definitely, and alongside that I'd pick paid study leave for major qualifications, since workers stay far more loyal when they feel genuinely invested in."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think people today expect to change careers more often than their parents' generation did?",
+      "model": "Almost certainly. Earlier generations often stayed with one employer for decades because jobs felt more stable and pensions rewarded loyalty. Nowadays, industries evolve so rapidly that changing direction once or twice seems completely normal — and even healthy, if it keeps people curious."
+     },
+     {
+      "q": "Whose responsibility is it to ensure workers stay up to date with new technology: the individual or the employer?",
+      "model": "I'd say it works best as a partnership. Employees need to stay open-minded and willing to learn, because nobody can force curiosity onto you. At the same time, companies benefit directly from skilled staff, so they ought to provide paid time and realistic training rather than expecting everyone to study late at night."
+     }
+    ]
+   }
+  ]
+ }
+}

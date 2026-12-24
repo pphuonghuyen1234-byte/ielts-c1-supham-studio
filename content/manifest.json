@@ -1311,6 +1311,54 @@
    "added": "2026-12-24",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "cam-full-07",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 07",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-full-07.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-reading-07",
+   "exam": "ielts",
+   "kind": "reading",
+   "title": "IELTS Reading Test 07",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-reading-07.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-writing-07",
+   "exam": "ielts",
+   "kind": "writing",
+   "title": "IELTS Writing Test 07",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-writing-07.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-speaking-07",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "IELTS Speaking Test 07",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-speaking-07.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {
