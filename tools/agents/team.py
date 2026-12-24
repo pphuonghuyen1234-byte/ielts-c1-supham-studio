@@ -144,6 +144,8 @@ def check_chapter(course, chm, obj):
 def make_chapter(course, chm):
     log(f"- Chương: {course['id']}/{chm['id']} {chm['title_en']}")
     notes, srcs = research(f"{chm['title_en']} (course: {course['title_en']})", 'University chapter for pre-service EFL teachers in Vietnam.')
+    if len(srcs) < 2:
+        log('  BỎ: chưa tìm được đủ nguồn (cần ít nhất 2) — để lần chạy sau'); return None
     ex_c = next(c for c in G.rd('courses/catalog.json')['courses'] for ch in c['chapters'] if ch.get('status') != 'planned')
     ex_ch = next(ch for ch in ex_c['chapters'] if ch.get('status') != 'planned')
     example = G.rd(f"courses/{ex_c['id']}/{ex_ch['id']}.json")
@@ -243,6 +245,7 @@ def make_scenario(level, taken_titles):
         if rv['passed']: break
         fix = rv.get('issues') or ['Reviewer asked for revision.']
     if not rv or not rv.get('passed'): log('  BỎ: chưa qua thẩm định'); return None
+    if not srcs: rv['no_sources'] = True
     return {'kind': 'scenario', 'title': obj['title'], 'target': {'level': level}, 'payload': obj, 'sources': srcs, 'review': rv}
 
 # ---------- Agent 1: Điều phối ----------
