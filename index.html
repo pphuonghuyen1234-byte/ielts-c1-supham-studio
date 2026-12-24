@@ -1421,6 +1421,13 @@
     .off-link:hover { border-color: var(--primary); }
     .off-link span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
     .off-link b { font-size: 13.5px; } .off-link small { font-size: 12px; color: var(--muted); }
+    .aq-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .aq-scores { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+    .aq-sc { font-size: 12px; padding: 3px 8px; border-radius: 999px; font-weight: 600; }
+    .aq-sc.ok { background: #EAF6EF; color: #15803D; } .aq-sc.low { background: #FDECEC; color: #B42318; }
+    [data-theme="mist"] .aq-sc.ok { background: rgba(22,163,74,.18); color: #86EFAC; } [data-theme="mist"] .aq-sc.low { background: rgba(220,38,38,.18); color: #FCA5A5; }
+    .aq-prev { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; font-size: 13.5px; }
+    .aq-prev p { margin: 6px 0; } .aq-prev ul { margin: 4px 0 4px 18px; }
     /* SÁCH CỦA TÔI */
     .bk-intro { display: flex; flex-direction: row; gap: 12px; align-items: flex-start; height: auto; }
     .bk-add { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 12px; }
@@ -2070,10 +2077,12 @@
           <div class="sub-tabs" data-group="admin">
             <button class="sub-tab active" data-sub="adm-users"><svg class="ic sm" aria-hidden="true"><use href="#i-users"/></svg>Người dùng</button>
             <button class="sub-tab" data-sub="adm-lib"><svg class="ic sm" aria-hidden="true"><use href="#i-library"/></svg>Thư viện đề</button>
+            <button class="sub-tab" data-sub="adm-queue"><svg class="ic sm" aria-hidden="true"><use href="#i-bot"/></svg>Hàng chờ AI</button>
             <button class="sub-tab" data-sub="adm-acct"><svg class="ic sm" aria-hidden="true"><use href="#i-user"/></svg>Tài khoản</button>
           </div>
           <div class="sub-pane active" id="sub-adm-users"><div id="admin-root"><div class="card-soft">Đang tải…</div></div></div>
           <div class="sub-pane" id="sub-adm-lib"><div id="adminlib-root"></div></div>
+          <div class="sub-pane" id="sub-adm-queue"><div id="adminqueue-root"></div></div>
           <div class="sub-pane" id="sub-adm-acct"><div id="adminacct-root"></div></div>
         </section>
 
@@ -2260,6 +2269,10 @@
     <button class="mob-btn" data-tab="admin" data-sub="adm-lib" data-admin="1">
       <svg class="ic lg" aria-hidden="true"><use href="#i-library"/></svg>
       <span>Thư viện đề</span>
+    </button>
+    <button class="mob-btn" data-tab="admin" data-sub="adm-queue" data-admin="1">
+      <svg class="ic lg" aria-hidden="true"><use href="#i-bot"/></svg>
+      <span>Hàng chờ</span>
     </button>
     <button class="mob-btn" data-tab="admin" data-sub="adm-acct" data-admin="1">
       <svg class="ic lg" aria-hidden="true"><use href="#i-user"/></svg>
@@ -3998,7 +4011,8 @@
       if (contentCache[path]) return contentCache[path];
       const res = await fetch(CONTENT_BASE + path, { cache: 'no-cache' });
       if (!res.ok) throw new Error(`Không tải được ${path} (HTTP ${res.status})`);
-      const data = await res.json();
+      let data = await res.json();
+      if (path === 'courses/catalog.json') { try { data = await aiMergeCatalog(data); } catch {} }
       contentCache[path] = data;
       return data;
     }
@@ -5314,7 +5328,7 @@
     }
     function renderAdminPane() {
       const sub = (document.querySelector('.sub-tabs[data-group="admin"] .sub-tab.active') || {}).dataset?.sub;
-      if (sub === 'adm-lib') renderAdminLib(); else if (sub === 'adm-acct') renderAdminAcct(); else renderAdmin(true);
+      if (sub === 'adm-lib') renderAdminLib(); else if (sub === 'adm-queue') renderAdminQueue(); else if (sub === 'adm-acct') renderAdminAcct(); else renderAdmin(true);
     }
     function renderAdminAcct() {
       const root = document.getElementById('adminacct-root');
@@ -5933,6 +5947,84 @@
       } catch (er) { toast('Chưa chuyển được: ' + er.message); if (!ADL.test) ADL.test = null; }
       btn.disabled = false; btn.innerHTML = old;
       adlBindTest(root);
+    }
+
+    /* =============================================================
+       ĐỘI AI AGENT — nội dung đã duyệt (spa_content_queue, status = approved) hiện trên web;
+       admin duyệt trong Quản trị › Hàng chờ AI.
+       ============================================================= */
+    let AI_APPROVED = null;
+    function aiLoadApproved() {
+      if (AI_APPROVED) return AI_APPROVED;
+      AI_APPROVED = fetch(`${SUPABASE_URL}/rest/v1/spa_content_queue?status=eq.approved&select=id,kind,target,title,payload,sources,reviewed_at&order=reviewed_at.asc&limit=500`, { headers: { apikey: SUPABASE_ANON_KEY, Authorization: 'Bearer ' + SUPABASE_ANON_KEY } })
+        .then(r => r.ok ? r.json() : []).catch(() => []);
+      return AI_APPROVED;
+    }
+    const aiChId = it => 'ai-' + String(it.id).replace(/-/g, '').slice(0, 12);
+    async function aiMergeCatalog(cat) {
+      const items = (await aiLoadApproved()).filter(x => x.kind === 'chapter' && x.payload && x.target);
+      items.forEach(it => {
+        const c = cat.courses.find(x => x.id === it.target.course); if (!c) return;
+        const id = aiChId(it), p = it.payload;
+        if (c.chapters.some(ch => ch.id === id)) return;
+        const meta = { id, title_en: p.title_en || it.title, title_vi: p.title_vi || it.title, status: 'new', source: 'ai-team', added: String(it.reviewed_at || '').slice(0, 10) };
+        const slot = c.chapters.findIndex(ch => ch.id === it.target.chapter && ch.status === 'planned');
+        if (slot >= 0) c.chapters[slot] = meta; else c.chapters.push(meta);
+        contentCache[`courses/${c.id}/${id}.json`] = { ...p, refs: [...(p.refs || []), ...(it.sources || []).filter(s => /^https?:\/\//.test(s.url || '')).map(s => `${s.title}. ${s.url}`)] };
+      });
+      return cat;
+    }
+    async function aiMergeScenarios() {
+      const items = (await aiLoadApproved()).filter(x => x.kind === 'scenario' && x.payload);
+      items.forEach(it => {
+        const s = it.payload, lv = MT_SCENARIOS[s.level] ? s.level : null; if (!lv) return;
+        if (MT_SCENARIOS[lv].some(x => x._ai === it.id)) return;
+        MT_SCENARIOS[lv].push({ _ai: it.id, skill: String(s.skill || ''), model: String(s.model || ''), title: String(s.title || it.title), desc: md(s.desc || ''), student: md(s.student || ''),
+          keywords: (s.keywords || []).map(k => String(k).toLowerCase()).filter(Boolean), tip: md(s.tip || '') + (s.rubric && s.rubric.length ? `<div style="margin-top:6px;"><strong>Tiêu chí:</strong> ${s.rubric.map(r => esc(r.vi || r.en)).join(' · ')}</div>` : ''), sample: md(s.sample || '') });
+      });
+    }
+    aiMergeScenarios();
+
+    /* Quản trị › Hàng chờ AI */
+    const AQ = { status: 'pending', rows: [], open: null };
+    const AQ_SC = { accuracy: 'Chính xác', pedagogy: 'Sư phạm', language: 'Ngôn ngữ', vietnam_fit: 'Hợp VN', sources: 'Nguồn' };
+    function aqPreview(r) {
+      const p = r.payload || {};
+      if (r.kind === 'scenario') return `<div class="aq-prev"><div><b>Cấp:</b> ${esc({ c1: 'Tiểu học', c2: 'THCS', c3: 'THPT', uni: 'Đại học' }[p.level] || p.level)} · <b>Kỹ năng:</b> ${esc(p.skill)} · <b>Mô hình:</b> ${esc(p.model)}</div><p>${md(p.desc)}</p><p>${md(p.student)}</p><p><b>Lời giảng mẫu:</b> ${md(p.sample)}</p><p><b>Mẹo:</b> ${md(p.tip)}</p><div><b>Từ khóa:</b> ${(p.keywords || []).map(esc).join(', ')}</div>${p.rubric ? `<div><b>Tiêu chí:</b><ul>${p.rubric.map(x => `<li>${esc(x.vi)} <span class="muted">(${esc(x.en)})</span></li>`).join('')}</ul></div>` : ''}</div>`;
+      return `<div class="aq-prev"><div><b>${esc(p.title_en)}</b> / ${esc(p.title_vi)}</div>
+        ${(p.objectives || []).length ? `<div><b>Mục tiêu:</b><ul>${p.objectives.map(o => `<li>${esc(o.vi || o.en)}</li>`).join('')}</ul></div>` : ''}
+        ${(p.sections || []).map(s => `<details class="lesson"><summary><span>${esc(s.h_vi || s.h_en)}</span></summary><div class="lesson-body"><p>${md(s.en || '')}</p><p class="muted">${md(s.vi || '')}</p></div></details>`).join('')}
+        <div class="muted" style="font-size:12.5px;margin-top:6px;">${(p.quiz || []).length} câu ôn · ${(p.terms || []).length} thuật ngữ · ${(p.refs || []).length} tài liệu tham khảo</div></div>`;
+    }
+    async function renderAdminQueue() {
+      const root = document.getElementById('adminqueue-root'); if (!root) return;
+      if (!isAdmin || !sb) { root.innerHTML = '<div class="card-soft">Chỉ tài khoản quản trị mới dùng được mục này.</div>'; return; }
+      root.innerHTML = '<div class="card-soft">Đang tải hàng chờ…</div>';
+      const { data, error } = await sb.from('spa_content_queue').select('id,kind,target,title,payload,sources,review,status,admin_note,created_at,reviewed_at').eq('status', AQ.status).order('created_at', { ascending: false }).limit(200);
+      if (error) { root.innerHTML = `<div class="card-soft">Không tải được: ${esc(error.message)}</div>`; return; }
+      AQ.rows = data || [];
+      const tabs = [['pending', 'Chờ duyệt'], ['approved', 'Đã đăng'], ['rejected', 'Đã từ chối']];
+      root.innerHTML = `<article class="card" style="height:auto;margin-bottom:14px;"><div style="display:flex;gap:10px;align-items:flex-start;"><span class="ic-box navy">${ic('bot', 'sm')}</span><div><strong>Đội AI agent</strong><p class="muted" style="font-size:13px;margin-top:2px;">Mỗi sáng 5:23, đội agent tìm nguồn, soạn chương học phần và tình huống lớp học, cho một model khác chấm chéo. Chỉ mục đạt mới vào đây. Bạn duyệt thì nội dung mới hiện cho học viên.</p></div></div>
+          <div class="seg" style="margin-top:10px;">${tabs.map(([v, l]) => `<button type="button" data-aqs="${v}" class="${AQ.status === v ? 'active' : ''}">${l}</button>`).join('')}</div></article>
+        ${AQ.rows.length ? AQ.rows.map(r => { const rv = r.review || {}, sc = rv.scores || {};
+          return `<article class="card aq-card" style="height:auto;margin-bottom:12px;"><div class="aq-head"><span class="badge ${r.kind === 'chapter' ? 'badge-jade' : 'badge-slate'}">${r.kind === 'chapter' ? 'Chương học phần' : 'Tình huống lớp học'}</span><strong style="flex:1;min-width:0;">${esc(r.title)}</strong><span class="muted" style="font-size:12px;">${new Date(r.created_at).toLocaleDateString('vi-VN')}</span></div>
+            <div class="aq-scores">${Object.entries(AQ_SC).map(([k, l]) => `<span class="aq-sc ${+sc[k] >= 4 ? 'ok' : 'low'}">${l} ${sc[k] ?? '–'}/5</span>`).join('')}<span class="muted" style="font-size:12px;">Thẩm định: ${esc(rv.model || '')}</span></div>
+            ${rv.summary_vi ? `<p style="font-size:13px;margin:6px 0;">${esc(rv.summary_vi)}</p>` : ''}
+            ${(rv.issues || []).length ? `<details class="lesson"><summary><span>Góp ý của người thẩm định (${rv.issues.length})</span></summary><div class="lesson-body"><ul>${rv.issues.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></details>` : ''}
+            ${(r.sources || []).length ? `<details class="lesson"><summary><span>Nguồn agent tìm được (${r.sources.length})</span></summary><div class="lesson-body"><ul>${r.sources.filter(s => /^https?:\/\//.test(s.url || '')).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title || s.url)}</a></li>`).join('')}</ul></div></details>` : ''}
+            ${AQ.open === r.id ? aqPreview(r) + `<details class="lesson"><summary><span>Sửa nội dung (JSON)</span></summary><div class="lesson-body"><textarea rows="12" data-aqj="${r.id}" style="width:100%;font:12px/1.45 ui-monospace,Menlo,monospace;">${esc(JSON.stringify(r.payload, null, 1))}</textarea><button class="btn btn-outline btn-sm" type="button" data-aqsave="${r.id}" style="margin-top:8px;">Lưu nội dung</button></div></details>` : ''}
+            ${r.admin_note ? `<p class="muted" style="font-size:12.5px;">Ghi chú: ${esc(r.admin_note)}</p>` : ''}
+            <div class="bk-actions"><button class="btn btn-outline btn-sm" type="button" data-aqo="${r.id}">${AQ.open === r.id ? 'Thu gọn' : 'Xem nội dung'}</button>
+              ${r.status !== 'approved' ? `<button class="btn btn-primary btn-sm" type="button" data-aqa="${r.id}">${ic('check', 'sm')} Duyệt, đăng lên web</button>` : ''}
+              ${r.status === 'pending' ? `<button class="link-btn danger" type="button" data-aqr="${r.id}">Từ chối</button>` : ''}
+              ${r.status === 'approved' ? `<button class="link-btn danger" type="button" data-aqr="${r.id}">Gỡ khỏi web</button>` : ''}</div></article>`; }).join('')
+        : `<div class="empty-state">${ic('bot', 'lg')}<strong>${AQ.status === 'pending' ? 'Chưa có mục nào chờ duyệt' : 'Trống'}</strong><span>${AQ.status === 'pending' ? 'Đội agent chạy mỗi sáng; có thể bấm chạy ngay trong GitHub › Actions › Đội AI agent.' : ''}</span></div>`}`;
+      root.querySelectorAll('[data-aqs]').forEach(b => b.onclick = () => { AQ.status = b.dataset.aqs; AQ.open = null; renderAdminQueue(); });
+      root.querySelectorAll('[data-aqo]').forEach(b => b.onclick = () => { AQ.open = AQ.open === b.dataset.aqo ? null : b.dataset.aqo; renderAdminQueue(); });
+      const setStatus = async (id, status, note) => { const upd = { status, reviewed_at: new Date().toISOString(), reviewed_by: authUser.id }; if (note != null) upd.admin_note = note; const { error } = await sb.from('spa_content_queue').update(upd).eq('id', id); if (error) return toast('Lỗi: ' + error.message); AI_APPROVED = null; Object.keys(contentCache).filter(k => k.startsWith('courses/')).forEach(k => delete contentCache[k]); toast(status === 'approved' ? 'Đã đăng lên web.' : 'Đã cập nhật.'); renderAdminQueue(); };
+      root.querySelectorAll('[data-aqa]').forEach(b => b.onclick = () => setStatus(b.dataset.aqa, 'approved'));
+      root.querySelectorAll('[data-aqr]').forEach(b => b.onclick = () => { const note = prompt('Lý do (không bắt buộc):', '') ; if (note === null) return; setStatus(b.dataset.aqr, 'rejected', note.slice(0, 500)); });
+      root.querySelectorAll('[data-aqsave]').forEach(b => b.onclick = async () => { let j; try { j = JSON.parse(root.querySelector(`[data-aqj="${b.dataset.aqsave}"]`).value); } catch (e) { return toast('JSON không hợp lệ: ' + e.message); } if (!j || typeof j !== 'object' || Array.isArray(j)) return toast('Nội dung phải là một đối tượng JSON.'); const { error } = await sb.from('spa_content_queue').update({ payload: j }).eq('id', b.dataset.aqsave); if (error) return toast('Lỗi: ' + error.message); AI_APPROVED = null; toast('Đã lưu.'); renderAdminQueue(); });
     }
 
     function bootGate() {

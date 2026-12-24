@@ -13,8 +13,8 @@ on:
         description: 'Số đề lẻ (một kỹ năng)'
         default: '3'
       chapters:
-        description: 'Số chương học phần'
-        default: '2'
+        description: 'Số chương học phần (mặc định 0: chương mới do Đội AI agent soạn và chờ admin duyệt)'
+        default: '0'
       exam:
         description: 'Chỉ tạo bộ đề tổng cho kỳ thi này (ielts / cambridge, để trống = tự chọn)'
         default: ''
@@ -43,7 +43,7 @@ jobs:
           OPENROUTER_MODELS: ${{ vars.OPENROUTER_MODELS }}
           FULL_SETS: ${{ github.event.inputs.full_sets || '1' }}
           SINGLE_TESTS: ${{ github.event.inputs.single_tests || '3' }}
-          CHAPTERS: ${{ github.event.inputs.chapters || (github.event.schedule == '47 21 * * *' && '3' || '2') }}
+          CHAPTERS: ${{ github.event.inputs.chapters || '0' }}
           EXAM_ONLY: ${{ github.event.inputs.exam || '' }}
         run: python3 tools/gemini_generate.py
       - name: Kiểm tra lần cuối

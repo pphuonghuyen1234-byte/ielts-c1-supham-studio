@@ -1,0 +1,50 @@
+name: Đội AI agent (học phần + tình huống → hàng chờ duyệt)
+
+# Điều phối → Tìm kiếm (Gemini + Google Search) → Soạn → Thẩm định chéo (model khác qua OpenRouter)
+# → gửi vào Quản trị › Hàng chờ AI. Không commit vào kho; admin duyệt rồi nội dung mới hiện cho học viên.
+on:
+  schedule:
+    - cron: '23 22 * * *'   # 05:23 sáng giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      chapters:
+        description: 'Số chương học phần'
+        default: '1'
+      scenarios:
+        description: 'Số tình huống lớp học'
+        default: '3'
+      dry_run:
+        description: 'Chạy thử, không gửi vào hàng chờ (1 = có)'
+        default: '0'
+
+permissions:
+  contents: read
+  id-token: write   # mã OIDC để hàm spa-queue-ingest biết yêu cầu đến từ đúng workflow này
+
+concurrency:
+  group: ai-team
+  cancel-in-progress: false
+
+jobs:
+  team:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Chạy đội agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODELS: ${{ vars.OPENROUTER_REVIEW_MODELS || vars.OPENROUTER_MODELS }}
+          CHAPTERS: ${{ github.event.inputs.chapters || '1' }}
+          SCENARIOS: ${{ github.event.inputs.scenarios || '3' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python3 tools/agents/team.py
+      - name: Tóm tắt
+        if: always()
+        run: |
+          { echo "### Đội AI agent"; cat .ai_team_summary.txt 2>/dev/null || echo "(không có kết quả)"; } >> "$GITHUB_STEP_SUMMARY"
