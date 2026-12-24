@@ -1,0 +1,52 @@
+{
+ "id": "cam-writing-07",
+ "exam": "cambridge",
+ "title": "C1 Advanced Writing Test 07",
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a panel discussion on ways in which local communities could reduce loneliness among older residents. You have made the notes below.\n\n**Ways communities could reduce loneliness among older residents:**\n- creating intergenerational shared housing schemes\n- expanding free daytime public transport\n- setting up local clubs around hobbies and practical skills\n\n*Some opinions expressed in the discussion:* 'Sharing a home with strangers can cause friction over privacy and routines.' 'Free travel only works if older residents have appealing places to visit.' 'Many isolated people feel too anxious to walk into an established group alone.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: explain why loneliness among older residents is growing and name the two community approaches you will compare.",
+      "vi": "Mở bài: giải thích vì sao tình trạng cô đơn ở người cao tuổi ngày càng gia tăng và nêu hai hướng tiếp cận cộng đồng bạn sẽ so sánh."
+     },
+     {
+      "en": "Method 1 (intergenerational shared housing): builds daily companionship naturally + the drawback of privacy tensions and the need for careful matching.",
+      "vi": "Biện pháp 1 (nhà ở chia sẻ liên thế hệ): tạo sự gắn kết hằng ngày một cách tự nhiên + hạn chế về quyền riêng tư và nhu cầu sàng lọc cẩn thận."
+     },
+     {
+      "en": "Method 2 (local hobby and skills clubs): low-pressure socialising around shared activities + why truly isolated people may hesitate to join without personal support.",
+      "vi": "Biện pháp 2 (câu lạc bộ sở thích và kỹ năng địa phương): giao lưu thoải mái qua hoạt động chung + lý do người thực sự cô lập có thể ngại tham gia nếu thiếu sự đồng hành ban đầu."
+     },
+     {
+      "en": "Conclusion: select local clubs as the more effective option because they are more accessible and scalable, especially alongside volunteer buddy schemes.",
+      "vi": "Kết luận: chọn câu lạc bộ địa phương là biện pháp hiệu quả hơn vì dễ tiếp cận và mở rộng cho số đông, đặc biệt khi kết hợp với chương trình tình nguyện viên đồng hành."
+     }
+    ],
+    "modelBand": "B2+ → C1 — solid pass (Content 5, CA 4, Organisation 4–5, Language 4)",
+    "model": "Loneliness among older residents has become an increasingly pressing issue, particularly in neighbourhoods where families live far apart and traditional meeting places have disappeared. When considering how communities can respond, two promising approaches are intergenerational shared housing schemes and local clubs focused on hobbies and practical skills.\n\nIntergenerational housing matches older homeowners who have spare rooms with students or young professionals seeking affordable accommodation in exchange for modest household help and company. Its clearest advantage is that it builds daily social contact naturally, rather than limiting interaction to an occasional visit. However, critics rightly caution that living alongside an unfamiliar person can lead to awkwardness over privacy, noise and everyday routines, which means such schemes require careful screening and ongoing mediation.\n\nBy contrast, establishing neighbourhood clubs based around shared interests, such as gardening, carpentry or local history, offers low-pressure companionship without altering anyone's living arrangements. Having a practical activity to focus on makes conversation easier for quieter participants. Yet, as is often pointed out, people who are genuinely isolated frequently lack the confidence to attend an established group for the first time unless someone personally invites or accompanies them.\n\nOn balance, I believe local clubs represent the more effective community-wide solution. While shared housing can transform life for a fortunate minority, it only suits residents with extra space and a willingness to share their home. Well-promoted clubs, particularly when paired with volunteer buddy schemes, can reach a far wider population and foster lasting friendships at a comparatively modest cost.",
+    "notes": {
+     "en": "Evaluates exactly two methods and reaches a clear, well-justified verdict; paraphrases two panel opinions naturally without copying; cohesive markers (*however, by contrast, yet, on balance*); strong C1 collocations (*pressing issue, ongoing mediation, low-pressure companionship, foster lasting friendships*); about 249 words.",
+     "vi": "Đánh giá đúng hai biện pháp và đưa ra kết luận rõ ràng, có cơ sở; diễn đạt lại tự nhiên hai ý kiến trong thảo luận mà không chép nguyên văn; từ nối mạch lạc (*however, by contrast, yet, on balance*); cụm từ C1 tự nhiên (*pressing issue, ongoing mediation, low-pressure companionship, foster lasting friendships*); khoảng 249 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Proposal (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "A local civic foundation has invited residents to submit proposals for a new programme of **free evening workshops for adults** in your area. Write a **proposal** for the foundation director, suggesting **two types of practical workshops** that should be offered, explaining **how each would benefit local residents**, and outlining **what practical arrangements** would be needed to run the programme successfully. Write **220–260 words** in an appropriate style.",
+    "modelBand": "B2+ → C1 — solid pass",
+    "model": "**Proposal: Evening Practical-Skills Workshops for Local Adults**\n\n**Introduction**\nThe aim of this proposal is to recommend two free evening workshops that would offer genuine, everyday value to adult residents, together with the practical arrangements needed to deliver them effectively.\n\n**Recommended Workshops**\nFirst, I strongly suggest a course on *essential digital skills and online safety*. Many residents, particularly older adults, struggle with online banking, healthcare portals and increasingly convincing telephone or email scams. Practical guidance would boost their independence and reduce the risk of costly mistakes.\n\nSecond, a workshop on *household budgeting and consumer rights* would address rising living costs directly. By learning how to compare energy tariffs, track monthly spending and understand basic tenancy or purchase agreements, younger adults and families could make far better use of limited incomes.\n\n**Practical Arrangements**\nTo maximise attendance, sessions should run twice a week from 18:30 to 20:00 at the town's central community hall, which is well lit and close to main bus routes. Rather than requiring expensive equipment, the foundation could provide shared laptops for digital sessions and printed worksheets for budgeting classes. Recruiting experienced local volunteers, such as retired accountants or IT technicians, would keep staffing costs low while ensuring friendly, approachable instruction. Finally, promoting the programme via noticeboards, health clinics and local social media groups would ensure it reaches people with varying levels of confidence online.\n\n**Conclusion**\nFunding these two complementary workshops would equip residents with lasting, practical skills within a manageable budget. A six-week trial term would allow the foundation to gather feedback before expanding further.",
+    "notes": {
+     "en": "Effective proposal layout with clear headings and formal, persuasive tone; fully covers all three task requirements (two workshop types, resident benefits, practical arrangements); realistic logistics tailored to diverse audiences (venue, timing, volunteers, offline/online promotion); strong vocabulary (*convincing scams, energy tariffs, tenancy agreements, complementary workshops*); about 256 words.",
+     "vi": "Bố cục đề xuất (proposal) chuẩn xác với các tiêu đề rõ ràng và văn phong trang trọng, giàu tính thuyết phục; đáp ứng đầy đủ cả ba yêu cầu đề bài (hai loại hội thảo, lợi ích cho người dân, công tác tổ chức thực tế); phương án triển khai sát thực tế cho nhiều nhóm đối tượng (địa điểm, giờ giấc, tình nguyện viên, truyền thông cả trực tiếp lẫn trực tuyến); từ vựng tốt (*convincing scams, energy tariffs, tenancy agreements, complementary workshops*); khoảng 256 từ."
+    }
+   }
+  ]
+ }
+}

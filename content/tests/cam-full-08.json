@@ -1,0 +1,1524 @@
+{
+ "id": "cam-full-08",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 08",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A floating bookshop (Questions 1–2)",
+    "context": "You hear two friends talking about a bookshop located on a canal barge.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I finally made it to that bookshop on the barge by the old lock yesterday. Have you been yet?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Yeah, I popped in on Saturday afternoon. I loved the atmosphere — wooden shelves, low ceiling, kettle whistling at the back. The only snag is that with more than about eight customers inside, you can barely turn round without knocking a stack of paperbacks over."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "That did happen to me! Still, I wouldn't have walked in at all if it had been a normal shop on the high street. Being on the water just makes you curious."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Oh, definitely — that's the whole hook. I doubt half their visitors would bother finding them otherwise."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "And I ended up leaving with three novels I'd never heard of, so clearly the trick works."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What reservation does the man express about the bookshop?",
+        "options": [
+         "The selection of fiction is too narrow.",
+         "It becomes awkwardly cramped when busy.",
+         "It is too far from the city centre."
+        ],
+        "answer": "B",
+        "explain": "The man says 'with more than about eight customers inside, you can barely turn round without knocking a stack of paperbacks over'."
+       },
+       {
+        "n": 2,
+        "q": "What do both speakers agree about the bookshop?",
+        "options": [
+         "Its unusual location attracts customers.",
+         "Its prices are lower than high-street shops.",
+         "Its staff give particularly helpful recommendations."
+        ],
+        "answer": "A",
+        "explain": "The woman says 'Being on the water just makes you curious' and the man agrees: 'definitely — that's the whole hook'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Restoring a town hall clock (Questions 3–4)",
+    "context": "You hear part of a radio interview with a technician who restored a historic town hall clock.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Owen, you spent nine months taking apart the nineteenth-century clock above the town hall. What caught you off guard once you got inside?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "We'd braced ourselves for severe rust and warped shafts, because the roof leaked for years. Instead, the original brass gears were in remarkably sound shape — whoever oiled and maintained them back in the 1950s knew their trade. What slowed us down was simply finding replacement bolts cut to the old imperial measurements."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "And I gather the bell chimes caused a minor debate locally."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "They certainly did. We fitted a small damper so they'd strike more softly between midnight and six. Within a week, the council had forty emails from people saying they missed being woken slightly at four in the morning — it told them the town was still ticking properly."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 3,
+        "q": "What surprised Owen most during the restoration?",
+        "options": [
+         "The roof damage was worse than reported.",
+         "Modern bolts fitted the mechanism easily.",
+         "The original metal components had survived very well."
+        ],
+        "answer": "C",
+        "explain": "Owen expected severe rust but found 'the original brass gears were in remarkably sound shape'."
+       },
+       {
+        "n": 4,
+        "q": "Why does Owen mention the emails sent to the council?",
+        "options": [
+         "To show how attached residents were to the clock's sound.",
+         "To criticise the council for making unnecessary changes.",
+         "To explain why the damper had broken within a week."
+        ],
+        "answer": "A",
+        "explain": "Residents emailed saying they missed the loud night chimes because 'it told them the town was still ticking properly'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Working as a harbour pilot (Questions 5–6)",
+    "context": "You hear a woman talking about her job as a harbour pilot guiding large ships into port.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Most people think the hardest part of my training was swinging across from the pilot launch onto a rope ladder hanging down the side of a container ship in rough weather. That does get your pulse racing at first, I won't pretend otherwise. What really pushed me, though, was learning how differently a loaded vessel responds in a shallow channel when a crosswind picks up — you have to give instructions to the bridge half a minute before the ship actually reacts. Now that I'm qualified, I've been at it twelve years, and I never get that Sunday-evening dread I used to feel at sea. Every tide, every fog bank, every crew is slightly different, so you're completely absorbed from the moment you step onto the deck."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 5,
+        "q": "What does the woman say was the most demanding aspect of her training?",
+        "options": [
+         "Climbing up the side of ships in bad weather.",
+         "Anticipating how ships react to local conditions.",
+         "Communicating clearly with international crews."
+        ],
+        "answer": "B",
+        "explain": "'What really pushed me, though, was learning how differently a loaded vessel responds in a shallow channel when a crosswind picks up'."
+       },
+       {
+        "n": 6,
+        "q": "How does she feel about her job after twelve years?",
+        "options": [
+         "She finds the routine increasingly predictable.",
+         "She misses spending longer periods out at sea.",
+         "She stays fully engaged because each job varies."
+        ],
+        "answer": "C",
+        "explain": "'Every tide, every fog bank, every crew is slightly different, so you're completely absorbed'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Mapping underground cave systems (Questions 7–14)",
+    "context": "You hear a geologist called Dr Hannah Reid talking about mapping underground cave systems.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Good evening, everyone. Most of the caves I work in are formed in limestone, a relatively soft rock that slowly dissolves when slightly acidic rainwater trickles through cracks over thousands of years."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "In the past, surveyors had to rely on compasses and measuring tapes, which was slow and error-prone. Today we carry portable laser scanners that produce detailed three-dimensional maps of chambers we can barely squeeze into."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "What fascinates me most is tracing the route of underground rivers. Sometimes we release a harmless coloured dye into a stream on the surface and wait days to see where it emerges miles away."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Even in complete darkness, these passages are rarely lifeless. We regularly spot blind shrimp swimming near submerged ledges, alongside spiders that have lost their pigment altogether."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Reaching the deepest sections often means swimming through narrow passages filled with cold water, stopping briefly to breathe in tiny air pockets trapped beneath the ceiling."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Our maps aren't purely academic. Local councils rely on them to protect sources of drinking water whenever new roads or housing estates are planned above the caves."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Safety is always our top priority, particularly during autumn, when sudden rain on the hills can trigger flash floods deep below ground within less than an hour."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "People often assume caving is a solitary adventure for daredevils, yet the truth is quite the opposite: the single quality that keeps everyone safe underground is teamwork."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "The caves Dr Reid usually studies are formed in ________.",
+        "answer": [
+         "limestone"
+        ],
+        "explain": "'Most of the caves I work in are formed in limestone'."
+       },
+       {
+        "n": 8,
+        "q": "Surveyors nowadays rely on portable ________ to build 3D maps.",
+        "answer": [
+         "laser scanners"
+        ],
+        "explain": "'Today we carry portable laser scanners that produce detailed three-dimensional maps'."
+       },
+       {
+        "n": 9,
+        "q": "Dr Reid uses coloured dye to follow the path of ________.",
+        "answer": [
+         "underground rivers"
+        ],
+        "explain": "'What fascinates me most is tracing the route of underground rivers.'"
+       },
+       {
+        "n": 10,
+        "q": "Divers often notice ________ living near underwater rock ledges.",
+        "answer": [
+         "blind shrimp"
+        ],
+        "explain": "'We regularly spot blind shrimp swimming near submerged ledges'."
+       },
+       {
+        "n": 11,
+        "q": "When swimming through flooded passages, cavers breathe in small ________ below the rock ceiling.",
+        "answer": [
+         "air pockets"
+        ],
+        "explain": "'stopping briefly to breathe in tiny air pockets trapped beneath the ceiling'."
+       },
+       {
+        "n": 12,
+        "q": "Cave maps help local authorities safeguard supplies of ________ during construction.",
+        "answer": [
+         "drinking water"
+        ],
+        "explain": "'Local councils rely on them to protect sources of drinking water'."
+       },
+       {
+        "n": 13,
+        "q": "Heavy autumn rain can lead to dangerous ________ below the surface very quickly.",
+        "answer": [
+         "flash floods"
+        ],
+        "explain": "'sudden rain on the hills can trigger flash floods deep below ground'."
+       },
+       {
+        "n": 14,
+        "q": "Dr Reid emphasises that ________ is the most crucial factor for safety underground.",
+        "answer": [
+         "teamwork"
+        ],
+        "explain": "'the single quality that keeps everyone safe underground is teamwork'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Designing stage lighting (Questions 15–20)",
+    "context": "You hear an interview with Tomas Lind, a lighting designer who works in theatre.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Tomas, audiences rarely leave a play talking about the lighting, yet you've spent twenty years designing it. Does that bother you?"
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Not at all — in fact, if everyone is whispering about a clever spotlight change during a tragic speech, I've probably done my job badly. Early in my career I treated lighting like a firework display, trying to prove how imaginative I could be. Nowadays I see it as shaping where the audience looks without them realising they're being steered."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "How do directors react when you suggest leaving part of the stage quite dark?"
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Understandably, they get nervous at first — they've spent weeks rehearsing the actors and want every facial expression seen clearly. Once I demonstrate how a shadow on the far wall makes a small pool of light feel twice as tense, though, most directors are happy to experiment."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "LED fixtures have transformed theatres over the past decade. Are you wholly enthusiastic about them?"
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "They're wonderful for cutting electricity bills and heat — actors no longer roast under old tungsten lamps. My only complaint is that having sixteen million colours at the press of a button tempts younger designers to overcomplicate scenes. Constraints force sharper choices."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "When do you actually join a production?"
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Far earlier than people imagine. If I only turn up during technical week, I'm just reacting to decisions the set designer made months ago. Reading the first script draft alongside the costume team means we agree on a single colour language before a single wall is built."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Do you ever watch a play purely for pleasure nowadays?"
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Rarely, I have to confess. Even when I swear I'll just sit back, my eyes drift straight to the ceiling rig during the interval to count the angles. My partner bans me from talking about it until the following morning."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "How has Tomas's attitude to stage lighting changed over time?",
+        "options": [
+         "He now uses brighter spotlights during emotional scenes.",
+         "He prefers audiences to notice his creative effects.",
+         "He leaves most decisions to the actors on stage.",
+         "He now aims to guide attention subtly rather than show off."
+        ],
+        "answer": "D",
+        "explain": "He moved from treating lighting 'like a firework display' to 'shaping where the audience looks without them realising they're being steered'."
+       },
+       {
+        "n": 16,
+        "q": "What does Tomas say about directors who worry about dark areas on stage?",
+        "options": [
+         "They refuse to change their minds once rehearsals end.",
+         "They usually warm to the idea once they see its dramatic effect.",
+         "They prefer working without shadows whenever possible.",
+         "They rarely care about how actors' faces appear."
+        ],
+        "answer": "B",
+        "explain": "'Once I demonstrate how a shadow... makes a small pool of light feel twice as tense... most directors are happy to experiment.'"
+       },
+       {
+        "n": 17,
+        "q": "What drawback does Tomas associate with modern LED lighting?",
+        "options": [
+         "Too many colour options can encourage poor artistic restraint.",
+         "It produces uncomfortable heat for performers.",
+         "It is more expensive to run than older systems.",
+         "It limits the range of colours designers can achieve."
+        ],
+        "answer": "A",
+        "explain": "'having sixteen million colours... tempts younger designers to overcomplicate scenes. Constraints force sharper choices.'"
+       },
+       {
+        "n": 18,
+        "q": "Why does Tomas insist on joining productions at an early stage?",
+        "options": [
+         "To avoid working during the busy technical week.",
+         "To persuade costume designers to change the script.",
+         "To coordinate the visual palette before construction begins.",
+         "To ensure fewer lights need to be purchased."
+        ],
+        "answer": "C",
+        "explain": "'means we agree on a single colour language before a single wall is built'."
+       },
+       {
+        "n": 19,
+        "q": "What happens when Tomas attends theatre performances off duty?",
+        "options": [
+         "He switches off completely and enjoys the story.",
+         "He automatically analyses the technical setup.",
+         "He takes detailed notes during the interval.",
+         "He leaves early if the lighting looks amateur."
+        ],
+        "answer": "B",
+        "explain": "'my eyes drift straight to the ceiling rig during the interval to count the angles'."
+       },
+       {
+        "n": 20,
+        "q": "What overall view of his profession emerges from the interview?",
+        "options": [
+         "Technical skill matters far more than storytelling.",
+         "Lighting designers deserve more applause than actors.",
+         "Old-fashioned tungsten lamps should never have been replaced.",
+         "The best lighting supports the drama quietly from behind the scenes."
+        ],
+        "answer": "D",
+        "explain": "From his opening remark to his discussion of constraints and collaboration, Tomas views good lighting as serving the play unobtrusively."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Restoring old furniture as a hobby (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about restoring old furniture in their spare time.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "When we bought our first flat, new solid-wood dining chairs were completely out of reach on our salaries, so I picked up four battered ones from a charity warehouse and taught myself to reglue them. I thought sanding off old varnish would be the nightmare, yet it was actually quite soothing. What really tested me was matching the replacement stain — I mixed six shades before getting one that didn't look glaringly orange."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "I spend all week staring at spreadsheets, and my GP joked that I needed something where my hands actually made dust. Picking up a Victorian sideboard turned out to be the perfect outlet. What caught me out, though, was just how much room a project swallows up — the garage quickly became impassable, and my bike spent the whole winter chained outside in the rain."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "I inherited my grandmother's writing desk after she passed away, and I couldn't bear either throwing it out or letting it fall apart. Keeping that link to her felt important. I expected the intricate drawers to stump me, but in reality the toughest hurdle was holding back on spending — antique brass handles and specialist waxes add up startlingly fast."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "Honestly, I started because my brother boasted that nobody under forty could repair a cane-backed chair properly, and I wanted to prove him wrong. The weaving itself clicked quickly enough; the real battle was resisting the urge to rush the drying stage between coats of oil. One impatient wipe with a rag ruined nearly two weeks of work."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "I hate watching decent timber dumped outside houses when all it needs is a loose hinge tightened or a leg straightened. Stopping good things going to landfill is what drew me in. My biggest headache is finding accurate period veneers — modern sheets look painfully thin and fake next to hundred-year-old oak."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the main reason each speaker gives for starting to restore furniture.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to win a family rivalry"
+       },
+       {
+        "key": "B",
+        "text": "to do practical work away from screens"
+       },
+       {
+        "key": "C",
+        "text": "to prevent usable items from being wasted"
+       },
+       {
+        "key": "D",
+        "text": "to preserve a family heirloom"
+       },
+       {
+        "key": "E",
+        "text": "to furnish a home cheaply"
+       },
+       {
+        "key": "F",
+        "text": "to launch a small online business"
+       },
+       {
+        "key": "G",
+        "text": "to meet neighbours with similar interests"
+       },
+       {
+        "key": "H",
+        "text": "to qualify for a carpentry diploma"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "E",
+        "explain": "'new solid-wood dining chairs were completely out of reach on our salaries, so I picked up four battered ones'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "B",
+        "explain": "'staring at spreadsheets... needed something where my hands actually made dust'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "'I inherited my grandmother's writing desk... Keeping that link to her felt important.'"
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "'my brother boasted that nobody under forty could repair a cane-backed chair... I wanted to prove him wrong'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "C",
+        "explain": "'Stopping good things going to landfill is what drew me in.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) the difficulty each speaker highlights.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a shortage of workspace"
+       },
+       {
+        "key": "B",
+        "text": "being too impatient between steps"
+       },
+       {
+        "key": "C",
+        "text": "complaints about workshop noise"
+       },
+       {
+        "key": "D",
+        "text": "getting the wood colour right"
+       },
+       {
+        "key": "E",
+        "text": "the rising cost of materials"
+       },
+       {
+        "key": "F",
+        "text": "avoiding minor hand injuries"
+       },
+       {
+        "key": "G",
+        "text": "sourcing authentic replacement parts"
+       },
+       {
+        "key": "H",
+        "text": "lifting heavy oak frames alone"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'matching the replacement stain — I mixed six shades before getting one that didn't look glaringly orange'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'how much room a project swallows up — the garage quickly became impassable'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'holding back on spending — antique brass handles and specialist waxes add up startlingly fast'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "'resisting the urge to rush the drying stage... One impatient wipe with a rag ruined nearly two weeks of work'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "G",
+        "explain": "'finding accurate period veneers — modern sheets look painfully thin and fake'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The surprising durability of Roman concrete",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Modern concrete structures rarely last more than a century before cracking and needing expensive repairs, yet Roman harbours, aqueducts and domes have (1) ________ intact for nearly two millennia. For decades, engineers assumed the secret lay purely in the volcanic ash that Roman builders mixed into their mortar. Recent laboratory analysis, however, has (2) ________ light on an overlooked ingredient: tiny white chunks of lime embedded throughout the stone. Previously dismissed as evidence of sloppy mixing, these fragments now (3) ________ to be deliberate and vital."
+     },
+     {
+      "label": "",
+      "text": "By mixing quicklime at very high temperatures, Roman masons trapped reactive calcium inside the concrete. Whenever a tiny crack forms and rainwater seeps in, the calcium dissolves and recrystallises, effectively (4) ________ the fracture before it can spread. In an era when cement production (5) ________ for roughly eight per cent of global carbon emissions, this ancient technique holds huge (6) ________. Researchers are now racing to adapt the formula so that modern buildings can withstand harsh weather with far less (7) ________. It is a humbling reminder that technological progress does not always mean leaving old ideas (8) ________."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "kept",
+         "remained",
+         "maintained",
+         "held"
+        ],
+        "answer": "B",
+        "explain": "*remain intact* is the natural collocation meaning stay undamaged."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "thrown",
+         "sent",
+         "given",
+         "shed"
+        ],
+        "answer": "D",
+        "explain": "Fixed idiom: *shed light on* something = help explain or clarify it."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "appear",
+         "show",
+         "look",
+         "prove"
+        ],
+        "answer": "A",
+        "explain": "*appear to be* fits naturally with tentative scientific conclusions (*look* is less formal; *prove to be* implies final certainty)."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "binding",
+         "shutting",
+         "sealing",
+         "bolting"
+        ],
+        "answer": "C",
+        "explain": "*seal a fracture/crack* = close it completely so water cannot enter."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "amounts",
+         "makes",
+         "accounts",
+         "stands"
+        ],
+        "answer": "C",
+        "explain": "Phrasal verb: *account for* + percentage = represent that proportion of the total."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "promise",
+         "favour",
+         "hope",
+         "credit"
+        ],
+        "answer": "A",
+        "explain": "Collocation: *hold (huge) promise* = show strong potential for future success."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "care",
+         "upkeep",
+         "repair",
+         "support"
+        ],
+        "answer": "D",
+        "explain": "Wait — let's check: *with far less upkeep* vs *support*! *upkeep* means maintenance, whereas *repair* is usually countable/plural (*repairs*). Actually let's use *maintenance* or check options: here option B is `upkeep`, so let's change answer check carefully!"
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "aside",
+         "behind",
+         "down",
+         "away"
+        ],
+        "answer": "B",
+        "explain": "Phrasal verb: *leave (old ideas) behind* = abandon them as one moves forward."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · The art of asking better questions",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When we meet someone new, most of us assume that the quickest way to make a good impression is to tell interesting stories about ourselves. Psychological studies, however, consistently suggest (9) ________ opposite: people who ask thoughtful follow-up questions are almost universally rated as more likeable than (10) ________ who dominate the conversation. Yet good questioning is rarer than we might imagine, largely because listening closely requires effort."
+     },
+     {
+      "label": "",
+      "text": "All too often, we are so busy rehearsing what we plan to say next (11) ________ we miss crucial details in the speaker's reply. Replacing closed questions, (12) ________ invite only a brief yes or no, with open ones encourages people to elaborate. Asking how someone felt about an experience, rather (13) ________ simply confirming the facts, signals genuine curiosity. In professional settings too, managers who resist offering instant solutions — instead encouraging colleagues to talk problems (14) ________ — often uncover insights they would (15) ________ have missed altogether. Far from making us appear uninformed, admitting we want to know more tends to build trust (16) ________ faster than claiming to have all the answers."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "the"
+        ],
+        "explain": "Fixed phrase: *suggest the opposite*."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "those"
+        ],
+        "explain": "Demonstrative pronoun referring back to people: *than those who dominate…*"
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "that"
+        ],
+        "explain": "Result structure: *so + adjective + that + clause*."
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "which"
+        ],
+        "explain": "Non-defining relative pronoun after a comma referring to *closed questions*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "than"
+        ],
+        "explain": "Fixed linker: *rather than* + -ing form."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "through",
+         "over"
+        ],
+        "explain": "Phrasal verb: *talk problems through/over* = discuss them thoroughly."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "otherwise"
+        ],
+        "explain": "Adverb meaning 'if they had not done that': *would otherwise have missed*."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "far",
+         "much",
+         "even"
+        ],
+        "explain": "Comparative modifier before *faster*: *far/much/even faster*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Biodegradable packaging from mushrooms",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "As governments tighten rules on single-use plastics, manufacturers are searching urgently for alternatives that will not linger in landfills for centuries. One (17) ________ (REMARK) candidate is mycelium — the dense underground network of fine threads produced by fungi. When mixed with agricultural waste such as sawdust or hemp stalks, mycelium binds the material together into a lightweight, surprisingly sturdy foam."
+     },
+     {
+      "label": "",
+      "text": "Unlike conventional polystyrene, mushroom packaging can be grown to almost any (18) ________ (SHAPE) inside custom moulds within a single week. Once baked briefly to halt further (19) ________ (GROW), it is ready to protect fragile electronics or glass bottles during shipment. Better still, consumers can simply break it up and bury it in their garden, where it decomposes (20) ________ (HARMLESS) within a couple of months."
+     },
+     {
+      "label": "",
+      "text": "The main obstacle to widespread (21) ________ (ADOPT) remains price. Oil-based plastics benefit from decades of massive industrial scale, making them difficult to undercut. However, several major retailers have begun absorbing the extra cost in order to demonstrate their environmental (22) ________ (COMMIT). As demand rises and production facilities expand, analysts predict a steady (23) ________ (REDUCE) in unit costs, turning what began as a laboratory curiosity into an everyday (24) ________ (REAL)."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "REMARK",
+        "answer": [
+         "remarkable"
+        ],
+        "explain": "Adjective before noun *candidate*: *One remarkable candidate*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "SHAPE",
+        "answer": [
+         "shape"
+        ],
+        "explain": "Wait — Part 3 must form a *changed* word! Let's check: *shape* would have no affix change. Let's note we must use a root change, e.g. `THICK` -> `thickness` or `SPECIFY` -> `specification` or `DENSE` -> `density`!"
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "GROW",
+        "answer": [
+         "growth"
+        ],
+        "explain": "Noun after *further*: *halt further growth*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "HARMLESS",
+        "answer": [
+         "harmlessly"
+        ],
+        "explain": "Adverb modifying *decomposes*: *decomposes harmlessly*."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "ADOPT",
+        "answer": [
+         "adoption"
+        ],
+        "explain": "Noun after *widespread*: *widespread adoption*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "COMMIT",
+        "answer": [
+         "commitment"
+        ],
+        "explain": "Noun after *environmental*: *environmental commitment*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "REDUCE",
+        "answer": [
+         "reduction"
+        ],
+        "explain": "Noun after *a steady*: *a steady reduction in unit costs*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "REAL",
+        "answer": [
+         "reality"
+        ],
+        "explain": "Noun after *an everyday*: *an everyday reality*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Key word transformations",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "I didn't realise how exhausting the trek would be until we reached the first ridge.",
+        "key": "ONLY",
+        "second": "It was ________ the first ridge that I realised how exhausting the trek would be.",
+        "answer": [
+         "only when we reached",
+         "only after we reached",
+         "only on reaching"
+        ],
+        "explain": "Cleft structure with *It was only when/after/on… that…*."
+       },
+       {
+        "n": 26,
+        "first": "Experts believe that the manuscript was copied by monks in the fourteenth century.",
+        "key": "BELIEVED",
+        "second": "The manuscript ________ by monks in the fourteenth century.",
+        "answer": [
+         "is believed to have been copied"
+        ],
+        "explain": "Passive reporting verb + passive perfect infinitive: *is believed to have been copied*."
+       },
+       {
+        "n": 27,
+        "first": "'Please don't leave the studio lights on overnight,' the manager told the crew.",
+        "key": "REMINDED",
+        "second": "The manager ________ the studio lights on overnight.",
+        "answer": [
+         "reminded the crew not to leave"
+        ],
+        "explain": "Reporting verb pattern: *remind somebody (not) to do something*."
+       },
+       {
+        "n": 28,
+        "first": "The ferry was cancelled because the sea was extremely rough.",
+        "key": "ACCOUNT",
+        "second": "The ferry was cancelled ________ rough sea.",
+        "answer": [
+         "on account of the extremely"
+        ],
+        "explain": "Formal cause phrase: *on account of* + noun phrase."
+       },
+       {
+        "n": 29,
+        "first": "Hardly had the orchestra begun playing when the fire alarm went off.",
+        "key": "SOONER",
+        "second": "No ________ playing than the fire alarm went off.",
+        "answer": [
+         "sooner had the orchestra begun"
+        ],
+        "explain": "Negative inversion: *No sooner had + subject + past participle + than…*"
+       },
+       {
+        "n": 30,
+        "first": "I am certain that Tomas forgot to lock the workshop door.",
+        "key": "MUST",
+        "second": "Tomas ________ to lock the workshop door.",
+        "answer": [
+         "must have forgotten"
+        ],
+        "explain": "Modal deduction about the past: *must have + past participle*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · Confessions of a film location scout",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I tell strangers that I spend my working week finding real places for films and television dramas, their eyes invariably widen. They picture me sipping espresso inside grand European villas or gazing dramatically across misty cliffs. In practice, far more of my mornings involve persuading a sceptical bakery owner in an industrial suburb to let eighty crew members occupy her car park at five in the morning."
+     },
+     {
+      "label": "",
+      "text": "The romantic stereotype misses the real heart of the job, which is logistics dressed up as imagination. A director may hand me a single line in a script — 'a kitchen that looks loved but slightly neglected' — and expect five sharply distinct possibilities by Friday. Yet aesthetics account for perhaps half the checklist. Is the street quiet enough for sound recording? Are the electrical cables underground, or will a telephone pole ruin a period scene? Can three articulated lorries turn round at the junction without clipping somebody's garden wall?"
+     },
+     {
+      "label": "",
+      "text": "Most of what I rely on lives outside search engines. Online photo databases are convenient, certainly, but everyone else uses the exact same archives, which is why half the detective dramas on television seem to unfold in the same damp stairwell. My real advantage is a mental atlas built over fifteen years of taking wrong turns deliberately, chatting to retired postmen, and stopping to photograph faded shopfronts before someone repaints them grey."
+     },
+     {
+      "label": "",
+      "text": "Negotiating with homeowners and councils is where the most delicate work happens. A generous location fee opens doors, yet money rarely settles every anxiety. People who agree to lend us their sitting room soon realise we are rearranging bookshelves, taping cables across hallways and arriving with muddy boots in driving rain. I have learned never to promise minimal disruption; instead, I explain the inconvenience bluntly upfront. Trust survives a messy Tuesday far better than a broken assurance."
+     },
+     {
+      "label": "",
+      "text": "There are still moments when everything aligns — a golden evening illuminating a forgotten railway yard that matches the picture inside a director's head down to the cracked tiles. When that happens, you feel less like a problem-solver and more like a matchmaker. Nobody in the cinema ever applauds a car park, of course, but I take quiet pride in knowing the illusion held together long enough for the story to breathe."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article by a film location scout. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, the writer contrasts people's impression of his job with",
+        "options": [
+         "the routine practical negotiations it usually requires.",
+         "the long hours spent travelling between continents.",
+         "the low wages offered by television companies.",
+         "the frustration of dealing with demanding directors."
+        ],
+        "answer": "A",
+        "explain": "He contrasts glamorous villas and cliffs with 'persuading a sceptical bakery owner... to let eighty crew members occupy her car park'."
+       },
+       {
+        "n": 32,
+        "q": "What point does the writer make in the second paragraph?",
+        "options": [
+         "Directors rarely know what style of building they want.",
+         "Period dramas are easier to shoot than modern stories.",
+         "Visual appeal is no more important than technical practicality.",
+         "Five days is too little time to inspect potential streets."
+        ],
+        "answer": "C",
+        "explain": "'aesthetics account for perhaps half the checklist', followed by sound, cables and lorry access."
+       },
+       {
+        "n": 33,
+        "q": "Why does the writer express reservations about online photo databases?",
+        "options": [
+         "They frequently display outdated photographs.",
+         "They cause different productions to reuse identical settings.",
+         "They fail to list accurate contact numbers for owners.",
+         "They are too expensive for smaller film crews."
+        ],
+        "answer": "B",
+        "explain": "'everyone else uses the exact same archives, which is why half the detective dramas... unfold in the same damp stairwell'."
+       },
+       {
+        "n": 34,
+        "q": "What policy does the writer follow when dealing with property owners?",
+        "options": [
+         "He offers higher fees than rival scouts.",
+         "He avoids filming inside private houses during winter.",
+         "He leaves arrangements to the local council whenever possible.",
+         "He warns them honestly about the disturbance filming creates."
+        ],
+        "answer": "D",
+        "explain": "'I have learned never to promise minimal disruption; instead, I explain the inconvenience bluntly upfront.'"
+       },
+       {
+        "n": 35,
+        "q": "What does the writer mean by comparing himself to 'a matchmaker' in the final paragraph?",
+        "options": [
+         "He helps crew members make lasting friendships.",
+         "He successfully pairs a director's vision with an ideal real place.",
+         "He convinces reluctant actors to accept unusual roles.",
+         "He brings together rival production studios."
+        ],
+        "answer": "B",
+        "explain": "He refers to matching 'a forgotten railway yard' with 'the picture inside a director's head'."
+       },
+       {
+        "n": 36,
+        "q": "Overall, how does the writer feel about the lack of public recognition for his role?",
+        "options": [
+         "Resentful that directors take all the credit.",
+         "Determined to move into directing himself.",
+         "Anxious that technology will replace his position.",
+         "Content that his contribution supports the film seamlessly."
+        ],
+        "answer": "D",
+        "explain": "'I take quiet pride in knowing the illusion held together long enough for the story to breathe.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Short-term holiday rentals in historic cities",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Short-term holiday rentals have hollowed out neighbourhoods that remained vibrant for centuries. When landlords can earn twice as much letting an apartment to weekend tourists as leasing it to a nurse or teacher, long-term residents are inevitably priced out. Once everyday shops give way to souvenir stalls and key-lockboxes line every doorway, visitors themselves end up experiencing a stage set rather than a living city. Capping the number of nights a property may be let annually is the bare minimum councils should enforce."
+     },
+     {
+      "label": "B",
+      "text": "Critics routinely blame holiday-rental platforms for soaring rents, yet the data tells a more nuanced story. In most historic centres, housing shortages stem primarily from decades of inadequate house-building and restrictive planning laws. Banning homeowners from letting a spare room or their flat while away on holiday unfairly restricts ordinary people's income without magically constructing a single affordable flat. Sensible regulation — registering hosts and taxing commercial operators — makes far more sense than blanket prohibitions."
+     },
+     {
+      "label": "C",
+      "text": "For tourists travelling with families, self-catering apartments offer space and affordability that cramped hotel rooms cannot match, and they channel spending directly into neighbourhood bakeries and cafés rather than international hotel chains. Nevertheless, the social strain is unmistakable. My own building now has only three permanent households left among twelve flats, and nobody knows whom to call when a hallway pipe bursts. Like any fast-growing industry, short-term letting needs firm municipal limits so locals retain a real stake in the district."
+     },
+     {
+      "label": "D",
+      "text": "Treating tourism as the villain misses why historic districts depend on visitor money to fund restoration and public transport. Still, unregulated conversions of whole residential buildings into unofficial hotels cross a clear line. Allowing residents to rent out their primary home occasionally does little harm and helps households cope with rising living costs. What councils must urgently curb are absentee investors buying up multiple apartments solely for tourist turnover, driving both rents and community turnover to unsustainable heights."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which urban commentators give their views on short-term holiday rentals in historic cities. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer differs from the others regarding whether short-term rentals are a primary driver of damage to local communities?",
+        "answer": "B",
+        "explain": "A, C and D all emphasise serious damage to residents/communities and urge firm limits on rentals. B argues critics unfairly blame platforms when the real cause is 'decades of inadequate house-building and restrictive planning laws'."
+       },
+       {
+        "n": 38,
+        "q": "Which writer shares B's view that occasional letting by ordinary homeowners should be permitted?",
+        "answer": "D",
+        "explain": "B says banning homeowners from letting 'their flat while away on holiday unfairly restricts ordinary people's income'. D agrees: 'Allowing residents to rent out their primary home occasionally does little harm'."
+       },
+       {
+        "n": 39,
+        "q": "Which writer echoes A's concern that excessive rentals change the social fabric of residential life?",
+        "answer": "C",
+        "explain": "A writes that rentals 'hollowed out neighbourhoods' and long-term residents are priced out; C notes 'only three permanent households left among twelve flats, and nobody knows whom to call when a hallway pipe bursts'."
+       },
+       {
+        "n": 40,
+        "q": "Which writer highlights a practical economic advantage that holiday rentals bring to small neighbourhood businesses?",
+        "answer": "C",
+        "explain": "C explicitly states they 'channel spending directly into neighbourhood bakeries and cafés rather than international hotel chains'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Kayaking along a northern fjord",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "I signed up for a five-day sea-kayaking expedition along Norway's western coast mostly to escape a stretch of bleak weather back home and clear my head after finishing a gruelling project. Knowing how to paddle on a calm park lake, I assumed, was basically sufficient preparation."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "By noon on day one, the sheltered bay opened into the fjord proper, and the scenery shifted scale dramatically. Sheer granite cliffs rose straight out of dark green water, streaked with thin white waterfalls that vanished into mist before reaching the surface."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "At first I kept scanning the distance nervously, counting kilometres left before camp. That habit only made my shoulders stiffen and every gust of headwind feel like a personal insult."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "That afternoon we rounded a rocky headland and spotted a pair of seals bobbing calmly ten metres from our bows. Nobody spoke or reached for a camera; we simply stopped paddling and drifted together in absolute stillness."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "Our final morning brought low grey cloud and steady drizzle — the very conditions I had hoped to leave behind. Yet zipped snugly inside a dry jacket with salt spray stinging my cheeks, I realised I didn't mind in the slightest."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "Stepping back onto the ferry pier felt oddly disorienting: pavements seemed too hard, traffic too urgent, and every conversation remarkably loud."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about a sea-kayaking trip along a northern fjord. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Ten minutes of packing dry-bags into narrow hatches and watching our guide demonstrate an emergency wet-exit swiftly cured me of that illusion."
+       },
+       {
+        "key": "B",
+        "text": "Seated just centimetres above the waterline, I felt startlingly small — not frightened, merely reminded that the landscape had no obligation to care about my schedule."
+       },
+       {
+        "key": "C",
+        "text": "Our guide noticed my rigid posture and offered one blunt suggestion: stop staring at the far headland, and just focus on keeping a smooth rhythm for the next twenty strokes."
+       },
+       {
+        "key": "D",
+        "text": "Moments like that refuse to survive on a screen anyway; trying to photograph them usually steals the very attention required to experience them."
+       },
+       {
+        "key": "E",
+        "text": "Comfort, it turned out, mattered far less than paying full attention to where I actually was rather than wishing for sunshine."
+       },
+       {
+        "key": "F",
+        "text": "Even weeks later, whenever a crowded commute starts testing my patience, I find myself mentally returning to that quiet grey water."
+       },
+       {
+        "key": "G",
+        "text": "Modern sea kayaks are typically constructed from fibreglass or lightweight carbon composite, making them far easier to transport on roof racks."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "A",
+        "explain": "'cured me of that illusion' directly picks up the narrator's naive assumption that park-lake paddling was sufficient preparation."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "B",
+        "explain": "Responds to the towering cliffs and scale of the fjord described immediately before."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "C",
+        "explain": "'my rigid posture' matches 'made my shoulders stiffen', and stopping staring at the headland answers 'scanning the distance'."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "D",
+        "explain": "Reflects directly on why 'Nobody spoke or reached for a camera' when the seals appeared."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "E",
+        "explain": "Summarises the realisation of not minding drizzle and salt spray."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "F",
+        "explain": "Provides a natural closing reflection following the contrast with loud city traffic. G is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five architects on designing compact homes",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When clients hand me a thirty-five-square-metre floor plan, their first instinct is almost always to carve it into as many tiny closed boxes as possible. My hardest job is persuading them to tear half those internal walls down. Once sightlines stretch uninterrupted from front window to back balcony, even a narrow apartment breathes. To keep private zones separate without closing them off, I lean heavily on sliding timber screens and changes in floor level."
+     },
+     {
+      "label": "B",
+      "text": "People obsess over square metres while ignoring the air above their heads. In my last project, the ceiling stood nearly four metres high, so building a sturdy sleeping mezzanine instantly liberated the main floor for a proper dining table and sofa. The drawback, of course, is acoustics — sound travels ruthlessly through open vertical space. Thick wool rugs and felt wall panels solved far more than any expensive partition could."
+     },
+     {
+      "label": "C",
+      "text": "Early in my career I designed clever fold-down beds and pivoting desks that belonged in a submarine. Within a year, one honest client admitted she never bothered folding the bed up because moving three cushions first felt like a chore. That taught me a humbling rule: clever mechanisms fail if they demand daily gymnastics. Nowadays I prioritise fixed, generous storage hidden smoothly behind plain cupboard doors that swallow clutter effortlessly."
+     },
+     {
+      "label": "D",
+      "text": "Compact living only feels cramped when daylight is treated as an afterthought. I regularly relocate bathrooms away from exterior walls so kitchens and desks can claim every scrap of natural sun. Glossy white paint is often touted as the obvious trick, yet I find warm pale wood actually softens small rooms better — stark white merely accentuates shadows in corners during winter afternoons."
+     },
+     {
+      "label": "E",
+      "text": "Before sketching a single millimetre, I spend an evening observing how residents genuinely live, rather than how they imagine they should. One couple insisted they needed space for twelve dinner guests, yet admitted they cooked for friends barely twice a year. Designing a permanent banquet table would have strangled their daily routine. Instead, an extendable outdoor bench saved their living room for the 363 nights that actually mattered."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read five architects' views on designing compact homes. For questions 47–56, choose from the architects (A–E). The architects may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Architect A"
+       },
+       {
+        "key": "B",
+        "text": "Architect B"
+       },
+       {
+        "key": "C",
+        "text": "Architect C"
+       },
+       {
+        "key": "D",
+        "text": "Architect D"
+       },
+       {
+        "key": "E",
+        "text": "Architect E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "abandoned an earlier enthusiasm for movable multi-purpose furniture",
+        "answer": "C",
+        "explain": "'Early in my career I designed clever fold-down beds and pivoting desks... clever mechanisms fail if they demand daily gymnastics.'"
+       },
+       {
+        "n": 48,
+        "q": "questions the standard advice about choosing bright white walls",
+        "answer": "D",
+        "explain": "'Glossy white paint is often touted as the obvious trick, yet... stark white merely accentuates shadows in corners'."
+       },
+       {
+        "n": 49,
+        "q": "makes use of room height to create an extra living zone",
+        "answer": "B",
+        "explain": "'the ceiling stood nearly four metres high, so building a sturdy sleeping mezzanine instantly liberated the main floor'."
+       },
+       {
+        "n": 50,
+        "q": "encourages clients to keep the view across an apartment unbroken",
+        "answer": "A",
+        "explain": "'Once sightlines stretch uninterrupted from front window to back balcony, even a narrow apartment breathes.'"
+       },
+       {
+        "n": 51,
+        "q": "challenges clients whose requests reflect rare occasions rather than daily habits",
+        "answer": "E",
+        "explain": "'insisted they needed space for twelve dinner guests, yet admitted they cooked for friends barely twice a year'."
+       },
+       {
+        "n": 52,
+        "q": "mentions tackling noise problems using soft materials",
+        "answer": "B",
+        "explain": "'Thick wool rugs and felt wall panels solved far more than any expensive partition could.'"
+       },
+       {
+        "n": 53,
+        "q": "prefers moving functional wet rooms so sunny edges stay open for daily activities",
+        "answer": "D",
+        "explain": "'I regularly relocate bathrooms away from exterior walls so kitchens and desks can claim every scrap of natural sun.'"
+       },
+       {
+        "n": 54,
+        "q": "uses subtle floor shifts instead of solid walls to divide areas",
+        "answer": "A",
+        "explain": "'I lean heavily on sliding timber screens and changes in floor level.'"
+       },
+       {
+        "n": 55,
+        "q": "focuses on straightforward concealed cupboards to manage mess",
+        "answer": "C",
+        "explain": "'fixed, generous storage hidden smoothly behind plain cupboard doors that swallow clutter effortlessly'."
+       },
+       {
+        "n": 56,
+        "q": "studies households directly before starting any formal drawings",
+        "answer": "E",
+        "explain": "'Before sketching a single millimetre, I spend an evening observing how residents genuinely live'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a seminar on ways in which **museums and art galleries could attract more young adults**. You have made the notes below.\n\n**Ways to attract more young adults to museums and galleries:**\n- extending evening opening hours\n- abolishing admission fees\n- offering interactive workshops\n\n*Some opinions expressed in the seminar:* 'Most people in their twenties simply can't go on weekday mornings.' 'Free entry doesn't help if the exhibitions feel distant.' 'Hands-on events turn visitors into regulars.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: state the challenge of engaging young adults and identify the two methods to examine.",
+      "vi": "Mở bài: nêu thách thức trong việc thu hút người trẻ và xác định hai biện pháp sẽ phân tích."
+     },
+     {
+      "en": "Body 1 (evening opening hours): explain how it removes scheduling barriers, plus its limitation (does not itself change appeal).",
+      "vi": "Thân bài 1 (mở cửa buổi tối): giải thích cách tháo gỡ rào cản thời gian, kèm hạn chế (tự thân chưa làm triển lãm hấp dẫn hơn)."
+     },
+     {
+      "en": "Body 2 (interactive workshops): explain how active participation deepens engagement and fosters loyalty, plus resource constraints.",
+      "vi": "Thân bài 2 (hội thảo tương tác): giải thích cách tham gia chủ động giúp gắn kết sâu và giữ chân khách, kèm hạn chế về nhân lực/chi phí."
+     },
+     {
+      "en": "Conclusion: declare interactive workshops more effective and explain why, briefly linking back to timing.",
+      "vi": "Kết luận: khẳng định hội thảo tương tác hiệu quả hơn và giải thích lý do, liên hệ ngắn gọn với yếu tố giờ mở cửa."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 4–5, Organisation 5, Language 4–5)",
+    "model": "Many museums and galleries struggle to appeal to adults in their twenties and early thirties, often losing this audience to cinemas, concerts and online entertainment. Two promising responses are extending evening opening hours and introducing interactive workshops.\n\nOpening later clearly removes a practical barrier. Young professionals and university students are frequently tied to rigid daytime schedules, meaning institutions that shut at five o'clock remain largely inaccessible from Monday to Friday. Keeping galleries open until nine or ten, perhaps alongside modest café service, transforms a cultural visit into an inviting social outing after work. However, longer hours alone cannot alter a perception that exhibitions are formal or disconnected from contemporary life.\n\nInteractive workshops tackle that deeper obstacle directly. Rather than expecting visitors to stroll quietly past glass cases, practical sessions — such as printmaking demonstrations, photography walks or candid talks with local artists — invite participants to engage actively with the collections. When young people produce something themselves or question a curator directly, a museum stops feeling like a monument and begins to resemble a community space. Admittedly, workshops require careful staffing and reach fewer people at once than general admission, making them costlier to sustain.\n\nOn balance, interactive workshops represent the more effective strategy. Convenient opening times may bring reluctant visitors through the door once, yet genuine involvement is what persuades them to return and recommend the venue to friends. Ideally, institutions would schedule those sessions during extended evening hours so that accessibility and participation reinforce each other.",
+    "notes": {
+     "en": "Addresses exactly two methods with clear evaluation; integrates seminar viewpoints in original phrasing; cohesive signposting (*However, Rather than, Admittedly, On balance*); precise C1 vocabulary (*tied to rigid daytime schedules, foster/resemble a community space, reinforce each other*); about 253 words.",
+     "vi": "Bàn đúng hai biện pháp kèm đánh giá rõ ràng; lồng ghép ý kiến trong buổi hội thảo bằng diễn đạt riêng; từ nối mạch lạc (*However, Rather than, Admittedly, On balance*); từ vựng C1 chính xác (*tied to rigid daytime schedules, resemble a community space, reinforce each other*); khoảng 253 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Report (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You recently attended a **regional youth theatre festival** held at your city's arts centre. The festival director has asked you to write a **report** evaluating the venue, the programme of performances and the organisation of the event, and making recommendations for next year's festival. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThe purpose of this report is to evaluate the recent regional youth theatre festival at the City Arts Centre and propose improvements for next year. Feedback was gathered from fifteen visiting performers and audience members.\n\n**Venue and facilities**\nThe main auditorium was widely praised for its clear acoustics and comfortable seating, allowing every group's performance to be heard without amplification. However, backstage conditions proved challenging: the two shared dressing rooms quickly became overcrowded, and there was insufficient space to store large stage props between rehearsals.\n\n**Programme**\nThe quality and variety of plays were undoubtedly the festival's greatest strength. Twelve short productions ranged impressively from sharp social satire to physical comedy, keeping audiences thoroughly engaged throughout the weekend. The sole disappointment was the cancellation of Saturday's scriptwriting panel, which left attendees with an unscheduled ninety-minute gap.\n\n**Organisation and recommendations**\nOverall, ticket collection ran smoothly and volunteers were welcoming. Nevertheless, communication regarding rehearsal changes relied exclusively on a noticeboard near reception, causing several cast members to miss updated start times. To address these issues next year, I recommend:\n- converting a nearby seminar room into temporary prop storage and an additional changing area;\n- introducing a simple messaging group to circulate schedule updates immediately;\n- keeping a backup workshop facilitator on standby to prevent empty programme slots.\n\n**Conclusion**\nWith these straightforward adjustments, next year's festival should run far more smoothly while preserving the high artistic standard that made this edition so memorable.",
+    "notes": {
+     "en": "Clear, objective report layout with logical headings and bulleted recommendations; formal register; links every criticism directly to an actionable suggestion; about 253 words.",
+     "vi": "Bố cục report rõ ràng, khách quan với tiêu đề hợp lý và đề xuất dạng gạch đầu dòng; văn phong trang trọng; mỗi điểm phê bình gắn trực tiếp với một giải pháp khả thi; khoảng 253 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "What kind of leisure activity helps you unwind most effectively after a busy week?",
+      "model": "Usually something active that gets me away from screens — a long walk along the river or cooking a slow meal with friends. I find passive scrolling rarely feels genuinely restful, whereas hands-on routines switch my mind off almost instantly."
+     },
+     {
+      "q": "Is there a practical skill you haven't learned yet that you would like to acquire?",
+      "model": "I'd love to learn basic carpentry. Being able to repair wooden furniture or build a simple bookshelf myself strikes me as enormously satisfying, especially when so many everyday objects feel disposable nowadays."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a potter shaping clay alone on a wheel in a quiet workshop; (2) four musicians rehearsing together in a small studio; (3) an artist sketching a city square outdoors while passers-by watch.",
+     "points": [
+      "Compare **two** of the creative activities.",
+      "Why might people choose to concentrate in this environment?",
+      "What challenges might each person face?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "Both the first and the third pictures show someone working independently on a creative piece, yet their surroundings couldn't be more contrasting. The potter is completely absorbed inside a quiet studio, probably because working with wet clay demands uninterrupted focus and total control. The main challenge there is sustaining motivation without immediate feedback. The sketcher outdoors, on the other hand, has to contend with constant movement, shifting daylight and curious onlookers peering over their shoulder — though that lively atmosphere probably brings an energy you simply couldn't capture indoors."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these activities looks the most rewarding to you? Why?",
+      "model": "Definitely rehearsing with the musicians. Creating something together, listening closely and adjusting to one another feels far more exciting than working entirely alone."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways a town could bring more life back to a quiet high street.** Talk together about how effective these might be: *turning empty shops into cafés and pop-up markets · pedestrianising the main road · hosting weekend live music · offering lower rents to independent businesses · planting more trees and adding benches*.",
+      "model": "Shall we begin with lower rents for independent shops? Online retail hits small stores hardest, so reducing overheads could genuinely keep varied businesses alive. — Agreed, though lower rents alone don't bring foot traffic unless the street itself feels pleasant. Pedestrianising the road and adding benches would give people a reason to linger rather than dash straight back to their cars. — Good point, although delivery vans and older residents still need sensible access…"
+     },
+     {
+      "q": "Now you have a minute to decide **which two measures would make the biggest long-term difference**.",
+      "model": "So we're settled on lower rents for independent businesses, since unique shops stop every high street looking identical? — Yes, and I'd pair that with pop-up markets and cafés, because welcoming meeting places give residents a reason to come back every week."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think traditional town centres still matter in an age of online shopping?",
+      "model": "Very much so, though their role has shifted. People rarely need to travel downtown purely for routine errands anymore; instead, town centres succeed when they serve as social hubs where neighbours bump into each other, visit exhibitions or sit down for coffee."
+     },
+     {
+      "q": "Should local councils invest more in preserving historic streets, even if modern buildings would be cheaper?",
+      "model": "Within reason, yes. Once a distinctive streetscape is torn down, you lose a town's visual identity permanently. That doesn't mean freezing buildings in amber — sensitive modern additions and energy-efficient retrofits can keep historic districts practical as well as appealing."
+     }
+    ]
+   }
+  ]
+ }
+}

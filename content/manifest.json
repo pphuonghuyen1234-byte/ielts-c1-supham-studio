@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Danh mục nội dung. Thêm đề: tạo file trong tests/ rồi khai báo ở đây. status: new (mới, chờ duyệt) | reviewed (đã soát).",
  "tests": [
   {
@@ -1357,6 +1357,54 @@
    "stage": 3,
    "file": "tests/ielts-speaking-07.json",
    "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-full-08",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 08",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-full-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-reading-07",
+   "exam": "cambridge",
+   "kind": "reading",
+   "title": "C1 Advanced Reading Test 07",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-reading-07.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-writing-07",
+   "exam": "cambridge",
+   "kind": "writing",
+   "title": "C1 Advanced Writing Test 07",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-writing-07.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-speaking-07",
+   "exam": "cambridge",
+   "kind": "speaking",
+   "title": "C1 Advanced Speaking Test 07",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-speaking-07.json",
+   "added": "2026-12-25",
    "status": "new",
    "source": "gemini"
   }
