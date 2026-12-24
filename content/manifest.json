@@ -1263,6 +1263,54 @@
    "added": "2026-12-24",
    "status": "new",
    "source": "claude"
+  },
+  {
+   "id": "cam-full-06",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 06",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-full-06.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-speaking-06",
+   "exam": "cambridge",
+   "kind": "speaking",
+   "title": "C1 Advanced Speaking Test 06",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-speaking-06.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-listening-07",
+   "exam": "ielts",
+   "kind": "listening",
+   "title": "IELTS Listening Test 07",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-listening-07.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-listening-07",
+   "exam": "cambridge",
+   "kind": "listening",
+   "title": "C1 Advanced Listening Test 07",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-listening-07.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {

@@ -1,0 +1,635 @@
+{
+ "id": "cam-listening-07",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 07",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · An indoor climbing gym (Questions 1–2)",
+    "context": "You hear two friends talking about trying an indoor climbing gym for the first time.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "So, did you actually make it up to the top of the climbing wall in the end?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Just about, though my arms are still aching! To be honest, when we walked in and saw how high the walls were, I almost turned round and walked straight back out. What got me through was the instructor, Sam. He didn't rush anyone or make us feel silly for hesitating — he just quietly showed us where to put our feet."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Yeah, he was great. I expected it to be full of super-fit athletes showing off, and I'd have hated that."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Actually, there was a whole mix of ages and abilities, which took the pressure off. Now that we've done the safety induction, I'm thinking of getting a monthly pass. What about you?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I'd love to, though the price is a bit steep for me right now. If they do an off-peak membership for early mornings, I'd definitely sign up for that."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What helped the woman overcome her initial fear of climbing?",
+        "options": [
+         "watching experienced climbers on the wall",
+         "the calm attitude of the instructor",
+         "seeing other beginners in the group"
+        ],
+        "answer": "B",
+        "explain": "'What got me through was the instructor, Sam. He didn't rush anyone or make us feel silly for hesitating — he just quietly showed us where to put our feet.' Seeing a mix of ages and abilities took the pressure off later, rather than getting her past the initial shock of the height."
+       },
+       {
+        "n": 2,
+        "q": "How does the man feel about buying a monthly pass?",
+        "options": [
+         "He doubts he will have time to go regularly.",
+         "He wants to try another gym before deciding.",
+         "He would prefer a cheaper option at quieter times."
+        ],
+        "answer": "C",
+        "explain": "'the price is a bit steep for me right now. If they do an off-peak membership for early mornings, I'd definitely sign up for that.' Off-peak memberships are cheaper and apply to quieter times such as early mornings."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · A lunchtime walking group (Questions 3–4)",
+    "context": "You hear two colleagues talking about a lunchtime walking group at their office.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Are you joining the lunchtime walk today? We're heading down by the canal."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "I think I'll have to skip it today — I've got a report to finish before two. Have you been going every day?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Most days, yes. I originally joined because my doctor told me I needed more exercise, though thirty minutes at a gentle pace isn't exactly a workout. Still, I've noticed something unexpected: when I get back to my desk, I'm not staring blankly at the screen anymore. Solutions to tricky problems just seem to come faster."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That's worth knowing. Actually, someone mentioned you've been talking to people from the finance team on the walks."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Oh, definitely. Before this, I barely knew anyone outside our floor. Now we swap ideas over a sandwich on the way back. In fact, I'm going to suggest to HR that they extend the route map to include a couple of quiet parks nearby — the canal path gets awfully crowded on sunny days."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What does the woman say is the main benefit of the lunchtime walks for her?",
+        "options": [
+         "She concentrates better in the afternoon.",
+         "She has become noticeably fitter.",
+         "She eats a healthier lunch afterwards."
+        ],
+        "answer": "A",
+        "explain": "'when I get back to my desk, I'm not staring blankly at the screen anymore. Solutions to tricky problems just seem to come faster.' She says the gentle walk 'isn't exactly a workout', ruling out B."
+       },
+       {
+        "n": 4,
+        "q": "Why does the woman want to speak to the HR department?",
+        "options": [
+         "to ask for a longer lunch break for walkers",
+         "to propose alternative paths for the group",
+         "to encourage other departments to take part"
+        ],
+        "answer": "B",
+        "explain": "'I'm going to suggest to HR that they extend the route map to include a couple of quiet parks nearby — the canal path gets awfully crowded on sunny days.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Making architectural models (Questions 5–6)",
+    "context": "You hear part of a radio interview with an architectural model maker called Leo.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Leo, in an age of three-dimensional computer graphics, you still build physical scale models of buildings by hand, out of wood and card. Aren't digital models simply more practical?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m1",
+      "text": "For technical calculations, of course — nobody works out structural loads on a cardboard model. Yet whenever architects put a physical model on a table, something changes in the room. Clients lean in, walk round it, and suddenly understand how sunlight will fall across a courtyard in a way they never quite grasp on a flat screen. That's why firms still commission us."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And you've just opened your workshop to visitors once a month."
+     },
+     {
+      "sp": "Leo",
+      "v": "m1",
+      "text": "Yes, we wanted local residents to see proposals for new developments close up before planning decisions are made. What's caught me off guard is how many retired engineers and schoolkids turn up asking how we cut tiny staircases or glue miniature trees, rather than arguing about the buildings themselves. We've even started setting aside a workbench so they can have a go."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "According to Leo, why do architects still want physical models?",
+        "options": [
+         "They are cheaper to alter than computer graphics.",
+         "They help builders check structural measurements.",
+         "They give clients a clearer sense of a building's space."
+        ],
+        "answer": "C",
+        "explain": "'Clients lean in, walk round it, and suddenly understand how sunlight will fall across a courtyard in a way they never quite grasp on a flat screen.' Digital models are used for technical calculations."
+       },
+       {
+        "n": 6,
+        "q": "What has surprised Leo about the open days at his workshop?",
+        "options": [
+         "Visitors' curiosity about the model-making techniques",
+         "The strength of local feeling about new developments",
+         "How many young people want to become architects"
+        ],
+        "answer": "A",
+        "explain": "'What's caught me off guard is how many retired engineers and schoolkids turn up asking how we cut tiny staircases or glue miniature trees, rather than arguing about the buildings themselves.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Caring for injured owls (Questions 7–14)",
+    "context": "You hear a wildlife rehabilitator called Clara Bennett talking about caring for injured owls.",
+    "script": [
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Hello everyone. I'm Clara Bennett, and for the past nine years I've managed a rescue centre that specialises in wild owls. People often ask how I got into this line of work. They usually guess I studied veterinary science at university, when in fact my degree was in forestry. It was while surveying woodland habitats that I kept coming across injured birds and realised how little specialist help existed locally."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Most of the owls brought to us haven't been attacked by predators, as visitors tend to assume. By far the commonest cause of injury is traffic. Barn owls hunt low along grassy roadside verges at dusk, and they're easily dazzled by headlights before they have time to fly clear."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "When a bird first arrives, our priority isn't feeding it — in fact, giving food to a cold, shocked bird can do more harm than good. First, we place it in a darkened box lined with clean towels so it can warm up gradually and recover from shock in complete quiet."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Once an owl is stable, a vet checks its wings and eyes, because an owl with damaged eyesight can't survive in the wild. Even a tiny scratch on the surface of the eye can affect how it judges distance when swooping down onto prey. That's why we examine every bird under magnification before deciding on treatment."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "During recovery, we keep human contact to an absolute minimum. Unlike pet parrots, wild owls shouldn't become comfortable around people; if they lose their natural fear, they may approach gardens or dogs once released. To prevent them associating us with food, volunteers wear camouflage coats and never speak near the aviaries."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Before any bird is set free, it moves into our largest flight enclosure, which is thirty metres long. We place obstacles inside — branches and hanging ropes — so the owl has to build up stamina and prove it can steer cleanly between trees. Watching a bird regain its silent flight is always the highlight of the job for me."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Choosing the right evening for a release takes careful planning. We never let a bird go if heavy rain is forecast, because waterlogged feathers make it hard to stay airborne and burn up vital energy. Instead, we wait for a calm, dry dusk and open the transport crate near the spot where the owl was originally found."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "If you ever find an injured owl by the road, don't try to offer it water or examine its wings yourself. Gently cover it with a coat, put it in a ventilated cardboard box, and contact a licensed wildlife centre straight away. Those simple steps give the bird the best possible chance."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before working with owls, Clara completed a university degree in ________.",
+        "answer": [
+         "forestry"
+        ],
+        "explain": "'They usually guess I studied veterinary science at university, when in fact my degree was in forestry.'"
+       },
+       {
+        "n": 8,
+        "q": "The majority of injuries among owls arriving at the centre are caused by ________.",
+        "answer": [
+         "traffic"
+        ],
+        "explain": "'By far the commonest cause of injury is traffic.' Predators are a common wrong assumption."
+       },
+       {
+        "n": 9,
+        "q": "Newly arrived owls are placed in a quiet, dark box mainly to recover from ________.",
+        "answer": [
+         "shock"
+        ],
+        "explain": "'we place it in a darkened box lined with clean towels so it can warm up gradually and recover from shock in complete quiet.'"
+       },
+       {
+        "n": 10,
+        "q": "Good eyesight is essential so that an owl can accurately judge ________ when hunting.",
+        "answer": [
+         "distance"
+        ],
+        "explain": "'Even a tiny scratch on the surface of the eye can affect how it judges distance when swooping down onto prey.'"
+       },
+       {
+        "n": 11,
+        "q": "Staff avoid talking near the birds and wear ________ when feeding them.",
+        "answer": [
+         "camouflage coats"
+        ],
+        "explain": "'To prevent them associating us with food, volunteers wear camouflage coats and never speak near the aviaries.'"
+       },
+       {
+        "n": 12,
+        "q": "Inside the large flight enclosure, owls practise flying around ________ to rebuild their strength.",
+        "answer": [
+         "obstacles"
+        ],
+        "explain": "'We place obstacles inside — branches and hanging ropes — so the owl has to build up stamina and prove it can steer cleanly between trees.'"
+       },
+       {
+        "n": 13,
+        "q": "Owls are never released into the wild during ________.",
+        "answer": [
+         "heavy rain"
+        ],
+        "explain": "'We never let a bird go if heavy rain is forecast, because waterlogged feathers make it hard to stay airborne'."
+       },
+       {
+        "n": 14,
+        "q": "Clara advises members of the public to place an injured owl inside a ________ before calling for help.",
+        "answer": [
+         "cardboard box",
+         "ventilated cardboard box"
+        ],
+        "explain": "'put it in a ventilated cardboard box, and contact a licensed wildlife centre straight away.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Designing escape rooms (Questions 15–20)",
+    "context": "You hear an interview with Maya Patel, who designs live-action escape rooms.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "My guest today is Maya Patel, who designs live-action escape rooms — themed spaces where teams have an hour to solve puzzles and unlock the door. Maya, how did a former primary school teacher end up in this business?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "People always assume I must have been obsessed with video games, though I've never been much of a gamer. In fact, I used to turn my classroom into a treasure hunt at the end of every term, hiding clues inside old dictionaries and behind maps. When a friend opened a puzzle café in town and asked me to write a one-hour mystery for a weekend event, it was an instant hit — and I never went back to teaching full-time."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "When you design a new room from scratch, what's the first thing you decide?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "A lot of newcomers start with clever locks or high-tech sensors, which is putting the cart before the horse. For me, everything grows out of a believable story — say, an astronomer's abandoned study in the 1920s. Once the setting feels real, the puzzles almost suggest themselves: a star chart, a locked telescope case, a diary with missing dates. Without that narrative thread, players just feel like they're doing a maths worksheet in a dark room."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "How do you get the difficulty level right? You want players to feel challenged, not defeated."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "That's the trickiest balancing act. Before we open a room to the public, we invite groups of friends, family and complete strangers to test it while we watch on cameras. You quickly learn that what seems obvious to the designer can baffle six intelligent adults for twenty minutes. If three separate test groups get stuck at the exact same padlock, we don't blame the players — we rewrite the clue so it points more clearly."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What kind of team tends to do best in your rooms?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "You might expect a group of engineers or university professors to race through, and sometimes they do. Yet just as often they overthink a simple clue and ignore what's right in front of them. The teams that escape with time to spare are usually the ones who shout out everything they find, even if it seems trivial, and hand puzzles over to someone else when they feel stuck. Quiet genius rarely beats good teamwork."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Do you ever get frustrated watching players inside the room?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Only rarely, and usually for the same reason. We spend weeks painting props and hiding drawers carefully, and occasionally a player decides that a decorative bookshelf must contain a secret lever and starts pulling it off the wall! We have clear rules at the start about not using force — nothing in an escape room ever requires strength — so watching someone try to prise open a fake window makes me wince."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Finally, where do you see escape rooms heading over the next few years?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Early on, everyone assumed virtual reality headsets would replace physical rooms completely. What we're actually seeing is the opposite: people spend all week staring at screens, so they crave tactile experiences where they can pick up brass keys and slide wooden panels. The growth area now isn't replacing the physical room — it's companies booking bespoke rooms to train staff in communication under pressure."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What led Maya to start designing escape rooms?",
+        "options": [
+         "her lifelong interest in computer adventure games",
+         "a suggestion from one of her former students",
+         "her dissatisfaction with working as a teacher",
+         "her experience creating classroom activities for children"
+        ],
+        "answer": "D",
+        "explain": "'I used to turn my classroom into a treasure hunt at the end of every term, hiding clues inside old dictionaries and behind maps.' She says she has never been much of a gamer, and it was a friend's puzzle café that gave her the opportunity."
+       },
+       {
+        "n": 16,
+        "q": "What does Maya say is the most important starting point for a new room?",
+        "options": [
+         "investing in reliable electronic equipment",
+         "establishing a convincing theme and storyline",
+         "making sure the puzzles are mathematically challenging",
+         "deciding how many players the space can hold"
+        ],
+        "answer": "B",
+        "explain": "'everything grows out of a believable story — say, an astronomer's abandoned study in the 1920s... Without that narrative thread, players just feel like they're doing a maths worksheet in a dark room.'"
+       },
+       {
+        "n": 17,
+        "q": "During test sessions, Maya pays particular attention to",
+        "options": [
+         "moments where different groups fail to progress.",
+         "how quickly experienced players finish the room.",
+         "whether teams enjoy working with strangers.",
+         "comments players write down afterwards."
+        ],
+        "answer": "A",
+        "explain": "'If three separate test groups get stuck at the exact same padlock, we don't blame the players — we rewrite the clue so it points more clearly.'"
+       },
+       {
+        "n": 18,
+        "q": "According to Maya, the most successful teams are those that",
+        "options": [
+         "include people with technical backgrounds.",
+         "assign a single leader at the beginning.",
+         "share information openly and swap tasks.",
+         "read every written clue carefully first."
+        ],
+        "answer": "C",
+        "explain": "'The teams that escape with time to spare are usually the ones who shout out everything they find, even if it seems trivial, and hand puzzles over to someone else when they feel stuck.'"
+       },
+       {
+        "n": 19,
+        "q": "What does Maya find annoying when watching teams play?",
+        "options": [
+         "players who ask for hints too early",
+         "groups who argue loudly about solutions",
+         "visitors who take photographs of the puzzles",
+         "people who treat the room's furniture roughly"
+        ],
+        "answer": "D",
+        "explain": "'occasionally a player decides that a decorative bookshelf must contain a secret lever and starts pulling it off the wall... watching someone try to prise open a fake window makes me wince.'"
+       },
+       {
+        "n": 20,
+        "q": "What trend does Maya predict for the future of escape rooms?",
+        "options": [
+         "wider use by businesses for staff development",
+         "a shift towards virtual reality experiences",
+         "more rooms designed for solo players",
+         "shorter games aimed at younger tourists"
+        ],
+        "answer": "A",
+        "explain": "'The growth area now isn't replacing the physical room — it's companies booking bespoke rooms to train staff in communication under pressure.' Virtual reality is mentioned as something that did NOT replace physical rooms."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Learning a musical instrument as an adult (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about learning to play a musical instrument as an adult.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "m1",
+      "text": "When I was eight, I begged my parents for saxophone lessons, and they said it was far too noisy for our flat. Thirty years later, living in my own house, I finally bought a second-hand tenor sax. My partner thought I just wanted something to unwind with after office hours, which is a nice bonus, I suppose. What caught me completely off guard was how exhausting a forty-minute lesson is. Supporting the weight on your neck while controlling your breathing left my shoulders and jaw aching for weeks — nobody warns you it's practically a sport."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "f1",
+      "text": "My ten-year-old daughter started violin lessons last autumn, and she kept getting discouraged practising by herself in her bedroom. So I dusted off an old keyboard I'd barely touched in years — no, it wasn't one of those fancy family heirlooms — just so I could play simple chords alongside her. I used to believe you had to block out a whole hour every evening to make any headway. Actually, my teacher convinced me to do just ten minutes before breakfast, and I've improved twice as fast that way without burning out."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "m2",
+      "text": "I played club rugby every Saturday until a knee injury put an end to it two years ago. Suddenly my weekends felt completely empty, and I needed something new that still demanded focus and discipline. Choosing the cello seemed slightly random, though I've come to love it. What genuinely shocked me is my favourite part of the routine: I'd expected technical exercises — playing the same scales up and down — to be sheer boredom. Instead, I find them oddly calming, almost like meditation, before I even open a piece of music."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "f2",
+      "text": "When my uncle passed away, he left me his acoustic guitar, which had been sitting in its case in my spare room for nearly two years. Leaving something so well made untouched felt disrespectful, so I promised myself I'd learn at least three songs on it. At first I resisted watching video lessons on the internet — I'm old-fashioned and assumed you needed someone sitting opposite you in person. In the end, being able to pause and slow down a close-up of someone's fingers on the strings taught me far more than the pricey private tutor I tried first."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "m1",
+      "text": "My job in hospital administration is high-pressure, and by six o'clock my head used to be spinning with budgets and schedules. Taking up the drums was purely a way to switch off and leave the workday behind — though my neighbours might argue it created stress for them! I expected to feel foolish as a total beginner, yet once I managed to play in front of our community band, something shifted. Speaking up in big meetings at the hospital suddenly felt easy by comparison. If you can keep a steady beat in public, a boardroom presentation isn't so scary."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for taking up an instrument.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to make new friends locally"
+       },
+       {
+        "key": "B",
+        "text": "to relieve stress after work"
+       },
+       {
+        "key": "C",
+        "text": "to perform at a family event"
+       },
+       {
+        "key": "D",
+        "text": "to make use of an inherited instrument"
+       },
+       {
+        "key": "E",
+        "text": "to replace a hobby they had to give up"
+       },
+       {
+        "key": "F",
+        "text": "to fulfil an ambition from childhood"
+       },
+       {
+        "key": "G",
+        "text": "to accompany a relative who was learning"
+       },
+       {
+        "key": "H",
+        "text": "to improve their memory"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "F",
+        "explain": "'When I was eight, I begged my parents for saxophone lessons... Thirty years later, living in my own house, I finally bought a second-hand tenor sax.' Unwinding after work is described only as a 'bonus'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "G",
+        "explain": "'My ten-year-old daughter started violin lessons... kept getting discouraged practising by herself... just so I could play simple chords alongside her.'"
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'I played club rugby every Saturday until a knee injury put an end to it... Suddenly my weekends felt completely empty, and I needed something new'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "'When my uncle passed away, he left me his acoustic guitar... Leaving something so well made untouched felt disrespectful'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "'My job in hospital administration is high-pressure... Taking up the drums was purely a way to switch off and leave the workday behind'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker found most surprising about the learning process. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how quickly they could read sheet music"
+       },
+       {
+        "key": "B",
+        "text": "the physical effort required"
+       },
+       {
+        "key": "C",
+        "text": "how helpful online tutorials proved to be"
+       },
+       {
+        "key": "D",
+        "text": "the patience shown by their teacher"
+       },
+       {
+        "key": "E",
+        "text": "how much they enjoyed practising scales"
+       },
+       {
+        "key": "F",
+        "text": "the confidence it gave them in other areas"
+       },
+       {
+        "key": "G",
+        "text": "how nervous they felt playing alone"
+       },
+       {
+        "key": "H",
+        "text": "the value of practising for short periods"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "'What caught me completely off guard was how exhausting a forty-minute lesson is. Supporting the weight on your neck while controlling your breathing left my shoulders and jaw aching'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "H",
+        "explain": "'I used to believe you had to block out a whole hour... Actually, my teacher convinced me to do just ten minutes before breakfast, and I've improved twice as fast that way'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'I'd expected technical exercises — playing the same scales up and down — to be sheer boredom. Instead, I find them oddly calming'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "'At first I resisted watching video lessons on the internet... In the end, being able to pause and slow down a close-up... taught me far more than the pricey private tutor'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "F",
+        "explain": "'once I managed to play in front of our community band, something shifted. Speaking up in big meetings at the hospital suddenly felt easy by comparison.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

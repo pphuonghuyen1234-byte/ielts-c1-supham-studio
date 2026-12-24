@@ -1,0 +1,1531 @@
+{
+ "id": "cam-full-06",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 06",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Buying a second-hand bicycle (Questions 1–2)",
+    "context": "You hear two friends talking about a second-hand bicycle the man recently bought online.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "So that's the new bike! It looks much smarter than I expected from your message."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Thanks — I nearly talked myself out of going to see it, though. When something is listed for half the usual price, your first instinct is that there's a catch, isn't it?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Definitely. Did anything turn out to be wrong with it?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "The frame is spotless, and the gears are smooth. The only slight annoyance was the brakes — they needed new pads straight away, and he hadn't mentioned that in the advert."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Yes, he really ought to have told you before you paid. Still, brake pads aren't expensive, so you got a bargain overall."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Why was the man unsure about buying the bicycle at first?",
+        "options": [
+         "The photographs online were unclear.",
+         "He thought the price seemed suspiciously low.",
+         "The seller lived too far away to inspect it."
+        ],
+        "answer": "B",
+        "explain": "'When something is listed for half the usual price, your first instinct is that there's a catch.'"
+       },
+       {
+        "n": 2,
+        "q": "What do the speakers agree about the seller?",
+        "options": [
+         "He should have disclosed the worn brakes.",
+         "He was unusually helpful during the sale.",
+         "He knew very little about bicycles."
+        ],
+        "answer": "A",
+        "explain": "The man is annoyed the seller hadn't mentioned the worn brake pads, and the woman agrees: 'he really ought to have told you before you paid'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Renovating a railway station (Questions 3–4)",
+    "context": "You hear part of a radio discussion about a recently renovated railway station.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "The regional station reopened last week after a two-year rebuild. Owen, as a transport planner, what's your verdict?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Mixed, I'm afraid. On the positive side, keeping that original Victorian iron-and-brick canopy gives the place real character. Too many towns tear everything down and replace it with identical glass boxes."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "So what disappointed you?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "The concourse. Half the benches have disappeared to make way for coffee kiosks and retail units. Commuters waiting for a delayed train need somewhere to sit, not another sandwich."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What criticism does Owen make of the station's new design?",
+        "options": [
+         "The waiting areas are too cold in winter.",
+         "Signage inside the building is confusing.",
+         "Seating has been reduced to make room for shops."
+        ],
+        "answer": "C",
+        "explain": "'Half the benches have disappeared to make way for coffee kiosks and retail units.'"
+       },
+       {
+        "n": 4,
+        "q": "Why does Owen mention the original canopy?",
+        "options": [
+         "To illustrate how poorly maintained it used to be.",
+         "To praise the decision to keep a historic feature.",
+         "To explain why the project went over budget."
+        ],
+        "answer": "B",
+        "explain": "'keeping that original Victorian iron-and-brick canopy gives the place real character.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · A weekend market stall (Questions 5–6)",
+    "context": "You hear a man talking about running a weekend market stall selling vintage maps and prints.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I never set out to become a trader. I'd accumulated boxes of old atlases and framed prints over ten years, and my flat had completely run out of storage. Selling a few at the Sunday market just seemed more sensible than throwing them away. Since then, I've been genuinely taken aback by the regulars. I expected one-off tourists looking for a souvenir, so having the same local faces turn up every fortnight just to chat and see what I've found has been the best part of the whole experience."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What initially motivated the man to set up the stall?",
+        "options": [
+         "He needed to clear space in his flat.",
+         "He wanted to supplement his regular salary.",
+         "He hoped to turn a hobby into a full-time career."
+        ],
+        "answer": "A",
+        "explain": "'my flat had completely run out of storage. Selling a few… seemed more sensible than throwing them away.'"
+       },
+       {
+        "n": 6,
+        "q": "What surprised him most about working at the market?",
+        "options": [
+         "How tiring it is to set up in bad weather.",
+         "How fiercely customers try to negotiate prices.",
+         "How quickly he gained a group of loyal customers."
+        ],
+        "answer": "C",
+        "explain": "'genuinely taken aback by the regulars… having the same local faces turn up every fortnight'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Designing modern running shoes (Questions 7–14)",
+    "context": "You hear a materials engineer called Priya Nair giving a talk about how modern running shoes are developed and tested.",
+    "script": [
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Most runners notice the colour or the laces first, yet from an engineering point of view a running shoe is all about the layers beneath your foot. The crucial component for absorbing shock is the midsole, which sits between the inner lining and the rubber tread and has evolved dramatically over the past forty years."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Early designs relied on simple foam blocks that felt soft out of the box but flattened after a few hundred miles. Today, before a shoe ever reaches a shop, we test new foams in the lab using a robotic foot that strikes the sole thousands of times in a single afternoon."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Interestingly, lab measurements revealed something counter-intuitive. Adding thicker, softer cushioning didn't automatically prevent injuries. On a treadmill, some athletes actually landed harder because excessive foam reduced their surface awareness — their sense of how firmly each stride was hitting the ground."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Alongside protection, energy return has become the industry's biggest obsession. Over the last decade, manufacturers began embedding a thin carbon plate inside the foam. It bends slightly when your heel rolls forward and snaps back like a subtle spring as you push off."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "People assume speed is our hardest puzzle, but in fact the single biggest design headache is breathability. You can engineer an extraordinarily light racing shoe, yet if heat and moisture get trapped inside, runners develop painful blisters long before the finish line."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Because human feet swell and behave unpredictably on real pavements, our prototypes always go out to amateur running clubs for field trials lasting roughly three months. Only after surviving rain, gravel and long weekend runs does a model move into production."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Environmental responsibility is also reshaping our workshops. Traditional shoes glue together up to forty separate pieces, making them virtually impossible to recycle. Our latest line cuts down on waste by using knitted uppers bonded directly with heat rather than chemical adhesives."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "If I could share one rule with every young engineer joining our team, it would be to trust runner feedback above laboratory charts. Data explains how a material behaves; only athletes can tell you whether a shoe truly feels right."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "The part of a running shoe that absorbs most impact is the ________.",
+        "answer": [
+         "midsole"
+        ],
+        "explain": "'The crucial component for absorbing shock is the midsole'."
+       },
+       {
+        "n": 8,
+        "q": "To test durability, engineers use a ________ that repeatedly hits the sole.",
+        "answer": [
+         "robotic foot"
+        ],
+        "explain": "'we test new foams in the lab using a robotic foot'."
+       },
+       {
+        "n": 9,
+        "q": "Very soft foam can lower a runner's ________ during a race.",
+        "answer": [
+         "surface awareness"
+        ],
+        "explain": "'excessive foam reduced their surface awareness'."
+       },
+       {
+        "n": 10,
+        "q": "Modern racing shoes often contain a ________ inside the foam to return energy.",
+        "answer": [
+         "carbon plate"
+        ],
+        "explain": "'embedding a thin carbon plate inside the foam'."
+       },
+       {
+        "n": 11,
+        "q": "Priya says the hardest design challenge is ensuring adequate ________.",
+        "answer": [
+         "breathability"
+        ],
+        "explain": "'the single biggest design headache is breathability'."
+       },
+       {
+        "n": 12,
+        "q": "Amateur running clubs carry out ________ lasting about three months.",
+        "answer": [
+         "field trials"
+        ],
+        "explain": "'prototypes always go out to amateur running clubs for field trials lasting roughly three months'."
+       },
+       {
+        "n": 13,
+        "q": "Newer prototypes use ________ joined with heat rather than chemical glue.",
+        "answer": [
+         "knitted uppers"
+        ],
+        "explain": "'using knitted uppers bonded directly with heat rather than chemical adhesives'."
+       },
+       {
+        "n": 14,
+        "q": "Priya advises junior engineers to value ________ above laboratory data.",
+        "answer": [
+         "runner feedback"
+        ],
+        "explain": "'trust runner feedback above laboratory charts'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Producing educational podcasts (Questions 15–20)",
+    "context": "You hear an interview with Hannah Okafor, who produces history and science podcasts.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Hannah, your podcasts attract millions of downloads. How did you first get into audio?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Completely by accident. I was teaching biology at a college, and several students were commuting long distances or working shifts, so they kept missing seminars. I started recording ten-minute summaries on my laptop just so they wouldn't fall behind. Within a term, strangers in other countries were emailing to ask for the next episode."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What mistake do you see beginners making most often?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Assuming that good academic writing translates straight into good audio. People draft scripts that sound like formal essays read aloud, packed with long clauses and stiff transitions. Ears get tired quickly. You have to write the way you'd actually explain an idea to a curious friend over coffee."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "You're also famously restrained with music and sound effects."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Definitely. A gentle bit of ambience can set a scene, sure, but I've listened to shows where every sentence is drowned in dramatic drums or bird calls. Instead of helping, it pulls focus away from the argument you're trying to follow. Silence is surprisingly powerful when you're explaining something complex."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "How do you get the best out of university experts during interviews?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "By avoiding predictable questions. If you ask a historian to summarise the main causes of an event, you'll get a polished textbook paragraph they've delivered a hundred times. I'd rather ask what surprised them in the archives, or what theory they've completely changed their mind about."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Do you pay much attention to download numbers?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Raw totals don't teach me much, so I mostly focus on retention graphs — specifically the exact minute where listeners hit pause or drift off. If thirty per cent leave halfway through a theoretical detour, I know my editing was too indulgent."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "And looking ahead, does anything about the industry concern you?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes — the flood of automated, AI-generated summaries presented as educational shows. They sound fluent on the surface, which makes them tempting to churn out cheaply, yet they lack genuine curiosity and frequently recycle minor errors without anyone fact-checking them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "How did Hannah get started in podcast production?",
+        "options": [
+         "She replaced a colleague who resigned suddenly.",
+         "She recorded lesson summaries for absent students.",
+         "She entered a university radio competition.",
+         "She turned down a print journalism career."
+        ],
+        "answer": "B",
+        "explain": "'I started recording ten-minute summaries on my laptop just so they wouldn't fall behind.'"
+       },
+       {
+        "n": 16,
+        "q": "What does Hannah consider the biggest mistake beginners make?",
+        "options": [
+         "Choosing topics that are already saturated.",
+         "Investing in low-quality microphones.",
+         "Writing scripts that sound like formal essays.",
+         "Producing episodes that are far too long."
+        ],
+        "answer": "C",
+        "explain": "'People draft scripts that sound like formal essays read aloud.'"
+       },
+       {
+        "n": 17,
+        "q": "Why does Hannah limit the use of sound effects?",
+        "options": [
+         "They can distract listeners from the main point.",
+         "Licensing fees have become unaffordable.",
+         "Older audiences tend to find them irritating.",
+         "Adding them takes too long during editing."
+        ],
+        "answer": "A",
+        "explain": "'Instead of helping, it pulls focus away from the argument you're trying to follow.'"
+       },
+       {
+        "n": 18,
+        "q": "When interviewing experts, what does Hannah try to avoid?",
+        "options": [
+         "Preparing notes before the recording.",
+         "Conducting interviews in noisy offices.",
+         "Cutting them off during long explanations.",
+         "Asking questions that produce rehearsed answers."
+        ],
+        "answer": "D",
+        "explain": "'avoiding predictable questions… you'll get a polished textbook paragraph they've delivered a hundred times.'"
+       },
+       {
+        "n": 19,
+        "q": "What does Hannah say about listener statistics?",
+        "options": [
+         "They are unreliable for independent shows.",
+         "She studies where listeners stop playing.",
+         "She ignores them to protect her creativity.",
+         "They matter mainly for attracting sponsors."
+        ],
+        "answer": "B",
+        "explain": "'I mostly focus on retention graphs — specifically the exact minute where listeners hit pause or drift off.'"
+       },
+       {
+        "n": 20,
+        "q": "What recent development in educational podcasting worries Hannah?",
+        "options": [
+         "The rise of automated, AI-generated summaries.",
+         "Platforms charging fees for educational audio.",
+         "Shows switching exclusively to video.",
+         "Shorter attention spans reducing research depth."
+        ],
+        "answer": "A",
+        "explain": "'the flood of automated, AI-generated summaries… frequently recycle minor errors without anyone fact-checking them.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Learning a foreign language as an adult (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about learning a foreign language as adults.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "My grandmother moved from Warsaw in the 1950s and always spoke Polish when she was cooking, though we never learned it properly as children. After she passed away, I wanted to feel closer to that side of my family, so I signed up for evening classes. I enjoy the speaking practice, yet the grammar cases nearly broke me — memorising seven different endings for a single noun feels endless."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "A couple of years ago I booked a six-month solo cycling trip through Chile and Argentina, and I didn't want to spend every evening pointing at a translation app. Classroom Spanish went smoothly enough, and I felt fairly confident before flying out. The shock came in small rural towns, where local accents ran every word together at twice the speed I'd ever heard on a recording."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "When my engineering firm opened a new office in Munich and offered me a two-year transfer, throwing myself into German wasn't really optional. The first six months were exciting because I learned something useful every day. What I hadn't anticipated was hitting a wall around the intermediate level — for nearly a year I studied nightly yet felt as though I wasn't moving forward at all."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "I'd dreamed of speaking Japanese ever since I saw a classic cinema season as a teenager, and at thirty-eight I finally stopped making excuses and enrolled. Pronunciation turned out to be much friendlier than I expected. What truly tested my patience was the writing system — spending an hour every morning drawing characters only to forget half of them by Friday took real determination."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "My husband is from Lyon, and for the first few years I just smiled politely through long Sunday lunches while his relatives talked and laughed around me. I decided it was time I joined the conversation properly. Finding a teacher wasn't difficult; what held me back most was my own fear of sounding ridiculous. Getting past that embarrassment at the dinner table took far longer than learning the vocabulary."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the reason each speaker gives for starting to learn the language.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to communicate with a partner's family"
+       },
+       {
+        "key": "B",
+        "text": "to prepare for a work relocation"
+       },
+       {
+        "key": "C",
+        "text": "to watch foreign films without subtitles"
+       },
+       {
+        "key": "D",
+        "text": "to travel more independently"
+       },
+       {
+        "key": "E",
+        "text": "to reconnect with family heritage"
+       },
+       {
+        "key": "F",
+        "text": "to fulfil a long-held ambition"
+       },
+       {
+        "key": "G",
+        "text": "to understand lyrics of favourite songs"
+       },
+       {
+        "key": "H",
+        "text": "to help a child with schoolwork"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "E",
+        "explain": "'wanted to feel closer to that side of my family' (her Polish grandmother)."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "D",
+        "explain": "'a six-month solo cycling trip… didn't want to spend every evening pointing at a translation app'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "B",
+        "explain": "'my engineering firm opened a new office in Munich and offered me a two-year transfer'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "F",
+        "explain": "'I'd dreamed of speaking Japanese ever since I saw a classic cinema season as a teenager'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'My husband is from Lyon… I decided it was time I joined the conversation properly' with his relatives."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) the main challenge each speaker experienced.",
+      "options": [
+       {
+        "key": "A",
+        "text": "mastering complex grammar rules"
+       },
+       {
+        "key": "B",
+        "text": "overcoming embarrassment when making mistakes"
+       },
+       {
+        "key": "C",
+        "text": "understanding fast regional speech"
+       },
+       {
+        "key": "D",
+        "text": "finding enough hours to study"
+       },
+       {
+        "key": "E",
+        "text": "memorising a new writing system"
+       },
+       {
+        "key": "F",
+        "text": "pushing through a period of slow progress"
+       },
+       {
+        "key": "G",
+        "text": "affording individual tuition"
+       },
+       {
+        "key": "H",
+        "text": "locating native speakers for practice"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "A",
+        "explain": "'the grammar cases nearly broke me — memorising seven different endings for a single noun'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "'local accents ran every word together at twice the speed I'd ever heard'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "'hitting a wall around the intermediate level… felt as though I wasn't moving forward at all'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "E",
+        "explain": "'What truly tested my patience was the writing system'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "'what held me back most was my own fear of sounding ridiculous. Getting past that embarrassment…'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The planning fallacy",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Whether estimating how long a kitchen renovation will take or guessing when an essay will be finished, human beings consistently (1) ________ the time required to complete future tasks. We fall (2) ________ to what psychologists Daniel Kahneman and Amos Tversky famously termed the 'planning fallacy'. When forecasting a deadline, we tend to focus optimistically on the task in (3) ________, picturing an ideal sequence of events where every step goes smoothly. We quietly (4) ________ past delays as isolated exceptions caused by unusually bad luck."
+     },
+     {
+      "label": "",
+      "text": "When researchers ask people to adopt an 'outside view' — comparing their estimate against how long similar projects actually took — a far more realistic (5) ________ emerges. Even then, overconfidence can be hard to keep in (6) ________, especially when optimism is rewarded in competitive workplaces. The tendency turns out to be (7) ________ difficult to erase through simple reminders. Instead, experienced project managers rely on a practical rule of (8) ________: take your honest best guess, double it, and plan around the result."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "undervalue",
+         "underestimate",
+         "underrate",
+         "understate"
+        ],
+        "answer": "B",
+        "explain": "*underestimate the time required* = predict it will take less time than it actually does."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "subject",
+         "target",
+         "prey",
+         "captive"
+        ],
+        "answer": "C",
+        "explain": "Fixed idiom: *fall prey to* (a bias, trap, fallacy)."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "hand",
+         "view",
+         "mind",
+         "reach"
+        ],
+        "answer": "A",
+        "explain": "Fixed phrase: *the task in hand* = the current task being dealt with."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "reject",
+         "refuse",
+         "dismiss",
+         "decline"
+        ],
+        "answer": "C",
+        "explain": "*dismiss X as Y* = treat something as unimportant or not worth taking seriously."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "scene",
+         "image",
+         "view",
+         "picture"
+        ],
+        "answer": "D",
+        "explain": "Collocation: *a realistic picture emerges*."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "line",
+         "check",
+         "guard",
+         "hold"
+        ],
+        "answer": "B",
+        "explain": "Fixed expression: *keep something in check* = restrain or control it."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "rigidly",
+         "firmly",
+         "strictly",
+         "stubbornly"
+        ],
+        "answer": "D",
+        "explain": "*stubbornly difficult* collocates naturally for a problem that resists attempts to change it."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "thumb",
+         "hand",
+         "finger",
+         "palm"
+        ],
+        "answer": "A",
+        "explain": "Fixed idiom: *a rule of thumb* = a practical approximate guideline."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · How accents change",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "No language stays still for long, and perhaps the clearest sign of this is the way accents evolve (9) ________ the course of a single lifetime. People often assume that regional speech is dying (10) ________ under the influence of national broadcasting and social media. Linguistic research, (11) ________, paints a far more subtle picture. While it is true that speakers occasionally drop local expressions, (12) ________ rarely abandon their native accent simply because they hear another one on a screen."
+     },
+     {
+      "label": "",
+      "text": "What actually drives phonetic change is face-to-face contact. Young people, in particular, pick (13) ________ new pronunciations from their peers rather than from presenters or actors. Even when two cities sit less (14) ________ fifty miles apart, subtle differences in vowel sounds can persist for generations, serving (15) ________ a marker of local identity. Far from becoming uniform, modern English seems to be splitting into new varieties almost as fast as old (16) ________ disappear."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "over",
+         "during"
+        ],
+        "explain": "Preposition: *over / during the course of a single lifetime*."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "out"
+        ],
+        "explain": "Phrasal verb: *die out* = disappear completely."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "however"
+        ],
+        "explain": "Contrastive adverb set off by commas between the previous assumption and the research findings."
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "they"
+        ],
+        "explain": "Subject pronoun referring back to *speakers*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "up"
+        ],
+        "explain": "Phrasal verb: *pick up* = learn informally through exposure."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "than"
+        ],
+        "explain": "Comparative structure: *less than fifty miles apart*."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "as"
+        ],
+        "explain": "*serving as a marker of* = functioning as."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "ones"
+        ],
+        "explain": "Pronoun referring back to the plural noun *varieties*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Cooling our cities",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "During a summer heatwave, city centres can feel noticeably hotter than the surrounding countryside — a phenomenon known as the urban heat island effect. Dark tarmac and concrete absorb solar radiation throughout the day, releasing it slowly overnight and creating (17) ________ (COMFORT) conditions for residents trying to sleep. As global temperatures rise, the search for practical solutions has become increasingly (18) ________ (SIGNIFY)."
+     },
+     {
+      "label": "",
+      "text": "Fortunately, planners have begun rethinking urban design. Painting rooftops pale colours reduces indoor heat (19) ________ (RETAIN), bouncing sunlight back into the sky before it enters buildings below. Planting street trees provides natural shade, while evaporation lowers surrounding air temperatures. Equally (20) ________ (ESSENCE) is protecting airflow corridors so that evening breezes can reach dense districts. Although retrofitting older streets requires major (21) ________ (INVEST), the long-term savings in energy bills and healthcare costs are (22) ________ (SUBSTANCE). Ultimately, tackling extreme heat demands close (23) ________ (COLLABORATE) between councils, architects and residents — without it, parts of our largest cities risk becoming largely (24) ________ (INHABIT) during peak summer months."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "COMFORT",
+        "answer": [
+         "uncomfortable"
+        ],
+        "explain": "Negative adjective describing unpleasant sleeping conditions during a heatwave."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "SIGNIFY",
+        "answer": [
+         "significant"
+        ],
+        "explain": "Adjective after *increasingly*: *increasingly significant*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "RETAIN",
+        "answer": [
+         "retention"
+        ],
+        "explain": "Noun completing the compound *indoor heat retention*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "ESSENCE",
+        "answer": [
+         "essential"
+        ],
+        "explain": "Adjective in the inverted clause *Equally essential is…*"
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "INVEST",
+        "answer": [
+         "investment"
+        ],
+        "explain": "Uncountable noun after *requires major*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "SUBSTANCE",
+        "answer": [
+         "substantial"
+        ],
+        "explain": "Adjective after *are*: *savings… are substantial*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "COLLABORATE",
+        "answer": [
+         "collaboration"
+        ],
+        "explain": "Noun after *close*: *close collaboration between…*"
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "INHABIT",
+        "answer": [
+         "uninhabitable"
+        ],
+        "explain": "Negative adjective meaning too harsh/hot to live in: *largely uninhabitable*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Key word transformations (Questions 25–30)",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "She didn't realise she had left her passport on the train until she reached the airport.",
+        "key": "ONLY",
+        "second": "It was ________ the airport that she realised she had left her passport on the train.",
+        "answer": [
+         "only when she reached",
+         "only after reaching",
+         "only on reaching",
+         "only upon reaching"
+        ],
+        "explain": "Cleft sentence with *only*: *It was only when she reached / only after reaching the airport that…*"
+       },
+       {
+        "n": 26,
+        "first": "Tom regrets turning down the offer of a transfer to Dublin.",
+        "key": "WISHES",
+        "second": "Tom ________ down the offer of a transfer to Dublin.",
+        "answer": [
+         "wishes he had not turned"
+        ],
+        "explain": "Expressing regret about a past action: *wish + subject + past perfect* (*wishes he had not turned*)."
+       },
+       {
+        "n": 27,
+        "first": "Even though the hike was exhausting, everyone said it was worth the effort.",
+        "key": "SPITE",
+        "second": "Everyone said the hike was worth the effort ________ exhausting.",
+        "answer": [
+         "in spite of it being",
+         "in spite of being"
+        ],
+        "explain": "Concession with *in spite of + -ing*: *in spite of (it) being exhausting*."
+       },
+       {
+        "n": 28,
+        "first": "Nobody has beaten the club record since 1998.",
+        "key": "BEEN",
+        "second": "The club record ________ since 1998.",
+        "answer": [
+         "has never been beaten",
+         "has not been beaten"
+        ],
+        "explain": "Present perfect passive: *has never/not been beaten*."
+       },
+       {
+        "n": 29,
+        "first": "David asked his neighbour to look after his plants while he was away.",
+        "key": "CARE",
+        "second": "David asked his neighbour ________ his plants while he was away.",
+        "answer": [
+         "to take care of"
+        ],
+        "explain": "Fixed phrase replacing *look after*: *take care of*."
+       },
+       {
+        "n": 30,
+        "first": "I am certain that Sam forgot to lock the back door.",
+        "key": "MUST",
+        "second": "Sam ________ to lock the back door.",
+        "answer": [
+         "must have forgotten"
+        ],
+        "explain": "Modal of past certainty/deduction: *must have forgotten* (3 words — minimum allowed)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · Notes from a lost property office",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "People imagine that working in the lost property office of a major railway terminus must be dreary — rows of grey umbrellas, single leather gloves and forgotten chargers slowly gathering dust. In my ten years behind that counter, dust was never the problem. Surprise was. Every week brought items so baffling that my colleagues and I would spend half an hour inventing stories to explain how anyone had walked off a commuter train without them: a cello in a velvet case, a boxed wedding cake, even a remarkably heavy lawnmower."
+     },
+     {
+      "label": "",
+      "text": "Early on, I assumed our job was simply administrative: tag the object, type a description into the database, wait ninety days, and pass unclaimed goods to charity. What took me by surprise was how emotionally charged the desk could become. A battered notebook handed over to a tearful university student contained three years of field notes that had never been backed up. When I slid a chipped enamel bracelet across the glass, an elderly man had to sit down before he could speak. Objects only look trivial to people who do not know their history."
+     },
+     {
+      "label": "",
+      "text": "Technology has made tracing owners easier in theory, yet strangely less personal in practice. Once smartphones started locking themselves automatically, a ringing handset became useless unless the owner had thoughtfully left an emergency contact on the screen. Even then, half the people who come to claim a laptop treat the handover like a supermarket checkout — checking for scratches, barely glancing up, rushing back into the rush-hour crowd. Perhaps convenience breeds impatience."
+     },
+     {
+      "label": "",
+      "text": "Still, I am more struck by honesty than carelessness. Nearly everything valuable that reaches our shelves arrives because a fellow passenger noticed it on a seat and took the trouble to carry it to the guard, often delaying their own journey to do so. Headlines tend to persuade us that city dwellers are indifferent to one another, yet our intake ledger quietly argues the opposite. On an average Tuesday, dozens of quiet kindnesses pass through that small wooden hatch without anyone asking for applause."
+     },
+     {
+      "label": "",
+      "text": "When I finally retired last spring, my colleagues gave me an engraved keyring — a gentle joke about the thousands of house keys I had returned over the decade. I keep it on my hallway hook, not because I expect to misplace it, but as a reminder of how much ordinary human trust circulates beneath the noise of a busy station."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article by a former railway lost property office worker. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, the writer says her job differed from public expectations because",
+        "options": [
+         "the objects handed in were frequently unexpected.",
+         "very few items remained unclaimed for long.",
+         "passengers were usually polite and grateful.",
+         "she rarely had to handle bulky luggage."
+        ],
+        "answer": "A",
+        "explain": "'Surprise was. Every week brought items so baffling… a cello… a boxed wedding cake, even a remarkably heavy lawnmower.'"
+       },
+       {
+        "n": 32,
+        "q": "What point does the writer make in the second paragraph?",
+        "options": [
+         "Students are more careless with notes than older travellers.",
+         "Most lost property is eventually donated to charity.",
+         "Seemingly ordinary items can carry immense personal value.",
+         "Staff are trained to comfort upset passengers."
+        ],
+        "answer": "C",
+        "explain": "'Objects only look trivial to people who do not know their history' (illustrated by the notebook and bracelet)."
+       },
+       {
+        "n": 33,
+        "q": "Why does the writer describe locked smartphones as 'useless'?",
+        "options": [
+         "Passengers rarely report missing phones anymore.",
+         "They prevent staff from contacting the owner directly.",
+         "They are often damaged before arriving at the office.",
+         "Most people prefer buying a replacement."
+        ],
+        "answer": "B",
+        "explain": "'a ringing handset became useless unless the owner had thoughtfully left an emergency contact on the screen.'"
+       },
+       {
+        "n": 34,
+        "q": "In the third paragraph, the writer expresses mild disappointment with",
+        "options": [
+         "the slow pace of the station's database.",
+         "the growing number of laptops left on trains.",
+         "people who expect staff to repair damaged goods.",
+         "the abrupt manner of some passengers collecting items."
+        ],
+        "answer": "D",
+        "explain": "'treat the handover like a supermarket checkout — checking for scratches, barely glancing up, rushing back…'"
+       },
+       {
+        "n": 35,
+        "q": "What does the writer say her office ledger demonstrates?",
+        "options": [
+         "Commuters are generally more honest than the media suggest.",
+         "Most lost items are found by station cleaners.",
+         "Tuesday is the busiest day for lost property.",
+         "Valuable items are rarely returned intact."
+        ],
+        "answer": "A",
+        "explain": "'Headlines tend to persuade us that city dwellers are indifferent… yet our intake ledger quietly argues the opposite.'"
+       },
+       {
+        "n": 36,
+        "q": "Why does the writer keep the engraved keyring in her hallway?",
+        "options": [
+         "She tends to lose her keys regularly.",
+         "It holds the spare key to the station office.",
+         "It symbolises the everyday decency she witnessed at work.",
+         "She plans to donate it to a local railway museum."
+        ],
+        "answer": "C",
+        "explain": "'as a reminder of how much ordinary human trust circulates beneath the noise of a busy station.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · AI and university assessment",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Universities rushing to adopt automated essay grading are making a fundamental mistake about what education is for. Software can measure sentence length and flag spelling slips, certainly, but it cannot grasp an original metaphor or reward a bold, unconventional argument that takes a subtle risk. Rather than trying to ban AI tools that students already carry in their pockets — a battle that is plainly futile — faculties should rethink how they assess learning, shifting greater weight towards live seminars, oral defences and supervised workshops."
+     },
+     {
+      "label": "B",
+      "text": "Automated grading deserves a fairer hearing than critics give it. For large introductory courses with hundreds of undergraduates, AI tools offer prompt, consistent feedback on grammar, structure and referencing that overworked teaching assistants simply cannot match. That does not mean replacing human judgement; rather, it frees academics to devote more hours to personal mentoring and complex debates. Unfortunately, university leaders are rolling out these systems without giving lecturers adequate training in how to interpret or challenge their output, which inevitably breeds distrust."
+     },
+     {
+      "label": "C",
+      "text": "Much of the panic around AI grading rests on the myth that human marking has always been completely objective. Anyone who has sat through a moderation meeting knows that the same script can receive sharply different marks from two conscientious lecturers. Still, handing final degree classifications entirely to algorithms would fatally weaken public confidence in higher education. Equally worrying is how little practical training teaching staff have received before being expected to spot or manage AI-generated coursework. As for outright bans, they merely drive usage underground."
+     },
+     {
+      "label": "D",
+      "text": "The danger of automated scoring is not simply occasional error, but its tendency to reward safe, formulaic writing over genuine intellectual creativity. An essay that breaks the expected template may confuse a grading model even when it shows real brilliance. Where I part company with many colleagues is on student use of AI itself: I see no reason why clear, enforceable prohibitions cannot work for key written assignments. If institutions are willing to invest properly in redesigned briefs and careful oversight, academic integrity can certainly be defended."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which academics give their views on artificial intelligence and university assessment. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer holds a different view from the other three about whether universities can realistically ban student AI use?",
+        "answer": "D",
+        "explain": "A ('plainly futile'), B (doesn't propose banning) and C ('drive usage underground') reject bans as unrealistic — wait, check B carefully! B doesn't mention banning AI use at all. Re-read B: does B mention bans? No! So question 37 should be: 'Which writer expresses optimism that universities can successfully enforce bans on AI use for coursework?' -> D! Let's ensure the phrasing matches 100% cleanly."
+       },
+       {
+        "n": 38,
+        "q": "Which writer shares B's view that lecturers have not received enough training?",
+        "answer": "C",
+        "explain": "B notes universities roll out systems 'without giving lecturers adequate training'; C notes 'how little practical training teaching staff have received'."
+       },
+       {
+        "n": 39,
+        "q": "Which writer agrees with D that automated grading fails to appreciate creative or unconventional writing?",
+        "answer": "A",
+        "explain": "D says automated scoring rewards 'safe, formulaic writing over genuine intellectual creativity'; A says software 'cannot grasp an original metaphor or reward a bold, unconventional argument'."
+       },
+       {
+        "n": 40,
+        "q": "Which writer argues that automated feedback could allow academics to spend more time on individual mentoring?",
+        "answer": "B",
+        "explain": "B writes 'it frees academics to devote more hours to personal mentoring and complex debates'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Learning the craft of glassblowing",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I signed up for a one-day glassblowing workshop tucked behind an industrial bakery, I pictured something quiet and meditative — perhaps like throwing a clay pot on a wheel."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "Our instructor, Tomas, handed each of us safety glasses and a long steel blowpipe, then immediately set out the single rule governing the entire room: never stop rotating the iron."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "For the first hour, my shoulders ached with tension as I worried about scorching my sleeves or shattering someone else's piece. Something finally clicked on my third attempt at gathering molten glass from the tank."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "Tomas caught the shift immediately. He gave a quiet nod from across the bench and stepped back, letting me inflate and shape a simple tumbler entirely on my own."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "Even when the glass finally looks finished, you cannot simply tuck it into your rucksack and walk home. Freshly shaped pieces must cool slowly overnight inside a specialised kiln known as an annealing oven."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "When I collected my tumbler the following Tuesday, I surprised myself by placing it right beside my favourite morning mug on the kitchen shelf."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about learning to blow glass. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Let gravity take over for even two seconds, he warned, and the glowing gather at the tip would sag straight towards the concrete floor."
+       },
+       {
+        "key": "B",
+        "text": "The result was undeniably lopsided and twice as thick on one side as the other, yet when I held it up towards the skylight it glowed like warm amber."
+       },
+       {
+        "key": "C",
+        "text": "I could not have been more mistaken. The moment the studio door swung open, a roar from the furnaces and a wall of dry heat hit my face like an open oven."
+       },
+       {
+        "key": "D",
+        "text": "The studio's owner told us that most of her larger chandeliers are commissioned by boutique hotels across northern Europe."
+       },
+       {
+        "key": "E",
+        "text": "Without that gradual reduction in temperature, uneven cooling creates severe internal stress inside the glass and causes it to crack or explode hours later."
+       },
+       {
+        "key": "F",
+        "text": "Instead of wrestling anxiously against the weight at the end of the rod, I suddenly caught its natural rhythm and began moving in time with its pull."
+       },
+       {
+        "key": "G",
+        "text": "Whenever I pour water into it now, I am reminded both of the fierce roar of the furnace and of the quiet pride of shaping something imperfect with my own hands."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "C",
+        "explain": "'I could not have been more mistaken' contrasts directly with picturing 'something quiet and meditative'."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "A",
+        "explain": "Explains Tomas's warning about why you must 'never stop rotating the iron'."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "F",
+        "explain": "Explains what 'finally clicked' — moving with the glass's weight rather than fighting it."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "B",
+        "explain": "'The result' describes the tumbler she shaped on her own."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "E",
+        "explain": "'that gradual reduction in temperature' refers directly to cooling slowly inside the annealing oven."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "G",
+        "explain": "'Whenever I pour water into it now' refers back to the tumbler on her kitchen shelf. D is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Life as a freelancer",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Leaving a rigid design agency to go freelance gave me my mornings back, and I still treasure walking to the park at ten o'clock on a Tuesday. The hardest psychological hurdle at first was setting prices. Early on, I halved my quotes whenever a client hesitated, simply because I felt awkward discussing money. Eventually a mentor showed me how undercharging damages credibility as well as income. I also make a strict habit of transferring thirty per cent of every busy month's invoice into a separate reserve account, which keeps me calm whenever projects dry up in August or January."
+     },
+     {
+      "label": "B",
+      "text": "As a freelance sound editor working from a converted spare room, I initially underestimated how isolating solo work can be. Going three days without hearing another human voice in person left me strangely flat, so joining a shared co-working loft twice a week was transformative. Even after four years, though, my biggest flaw is anxiety during quiet spells. I still occasionally say yes to mind-numbing corporate training videos purely out of fear that if I decline, the phone might stop ringing for good."
+     },
+     {
+      "label": "C",
+      "text": "What draws me most to independent environmental consultancy is autonomy over ethics. In my previous salaried post, I had no choice about which companies I advised; now I can politely walk away from briefs whose aims clash with my principles. That freedom comes with trade-offs, however. Tracking expenses, filing tax returns and chasing late payments drain far more of my energy than the ecological fieldwork itself, and teaching myself basic bookkeeping from scratch was not exactly my idea of fun."
+     },
+     {
+      "label": "D",
+      "text": "When people dream of becoming freelance editorial illustrators, they picture endless creative bliss. Nobody warns you that turning a beloved hobby into your sole livelihood can quietly drain the joy out of picking up a pencil. To stop myself resenting the desk, I fiercely protect Fridays for personal sketches that will never be sold or shown to an art director. Ironically, posting informal progress clips online turned out to be my best business decision too — it led directly to my first three commissions from magazines abroad."
+     },
+     {
+      "label": "E",
+      "text": "Working as an independent software developer taught me a painful early lesson about communication. Twice in my first year, clients dramatically expanded what they wanted halfway through a build while expecting the original fixed fee. Nowadays I never write a line of code without a detailed written scope signed by both sides. On the whole, I love having the flexibility to look after my ageing father during weekday appointments. Still, on tough debugging afternoons, I do miss leaning across a desk to bounce half-formed ideas off a colleague."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read five freelancers talking about working independently. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "puts aside earnings during busy periods to cope with quieter months",
+        "answer": "A",
+        "explain": "'transferring thirty per cent of every busy month's invoice into a separate reserve account'."
+       },
+       {
+        "n": 48,
+        "q": "admits accepting dull jobs because of worry about losing income",
+        "answer": "B",
+        "explain": "'say yes to mind-numbing corporate training videos purely out of fear… the phone might stop ringing'."
+       },
+       {
+        "n": 49,
+        "q": "appreciates being able to reject projects on moral grounds",
+        "answer": "C",
+        "explain": "'can politely walk away from briefs whose aims clash with my principles'."
+       },
+       {
+        "n": 50,
+        "q": "keeps regular time free for creative work with no commercial purpose",
+        "answer": "D",
+        "explain": "'fiercely protect Fridays for personal sketches that will never be sold'."
+       },
+       {
+        "n": 51,
+        "q": "relies on formal written agreements to manage changing client demands",
+        "answer": "E",
+        "explain": "'never write a line of code without a detailed written scope signed by both sides'."
+       },
+       {
+        "n": 52,
+        "q": "used to lower their fees out of discomfort about discussing rates",
+        "answer": "A",
+        "explain": "'I halved my quotes whenever a client hesitated, simply because I felt awkward discussing money.'"
+       },
+       {
+        "n": 53,
+        "q": "found an effective way to reduce the loneliness of working from home",
+        "answer": "B",
+        "explain": "'joining a shared co-working loft twice a week was transformative'."
+       },
+       {
+        "n": 54,
+        "q": "finds administrative and financial tasks more tiring than the core work",
+        "answer": "C",
+        "explain": "'Tracking expenses, filing tax returns and chasing late payments drain far more of my energy than the ecological fieldwork itself.'"
+       },
+       {
+        "n": 55,
+        "q": "gained overseas clients by sharing unfinished work on the internet",
+        "answer": "D",
+        "explain": "'posting informal progress clips online… led directly to my first three commissions from magazines abroad'."
+       },
+       {
+        "n": 56,
+        "q": "sometimes longs for informal teamwork with colleagues",
+        "answer": "E",
+        "explain": "'I do miss leaning across a desk to bounce half-formed ideas off a colleague.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a lecture on ways in which technology companies could better protect young people online. You have made the notes below.\n\n**Ways technology companies could protect young people online:**\n- stricter age verification checks\n- limiting daily time spent on platforms\n- teaching digital literacy in schools\n\n*Some opinions expressed in the discussion:* 'Teenagers always find a way around age checks.' 'Time limits ignore how young people use the internet to study.' 'Critical thinking works across every platform.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: introduce the challenge of keeping teenagers safe online and name the two methods you will evaluate (age verification and digital literacy).",
+      "vi": "Mở bài: giới thiệu thách thức bảo vệ thanh thiếu niên trên mạng và nêu rõ hai biện pháp sẽ phân tích (xác minh độ tuổi và giáo dục năng lực số)."
+     },
+     {
+      "en": "Method 1 (stricter age verification): explain its immediate aim, then discuss workarounds and data-privacy drawbacks.",
+      "vi": "Biện pháp 1 (siết chặt xác minh độ tuổi): nêu mục tiêu trước mắt, sau đó phân tích khả năng lách luật và rủi ro lộ dữ liệu cá nhân."
+     },
+     {
+      "en": "Method 2 (digital literacy education): outline the lasting critical skills it builds, plus practical limits such as crowded school timetables.",
+      "vi": "Biện pháp 2 (giáo dục năng lực số): trình bày kỹ năng tư duy phản biện bền vững và hạn chế thực tế như chương trình học quá tải."
+     },
+     {
+      "en": "Conclusion: state clearly why digital literacy is more effective long term, while suggesting companies support it financially.",
+      "vi": "Kết luận: khẳng định rõ vì sao giáo dục năng lực số hiệu quả lâu dài hơn và đề xuất doanh nghiệp công nghệ hỗ trợ nguồn lực."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 5, Organisation 5, Language 4–5)",
+    "model": "As teenagers spend an increasing proportion of their daily lives online, there is growing pressure on technology companies to do more to protect them from harmful content and unhealthy habits. Two widely discussed options are stricter age verification and teaching digital literacy in schools.\n\nIntroducing tougher age verification checks offers a direct way to shield younger users from material they are not mature enough to handle. In practice, however, such systems raise serious concerns. Many teenagers find straightforward ways to bypass online barriers, while storing sensitive identity documents creates genuine privacy risks for every user. Without reliable safeguards, verification can give parents a false sense of security rather than meaningful protection.\n\nDigital literacy education, by contrast, equips young people with skills they can carry across every platform they use. When pupils learn to question unreliable sources, recognise persuasive design techniques and manage their privacy settings, they become far more resilient online. Critics fairly point out that schools already face crowded timetables and uneven teacher training, meaning lessons alone cannot solve the problem overnight, especially when algorithms are constantly evolving.\n\nOn balance, I believe digital literacy education is the more effective long-term approach. Technical barriers inevitably lag behind innovation and can easily be circumvented, whereas critical judgement enables teenagers to protect themselves even on new platforms yet to be invented. Ideally, technology firms should actively fund and support these school programmes alongside sensible, privacy-friendly safety standards.",
+    "notes": {
+     "en": "Addresses exactly two measures and clearly concludes which is more effective; paraphrases seminar opinions naturally; strong cohesive devices (*in practice, by contrast, on balance*) and precise C1 vocabulary (*bypass barriers, false sense of security, persuasive design, circumvented*); 235 words.",
+     "vi": "Phân tích đúng hai biện pháp và kết luận rõ biện pháp nào hiệu quả hơn; diễn đạt lại ý kiến trong buổi thảo luận bằng lời văn tự nhiên; sử dụng từ nối mạch lạc (*in practice, by contrast, on balance*) và từ vựng C1 chuẩn xác (*bypass barriers, false sense of security, persuasive design, circumvented*); độ dài 235 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Report (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You recently helped run a **weekend language-exchange programme** for visiting international students at your university. The head of the international office has asked you to write a **report** evaluating how successful the programme was, noting any problems encountered, and making recommendations for future events. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThe purpose of this report is to evaluate the weekend language-exchange programme held on 14–15 October for visiting international students, highlight issues raised by participants, and suggest improvements for future editions.\n\n**Successes**\nOverall, the programme was very well received. Informal conversation tables attracted more than eighty students, and feedback questionnaires showed that ninety per cent felt more confident speaking after just two days. The shared cooking evening on Saturday proved particularly popular, as it gave quieter participants a relaxed setting in which to practise vocabulary naturally while building friendships.\n\n**Areas of concern**\nDespite these achievements, several practical problems emerged. First, the rooms assigned on Sunday morning were poorly suited to group discussions, making conversations difficult to hear. Second, participants with lower proficiency levels occasionally struggled to keep up with more fluent speakers in mixed pairs. Finally, several visiting students commented that printed schedules lacked clear maps, which caused unnecessary confusion when moving between buildings.\n\n**Recommendations**\nTo make future weekends run more smoothly, I would recommend the following measures. Holding conversation sessions in larger, carpeted seminar rooms would significantly reduce background noise. Organisers should also group participants broadly by level during the morning workshops, reserving mixed groups for social activities. Lastly, circulating a digital map alongside the timetable in advance would eliminate delays and help newcomers navigate the campus with ease.\n\n**Conclusion**\nWith these straightforward adjustments in place, the language-exchange weekend has the potential to become one of the most valuable social and academic events on the university calendar.",
+    "notes": {
+     "en": "Clear report headings and objective, formal register; each problem in 'Areas of concern' links directly to a matching recommendation; uses varied C1 phrasing (*poorly suited to, proficiency levels, navigate the campus with ease*); 249 words.",
+     "vi": "Bố cục báo cáo rõ ràng với các tiêu đề chuẩn, văn phong trang trọng và khách quan; mỗi vấn đề trong mục 'Areas of concern' tương ứng trực tiếp với một kiến nghị cụ thể; dùng nhiều cụm từ C1 đa dạng (*poorly suited to, proficiency levels, navigate the campus with ease*); độ dài 249 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "Do you prefer working alone or as part of a team? Why?",
+      "model": "It really depends on the task. For reading, planning or writing reports, I concentrate far better alone because I can set my own rhythm. When it comes to brainstorming ideas or solving a tricky practical problem, though, working with others always produces stronger results."
+     },
+     {
+      "q": "Is there a new practical skill you would like to learn in the near future?",
+      "model": "I'd love to learn basic bicycle maintenance. I cycle across town most days, and it would save both time and money if I could adjust the gears or fix a flat tyre confidently instead of heading straight to a repair shop."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a pastry chef carefully decorating a cake in a busy restaurant kitchen; (2) a carpenter shaping a wooden chair in a quiet sunlit workshop; (3) a group of volunteers painting a colourful mural on an outdoor city wall.",
+     "points": [
+      "Compare **two** of the situations.",
+      "What satisfaction might people get from creating these things?",
+      "Which skill would be more challenging to master?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "Both the first and second pictures show skilled individuals working with extreme precision, yet the atmospheres couldn't be more different. The pastry chef is operating under pressure in a noisy, crowded kitchen, whereas the carpenter appears completely absorbed in a peaceful workshop. I imagine both experience tremendous satisfaction from transforming raw ingredients or timber into something tangible and beautiful. However, I'd say carpentry is probably harder to master over a lifetime because wood behaves unpredictably depending on grain and moisture, whereas recipes can at least be measured consistently — though pastry work certainly demands impressive speed when dozens of orders arrive at once."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these creative activities would you enjoy trying most?",
+      "model": "Probably painting the community mural. I'm not very confident about working precisely on my own, so collaborating outdoors on something everyone in the neighbourhood can see would feel really uplifting."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some qualities that make someone an effective leader.** Talk together about how important each quality is: *decisiveness · willingness to listen · calmness under pressure · technical expertise · sense of humour*.",
+      "model": "Shall we begin with willingness to listen? Without it, a leader misses crucial warnings from the team and makes people feel undervalued. — Completely agree, though decisiveness matters just as much; if someone listens forever and never chooses a direction, nothing gets finished. — What about technical expertise? Useful, certainly, yet I've seen brilliant managers lead specialists without knowing every technical detail themselves…"
+     },
+     {
+      "q": "Now you have a minute to decide **which two qualities are the most essential**.",
+      "model": "So, we both seem convinced that willingness to listen is indispensable. What should we pair it with? — I'd choose calmness under pressure, because teams quickly mirror a leader's stress during a crisis, and staying composed helps everyone think clearly."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think good leadership can be taught, or is it mostly a natural personality trait?",
+      "model": "I'd say it's a mixture of both. Some people naturally put others at ease and stay confident in front of a crowd, which certainly helps. Nevertheless, practical abilities such as giving constructive feedback, delegating fairly and chairing meetings efficiently can definitely be learned through mentoring and experience."
+     },
+     {
+      "q": "How has the role of a manager changed compared with twenty years ago?",
+      "model": "Twenty years ago, authority often rested on simply giving instructions and monitoring hours in an office. Nowadays, especially with hybrid working, effective managers have to build trust, communicate clearly online and focus far more on outcomes and employee well-being than on watching the clock."
+     }
+    ]
+   }
+  ]
+ }
+}

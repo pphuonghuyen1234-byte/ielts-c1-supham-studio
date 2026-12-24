@@ -1,0 +1,834 @@
+{
+ "id": "ielts-listening-07",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 07",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a community craft centre to book an evening course.",
+    "script": [
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Good afternoon, Alderwood Craft Centre, Mark speaking. How can I help?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hi Mark. I'd like to sign up for one of your evening classes, please."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Certainly. Let me open the booking form and take your details first. What's your full name?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hannah Bramwell. That's B, R, A, M, W, E, double L."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Thank you. And your current address?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "I've just moved from Elm Street last month, so I'm now at 14 Chestnut Road. That's C, H, E, S, T, N, U, T."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Got it, 14 Chestnut Road. Now, which class were you interested in?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "I'd love to try Furniture Restoration, if there's still space."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Let me check… Oh, I'm sorry, that one filled up yesterday. We still have two places left on Beginners' Woodcarving, though, if that appeals to you."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Woodcarving? Yes, that sounds really interesting. I'll go for that one."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Great choice. Just to make sure the timing works for you — the intermediate group meets on Wednesdays, while the beginners' class runs on Thursday evenings from seven until nine."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Thursday is actually better for me than Wednesday, so that's ideal."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Lovely. The new six-week term was supposed to begin on 9 October, but because of some building work we've pushed it back a week, so your first session is on 16 October."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "OK, 16 October. And how much does the course cost?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "The basic tuition is £80, plus £15 to cover all the blocks of limewood you'll need, so £95 altogether."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "£95 including the wood — that's very reasonable."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "When you arrive, don't go up to Studio 2 where we used to hold it. We've moved the class downstairs to Studio 4 so it's easier to carry timber in."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Studio 4, right. Do I need to buy any tools before I come?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "No, we lend out all the chisels and safety glasses. The only thing we ask you to bring is an apron, because wood shavings get everywhere."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "That makes sense. And who's teaching the group?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Our senior instructor, Mr Galloway. That's G, A, double L, O, W, A, Y."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Thanks. One last thing — can I park at the centre?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Our own courtyard is just for deliveries, and please don't use the supermarket across the road because they lock the gates at eight. There's a free public car park just behind the library, two minutes' walk away."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Brilliant. Thanks for all your help, Mark."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Alderwood Craft Centre — Course Booking",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Hannah ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "Hannah spells her surname: 'B, R, A, M, W, E, double L.'"
+       },
+       {
+        "n": 2,
+        "q": "Address: 14 ________ Road",
+        "answer": [
+         "Chestnut"
+        ],
+        "explain": "She moved from Elm Street to '14 Chestnut Road', spelling out Chestnut."
+       },
+       {
+        "n": 3,
+        "q": "Course chosen: Beginners' ________",
+        "answer": [
+         "Woodcarving"
+        ],
+        "explain": "Furniture Restoration is full, so she chooses 'Beginners' Woodcarving'."
+       },
+       {
+        "n": 4,
+        "q": "Day of class: ________ evening",
+        "answer": [
+         "Thursday"
+        ],
+        "explain": "'the beginners' class runs on Thursday evenings'. Wednesday is for the intermediate group."
+       },
+       {
+        "n": 5,
+        "q": "Start date: ________ October",
+        "answer": [
+         "16"
+        ],
+        "explain": "The original date (9 October) was pushed back a week, so the first session is '16 October'."
+       },
+       {
+        "n": 6,
+        "q": "Total cost (including materials): £________",
+        "answer": [
+         "95"
+        ],
+        "explain": "Tuition is £80 plus £15 for wood, making '£95 altogether'."
+       },
+       {
+        "n": 7,
+        "q": "Location: Studio ________",
+        "answer": [
+         "4"
+        ],
+        "explain": "The class moved from Studio 2 to 'Studio 4' downstairs."
+       },
+       {
+        "n": 8,
+        "q": "Item to bring: an ________",
+        "answer": [
+         "apron"
+        ],
+        "explain": "Tools and safety glasses are provided; students must bring 'an apron'."
+       },
+       {
+        "n": 9,
+        "q": "Instructor: Mr ________",
+        "answer": [
+         "Galloway"
+        ],
+        "explain": "Mark spells the instructor's name: 'G, A, double L, O, W, A, Y.'"
+       },
+       {
+        "n": 10,
+        "q": "Free parking available behind the ________",
+        "answer": [
+         "library"
+        ],
+        "explain": "There is a free public car park 'just behind the library'. The supermarket car park locks at eight."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A guide welcomes visitors to an evening open session at Redbrook Observatory.",
+    "script": [
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Good evening, everyone, and welcome to Redbrook Observatory. My name's Helen, and I'm one of the volunteer guides here tonight. Before you head out to look at the sky, let me give you a quick introduction to the site."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "People often think the observatory was built here because it's close to the city university, though in fact the university didn't take it over until the 1970s. There's also a taller hill three miles to the north, which looks more dramatic, but it's far too windy for delicate instruments. The real reason the founders chose this valley in 1924 was the dark sky — there were no large towns nearby, so artificial light was minimal."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Now, looking up right now, I know it seems rather overcast. Don't worry, though: the latest weather forecast says those clouds will break up by about nine o'clock, giving us clear viewing for the rest of the evening. The wind is calm, so there's no danger of having to close the dome, and no rain is expected until tomorrow morning."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "A couple of safety and comfort rules while you're walking around. You're welcome to take hot drinks from the café out onto the viewing terrace, and the metal railings round the dome are completely safe to lean on. What we do ask is that you keep your mobile phone screens dimmed or switched off outside. Bright white light ruins everyone's night vision, and it takes twenty minutes for your eyes to adjust again."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Inside the main dome, you'll see our historic 1924 telescope. The original glass mirror was carefully cleaned last year and still works wonderfully. The dome's turning motor is quite old and due to be replaced next summer, but our big news is that last month our technicians fitted a modern digital camera onto the telescope, allowing us to project live images of distant galaxies onto a large wall screen."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Also, you don't need to buy a star chart tonight because we've printed free sky guides for everyone. Our winter astronomy course is unfortunately already full, though you can put your name on a waiting list. What I really recommend you do before you head home is stop by the entrance hallway to see our meteorite cabinet — there's a small iron fragment mounted outside the glass that you're actually allowed to hold."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Now let me tell you what's happening in each part of the site tonight. First, outside on the South Lawn, our volunteers have set up six smaller portable telescopes. They're already aimed at the Moon and Jupiter, so you can step straight up and have a look without waiting in a long queue."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Second, in the Lecture Room. Normally we show a short 3D space film in there, though the projector is out of service this week. Instead, at half past eight, Dr Patel will be giving a twenty-minute talk on how stars are born."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Next is the Old Library. People sometimes assume it's a bookshop where you can buy astronomy books, though we don't actually have a shop here. Instead, the library displays our collection of historic instruments — brass sextants, nineteenth-century lenses, and early mechanical star clocks."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "If you get chilly, the Courtyard Café will stay open until ten thirty, serving hot soup, toasted sandwiches, and plenty of tea and hot chocolate."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Finally, upstairs in the Control Gallery, one of our postgraduate researchers, Samira, is on duty all evening. She's not giving a formal presentation, she's just there to chat and answer any questions you have about how modern astronomers collect data. Right, enjoy your evening!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was Redbrook Observatory originally built in this location?",
+        "options": [
+         "It was close to a university campus.",
+         "It sat on the highest hill in the area.",
+         "The surrounding area had very little artificial light."
+        ],
+        "answer": "C",
+        "explain": "'The real reason the founders chose this valley in 1924 was the dark sky — there were no large towns nearby, so artificial light was minimal.' The university took over later, and the higher hill was too windy."
+       },
+       {
+        "n": 12,
+        "q": "What does Helen say about tonight's weather forecast?",
+        "options": [
+         "Clouds should clear later in the evening.",
+         "Strong winds may force the dome to close.",
+         "Rain is expected around midnight."
+        ],
+        "answer": "A",
+        "explain": "'the latest weather forecast says those clouds will break up by about nine o'clock'. The wind is calm and no rain is due until tomorrow morning."
+       },
+       {
+        "n": 13,
+        "q": "Visitors are asked NOT to",
+        "options": [
+         "bring warm drinks onto the terrace.",
+         "use bright phone screens outside.",
+         "lean on the railings around the dome."
+        ],
+        "answer": "B",
+        "explain": "'keep your mobile phone screens dimmed or switched off outside. Bright white light ruins everyone's night vision'. Hot drinks on the terrace and leaning on the railings are both permitted."
+       },
+       {
+        "n": 14,
+        "q": "What recent improvement has been made to the main telescope?",
+        "options": [
+         "A new digital camera has been fitted.",
+         "Its glass mirror has been replaced.",
+         "A faster motor has been added to the dome."
+        ],
+        "answer": "A",
+        "explain": "'last month our technicians fitted a modern digital camera onto the telescope'. The mirror was only cleaned, and the dome motor will be replaced next summer."
+       },
+       {
+        "n": 15,
+        "q": "What does Helen recommend visitors do before leaving tonight?",
+        "options": [
+         "enrol on the winter astronomy course",
+         "buy a star chart from reception",
+         "visit the meteorite display in the hallway"
+        ],
+        "answer": "C",
+        "explain": "'What I really recommend you do before you head home is stop by the entrance hallway to see our meteorite cabinet'. The sky guides are free and the winter course is full."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What can visitors do at each of the following areas of the observatory? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "listen to a short talk"
+       },
+       {
+        "key": "B",
+        "text": "watch a 3D film"
+       },
+       {
+        "key": "C",
+        "text": "see historic instruments"
+       },
+       {
+        "key": "D",
+        "text": "ask a researcher questions"
+       },
+       {
+        "key": "E",
+        "text": "buy astronomy books"
+       },
+       {
+        "key": "F",
+        "text": "get hot food and drinks"
+       },
+       {
+        "key": "G",
+        "text": "use portable telescopes"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "South Lawn",
+        "answer": "G",
+        "explain": "'outside on the South Lawn, our volunteers have set up six smaller portable telescopes'."
+       },
+       {
+        "n": 17,
+        "q": "Lecture Room",
+        "answer": "A",
+        "explain": "'Dr Patel will be giving a twenty-minute talk on how stars are born.' The 3D film projector is out of service."
+       },
+       {
+        "n": 18,
+        "q": "Old Library",
+        "answer": "C",
+        "explain": "'the library displays our collection of historic instruments'. It does not sell books."
+       },
+       {
+        "n": 19,
+        "q": "Courtyard Café",
+        "answer": "F",
+        "explain": "The café serves 'hot soup, toasted sandwiches, and plenty of tea and hot chocolate'."
+       },
+       {
+        "n": 20,
+        "q": "Control Gallery",
+        "answer": "D",
+        "explain": "Postgraduate researcher Samira is there 'to chat and answer any questions you have'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two undergraduate students, Maya and Ben, discuss a pilot study they carried out on food labels in their university canteen.",
+    "script": [
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "So, Ben, let's review how our pilot study in the canteen went yesterday before we launch the full survey next week."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Good idea. Honestly, I was relieved the canteen manager was so supportive — she even set up a table for us near the tills."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Yes, that helped a lot. Still, getting students to stop during the lunch rush was much harder than I expected. We wanted forty completed forms and only got eighteen."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "True. At least entering eighteen forms into the spreadsheet only took twenty minutes. And I'm glad we checked the printing carefully beforehand — there wasn't a single spelling mistake."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "No, the printing was fine, though we did have an issue with the one-to-five rating scale. Several people ticked one thinking it meant 'very healthy', instead of five."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Right, I noticed that too. We'll definitely have to fix that before next week."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Still, even with eighteen responses, there were some interesting patterns. Did anything surprise you in the results?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Well, I thought first-year students might read labels more carefully than older ones, but there was basically no difference between year groups. What I didn't expect was that people paid far more attention to the red and green traffic-light colours on bottled drinks than on the hot main meals."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Me neither! I also thought everyone would ignore the calorie numbers, yet quite a few students checked them on snacks."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "And what about the star-rating labels we tested on the sandwiches? They didn't seem to change what people bought at all."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "I think I know why. The labels were printed clearly enough, and nobody questioned who created the system, but people didn't know whether four stars meant healthy compared with all foods, or just compared with other sandwiches. Without that context, the stars didn't mean much."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "That makes complete sense. So, what should we change for the main study? Should we add more food items, or collect data at dinner time instead?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Stick with the same four items at lunchtime — the canteen's too quiet in the evening anyway. The real problem was catching people as they walked out with trays. What if we put a QR code on the trays so students can do the survey on their phones while they eat?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Oh, moving it online like that is brilliant. They've got ten minutes sitting at a table anyway. Now, looking ahead to writing the report, how are you feeling about it?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Pretty good, actually. I've already drafted most of the background reading, and we have plenty of material for the limitations section after yesterday."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Yeah, the background and limitations look straightforward. It's explaining the statistical tests that makes me nervous — I always mix up which test to name."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Don't worry, we can go through the stats together. Let's check each section of our project plan now so we don't miss anything."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "OK. First, the literature review. Do you think it's too long?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "The length is fine, actually. My worry is that most of our sources are ten or fifteen years old. We really need to add some studies from the last two or three years."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Good point. Next, the questionnaire wording. Since people got confused by the one-to-five scale, we have to rewrite the instructions at the top so it's crystal clear."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Definitely. Then there's the results summary. At the moment we've planned a big table of percentages, which looks a bit dull."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Why not include a bar chart instead? That would show the difference between drinks and meals at a glance."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Great idea. Lastly, our budget plan for printing the QR stickers and buying prize-draw vouchers. I think the numbers are accurate."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "They look fine to me too, though Dr Evans asked to approve any spending over twenty pounds, so let's check it with him before we order anything."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Agreed. I'll email him this afternoon."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did Maya and Ben experience during their pilot study?",
+        "options": [
+         "Fewer students took part than they had hoped.",
+         "The canteen manager was unhelpful.",
+         "Some participants misunderstood the rating scale.",
+         "Entering the data took a long time.",
+         "There were printing errors on the forms."
+        ],
+        "answer": [
+         "A",
+         "C"
+        ],
+        "explain": "They wanted 40 forms and only got 18 (A), and several people thought 1 meant 'very healthy' instead of 5 (C). The manager was supportive, data entry took 20 minutes, and there were no spelling mistakes."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Ben about the pilot results?",
+        "options": [
+         "First-year students read labels more carefully than older students.",
+         "Colour-coded labels affected drink choices more than hot meals.",
+         "Most students ignored the calorie figures on snacks."
+        ],
+        "answer": "B",
+        "explain": "Ben says 'What I didn't expect was that people paid far more attention to the red and green traffic-light colours on bottled drinks than on the hot main meals.'"
+       },
+       {
+        "n": 24,
+        "q": "Why does Maya think the star-rating labels were ineffective?",
+        "options": [
+         "The labels were too small to notice.",
+         "Students distrusted the organisation behind them.",
+         "It was unclear what the stars were comparing."
+        ],
+        "answer": "C",
+        "explain": "'people didn't know whether four stars meant healthy compared with all foods, or just compared with other sandwiches'."
+       },
+       {
+        "n": 25,
+        "q": "What do the students decide to change for the main study?",
+        "options": [
+         "Increase the range of food items tested.",
+         "Collect responses through an online survey.",
+         "Carry out the survey at dinner time instead."
+        ],
+        "answer": "B",
+        "explain": "They decide to put a QR code on trays 'so students can do the survey on their phones while they eat', keeping the same four items and lunchtime."
+       },
+       {
+        "n": 26,
+        "q": "Which part of the written report is Ben worried about?",
+        "options": [
+         "explaining the statistical tests",
+         "summarising previous research",
+         "discussing the study's limitations"
+        ],
+        "answer": "A",
+        "explain": "'It's explaining the statistical tests that makes me nervous'. He says the background and limitations look straightforward."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What action do the students agree to take on each section of their project? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "shorten the text"
+       },
+       {
+        "key": "B",
+        "text": "check it with their tutor"
+       },
+       {
+        "key": "C",
+        "text": "add more recent sources"
+       },
+       {
+        "key": "D",
+        "text": "include a bar chart"
+       },
+       {
+        "key": "E",
+        "text": "rewrite the instructions"
+       },
+       {
+        "key": "F",
+        "text": "leave it as it is"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Literature review",
+        "answer": "C",
+        "explain": "'most of our sources are ten or fifteen years old. We really need to add some studies from the last two or three years.'"
+       },
+       {
+        "n": 28,
+        "q": "Questionnaire wording",
+        "answer": "E",
+        "explain": "'we have to rewrite the instructions at the top so it's crystal clear'."
+       },
+       {
+        "n": 29,
+        "q": "Results summary",
+        "answer": "D",
+        "explain": "'Why not include a bar chart instead? That would show the difference between drinks and meals at a glance.'"
+       },
+       {
+        "n": 30,
+        "q": "Budget plan",
+        "answer": "B",
+        "explain": "'Dr Evans asked to approve any spending over twenty pounds, so let's check it with him before we order anything.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "An environmental science lecture about the harvesting and modern uses of cork.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Good morning, everyone. Today we're going to look at a remarkable natural material that has been used for thousands of years, yet is finding brand-new applications in modern engineering: cork."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "First, where does it come from? Cork is harvested from the outer bark of the cork oak, Quercus suber, an evergreen tree native to the western Mediterranean. Although cork oaks grow in Spain, Italy and North Africa as well, more than half of the global supply comes from Portugal, where vast woodland pastures called montados have been carefully managed for generations."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Unlike timber, producing cork does not require cutting down any trees, though farmers certainly have to be patient. A young cork oak cannot undergo its first harvest until it is around twenty-five years old. Even then, the first stripping produces rough material that is only good for grinding into granules; high-quality sheets only appear on the third stripping, nearly twenty years later."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Importantly, removing the cork does not kill or damage the living tree. Instead, the oak simply grows a fresh layer over the following nine years, at which point it is ready to be stripped again. A single healthy tree can be harvested fifteen or sixteen times over a lifespan of two centuries."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Despite advances in forestry machinery, this work cannot be mechanised. Because a machine blade would easily cut too deep into the delicate inner trunk, skilled workers still strip the bark by hand using a narrow, curved axe. It takes years of training to feel the exact pressure needed so the tree isn't wounded."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "From an environmental point of view, this tradition has an unexpected benefit. As a stripped cork oak regenerates its outer layer, it works harder biologically and absorbs up to five times more carbon from the atmosphere than an unharvested tree. In addition, the open cork oak forests support rare wildlife, including the Iberian lynx and several endangered birds of prey."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "So why does cork have such unusual physical properties? If you look at a thin slice through a microscope, its structure resembles a tiny honeycomb, made up of millions of sealed, five- or six-sided cells full of air. In fact, nearly ninety per cent of a piece of cork is just trapped gas, which makes it light, waterproof and flexible."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "For centuries, of course, its most famous application has been as a stopper for wine bottles. Even though plastic stoppers and metal screw caps have taken part of the market over the past thirty years, natural cork remains the preferred choice for fine wines because it allows tiny, controlled amounts of oxygen to interact with the liquid."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "And when bottle makers punch round stoppers out of cork sheets, around three-quarters of the sheet is left behind as offcuts. Nothing goes to waste, however. In construction, crushed cork is heated and pressed into solid boards for insulation against both street noise and winter cold, without needing synthetic glues."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Finally, one application might surprise you. Because cork chars slowly rather than burning quickly, aerospace engineers attach lightweight cork panels to the outside of rockets to shield sensitive instruments from intense heat and vibration during launch. Next week, we'll examine another sustainable forest product: natural rubber."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Cork: harvesting and modern uses",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Cork comes from the outer ________ of the cork oak tree.",
+        "answer": [
+         "bark"
+        ],
+        "explain": "'Cork is harvested from the outer bark of the cork oak'."
+       },
+       {
+        "n": 32,
+        "q": "Over half of the world's cork is produced in ________.",
+        "answer": [
+         "Portugal"
+        ],
+        "explain": "'more than half of the global supply comes from Portugal'."
+       },
+       {
+        "n": 33,
+        "q": "A young tree must be 25 years old before its first ________.",
+        "answer": [
+         "harvest"
+        ],
+        "explain": "'a young cork oak cannot undergo its first harvest until it is around twenty-five years old'."
+       },
+       {
+        "n": 34,
+        "q": "Stripping the cork does not harm the tree, which ________ a new layer.",
+        "answer": [
+         "grows"
+        ],
+        "explain": "'the oak simply grows a fresh layer over the following nine years'."
+       },
+       {
+        "n": 35,
+        "q": "Workers remove the cork by hand using a curved ________.",
+        "answer": [
+         "axe"
+        ],
+        "explain": "'skilled workers still strip the bark by hand using a narrow, curved axe'."
+       },
+       {
+        "n": 36,
+        "q": "Stripped trees absorb much more ________ from the atmosphere.",
+        "answer": [
+         "carbon"
+        ],
+        "explain": "'absorbs up to five times more carbon from the atmosphere than an unharvested tree'."
+       },
+       {
+        "n": 37,
+        "q": "Under a microscope, cork looks like a ________ filled with air.",
+        "answer": [
+         "honeycomb"
+        ],
+        "explain": "'its structure resembles a tiny honeycomb, made up of millions of sealed… cells full of air'."
+       },
+       {
+        "n": 38,
+        "q": "Its best-known use is as a stopper for ________ bottles.",
+        "answer": [
+         "wine"
+        ],
+        "explain": "'its most famous application has been as a stopper for wine bottles'."
+       },
+       {
+        "n": 39,
+        "q": "Crushed cork is pressed into boards for ________ in buildings.",
+        "answer": [
+         "insulation"
+        ],
+        "explain": "'crushed cork is heated and pressed into solid boards for insulation against both street noise and winter cold'."
+       },
+       {
+        "n": 40,
+        "q": "Cork panels are attached to ________ to protect equipment from heat.",
+        "answer": [
+         "rockets"
+        ],
+        "explain": "'aerospace engineers attach lightweight cork panels to the outside of rockets to shield sensitive instruments from intense heat'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
