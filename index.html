@@ -1416,6 +1416,11 @@
     .adl-ok { color: #15803D; font-weight: 600; }
     .adl-bad { color: #B42318; font-weight: 600; }
     .srcpage:not(:empty) { margin-bottom: 10px; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    .off-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+    .off-link { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; color: var(--ink); text-decoration: none; background: var(--card); }
+    .off-link:hover { border-color: var(--primary); }
+    .off-link span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .off-link b { font-size: 13.5px; } .off-link small { font-size: 12px; color: var(--muted); }
     /* SÁCH CỦA TÔI */
     .bk-intro { display: flex; flex-direction: row; gap: 12px; align-items: flex-start; height: auto; }
     .bk-add { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 12px; }
@@ -1911,6 +1916,16 @@
         <section class="tab-pane" id="tab-exam">
           <div class="stack-gap">
             <div id="mock-root"></div>
+            <article class="card" style="height:auto;">
+              <div class="card-header"><div><div class="card-eyebrow">Đề chính thức miễn phí</div><h3 class="card-title">Luyện thêm trên trang của đơn vị tổ chức thi</h3></div></div>
+              <p class="muted" style="font-size:13px;margin:0 0 10px;">Mở trang gốc trong tab mới. C1 Studio không sao chép đề của các trang này; kết quả làm ở đó không lưu vào hồ sơ của bạn.</p>
+              <div class="off-links">
+                <a class="off-link" href="https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic" target="_blank" rel="noopener"><svg class="ic sm" aria-hidden="true"><use href="#i-globe"/></svg><span><b>British Council · IELTS Academic</b><small>Bài thi thử miễn phí 4 kỹ năng</small></span></a>
+                <a class="off-link" href="https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training" target="_blank" rel="noopener"><svg class="ic sm" aria-hidden="true"><use href="#i-globe"/></svg><span><b>British Council · General Training</b><small>Bài thi thử miễn phí 4 kỹ năng</small></span></a>
+                <a class="off-link" href="https://ielts.org/take-a-test/preparation-resources/sample-test-questions" target="_blank" rel="noopener"><svg class="ic sm" aria-hidden="true"><use href="#i-globe"/></svg><span><b>IELTS.org · Câu hỏi mẫu chính thức</b><small>Từng dạng bài, có đáp án và bản ghi</small></span></a>
+                <a class="off-link" href="https://www.cambridgeenglish.org/exams-and-tests/ielts/preparation/" target="_blank" rel="noopener"><svg class="ic sm" aria-hidden="true"><use href="#i-globe"/></svg><span><b>Cambridge English · Chuẩn bị IELTS</b><small>Tài liệu và câu hỏi mẫu miễn phí</small></span></a>
+              </div>
+            </article>
             <article class="card">
               <div class="card-header">
                 <div>

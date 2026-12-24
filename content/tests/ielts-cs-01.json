@@ -1,0 +1,1588 @@
+{
+ "id": "ielts-cs-01",
+ "exam": "ielts",
+ "title": "Bộ sát đề Cambridge · Test 1",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones a community kitchen to book a cookery course.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good afternoon, Harbourside Community Kitchen. How can I help?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Hi, I saw a leaflet about your cookery courses and I'd like to book a place, if there's still room."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Of course. Which course were you interested in? We've got Italian Basics, Bread Making and Food from the Middle East this term."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "I was thinking of Italian Basics, but actually, I bake a lot already, so maybe… no, let's go for the Middle Eastern one. Something completely new."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Lovely, that's a popular one. Can I take your name?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Yes, it's Oliver Brandt. That's B-R-A-N-D-T."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thanks, Oliver. And a contact phone number?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "My mobile is 07791 482 503."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "07791 482 503. Great. Now, the course runs on Tuesday evenings or Saturday mornings. Which would suit you?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "I work late most Tuesdays, so Saturday, please."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Saturday it is. Classes start at half past nine and finish at twelve thirty. Please don't arrive before nine fifteen, though, because the building's locked until then."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Nine fifteen. OK. And how many weeks is it?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "It's six weeks, starting on the fourteenth of March."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "And the cost? The leaflet said something about a discount."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "The full price is ninety-five pounds. Local residents get ten per cent off, and students get fifteen per cent off. Are you either?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "I'm not a student any more, sadly, but I do live in the town."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Then it's ninety-five minus ten per cent, which comes to 85.50."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Fine. Is that including the ingredients?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Yes, all the food is provided. The only thing you need to bring is a container to take home whatever you've cooked. We supply aprons, so you don't need one of those."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Good. I'll remember the container. Do I need any knives?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "No, we've got all the equipment. One more thing: we ask everyone about allergies. Do you have any?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "I'm fine with nuts and dairy, but I can't eat sesame. That's quite common in Middle Eastern food, isn't it?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "It is, but the tutor will prepare a version without it for you. I'll make a note. And finally, how did you hear about us?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "The leaflet was in the library, near the front desk."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "The library. Thank you. Parking, by the way, is free in the supermarket car park opposite on Saturdays, so you won't need to pay."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "That's helpful. Thanks very much."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "instruction": "Questions 1–10. Complete the form below. Write",
+      "title": "Harbourside Community Kitchen — Course booking",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Course chosen: Food from the ________",
+        "answer": [
+         "Middle East"
+        ],
+        "explain": "He rejects Italian Basics (he already bakes) and chooses 'the Middle Eastern one' — the course is called Food from the Middle East."
+       },
+       {
+        "n": 2,
+        "q": "Name: Oliver ________",
+        "answer": [
+         "Brandt"
+        ],
+        "explain": "The surname is spelled out: B-R-A-N-D-T."
+       },
+       {
+        "n": 3,
+        "q": "Day of classes: ________ mornings",
+        "answer": [
+         "Saturday"
+        ],
+        "explain": "He works late on Tuesdays, so he chooses Saturday."
+       },
+       {
+        "n": 4,
+        "q": "Do not arrive before ________ a.m.",
+        "answer": [
+         "9.15",
+         "9:15",
+         "nine fifteen"
+        ],
+        "explain": "Classes start at 9.30, but the building is locked until 9.15. 9.30 is the trap."
+       },
+       {
+        "n": 5,
+        "q": "Course length: ________ weeks",
+        "answer": [
+         "6",
+         "six"
+        ],
+        "explain": "'It's six weeks, starting on the fourteenth of March.'"
+       },
+       {
+        "n": 6,
+        "q": "Fee after discount: £________",
+        "answer": [
+         "85.50",
+         "85.5"
+        ],
+        "explain": "He is a local resident, not a student: £95 minus 10% = £85.50. £80.75 would be the student price."
+       },
+       {
+        "n": 7,
+        "q": "Bring: a ________ for food",
+        "answer": [
+         "container"
+        ],
+        "explain": "'The only thing you need to bring is a container.' Aprons and knives are supplied."
+       },
+       {
+        "n": 8,
+        "q": "Allergy: cannot eat ________",
+        "answer": [
+         "sesame"
+        ],
+        "explain": "He is fine with nuts and dairy but 'can't eat sesame'."
+       },
+       {
+        "n": 9,
+        "q": "Heard about course: leaflet in the ________",
+        "answer": [
+         "library"
+        ],
+        "explain": "'The leaflet was in the library, near the front desk.'"
+       },
+       {
+        "n": 10,
+        "q": "Parking: free in the ________ car park",
+        "answer": [
+         "supermarket"
+        ],
+        "explain": "'Parking… is free in the supermarket car park opposite on Saturdays.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A radio presenter interviews the manager of a new wetland reserve.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Welcome back to Weekend Outdoors. My guest today is Daniel Okafor, the manager of the new Fenmoor Wetland Reserve, which opens to the public next month. Daniel, what's the story behind the reserve?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Thanks for having me. Until about eight years ago the land was used for growing potatoes and sugar beet. Most people assume it was bought by a wildlife charity, but in fact the farmer himself decided to hand it over. Crop prices had fallen, and the fields flooded so often that farming there simply didn't pay any more. He approached the county council, and together we worked out a plan to let the water back in."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "And it's been a success?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Remarkably so. We expected the birds to come back first, but the real surprise was the speed at which the insects returned. Within two summers we were recording dragonfly species that hadn't been seen in the county for decades, and they in turn have brought in the birds."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "What will visitors find when they arrive?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Well, a word about getting there first. The car park is quite small, only forty spaces, so we're encouraging people to come by train. The station is a fifteen-minute walk, and on weekends there's a free minibus. We'd rather not have queues of cars on the lane, which is very narrow."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "And entry is free?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Entry is free for everyone, though we do ask for donations. What you'll pay for are the guided walks, which cost four pounds, and you need to book those online in advance because the groups are kept small."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Let's take a tour, then. Where do people start?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "At the Visitor Hub, next to the car park. That's where you can pick up a map, and it's also where we've put the café, so you can get a hot drink before you set off. Then there are several areas I'd recommend. The first is the Reedbed Trail. It's a raised boardwalk through very tall reeds, and that's where children love to go, because we've hidden carved wooden animals along the way for them to find."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Sounds fun."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Then there's Heron Hide. A hide is a little wooden shelter where you can watch birds without disturbing them. This one's on the edge of the largest lake, and it's the best place on the reserve for photographers, because the light in the early morning is wonderful and the birds come very close."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "And the meadows?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Yes, Butterfly Meadow. In early summer it's full of wild flowers. There aren't any trees there, so on a hot day there's no shade, but it does have the only picnic tables on the site, so that's where families tend to have lunch."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "What about people who can't walk far?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "The Lakeside Path is completely flat and has a hard surface, so it's suitable for wheelchairs and pushchairs. It's only about a kilometre long. And finally, there's the Old Pump House. It was built in the 1850s to drain the fields, and now it's been restored, and that's where we run talks and activities when it's raining, so it's a good place to know about in bad weather."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Daniel, thank you."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–14. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was the land turned into a reserve?",
+        "options": [
+         "A wildlife charity bought it from the farmer.",
+         "Farming there was no longer profitable.",
+         "The council needed land to prevent flooding in the town."
+        ],
+        "answer": "B",
+        "explain": "The farmer handed it over because 'crop prices had fallen' and the fields flooded, so 'farming there simply didn't pay any more'. A is what most people assume; the council helped plan but did not need the land."
+       },
+       {
+        "n": 12,
+        "q": "What surprised the reserve staff most?",
+        "options": [
+         "how quickly insects came back",
+         "which bird species arrived first",
+         "how many visitors came to look"
+        ],
+        "answer": "A",
+        "explain": "'The real surprise was the speed at which the insects returned.' They had expected birds first."
+       },
+       {
+        "n": 13,
+        "q": "Visitors are advised to travel to the reserve",
+        "options": [
+         "by bicycle.",
+         "by car.",
+         "by train."
+        ],
+        "answer": "C",
+        "explain": "The car park is small, so 'we're encouraging people to come by train'."
+       },
+       {
+        "n": 14,
+        "q": "What do visitors have to pay for?",
+        "options": [
+         "entry to the reserve",
+         "guided walks",
+         "the weekend minibus"
+        ],
+        "answer": "B",
+        "explain": "Entry is free and the minibus is free; 'what you'll pay for are the guided walks'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 15–20. What does Daniel say about each place on the reserve? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "particularly popular with children"
+       },
+       {
+        "key": "B",
+        "text": "suitable for visitors with limited mobility"
+       },
+       {
+        "key": "C",
+        "text": "closed during the nesting season"
+       },
+       {
+        "key": "D",
+        "text": "place to buy refreshments"
+       },
+       {
+        "key": "E",
+        "text": "good place to eat your own food"
+       },
+       {
+        "key": "F",
+        "text": "offers shelter from the sun"
+       },
+       {
+        "key": "G",
+        "text": "recommended for taking photographs"
+       },
+       {
+        "key": "H",
+        "text": "useful in wet weather"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Visitor Hub",
+        "answer": "D",
+        "explain": "The Visitor Hub is 'where we've put the café, so you can get a hot drink'."
+       },
+       {
+        "n": 16,
+        "q": "Reedbed Trail",
+        "answer": "A",
+        "explain": "Children love it because of the hidden carved wooden animals."
+       },
+       {
+        "n": 17,
+        "q": "Heron Hide",
+        "answer": "G",
+        "explain": "'The best place on the reserve for photographers'."
+       },
+       {
+        "n": 18,
+        "q": "Butterfly Meadow",
+        "answer": "E",
+        "explain": "It has 'the only picnic tables on the site'. It has no shade, so F is wrong."
+       },
+       {
+        "n": 19,
+        "q": "Lakeside Path",
+        "answer": "B",
+        "explain": "Flat with a hard surface, 'suitable for wheelchairs and pushchairs'."
+       },
+       {
+        "n": 20,
+        "q": "Old Pump House",
+        "answer": "H",
+        "explain": "Talks and activities are run there 'when it's raining'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two students discuss their project on urban beekeeping with their tutor.",
+    "script": [
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "Come in, Maya, Tom. So, you wanted to talk about your project on beekeeping in cities?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "Yes. We've done the background reading and we've visited two rooftop hives, but we're not sure how to narrow it down."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "Let's start with why you chose the topic."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Well, partly because there's a beekeepers' association that meets right next to the campus, so getting interviews was going to be easy."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "And we'd both noticed a lot of news stories claiming that city bees are healthier than country bees. We wanted to find out if that's actually true."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "Good. Not because it seemed like an easy option, I hope?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Ha, no. It's turned out to be quite complicated, actually."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "So what did you learn from the visits?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "The first hive was on top of a hotel. The beekeeper there told us the main problem in the city isn't pollution or a lack of flowers, as we'd assumed. It's that there are now too many hives competing for the same flowers. Some areas just can't support them all."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "That's an important point. Did the second visit confirm it?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Sort of. The second beekeeper, at the office block, said his honey yield had dropped by a third since more hives appeared nearby. He'd assumed it was the weather at first."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "So your focus could be the question of how many hives a city can support. How would you measure that?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "We thought about counting flowers in different parks, but it'd take months."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Satellite images of green space might be quicker. There's a free council map that shows every park and garden."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "That's sensible. Use the map, and then check a small sample of sites in person so you know the map is reliable."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "OK. Then there's the survey of beekeepers. We were going to send it to the whole association, about two hundred people."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "The response rate for that sort of thing is often low. I'd suggest a shorter survey, ten questions at most, and promise to share the results with them. People reply if they get something back."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Good idea. Now, for the final presentation we've divided up the sections. Could we check those with you?"
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "Go ahead."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "First, the history of urban beekeeping. We've got loads on that."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "It's interesting, but it's not central to your question. Keep it to a minute at most."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "Then the results of the beekeeper survey."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "Those will be easier to follow if you show them visually. A simple bar chart for each key question."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Then the map of green spaces."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "Put that right at the start, actually, before the history. It shows the audience what the problem is straight away."
+     },
+     {
+      "sp": "Maya",
+      "v": "f2",
+      "text": "And finally our recommendations for the council."
+     },
+     {
+      "sp": "Tutor",
+      "v": "f1",
+      "text": "Those are the most important part, so make sure you leave time for questions after them. Don't rush that section."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO reasons do the students give for choosing their topic?",
+        "options": [
+         "It would be easy to arrange interviews.",
+         "Their tutor had suggested it.",
+         "They wanted to test claims made in the media.",
+         "They both keep bees themselves.",
+         "Little research had been done on it."
+        ],
+        "answer": [
+         "A",
+         "C"
+        ],
+        "explain": "Tom mentions the beekeepers' association next to campus, so interviews would be easy (A). Maya says news stories claim city bees are healthier and they want to test this (C). The tutor did not suggest it, and neither student keeps bees."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "According to the first beekeeper, the main problem for city bees is",
+        "options": [
+         "air pollution.",
+         "competition between hives.",
+         "a shortage of flowers."
+        ],
+        "answer": "B",
+        "explain": "'It's not pollution or a lack of flowers… It's that there are now too many hives competing for the same flowers.'"
+       },
+       {
+        "n": 24,
+        "q": "The second beekeeper first thought his honey yield had fallen because of",
+        "options": [
+         "the weather.",
+         "new hives nearby.",
+         "disease in the hive."
+        ],
+        "answer": "A",
+        "explain": "'He'd assumed it was the weather at first.' Later he connected it to new hives nearby."
+       },
+       {
+        "n": 25,
+        "q": "What does the tutor suggest about measuring green space?",
+        "options": [
+         "The students should count flowers in a few parks.",
+         "The students should use the map and check some sites.",
+         "The students should ask the council for new data."
+        ],
+        "answer": "B",
+        "explain": "'Use the map, and then check a small sample of sites in person.'"
+       },
+       {
+        "n": 26,
+        "q": "The tutor thinks more beekeepers will answer the survey if",
+        "options": [
+         "it is sent to fewer people.",
+         "it is completed by interview.",
+         "they receive the findings."
+        ],
+        "answer": "C",
+        "explain": "'Promise to share the results with them. People reply if they get something back.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What does the tutor say about each section of the presentation? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "make it very brief"
+       },
+       {
+        "key": "B",
+        "text": "move it earlier"
+       },
+       {
+        "key": "C",
+        "text": "add more detail"
+       },
+       {
+        "key": "D",
+        "text": "use charts"
+       },
+       {
+        "key": "E",
+        "text": "remove it"
+       },
+       {
+        "key": "F",
+        "text": "allow time for discussion"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "history of urban beekeeping",
+        "answer": "A",
+        "explain": "'Keep it to a minute at most.'"
+       },
+       {
+        "n": 28,
+        "q": "survey results",
+        "answer": "D",
+        "explain": "'Show them visually. A simple bar chart for each key question.'"
+       },
+       {
+        "n": 29,
+        "q": "map of green spaces",
+        "answer": "B",
+        "explain": "'Put that right at the start… before the history.'"
+       },
+       {
+        "n": 30,
+        "q": "recommendations",
+        "answer": "F",
+        "explain": "'Make sure you leave time for questions after them.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture about sleep in animals.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning. Today we're looking at sleep in the animal kingdom, and in particular at some of the strange solutions animals have found to a basic problem: how do you rest without becoming an easy target?"
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Let's begin with a definition. Biologists used to define sleep by brain activity, but that only works for animals with brains like ours. So now we tend to define it by behaviour. An animal is asleep if it is still, if it has a typical posture, and, crucially, if it needs a stronger stimulus than usual to wake it up. Using that definition, we've found sleep in fish, in insects, and even in jellyfish, which have no brain at all."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Now, the first strategy I want to describe is unihemispheric sleep, where one half of the brain sleeps while the other half stays awake. Dolphins do this. They have to come to the surface to breathe, so they can never switch off completely. Each half of the brain takes it in turns to rest, and the eye on the opposite side stays open. Some birds do the same. Ducks at the end of a row keep the eye facing outwards open, watching for predators, while the birds in the middle of the row sleep with both eyes closed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The second strategy is to sleep in very short bursts. Giraffes, for example, are very vulnerable when they lie down, because getting up takes a long time. Studies of giraffes in zoos show they sleep for around four and a half hours a day in total, but in the wild it's far less, and it comes in naps of just a few minutes. Interestingly, the record for short sleeps probably belongs to the chinstrap penguin. Researchers found that these penguins take thousands of micro-sleeps a day, each lasting only about four seconds. Added together, that's eleven hours of sleep."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Third, some animals choose where they sleep very carefully. Sea otters wrap themselves in seaweed so they don't drift away, and they often hold paws with each other. And frigate birds, which spend weeks flying over the ocean, have been recorded sleeping while they glide. The researchers attached small devices to the birds' heads to measure brain activity, and they found the birds slept for less than an hour a day while in the air, compared with more than twelve hours when they were back on land."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "So why do animals sleep at all, if it's so risky? The leading theory today is about the brain clearing out waste. During sleep, the spaces between brain cells get larger, and fluid flows through them, washing away chemicals that build up while we're awake. But there's also strong evidence that sleep helps with memory. In experiments with fruit flies, flies that were allowed to sleep after a learning task remembered it much better than flies that were kept awake."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, a word about humans. We sleep in a far more concentrated way than other primates. Chimpanzees, for instance, sleep around eleven hours a night, whereas we average about seven. One explanation is that our ancestors slept in groups around a fire, which kept predators away, so it was safe to sleep deeply for shorter periods. And that deep sleep may have been important for the development of our intelligence."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "instruction": "Questions 31–40. Complete the notes below. Write",
+      "title": "Sleep in animals",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Sleep is now defined by an animal's ________, not brain activity.",
+        "answer": [
+         "behaviour"
+        ],
+        "explain": "'Now we tend to define it by behaviour.'"
+       },
+       {
+        "n": 32,
+        "q": "A sleeping animal needs a stronger ________ to wake it.",
+        "answer": [
+         "stimulus"
+        ],
+        "explain": "'It needs a stronger stimulus than usual to wake it up.'"
+       },
+       {
+        "n": 33,
+        "q": "Even ________ sleep, though they have no brain.",
+        "answer": [
+         "jellyfish"
+        ],
+        "explain": "'Even in jellyfish, which have no brain at all.'"
+       },
+       {
+        "n": 34,
+        "q": "Dolphins must reach the surface to ________, so half the brain stays awake.",
+        "answer": [
+         "breathe"
+        ],
+        "explain": "'They have to come to the surface to breathe.'"
+       },
+       {
+        "n": 35,
+        "q": "Ducks at the end of a row watch for ________.",
+        "answer": [
+         "predators"
+        ],
+        "explain": "They keep the outward eye open, 'watching for predators'."
+       },
+       {
+        "n": 36,
+        "q": "Chinstrap penguins: micro-sleeps of about ________ seconds each.",
+        "answer": [
+         "4",
+         "four"
+        ],
+        "explain": "'Each lasting only about four seconds.' Eleven hours is the daily total."
+       },
+       {
+        "n": 37,
+        "q": "Sea otters use ________ to stop themselves drifting.",
+        "answer": [
+         "seaweed"
+        ],
+        "explain": "'Sea otters wrap themselves in seaweed so they don't drift away.'"
+       },
+       {
+        "n": 38,
+        "q": "Frigate birds sleep less than an ________ a day in flight.",
+        "answer": [
+         "hour"
+        ],
+        "explain": "'Less than an hour a day while in the air.'"
+       },
+       {
+        "n": 39,
+        "q": "Fruit flies allowed to sleep had better ________.",
+        "answer": [
+         "memory"
+        ],
+        "explain": "Sleep 'helps with memory': rested flies remembered the task better."
+       },
+       {
+        "n": 40,
+        "q": "Early humans slept safely in groups around a ________.",
+        "answer": [
+         "fire"
+        ],
+        "explain": "'Our ancestors slept in groups around a fire, which kept predators away.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Reading Passage 1 · Questions 1–13",
+    "subtitle": "The bicycle: from hobby horse to everyday transport",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "The bicycle is so familiar today that it is easy to forget how long it took to develop. The first machine that most historians accept as an ancestor of the modern bicycle appeared in Germany in 1817. Its inventor, Karl Drais, was a civil servant who was looking for an alternative to the horse after a series of failed harvests had made animal feed extremely expensive. His 'running machine' had two wheels in line and a simple steering bar, but no pedals. Riders sat on a wooden frame and pushed themselves along with their feet, rather like a child on a modern balance bike."
+     },
+     {
+      "label": "",
+      "text": "Drais's invention became briefly fashionable among wealthy young men in Germany, France and Britain, where it was nicknamed the 'hobby horse'. However, the craze faded within a few years. The machines were heavy, the roads were rough, and in several cities riders were banned from using the pavements after colliding with pedestrians. For more than forty years, the idea of a two-wheeled vehicle was largely forgotten."
+     },
+     {
+      "label": "",
+      "text": "The next major step came in France in the 1860s, when pedals were attached directly to the front wheel. The resulting machine, known as the velocipede, could be ridden without the feet touching the ground. Velocipede riding schools opened in Paris and London, and races were held in public parks. Yet the ride was famously uncomfortable. The frames were made of iron and the wheels had iron tyres, so every bump in the road was transmitted to the rider. In English, the machine soon earned the name 'boneshaker'."
+     },
+     {
+      "label": "",
+      "text": "Because the pedals turned the front wheel directly, the only way to make a velocipede go faster was to make that wheel bigger. This led, in the 1870s, to the high-wheeler, often called the 'penny-farthing' after the largest and smallest British coins of the time. Front wheels of up to one and a half metres in diameter allowed impressive speeds, and solid rubber tyres made the ride smoother. But the rider sat high above the front wheel, and a sudden stop could throw him head first over the handlebars. Riding a high-wheeler was therefore largely restricted to athletic young men, and the machine was more a symbol of daring than a practical means of transport."
+     },
+     {
+      "label": "",
+      "text": "The design that finally made cycling safe and popular was the so-called 'safety bicycle', which appeared in England in the mid-1880s. It had two wheels of similar size, and the rider's pedals drove the rear wheel by means of a chain. Because the chain allowed the pedals to turn the wheel faster than the feet were moving, a large wheel was no longer necessary. In 1888, a Scottish vet, John Boyd Dunlop, developed a practical air-filled tyre while trying to make his son's tricycle more comfortable. Within a few years, the combination of the chain-driven safety bicycle and the pneumatic tyre had made the high-wheeler obsolete."
+     },
+     {
+      "label": "",
+      "text": "The result was a cycling boom in the 1890s. Factories in Britain, France and the United States produced bicycles in enormous numbers, and prices fell sharply. For the first time, ordinary working people could afford a vehicle that allowed them to travel many kilometres for work or leisure. Historians have argued that the bicycle also contributed to social change. Women in particular gained a new independence, and the need for practical cycling clothes helped to end the fashion for long, heavy skirts. Cyclists' clubs also became powerful campaigners for better roads, years before the motor car arrived."
+     },
+     {
+      "label": "",
+      "text": "In the twentieth century, as car ownership spread, the bicycle declined in many wealthy countries. In others, such as the Netherlands and Denmark, it never lost its place, partly because of deliberate government policy. Since the 1970s, Dutch cities have invested heavily in separate cycle lanes, and today more than a quarter of all journeys in the Netherlands are made by bicycle. More recently, electric bicycles have attracted riders who previously found cycling too tiring, especially older people and those who live in hilly areas."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Karl Drais designed his machine partly because feeding horses had become costly.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: failed harvests 'had made animal feed extremely expensive', so he looked for an alternative to the horse."
+       },
+       {
+        "n": 2,
+        "q": "Drais's running machine was operated using pedals.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: it had 'no pedals'; riders pushed with their feet."
+       },
+       {
+        "n": 3,
+        "q": "Some cities stopped hobby horse riders from using pavements.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'in several cities riders were banned from using the pavements'."
+       },
+       {
+        "n": 4,
+        "q": "The velocipede was first manufactured in large numbers in Britain.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 says it came from France and riding schools opened in Paris and London, but nothing is said about where it was first mass-produced."
+       },
+       {
+        "n": 5,
+        "q": "The name 'penny-farthing' referred to the price of the machine.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: the name came from 'the largest and smallest British coins of the time' — the wheel sizes, not the price."
+       },
+       {
+        "n": 6,
+        "q": "John Boyd Dunlop was trying to improve a child's vehicle when he invented the air-filled tyre.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5: he developed it 'while trying to make his son's tricycle more comfortable'."
+       },
+       {
+        "n": 7,
+        "q": "Cyclists' clubs campaigned for better roads only after cars became common.",
+        "answer": "FALSE",
+        "explain": "Paragraph 6: they campaigned 'years before the motor car arrived'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Velocipede: frame and tyres made of ________, giving a rough ride",
+        "answer": [
+         "iron"
+        ],
+        "explain": "Paragraph 3: 'The frames were made of iron and the wheels had iron tyres.'"
+       },
+       {
+        "n": 9,
+        "q": "High-wheeler: speed came from a large front ________",
+        "answer": [
+         "wheel"
+        ],
+        "explain": "Paragraph 4: the only way to go faster 'was to make that wheel bigger'."
+       },
+       {
+        "n": 10,
+        "q": "High-wheeler: seen mainly as a sign of ________",
+        "answer": [
+         "daring"
+        ],
+        "explain": "Paragraph 4: 'more a symbol of daring than a practical means of transport'."
+       },
+       {
+        "n": 11,
+        "q": "Safety bicycle: rear wheel driven by a ________",
+        "answer": [
+         "chain"
+        ],
+        "explain": "Paragraph 5: 'pedals drove the rear wheel by means of a chain'."
+       },
+       {
+        "n": 12,
+        "q": "1890s: cycling gave women more ________",
+        "answer": [
+         "independence"
+        ],
+        "explain": "Paragraph 6: 'Women in particular gained a new independence.'"
+       },
+       {
+        "n": 13,
+        "q": "Today: electric bikes popular with people living in ________ areas",
+        "answer": [
+         "hilly"
+        ],
+        "explain": "Paragraph 7: 'especially older people and those who live in hilly areas'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 2 · Questions 14–26",
+    "subtitle": "Letting rivers run wild",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For much of the last two centuries, engineers treated rivers as problems to be solved. Bends were straightened to speed up shipping, banks were lined with stone or concrete to stop erosion, and thousands of small dams and weirs were built to power mills and control water levels. In Europe alone, researchers estimate that there are at least 1.2 million barriers of one kind or another on rivers and streams — on average, one every kilometre. Many of them no longer serve any purpose at all: the mills they once powered have long since closed."
+     },
+     {
+      "label": "B",
+      "text": "The ecological cost of this engineering has become increasingly clear. Barriers prevent fish such as salmon and eels from reaching the places where they breed, and populations of migratory freshwater fish have fallen by more than ninety per cent in Europe since 1970. Straightened rivers also flow faster, which means that floodwater moves downstream more quickly and arrives in towns in greater volume. 'We spent a century pushing water away from farmland as fast as possible,' says hydrologist Dr Ingrid Solberg, 'and in doing so we simply moved the flood risk further down the valley.'"
+     },
+     {
+      "label": "C",
+      "text": "A growing movement now aims to reverse some of this damage. In the United States, more than 2,000 dams have been removed since the 1970s, and Europe is catching up rapidly; a record 487 barriers were removed across the continent in a single recent year. The largest projects attract headlines, but most removals involve small, abandoned weirs that can be taken out in a few days with a mechanical digger. According to river ecologist Professor Tomás Ferreira, these small projects are often the most cost-effective. 'One forgotten weir near the mouth of a river can block access to fifty kilometres of spawning grounds,' he says. 'Removing it might cost less than a new roundabout.'"
+     },
+     {
+      "label": "D",
+      "text": "Removing barriers is only one part of what is often called river rewilding. Other projects aim to give rivers more space. Embankments are moved back from the water's edge so that the river can spill onto its natural floodplain during heavy rain, and old bends that were cut off are reconnected. On the River Isar in Munich, a fast canal-like channel was transformed into a wide, gravel-bedded river between 2000 and 2011. The project was designed mainly to reduce flood risk, but its unexpected success as a place for recreation has made it a model for other cities: on summer weekends, thousands of residents now sunbathe and paddle in the middle of the city."
+     },
+     {
+      "label": "E",
+      "text": "Not everyone welcomes these changes. Farmers whose land lies on floodplains may lose fields that have been drained and cultivated for generations, and some anglers worry that removing weirs will destroy the deep pools where fish gather. There are technical concerns, too. Sediment that has built up behind an old dam for decades may contain pollutants from past industry, and if it is released too quickly it can smother the riverbed downstream. Environmental planner Mei Tanaka argues that public consultation is just as important as engineering. 'The projects that fail are rarely the ones with the wrong design,' she says. 'They are the ones where local people felt that the decision was made without them.'"
+     },
+     {
+      "label": "F",
+      "text": "The long-term effects of rewilding are still being studied, but early results are encouraging. After the removal of two large dams on the Elwha River in the north-western United States, salmon returned to the upper river within a year, and the sediment released from behind the dams rebuilt beaches at the river's mouth. Similar, if smaller-scale, recoveries have been recorded in Europe. Ecologist Dr Aaron Whitfield cautions, however, that rivers rarely return to their exact former state. 'We shouldn't think of it as restoring the past,' he says. 'What we are really doing is giving the river the freedom to find a new balance.'"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Objections and practical risks"
+       },
+       {
+        "key": "ii",
+        "text": "Small projects with large benefits"
+       },
+       {
+        "key": "iii",
+        "text": "The cost of building new dams"
+       },
+       {
+        "key": "iv",
+        "text": "A legacy of controlling rivers"
+       },
+       {
+        "key": "v",
+        "text": "How fish find their way upstream"
+       },
+       {
+        "key": "vi",
+        "text": "Encouraging signs but realistic expectations"
+       },
+       {
+        "key": "vii",
+        "text": "Damage to wildlife and greater flood danger"
+       },
+       {
+        "key": "viii",
+        "text": "Government funding for river research"
+       },
+       {
+        "key": "ix",
+        "text": "Room to spread out"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "A describes how rivers were straightened, lined and dammed, and that many barriers are now useless — the legacy of engineering."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "vii",
+        "explain": "B explains the harm: falling fish populations and faster floods."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "ii",
+        "explain": "C reports thousands of removals and stresses that small, cheap removals are most cost-effective."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ix",
+        "explain": "D is about giving rivers room on floodplains, and the Isar project's popularity."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "i",
+        "explain": "E lists opposition from farmers and anglers plus technical risks."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "F gives early results (Elwha) and the warning that rivers find a new balance rather than returning to the past."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 20–23. Look at the following statements and the list of people below. Match each statement with the correct person, A–D.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Ingrid Solberg"
+       },
+       {
+        "key": "B",
+        "text": "Tomás Ferreira"
+       },
+       {
+        "key": "C",
+        "text": "Mei Tanaka"
+       },
+       {
+        "key": "D",
+        "text": "Aaron Whitfield"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "Rewilding allows a river to reach a different state rather than its original one.",
+        "answer": "D",
+        "explain": "Whitfield: 'giving the river the freedom to find a new balance', not 'restoring the past'."
+       },
+       {
+        "n": 21,
+        "q": "Draining farmland quickly made flooding worse elsewhere.",
+        "answer": "A",
+        "explain": "Solberg: 'we simply moved the flood risk further down the valley'."
+       },
+       {
+        "n": 22,
+        "q": "Involving residents is essential to a project's success.",
+        "answer": "C",
+        "explain": "Tanaka: projects fail when 'local people felt that the decision was made without them'."
+       },
+       {
+        "n": 23,
+        "q": "A single small barrier can affect a long stretch of river.",
+        "answer": "B",
+        "explain": "Ferreira: 'One forgotten weir… can block access to fifty kilometres of spawning grounds.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 24–26. Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Many old weirs were originally built to provide power for ________.",
+        "answer": [
+         "mills"
+        ],
+        "explain": "Paragraph A: built 'to power mills'; 'the mills they once powered have long since closed'."
+       },
+       {
+        "n": 25,
+        "q": "The main aim of the River Isar project was to lower the ________.",
+        "answer": [
+         "flood risk"
+        ],
+        "explain": "Paragraph D: 'designed mainly to reduce flood risk'. Recreation was an unexpected result."
+       },
+       {
+        "n": 26,
+        "q": "Old sediment released too fast may contain ________ from former industries.",
+        "answer": [
+         "pollutants"
+        ],
+        "explain": "Paragraph E: sediment 'may contain pollutants from past industry'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 3 · Questions 27–40",
+    "subtitle": "The surprising value of boredom",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few emotions have a worse reputation than boredom. It is associated with idleness, restlessness and, in children, with bad behaviour. Yet psychologists have spent surprisingly little time studying it. For most of the twentieth century, boredom was treated as a trivial state, too vague to measure and too ordinary to deserve serious attention. That has changed over the last two decades, as researchers have begun to ask what boredom actually is, what causes it, and whether it might serve a purpose."
+     },
+     {
+      "label": "",
+      "text": "One influential definition comes from a team led by the Canadian psychologist John Eastwood, who described boredom as 'the aversive experience of wanting, but being unable, to engage in satisfying activity'. The key word here is wanting. A bored person is not simply inactive; they are looking for something to do and failing to find it. This distinguishes boredom from relaxation, in which a person is inactive by choice and content to remain so. It also helps to explain why boredom is unpleasant: it is a signal that our attention is not being used in a way that satisfies us."
+     },
+     {
+      "label": "",
+      "text": "If boredom is a signal, the next question is what it is telling us. A number of researchers now argue that boredom functions in a similar way to pain or hunger. Just as hunger pushes us to look for food, boredom pushes us to look for new goals when our current activity has stopped being rewarding. In this view, boredom is not a malfunction but a useful mechanism, one that prevents us from wasting time on tasks that offer nothing in return. The philosopher Andreas Elpidorou has described it as 'a regulatory state that keeps us in line with our projects'."
+     },
+     {
+      "label": "",
+      "text": "Some of the most widely reported research on boredom concerns its possible link with creativity. In a frequently cited experiment conducted in Britain, participants were first asked to carry out a deliberately dull task: copying numbers from a telephone directory for fifteen minutes. They were then asked to think of as many uses as possible for a pair of plastic cups. Those who had done the boring task produced more ideas than a control group who had gone straight to the creative task. The researchers suggested that boredom had encouraged participants' minds to wander, and that daydreaming had made them more inventive."
+     },
+     {
+      "label": "",
+      "text": "However, it would be a mistake to conclude that boredom is always beneficial. Later studies have produced mixed results, and some psychologists have pointed out that the effect in the cup experiment was small. More importantly, the response to boredom matters as much as the feeling itself. Boredom may prompt someone to start a new project, but it may equally lead them to seek stimulation in harmful ways. Studies have linked a strong tendency to become bored, known as boredom proneness, with overeating, gambling and risky driving. In one study, a significant number of participants left alone in an empty room for fifteen minutes chose to give themselves mild electric shocks rather than sit with their own thoughts."
+     },
+     {
+      "label": "",
+      "text": "Modern technology has complicated the picture further. Smartphones allow us to escape boredom the moment it begins, and some researchers believe that this constant availability of distraction is making us less tolerant of it. The concern is not that we feel bored less often, but that we never stay with the feeling long enough for it to do its useful work. A survey of university students found that those who used their phones most often to relieve boredom actually reported feeling bored more frequently. One explanation is that quick digital distractions provide stimulation without meaning, so the underlying need for satisfying activity is never met."
+     },
+     {
+      "label": "",
+      "text": "What, then, should we do when we feel bored? Researchers are cautious about giving simple advice, but a few principles emerge from the evidence. Because boredom signals a mismatch between our attention and our activity, the solution is not necessarily to find something more exciting, but something more meaningful. People who score highly on measures of purpose in life tend to report less boredom, even when their daily routines are fairly repetitive. In schools, too, boredom appears to be reduced less by entertaining lessons than by giving students tasks that they see as relevant and at the right level of challenge. Boredom, in short, may be best understood not as an enemy to be defeated, but as a question to be answered: what would be worth doing now?"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 27–31. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 27,
+        "q": "According to the first paragraph, boredom was neglected by researchers because",
+        "options": [
+         "it was thought to be connected with bad behaviour.",
+         "it was considered unimportant and hard to define.",
+         "it affected relatively few people.",
+         "it was mainly studied by philosophers."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1: it was treated as 'a trivial state, too vague to measure and too ordinary to deserve serious attention'."
+       },
+       {
+        "n": 28,
+        "q": "Eastwood's definition suggests that boredom differs from relaxation because a bored person",
+        "options": [
+         "is physically inactive.",
+         "has too many tasks to choose from.",
+         "wants to be doing something.",
+         "is unable to concentrate."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 2: 'The key word here is wanting. A bored person… is looking for something to do'; in relaxation a person is inactive by choice."
+       },
+       {
+        "n": 29,
+        "q": "Why does the writer compare boredom to hunger?",
+        "options": [
+         "to show that both are physical sensations",
+         "to suggest that both encourage useful action",
+         "to explain why both can be dangerous",
+         "to argue that both are easily satisfied"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 3: 'Just as hunger pushes us to look for food, boredom pushes us to look for new goals.'"
+       },
+       {
+        "n": 30,
+        "q": "In the experiment described in paragraph four, the participants who copied numbers",
+        "options": [
+         "were given more time to complete the creative task.",
+         "found the creative task more enjoyable.",
+         "suggested a greater number of uses for the cups.",
+         "were less likely to daydream."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 4: 'Those who had done the boring task produced more ideas than a control group.'"
+       },
+       {
+        "n": 31,
+        "q": "What is the main point of paragraph five?",
+        "options": [
+         "Boredom can lead to either positive or negative behaviour.",
+         "The cup experiment was poorly designed.",
+         "Boredom proneness is caused by modern lifestyles.",
+         "Most people prefer discomfort to being alone."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5: 'the response to boredom matters as much as the feeling itself' — it may prompt a new project or harmful behaviour."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 32–36. Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 32,
+        "q": "Boredom is a sign that something has gone wrong in the brain.",
+        "answer": "NO",
+        "explain": "Paragraph 3: 'boredom is not a malfunction but a useful mechanism'."
+       },
+       {
+        "n": 33,
+        "q": "The results of the cup experiment have been confirmed by all later studies.",
+        "answer": "NO",
+        "explain": "Paragraph 5: 'Later studies have produced mixed results.'"
+       },
+       {
+        "n": 34,
+        "q": "People who are easily bored are more likely to take risks.",
+        "answer": "YES",
+        "explain": "Paragraph 5: boredom proneness is linked with 'gambling and risky driving'."
+       },
+       {
+        "n": 35,
+        "q": "Smartphone users experience boredom less often than people without phones.",
+        "answer": "NO",
+        "explain": "Paragraph 6: the concern is not that we feel bored less often, and frequent phone users 'reported feeling bored more frequently'."
+       },
+       {
+        "n": 36,
+        "q": "Older adults are better at coping with boredom than young people.",
+        "answer": "NOT GIVEN",
+        "explain": "Age differences in coping with boredom are not discussed."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 37–40. Complete the summary using the list of words, A–H, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "entertainment"
+       },
+       {
+        "key": "B",
+        "text": "challenge"
+       },
+       {
+        "key": "C",
+        "text": "routine"
+       },
+       {
+        "key": "D",
+        "text": "meaningful"
+       },
+       {
+        "key": "E",
+        "text": "distraction"
+       },
+       {
+        "key": "F",
+        "text": "purpose"
+       },
+       {
+        "key": "G",
+        "text": "warning"
+       },
+       {
+        "key": "H",
+        "text": "question"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Researchers suggest that the best response to boredom is to find an activity that is ________ rather than simply exciting.",
+        "answer": "D",
+        "explain": "Paragraph 7: 'not necessarily to find something more exciting, but something more meaningful'."
+       },
+       {
+        "n": 38,
+        "q": "People with a strong sense of ________ report less boredom, even if their days are repetitive.",
+        "answer": "F",
+        "explain": "Paragraph 7: 'People who score highly on measures of purpose in life tend to report less boredom.'"
+       },
+       {
+        "n": 39,
+        "q": "In education, boredom falls when tasks are relevant and offer suitable ________.",
+        "answer": "B",
+        "explain": "Paragraph 7: tasks 'at the right level of challenge'."
+       },
+       {
+        "n": 40,
+        "q": "Boredom can therefore be seen as a ________ about how to use our time.",
+        "answer": "H",
+        "explain": "Final sentence: boredom is 'a question to be answered: what would be worth doing now?'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The chart below shows the percentage of electricity generated from different sources in one country in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Electricity generation by source (%), 2000 and 2020",
+     "unit": "%",
+     "labels": [
+      "Coal",
+      "Gas",
+      "Nuclear",
+      "Wind",
+      "Solar",
+      "Hydro"
+     ],
+     "series": [
+      {
+       "name": "2000",
+       "values": [
+        48,
+        22,
+        20,
+        1,
+        0,
+        9
+       ]
+      },
+      {
+       "name": "2020",
+       "values": [
+        12,
+        34,
+        16,
+        21,
+        8,
+        9
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — share of electricity from six sources in one country, 2000 vs 2020.",
+      "vi": "Mở bài: diễn đạt lại — tỷ trọng điện từ sáu nguồn ở một quốc gia, năm 2000 và 2020."
+     },
+     {
+      "en": "Overview: coal fell from the main source to a minor one; gas became the largest; wind and solar grew from almost nothing.",
+      "vi": "Tổng quan: than từ nguồn chính trở thành nguồn phụ; khí đốt thành lớn nhất; gió và mặt trời tăng từ gần như bằng 0."
+     },
+     {
+      "en": "Body 1: fossil fuels — coal 48% → 12%, gas 22% → 34%.",
+      "vi": "Thân bài 1: nhiên liệu hóa thạch — than 48% → 12%, khí 22% → 34%."
+     },
+     {
+      "en": "Body 2: other sources — wind 1% → 21%, solar 0 → 8%, nuclear slight fall 20% → 16%, hydro unchanged at 9%.",
+      "vi": "Thân bài 2: các nguồn khác — gió 1% → 21%, mặt trời 0 → 8%, hạt nhân giảm nhẹ 20% → 16%, thủy điện giữ 9%."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The bar chart compares the proportion of electricity that a country produced from six different sources in 2000 and 2020.\n\nOverall, the country's energy mix changed dramatically over the twenty-year period. Coal, which had been by far the most important source, became a relatively minor one, while gas took over as the leading source. At the same time, wind and solar power, which were almost absent in 2000, came to provide a substantial share of the total.\n\nIn 2000, almost half of all electricity (48%) was generated from coal, more than double the figure for gas (22%). By 2020, however, coal's share had collapsed to just 12%, whereas gas had risen to 34%, making it the single largest source.\n\nThe most striking growth was in renewable energy. Wind power accounted for only 1% of generation at the start of the period but reached 21% by 2020, overtaking nuclear power. Solar energy, which had made no contribution at all in 2000, supplied 8% two decades later. By contrast, the share of nuclear power fell slightly, from 20% to 16%, and hydroelectric generation remained stable at 9% in both years.",
+    "notes": {
+     "en": "Clear overview identifying the three key trends; data grouped logically (fossil fuels vs renewables/other) rather than listed bar by bar; accurate comparisons (more than double, overtaking, collapsed to); about 190 words.",
+     "vi": "Tổng quan rõ ràng nêu ba xu hướng chính; số liệu được nhóm hợp lý (hóa thạch và tái tạo/khác) thay vì liệt kê từng cột; so sánh chính xác (more than double, overtaking, collapsed to); khoảng 190 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that university students should be free to study any subject they are interested in. Others think that students should only be allowed to study subjects that will be useful in the job market.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the debate; position — freedom of choice, but universities should make employability clear.",
+      "vi": "Mở bài: diễn đạt lại tranh luận; lập trường — nên được tự do chọn, nhưng trường cần nói rõ triển vọng việc làm."
+     },
+     {
+      "en": "Body 1: job-market view — taxpayer funding, graduate unemployment, skills shortages (e.g. engineering, nursing).",
+      "vi": "Thân bài 1: quan điểm thị trường — tiền thuế tài trợ, cử nhân thất nghiệp, thiếu nhân lực (kỹ thuật, điều dưỡng)."
+     },
+     {
+      "en": "Body 2: freedom view — motivation and performance, labour market is unpredictable, transferable skills from any discipline.",
+      "vi": "Thân bài 2: quan điểm tự do — động lực và kết quả học tập, thị trường lao động khó đoán, kỹ năng chuyển đổi từ mọi ngành."
+     },
+     {
+      "en": "Conclusion: restate opinion; balance through information and incentives, not restrictions.",
+      "vi": "Kết bài: khẳng định lại quan điểm; cân bằng bằng thông tin và ưu đãi, không phải cấm đoán."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "Whether university students should choose their subjects freely or be guided towards fields with strong job prospects is a question that divides educators and policymakers. While I understand the concern about employability, I believe students should remain free to choose, provided that universities are honest with them about where different degrees are likely to lead.\n\nThose who favour restricting choice to 'useful' subjects make a reasonable economic case. In many countries, higher education is heavily subsidised by taxpayers, so it seems fair to expect graduates to contribute skills that society needs. At the same time, some economies face serious shortages of engineers, nurses and computer scientists, while graduates in other fields struggle to find work related to their degrees. From this perspective, steering students towards high-demand subjects would reduce waste and benefit both individuals and the wider economy.\n\nHowever, I find the arguments for freedom more convincing. Firstly, students who study a subject they genuinely enjoy tend to be more motivated and achieve better results, and a strong performance in any discipline is attractive to employers. Secondly, predicting which skills will be valuable in twenty years' time is notoriously difficult; few people a generation ago could have foreseen jobs in social media management or data ethics. Finally, many subjects that are dismissed as impractical, such as history or philosophy, develop transferable abilities like critical thinking and clear writing, which are valued across a wide range of professions.\n\nIn conclusion, although governments are right to worry about graduate unemployment and skills shortages, limiting students' choices would be both unfair and short-sighted. A better approach is to give applicants clear information about employment outcomes and to offer incentives, such as scholarships, for subjects where demand is high.",
+    "notes": {
+     "en": "Both views developed fairly before a clearly signposted opinion; each body paragraph has a topic sentence and supporting reasons; precise vocabulary (subsidised, high-demand, transferable abilities, short-sighted); about 300 words.",
+     "vi": "Hai quan điểm được triển khai công bằng trước khi nêu ý kiến rõ ràng; mỗi đoạn thân có câu chủ đề và lý lẽ hỗ trợ; từ vựng chính xác (subsidised, high-demand, transferable abilities, short-sighted); khoảng 300 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Are you a morning person or an evening person?",
+      "model": "Definitely an evening person. I find it really hard to concentrate early in the morning, but after about eight in the evening my mind feels much clearer, so that's usually when I do my most serious studying."
+     },
+     {
+      "q": "What do you usually do in the first hour after you wake up?",
+      "model": "I keep it fairly simple. I have a glass of water, take a quick shower and then make coffee while I check the news on my phone. I try not to look at messages straight away, otherwise I start the day feeling rushed."
+     },
+     {
+      "q": "Has your morning routine changed since you were a child?",
+      "model": "Quite a lot, actually. When I was younger my mother woke me up and made breakfast for the whole family, so mornings were noisy and sociable. Now I live on my own, so they're much quieter, and I'm responsible for getting myself out of the door on time."
+     },
+     {
+      "q": "What kind of music do you listen to most?",
+      "model": "Mostly acoustic and indie music, the kind with a guitar and a good story in the lyrics. I also listen to film soundtracks when I'm studying, because music without words helps me focus."
+     },
+     {
+      "q": "Did you learn to play a musical instrument at school?",
+      "model": "We had a few recorder lessons in primary school, but I never really progressed. I'd love to learn the piano properly one day, though — I think it would be a good way to switch off from work."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful skill you learned from an older person.",
+     "points": [
+      "what the skill is",
+      "who taught you",
+      "how you learned it"
+     ],
+     "final": "and explain why this skill is useful to you.",
+     "model": "I'd like to talk about how I learned to cook properly, which is something my grandmother taught me during the summer holidays when I was about fifteen.\n\nMy parents both worked long hours, so I used to spend most of July at my grandparents' house in the countryside. My grandmother is a wonderful cook, and one morning she simply handed me a knife and a pile of vegetables and said it was time I learned to feed myself. At first I was quite reluctant, but she was very patient.\n\nShe didn't use written recipes at all. Instead, she taught me to taste everything as I went along and to adjust the seasoning, which was completely different from how I'd seen cooking on television. We started with simple things like rice and soup, and by the end of the summer I could make three or four family dishes on my own. I remember she made me cook dinner for the whole family on my last evening, which was nerve-racking but also a proud moment.\n\nThe skill has been incredibly useful. Since I moved away to study, I've been able to cook healthy meals for very little money, which my friends who live on instant noodles are quite envious of. But I think the most valuable thing she taught me wasn't really about food. It was the idea of learning by doing and trusting your own judgement, and that's something I try to apply in other areas of my life too."
+    }
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "What kinds of skills do young people today learn from older generations?",
+      "model": "Traditionally, practical skills like cooking, repairing things or growing food were passed down within families. These days that still happens, but I think it's less common because young people can learn almost anything from online videos. What older people can still offer, though, is experience — how to handle money, how to deal with difficult people at work — things that aren't easily taught by a tutorial."
+     },
+     {
+      "q": "Is it better to learn a practical skill from a person or from the internet?",
+      "model": "I'd say it depends on the skill. For something simple, like changing a tyre, a video is perfectly adequate. But for anything that requires judgement or physical technique, a real person is much better, because they can watch you and correct your mistakes immediately. A video can't tell you that you're holding the knife the wrong way."
+     },
+     {
+      "q": "Do you think schools should teach more practical life skills?",
+      "model": "On the whole, yes. Many students leave school able to solve complex equations but unable to manage a budget or cook a basic meal. That said, schools already have very crowded timetables, so I think the best solution would be to integrate these skills into existing subjects — for example, using personal finance problems in maths lessons."
+     },
+     {
+      "q": "How might the skills people need change in the future?",
+      "model": "Technical skills will probably go out of date more quickly as technology develops, so the ability to keep learning will become more important than any particular piece of knowledge. I also think that skills machines find difficult — like empathy, negotiation and creativity — will become more valuable rather than less."
+     }
+    ]
+   }
+  ]
+ }
+}
