@@ -1,0 +1,1526 @@
+{
+ "id": "ielts-cs-02",
+ "exam": "ielts",
+ "title": "Bộ sát đề Cambridge · Test 2",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones a sports centre to ask about joining.",
+    "script": [
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "Hello, Riverside Sports Centre, Hannah speaking."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Hi. I'm thinking of joining the centre and I wanted to ask about membership."
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "Of course. We have three types: Off-Peak, Standard and Premium. Off-Peak lets you use the gym and pool on weekdays before four o'clock. Standard is any time, and Premium adds the classes and the sauna."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "I'm mainly interested in swimming, and I can only come after work, so Off-Peak won't do. Do I need the classes?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "Not if you just want the pool. Standard would be fine for you."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "OK, Standard, then. How much is that?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "It's thirty-eight pounds a month, or you can pay four hundred and twenty for the year, which works out a bit cheaper."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "I'll pay monthly to start with. Is there a joining fee?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "Normally twenty-five pounds, but there's no joining fee this month because of our anniversary."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Great timing. Can I sign up over the phone?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "I can take your details now, and then you'll need to come in for a short induction. Can I have your name?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "It's Marcus Fielding. F-I-E-L-D-I-N-G."
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "And your address, Marcus?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Flat 4, 27 Quarry Road."
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "Quarry, Q-U-A-R-R-Y? And the postcode?"
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "That's right. The postcode is BR5 9TL."
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "Thank you. Now, the induction. It takes about forty minutes and a trainer shows you how to use the equipment safely. Even if you only swim, we ask everyone to do it. The next free slots are Thursday at six thirty or Friday at seven."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Thursday's no good, I've got football. Friday, please."
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "Friday at seven. Please bring some photo ID, because we'll take your picture for the membership card. You don't need a swimming costume for the induction, just comfortable clothes."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Photo ID. Got it. And is there anywhere to leave my bike?"
+     },
+     {
+      "sp": "Assistant",
+      "v": "f2",
+      "text": "There's a covered rack at the side entrance, but you'll need your own lock. And one more thing — the pool is closed every Monday morning until eleven for cleaning, so don't come then."
+     },
+     {
+      "sp": "Caller",
+      "v": "m1",
+      "text": "Good to know. Thanks for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "instruction": "Questions 1–10. Complete the form below. Write",
+      "title": "Riverside Sports Centre — New member",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Membership type: ________",
+        "answer": [
+         "Standard"
+        ],
+        "explain": "Off-Peak is weekdays before 4 only, and he comes after work; he does not need classes, so Standard."
+       },
+       {
+        "n": 2,
+        "q": "Main activity: ________",
+        "answer": [
+         "swimming"
+        ],
+        "explain": "'I'm mainly interested in swimming.'"
+       },
+       {
+        "n": 3,
+        "q": "Monthly cost: £________",
+        "answer": [
+         "38",
+         "thirty-eight"
+        ],
+        "explain": "'It's thirty-eight pounds a month.' £420 is the annual price, which he does not choose."
+       },
+       {
+        "n": 4,
+        "q": "Joining fee: none this ________",
+        "answer": [
+         "month"
+        ],
+        "explain": "Normally £25, but 'there's no joining fee this month' because of the anniversary."
+       },
+       {
+        "n": 5,
+        "q": "Name: Marcus ________",
+        "answer": [
+         "Fielding"
+        ],
+        "explain": "Spelled F-I-E-L-D-I-N-G."
+       },
+       {
+        "n": 6,
+        "q": "Address: Flat 4, 27 ________ Road",
+        "answer": [
+         "Quarry"
+        ],
+        "explain": "Spelled Q-U-A-R-R-Y."
+       },
+       {
+        "n": 7,
+        "q": "Induction day: ________ at 7 p.m.",
+        "answer": [
+         "Friday"
+        ],
+        "explain": "He has football on Thursday, so chooses Friday at seven."
+       },
+       {
+        "n": 8,
+        "q": "Bring: ________",
+        "answer": [
+         "photo ID"
+        ],
+        "explain": "'Please bring some photo ID.' A swimming costume is not needed."
+       },
+       {
+        "n": 9,
+        "q": "Bike: covered rack — bring a ________",
+        "answer": [
+         "lock"
+        ],
+        "explain": "'You'll need your own lock.'"
+       },
+       {
+        "n": 10,
+        "q": "Pool closed on Monday mornings for ________",
+        "answer": [
+         "cleaning"
+        ],
+        "explain": "'Closed every Monday morning until eleven for cleaning.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A guide gives a tour of a working textile mill museum.",
+    "script": [
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "Good morning, everyone, and welcome to Calder Mill, one of the last working cotton mills in the north of England. Before we start, a few practical points. Please keep your phones on silent, and while you're welcome to take photos, we ask you not to use a flash in the weaving shed, because it can startle the operators who demonstrate the machines."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "The mill was built in 1832 by the Barraclough family. Many people think it closed because of competition from overseas, and that certainly played a part, but the real reason was a fire in 1969 that destroyed the spinning floor. The insurance didn't cover the cost of rebuilding, so production stopped. The building was bought by a local trust in 1985 and opened as a museum three years later."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "What makes Calder Mill special is that it still produces cloth. We sell it in the shop, and every metre helps to pay for the upkeep of the building, which is why our entry fee is lower than at many similar museums. In fact, almost half our income now comes from textile sales."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "Now, let me explain the layout before we split into groups. We're standing in the Entrance Hall. Straight ahead of you is the Engine House, which contains the steam engine that powered the whole mill. It's run on the first Sunday of every month, so if you'd like to see it working, you'll need to come back then — today it's still."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "To the left of the Engine House is the Weaving Shed. This is the noisiest part of the mill, and we provide ear defenders at the door, which you must wear while the looms are running. It's also where you'll see our oldest loom, from 1880, still in use."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "On the first floor, above the shed, is the Workers' Gallery. It tells the story of the people who worked here, including children as young as nine. There are recordings of former workers that you can listen to, and many visitors find this the most moving part of the tour."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "Next to the gallery is the Dye Room. This used to be where cloth was coloured, and now it's our education centre. School groups come here for workshops, but today it's being redecorated, so I'm afraid it's closed to visitors."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "The Counting House, where the managers kept their accounts, is now our café. It has the best view of the river, and the cakes are made by volunteers. And finally, the Warehouse at the back has become our shop, where you can buy the cloth that's woven here, as well as books and souvenirs. If you buy cloth today, mention the tour and you'll get ten per cent off."
+     },
+     {
+      "sp": "Guide",
+      "v": "f1",
+      "text": "Right, let's begin with the Weaving Shed. Please collect your ear defenders on the way in."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–14. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Visitors are asked not to use a flash in the weaving shed because",
+        "options": [
+         "it can damage the old machines.",
+         "it may disturb the people working there.",
+         "photography is not allowed in that area."
+        ],
+        "answer": "B",
+        "explain": "A flash 'can startle the operators who demonstrate the machines'. Photos are allowed."
+       },
+       {
+        "n": 12,
+        "q": "What was the main reason the mill stopped production?",
+        "options": [
+         "a fire that damaged part of it",
+         "competition from overseas",
+         "a decision by the Barraclough family"
+        ],
+        "answer": "A",
+        "explain": "Overseas competition 'played a part', but 'the real reason was a fire in 1969'."
+       },
+       {
+        "n": 13,
+        "q": "Why is the entry fee relatively low?",
+        "options": [
+         "The trust receives government money.",
+         "Volunteers run most of the museum.",
+         "The mill earns money from selling cloth."
+        ],
+        "answer": "C",
+        "explain": "Cloth sales help pay for upkeep, 'which is why our entry fee is lower'."
+       },
+       {
+        "n": 14,
+        "q": "What does the guide say about the steam engine?",
+        "options": [
+         "It is only operated once a month.",
+         "It was replaced in 1985.",
+         "It can be seen working today."
+        ],
+        "answer": "A",
+        "explain": "'It's run on the first Sunday of every month… today it's still.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 15–20. What does the guide say about each part of the mill? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "visitors must wear protective equipment"
+       },
+       {
+        "key": "B",
+        "text": "suitable for young children"
+       },
+       {
+        "key": "C",
+        "text": "not open today"
+       },
+       {
+        "key": "D",
+        "text": "offers a discount to tour members"
+       },
+       {
+        "key": "E",
+        "text": "includes personal accounts of the past"
+       },
+       {
+        "key": "F",
+        "text": "source of power for the building"
+       },
+       {
+        "key": "G",
+        "text": "contains the oldest building on the site"
+       },
+       {
+        "key": "H",
+        "text": "has views over the water"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Engine House",
+        "answer": "F",
+        "explain": "It 'contains the steam engine that powered the whole mill'."
+       },
+       {
+        "n": 16,
+        "q": "Weaving Shed",
+        "answer": "A",
+        "explain": "Ear defenders 'must' be worn while the looms are running."
+       },
+       {
+        "n": 17,
+        "q": "Workers' Gallery",
+        "answer": "E",
+        "explain": "Visitors can listen to recordings of former workers."
+       },
+       {
+        "n": 18,
+        "q": "Dye Room",
+        "answer": "C",
+        "explain": "'It's being redecorated, so I'm afraid it's closed to visitors.'"
+       },
+       {
+        "n": 19,
+        "q": "Counting House",
+        "answer": "H",
+        "explain": "Now the café, with 'the best view of the river'."
+       },
+       {
+        "n": 20,
+        "q": "Warehouse",
+        "answer": "D",
+        "explain": "The shop: mention the tour for ten per cent off cloth."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two students discuss their presentation on food packaging waste with a lecturer.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "So, Jun and Priya, your presentation is on food packaging waste. Where have you got to?"
+     },
+     {
+      "sp": "Jun",
+      "v": "m1",
+      "text": "We've collected the data from the campus cafés. Every day for a week we counted the packaging thrown away at the three main outlets."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "And it was much more than we expected. The biggest category wasn't coffee cups, which is what everyone talks about. It was the plastic film around sandwiches and salads."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Interesting. Why do you think that's overlooked?"
+     },
+     {
+      "sp": "Jun",
+      "v": "m1",
+      "text": "Because it's light, so people don't notice the volume. But it can't be recycled with the other plastics, so it all goes to landfill."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good. And what did the café managers say?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "They were more open than we'd thought. One of them actually wants to change suppliers, but she said the alternatives cost about twice as much, and the university sets the prices, so she can't pass the cost on."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "So the obstacle is financial and it's partly institutional. That's an important finding. Now, you mentioned a survey of students?"
+     },
+     {
+      "sp": "Jun",
+      "v": "m1",
+      "text": "Yes, we asked two hundred students whether they'd bring their own containers. Seventy per cent said yes."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "And how many actually do?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "We watched for three lunchtimes. Fewer than five per cent."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "That gap between what people say and what they do is well documented. You should discuss it, not just report the survey figure. What explains it, in your view?"
+     },
+     {
+      "sp": "Jun",
+      "v": "m1",
+      "text": "Mostly convenience. People don't want to carry a container around all day."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "I'd say it's more that nobody else is doing it, so it feels odd. When we looked at a university in Denmark where it's normal, the rate was over forty per cent."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Both points are worth including. Now, for your recommendations section. What were you planning?"
+     },
+     {
+      "sp": "Jun",
+      "v": "m1",
+      "text": "First, a deposit scheme for reusable boxes. You pay a pound, take your food in a box, and get the pound back when you return it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "That's been tried elsewhere, and it works well, but be clear about who would wash the boxes. That's usually the hidden cost."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Then, a discount for people who bring their own cup."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Research suggests that discounts have very little effect. A small charge for disposable cups works much better, because people hate losing money more than they like saving it. I'd switch that round."
+     },
+     {
+      "sp": "Jun",
+      "v": "m1",
+      "text": "And a poster campaign?"
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "On its own, posters rarely change behaviour. Keep it, but present it as support for the other measures, not as a solution."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Finally, we thought about asking the university to ban plastic film altogether."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "That's the most ambitious idea, and the one I'd put first. You've shown it's the biggest problem, so lead with it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–25. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What was the largest type of packaging waste the students found?",
+        "options": [
+         "coffee cups",
+         "plastic film",
+         "cardboard boxes"
+        ],
+        "answer": "B",
+        "explain": "'The biggest category wasn't coffee cups… It was the plastic film around sandwiches and salads.'"
+       },
+       {
+        "n": 22,
+        "q": "According to Jun, the plastic film is a problem mainly because",
+        "options": [
+         "it is difficult to separate from food.",
+         "it is too expensive to collect.",
+         "it cannot be recycled with other plastics."
+        ],
+        "answer": "C",
+        "explain": "'It can't be recycled with the other plastics, so it all goes to landfill.'"
+       },
+       {
+        "n": 23,
+        "q": "What prevents the café manager from changing suppliers?",
+        "options": [
+         "She cannot raise her prices.",
+         "She has a long contract.",
+         "Her customers prefer plastic."
+        ],
+        "answer": "A",
+        "explain": "Alternatives cost twice as much and 'the university sets the prices, so she can't pass the cost on'."
+       },
+       {
+        "n": 24,
+        "q": "What does the lecturer say about the survey results?",
+        "options": [
+         "The sample was too small.",
+         "The difference between words and actions should be discussed.",
+         "The questions were badly worded."
+        ],
+        "answer": "B",
+        "explain": "'That gap between what people say and what they do… You should discuss it.'"
+       },
+       {
+        "n": 25,
+        "q": "Priya believes students rarely bring containers because",
+        "options": [
+         "it is not a social norm.",
+         "they forget to bring them.",
+         "it is inconvenient."
+        ],
+        "answer": "A",
+        "explain": "Priya: 'nobody else is doing it, so it feels odd'. Convenience is Jun's view."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 26–30. What does the lecturer advise about each recommendation? Choose FIVE answers from the box and write the correct letter, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "present it first"
+       },
+       {
+        "key": "B",
+        "text": "replace it with a charge"
+       },
+       {
+        "key": "C",
+        "text": "remove it"
+       },
+       {
+        "key": "D",
+        "text": "explain rather than just state it"
+       },
+       {
+        "key": "E",
+        "text": "explain a practical detail"
+       },
+       {
+        "key": "F",
+        "text": "find more evidence"
+       },
+       {
+        "key": "G",
+        "text": "describe it as a supporting measure"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "deposit scheme for boxes",
+        "answer": "E",
+        "explain": "'Be clear about who would wash the boxes. That's usually the hidden cost.'"
+       },
+       {
+        "n": 27,
+        "q": "discount for own cup",
+        "answer": "B",
+        "explain": "'A small charge for disposable cups works much better… I'd switch that round.'"
+       },
+       {
+        "n": 28,
+        "q": "poster campaign",
+        "answer": "G",
+        "explain": "'Present it as support for the other measures, not as a solution.'"
+       },
+       {
+        "n": 29,
+        "q": "ban on plastic film",
+        "answer": "A",
+        "explain": "'The one I'd put first… lead with it.'"
+       },
+       {
+        "n": 30,
+        "q": "survey figure",
+        "answer": "D",
+        "explain": "'You should discuss it, not just report the survey figure.' — explain the gap."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture about coral reef restoration.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "This morning I'm going to talk about coral reefs, and specifically about the techniques scientists are developing to help them recover from damage."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "First, some background. Although reefs cover less than one per cent of the ocean floor, they support around a quarter of all marine species. Corals themselves are animals, but they depend on tiny algae that live inside their tissue. The algae provide the coral with food through photosynthesis, and they also give coral its colour. When the water becomes too warm, the coral expels the algae and turns white. This is known as bleaching. A bleached coral isn't dead, but if high temperatures continue for several weeks, it will starve."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "The most widely used restoration method is coral gardening. Small fragments of healthy coral are attached to structures in an underwater nursery. These are often shaped like trees, made from plastic pipes, and the fragments hang from the branches like decorations. Because they're off the seabed, they're protected from sediment and grow quickly. After six to twelve months, they're planted back onto the reef."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "The limitation of gardening is that it relies on divers doing everything by hand, which makes it slow and expensive. A single hectare can cost hundreds of thousands of dollars to restore. So researchers have been looking at ways to work on a larger scale. One approach involves collecting the eggs and sperm that corals release during their annual spawning event, which usually happens a few nights after a full moon. The larvae are raised in tanks and then released in large numbers over damaged reefs."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "A second line of research focuses on heat tolerance. Some coral colonies survive bleaching events that kill their neighbours. Scientists are breeding these survivors to produce corals that are more resistant to warm water. This is sometimes called assisted evolution. It's controversial, because some people worry about interfering with natural processes, but supporters argue that without it, many reefs will not survive the coming decades."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "A third area is sound. A healthy reef is a noisy place, full of the clicks and grunts of fish and shrimp. When a reef is degraded, it falls silent, and young fish searching for a home tend to avoid it. In one experiment in Australia, researchers placed underwater loudspeakers on dead patches of reef and played recordings of healthy reefs. Twice as many fish settled there as on silent patches, and those fish helped the reef to recover by grazing on seaweed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Finally, I must stress that none of these techniques is a solution in itself. Restoration can buy time, but unless we reduce the warming of the oceans, the damage will happen faster than we can repair it. Restoration should be seen as a complement to cutting emissions, not a replacement for it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "instruction": "Questions 31–40. Complete the notes below. Write",
+      "title": "Restoring coral reefs",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Reefs support about a ________ of marine species.",
+        "answer": [
+         "quarter"
+        ],
+        "explain": "'They support around a quarter of all marine species.'"
+       },
+       {
+        "n": 32,
+        "q": "Algae give coral food and its ________.",
+        "answer": [
+         "colour"
+        ],
+        "explain": "'They also give coral its colour.'"
+       },
+       {
+        "n": 33,
+        "q": "Bleached coral will ________ if heat continues for weeks.",
+        "answer": [
+         "starve"
+        ],
+        "explain": "'If high temperatures continue for several weeks, it will starve.'"
+       },
+       {
+        "n": 34,
+        "q": "Nursery structures are often shaped like ________.",
+        "answer": [
+         "trees"
+        ],
+        "explain": "'These are often shaped like trees, made from plastic pipes.'"
+       },
+       {
+        "n": 35,
+        "q": "Off the seabed, fragments are protected from ________.",
+        "answer": [
+         "sediment"
+        ],
+        "explain": "'They're protected from sediment and grow quickly.'"
+       },
+       {
+        "n": 36,
+        "q": "Gardening is slow and ________ because divers work by hand.",
+        "answer": [
+         "expensive"
+        ],
+        "explain": "'Which makes it slow and expensive.'"
+       },
+       {
+        "n": 37,
+        "q": "Spawning usually happens a few nights after a full ________.",
+        "answer": [
+         "moon"
+        ],
+        "explain": "'A few nights after a full moon.'"
+       },
+       {
+        "n": 38,
+        "q": "Breeding survivors is called assisted ________.",
+        "answer": [
+         "evolution"
+        ],
+        "explain": "'This is sometimes called assisted evolution.'"
+       },
+       {
+        "n": 39,
+        "q": "Loudspeakers played recordings of healthy reefs; ________ as many fish settled.",
+        "answer": [
+         "twice"
+        ],
+        "explain": "'Twice as many fish settled there.'"
+       },
+       {
+        "n": 40,
+        "q": "Fish helped recovery by grazing on ________.",
+        "answer": [
+         "seaweed"
+        ],
+        "explain": "'Those fish helped the reef to recover by grazing on seaweed.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Reading Passage 1 · Questions 1–13",
+    "subtitle": "The tea clippers: the last great age of sail",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In the middle of the nineteenth century, the fastest merchant ships in the world were not powered by steam but by wind. They were the tea clippers, long, narrow sailing vessels built to carry the first tea of each season from China to London. Their name probably comes from the verb 'to clip', meaning to move quickly, and for around twenty years they were the most admired ships afloat."
+     },
+     {
+      "label": "",
+      "text": "The clippers owed their existence to a change in the law. Until 1834, the British East India Company had held a monopoly on trade with China, and it had no reason to hurry: its large, heavy ships took up to a year for the round trip. When the monopoly ended, and especially after Britain opened its ports to foreign ships in 1849, competition became intense. American shipbuilders were the first to produce really fast vessels, and in 1850 an American clipper, the Oriental, reached London from Hong Kong in just ninety-seven days, astonishing British merchants."
+     },
+     {
+      "label": "",
+      "text": "Speed mattered because of the way tea was sold. Londoners were willing to pay a high price for the first tea of the new season, which was considered fresher and more fashionable. The ship that arrived first could sell its cargo at a premium, and merchants sometimes paid the captain a bonus of several hundred pounds. Newspapers reported the progress of the leading ships, and large sums of money were bet on the outcome."
+     },
+     {
+      "label": "",
+      "text": "The most famous contest was the Great Tea Race of 1866. Sixteen ships left the Chinese port of Foochow within a few days of one another at the end of May. After more than three months at sea, three of them sailed up the English Channel within hours of each other. The Taeping docked first, just twenty-eight minutes ahead of the Ariel, after a voyage of over 14,000 miles. To avoid arguments, the owners agreed to share the prize money."
+     },
+     {
+      "label": "",
+      "text": "Clippers were designed for speed rather than capacity. Their hulls were narrow and sharp at the front, and they carried an enormous area of sail, sometimes more than thirty separate sails on three tall masts. British builders combined iron frames with wooden planking, a method known as composite construction. The iron frame made the hull stronger and allowed more space inside, while the wooden outer layer could be covered with copper sheets to stop marine creatures from attaching themselves and slowing the ship down."
+     },
+     {
+      "label": "",
+      "text": "Life on board was hard. Crews were small for the size of the ships, so sailors worked long shifts, often climbing the masts in storms to adjust the sails. Captains were under great pressure to make fast passages, and some were reluctant to reduce sail even in dangerous weather. Food was basic, and fresh water was strictly rationed once the ship had left port."
+     },
+     {
+      "label": "",
+      "text": "The age of the tea clipper ended suddenly. In 1869 the Suez Canal opened, cutting thousands of miles from the route between Europe and Asia. Sailing ships could not use the canal easily, because the winds in the Red Sea were unreliable and towing was expensive, but steamships could. Within a few years, steamers had taken over the tea trade. Some clippers found new work carrying wool from Australia, but most were sold or broken up. Today only one survives in Britain: the Cutty Sark, preserved in a dry dock at Greenwich in London."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The East India Company's ships were designed for speed.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: the Company 'had no reason to hurry' and its ships were 'large, heavy' and slow."
+       },
+       {
+        "n": 2,
+        "q": "The first very fast clippers were built in America.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'American shipbuilders were the first to produce really fast vessels.'"
+       },
+       {
+        "n": 3,
+        "q": "Tea from the new season was believed to be of higher quality.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: it 'was considered fresher and more fashionable'."
+       },
+       {
+        "n": 4,
+        "q": "Gambling on tea races was illegal in Britain.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 says money was bet, but says nothing about legality."
+       },
+       {
+        "n": 5,
+        "q": "In the 1866 race, the Ariel arrived before the Taeping.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: 'The Taeping docked first, just twenty-eight minutes ahead of the Ariel.'"
+       },
+       {
+        "n": 6,
+        "q": "Clipper crews were large in relation to the size of the ships.",
+        "answer": "FALSE",
+        "explain": "Paragraph 6: 'Crews were small for the size of the ships.'"
+       },
+       {
+        "n": 7,
+        "q": "Some clippers were later used to transport wool.",
+        "answer": "TRUE",
+        "explain": "Paragraph 7: 'Some clippers found new work carrying wool from Australia.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Design: hull narrow and sharp at the front; very large area of ________",
+        "answer": [
+         "sail"
+        ],
+        "explain": "Paragraph 5: 'they carried an enormous area of sail'."
+       },
+       {
+        "n": 9,
+        "q": "Composite construction: iron frame with wooden ________",
+        "answer": [
+         "planking"
+        ],
+        "explain": "Paragraph 5: 'iron frames with wooden planking'."
+       },
+       {
+        "n": 10,
+        "q": "Outer layer covered with ________ to keep sea creatures off",
+        "answer": [
+         "copper"
+        ],
+        "explain": "Paragraph 5: 'covered with copper sheets to stop marine creatures from attaching'."
+       },
+       {
+        "n": 11,
+        "q": "On board: fresh water was ________ after leaving port",
+        "answer": [
+         "rationed"
+        ],
+        "explain": "Paragraph 6: 'fresh water was strictly rationed once the ship had left port'."
+       },
+       {
+        "n": 12,
+        "q": "Decline: opening of the Suez ________ in 1869",
+        "answer": [
+         "Canal"
+        ],
+        "explain": "Paragraph 7: 'In 1869 the Suez Canal opened.'"
+       },
+       {
+        "n": 13,
+        "q": "Sailing ships avoided the Red Sea because the ________ were unreliable",
+        "answer": [
+         "winds"
+        ],
+        "explain": "Paragraph 7: 'the winds in the Red Sea were unreliable'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 2 · Questions 14–26",
+    "subtitle": "Forests in the sky: can trees on buildings cool our cities?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When the two residential towers known as Bosco Verticale were completed in Milan in 2014, they attracted attention from around the world. Their balconies held around 900 trees and more than 20,000 smaller plants, so that from a distance the buildings looked like hills covered in woodland. The architect, Stefano Boeri, described them as 'a home for trees that also houses humans'. Since then, similar 'vertical forests' have been built or proposed in cities from Eindhoven to Nanjing."
+     },
+     {
+      "label": "B",
+      "text": "Supporters claim that greenery on buildings brings a wide range of benefits. Plants absorb carbon dioxide and trap dust particles, improving air quality. Their leaves provide shade and release water vapour, which cools the air around them. In dense cities, where there is little space at ground level, building upwards may be the only way to add significant numbers of trees. There are psychological benefits too: numerous studies have linked views of greenery with lower stress and faster recovery from illness."
+     },
+     {
+      "label": "C",
+      "text": "The cooling effect is particularly important because of a phenomenon known as the urban heat island. Concrete, asphalt and brick absorb heat during the day and release it slowly at night, so city centres can be several degrees warmer than the surrounding countryside. Measurements taken on the Milan towers suggest that the surfaces of the façades shaded by plants were up to thirty degrees cooler on summer afternoons than nearby surfaces exposed to the sun, which reduced the energy needed for air conditioning inside the flats."
+     },
+     {
+      "label": "D",
+      "text": "However, critics argue that the environmental benefits are often exaggerated. Growing trees at height requires far more concrete and steel than a conventional building, because balconies must be strong enough to carry soil, water and the weight of mature trees in strong winds. Producing that extra material releases a great deal of carbon, and some researchers have calculated that it could take decades for the trees to absorb as much carbon as was emitted in building the structure. 'A tree in a park does the same job at a fraction of the cost,' says urban ecologist Dr Lena Hoffmann."
+     },
+     {
+      "label": "E",
+      "text": "Maintenance is another challenge. The trees on Bosco Verticale were grown in a nursery for three years so that they could adapt to conditions similar to those on the towers, and each one is attached to the building with steel cables in case it is uprooted by the wind. Three times a year, specialist gardeners abseil down the façades to prune the trees. Irrigation is controlled by a computer system that monitors moisture in each planter. All of this adds to the service charges paid by residents, and critics point out that the flats are among the most expensive in the city."
+     },
+     {
+      "label": "F",
+      "text": "For these reasons, many researchers now favour less dramatic approaches. Green roofs planted with grasses and low shrubs are cheaper to build and maintain, and they still reduce surface temperatures and slow down the flow of rainwater into drains during storms. Climbing plants trained up walls on simple frames can provide much of the shading of a vertical forest without the structural cost. In Singapore, which has some of the world's most ambitious policies on greenery, developers who demolish green space must replace it on their buildings, and many have chosen these simpler methods."
+     },
+     {
+      "label": "G",
+      "text": "Perhaps the greatest value of projects like Bosco Verticale is symbolic. They have made architects, planners and the public think seriously about the role of nature in cities. Boeri himself acknowledges that not every building should become a forest. 'The towers were an experiment,' he has said. 'What matters is what we learn from them.'"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "matching-information",
+      "instruction": "Questions 14–18. Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? NB You may use any letter more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "a description of how the trees are looked after",
+        "answer": "E",
+        "explain": "Paragraph E: nursery, steel cables, abseiling gardeners, computer irrigation."
+       },
+       {
+        "n": 15,
+        "q": "an explanation of why cities are warmer than rural areas",
+        "answer": "C",
+        "explain": "Paragraph C explains the urban heat island."
+       },
+       {
+        "n": 16,
+        "q": "a reference to the mental health benefits of seeing plants",
+        "answer": "B",
+        "explain": "Paragraph B: views of greenery are linked with lower stress."
+       },
+       {
+        "n": 17,
+        "q": "an example of a government rule that encourages greenery",
+        "answer": "F",
+        "explain": "Paragraph F: in Singapore developers must replace demolished green space."
+       },
+       {
+        "n": 18,
+        "q": "the claim that building vertical forests may produce more carbon than it saves for many years",
+        "answer": "D",
+        "explain": "Paragraph D: it could take decades for trees to absorb the carbon emitted in construction."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 19–22. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 19,
+        "q": "According to paragraph C, the plants on the Milan towers",
+        "options": [
+         "lowered the temperature of the whole city.",
+         "reduced the need for cooling inside the building.",
+         "made the façades warmer at night.",
+         "absorbed most of the city's dust."
+        ],
+        "answer": "B",
+        "explain": "Shaded surfaces were much cooler, 'which reduced the energy needed for air conditioning inside the flats'."
+       },
+       {
+        "n": 20,
+        "q": "Why do vertical forests need extra concrete and steel?",
+        "options": [
+         "to protect residents from falling branches",
+         "to allow the trees to grow taller",
+         "to support heavy balconies in windy conditions",
+         "to store water for irrigation"
+        ],
+        "answer": "C",
+        "explain": "Balconies 'must be strong enough to carry soil, water and the weight of mature trees in strong winds'."
+       },
+       {
+        "n": 21,
+        "q": "What is Dr Hoffmann's main point?",
+        "options": [
+         "Parks are more cost-effective places for trees.",
+         "Trees grow better at ground level.",
+         "Cities need more parks than buildings.",
+         "Vertical forests are too dangerous."
+        ],
+        "answer": "A",
+        "explain": "'A tree in a park does the same job at a fraction of the cost.'"
+       },
+       {
+        "n": 22,
+        "q": "What does the writer say about Singapore's developers?",
+        "options": [
+         "They are required to build vertical forests.",
+         "They often prefer simpler forms of greenery.",
+         "They have stopped building green roofs.",
+         "They receive money for planting trees."
+        ],
+        "answer": "B",
+        "explain": "They must replace green space, 'and many have chosen these simpler methods'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 23–26. Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Alternatives to vertical forests include green roofs with grasses and low ________,",
+        "answer": [
+         "shrubs"
+        ],
+        "explain": "Paragraph F: 'Green roofs planted with grasses and low shrubs'."
+       },
+       {
+        "n": 24,
+        "q": "which also slow the movement of ________ into drains.",
+        "answer": [
+         "rainwater"
+        ],
+        "explain": "Paragraph F: they 'slow down the flow of rainwater into drains'."
+       },
+       {
+        "n": 25,
+        "q": "Walls can be covered with ________ grown on simple frames.",
+        "answer": [
+         "climbing plants"
+        ],
+        "explain": "Paragraph F: 'Climbing plants trained up walls on simple frames.'"
+       },
+       {
+        "n": 26,
+        "q": "Boeri regards the Milan towers as an ________.",
+        "answer": [
+         "experiment"
+        ],
+        "explain": "Paragraph G: 'The towers were an experiment.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Reading Passage 3 · Questions 27–40",
+    "subtitle": "How babies crack the code of speech",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "To an adult listening to an unfamiliar language, speech sounds like a continuous stream. There are no reliable pauses between words, and the same word can sound quite different depending on who says it and how fast. Yet by their first birthday, most infants have begun to identify words in the language around them, and by eighteen months many are learning several new words a day. How they achieve this, without any formal instruction, has become one of the central questions of developmental psychology."
+     },
+     {
+      "label": "",
+      "text": "For a long time, it was assumed that babies began learning language only when they started to speak. Research since the 1970s has overturned this view. Experiments in which infants suck on a dummy connected to a sensor have shown that newborns already prefer their mother's voice to that of a stranger, and the sound of their parents' language to that of a foreign one. Since newborns have had no experience of the world outside the womb, these preferences must come from what they heard before birth, when low-frequency sounds such as the rhythm and melody of speech pass through to the fetus."
+     },
+     {
+      "label": "",
+      "text": "One of the most striking findings concerns the ability to tell speech sounds apart. The psychologist Janet Werker showed that babies of six months can distinguish between consonants used in languages they have never heard, such as sounds from Hindi or the Native American language Nlaka'pamux, which English-speaking adults cannot tell apart. By around ten to twelve months, however, infants growing up in English-speaking homes have largely lost this ability. Rather than being a decline, this is usually interpreted as specialisation: the infant's perception has tuned itself to the sounds that matter in the language it is learning."
+     },
+     {
+      "label": "",
+      "text": "How do infants find words in the stream of speech? An influential experiment by Jenny Saffran and her colleagues in 1996 suggested an answer. Eight-month-old babies listened for just two minutes to a continuous sequence of invented syllables, such as 'bidakupadotigolabubidaku', produced by a computer with no pauses or changes in stress. Within the sequence, certain syllables always followed one another, forming 'words', while other combinations occurred only by chance. When they were later played the 'words' and the chance combinations, the babies listened longer to the unfamiliar chance combinations, indicating that they had noticed the difference. The researchers concluded that infants can track statistical patterns, calculating how likely one sound is to follow another."
+     },
+     {
+      "label": "",
+      "text": "This discovery was important because it challenged the idea, associated with the linguist Noam Chomsky, that the core of language could not be learned from experience and must be largely innate. If babies are such powerful statistical learners, perhaps much more can be learned from the input than had been assumed. Not everyone accepts this conclusion, however. Critics point out that real speech is far more variable than a computer-generated sequence, and that tracking probabilities between syllables does not explain how children learn grammar."
+     },
+     {
+      "label": "",
+      "text": "Social interaction also appears to play a crucial role. In a series of experiments, Patricia Kuhl exposed nine-month-old American infants to Mandarin Chinese during twelve short sessions. Babies who played with a Mandarin-speaking adult retained the ability to distinguish Mandarin sounds, while babies who watched the same adult on video, or listened to an audio recording, showed no learning at all. Kuhl has argued that the social brain 'gates' language learning: infants learn best from people who respond to them, follow their gaze and react to their sounds."
+     },
+     {
+      "label": "",
+      "text": "These findings have practical implications. They suggest that the amount and quality of speech directed at children in their first years matters a great deal, and that screens are a poor substitute for conversation. A widely cited study from the 1990s reported that children from professional families heard millions more words by the age of four than children from low-income families, a difference later called 'the word gap'. More recent research has refined this picture, showing that conversational turns, in which adult and child take turns to respond to each other, predict later language skills better than the total number of words heard. In other words, it is not just how much children hear, but how much they are drawn into the exchange."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Babies begin to learn about language before they are born.",
+        "answer": "YES",
+        "explain": "Paragraph 2: newborns' preferences 'must come from what they heard before birth'."
+       },
+       {
+        "n": 28,
+        "q": "Losing the ability to hear foreign sound contrasts is a sign of poor development.",
+        "answer": "NO",
+        "explain": "Paragraph 3: 'Rather than being a decline, this is usually interpreted as specialisation.'"
+       },
+       {
+        "n": 29,
+        "q": "Bilingual babies keep the ability to distinguish foreign sounds for longer.",
+        "answer": "NOT GIVEN",
+        "explain": "Bilingual babies are not discussed."
+       },
+       {
+        "n": 30,
+        "q": "Saffran's experiment fully explains how children learn grammar.",
+        "answer": "NO",
+        "explain": "Paragraph 5: critics note that tracking probabilities 'does not explain how children learn grammar'."
+       },
+       {
+        "n": 31,
+        "q": "Conversational turns are a better predictor of later language than the number of words heard.",
+        "answer": "YES",
+        "explain": "Paragraph 7: conversational turns 'predict later language skills better than the total number of words heard'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 32–35. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 32,
+        "q": "In Saffran's experiment, the babies",
+        "options": [
+         "were taught invented words by their parents.",
+         "heard syllables with pauses between words.",
+         "paid more attention to sequences they had not heard often.",
+         "repeated the syllables they had heard."
+        ],
+        "answer": "C",
+        "explain": "They 'listened longer to the unfamiliar chance combinations'."
+       },
+       {
+        "n": 33,
+        "q": "Why was Saffran's finding considered important?",
+        "options": [
+         "It showed that language is mostly innate.",
+         "It suggested that more of language may be learned from experience.",
+         "It proved that babies understand grammar.",
+         "It supported Chomsky's theory."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 5: it 'challenged the idea… that the core of language… must be largely innate'."
+       },
+       {
+        "n": 34,
+        "q": "In Kuhl's experiments, babies learned Mandarin sounds only when they",
+        "options": [
+         "watched videos many times.",
+         "were already familiar with Chinese.",
+         "interacted with a live speaker.",
+         "heard audio recordings at home."
+        ],
+        "answer": "C",
+        "explain": "Babies who played with a Mandarin-speaking adult retained the ability; video and audio groups showed no learning."
+       },
+       {
+        "n": 35,
+        "q": "What is the main point of the final paragraph?",
+        "options": [
+         "Screens can replace conversation if used carefully.",
+         "Children from all backgrounds hear the same number of words.",
+         "The quality of interaction matters as well as the quantity of speech.",
+         "The word gap study has been completely disproved."
+        ],
+        "answer": "C",
+        "explain": "'It is not just how much children hear, but how much they are drawn into the exchange.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 36–40. Complete each sentence with the correct ending, A–H, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "have become specialised in the sounds of their own language."
+       },
+       {
+        "key": "B",
+        "text": "learn new words faster from recordings."
+       },
+       {
+        "key": "C",
+        "text": "controls when language learning can take place."
+       },
+       {
+        "key": "D",
+        "text": "recognise the voice of their mother."
+       },
+       {
+        "key": "E",
+        "text": "produce their first words earlier than expected."
+       },
+       {
+        "key": "F",
+        "text": "can hear differences that adults often cannot."
+       },
+       {
+        "key": "G",
+        "text": "prefer foreign languages to their own."
+       },
+       {
+        "key": "H",
+        "text": "varies much more than laboratory material."
+       }
+      ],
+      "items": [
+       {
+        "n": 36,
+        "q": "Experiments with dummies connected to sensors showed that newborns",
+        "answer": "D",
+        "explain": "Paragraph 2: newborns 'prefer their mother's voice to that of a stranger'."
+       },
+       {
+        "n": 37,
+        "q": "Werker found that six-month-old babies",
+        "answer": "F",
+        "explain": "Paragraph 3: they 'can distinguish between consonants used in languages they have never heard'."
+       },
+       {
+        "n": 38,
+        "q": "By the end of their first year, infants in English-speaking homes",
+        "answer": "A",
+        "explain": "Paragraph 3: they 'have largely lost this ability' — perception has tuned to English."
+       },
+       {
+        "n": 39,
+        "q": "Critics of the statistical learning view argue that real speech",
+        "answer": "H",
+        "explain": "Paragraph 5: real speech 'is far more variable than a computer-generated sequence'."
+       },
+       {
+        "n": 40,
+        "q": "According to Kuhl, the social brain",
+        "answer": "C",
+        "explain": "Paragraph 6: the social brain 'gates' language learning."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The pie charts below show how the average household in one country spent its income in 1995 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "charts": [
+     {
+      "type": "pie",
+      "title": "Household spending, 1995 and 2020 (%)",
+      "pies": [
+       {
+        "title": "1995",
+        "slices": [
+         [
+          "Housing",
+          24
+         ],
+         [
+          "Food",
+          28
+         ],
+         [
+          "Transport",
+          14
+         ],
+         [
+          "Leisure",
+          10
+         ],
+         [
+          "Clothing",
+          12
+         ],
+         [
+          "Other",
+          12
+         ]
+        ]
+       },
+       {
+        "title": "2020",
+        "slices": [
+         [
+          "Housing",
+          35
+         ],
+         [
+          "Food",
+          17
+         ],
+         [
+          "Transport",
+          15
+         ],
+         [
+          "Leisure",
+          16
+         ],
+         [
+          "Clothing",
+          5
+         ],
+         [
+          "Other",
+          12
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase — proportion of household income spent on six categories, 1995 vs 2020.",
+      "vi": "Mở bài: diễn đạt lại — tỷ lệ thu nhập hộ gia đình chi cho sáu nhóm, năm 1995 và 2020."
+     },
+     {
+      "en": "Overview: housing replaced food as the largest expense; leisure grew while clothing shrank; transport and other stable.",
+      "vi": "Tổng quan: nhà ở thay thực phẩm thành khoản lớn nhất; giải trí tăng, quần áo giảm; đi lại và khoản khác ổn định."
+     },
+     {
+      "en": "Body 1: housing 24% → 35%, food 28% → 17%.",
+      "vi": "Thân bài 1: nhà ở 24% → 35%, thực phẩm 28% → 17%."
+     },
+     {
+      "en": "Body 2: leisure 10% → 16%, clothing 12% → 5%, transport 14% → 15%, other unchanged at 12%.",
+      "vi": "Thân bài 2: giải trí 10% → 16%, quần áo 12% → 5%, đi lại 14% → 15%, khoản khác giữ 12%."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The two pie charts illustrate how the typical household in one country divided its spending between six categories in 1995 and 2020.\n\nOverall, the most noticeable change was that housing replaced food as the biggest household expense. Spending on leisure also became considerably more important, whereas the share devoted to clothing fell sharply. The proportions spent on transport and other items remained almost unchanged.\n\nIn 1995, food accounted for the largest share of the budget, at 28%, followed by housing at 24%. Twenty-five years later, this order had been reversed: housing costs had risen to more than a third of all spending (35%), while the figure for food had dropped to 17%.\n\nAmong the smaller categories, leisure increased from a tenth of household spending to 16%, making it the third-largest item by 2020. Clothing, by contrast, saw the steepest relative decline, falling from 12% to just 5%. Transport rose only marginally, from 14% to 15%, and the proportion spent on other goods and services stayed at 12% in both years.",
+    "notes": {
+     "en": "Overview clearly states the reversal between housing and food; comparisons use varied language (reversed, steepest relative decline, rose only marginally); every figure is accurate; about 185 words.",
+     "vi": "Tổng quan nêu rõ sự đảo chiều giữa nhà ở và thực phẩm; so sánh dùng ngôn ngữ đa dạng (reversed, steepest relative decline, rose only marginally); mọi số liệu chính xác; khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, an increasing number of people now work from home for at least part of the week.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the trend; position — advantages outweigh disadvantages for most office work, if managed well.",
+      "vi": "Mở bài: diễn đạt lại xu hướng; lập trường — lợi nhiều hơn hại với phần lớn công việc văn phòng nếu được quản lý tốt."
+     },
+     {
+      "en": "Body 1: advantages — no commuting (time, money, emissions), flexibility for families, wider talent pool for employers.",
+      "vi": "Thân bài 1: lợi ích — không phải đi lại (thời gian, tiền, khí thải), linh hoạt cho gia đình, doanh nghiệp tuyển được người ở xa."
+     },
+     {
+      "en": "Body 2: disadvantages — isolation, blurred work-life boundaries, harder for young staff to learn; these can be reduced by hybrid arrangements.",
+      "vi": "Thân bài 2: bất lợi — cô lập, ranh giới công việc và đời sống mờ nhạt, nhân viên trẻ khó học hỏi; có thể giảm bằng mô hình kết hợp."
+     },
+     {
+      "en": "Conclusion: advantages outweigh disadvantages, especially with hybrid work.",
+      "vi": "Kết bài: lợi nhiều hơn hại, nhất là khi làm việc kết hợp."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "Over the past decade, and especially since the pandemic, working from home for part of the week has become normal for millions of office employees. Although this shift brings some genuine problems, I believe its benefits are greater, provided that employers organise it sensibly.\n\nThe most obvious advantage is the end of the daily commute. In large cities, workers may spend two hours or more travelling each day, which is not only tiring and expensive but also adds to traffic congestion and pollution. Working from home returns that time to employees, who can use it to rest, exercise or care for their families. Flexibility is particularly valuable for parents of young children and for people with disabilities, who may find a full office week difficult. Employers benefit too, since they can recruit talented staff who live far away and reduce the cost of renting office space.\n\nNevertheless, remote work has clear drawbacks. Many people feel isolated without colleagues around them, and the boundary between work and private life can disappear when a laptop is always on the kitchen table. Younger employees may suffer most, because they learn a great deal simply by watching and listening to more experienced colleagues. However, these problems are largely solved by a hybrid model, in which staff spend two or three days in the office for meetings, training and social contact, and the remaining days at home for focused work.\n\nIn conclusion, while working from home can lead to loneliness and weaker professional development, these risks can be managed. Given the savings in time, money and environmental impact, I am convinced that the advantages outweigh the disadvantages.",
+    "notes": {
+     "en": "Answers the 'outweigh' question directly in the introduction and conclusion; disadvantages are acknowledged and then answered with a solution (hybrid model), which strengthens the position; accurate collocations (daily commute, focused work, professional development); about 300 words.",
+     "vi": "Trả lời trực tiếp câu hỏi 'outweigh' ở mở bài và kết bài; thừa nhận bất lợi rồi đưa giải pháp (mô hình kết hợp) giúp lập trường thuyết phục hơn; kết hợp từ chính xác (daily commute, focused work, professional development); khoảng 300 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you like taking photos?",
+      "model": "Yes, though I'm far from a professional. I mostly take photos of food and of places I visit, just so I can remember them later. I think my phone has about ten thousand pictures on it at the moment."
+     },
+     {
+      "q": "Do you prefer taking photos of people or of places?",
+      "model": "Places, definitely. People often feel awkward in front of a camera, including me, whereas a quiet street or a sunset doesn't mind how long you take to get the shot right."
+     },
+     {
+      "q": "Do you ever print your photos?",
+      "model": "Hardly ever, which is a bit of a shame. My grandparents have albums full of printed photographs, and looking through them is really special. Maybe I should print my favourite ones from each year."
+     },
+     {
+      "q": "What's the weather usually like where you live?",
+      "model": "It's hot and humid for most of the year, with a long rainy season in the summer. We do get a short cooler period around the New Year, which is my favourite time of year."
+     },
+     {
+      "q": "Does the weather ever affect your plans?",
+      "model": "All the time. During the rainy season a sudden storm can make the roads flood in minutes, so I always check the forecast before I go out and keep a raincoat in my bag."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a time when you helped someone.",
+     "points": [
+      "who you helped",
+      "what the situation was",
+      "how you helped them"
+     ],
+     "final": "and explain how you felt about helping this person.",
+     "model": "I'd like to describe a time last year when I helped an elderly man who was lost at a bus station.\n\nIt was a Saturday afternoon and I was waiting for a bus back to my university. I noticed a man in his seventies who kept walking up and down, looking at a piece of paper and then at the departure boards. He seemed quite confused and a little upset, and nobody else was paying any attention to him, so I went over and asked whether he needed any help.\n\nIt turned out he was trying to visit his daughter, who had recently moved to a new area, and he'd written down the name of the district but not the bus number. His phone battery had also died, so he couldn't call her. I lent him my phone so he could ring his daughter, and then I looked up the route on a map app. His bus was leaving from a completely different part of the station, so I walked him there and made sure he got on the right one.\n\nAfterwards I felt genuinely happy, probably more than I expected. It only took about twenty minutes, but it obviously made a big difference to him. He kept thanking me and even tried to give me some money, which I refused. It also made me think about my own grandparents and how easy it is for older people to feel lost in busy, modern places. Since then I've tried to be a bit more aware of people around me who might need help."
+    }
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why are some people more willing to help strangers than others?",
+      "model": "Personality plays a part, but I think upbringing matters even more. Children who see their parents helping neighbours tend to do the same as adults. Circumstances matter too: in a crowded place people often assume someone else will help, so they do nothing."
+     },
+     {
+      "q": "Do you think people today are less helpful than in the past?",
+      "model": "I'm not sure they're less kind, but life in cities is more anonymous, so people know their neighbours less well. On the other hand, technology has created new ways of helping, such as online fundraising, so in some ways people help more widely than before."
+     },
+     {
+      "q": "Should schools teach children to volunteer?",
+      "model": "I think it's a good idea, as long as it isn't simply compulsory hours that students resent. Well-organised projects, like helping at a local library or an animal shelter, can teach empathy and responsibility in a way that classroom lessons can't."
+     },
+     {
+      "q": "What role should governments play in helping people in need?",
+      "model": "Governments have to provide the basic safety net, such as healthcare and support for the unemployed, because charities can't do that on a national scale. But I think they can also encourage community action, for example by giving small grants to local volunteer groups."
+     }
+    ]
+   }
+  ]
+ }
+}

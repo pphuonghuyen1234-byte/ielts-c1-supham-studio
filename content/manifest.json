@@ -1227,6 +1227,18 @@
    "added": "2026-12-24",
    "status": "new",
    "source": "claude"
+  },
+  {
+   "id": "ielts-cs-02",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "Bộ sát đề Cambridge · Test 2",
+   "level": "Band 6.0–7.5",
+   "stage": 2,
+   "file": "tests/ielts-cs-02.json",
+   "added": "2026-12-24",
+   "status": "new",
+   "source": "claude"
   }
  ],
  "targets": {

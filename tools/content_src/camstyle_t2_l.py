@@ -60,7 +60,7 @@ P2 = {
     "groups": [
         G("mcq", "mcq", "Questions 11–14. Choose the correct letter, A, B or C.", [
             mcq(11, "Visitors are asked not to use a flash in the weaving shed because", ["it can damage the old machines.", "it may disturb the people working there.", "photography is not allowed in that area."], "B", "A flash 'can startle the operators who demonstrate the machines'. Photos are allowed."),
-            mcq(12, "What was the main reason the mill stopped production?", ["competition from overseas", "a fire that damaged part of it", "a decision by the Barraclough family"], "B", "Overseas competition 'played a part', but 'the real reason was a fire in 1969'."),
+            mcq(12, "What was the main reason the mill stopped production?", ["a fire that damaged part of it", "competition from overseas", "a decision by the Barraclough family"], "A", "Overseas competition 'played a part', but 'the real reason was a fire in 1969'."),
             mcq(13, "Why is the entry fee relatively low?", ["The trust receives government money.", "Volunteers run most of the museum.", "The mill earns money from selling cloth."], "C", "Cloth sales help pay for upkeep, 'which is why our entry fee is lower'."),
             mcq(14, "What does the guide say about the steam engine?", ["It is only operated once a month.", "It was replaced in 1985.", "It can be seen working today."], "A", "'It's run on the first Sunday of every month… today it's still.'"),
         ]),
@@ -107,7 +107,7 @@ P3 = {
     "groups": [
         G("mcq", "mcq", "Questions 21–25. Choose the correct letter, A, B or C.", [
             mcq(21, "What was the largest type of packaging waste the students found?", ["coffee cups", "plastic film", "cardboard boxes"], "B", "'The biggest category wasn't coffee cups… It was the plastic film around sandwiches and salads.'"),
-            mcq(22, "According to Jun, the plastic film is a problem mainly because", ["it is difficult to separate from food.", "it cannot be recycled with other plastics.", "it is too expensive to collect."], "B", "'It can't be recycled with the other plastics, so it all goes to landfill.'"),
+            mcq(22, "According to Jun, the plastic film is a problem mainly because", ["it is difficult to separate from food.", "it is too expensive to collect.", "it cannot be recycled with other plastics."], "C", "'It can't be recycled with the other plastics, so it all goes to landfill.'"),
             mcq(23, "What prevents the café manager from changing suppliers?", ["She cannot raise her prices.", "She has a long contract.", "Her customers prefer plastic."], "A", "Alternatives cost twice as much and 'the university sets the prices, so she can't pass the cost on'."),
             mcq(24, "What does the lecturer say about the survey results?", ["The sample was too small.", "The difference between words and actions should be discussed.", "The questions were badly worded."], "B", "'That gap between what people say and what they do… You should discuss it.'"),
             mcq(25, "Priya believes students rarely bring containers because", ["it is not a social norm.", "they forget to bring them.", "it is inconvenient."], "A", "Priya: 'nobody else is doing it, so it feels odd'. Convenience is Jun's view."),
