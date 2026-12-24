@@ -1428,6 +1428,47 @@
     [data-theme="mist"] .aq-sc.ok { background: rgba(22,163,74,.18); color: #86EFAC; } [data-theme="mist"] .aq-sc.low { background: rgba(220,38,38,.18); color: #FCA5A5; }
     .aq-prev { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; font-size: 13.5px; }
     .aq-prev p { margin: 6px 0; } .aq-prev ul { margin: 4px 0 4px 18px; }
+    /* PHÒNG GIẢ LẬP · bố cục gọn */
+    #sim-s2, #sim-sc, #sim-s3, #mt-feedback-card, #mt-model-card { scroll-margin-top: 80px; }
+    .sim-dots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin-bottom: 14px; }
+    .sim-dots a { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: var(--muted); font-size: 12px; text-align: center; line-height: 1.25; min-width: 0; }
+    .sim-dots b { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; background: var(--card); border: 1px solid var(--border); color: var(--muted); }
+    .sim-dots a:hover b, .sim-dots a.on b { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .sim-dots a.on { color: var(--ink); font-weight: 600; }
+    .sim-lvl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
+    .sim-lvl .filter-pill { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 8px 6px; border-radius: 12px; white-space: normal; line-height: 1.25; min-width: 0; }
+    .sim-lvl .filter-pill b { font-size: 13.5px; } .sim-lvl .filter-pill small { font-size: 11.5px; opacity: .8; }
+    .sim-card { height: auto; }
+    .sim-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
+    .sim-head .card-title { font-size: 16px; line-height: 1.35; margin: 2px 0 0; overflow-wrap: anywhere; }
+    .sim-icons { display: flex; gap: 6px; flex-shrink: 0; }
+    .btn.icon-only { width: 36px; height: 36px; padding: 0; justify-content: center; }
+    .sim-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+    .sim-body { font-size: 14px; line-height: 1.6; color: var(--ink); }
+    .sim-body.muted { color: var(--muted); font-size: 13.5px; }
+    .sim-quote { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--amber-soft, #FFF6E5); font-size: 13.5px; line-height: 1.55; }
+    .sim-model { background: var(--primary-soft); padding: 10px 12px; border-radius: 10px; font-size: 13.5px; }
+    .sim-list { margin: 8px 0 0 18px; line-height: 1.7; }
+    .sim-input { min-height: 150px; font-size: 14px; }
+    .sim-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+    .sim-actions #mt-submit-btn { margin-left: auto; }
+    .sim-tb { margin-top: 16px; padding: 0; }
+    .sim-tb summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 16px; cursor: pointer; }
+    .sim-tb summary::-webkit-details-marker { display: none; }
+    .sim-tb summary span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .sim-tb summary b { font-size: 15px; } .sim-tb summary small { font-size: 12.5px; color: var(--muted); line-height: 1.4; }
+    .sim-tb[open] summary .ic { transform: rotate(180deg); }
+    .sim-tb-body { padding: 0 16px 16px; }
+    .sim-checks { margin-top: 10px; } .sim-checks .check-item { font-size: 13.5px; padding: 8px 10px; }
+    .sim-note { font-size: 12px; color: var(--muted); text-align: center; margin: 12px 0 0; line-height: 1.5; }
+    @media (max-width: 767px) {
+      .sim-dots a { font-size: 11px; } .sim-dots b { width: 24px; height: 24px; font-size: 11.5px; }
+      .sim-lvl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .sim-head .card-title { font-size: 15.5px; }
+      .sim-body { font-size: 13.5px; }
+      .sim-actions .btn { padding: 7px 10px; }
+      #tab-simulator { padding-bottom: 12px; }
+    }
     /* SÁCH CỦA TÔI */
     .bk-intro { display: flex; flex-direction: row; gap: 12px; align-items: flex-start; height: auto; }
     .bk-add { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 12px; }
@@ -1955,118 +1996,107 @@
              TAB 5: PHÒNG GIẢ LẬP (MICRO-TEACHING)
              ============================================================= -->
         <section class="tab-pane" id="tab-simulator">
-          <nav class="sim-steps" aria-label="Quy trình thực hành"><a href="#sim-s1" class="sim-step" data-simstep="sim-s1"><span class="ss-n">1</span><span><b>Khởi động</b><span>Teach-back 2 phút</span></span></a><a href="#sim-s2" class="sim-step" data-simstep="sim-s2"><span class="ss-n">2</span><span><b>Chọn tình huống</b><span>Cấp học & lớp</span></span></a><a href="#sim-s3" class="sim-step" data-simstep="sim-s3"><span class="ss-n">3</span><span><b>Đứng lớp</b><span>Gõ hoặc nói lời giảng</span></span></a><a href="#sim-s4" class="sim-step" data-simstep="sim-s4"><span class="ss-n">4</span><span><b>Nhận phản hồi</b><span>4 tiêu chí TESOL</span></span></a><a href="#sim-s5" class="sim-step" data-simstep="sim-s5"><span class="ss-n">5</span><span><b>Đánh giá</b><span>So với lời giảng mẫu</span></span></a></nav>
-          <div class="card-soft" style="margin-bottom:16px; font-size:13px; display:flex; gap:10px; align-items:flex-start;">
-            <span class="ic-box" style="width:34px;height:34px;"><svg class="ic sm" aria-hidden="true"><use href="#i-presentation"/></svg></span>
-            <div><strong>Cách luyện:</strong> chọn cấp học → đọc tình huống → gõ hoặc nói nguyên văn lời giảng → bấm chấm. Điểm hiện là <strong>chấm sơ bộ theo từ khóa sư phạm</strong>, chỉ để tự luyện, không thay cho nhận xét của giảng viên hướng dẫn.</div>
-          </div>
-          <!-- TEACH-BACK (chuyển từ Speaking Studio) -->
-          <article class="card" id="sim-s1" style="height:auto; margin-bottom:16px;">
-            <div class="card-header">
-              <div>
-                <div class="card-eyebrow">Teach-back · 2 phút</div>
-                <h3 class="card-title">Giảng lại một khái niệm như đang đứng lớp</h3>
-              </div>
-              <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                <button class="btn btn-soft btn-sm" id="tb-tts"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Đọc đề</button>
-                <button class="btn btn-outline btn-sm" id="tb-next">Đổi đề</button>
-              </div>
-            </div>
-            <div class="card-soft" id="tb-prompt" style="font-size:14px;"></div>
-            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:12px;">
-              <button class="btn btn-primary btn-sm" id="tb-rec">● Ghi âm (2 phút)</button>
-              <span class="badge badge-jade" id="tb-clock">02:00</span>
-              <audio id="tb-audio" controls style="display:none; max-width:100%;"></audio>
-            </div>
-            <div class="check-list" style="margin-top:12px;">
-              <label class="check-item"><input type="checkbox"/><span>Mở đầu bằng ví dụ quen thuộc với học sinh</span></label>
-              <label class="check-item"><input type="checkbox"/><span>Giải thích ngắn, dùng ngôn ngữ phù hợp trình độ</span></label>
-              <label class="check-item"><input type="checkbox"/><span>Có câu hỏi kiểm tra hiểu (CCQ)</span></label>
-              <label class="check-item"><input type="checkbox"/><span>Kết bằng một câu tóm tắt</span></label>
-            </div>
-          </article>
-
-          <!-- MICRO-TEACHING SIMULATION ROOM -->
+          <nav class="sim-dots" aria-label="Quy trình thực hành">
+            <a href="#sim-s2" data-simstep="sim-s2"><b>1</b><span>Chọn cấp</span></a>
+            <a href="#sim-sc" data-simstep="sim-sc"><b>2</b><span>Tình huống</span></a>
+            <a href="#sim-s3" data-simstep="sim-s3"><b>3</b><span>Đứng lớp</span></a>
+            <a href="#sim-s4" data-simstep="sim-s4"><b>4</b><span>Phản hồi</span></a>
+            <a href="#sim-s5" data-simstep="sim-s5"><b>5</b><span>So mẫu</span></a>
+          </nav>
           <div id="sim-root">
-            <div id="sim-s2" class="section-h" style="margin-top:4px;"><h2>Chọn cấp học</h2></div>
-            <div class="pill-bar" id="mt-level-pills">
-              <button class="filter-pill active" data-mtlvl="c1">Cấp 1 · Tiểu học (Pre-A1–A1)</button>
-              <button class="filter-pill" data-mtlvl="c2">Cấp 2 · THCS (A1–B1)</button>
-              <button class="filter-pill" data-mtlvl="c3">Cấp 3 · THPT (B1–B2)</button>
-              <button class="filter-pill" data-mtlvl="uni">Đại học · C1 / Học thuật</button>
+            <div id="sim-s2" class="sim-lvl-wrap">
+              <div class="sim-lvl" id="mt-level-pills" role="tablist" aria-label="Chọn cấp học">
+                <button class="filter-pill active" data-mtlvl="c1"><b>Tiểu học</b><small>Pre-A1–A1</small></button>
+                <button class="filter-pill" data-mtlvl="c2"><b>THCS</b><small>A1–B1</small></button>
+                <button class="filter-pill" data-mtlvl="c3"><b>THPT</b><small>B1–B2</small></button>
+                <button class="filter-pill" data-mtlvl="uni"><b>Đại học</b><small>C1 · học thuật</small></button>
+              </div>
             </div>
 
-            <div class="grid-asym">
+            <div class="grid-asym sim-grid">
               <div class="stack-gap">
-                <article class="card">
-                  <div class="card-header">
-                    <div>
+                <article class="card sim-card" id="sim-sc">
+                  <div class="sim-head">
+                    <div style="min-width:0;">
                       <div class="card-eyebrow" id="mt-eyebrow">Mentor sư phạm · Cấp 1 (Tiểu học)</div>
                       <h3 class="card-title" id="mt-scenario-title">Tình huống lớp học</h3>
                     </div>
-                    <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                      <button class="btn btn-soft btn-sm" id="mt-tts-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Đọc đề</button>
-                      <button class="btn btn-outline btn-sm" id="mt-next-btn">Đổi tình huống</button>
+                    <div class="sim-icons">
+                      <button class="btn btn-outline btn-sm icon-only" id="mt-tts-btn" aria-label="Đọc tình huống" title="Đọc tình huống"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg></button>
+                      <button class="btn btn-outline btn-sm icon-only" id="mt-next-btn" aria-label="Đổi tình huống" title="Đổi tình huống"><svg class="ic sm" aria-hidden="true"><use href="#i-refresh-cw"/></svg></button>
                     </div>
                   </div>
-                  <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px;" id="mt-skill-tags">
+                  <div class="sim-tags" id="mt-skill-tags">
                     <span class="badge badge-jade" id="mt-skill-badge">Từ vựng</span>
                     <span class="badge badge-slate" id="mt-model-badge">Mô hình: TPR &amp; Modeling</span>
                   </div>
-                  <div class="card-soft" id="mt-scenario-body" style="font-size:13.5px; margin-bottom:10px;"></div>
-                  <div class="card-soft" id="mt-student-quote" style="background:var(--amber-soft); border-color:rgba(233,184,114,0.55); font-size:13.5px;"></div>
+                  <div class="sim-body" id="mt-scenario-body"></div>
+                  <div class="sim-quote" id="mt-student-quote"></div>
                 </article>
 
-                <article class="card" id="sim-s3">
-                  <div class="card-header" style="margin-bottom:8px;">
-                    <div>
-                      <div class="card-eyebrow">Thực hành đứng lớp</div>
-                      <h3 class="card-title">Lời giảng của em (Tiếng Anh hoặc song ngữ)</h3>
+                <article class="card sim-card" id="sim-s3">
+                  <div class="sim-head">
+                    <div style="min-width:0;">
+                      <div class="card-eyebrow">Đứng lớp</div>
+                      <h3 class="card-title">Lời giảng của em</h3>
                     </div>
                     <span class="badge badge-slate" id="mt-wc-badge">0 từ</span>
                   </div>
-                  <textarea class="lined-paper" id="mt-input" style="min-height:170px;" placeholder="Gõ nguyên văn lời em sẽ nói trước lớp (câu lệnh, ICQs/CCQs, cách sửa lỗi và dẫn dắt học sinh)..."></textarea>
-                  <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:12px; flex-wrap:wrap;">
-                    <button class="btn btn-outline btn-sm" id="mt-clear-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-rotate-ccw"/></svg> Xóa nháp</button>
-                    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                      <button class="btn btn-outline btn-sm" id="mt-voice-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói thay vì gõ</button>
-                      <button class="btn btn-soft btn-sm" id="mt-show-model-btn">Xem bài giảng mẫu</button>
-                      <button class="btn btn-primary btn-sm" id="mt-submit-btn">Chấm điểm Sư phạm (+20 XP)</button>
-                    </div>
+                  <textarea class="lined-paper sim-input" id="mt-input" placeholder="Gõ nguyên văn lời em sẽ nói trước lớp: câu lệnh, câu hỏi kiểm tra (ICQs, CCQs), cách sửa lỗi…"></textarea>
+                  <div class="sim-actions">
+                    <button class="btn btn-ghost btn-sm" id="mt-clear-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-rotate-ccw"/></svg> Xóa</button>
+                    <button class="btn btn-outline btn-sm" id="mt-voice-btn"><svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói</button>
+                    <button class="btn btn-soft btn-sm" id="mt-show-model-btn">Xem mẫu</button>
+                    <button class="btn btn-primary btn-sm" id="mt-submit-btn">Chấm điểm</button>
                   </div>
                 </article>
               </div>
 
               <div class="stack-gap">
-                <article class="card" id="mt-feedback-card"><span id="sim-s4" class="anchor"></span>
-                  <div class="card-header">
-                    <div>
-                      <div class="card-eyebrow">Phản hồi Mentor</div>
-                      <h3 class="card-title">Đánh giá 4 tiêu chí TESOL</h3>
-                    </div>
-                  </div>
-                  <div id="mt-feedback-body" class="card-soft" style="font-size:13px; color:var(--muted);">
-                    Hãy gõ lời giảng bên trái và bấm <strong>Chấm điểm Sư phạm</strong> để nhận phản hồi sơ bộ. Tự soát lời giảng theo 4 tiêu chí:
-                    <ul style="margin:8px 0 0 18px; line-height:1.7;">
-                      <li><strong>Instruction Clarity</strong> (ICQs / câu lệnh ngắn)</li>
-                      <li><strong>Language Grading</strong> (Phù hợp trình độ)</li>
-                      <li><strong>Pedagogical Staging</strong> (PPP / TBL / TPR)</li>
-                      <li><strong>Error Correction</strong> (CCQs / Delayed Feedback)</li>
+                <article class="card sim-card" id="mt-feedback-card"><span id="sim-s4" class="anchor"></span>
+                  <div class="card-eyebrow">Phản hồi</div>
+                  <h3 class="card-title" style="margin-bottom:8px;">4 tiêu chí TESOL</h3>
+                  <div id="mt-feedback-body" class="sim-body muted">
+                    Gõ lời giảng rồi bấm <strong>Chấm điểm</strong> để nhận phản hồi. Tự soát theo 4 tiêu chí:
+                    <ul class="sim-list">
+                      <li><strong>Câu lệnh rõ</strong> · Instruction Clarity</li>
+                      <li><strong>Ngôn ngữ vừa trình độ</strong> · Language Grading</li>
+                      <li><strong>Trình tự sư phạm</strong> · PPP, TBL, TPR</li>
+                      <li><strong>Sửa lỗi khéo</strong> · CCQs, phản hồi sau</li>
                     </ul>
                   </div>
                 </article>
 
-                <article class="card" id="mt-model-card" style="display:none;"><span id="sim-s5" class="anchor"></span>
-                  <div class="card-header" style="margin-bottom:6px;">
-                    <div>
-                      <div class="card-eyebrow">Model Script</div>
-                      <h3 class="card-title">Lời giảng mẫu chuẩn Sư phạm</h3>
-                    </div>
-                  </div>
-                  <div id="mt-model-body" class="card-soft" style="background:var(--primary-soft); border-color:var(--border-strong); font-size:13px;"></div>
+                <article class="card sim-card" id="mt-model-card" style="display:none;"><span id="sim-s5" class="anchor"></span>
+                  <div class="card-eyebrow">Lời giảng mẫu</div>
+                  <h3 class="card-title" style="margin-bottom:8px;">So với bài của em</h3>
+                  <div id="mt-model-body" class="sim-body sim-model"></div>
                 </article>
               </div>
             </div>
+
+            <details class="card sim-card sim-tb" id="sim-s1">
+              <summary><span><b>Khởi động 2 phút</b><small>Teach-back: giảng lại một khái niệm và ghi âm (tùy chọn)</small></span><svg class="ic sm" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+              <div class="sim-tb-body">
+                <div class="sim-icons" style="justify-content:flex-start;margin-bottom:8px;">
+                  <button class="btn btn-outline btn-sm" id="tb-tts"><svg class="ic sm" aria-hidden="true"><use href="#i-volume-2"/></svg> Đọc đề</button>
+                  <button class="btn btn-outline btn-sm" id="tb-next"><svg class="ic sm" aria-hidden="true"><use href="#i-refresh-cw"/></svg> Đổi đề</button>
+                </div>
+                <div class="sim-body" id="tb-prompt"></div>
+                <div class="sim-actions" style="justify-content:flex-start;">
+                  <button class="btn btn-primary btn-sm" id="tb-rec">● Ghi âm (2 phút)</button>
+                  <span class="badge badge-jade" id="tb-clock">02:00</span>
+                  <audio id="tb-audio" controls style="display:none; max-width:100%;"></audio>
+                </div>
+                <div class="check-list sim-checks">
+                  <label class="check-item"><input type="checkbox"/><span>Mở đầu bằng ví dụ quen thuộc</span></label>
+                  <label class="check-item"><input type="checkbox"/><span>Giải thích ngắn, vừa trình độ</span></label>
+                  <label class="check-item"><input type="checkbox"/><span>Có câu hỏi kiểm tra hiểu (CCQ)</span></label>
+                  <label class="check-item"><input type="checkbox"/><span>Kết bằng một câu tóm tắt</span></label>
+                </div>
+              </div>
+            </details>
+            <p class="sim-note">Điểm là chấm sơ bộ theo từ khóa sư phạm, chỉ để tự luyện, không thay nhận xét của giảng viên.</p>
           </div>
         </section>
 
@@ -2793,6 +2823,12 @@
     }
     document.querySelectorAll('.sub-tabs[data-group="profile"] .sub-tab').forEach(b => b.addEventListener('click', () => { if (b.dataset.sub === 'journal') renderJournal(); }));
     document.querySelectorAll('[data-simstep]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const t = document.getElementById(a.dataset.simstep); if (t && t.offsetParent !== null) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Bước này hiện ra sau khi bạn bấm chấm lời giảng.'); }));
+    function simMark(n) { document.querySelectorAll('.sim-dots a').forEach((a, k) => a.classList.toggle('on', k < n)); }
+    simMark(2);
+    document.getElementById('mt-input').addEventListener('input', () => simMark(3));
+    document.getElementById('mt-submit-btn').addEventListener('click', () => { if (document.getElementById('mt-input').value.trim().length >= 15) simMark(4); });
+    document.getElementById('mt-show-model-btn').addEventListener('click', () => simMark(5));
+    document.querySelectorAll('[data-mtlvl]').forEach(b => b.addEventListener('click', () => simMark(2)));
     setTimeout(async () => { try { const man = await getJSON('manifest.json'); const f = (man.tests || []).filter(t => t.kind === 'full'); const n = ex => f.filter(t => t.exam === ex).length; const e1 = document.getElementById('mq-ielts'), e2 = document.getElementById('mq-cambridge'); if (e1) e1.textContent = `${n('ielts')} đề trọn bộ · 4 phần · khoảng 2 giờ 45 phút`; if (e2) e2.textContent = `${n('cambridge')} đề trọn bộ · 4 bài thi · khoảng 4 giờ`; } catch {} }, 900);
 
     /* NAVIGATION & SUB-TABS */
@@ -3638,11 +3674,11 @@
     document.getElementById('mt-voice-btn').addEventListener('click', e => {
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
       if (!SR) return toast('Trình duyệt chưa hỗ trợ nhận giọng nói — hãy dùng Chrome hoặc Edge.');
-      if (mtSR) { try { mtSR.stop(); } catch {} mtSR = null; e.target.innerHTML = '<svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói thay vì gõ'; return; }
+      if (mtSR) { try { mtSR.stop(); } catch {} mtSR = null; e.target.innerHTML = '<svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói'; return; }
       const box = document.getElementById('mt-input'), base = box.value ? box.value.trim() + ' ' : '';
       mtSR = new SR(); mtSR.lang = 'en-US'; mtSR.continuous = true; mtSR.interimResults = true;
       mtSR.onresult = ev => { let t = ''; for (let i = 0; i < ev.results.length; i++) t += ev.results[i][0].transcript + ' '; box.value = base + t.trim(); box.dispatchEvent(new Event('input')); };
-      mtSR.onend = () => { mtSR = null; e.target.innerHTML = '<svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói thay vì gõ'; };
+      mtSR.onend = () => { mtSR = null; e.target.innerHTML = '<svg class="ic sm" aria-hidden="true"><use href="#i-mic"/></svg> Nói'; };
       try { mtSR.start(); e.target.textContent = '■ Dừng nói'; } catch { mtSR = null; }
     });
     document.getElementById('mt-show-model-btn').addEventListener('click', () => {
