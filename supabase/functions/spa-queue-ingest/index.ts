@@ -19,13 +19,21 @@ async function fromOurWorkflow(req: Request) {
 
 const json = (status: number, body: unknown) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
 
+function serviceKey() {
+  const legacy = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+  if (legacy) return legacy;
+  try { const m = JSON.parse(Deno.env.get("SUPABASE_SECRET_KEYS") || "{}"); return m.default || Object.values(m)[0] || ""; } catch { return ""; }
+}
+
 Deno.serve(async (req) => {
   if (!(await fromOurWorkflow(req))) return json(401, { error: "unauthorized" });
-  const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
+  const key = serviceKey();
+  if (!key) { console.error("no service key in env"); return json(500, { error: "config", message: "no service key" }); }
+  const sb = createClient(Deno.env.get("SUPABASE_URL")!, key, { auth: { persistSession: false, autoRefreshToken: false } });
 
   if (req.method === "GET") {
     const { data, error } = await sb.from("spa_content_queue").select("kind,title,target,status").order("created_at", { ascending: false }).limit(1000);
-    if (error) return json(500, { error: "db", message: error.message });
+    if (error) { console.error("select", error.message); return json(500, { error: "db", message: error.message }); }
     return json(200, { items: data });
   }
   if (req.method !== "POST") return json(405, { error: "method" });
@@ -43,7 +51,7 @@ Deno.serve(async (req) => {
     status: "pending",
   };
   const { data, error } = await sb.from("spa_content_queue").insert(row).select("id").single();
-  if (error) return json(500, { error: "db", message: error.message });
+  if (error) { console.error("insert", error.message); return json(500, { error: "db", message: error.message }); }
   console.log(JSON.stringify({ fn: "spa-queue-ingest", id: data.id, kind: row.kind }));
   return json(200, { id: data.id });
 });

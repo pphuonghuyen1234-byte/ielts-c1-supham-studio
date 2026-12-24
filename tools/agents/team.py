@@ -42,7 +42,10 @@ def oidc():
 def queue(method, body=None):
     req = urllib.request.Request(INGEST, method=method, data=json.dumps(body).encode() if body else None,
                                  headers={'Authorization': f'Bearer {oidc()}', 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(req, timeout=60) as r: return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r: return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'Hàng chờ báo lỗi HTTP {e.code}: {e.read().decode(errors="ignore")[:300]}')
 
 # ---------- Agent 2: Tìm kiếm (Gemini + Google Search) ----------
 def resolve(u):
@@ -270,8 +273,8 @@ def main():
             summary.append(f"- (thử) {item['kind']}: {item['title']}"); continue
         try:
             r = queue('POST', item); summary.append(f"- {item['kind']}: {item['title']} → hàng chờ ({r.get('id')})")
-        except urllib.error.HTTPError as e:
-            summary.append(f"- LỖI gửi {item['title']}: HTTP {e.code} {e.read().decode(errors='ignore')[:200]}")
+        except Exception as e:
+            summary.append(f"- LỖI gửi {item['title']}: {str(e)[:300]}")
     text = '\n'.join(summary) or '- Không có mục nào qua thẩm định lần này.'
     print('\nKẾT QUẢ:\n' + text)
     with open(os.path.join(G.ROOT, '.ai_team_summary.txt'), 'w', encoding='utf-8') as f: f.write(text)
