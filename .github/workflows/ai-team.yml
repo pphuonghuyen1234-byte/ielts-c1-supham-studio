@@ -44,6 +44,14 @@ jobs:
           SCENARIOS: ${{ github.event.inputs.scenarios || '3' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
         run: python3 tools/agents/team.py
+      - name: Lưu bản sao kết quả (phòng khi gửi lỗi)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-team-output
+          path: .ai_team_out.json
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Tóm tắt
         if: always()
         run: |

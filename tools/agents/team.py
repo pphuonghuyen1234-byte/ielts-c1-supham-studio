@@ -30,15 +30,12 @@ def log(*a):
     s = ' '.join(str(x) for x in a); print(s); LOG.append(s[:300])
 
 # ---------- Hàng chờ (OIDC) ----------
-_tok = None
 def oidc():
-    global _tok
-    if _tok: return _tok
+    """Mã OIDC chỉ sống vài phút — xin mã mới cho mỗi lần gọi hàng chờ."""
     url, bearer = os.environ.get('ACTIONS_ID_TOKEN_REQUEST_URL'), os.environ.get('ACTIONS_ID_TOKEN_REQUEST_TOKEN')
     if not url: raise RuntimeError('Không có mã OIDC (workflow cần "permissions: id-token: write").')
     req = urllib.request.Request(url + '&audience=c1-studio-queue', headers={'Authorization': f'Bearer {bearer}'})
-    with urllib.request.urlopen(req, timeout=30) as r: _tok = json.loads(r.read())['value']
-    return _tok
+    with urllib.request.urlopen(req, timeout=30) as r: return json.loads(r.read())['value']
 def queue(method, body=None):
     req = urllib.request.Request(INGEST, method=method, data=json.dumps(body).encode() if body else None,
                                  headers={'Authorization': f'Bearer {oidc()}', 'Content-Type': 'application/json'})
@@ -65,7 +62,9 @@ Cambridge English, Council of Europe (CEFR), Vietnam's Ministry of Education and
 Write concise research notes in English (500–800 words): key concepts and definitions with who proposed them, current evidence,
 typical classroom practice, issues specific to Vietnamese schools (class size, exams, textbooks such as Global Success), and common misconceptions.
 Attribute claims to their sources in the text. Do NOT copy long passages; paraphrase. No JSON."""
-    for m in models[:3]:
+    tries = [(m, k) for k in range(3) for m in models[:4]]  # 3 vòng qua tối đa 4 model, nghỉ dần khi quá tải
+    for i, (m, k) in enumerate(tries):
+        if k and i % min(4, len(models)) == 0: time.sleep(60 * k)
         try:
             d = G.http('POST', f'{G.API}/models/{m}:generateContent', {
                 'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
@@ -83,8 +82,8 @@ Attribute claims to their sources in the text. Do NOT copy long passages; paraph
             log(f'  [tìm kiếm] {m}: {len(notes)} ký tự, {len(srcs)} nguồn')
             if notes: return notes, srcs[:12]
         except Exception as e:
-            log(f'  [tìm kiếm] {m} lỗi: {str(e)[:160]}')
-            time.sleep(10)
+            log(f'  [tìm kiếm] {m} lỗi: {str(e)[:120]}')
+            if '404' in str(e): models = [x for x in models if x != m] or models
     return '', []
 
 # ---------- Agent 4: Thẩm định chéo ----------
@@ -232,7 +231,10 @@ def make_scenario(level, taken_titles):
         try: obj = G.ask(SC_SYS, msg)
         except Exception as e: log('  [soạn] bỏ:', str(e)[:200]); return None
         obj['level'] = level
-        if isinstance(obj.get('keywords'), list): obj['keywords'] = [str(k).strip().lower() for k in obj['keywords']]
+        if isinstance(obj.get('keywords'), list):
+            kws = [re.sub(r"[^a-z' -]", '', str(k).strip().lower()).strip() for k in obj['keywords']]
+            short = [k for k in kws if k and len(k.split()) <= 2]
+            obj['keywords'] = list(dict.fromkeys(short if len(short) >= 6 else kws))[:14]
         bad = check_scenario(obj)
         if obj.get('title') in taken_titles: bad.append('title duplicates an existing scenario')
         if bad: log(f'  [máy kiểm] vòng {rnd}: {bad[:3]}'); fix = bad; continue
@@ -275,6 +277,7 @@ def main():
             r = queue('POST', item); summary.append(f"- {item['kind']}: {item['title']} → hàng chờ ({r.get('id')})")
         except Exception as e:
             summary.append(f"- LỖI gửi {item['title']}: {str(e)[:300]}")
+    with open(os.path.join(G.ROOT, '.ai_team_out.json'), 'w', encoding='utf-8') as f: json.dump(done, f, ensure_ascii=False)
     text = '\n'.join(summary) or '- Không có mục nào qua thẩm định lần này.'
     print('\nKẾT QUẢ:\n' + text)
     with open(os.path.join(G.ROOT, '.ai_team_summary.txt'), 'w', encoding='utf-8') as f: f.write(text)
