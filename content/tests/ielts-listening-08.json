@@ -1,0 +1,839 @@
+{
+ "id": "ielts-listening-08",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 08",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a pottery studio to book an evening ceramics course.",
+    "script": [
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Good afternoon, Claybrook Pottery Studio, Mark speaking. How can I help you?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Hi there. I saw a poster in the café about your evening courses, and I'd like to book a place on one if there's still space."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Certainly. Let me take a few details first. Could I have your full name, please?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Yes, it's Nadia Benali. That's B, E, N, A, L, I."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Thank you, Nadia. And what's your home address, just for the registration form?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "It's 18 Orchard Road. Orchard, like the fruit trees."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Got it. Now, have you done much pottery before? We run a beginners course and an intermediate one."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I painted a few ready-made mugs at a friend's birthday once, but I've never actually shaped clay myself, so I definitely need the beginners group."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "That's the best place to start. You'll learn basic hand-building as well as how to use the wheel. Now, we offer that level on Tuesdays and Thursdays. Which evening suits you better?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Tuesday would have been ideal, actually."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Ah, I'm afraid Tuesday is completely full — there's a waiting list of four people. I still have two places left on Thursday, though."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Thursday works too, so I'll take that."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Lovely. The September term has already started, so your course begins next month — on the fourteenth of October. It runs for eight weeks in a row."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Fourteenth of October, great. And what time do the classes finish?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "The studio doors open at 6.15 so people can make a cup of tea, and the class itself runs from 6.30 to 8.30. We lock up at nine o'clock."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That's a really convenient time. How much is the course altogether?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "It's £160 for all eight sessions, and that includes all your clay, glazes and kiln firing. We don't need the full amount today — just a deposit of £40 to hold your place. You pay the remaining £120 on the first night."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Oh, that sounds very reasonable. Is there anything I should bring along with me?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "We provide all the tools, sponges and hand towels. The only thing we ask students to bring is an old apron, because clay gets everywhere, especially when you're on the wheel."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I've got one at home I don't mind getting messy. And just to check where you are — is the studio still opposite the bank?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "No, we moved out of that building last year. We're on Mill Lane now, right next to the bakery. You'll probably smell the bread as you walk past. There's a big library further down the road, and free parking behind the supermarket if you're driving."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Oh, I know the bakery well, so I'll find it easily. Who will be teaching the Thursday group?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "That's our senior tutor, Ms Halstead. I'll spell that for you: H, A, L, S, T, E, A, D. Just ask for her when you arrive and she'll show you to your bench."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Brilliant. Can I pay the deposit by card now?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Yes, of course. Whenever you're ready."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Claybrook Pottery Studio — Course booking",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Nadia ________",
+        "answer": [
+         "Benali"
+        ],
+        "explain": "The surname is spelled out: B-E-N-A-L-I."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Road",
+        "answer": [
+         "Orchard"
+        ],
+        "explain": "Nadia says: 'It's 18 Orchard Road. Orchard, like the fruit trees.'"
+       },
+       {
+        "n": 3,
+        "q": "Course level: ________",
+        "answer": [
+         "beginners"
+        ],
+        "explain": "She has never shaped clay herself, so she chooses 'the beginners group'."
+       },
+       {
+        "n": 4,
+        "q": "Evening chosen: ________",
+        "answer": [
+         "Thursday"
+        ],
+        "explain": "Tuesday is full, so Nadia accepts Thursday: 'Thursday works too, so I'll take that.'"
+       },
+       {
+        "n": 5,
+        "q": "Start date: 14th ________",
+        "answer": [
+         "October"
+        ],
+        "explain": "'your course begins next month — on the fourteenth of October'. The September term has already started."
+       },
+       {
+        "n": 6,
+        "q": "Class times: 6.30 to ________ p.m.",
+        "answer": [
+         "8.30"
+        ],
+        "explain": "'the class itself runs from 6.30 to 8.30'. 6.15 is when doors open and 9.00 is closing time."
+       },
+       {
+        "n": 7,
+        "q": "Deposit payable today: £________",
+        "answer": [
+         "40"
+        ],
+        "explain": "'just a deposit of £40 to hold your place'. £160 is the full fee and £120 is paid on the first night."
+       },
+       {
+        "n": 8,
+        "q": "Item to bring: an old ________",
+        "answer": [
+         "apron"
+        ],
+        "explain": "'The only thing we ask students to bring is an old apron'. Tools, sponges and towels are provided."
+       },
+       {
+        "n": 9,
+        "q": "Studio location: next to the ________",
+        "answer": [
+         "bakery"
+        ],
+        "explain": "'We're on Mill Lane now, right next to the bakery.' The old building was opposite the bank."
+       },
+       {
+        "n": 10,
+        "q": "Tutor's name: Ms ________",
+        "answer": [
+         "Halstead"
+        ],
+        "explain": "Mark spells the tutor's surname: H-A-L-S-T-E-A-D."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A park manager welcomes visitors on an introductory tour of Alderwood Sculpture Park.",
+    "script": [
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "Good morning, everyone, and welcome to Alderwood Sculpture Park. My name's Graham, and I'm the park manager here. Before we stroll out along the trail, let me share a few quick details about the park and what you'll see today."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "People often assume this estate started out as a charity project to restore the old stone house over there, or that it began as an exhibition for local schools. In fact, we opened in 1998 with a very specific aim: to give professional sculptors a large outdoor space where they could build and display oversized works that simply wouldn't fit inside a normal gallery. The house itself wasn't restored until years later, when we received a separate heritage grant."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "The main trail is about three kilometres long and follows gravel paths. If anyone in your group prefers not to walk that far, we do operate a quiet electric buggy service every day from April to October. It's completely free of charge, though you do need to book a seat at the entrance desk before setting off, because there are only six seats on each trip."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "A couple of simple rules to help us look after the site. Dogs on short leads are very welcome along the main paths, and we actually encourage you to use the picnic tables beside the lake rather than leaving food wrappers around the woods. The one thing we must ask is that you don't walk on the grass directly around the wooden sculptures. The ground gets very soft there, and the roots beneath those pieces are protected."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "Do allow time for lunch at the park café before you head home. You'll notice the plates and bowls are handmade by our resident potters, which looks lovely, though the real talking point is our summer menu. We tried outdoor wood-fired pizzas last year, but we've moved back to fresh seasonal dishes — and much of the produce, including our salads, courgettes and herbs, comes straight from our own walled kitchen garden just behind the courtyard."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "Finally, before we start the walk, a bit of exciting news. Visitors often ask about late evening openings, though without streetlights across the woods that still isn't safe for us to offer, and we already enlarged the main car park two years ago. What is happening right now, though, is that construction is underway on a new indoor exhibition hall, due to open next spring. That will finally let us display smaller, more delicate works all winter."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "Right, let's talk briefly about the five main sculptures we'll pass on this morning's route. Our first stop is The Iron Arch, standing at the edge of the meadow. It's huge, yet it was built entirely out of old railway track and scrap iron donated by a local factory. It looks heavy and solid, and of course it doesn't move an inch."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "From there we drop down towards the pond to see The Silver Horizon. Some visitors assume those thin curved panels ring like bells if you touch them, though they're actually completely silent. Instead, the whole piece is balanced so delicately on a single central pin that even a light breeze sets the curved blades turning slowly above the water."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "Next is the Oak Circle, arranged in the shady clearing under the beech trees. Children often try to climb up the tall outer posts, so please make sure they don't do that. However, the lower logs inside the circle are carved flat specifically so that visitors can sit down, rest their legs and enjoy the quiet of the woodland."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "Our fourth stop is the Bronze Column. It has stood in that spot for nearly twelve years and hasn't needed a single repair since it arrived. If you gently tap the side plates with the palm of your hand, the hollow shape produces a deep humming note that carries right across the glade — please do have a go."
+     },
+     {
+      "sp": "Graham",
+      "v": "m2",
+      "text": "And finally, we reach the Hilltop Frame, which stays open throughout the year and is never closed for maintenance. Unlike most of the artworks in the park, this wide steel frame was actually designed as an interactive piece — visitors are welcome to climb up onto its broad lower steps and sit inside it for a photograph. Right, if you'd like to follow me, we'll head over to The Iron Arch first."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was Alderwood Sculpture Park originally created?",
+        "options": [
+         "to display work by local schoolchildren",
+         "to give sculptors outdoor space for large works",
+         "to raise money to restore the historic house"
+        ],
+        "answer": "B",
+        "explain": "'we opened in 1998 with a very specific aim: to give professional sculptors a large outdoor space where they could build and display oversized works'. The house was restored years later by a grant."
+       },
+       {
+        "n": 12,
+        "q": "What does Graham say about the electric buggy service?",
+        "options": [
+         "It must be booked at the entrance desk.",
+         "It operates only at weekends.",
+         "It charges a fee for every visitor."
+        ],
+        "answer": "A",
+        "explain": "'you do need to book a seat at the entrance desk before setting off'. It runs every day from April to October and is free of charge."
+       },
+       {
+        "n": 13,
+        "q": "Visitors are asked NOT to",
+        "options": [
+         "bring dogs onto the main paths.",
+         "eat picnics near the lake.",
+         "walk on the grass around the wooden sculptures."
+        ],
+        "answer": "C",
+        "explain": "'The one thing we must ask is that you don't walk on the grass directly around the wooden sculptures.' Dogs on short leads and picnics by the lake are both welcome."
+       },
+       {
+        "n": 14,
+        "q": "What is special about the café's summer menu?",
+        "options": [
+         "All dishes are cooked over an outdoor wood fire.",
+         "Many ingredients are grown inside the park.",
+         "Every recipe is designed by visiting artists."
+        ],
+        "answer": "B",
+        "explain": "'much of the produce, including our salads, courgettes and herbs, comes straight from our own walled kitchen garden'. Wood-fired pizzas were last year, and potters make the plates, not the menu."
+       },
+       {
+        "n": 15,
+        "q": "What new development is planned for next year?",
+        "options": [
+         "An indoor exhibition hall will open.",
+         "Opening hours will extend into the evening.",
+         "A larger car park will be built."
+        ],
+        "answer": "A",
+        "explain": "'construction is underway on a new indoor exhibition hall, due to open next spring'. Evening openings are not safe, and the car park was enlarged two years ago."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What feature applies to each of the following sculptures? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "visitors are allowed to climb on it"
+       },
+       {
+        "key": "B",
+        "text": "it moves in the wind"
+       },
+       {
+        "key": "C",
+        "text": "it was recently repaired"
+       },
+       {
+        "key": "D",
+        "text": "it contains seating for resting"
+       },
+       {
+        "key": "E",
+        "text": "it makes a sound when touched"
+       },
+       {
+        "key": "F",
+        "text": "it is closed for maintenance"
+       },
+       {
+        "key": "G",
+        "text": "it is made from recycled metal"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "The Iron Arch",
+        "answer": "G",
+        "explain": "'built entirely out of old railway track and scrap iron donated by a local factory'."
+       },
+       {
+        "n": 17,
+        "q": "The Silver Horizon",
+        "answer": "B",
+        "explain": "'even a light breeze sets the curved blades turning slowly above the water'. Graham notes it is silent, not ringing."
+       },
+       {
+        "n": 18,
+        "q": "Oak Circle",
+        "answer": "D",
+        "explain": "'the lower logs inside the circle are carved flat specifically so that visitors can sit down, rest their legs'. Climbing the outer posts is forbidden."
+       },
+       {
+        "n": 19,
+        "q": "Bronze Column",
+        "answer": "E",
+        "explain": "'If you gently tap the side plates with the palm of your hand, the hollow shape produces a deep humming note'. It has not needed repairs."
+       },
+       {
+        "n": 20,
+        "q": "Hilltop Frame",
+        "answer": "A",
+        "explain": "'visitors are welcome to climb up onto its broad lower steps'. It stays open all year and is never closed for maintenance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two urban studies students, Hannah and Omar, discuss their fieldwork project on neighbourhood playgrounds.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Hi Omar. Thanks for meeting up — we've got to finish our playground fieldwork report by Friday, so let's go through what we found."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Definitely. I'm really glad we chose neighbourhood playgrounds in the end, even though I was surprised how much published research already exists on them."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Me too — there were loads of articles to read! Still, it was the most practical topic for us, because we both live within ten minutes of three completely different playgrounds. Visiting them straight after lectures saved us hours."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "And it really helped that you'd spent two summers working as a play-scheme leader in a park before university. Having that experience meant you already knew what details to look out for."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "True. I did email the local council asking if they'd like a copy of our survey, though they haven't replied yet. And we definitely kept our methods simple — just paper clipboards and tally sheets rather than any new software."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Good thing too. Now, looking at our observation notes — what surprised you most across the three sites?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Well, I'd expected to see groups of teenagers hanging out there in the evenings, and we hardly saw any. And the swings were busy every single minute, just like I guessed. What genuinely surprised me was seeing parents and grandparents chatting away to complete strangers — almost as if the playground were functioning like a little community café."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Yes, that social side really stood out. Mind you, getting all the data wasn't straightforward."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "No! People were actually very friendly — hardly anyone refused to answer our questions. One playground had a broken slide cordoned off, which was a bit of a pity, though it stayed open. What really threw our timetable off was losing two whole Saturday mornings to heavy rain. We had to rush out on weekday afternoons to make up the hours."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Still, we got forty-two completed parent interviews in the end. And there was such a clear winner when we asked what feature mattered most to them."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Right. Kids obviously love modern climbing equipment, and a few parents mentioned soft rubber ground surfaces. Yet again and again, the number-one priority for parents was having enough benches positioned with a clear view of the whole play area, so they could keep an eye on every corner without losing sight of their children."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "What did you think about the council notice we spotted at Oakfield Park — the plan to replace the old wooden structures with metal ones?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Well, apparently metal works out cheaper over ten years because it needs less painting. I did wonder if older children might prefer metal, though I'm not sure."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "I doubt they'd care much either way, honestly. I see why the council likes the durability, but to me shiny metal looks cold and makes the whole space feel much less welcoming. Natural wood blends into the park far better."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Good point — let's include that argument. Now, shall we plan our final edits to the written report? First, the literature review."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "At the moment it's nearly 900 words, which is far too long for a 3,000-word report. Let's cut it right back to about 400 words so we leave room for our own findings."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Agreed. What about the site descriptions section? Reading three paragraphs explaining where each gate and bus stop is feels pretty dry."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Should we add more photographs there?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "No, our document file is already huge with the photos we put in. What would work much better is a clear map showing all three playgrounds and the nearby streets."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Nice idea, I'll draw that tonight. Next are the data tables. Do you think we should move them to the appendix to keep the body tidy?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "No, our marking guide says the key tables belong right in the results section. What worried me was that two of the percentage columns didn't seem to add up to 100 when I glanced at them. Let's go back through the spreadsheets and double-check all the figures before we submit."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Whoa, definitely do that! And finally, the recommendations section."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "I read it aloud this morning and the wording sounds way too technical — full of urban-planning jargon. Since our tutor wants it to read like a brief a local councillor could actually use, let's rewrite that section in simpler, more straightforward language."
+     },
+     {
+      "sp": "Omar",
+      "v": "m1",
+      "text": "Sounds like a solid plan. Let's divide those four jobs and check in again tomorrow evening."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO reasons do the students give for choosing neighbourhood playgrounds as their topic?",
+        "options": [
+         "There was very little published research on them.",
+         "They live close to several different playgrounds.",
+         "The local council asked them to conduct a survey.",
+         "One of them already had relevant experience.",
+         "They wanted to test new survey software."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Both live 'within ten minutes of three completely different playgrounds', and Hannah 'spent two summers working as a play-scheme leader'. There was lots of research, the council has not replied, and they used paper clipboards rather than new software."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Hannah most during her observations?",
+        "options": [
+         "how often teenagers visited the playgrounds",
+         "how rarely children used the swings",
+         "how much adults talked to strangers"
+        ],
+        "answer": "C",
+        "explain": "'What genuinely surprised me was seeing parents and grandparents chatting away to complete strangers'. Hardly any teenagers appeared, and swings were constantly busy."
+       },
+       {
+        "n": 24,
+        "q": "What main difficulty did the students face when collecting data?",
+        "options": [
+         "Bad weather disrupted their schedule.",
+         "Parents refused to answer questions.",
+         "One playground closed for repairs."
+        ],
+        "answer": "A",
+        "explain": "'What really threw our timetable off was losing two whole Saturday mornings to heavy rain.' Parents were friendly, and the site with a broken slide stayed open."
+       },
+       {
+        "n": 25,
+        "q": "Which feature did parents rank as MOST important in a playground?",
+        "options": [
+         "modern climbing equipment",
+         "a soft rubber surface",
+         "benches with a clear view of the area"
+        ],
+        "answer": "C",
+        "explain": "'the number-one priority for parents was having enough benches positioned with a clear view of the whole play area'."
+       },
+       {
+        "n": 26,
+        "q": "What is Omar's opinion of replacing wooden structures with metal ones?",
+        "options": [
+         "It will attract more older children.",
+         "It makes the space feel less welcoming.",
+         "It costs too much in the long term."
+        ],
+        "answer": "B",
+        "explain": "'shiny metal looks cold and makes the whole space feel much less welcoming'. Metal works out cheaper over ten years, and Omar doubts older children care much."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What do the students decide to do with each section of their report? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "add more photographs"
+       },
+       {
+        "key": "B",
+        "text": "move it to the appendix"
+       },
+       {
+        "key": "C",
+        "text": "rewrite it in simpler language"
+       },
+       {
+        "key": "D",
+        "text": "include a map"
+       },
+       {
+        "key": "E",
+        "text": "double-check the statistics"
+       },
+       {
+        "key": "F",
+        "text": "shorten it"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Literature review",
+        "answer": "F",
+        "explain": "At nearly 900 words it is far too long, so they agree: 'Let's cut it right back to about 400 words.'"
+       },
+       {
+        "n": 28,
+        "q": "Site descriptions",
+        "answer": "D",
+        "explain": "Adding more photos is rejected due to file size; instead they decide on 'a clear map showing all three playgrounds and the nearby streets'."
+       },
+       {
+        "n": 29,
+        "q": "Data tables",
+        "answer": "E",
+        "explain": "Two columns didn't appear to add up to 100, so they will 'double-check all the figures'. Moving them to the appendix is rejected."
+       },
+       {
+        "n": 30,
+        "q": "Recommendations",
+        "answer": "C",
+        "explain": "It contains too much jargon, so they will 'rewrite that section in simpler, more straightforward language'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A meteorology lecture about weather balloons and how they measure the upper atmosphere.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning, everyone. Today we're moving up from ground-level weather stations to look at one of the oldest yet still most reliable tools in meteorology: the weather balloon. It might look surprisingly low-tech compared with satellites and supercomputers, yet our daily forecasts would be far less trustworthy without it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Let's begin with a brief look at the history. In the late nineteenth century, scientists first started attaching recording instruments to unmanned balloons to find out what was happening high above the clouds. Those early balloons were filled with hydrogen gas, which was cheap and gave plenty of lift, although it was also dangerously flammable — nowadays, many stations use safer helium instead. The early pioneers had another big problem too: they could only read the measurements after the balloon came back down and someone found it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "By the late 1920s, engineers finally solved that problem by attaching miniature radios to the balloons. This allowed weather data to be broadcast straight back to the ground while the balloon was still climbing. That combination — a balloon carrying both instruments and a transmitter — became known as a radiosonde, and it completely transformed weather forecasting."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "So how does a modern weather balloon actually work? The balloon itself is usually made from thin latex or synthetic rubber. That material is chosen because it can stretch enormously without tearing, starting out at roughly two metres wide on the ground before growing as big as a small bus high in the sky."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The reason for that huge expansion is simple physics. As the balloon climbs higher into the atmosphere, the surrounding air becomes much thinner and outside pressure falls sharply. Because the pressure drops, the gas trapped inside pushes outward and the balloon expands further and further."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Eventually, at roughly thirty kilometres above the surface, the rubber simply cannot stretch any more and the balloon bursts. At that moment, a small orange parachute opens automatically beneath the remains, slowing the fall so that the instrument box lands safely without injuring anyone on the ground."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Hanging below the parachute is the radiosonde itself — a lightweight foam box no bigger than a takeaway carton. Inside are tiny sensors that continuously measure four essential things as it climbs: temperature, air pressure, wind speed and humidity. The balloon takes around ninety minutes to complete its ascent, transmitting readings every single second."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "One remarkable feature of the system is international cooperation. Every day, roughly eight hundred stations around the world launch their balloons at the exact same two moments — zero hours and twelve hours according to universal time. By launching together rather than by local clock time, forecasters can combine every measurement into a single snapshot of the whole planet's atmosphere."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "There is still a geographical weakness, of course. Naturally, most launches take place on land, which leaves large blind spots over the world's oceans. To help fill those gaps, a small number of weather balloons are released from ships travelling far out at sea, though keeping those launches running is expensive and difficult in rough weather."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "You might wonder what happens to all those boxes once they land back on earth. When someone discovers a radiosonde in a field or a garden, it isn't meant to be thrown into the bin. Each returned unit carries a waterproof label printed with instructions explaining how to post it back free of charge. Many of them are cleaned, checked and flown again."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Finally, students often ask me whether satellites have made weather balloons out of date. Satellites certainly give us magnificent pictures of storms and cloud bands from space. Yet forecasters still depend heavily on balloons, because direct sensors drifting through the sky provide far more accurate measurements of the exact layers where our daily weather actually forms. Next week, we'll look at how those balloon readings are fed into computer forecast models."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Weather balloons and the upper atmosphere",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Early balloons were filled with ________ gas.",
+        "answer": [
+         "hydrogen"
+        ],
+        "explain": "'Those early balloons were filled with hydrogen gas, which was cheap and gave plenty of lift'."
+       },
+       {
+        "n": 32,
+        "q": "In the late 1920s, small ________ sent data straight back to the ground.",
+        "answer": [
+         "radios"
+        ],
+        "explain": "'engineers finally solved that problem by attaching miniature radios to the balloons'."
+       },
+       {
+        "n": 33,
+        "q": "Modern balloons are usually made of thin ________ or synthetic rubber.",
+        "answer": [
+         "latex"
+        ],
+        "explain": "'The balloon itself is usually made from thin latex or synthetic rubber.'"
+       },
+       {
+        "n": 34,
+        "q": "As the balloon rises, the surrounding air becomes much ________.",
+        "answer": [
+         "thinner"
+        ],
+        "explain": "'the surrounding air becomes much thinner and outside pressure falls sharply'."
+       },
+       {
+        "n": 35,
+        "q": "After the balloon bursts, a small ________ lowers the instruments safely.",
+        "answer": [
+         "parachute"
+        ],
+        "explain": "'a small orange parachute opens automatically beneath the remains, slowing the fall'."
+       },
+       {
+        "n": 36,
+        "q": "Sensors record temperature, air pressure, wind speed and ________.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "'tiny sensors that continuously measure four essential things… temperature, air pressure, wind speed and humidity'."
+       },
+       {
+        "n": 37,
+        "q": "Balloons worldwide are launched at the same two times using ________ time.",
+        "answer": [
+         "universal"
+        ],
+        "explain": "'zero hours and twelve hours according to universal time'."
+       },
+       {
+        "n": 38,
+        "q": "A small number of balloons are launched from ________ at sea.",
+        "answer": [
+         "ships"
+        ],
+        "explain": "'a small number of weather balloons are released from ships travelling far out at sea'."
+       },
+       {
+        "n": 39,
+        "q": "Each radiosonde carries a waterproof ________ with return instructions.",
+        "answer": [
+         "label"
+        ],
+        "explain": "'Each returned unit carries a waterproof label printed with instructions explaining how to post it back'."
+       },
+       {
+        "n": 40,
+        "q": "Compared with satellites, balloons provide more ________ measurements of the weather layers.",
+        "answer": [
+         "accurate"
+        ],
+        "explain": "'direct sensors drifting through the sky provide far more accurate measurements of the exact layers where our daily weather actually forms'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

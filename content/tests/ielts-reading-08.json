@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-08",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 08",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Fire on the lagoon: the glassmakers of Murano",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "By the late thirteenth century, Venice had become one of Europe's busiest centres of glassmaking, supplied by timber-fuelled furnaces tucked into dense residential neighbourhoods. Because most Venetian buildings of the period were constructed largely of wood, an uncontrolled blaze could consume an entire district within hours. In 1291, the city's ruling council ordered every glass furnace inside Venice to be dismantled and relocated across the lagoon to the island of Murano. The decree cited public safety as its justification, yet historians have long noted a second advantage: concentrating a lucrative and technically demanding craft on a single, easily watched island made it far simpler for Venetian officials to supervise artisans and keep proprietary methods out of foreign hands."
+     },
+     {
+      "label": "",
+      "text": "Within Murano, master glassmakers—known as maestri—occupied an unusually exalted place in the social hierarchy. To bind them to the republic, the authorities granted privileges normally reserved for the elite: masters were permitted to wear ceremonial swords, enjoyed certain legal immunities from ordinary city courts, and could see their daughters marry into noble Venetian families without diminishing the families' rank. Yet these honours carried formidable obligations. The republic treated the unauthorised emigration of skilled workers as an act of treason, threatening runaway craftsmen with the confiscation of property, the imprisonment of relatives, and, in notorious cases, pursuit by agents dispatched across the continent."
+     },
+     {
+      "label": "",
+      "text": "The technical supremacy of Murano workshops depended as much on maritime trade as on local ingenuity. Ordinary sand produced cloudy, discoloured vessels, so Venetian glassmakers sourced exceptionally pure silica from quartz-rich river pebbles gathered along the Ticino, roasting and crushing them into a fine white powder. To lower the melting temperature of the silica, they relied on soda ash acting as a flux, imported primarily from the Levant. Harvested by burning coastal plants rich in sodium compounds, this ash travelled in sealed sacks as ballast aboard merchant galleys returning to Venice from ports in Syria and Egypt."
+     },
+     {
+      "label": "",
+      "text": "Around the middle of the fifteenth century, this supply chain yielded a breakthrough that reshaped European luxury markets. A master named Angelo Barovier is traditionally credited with perfecting cristallo, a remarkably clear, colourless glass that rivalled natural rock crystal in brilliance. Barovier and his contemporaries achieved this clarity by repeatedly dissolving, boiling, and filtering Levantine ash to strip away mineral impurities, then adding small quantities of manganese dioxide to neutralise the faint greenish tint caused by traces of iron. Lightweight enough to be blown into paper-thin goblets and elaborate stemware, cristallo rapidly became a coveted diplomatic gift across royal courts from Vienna to London."
+     },
+     {
+      "label": "",
+      "text": "Clear vessels were never the island's sole achievement. Responding to European fascination with costly Chinese porcelain, Murano artisans developed lattimo, an opaque, milky-white glass prized for painted jugs and tableware. Equally demanding was filigrana, a decorative technique in which slender rods of opaque white or coloured glass were arranged inside clear molten casings and twisted to create delicate, lace-like spirals. By the sixteenth century, Venetian workshops had also mastered flat mirrors backed with tin and mercury, a product so lucrative that foreign ambassadors frequently attempted to bribe apprentices into divulging its recipe. Each family workshop closely guarded a handwritten notebook, or ricettario, recording precise firing times and mineral proportions passed silently down through generations."
+     },
+     {
+      "label": "",
+      "text": "Monopoly, however, rarely survives indefinitely. Despite Venice's harsh decrees, determined glassmakers gradually slipped away to France, the Low Countries, and England, lured by generous pensions and royal protection. Equally damaging was technological competition from abroad. English glassmakers in the late seventeenth century introduced lead glass—later termed crystal—which was heavier, brighter, and far simpler to cut than fragile Venetian cristallo. Meanwhile, workshops in Bohemia perfected potash glass suited to deep wheel engraving, a style that captured aristocratic taste across central Europe. By the time Napoleon extinguished the Venetian Republic in 1797 and dissolved the ancient guilds, fewer than a dozen active furnaces remained on Murano."
+     },
+     {
+      "label": "",
+      "text": "A revival began in the mid-nineteenth century, spearheaded by entrepreneurs such as Antonio Salviati, who collaborated with surviving island families to study museum collections and recover long-forgotten formulas. Their efforts restored Murano's international reputation, shifting its focus from everyday luxury tableware toward sculptural and decorative art glass. Today, however, the furnaces face pressures no historic guild decree could anticipate. Surging natural-gas prices strain margins for kilns that must remain lit around the clock, while inexpensive foreign imitations marketed under misleading Venetian labels erode consumer trust. Perhaps most acute is a shortage of young apprentices prepared to spend years mastering intense heat and physically exhausting movements for modest starting wages. An official authenticity seal now certifies genuine island output, yet Murano's continuity ultimately depends on attracting a new generation willing to stand before the fire."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Historians suggest that relocating glass furnaces to Murano made it easier for Venetian officials to supervise the craft.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'concentrating a lucrative and technically demanding craft on a single, easily watched island made it far simpler for Venetian officials to supervise artisans and keep proprietary methods out of foreign hands.' (Các sử gia cho rằng dời lò ra đảo Murano giúp quan chức Venice giám sát thợ thủ công dễ hơn.)"
+       },
+       {
+        "n": 2,
+        "q": "The daughters of master glassmakers were prohibited from marrying into Venice's noble families.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: masters 'could see their daughters marry into noble Venetian families without diminishing the families' rank.' The statement says the opposite."
+       },
+       {
+        "n": 3,
+        "q": "Angelo Barovier travelled to Egypt himself to obtain the raw materials required for cristallo.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions ash imported from Syria and Egypt and paragraph 4 discusses Barovier refining it, but the passage never states whether Barovier personally travelled to Egypt."
+       },
+       {
+        "n": 4,
+        "q": "Lattimo was created in an attempt to reproduce the look of imported porcelain.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5: 'Responding to European fascination with costly Chinese porcelain, Murano artisans developed lattimo, an opaque, milky-white glass prized for painted jugs and tableware.'"
+       },
+       {
+        "n": 5,
+        "q": "Handwritten recipe books known as ricettari were regularly sold at public auctions in Venice.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 says each family workshop 'closely guarded' its ricettario and passed it down through generations. Public auctions are not mentioned."
+       },
+       {
+        "n": 6,
+        "q": "English lead glass proved harder to cut than delicate Venetian cristallo.",
+        "answer": "FALSE",
+        "explain": "Paragraph 6: English lead glass was 'heavier, brighter, and far simpler to cut than fragile Venetian cristallo.'"
+       },
+       {
+        "n": 7,
+        "q": "Rising energy expenses are among the problems currently facing Murano's glassworks.",
+        "answer": "TRUE",
+        "explain": "Paragraph 7: 'Surging natural-gas prices strain margins for kilns that must remain lit around the clock.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Materials and techniques: pure silica was obtained by heating and crushing river ________ collected along the Ticino.",
+        "answer": [
+         "pebbles"
+        ],
+        "explain": "Paragraph 3: 'exceptionally pure silica from quartz-rich river pebbles gathered along the Ticino, roasting and crushing them into a fine white powder.'"
+       },
+       {
+        "n": 9,
+        "q": "Imported Levantine soda ash served as a ________, helping the silica melt at a lower temperature.",
+        "answer": [
+         "flux"
+        ],
+        "explain": "Paragraph 3: 'To lower the melting temperature of the silica, they relied on soda ash acting as a flux'."
+       },
+       {
+        "n": 10,
+        "q": "Manganese dioxide was added to cristallo to offset a faint green colour resulting from traces of ________.",
+        "answer": [
+         "iron"
+        ],
+        "explain": "Paragraph 4: 'neutralise the faint greenish tint caused by traces of iron.'"
+       },
+       {
+        "n": 11,
+        "q": "In filigrana glassware, slender coloured rods were twisted inside clear glass to produce intricate ________.",
+        "answer": [
+         "spirals"
+        ],
+        "explain": "Paragraph 5: 'twisted to create delicate, lace-like spirals.'"
+       },
+       {
+        "n": 12,
+        "q": "Competition from Europe: Bohemian workshops developed potash glass well suited to deep ________.",
+        "answer": [
+         "engraving"
+        ],
+        "explain": "Paragraph 6: 'workshops in Bohemia perfected potash glass suited to deep wheel engraving'."
+       },
+       {
+        "n": 13,
+        "q": "Current pressures: a lack of young ________ is placing the survival of traditional skills at risk.",
+        "answer": [
+         "apprentices"
+        ],
+        "explain": "Paragraph 7: 'Perhaps most acute is a shortage of young apprentices prepared to spend years mastering intense heat'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Shifting grains: the hidden scarcity of construction sand",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "To the casual observer, few natural materials appear as inexhaustible as sand. It blankets deserts, lines thousands of kilometres of coastline, and settles silently along riverbeds. Yet behind this visual promise of abundance lies an escalating resource crisis: the world is running short of the specific types of sand required for modern construction. Measured by weight, sand and gravel—known collectively as aggregates—are the most heavily extracted solid materials on the planet, surpassed in sheer volume of consumption only by water. They form the essential skeletal framework of concrete, asphalt, and glass, meaning that every motorway, apartment block, and sea wall quietly relies on a commodity most urban residents barely notice."
+     },
+     {
+      "label": "B",
+      "text": "The paradox stems from simple physics: not all grains behave alike when mixed with cement and water. Vast oceans of desert sand are largely unsuitable for load-bearing concrete because millennia of wind erosion wear them into smooth, rounded spheres. When packed together, spherical grains slide past one another rather than interlocking, producing weak mortar susceptible to cracking and collapse under stress. By contrast, sand deposited by rivers, lakes, and retreating glaciers tends to be rougher and more angular, allowing particles to lock tightly into a rigid, durable matrix. It is for this reason that even nations surrounded by dunes, including the United Arab Emirates, import millions of tonnes of river and marine sand each year to erect their high-rise skylines."
+     },
+     {
+      "label": "C",
+      "text": "Meeting industrial appetites by dredging angular sand from active river systems carries severe ecological consequences. Deepening a channel causes currents to accelerate, eroding banks, lowering water tables, and jeopardising bridge piers and flood embankments downstream. The damage is equally acute in major coastal deltas. In southern Vietnam's Mekong Delta, for instance, intensive upstream damming combined with heavy riverbed extraction has sharply curtailed the replenishment of sediment. With less solid material holding the shoreline in place, riverbanks slump away and salt water intrudes steadily further inland during the dry season, tainting freshwater aquifers, diminishing rice yields, and exposing low-lying agricultural communities to heightened coastal erosion."
+     },
+     {
+      "label": "D",
+      "text": "As accessible deposits dwindle, scarcity has nurtured a thriving—and frequently violent—illicit trade. Because sand is exceptionally bulky and expensive to haul long distances by road, illegal operations tend to cluster close to rapidly expanding metropolitan areas where demand is fiercest. Unlicensed crews dredge riverbeds or strip coastal beaches under cover of darkness, often paying bribes to secure silence and deploying intimidation against sceptical neighbours. In several Asian and African countries, local villagers, environmental campaigners, and investigative journalists who attempted to expose unregulated extraction syndicates have encountered death threats or fatal attacks, transforming a mundane building ingredient into a flashpoint for organised crime."
+     },
+     {
+      "label": "E",
+      "text": "Despite these warning signs, construction industries have been slow to treat river sand as anything other than an infinite staple, largely because its environmental costs remain excluded from market prices. Global demand continues to climb steadily as urban populations swell in emerging economies and ageing infrastructure requires replacement in industrialised states. Compounding the problem is a striking absence of reliable accounting. Because extraction is often informal, geographically dispersed, and weakly regulated, many national governments lack even rudimentary baseline data comparing the volume of sand removed each year with the rate at which rivers naturally regenerate it."
+     },
+     {
+      "label": "F",
+      "text": "A growing cohort of engineers and materials scientists contends that pressure on fragile riverbeds can be eased through both material substitution and smarter structural design. For example, manufactured sand—created by mechanically crushing quarried rock into angular particles of closely controlled size—already performs reliably in high-strength concrete, provided excess fine dust is carefully washed out. Research teams are likewise testing finely ground recycled glass, processed demolition rubble, and treated industrial slag as partial replacements for natural fine aggregate. Equally important is questioning how much concrete buildings genuinely require: leaner, structurally optimised floor slabs and wider adoption of engineered timber can trim aggregate consumption substantially without sacrificing safety."
+     },
+     {
+      "label": "G",
+      "text": "Nevertheless, technical substitutes will struggle to achieve widespread adoption unless governance catches up with geology. Policy specialists argue for enforceable international standards on dredging, systematic satellite monitoring of vulnerable river corridors, and mandatory disclosure of aggregate origins in publicly funded tenders. Redirecting a trillion-dollar building sector requires recognising sand not as cheap, disposable dirt, but as a strategic, finite resource whose extraction reshapes landscapes for generations. Doing so may modestly raise construction budgets in the short term, yet the price of continuing to mine rivers indiscriminately—in collapsed banks, salinised farmland, and lost biodiversity—will prove far steeper."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Why the most visible supply is unsuitable for building"
+       },
+       {
+        "key": "ii",
+        "text": "A shortage masked by an illusion of plenty"
+       },
+       {
+        "key": "iii",
+        "text": "Ecological damage in rivers and coastal deltas"
+       },
+       {
+        "key": "iv",
+        "text": "How volcanic rock is converted into urban skyscrapers"
+       },
+       {
+        "key": "v",
+        "text": "The rise of criminal activity around illicit extraction"
+       },
+       {
+        "key": "vi",
+        "text": "Rising demand coupled with inadequate data"
+       },
+       {
+        "key": "vii",
+        "text": "Innovations in materials and structural design"
+       },
+       {
+        "key": "viii",
+        "text": "The history of glass manufacturing in ancient ports"
+       },
+       {
+        "key": "ix",
+        "text": "Regulatory measures required to treat sand as finite"
+       },
+       {
+        "key": "x",
+        "text": "Why deserts are expanding rapidly across tropical zones"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "ii",
+        "explain": "Paragraph A contrasts sand's 'visual promise of abundance' with the reality of 'an escalating resource crisis'. (Khan hiếm bị che khuất bởi ảo giác dồi dào.)"
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B explains why 'Vast oceans of desert sand are largely unsuitable for load-bearing concrete' because wind rounds the grains."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C details eroding riverbanks, undermined bridges, and saltwater intrusion in deltas such as the Mekong."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "v",
+        "explain": "Paragraph D examines the 'thriving—and frequently violent—illicit trade', bribes, intimidation, and organised crime around illegal mining."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vi",
+        "explain": "Paragraph E pairs steadily climbing global demand with 'a striking absence of reliable accounting' and missing baseline data."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vii",
+        "explain": "Paragraph F covers 'both material substitution and smarter structural design', including manufactured sand, recycled glass, slag, and timber."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "ix",
+        "explain": "Paragraph G calls for stronger governance—dredging standards, satellite monitoring, and mandatory disclosure—to treat sand as 'a strategic, finite resource'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why does the writer mention the United Arab Emirates in paragraph B?",
+        "options": [
+         "to show that desert sand is exported mainly for making glass",
+         "to illustrate that an abundance of desert sand does not meet construction needs",
+         "to explain how wind erosion creates strong interlocking mortar",
+         "to demonstrate that marine sand is cheaper to transport than river sand"
+        ],
+        "answer": "B",
+        "explain": "Paragraph B notes that even countries 'surrounded by dunes, including the United Arab Emirates, import millions of tonnes of river and marine sand each year' because desert grains cannot lock tightly in concrete."
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph C, what happens in deltas such as the Mekong when sediment supply declines?",
+        "options": [
+         "Rivers become shallower and slower during the dry season.",
+         "Bridge foundations are strengthened by compacted mud.",
+         "Salt water advances further inland, harming farmland and water supplies.",
+         "Freshwater aquifers expand rapidly beneath coastal towns."
+        ],
+        "answer": "C",
+        "explain": "Paragraph C: 'salt water intrudes steadily further inland during the dry season, tainting freshwater aquifers, diminishing rice yields, and exposing low-lying agricultural communities to heightened coastal erosion.'"
+       },
+       {
+        "n": 23,
+        "q": "What does the writer say about illegal sand mining in paragraph D?",
+        "options": [
+         "It usually takes place near fast-growing cities because hauling sand is expensive.",
+         "It is conducted mostly in remote desert regions far from human settlement.",
+         "It has declined sharply because local residents routinely alert authorities.",
+         "It focuses primarily on extracting coarse gravel rather than fine sand."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D: 'Because sand is exceptionally bulky and expensive to haul long distances by road, illegal operations tend to cluster close to rapidly expanding metropolitan areas where demand is fiercest.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "To reduce pressure on natural riverbeds, engineers are increasingly using **(24)** sand created by crushing rock into rough, evenly sized grains. Other experimental replacements include demolition rubble, recycled glass, and treated industrial **(25)**. Beyond new materials, policy specialists call for clearer oversight, including **(26)** monitoring of river systems to track where extraction occurs.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "manufactured"
+        ],
+        "explain": "Paragraph F: 'manufactured sand—created by mechanically crushing quarried rock into angular particles of closely controlled size'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "slag"
+        ],
+        "explain": "Paragraph F: 'finely ground recycled glass, processed demolition rubble, and treated industrial slag as partial replacements'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "satellite"
+        ],
+        "explain": "Paragraph G: 'enforceable international standards on dredging, systematic satellite monitoring of vulnerable river corridors'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · What dictionaries leave out: authority, usage and the shifting record of language",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Most people consult a dictionary expecting a clear verdict. Either a word exists or it does not; either a disputed pronunciation is correct or it is a mistake waiting to be corrected. Yet this popular reverence rests on a misunderstanding of how modern lexicography operates. Far from legislating language from an ivory tower, contemporary editors largely reject the role of supreme judge. I would argue that this gap—between readers seeking timeless certainty and dictionaries capable of offering only a provisional snapshot of evolving practice—explains nearly every wave of public outrage whenever a respected edition admits a new colloquialism or relaxes an old usage restriction."
+     },
+     {
+      "label": "",
+      "text": "Historically, it is easy to see where the expectation of absolute authority originated. Samuel Johnson, whose monumental 1755 dictionary shaped written English for more than a century, routinely peppered entries with brisk personal judgements, dismissing expressions he disliked as 'low' or 'cant'. Even Johnson, however, had moments of striking realism: in his preface he conceded that any lexicographer attempting to fix a living language permanently was engaged in a task as hopeless as trying to 'lash the wind'. A decisive methodological shift arrived in the late nineteenth century, when the editors of the Oxford English Dictionary abandoned solitary guesswork in favour of historical evidence. They recruited thousands of volunteer readers to submit quotation slips drawn from published books and periodicals, ensuring that definitions rested on documented usage rather than one scholar's personal preference."
+     },
+     {
+      "label": "",
+      "text": "In the twenty-first century, digital corpora containing billions of words gathered from newspapers, novels, parliamentary transcripts, and online forums have transformed that evidentiary work. Editors can now detect rising frequencies, register shifts, and emerging senses almost in real time. Yet sheer computational scale does not guarantee impartiality; it merely renders bias less visible. Everyday spoken exchanges, regional dialects, and the voices of communities that publish less frequently in formal channels remain systematically underrepresented alongside the polished prose of journalism, law, and academic writing. Treating a vast corpus as an unproblematic mirror of the language ignores the prior question of whose words make it into the archive."
+     },
+     {
+      "label": "",
+      "text": "What a dictionary omits can prove just as telling as what it records. Throughout the print era, physical constraints governed editorial triage: every newly admitted entry consumed precious page space, sometimes forcing an archaic or rarely sighted term off the page to make room. Digital platforms have removed the excuse of paper and binding, yet lexicographers have not abandoned selectivity. Editorial committees still pause before granting permanent entry to fleeting internet coinages, requiring evidence of sustained use across varied contexts—what specialists call 'currency'—rather than a single viral season. A dictionary that swept in every passing joke or meme would quickly bury useful reference information under ephemeral clutter."
+     },
+     {
+      "label": "",
+      "text": "Even once a contested expression earns a place on the page, subtle editorial labels such as 'informal', 'archaic', 'non-standard', or 'offensive' quietly shape how readers evaluate it. Traditionalists frequently accuse editors of abandoning standards when they stop condemning disputed uses, such as employing 'literally' for rhetorical emphasis, or when they record new senses of established verbs. Conversely, other scholars contend that leaving outdated or loaded definitions unexamined risks endorsing social prejudices beneath a veneer of scholarly neutrality. Revising a definition is therefore rarely a purely technical exercise; it forces editors to weigh competing claims about which communities of speakers hold linguistic authority."
+     },
+     {
+      "label": "",
+      "text": "Does acknowledging all this compromise the usefulness of dictionaries? On the contrary. Their enduring value lies precisely in holding together stability and change—recording broad consensus while charting where usage is quietly drifting. What deserves reconsideration is not the willingness of lexicographers to register living speech, but the public habit of treating a reference book as an unalterable monument. A trustworthy dictionary earns its authority not by instructing readers how language ought to behave, but by providing a transparent, evidence-based account of how people actually communicate, accompanied by an honest recognition of the boundaries of its own lens."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Public anger over dictionary updates often stems from a mismatch between what readers expect and what dictionaries actually do.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'this gap—between readers seeking timeless certainty and dictionaries capable of offering only a provisional snapshot of evolving practice—explains nearly every wave of public outrage'."
+       },
+       {
+        "n": 28,
+        "q": "Samuel Johnson believed it was possible to freeze English usage permanently.",
+        "answer": "NO",
+        "explain": "Paragraph 2: he 'conceded that any lexicographer attempting to fix a living language permanently was engaged in a task as hopeless as trying to \"lash the wind\".'"
+       },
+       {
+        "n": 29,
+        "q": "Most nineteenth-century readers preferred Johnson's dictionary to the Oxford English Dictionary because it was shorter.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage contrasts their methods but makes no comparison of reader preference or length in the nineteenth century."
+       },
+       {
+        "n": 30,
+        "q": "Digital dictionaries now include every fleeting expression that becomes popular online for a single season.",
+        "answer": "NO",
+        "explain": "Paragraph 4: 'lexicographers have not abandoned selectivity' and still hesitate before admitting 'fleeting internet coinages' from 'a single viral season'."
+       },
+       {
+        "n": 31,
+        "q": "The public should stop treating dictionaries as permanent, unchanging monuments.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'What deserves reconsideration is... the public habit of treating a reference book as an unalterable monument.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "provide genuine evidence from published texts rather than personal preference."
+       },
+       {
+        "key": "B",
+        "text": "underrepresent spoken dialects and less frequently published communities."
+       },
+       {
+        "key": "C",
+        "text": "prove that older literary words should be deleted from print editions."
+       },
+       {
+        "key": "D",
+        "text": "demonstrate sustained use across varied contexts before inclusion."
+       },
+       {
+        "key": "E",
+        "text": "remove every social prejudice from outdated definitions automatically."
+       },
+       {
+        "key": "F",
+        "text": "influence how readers interpret disputed or sensitive terms."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Editors of the Oxford English Dictionary asked volunteer readers for quotation slips in order to",
+        "answer": "A",
+        "explain": "Paragraph 2: 'ensuring that definitions rested on documented usage rather than one scholar's personal preference.'"
+       },
+       {
+        "n": 33,
+        "q": "Even very large digital corpora tend to",
+        "answer": "B",
+        "explain": "Paragraph 3: 'Everyday spoken exchanges, regional dialects, and the voices of communities that publish less frequently in formal channels remain systematically underrepresented'."
+       },
+       {
+        "n": 34,
+        "q": "Before accepting a newly coined online expression, lexicographers usually expect it to",
+        "answer": "D",
+        "explain": "Paragraph 4: 'requiring evidence of sustained use across varied contexts—what specialists call \"currency\"'."
+       },
+       {
+        "n": 35,
+        "q": "Usage labels such as 'informal' or 'non-standard' continue to",
+        "answer": "F",
+        "explain": "Paragraph 5: 'subtle editorial labels such as \"informal\", \"archaic\", \"non-standard\", or \"offensive\" quietly shape how readers evaluate it.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "In the first paragraph, the writer suggests that ordinary users consult a dictionary hoping to",
+        "options": [
+         "discover the historical origins of regional slang.",
+         "compare the opinions of competing lexicographers.",
+         "find a definite judgement about whether a word is valid.",
+         "learn how digital corpora calculate word frequency."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 1: 'Most people consult a dictionary expecting a clear verdict. Either a word exists or it does not; either a disputed pronunciation is correct or it is a mistake'."
+       },
+       {
+        "n": 37,
+        "q": "Why does the writer refer to Samuel Johnson's remark about attempting to 'lash the wind'?",
+        "options": [
+         "to show that he ignored criticisms of his spelling choices",
+         "to argue that earlier dictionaries were more accurate than modern ones",
+         "to suggest that readers misunderstood the purpose of his preface",
+         "to illustrate that even a prescriptive editor recognised language cannot be fixed"
+        ],
+        "answer": "D",
+        "explain": "Paragraph 2 contrasts Johnson's 'brisk personal judgements' with his 'moments of striking realism' admitting it is hopeless to fix a living language permanently."
+       },
+       {
+        "n": 38,
+        "q": "What criticism does the writer make of relying on digital corpora in paragraph 3?",
+        "options": [
+         "They contain too many spelling mistakes drawn from social media.",
+         "They reflect mainstream written prose more than everyday spoken varieties.",
+         "They take several decades to register changes in word meaning.",
+         "They are too expensive for smaller publishing houses to access."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 3 says spoken exchanges and regional dialects remain underrepresented 'alongside the polished prose of journalism, law, and academic writing'."
+       },
+       {
+        "n": 39,
+        "q": "In paragraph 5, why does the writer say updating definitions is 'rarely a purely technical exercise'?",
+        "options": [
+         "It involves judgements about which speakers' usage should carry authority.",
+         "It requires advanced programming skills that most editors lack.",
+         "It forces publishers to recall thousands of printed copies.",
+         "It depends solely on surveys completed by university students."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5: 'it forces editors to weigh competing claims about which communities of speakers hold linguistic authority.'"
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the final paragraph?",
+        "options": [
+         "Lexicographers should return to stricter rules to preserve literary standards.",
+         "Dictionaries have become largely redundant in an age of online search engines.",
+         "Users should rely exclusively on spoken usage rather than written sources.",
+         "Dictionaries remain valuable when seen as transparent records of actual usage."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 6: 'A trustworthy dictionary earns its authority... by providing a transparent, evidence-based account of how people actually communicate, accompanied by an honest recognition of the boundaries of its own lens.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

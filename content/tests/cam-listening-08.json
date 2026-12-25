@@ -1,0 +1,644 @@
+{
+ "id": "cam-listening-08",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 08",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Hiring a campervan for a holiday (Questions 1–2)",
+    "context": "You hear two friends talking about hiring a campervan for a recent holiday.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "So, how did the campervan trip along the coast go? Was it worth what you paid?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Broadly speaking, yes, though I did wonder on the first evening. The guy at the hire depot spent twenty minutes demonstrating the solar panel and the fold-out awning, which we barely used, and never mentioned the trick for levelling the fridge when you're parked on a slope. We ended up eating lukewarm yoghurt for three days. Still, what threw me more was how exhausting the driving was. I'd assumed a van would feel like a slightly wider estate car, so I underestimated how much concentration narrow country lanes take."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Oh, I'd have been terrified of scratching it and losing the deposit."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "That was actually fine once I got my eye in. We were fairly lucky with the weather too — though honestly, even when it poured on Thursday, sitting inside with a mug of tea watching the rain run down the windscreen was weirdly cosy."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Sounds like you've been converted. Will you book one again next summer?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I'd jump at the chance, provided we rethink the itinerary. We tried to cram five separate stops into six days, so half the trip disappeared into packing everything away and checking into new pitches. Staying put for at least two nights at a time would make it feel far more like a proper break."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man most about travelling in a campervan?",
+        "options": [
+         "how quickly he got used to its size",
+         "how tiring it was to drive on small roads",
+         "how complicated the onboard equipment was"
+        ],
+        "answer": "B",
+        "explain": "'what threw me more was how exhausting the driving was. I'd assumed a van would feel like a slightly wider estate car, so I underestimated how much concentration narrow country lanes take.' He adapted smoothly to avoiding scratches ('fine once I got my eye in'), and the fridge issue was annoying rather than what surprised him most."
+       },
+       {
+        "n": 2,
+        "q": "What would the man change if he hired a campervan again?",
+        "options": [
+         "He would choose a different hire company.",
+         "He would travel at a drier time of year.",
+         "He would stay longer at each campsite."
+        ],
+        "answer": "C",
+        "explain": "'provided we rethink the itinerary… Staying put for at least two nights at a time would make it feel far more like a proper break.' He found the rain 'weirdly cosy' and does not suggest changing the hire firm."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Moving a small art gallery online (Questions 3–4)",
+    "context": "You hear two colleagues discussing a project to put their small art gallery's exhibitions online.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Have you had a chance to look at the visitor figures for the new virtual viewing room?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "I did, right before lunch, and they're really encouraging — far more overseas visitors than we'd predicted. What I'm less sure about is whether it's converting into actual sales. We've had plenty of enquiries from collectors abroad, yet most of them stall when they see the shipping quotes. That's something we really should have priced properly before launching the platform."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Fair point. Still, I don't think sales are the sole measure of success. The artists themselves seem delighted — two of them told me they've had invitations to speak at universities purely because lecturers stumbled across the online catalogue."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Oh, don't get me wrong, the exposure is brilliant, and it's also saved us a fortune on printing exhibition booklets. I just worry we're giving the impression that the physical gallery is secondary. Yesterday a local regular asked if there was any point coming down in person if everything's already on the website."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Hmm, that's a risk. Maybe we need to keep a few works exclusively for the gallery room, just to give people a reason to walk through the door."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "I'd back that. A teaser online, rather than the full hanging."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What problem with the online gallery does the woman identify?",
+        "options": [
+         "Delivery costs are putting potential buyers off.",
+         "Few people from outside the country are viewing it.",
+         "Artists are reluctant to share their work digitally."
+        ],
+        "answer": "A",
+        "explain": "'most of them stall when they see the shipping quotes'. Overseas visitors are actually 'far more… than we'd predicted', and the artists 'seem delighted'."
+       },
+       {
+        "n": 4,
+        "q": "Why do the speakers agree to leave some artworks off the website?",
+        "options": [
+         "to cut the cost of printing catalogues",
+         "to protect the copyright of participating artists",
+         "to encourage local visitors to attend in person"
+        ],
+        "answer": "C",
+        "explain": "After a local regular asked if visiting was still worthwhile, the man suggests keeping 'a few works exclusively for the gallery room, just to give people a reason to walk through the door', and the woman backs this idea. Booklet printing costs have already been reduced."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Judging an amateur short-story prize (Questions 5–6)",
+    "context": "You hear part of a radio interview with a novelist called Clara Dean, who recently judged a regional short-story competition.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "m1",
+      "text": "Clara, you've just finished reading nearly four hundred entries for the regional short-story prize. Was it harder than you'd expected?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Much harder, though not for the reason people usually assume. Everyone expects a stack of badly written stories, whereas the general standard of prose was genuinely impressive. What wore me down was having to reject pieces that were technically polished yet felt oddly interchangeable — as if the writers had all followed the same workshop formula. I kept longing for a slightly messy story with an unmistakable voice behind it."
+     },
+     {
+      "sp": "Presenter",
+      "v": "m1",
+      "text": "And did the eventual winner have that?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Completely. It was set on a night ferry and hardly anything happened plot-wise, yet every detail rang true. Interestingly, during our final panel meeting, one judge pushed hard for a dramatic thriller, and I nearly gave way just to keep the debate moving. I'm glad I dug my heels in, though. A competition like this ought to reward originality over safe crowd-pleasers, even if it sparks a bit of disagreement among the judges."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What did Clara find most challenging about reading the competition entries?",
+        "options": [
+         "Many well-written stories lacked individuality.",
+         "Too few entrants had mastered basic writing skills.",
+         "Most entries failed to match the competition theme."
+        ],
+        "answer": "A",
+        "explain": "'What wore me down was having to reject pieces that were technically polished yet felt oddly interchangeable'. She notes that 'the general standard of prose was genuinely impressive'."
+       },
+       {
+        "n": 6,
+        "q": "Looking back on the final judging meeting, Clara feels pleased that she",
+        "options": [
+         "persuaded the panel to shortlist two winners.",
+         "refused to compromise on the story she preferred.",
+         "supported a story with a fast-moving plot."
+        ],
+        "answer": "B",
+        "explain": "'I nearly gave way just to keep the debate moving. I'm glad I dug my heels in, though.' The dramatic thriller was championed by another judge; the winner had a quiet plot."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Studying historic shipwrecks (Questions 7–14)",
+    "context": "You hear a maritime archaeologist called Daniel Ortiz talking about his work studying historic shipwrecks.",
+    "script": [
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Hello everyone. I'm Daniel Ortiz, and I've spent the past fourteen years studying historic shipwrecks off our northern coast. People often suppose I ended up in this career because of childhood diving holidays, when in fact I couldn't swim properly until university. What first sparked my fascination with old vessels was a summer spent clerking at a busy shipyard during my gap year. Watching timber frames being bent and riveted together made me curious about how ships built centuries ago actually stayed afloat."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "When we talk about wooden wrecks, visitors to our exhibitions are always surprised that anything survives underwater at all. In warm tropical seas, wood-boring worms chew through timber within a few years. Along our cooler coast, however, hulls can stay remarkably intact if they end up buried under thick layers of silt, which cuts off the oxygen supply that decay organisms need."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Finding those buried hulls is rarely as glamorous as film documentaries suggest. You can't simply tow an underwater camera along and spot an anchor sticking out of the sand, because visibility near the coast is often barely an arm's length. Instead, we spend weeks criss-crossing the bay in a survey vessel and rely on acoustic sonar equipment to build a three-dimensional map of unusual mounds on the seabed."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Once a site is located, people always expect me to say the freezing temperature stops us working, and you certainly feel it in your fingers by November. With modern drysuits, though, cold isn't the real obstacle. Honestly, the biggest headache is the tidal currents along this stretch of coast. You can often drop onto a wreck for only forty minutes around slack water before the sea literally sweeps you past it."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Whenever we decide to raise a small wooden artefact, timing is everything. Waterlogged timber starts to shrink and crack within hours if it's left to dry out on deck. So we wrap each piece in wet foam and immerse it in fresh water straight away back at the lab, gradually flushing out the sea salt over several months — sometimes years — before conservation specialists can stabilise it."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "People always ask whether we've brought up gold coins or bronze cannons, and the truth is merchant wrecks rarely carry treasure. On a nineteenth-century cargo vessel we excavated last spring, what thrilled the crew far more than any brass fitting was an unbroken crate of medicine bottles, several still fitted with cork stoppers. Finds like that tell us infinitely more about ordinary sailors' daily lives than a warship's cannon ever could."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Contrary to what many viewers assume, our standard policy nowadays isn't to lift whole ships to the surface. Raising a hull costs millions and takes decades of treatment in a museum hall. Most of the time, leaving the wreck where it lies is far safer; covering fragile timber with weighted sandbags shields it from winter storms and passing fishing gear at a fraction of the expense."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m2",
+      "text": "Finally, if you'd like to get involved, you don't need a diving certificate at all. After heavy gales, sections of old wooden frames sometimes appear briefly at low tide along sandy beaches. If you spot one, please resist the urge to tug anything loose; just note down its exact location on your phone and let our regional heritage trust know before the tide washes back in."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Daniel says a gap-year job at a ________ first got him interested in old ships.",
+        "answer": [
+         "shipyard"
+        ],
+        "explain": "'What first sparked my fascination with old vessels was a summer spent clerking at a busy shipyard during my gap year.' Childhood diving holidays are what people wrongly assume."
+       },
+       {
+        "n": 8,
+        "q": "Wooden wrecks survive best when thick ________ keeps oxygen away from them.",
+        "answer": [
+         "silt"
+        ],
+        "explain": "'buried under thick layers of silt, which cuts off the oxygen supply'."
+       },
+       {
+        "n": 9,
+        "q": "Because underwater visibility is poor near the coast, Daniel's team uses ________ to map the seabed.",
+        "answer": [
+         "sonar"
+        ],
+        "explain": "'rely on acoustic sonar equipment to build a three-dimensional map'."
+       },
+       {
+        "n": 10,
+        "q": "According to Daniel, strong ________ are the biggest practical barrier when diving on coastal wrecks.",
+        "answer": [
+         "tidal currents"
+        ],
+        "explain": "'the biggest headache is the tidal currents along this stretch of coast'. He says cold is not the real obstacle with modern drysuits."
+       },
+       {
+        "n": 11,
+        "q": "Raised wooden objects are placed in ________ immediately to remove salt and stop them cracking.",
+        "answer": [
+         "fresh water"
+        ],
+        "explain": "'immerse it in fresh water straight away back at the lab, gradually flushing out the sea salt'."
+       },
+       {
+        "n": 12,
+        "q": "On a nineteenth-century cargo ship, the team was most excited to find a crate of ________.",
+        "answer": [
+         "medicine bottles"
+        ],
+        "explain": "'what thrilled the crew far more than any brass fitting was an unbroken crate of medicine bottles'."
+       },
+       {
+        "n": 13,
+        "q": "To protect fragile timber left on the seabed, archaeologists cover it with ________.",
+        "answer": [
+         "sandbags"
+        ],
+        "explain": "'covering fragile timber with weighted sandbags shields it from winter storms'."
+       },
+       {
+        "n": 14,
+        "q": "Volunteers who notice exposed timber on a beach should record its exact ________ rather than moving it.",
+        "answer": [
+         "location"
+        ],
+        "explain": "'just note down its exact location on your phone and let our regional heritage trust know'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Designing tactile maps and museum guides (Questions 15–20)",
+    "context": "You hear an interview with Priya Nair, who designs tactile maps and accessible guides for museums.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "With me in the studio is Priya Nair, who designs tactile maps and accessible guides for museums and historic buildings. Priya, how did you find your way into such a specialised field?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Quite by accident, really. People often guess I trained as a museum curator or studied disability advocacy at university. In truth, I was an architect working on railway stations and bus interchanges, figuring out how travellers navigate busy halls without constantly staring up at overhead signs. A curator visited one of our test sites and asked whether the same thinking could help blind visitors find their way around a sprawling historical gallery. It honestly hadn't crossed my mind before that afternoon."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "When museums try to make a tactile map themselves, what tends to go wrong?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "They usually take a standard printed floor plan and simply raise every line on it. Those maps are nearly useless. When your eyes scan a page, you take in the whole layout instantly and filter out clutter automatically. Fingertips don't work like that — if you raise every corridor, doorway, bench and toilet, the board turns into confusing static. You have to edit ruthlessly. Leave out decorative detail, widen key junctions slightly, and use only three or four unmistakably different textures so a visitor can read the layout calmly."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "How do you test whether a new map actually works?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Early on, museums are often tempted to let sighted staff close their eyes and trace the board themselves. That tells you practically nothing, because staff already know the building and picture the rooms in their heads. What transforms a design overnight is bringing in blind and partially sighted consultants right at the cardboard-and-string stage — well before you spend thousands casting a final bronze plate. Watching someone hesitate at a single corner teaches you more in thirty seconds than a month of committee meetings."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Some curators argue that smartphone apps and detailed audio guides are making physical touch models unnecessary. Do you buy that?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Not for a second. Audio is marvellous for storytelling — hearing a curator describe the brushstrokes of a painting adds huge emotional depth. Yet spoken directions like 'veer slightly left past the arch' don't give you a genuine mental picture of how big a space feels. When both hands rest on a scaled model of a cathedral or a gallery wing, you grasp its layout and proportions immediately in a way headphones simply can't replicate. The two formats really complement each other."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Have you noticed any unexpected effects once tactile stations are installed?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Oh, that's my favourite part of the job. Museums sometimes worry that putting touch models in the middle of a gallery will crowd the rooms or pull attention away from the glass cases. In practice, the opposite happens. Families cluster around them, children who'd otherwise race past an exhibit slow down to trace the shape of a medieval bridge, and older visitors pause to rest a hand on the model while reading the wall text. Designing thoughtfully for one group nearly always enriches the visit for everyone."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "And what's your main priority for the next few years?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Getting beyond one-off exhibition budgets. Too often a museum wins a grant for brilliant accessible features during a major show, and six months later everything goes into a storeroom. What I'm pushing for isn't pricier technology or extra staff recruited solely for blockbuster events — it's training permanent gallery teams so accessibility becomes part of everyday practice. Simple habits, like keeping temporary banners out of main walkways, cost nothing and make an enormous difference."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "How did Priya first become involved in designing accessible museum guides?",
+        "options": [
+         "She had previously worked as a museum curator.",
+         "She completed a university degree in disability studies.",
+         "She applied for an advertised design post at a gallery.",
+         "She was approached because of her work on transport hubs."
+        ],
+        "answer": "D",
+        "explain": "'I was an architect working on railway stations and bus interchanges… A curator visited one of our test sites and asked whether the same thinking could help blind visitors'. Curator and disability studies are guesses she rejects."
+       },
+       {
+        "n": 16,
+        "q": "What does Priya say is essential when creating a tactile map?",
+        "options": [
+         "reproducing the exact proportions of the printed floor plan",
+         "removing unnecessary detail so key features remain clear",
+         "using as many different textures as possible",
+         "copying the standard symbols from visual gallery signs"
+        ],
+        "answer": "B",
+        "explain": "'You have to edit ruthlessly. Leave out decorative detail… and use only three or four unmistakably different textures'. Raising every line from a printed floor plan turns the board into 'confusing static'."
+       },
+       {
+        "n": 17,
+        "q": "Priya says the best way to test a tactile map is by",
+        "options": [
+         "involving blind visitors before the final version is produced.",
+         "asking sighted staff to examine the map while blindfolded.",
+         "building the first prototype out of metal rather than cardboard.",
+         "holding regular review meetings with senior museum committees."
+        ],
+        "answer": "A",
+        "explain": "'bringing in blind and partially sighted consultants right at the cardboard-and-string stage — well before you spend thousands casting a final bronze plate'."
+       },
+       {
+        "n": 18,
+        "q": "What is Priya's opinion of audio guides compared with tactile models?",
+        "options": [
+         "Audio guides are generally too slow for busy galleries.",
+         "Most visitors find smartphone apps awkward to operate.",
+         "Touch models convey spatial layout more effectively.",
+         "Audio descriptions work best for architectural history."
+        ],
+        "answer": "C",
+        "explain": "'spoken directions… don't give you a genuine mental picture of how big a space feels. When both hands rest on a scaled model… you grasp its layout and proportions immediately'. She praises audio guides for storytelling."
+       },
+       {
+        "n": 19,
+        "q": "What unexpected outcome of installing tactile stations does Priya mention?",
+        "options": [
+         "Gallery rooms have become noticeably less crowded.",
+         "Visitors spend less time reading traditional wall labels.",
+         "Some models have been damaged by enthusiastic children.",
+         "A wider range of visitors engage more closely with exhibits."
+        ],
+        "answer": "D",
+        "explain": "'Families cluster around them, children who'd otherwise race past an exhibit slow down… older visitors pause to rest a hand on the model while reading the wall text.'"
+       },
+       {
+        "n": 20,
+        "q": "What is Priya currently campaigning for in museums?",
+        "options": [
+         "larger grants for high-tech interactive displays",
+         "making accessibility part of everyday staff practice",
+         "storing models from major shows to lend to schools",
+         "hiring specialist staff exclusively for major exhibitions"
+        ],
+        "answer": "B",
+        "explain": "'What I'm pushing for isn't pricier technology or extra staff recruited solely for blockbuster events — it's training permanent gallery teams so accessibility becomes part of everyday practice.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Taking a sabbatical from work (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about taking a sabbatical — an extended break from their regular job.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "Twelve years as a logistics coordinator without a proper pause had finally caught up with me. I was snapping at my team over trivial things and dreading Monday mornings, so I knew I had to step away before I hit a wall completely. Friends assumed I was heading off around South America, and my cousin kept urging me to write the novel I'd once joked about, but honestly I just needed quiet recovery time. Funny thing is, I'd pictured blissfully unstructured days sleeping until ten. What caught me completely off guard was how unsettled I felt by the end of week one without deadlines or an alarm clock. I ended up drafting a loose daily timetable just to feel grounded again."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "After a decade in accountancy, I started wondering whether I could switch to landscape design. Rather than signing up straight away for an expensive university course, I negotiated three months of unpaid leave to shadow a small gardening studio and see if the daily reality matched the daydream. I expected money worries to dominate the whole break, though careful budgeting prevented that. What genuinely stunned me was the mental clarity that arrived once I stepped away from spreadsheets. Suddenly I could see what actually mattered to me — outdoor time, flexibility, shorter days — and realised I didn't need to abandon my profession altogether, just renegotiate my hours."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "For years I'd been tinkering with a collection of illustrated essays about disappearing coastal trades, stealing half an hour on the train each evening. I knew I'd never finish it in scraps of time, so I asked for five months off to work on it seriously at my kitchen table — no grand round-the-world trip, just uninterrupted mornings. I went into the meeting with my director expecting a flat refusal, or at least heavy reluctance. Instead, he practically beamed, insisted that staff who pursued outside projects came back sharper, and offered to keep my exact desk open until autumn. I honestly hadn't seen that coming."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "When my father had a serious fall and struggled to manage on his own, quick weekend visits stopped being enough. I'd once toyed with helping my sister launch a café, and my colleagues half suspected I was secretly interviewing elsewhere, yet taking four months off to look after Dad properly at home felt like the simplest decision in the world. Ironically, my office handled the request calmly. What threw me was my own relatives — at dinner after dinner, aunts and cousins kept questioning whether pausing a senior role would hurt my promotion prospects, as though paying for carers were obviously the smarter choice. Having to justify it repeatedly wore me down far more than the caring itself."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "My husband was awarded a six-month research fellowship in Osaka, and neither of us fancied spending half a year on opposite sides of the globe. People at my gym congratulated me on scoring an extended holiday, which made me laugh — in reality I spent the first month dealing with flat contracts, tax forms and local transport so he could settle into the lab straight away. Before leaving, I put together a forty-page handover document, half expecting frantic emails every second day. What really took me aback was how effortlessly the department ticked along without me; when I logged back in, they'd even dropped two of my weekly reports and barely seemed to have noticed I'd been away."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for taking a sabbatical.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to care for a relative"
+       },
+       {
+        "key": "B",
+        "text": "to avoid burning out at work"
+       },
+       {
+        "key": "C",
+        "text": "to test out a potential career change"
+       },
+       {
+        "key": "D",
+        "text": "to spend an extended period travelling"
+       },
+       {
+        "key": "E",
+        "text": "to complete a personal creative project"
+       },
+       {
+        "key": "F",
+        "text": "to study for a professional qualification"
+       },
+       {
+        "key": "G",
+        "text": "to help launch a family business"
+       },
+       {
+        "key": "H",
+        "text": "to support a partner moving abroad"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "'snapping at my team… dreading Monday mornings, so I knew I had to step away before I hit a wall completely'. She dismisses travelling and writing a novel."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "'wondering whether I could switch to landscape design… negotiated three months of unpaid leave to shadow a small gardening studio'. He chose this instead of a university course."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'tinkering with a collection of illustrated essays… asked for five months off to work on it seriously'. She notes she took 'no grand round-the-world trip'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "'taking four months off to look after Dad properly at home'. Helping his sister launch a café was only an earlier idea."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "H",
+        "explain": "'My husband was awarded a six-month research fellowship in Osaka… I spent the first month dealing with flat contracts… so he could settle into the lab'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most about taking the break. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how quickly their savings ran out"
+       },
+       {
+        "key": "B",
+        "text": "how uneasy they felt without a fixed routine"
+       },
+       {
+        "key": "C",
+        "text": "how little their colleagues missed them"
+       },
+       {
+        "key": "D",
+        "text": "how supportive their employer turned out to be"
+       },
+       {
+        "key": "E",
+        "text": "how relieved they were to live on less money"
+       },
+       {
+        "key": "F",
+        "text": "how much clearer their long-term priorities became"
+       },
+       {
+        "key": "G",
+        "text": "how hard it was to explain the decision to family"
+       },
+       {
+        "key": "H",
+        "text": "how easily they returned to full-time hours"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "'What caught me completely off guard was how unsettled I felt by the end of week one without deadlines or an alarm clock.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "F",
+        "explain": "'What genuinely stunned me was the mental clarity… Suddenly I could see what actually mattered to me'. Careful budgeting prevented money worries."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "Expecting refusal, she found her director 'practically beamed… and offered to keep my exact desk open until autumn. I honestly hadn't seen that coming.'"
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "G",
+        "explain": "'What threw me was my own relatives… aunts and cousins kept questioning whether pausing a senior role would hurt my promotion prospects… Having to justify it repeatedly wore me down'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "C",
+        "explain": "'What really took me aback was how effortlessly the department ticked along without me… barely seemed to have noticed I'd been away'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

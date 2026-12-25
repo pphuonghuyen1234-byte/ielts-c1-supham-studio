@@ -1407,6 +1407,54 @@
    "added": "2026-12-25",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "cam-full-09",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 09",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-full-09.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-listening-08",
+   "exam": "ielts",
+   "kind": "listening",
+   "title": "IELTS Listening Test 08",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-listening-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-listening-08",
+   "exam": "cambridge",
+   "kind": "listening",
+   "title": "C1 Advanced Listening Test 08",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-listening-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-reading-08",
+   "exam": "ielts",
+   "kind": "reading",
+   "title": "IELTS Reading Test 08",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-reading-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {
