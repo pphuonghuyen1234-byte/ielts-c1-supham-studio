@@ -1491,6 +1491,54 @@
    "added": "2026-12-25",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "cam-full-10",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 10",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-full-10.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-writing-08",
+   "exam": "cambridge",
+   "kind": "writing",
+   "title": "C1 Advanced Writing Test 08",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-writing-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-speaking-08",
+   "exam": "cambridge",
+   "kind": "speaking",
+   "title": "C1 Advanced Speaking Test 08",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-speaking-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-listening-09",
+   "exam": "ielts",
+   "kind": "listening",
+   "title": "IELTS Listening Test 09",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-listening-09.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {

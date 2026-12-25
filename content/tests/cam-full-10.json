@@ -1,0 +1,1519 @@
+{
+ "id": "cam-full-10",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 10",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Trying an archery lesson (Questions 1–2)",
+    "context": "You hear two friends talking about a beginner's archery lesson they attended together.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "So, what did you make of the archery session? I honestly thought we'd be hopeless."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Well, my first three arrows missed the board completely, so you weren't far wrong! What surprised me most wasn't hitting the target, though — it was how hard it was to hold the bow steady. My shoulders were aching within twenty minutes."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Same here. I'd always imagined it was mostly about having sharp eyesight. The instructor was really clear, though, wasn't she? Showing us where to place our feet made a huge difference straight away."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Definitely. I'm not sure I'll rush out and buy my own equipment just yet, since decent gear costs a fortune, but I'd gladly go back for another Saturday morning."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Me too. Next time I might even hit the yellow bit in the middle."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man most during the archery lesson?",
+        "options": [
+         "How expensive the equipment was.",
+         "How long it took to understand the rules.",
+         "How physically demanding it felt to hold the bow."
+        ],
+        "answer": "C",
+        "explain": "He says 'it was how hard it was to hold the bow steady. My shoulders were aching within twenty minutes.'"
+       },
+       {
+        "n": 2,
+        "q": "What do the speakers agree about?",
+        "options": [
+         "The instructor's advice was helpful.",
+         "They should buy their own bows soon.",
+         "Good eyesight is the most important skill."
+        ],
+        "answer": "A",
+        "explain": "The woman praises the instructor ('really clear… made a huge difference') and the man replies 'Definitely.' He says he won't buy equipment yet."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · A tool-lending scheme (Questions 3–4)",
+    "context": "You hear part of a radio interview about a neighbourhood scheme where residents borrow tools instead of buying them.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Your project lends out everything from electric drills to ladders for a small annual fee. What made you start it?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "I read that an average power drill is used for about twelve minutes over its entire lifetime. It seemed absurd that every flat on my street had one gathering dust in a cupboard, taking up space people really don't have."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Have you had any problems with people returning items late or broken?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "Honestly, far fewer than we braced ourselves for. Most members treat the tools with real care — probably because they know their own neighbours are waiting to use them next weekend. The bigger headache has actually been finding volunteers to check each item between loans."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 3,
+        "q": "Why did Sam decide to set up the tool-lending scheme?",
+        "options": [
+         "Local shops had stopped selling reliable tools.",
+         "Many rarely used tools were wasting money and space.",
+         "Residents needed training in home repairs."
+        ],
+        "answer": "B",
+        "explain": "He cites the statistic that a drill is used for only twelve minutes and notes flats had them 'gathering dust in a cupboard, taking up space'."
+       },
+       {
+        "n": 4,
+        "q": "What has proved to be the scheme's main difficulty so far?",
+        "options": [
+         "Replacing damaged equipment.",
+         "Persuading neighbours to return tools on time.",
+         "Recruiting enough helpers to inspect returned tools."
+        ],
+        "answer": "C",
+        "explain": "'The bigger headache has actually been finding volunteers to check each item between loans.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Reviewing restaurants locally (Questions 5–6)",
+    "context": "You hear a journalist talking about her work as a local restaurant reviewer.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Friends always joke that I have the easiest job in the city — free dinners every week and a newspaper column to fill. The reality is slightly less glamorous. First, I never tell a restaurant who I am, and the paper always pays the bill so there's no special treatment. Second, people forget that a bad meal still has to be finished so I can write about it fairly. What actually keeps me awake at night, though, is the thought that a harsh line in my review could quietly cost a small family business its customers. That responsibility weighs on me much more than the odd overcooked plate of pasta."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 5,
+        "q": "Why does the woman mention paying for her own meals at restaurants?",
+        "options": [
+         "To explain how she avoids receiving biased service.",
+         "To complain about the newspaper's tight budget.",
+         "To prove that she only visits expensive places."
+        ],
+        "answer": "A",
+        "explain": "She says she stays anonymous and the paper pays 'so there's no special treatment'."
+       },
+       {
+        "n": 6,
+        "q": "What worries the woman most about her job?",
+        "options": [
+         "Having to eat poorly cooked food.",
+         "Damaging the livelihood of small businesses.",
+         "Running out of new restaurants to write about."
+        ],
+        "answer": "B",
+        "explain": "'What actually keeps me awake at night… is the thought that a harsh line in my review could quietly cost a small family business its customers.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Restoring historic stained glass (Questions 7–14)",
+    "context": "You hear a craftsperson called Owen Brooks talking about his work restoring stained-glass windows.",
+    "script": [
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Most of the windows I work on belong to churches and civic halls built during the nineteenth century. Visitors often assume the vivid blues and reds are painted onto the surface, but in traditional stained glass the pigment is actually mixed in while the glass is molten, which is why those colours rarely fade even after two hundred years."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "To make a complete picture, individual pieces are cut to shape and held together by strips of lead. Over a century or more, however, the sheer weight of the glass causes those strips to weaken and bend, which is the main reason old panels begin to bulge outwards and let in draughts."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Whenever a panel arrives in my studio, patience comes first. Before lifting a single piece of glass, I photograph every section and create a detailed paper template called a rubbing. That record shows exactly where each crack lies and guarantees nothing gets put back in the wrong order."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Cleaning is equally nerve-racking. Harsh chemicals can easily remove fragile painted details such as faces and folds of clothing, so I avoid them completely and rely instead on soft brushes and warm water. Sometimes I spend an entire afternoon cleaning just one corner."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "The trickiest part of restoration is replacing pieces that are shattered beyond repair. Modern factory glass tends to look far too flat and uniform alongside historic panes, so I keep shelves stacked with vintage sheets picked up from salvage yards across the country."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Once every piece is fitted back into a repaired frame, the window has to be sealed against the weather using putty — a thick paste pressed carefully into every joint. Without it, rainwater slowly creeps inside and causes the metal frame to rust."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Nowadays, heritage trusts often ask us to install a sheet of clear protective glass on the outside of the building, leaving a narrow gap for air to circulate between the two layers. That shields the original artwork from storms, traffic pollution and the occasional stray football."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "I will admit the work can be lonely at times, and leaning over a workbench all day is tough on the back. Still, nothing beats holding up a finished panel to the morning light. My biggest reward is simply knowing the craft will last long after everyone who worked on it has gone."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Traditional stained glass keeps its colour because pigment is added while the glass is ________.",
+        "answer": [
+         "molten"
+        ],
+        "explain": "'the pigment is actually mixed in while the glass is molten'."
+       },
+       {
+        "n": 8,
+        "q": "Old panels start to bend because the ________ eventually lose their strength.",
+        "answer": [
+         "strips of lead"
+        ],
+        "explain": "'held together by strips of lead… causes those strips to weaken and bend'."
+       },
+       {
+        "n": 9,
+        "q": "Before taking a panel apart, Owen makes a paper record known as a ________.",
+        "answer": [
+         "rubbing"
+        ],
+        "explain": "'a detailed paper template called a rubbing'."
+       },
+       {
+        "n": 10,
+        "q": "To protect painted details, Owen cleans the glass using soft brushes and ________.",
+        "answer": [
+         "warm water"
+        ],
+        "explain": "'rely instead on soft brushes and warm water'."
+       },
+       {
+        "n": 11,
+        "q": "Replacement sheets of older glass are usually bought from ________.",
+        "answer": [
+         "salvage yards"
+        ],
+        "explain": "'vintage sheets picked up from salvage yards'."
+       },
+       {
+        "n": 12,
+        "q": "To stop rainwater getting inside, joints are sealed with a thick paste called ________.",
+        "answer": [
+         "putty"
+        ],
+        "explain": "'sealed against the weather using putty — a thick paste'."
+       },
+       {
+        "n": 13,
+        "q": "A small space between the original window and protective outer glass allows ________ to move freely.",
+        "answer": [
+         "air"
+        ],
+        "explain": "'a narrow gap for air to circulate'."
+       },
+       {
+        "n": 14,
+        "q": "Owen's greatest satisfaction is knowing that his ________ will endure beyond his lifetime.",
+        "answer": [
+         "craft"
+        ],
+        "explain": "'knowing the craft will last long after everyone who worked on it has gone'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Designing children's playgrounds (Questions 15–20)",
+    "context": "You hear an interview with Hannah Reid, a landscape architect who specialises in designing playgrounds.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Hannah, playgrounds today look very different from the metal climbing frames many of us grew up with. How did your approach develop?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Early in my career, I thought a successful playground meant filling a space with bright, expensive equipment. Then I spent a week just watching children in a park. The slides were empty after ten minutes, while a pile of fallen branches and a muddy slope kept everyone busy for hours. That taught me to design flexible landscapes rather than single-purpose machines."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Do parents ever worry when a playground looks a bit wild or less tidy?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Oh, constantly! Some immediately ask whether a log or a low boulder is safe. I understand why — nobody wants an injured child. Still, research shows that manageable risk is vital. If a playground eliminates every small challenge, children don't learn how to judge their own limits, and paradoxically they end up taking bigger, sillier risks somewhere else."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "How do you decide what actually goes into a new neighbourhood park?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "We always run workshops with local children before sketching anything. Adults tend to ask for neat benches and bright colours. Children surprise you every time: they ask for hiding places, somewhere to sit with older siblings, or water they can dam with stones. One group told us the path to the park mattered most because they hated crossing a busy road without a bench for their grandparents."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Is accessibility something that has improved recently?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Slowly, yes, though we still have a long way to go. Too many councils think accessibility means putting one wheelchair swing in a corner by itself. True inclusion means designing paths, sensory plants and ground-level activities so disabled and non-disabled children naturally play side by side rather than in separate zones."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What tends to be the hardest part of getting a project finished?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "It's rarely the construction itself. It's convincing planners to budget for ongoing maintenance. People love cutting a ribbon on a gorgeous wooden playground, then forget that wood needs checking and oiling every year. A neglected space quickly feels unsafe and stops being used."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What did Hannah learn from watching children in a park early in her career?",
+        "options": [
+         "Brightly painted equipment attracts the most visitors.",
+         "Natural, open-ended features hold children's interest longer.",
+         "Older children prefer metal climbing frames.",
+         "Most slides are placed too close together."
+        ],
+        "answer": "B",
+        "explain": "Children left the slides quickly, whereas 'a pile of fallen branches and a muddy slope kept everyone busy for hours'."
+       },
+       {
+        "n": 16,
+        "q": "What is Hannah's attitude towards small risks in playgrounds?",
+        "options": [
+         "They should be removed whenever parents complain.",
+         "They only occur in badly designed wooden parks.",
+         "They are too dangerous for younger children.",
+         "They help children develop sensible judgement."
+        ],
+        "answer": "D",
+        "explain": "'manageable risk is vital' so children learn 'how to judge their own limits'."
+       },
+       {
+        "n": 17,
+        "q": "When Hannah mentions the path to the park, she is illustrating that",
+        "options": [
+         "children consider practical details adults might miss.",
+         "local councils rarely listen to grandparents.",
+         "parents prefer parks located away from main roads.",
+         "workshops work best without adults present."
+        ],
+        "answer": "A",
+        "explain": "She uses it as an example of how 'Children surprise you every time' by pointing out needs adults overlook."
+       },
+       {
+        "n": 18,
+        "q": "What does Hannah criticise about some councils' approach to accessibility?",
+        "options": [
+         "They refuse to install wheelchair swings.",
+         "They spend too much money on sensory plants.",
+         "They isolate disabled children in separate areas.",
+         "They only invite older children to design meetings."
+        ],
+        "answer": "C",
+        "explain": "'putting one wheelchair swing in a corner by itself' rather than designing spaces where all children 'play side by side'."
+       },
+       {
+        "n": 19,
+        "q": "According to Hannah, what is the biggest obstacle to long-term success?",
+        "options": [
+         "Delays during building construction.",
+         "Securing money for regular upkeep.",
+         "Finding suppliers of durable wood.",
+         "Lack of interest from local families."
+        ],
+        "answer": "B",
+        "explain": "'convincing planners to budget for ongoing maintenance… wood needs checking and oiling every year'."
+       },
+       {
+        "n": 20,
+        "q": "What happens when playgrounds are poorly maintained, according to Hannah?",
+        "options": [
+         "Children begin repairing them with branches.",
+         "Councils immediately replace them with metal frames.",
+         "Older teenagers take them over at night.",
+         "Families stop visiting because they feel insecure."
+        ],
+        "answer": "D",
+        "explain": "'A neglected space quickly feels unsafe and stops being used.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Moving to a much smaller home (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about leaving a large house to live in a much smaller home.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "When my energy bills doubled in a single winter, I realised keeping four empty bedrooms heated just didn't make sense. Moving into a one-bedroom flat cut my monthly outgoings dramatically. What caught me off guard was how much I missed having a proper kitchen — I love baking, and fitting a mixer and rolling pin onto one tiny counter drives me mad."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "My job had shifted mostly online, so suddenly I didn't need to stay near the big suburban office where we'd bought our family house. Downsizing let me move into a lively flat right by the train station and theatre. The hardest adjustment has been storing my winter coats and camping kit; I still haven't worked out where to put my skis."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "Honestly, I was exhausted by spending every Sunday vacuuming rooms nobody ever stepped into. I wanted weekends back for myself rather than dusting furniture. Selling the house gave me that freedom immediately, though I hadn't anticipated feeling slightly guilty about letting go of my late father's bookshelves and old armchairs during the clear-out."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "After my daughter moved abroad, the house felt painfully quiet, almost echoing. I wanted to be somewhere closer to my brother and his kids so I wouldn't be living out on the edge of town alone. Being in a smaller place nearby is wonderful, except when the whole family visits for lunch — we have to borrow folding chairs from next door because there's barely room to turn around."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "My partner and I wanted to pay off our mortgage early so we could cut back to four days a week at work. That was the whole motivation for choosing a compact terrace house. It's worked brilliantly financially, though I do sometimes struggle with the noise from the street and neighbours — you hear every door slamming and television in a smaller terraced street."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the main reason each speaker gives for moving to a smaller home.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to spend less time doing housework"
+       },
+       {
+        "key": "B",
+        "text": "to live closer to relatives"
+       },
+       {
+        "key": "C",
+        "text": "to reduce household heating and utility bills"
+       },
+       {
+        "key": "D",
+        "text": "to afford to work fewer hours"
+       },
+       {
+        "key": "E",
+        "text": "to move into a more central area"
+       },
+       {
+        "key": "F",
+        "text": "to avoid climbing steep stairs"
+       },
+       {
+        "key": "G",
+        "text": "to follow a partner's new job"
+       },
+       {
+        "key": "H",
+        "text": "to have a smaller garden to maintain"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'When my energy bills doubled… cut my monthly outgoings dramatically.'"
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "E",
+        "explain": "'move into a lively flat right by the train station and theatre'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'exhausted by spending every Sunday vacuuming rooms nobody ever stepped into'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "'closer to my brother and his kids'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "D",
+        "explain": "'pay off our mortgage early so we could cut back to four days a week at work'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker found most difficult about living in a smaller home.",
+      "options": [
+       {
+        "key": "A",
+        "text": "lack of storage space for belongings"
+       },
+       {
+        "key": "B",
+        "text": "difficulty hosting groups of guests"
+       },
+       {
+        "key": "C",
+        "text": "having less room for cooking"
+       },
+       {
+        "key": "D",
+        "text": "missing a private garden"
+       },
+       {
+        "key": "E",
+        "text": "emotional attachment to discarded items"
+       },
+       {
+        "key": "F",
+        "text": "disturbance from surrounding noise"
+       },
+       {
+        "key": "G",
+        "text": "higher local parking fees"
+       },
+       {
+        "key": "H",
+        "text": "poor natural light indoors"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'missed having a proper kitchen… fitting a mixer and rolling pin onto one tiny counter'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'storing my winter coats and camping kit; I still haven't worked out where to put my skis'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'feeling slightly guilty about letting go of my late father's bookshelves and old armchairs'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "'when the whole family visits for lunch — we have to borrow folding chairs'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "F",
+        "explain": "'struggle with the noise from the street and neighbours'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The unexpected history of the umbrella",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few everyday objects have undergone as dramatic a shift in reputation as the umbrella. For much of ancient history, it was carried not to keep (1) ________ the rain, but to shield wealthy citizens from the sun. In Egypt, Greece and China, servants held tall parasols over rulers as a visible (2) ________ of social status. Early European travellers who encountered oiled-paper umbrellas in Asia were intrigued, yet it took centuries before the idea (3) ________ root in northern Europe."
+     },
+     {
+      "label": "",
+      "text": "When Jonas Hanway began carrying a rain umbrella through the wet streets of London in the 1750s, onlookers laughed at him openly. Coach drivers were particularly hostile, fearing the invention would (4) ________ them of business on rainy days. Hanway, however, refused to give (5) ________ to public mockery, and by the time he died thirty years later, carrying an umbrella had become thoroughly respectable. In the nineteenth century, the introduction of lightweight steel frames transformed umbrellas from heavy luxuries into affordable items (6) ________ to almost everyone. Even today, despite waterproof jackets and weather apps, the humble umbrella continues to (7) ________ a crucial role whenever sudden showers (8) ________ commuters by surprise."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "away",
+         "off",
+         "back",
+         "down"
+        ],
+        "answer": "B",
+        "explain": "Phrasal verb: *keep off the rain* = prevent rain from falling on you."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "signal",
+         "badge",
+         "brand",
+         "symbol"
+        ],
+        "answer": "D",
+        "explain": "Collocation: *a symbol of social status*."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "took",
+         "made",
+         "caught",
+         "found"
+        ],
+        "answer": "A",
+        "explain": "Fixed phrase: *take root* = become established."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "deny",
+         "steal",
+         "deprive",
+         "refuse"
+        ],
+        "answer": "C",
+        "explain": "Pattern: *deprive somebody of something* (the other verbs do not take *of*)."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "in",
+         "up",
+         "out",
+         "off"
+        ],
+        "answer": "A",
+        "explain": "Phrasal verb: *give in to* pressure/mockery = surrender or yield."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "suitable",
+         "capable",
+         "likely",
+         "available"
+        ],
+        "answer": "D",
+        "explain": "Pattern: *available to almost everyone*."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "make",
+         "hold",
+         "play",
+         "keep"
+        ],
+        "answer": "C",
+        "explain": "Fixed collocation: *play a crucial role*."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "hit",
+         "catch",
+         "strike",
+         "reach"
+        ],
+        "answer": "B",
+        "explain": "Idiom: *catch someone by surprise*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · The power of a short nap",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In many workplaces, falling asleep at your desk is seen (9) ________ a sign of laziness. Yet growing evidence from sleep laboratories suggests that a brief afternoon rest can be far (10) ________ beneficial than another cup of coffee. The key lies in timing: keep a nap to around twenty minutes, (11) ________ you risk entering deep sleep and waking up feeling confused and exhausted."
+     },
+     {
+      "label": "",
+      "text": "Short naps seem to improve memory and concentration, especially for people (12) ________ shifts start early in the morning. In fact, some companies have gone so (13) ________ as to install quiet rest rooms where staff can recharge after lunch. Even if you cannot fall fully asleep, simply closing your eyes in a dark room for a quarter of an hour appears to reduce mental fatigue. (14) ________ is more, people who nap occasionally report feeling less irritable later in the day. That said, anyone struggling to sleep at night (15) ________ avoid late-afternoon naps altogether, since they make (16) ________ harder to drift off at bedtime."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "as"
+        ],
+        "explain": "Fixed pattern: *be seen as* + noun phrase."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "more"
+        ],
+        "explain": "Comparative structure: *far more beneficial than*."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "or",
+         "otherwise"
+        ],
+        "explain": "Expresses a warning/negative result: *keep a nap to twenty minutes, or / otherwise you risk…*"
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "whose"
+        ],
+        "explain": "Possessive relative pronoun: *people whose shifts start early*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "far"
+        ],
+        "explain": "Fixed phrase: *go so far as to* + infinitive."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "What"
+        ],
+        "explain": "Discourse marker: *What is more* = moreover."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "should"
+        ],
+        "explain": "Modal verb giving advice: *should avoid late-afternoon naps*."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "it"
+        ],
+        "explain": "Dummy object before an infinitive: *make it harder to drift off*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Predicting volcanic eruptions",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Living close to an active volcano brings fertile soil and dramatic scenery, yet it also carries considerable (17) ________ (CERTAIN). Over recent decades, however, monitoring technology has made eruptions significantly more (18) ________ (PREDICT). Modern observatories track tiny earth tremors, changes in ground shape and the chemical (19) ________ (COMPOSE) of escaping gases."
+     },
+     {
+      "label": "",
+      "text": "Satellite radar now allows geologists to spot a slope swelling by just a few millimetres — an early (20) ________ (WARN) that molten rock may be rising below the surface. Even so, scientists stress that complete (21) ________ (ACCURATE) remains impossible. A volcano can tremble for months without erupting, creating a difficult choice for local authorities: order an expensive (22) ________ (EVACUATE) that might turn out to be unnecessary, or wait too long and endanger lives. Clear communication with residents is therefore (23) ________ (ESSENCE), ensuring communities understand both the risks and the (24) ________ (LIMIT) of scientific forecasts."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "CERTAIN",
+        "answer": [
+         "uncertainty"
+        ],
+        "explain": "Negative noun after *considerable*: *considerable uncertainty*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "PREDICT",
+        "answer": [
+         "predictable"
+        ],
+        "explain": "Adjective after *significantly more*: *more predictable*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "COMPOSE",
+        "answer": [
+         "composition"
+        ],
+        "explain": "Noun after *the chemical*: *the chemical composition of*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "WARN",
+        "answer": [
+         "warning"
+        ],
+        "explain": "Noun after *an early*: *an early warning that…*"
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "ACCURATE",
+        "answer": [
+         "accuracy"
+        ],
+        "explain": "Noun subject after *complete*: *complete accuracy remains impossible*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "EVACUATE",
+        "answer": [
+         "evacuation"
+        ],
+        "explain": "Noun after *an expensive*: *an expensive evacuation*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "ESSENCE",
+        "answer": [
+         "essential"
+        ],
+        "explain": "Adjective after *is therefore*: *is therefore essential*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "LIMIT",
+        "answer": [
+         "limitations",
+         "limits"
+        ],
+        "explain": "Plural noun after *the*: *the limitations/limits of scientific forecasts*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Key word transformations",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "People think that the company collapsed because of poor leadership.",
+        "key": "BELIEVED",
+        "second": "The company ________ because of poor leadership.",
+        "answer": [
+         "is believed to have collapsed"
+        ],
+        "explain": "Passive reporting structure with perfect infinitive: *is believed to have collapsed* (5 words)."
+       },
+       {
+        "n": 26,
+        "first": "It was a mistake for me to tell David about the surprise party.",
+        "key": "SHOULD",
+        "second": "I ________ David about the surprise party.",
+        "answer": [
+         "should not have told"
+        ],
+        "explain": "Modal expressing past regret/criticism: *should not have told* (4 words)."
+       },
+       {
+        "n": 27,
+        "first": "The match was cancelled because the pitch was completely flooded.",
+        "key": "RESULT",
+        "second": "The match was cancelled ________ the pitch being completely flooded.",
+        "answer": [
+         "as a result of"
+        ],
+        "explain": "Fixed prepositional phrase: *as a result of* + gerund/noun (4 words)."
+       },
+       {
+        "n": 28,
+        "first": "'Don't forget to lock the laboratory door before leaving,' the supervisor told Anna.",
+        "key": "REMINDED",
+        "second": "The supervisor ________ the laboratory door before leaving.",
+        "answer": [
+         "reminded anna to lock",
+         "reminded her to lock"
+        ],
+        "explain": "Reporting verb pattern: *remind somebody to do something* (4 words)."
+       },
+       {
+        "n": 29,
+        "first": "I have never read such a convincing argument before.",
+        "key": "TIME",
+        "second": "It is the first ________ such a convincing argument.",
+        "answer": [
+         "time i have read",
+         "time that i have read"
+        ],
+        "explain": "Structure *It is the first time* + present perfect (4–5 words)."
+       },
+       {
+        "n": 30,
+        "first": "Ben rarely goes to the cinema during the week.",
+        "key": "DOES",
+        "second": "Rarely ________ to the cinema during the week.",
+        "answer": [
+         "does ben go"
+        ],
+        "explain": "Negative adverb inversion: *Rarely does Ben go…* (3 words)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · Notes from an air-traffic controller",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I tell strangers what I do for a living, they usually picture a darkened glass tower filled with shouting voices and flashing red alarms. In truth, a well-run control room is remarkably quiet. Voices stay calm and flat on purpose; panic spreads faster over a radio than a storm cloud does across radar. Most of my shift consists of routine instructions delivered in precisely agreed wording so that no pilot, exhausted after an eight-hour flight, can misunderstand a single number."
+     },
+     {
+      "label": "",
+      "text": "What surprises trainees most is not learning the rules, which are thick enough to fill a shelf, but developing the habit of picturing moving aircraft in three dimensions. On a screen, each plane looks like a tiny flat dot with a string of digits beside it. Yet you have to remember that those dots represent hundreds of people climbing, turning and descending through invisible lanes of air at hundreds of kilometres an hour. Good controllers stay three minutes ahead of the screen; struggling ones react to what is already happening."
+     },
+     {
+      "label": "",
+      "text": "Because concentration is impossible to sustain indefinitely, our shifts are strictly divided into short blocks. After ninety minutes at a busy sector, a colleague taps my shoulder, listens for a quick handover briefing, and I walk away. Sometimes I sit in the break room making tea, amazed at how drained my brain feels even though I have barely moved from my chair. Outsiders occasionally envy our scheduled breaks, unaware that intense mental vigilance burns through energy far faster than physical errands."
+     },
+     {
+      "label": "",
+      "text": "Mistakes do happen, of course, though rarely the dramatic kind seen in films. What changed my attitude early in my career was discovering that our reporting system genuinely rewards honesty. If you misread a heading or realise two aircraft came slightly closer than planned, you log it immediately — not to be punished, but so the whole team can examine how the sequence unfolded. That culture of openness removes the temptation to hide errors until they turn serious."
+     },
+     {
+      "label": "",
+      "text": "There are days when bad weather disrupts schedules across an entire continent and every airline wants priority at once. Even then, the appeal of the job remains unchanged for me. When I close the door at the end of a shift and glance up at a passenger jet climbing steadily into the dusk, I feel a quiet pride in knowing I helped carve a clear path through an extraordinarily crowded sky."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article written by an air-traffic controller. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, the writer says controllers keep their voices calm in order to",
+        "options": [
+         "prevent machines in the tower from interfering.",
+         "avoid disturbing colleagues during long shifts.",
+         "ensure tired pilots do not panic or mishear instructions.",
+         "follow traditions inherited from early aviation."
+        ],
+        "answer": "C",
+        "explain": "'panic spreads faster over a radio… delivered in precisely agreed wording so that no pilot, exhausted… can misunderstand'."
+       },
+       {
+        "n": 32,
+        "q": "What does the writer say distinguishes skilled controllers from struggling ones?",
+        "options": [
+         "They anticipate developments before they occur.",
+         "They memorise every page of the rulebooks.",
+         "They manage faster aircraft speeds.",
+         "They rely less on radar screens."
+        ],
+        "answer": "A",
+        "explain": "'Good controllers stay three minutes ahead of the screen; struggling ones react to what is already happening.'"
+       },
+       {
+        "n": 33,
+        "q": "Why does the writer mention outsiders envying scheduled breaks in paragraph 3?",
+        "options": [
+         "To argue that controllers deserve longer holidays.",
+         "To complain about staff shortages in break rooms.",
+         "To admit that shifts are shorter than necessary.",
+         "To highlight that people underestimate the mental strain of the job."
+        ],
+        "answer": "D",
+        "explain": "'unaware that intense mental vigilance burns through energy far faster than physical errands'."
+       },
+       {
+        "n": 34,
+        "q": "What impressed the writer about the workplace reporting system?",
+        "options": [
+         "It prevents minor mistakes from ever happening.",
+         "It encourages transparency so teams can learn from errors.",
+         "It allows managers to monitor trainees quietly.",
+         "It keeps serious incidents hidden from the public."
+        ],
+        "answer": "B",
+        "explain": "'rewards honesty… not to be punished, but so the whole team can examine how the sequence unfolded'."
+       },
+       {
+        "n": 35,
+        "q": "The phrase 'carve a clear path' in the final paragraph suggests",
+        "options": [
+         "organising safe routes through busy airspace.",
+         "building wider runways during storms.",
+         "cancelling unnecessary flights in bad weather.",
+         "steering planes away from mountain ranges."
+        ],
+        "answer": "A",
+        "explain": "It refers metaphorically to guiding aircraft safely through 'an extraordinarily crowded sky'."
+       },
+       {
+        "n": 36,
+        "q": "What is the writer's overall attitude towards the profession?",
+        "options": [
+         "Relieved to be approaching retirement.",
+         "Frustrated by demanding airlines.",
+         "Quietly proud of its hidden responsibility.",
+         "Surprised by how easy it has become."
+        ],
+        "answer": "C",
+        "explain": "'I feel a quiet pride in knowing I helped carve a clear path…'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should primary schools teach computer coding?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Introducing coding to eight-year-olds sounds wonderfully forward-looking, yet schools operate within painfully tight timetables. Every hour spent dragging coloured blocks around a tablet screen is an hour removed from reading, drawing or outdoor play. Most children will not become software engineers, and even those who do will probably use tools very different from today's. Teaching basic logic through puzzles and board games builds the same problem-solving habits without forcing young pupils to stare at yet another screen."
+     },
+     {
+      "label": "B",
+      "text": "Critics often mistake coding lessons for job training, when in fact they are about helping children understand the world they already inhabit. Software shapes everything from traffic lights to music recommendations, yet most youngsters consume technology without the slightest clue how it functions. Early exposure demystifies those systems and builds confidence — particularly among girls, who are still under-represented in computer science later on. Crucially, primary coding should remain playful and visual rather than turning into dry exam preparation."
+     },
+     {
+      "label": "C",
+      "text": "I have no objection to teaching coding in principle, provided schools stop pretending it requires expensive kits and mandatory lessons for every child. What worries me far more is the shortage of properly trained teachers. Handing a specialist syllabus to an exhausted generalist who barely has time to plan maths lessons produces frustration on both sides. Unless governments fund thorough staff training and reliable classroom equipment, coding will remain an ambitious headline rather than a worthwhile subject."
+     },
+     {
+      "label": "D",
+      "text": "Waiting until secondary school to introduce programming is a missed opportunity. By age twelve or thirteen, many pupils have already decided that computing is 'not for people like me', whereas younger learners approach it with natural curiosity and little fear of making mistakes. That said, timetables are genuinely crowded, so coding makes the most sense when woven into maths or art projects rather than added as a brand-new subject competing for scarce hours."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which educators give their views on teaching computer coding in primary schools. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer shares A's concern about limited time in the school timetable?",
+        "answer": "D",
+        "explain": "A says 'schools operate within painfully tight timetables', and D agrees 'timetables are genuinely crowded'."
+       },
+       {
+        "n": 38,
+        "q": "Which writer holds a different view from the others about whether primary coding should be taught on screens?",
+        "answer": "A",
+        "explain": "B, C and D accept computing lessons when well supported or playful, whereas A prefers 'puzzles and board games… without forcing young pupils to stare at yet another screen'."
+       },
+       {
+        "n": 39,
+        "q": "Which writer expresses a similar view to B about early coding building confidence before stereotypes take hold?",
+        "answer": "D",
+        "explain": "B notes it builds confidence 'particularly among girls', and D warns older pupils decide computing is 'not for people like me'."
+       },
+       {
+        "n": 40,
+        "q": "Which writer is most focused on teachers' lack of preparation for the subject?",
+        "answer": "C",
+        "explain": "C emphasises 'the shortage of properly trained teachers' and warns against handing a specialist syllabus to unprepared generalists."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Learning to weave on a wooden loom",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Last autumn, tired of spending every evening scrolling on a glowing phone, I signed up for an introductory weaving weekend at a converted mill outside town. I imagined something peaceful and instantly meditative."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "Our tutor, Margaret, smiled calmly as we stared at the tangle of coloured threads stretching away from the wooden frames. She explained that patience mattered far more before weaving even started than once the shuttle began moving."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "By Saturday afternoon, I had finally set up my loom and woven my first timid centimetre of wool. The pattern was supposed to look like crisp navy stripes."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "Surprisingly, Margaret refused to let me pull the uneven rows apart. Mistakes, she insisted, were proof that human hands had been there rather than a factory machine."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "On Sunday, something quietly clicked. My feet found the rhythm of the pedals below the frame, my hands passed the wooden shuttle smoothly from left to right, and my shoulders finally dropped away from my ears."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "I walked home carrying a slightly lopsided scarf folded carefully inside a canvas bag. I have worn it nearly every frosty morning since."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about learning to weave on a wooden loom. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Instead, the edges pulled inward like a clumsy hourglass, and a rogue bright-red thread somehow appeared straight down the middle."
+       },
+       {
+        "key": "B",
+        "text": "For the first time in months, I realised I had not glanced at the clock — or thought about my phone — for over two hours."
+       },
+       {
+        "key": "C",
+        "text": "Within ten minutes, however, I discovered that setting up a traditional floor loom involves more counting, knot-tying and arithmetic than my school maths exams."
+       },
+       {
+        "key": "D",
+        "text": "Her philosophy eased my perfectionism almost immediately, and I stopped gripping the wooden bar as though my life depended on it."
+       },
+       {
+        "key": "E",
+        "text": "It took another three hours of measuring and threading hundreds of fine yarns through tiny metal eyes before anyone could weave a single line."
+       },
+       {
+        "key": "F",
+        "text": "Whenever friends politely compliment its unusual uneven edge, I smile and tell them that part is entirely intentional."
+       },
+       {
+        "key": "G",
+        "text": "The mill had once exported blankets across Europe before closing down permanently in the late nineteen-seventies."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "C",
+        "explain": "Contrasts 'peaceful and instantly meditative' with the surprise of 'counting, knot-tying and arithmetic'."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "E",
+        "explain": "Expands on Margaret's warning about patience before weaving even started ('three hours of measuring and threading')."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "A",
+        "explain": "'Instead' contrasts with 'supposed to look like crisp navy stripes'."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "D",
+        "explain": "'Her philosophy' refers directly back to Margaret's refusal to let her undo the uneven rows."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "B",
+        "explain": "Describes the absorption achieved once her feet and hands found their rhythm, echoing the opening wish to leave her phone alone."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "F",
+        "explain": "'its unusual uneven edge' refers back to the 'slightly lopsided scarf'. G is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five people on running a family business",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When I took over my parents' hardware shop, I assumed customers would stay loyal purely because we had been on the corner since 1978. Within six months, an online warehouse taught me otherwise. Rather than trying to undercut them on price — a battle we could never win — I focused on advice. Now we spend ten minutes showing people exactly which screw fits their radiator. That personal service is what brings them back through the door, even if my father still mutters that we talk too much."
+     },
+     {
+      "label": "B",
+      "text": "The trickiest part of working alongside my sister is not disagreeing about money; it is knowing when the office closes. For the first year, Sunday lunches turned into tense meetings about delivery schedules until my partner finally asked us to put our phones in a drawer. Setting a firm rule — no work talk outside the shop — saved both the business and our relationship. Surprisingly, we now make sharper decisions on Monday morning because we have actually rested."
+     },
+     {
+      "label": "C",
+      "text": "I never intended to join the family bakery. I studied graphic design and spent four years working at an agency in another city. Returning home felt like a step backwards at first, until I realised how badly our packaging and website needed modernising. Combining my parents' sourdough recipes with fresh branding doubled our weekend queues. It taught me that inheriting a business does not mean copying the previous generation word for word."
+     },
+     {
+      "label": "D",
+      "text": "Customers love the idea of a family-run garage, imagining warm chats and cheerful teamwork. What they rarely see is the paperwork waiting after six o'clock. Keeping up with safety inspections, tax rules and digital booking software takes almost as long as repairing engines. Hiring a part-time administrator last autumn was the best investment we have ever made; for the first time in a decade, my dad and I leave at a sensible hour."
+     },
+     {
+      "label": "E",
+      "text": "My grandfather founded our small printing firm, and every shelf still holds notebooks with his handwriting inside. For years, I felt terrified of selling any old machine or dropping a service, afraid of erasing his memory. Eventually my aunt reminded me that he had always adapted whenever new technology arrived. That gave me the courage to invest in digital printers, allowing us to win younger clients while keeping his obsession with careful finishing."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read an article about five people who run family businesses. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "benefited from advice given by an older relative about welcoming change",
+        "answer": "E",
+        "explain": "'my aunt reminded me that he had always adapted whenever new technology arrived'."
+       },
+       {
+        "n": 48,
+        "q": "introduced boundaries to keep business discussions out of family time",
+        "answer": "B",
+        "explain": "'no work talk outside the shop — saved both the business and our relationship'."
+       },
+       {
+        "n": 49,
+        "q": "applied skills learned in a different career to improve the company",
+        "answer": "C",
+        "explain": "'studied graphic design… combining my parents' sourdough recipes with fresh branding'."
+       },
+       {
+        "n": 50,
+        "q": "decided not to compete with bigger rivals on cost",
+        "answer": "A",
+        "explain": "'Rather than trying to undercut them on price — a battle we could never win — I focused on advice.'"
+       },
+       {
+        "n": 51,
+        "q": "brought in outside help to reduce evening administrative work",
+        "answer": "D",
+        "explain": "'Hiring a part-time administrator… for the first time in a decade, my dad and I leave at a sensible hour.'"
+       },
+       {
+        "n": 52,
+        "q": "initially worried that returning to the business was a mistake for their career",
+        "answer": "C",
+        "explain": "'Returning home felt like a step backwards at first'."
+       },
+       {
+        "n": 53,
+        "q": "admits they used to overestimate how faithful customers would be",
+        "answer": "A",
+        "explain": "'I assumed customers would stay loyal purely because we had been on the corner since 1978.'"
+       },
+       {
+        "n": 54,
+        "q": "noticed that taking proper breaks led to better business judgement",
+        "answer": "B",
+        "explain": "'we now make sharper decisions on Monday morning because we have actually rested'."
+       },
+       {
+        "n": 55,
+        "q": "points out a contrast between the public image and behind-the-scenes reality",
+        "answer": "D",
+        "explain": "'Customers love the idea… What they rarely see is the paperwork waiting after six o'clock.'"
+       },
+       {
+        "n": 56,
+        "q": "felt hesitant about modernising because of emotional ties to the founder",
+        "answer": "E",
+        "explain": "'terrified of selling any old machine… afraid of erasing his memory'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a panel discussion on ways in which towns and cities could encourage more people to use bicycles for daily travel. You have made the notes below.\n\n**Ways to encourage daily cycling:**\n- building separate cycle lanes\n- subsidising bicycle purchases\n- offering cycling-safety training in schools\n\n*Some opinions expressed in the discussion:* 'People won't cycle next to heavy buses and lorries.' 'Bikes aren't free, especially electric ones.' 'If children learn safe habits early, they keep riding as adults.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: state the transport problem and name the two methods chosen.",
+      "vi": "Mở bài: nêu vấn đề giao thông và giới thiệu hai biện pháp bạn chọn."
+     },
+     {
+      "en": "Paragraph 2 (separate cycle lanes): safety benefits + cost/space drawbacks.",
+      "vi": "Đoạn 2 (làn đường xe đạp riêng): lợi ích an toàn + hạn chế về chi phí và không gian."
+     },
+     {
+      "en": "Paragraph 3 (school safety training): long-term habits + why education alone is not enough.",
+      "vi": "Đoạn 3 (đào tạo an toàn ở trường): thói quen lâu dài + lý do giáo dục đơn lẻ chưa đủ."
+     },
+     {
+      "en": "Conclusion: choose the more effective method clearly and explain why.",
+      "vi": "Kết luận: chọn rõ biện pháp hiệu quả hơn và giải thích vì sao."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 4–5, Organisation 5, Language 4–5)",
+    "model": "Across many cities, traffic congestion and air pollution have prompted local authorities to encourage more residents to commute by bicycle. Two practical measures often put forward are building separate cycle lanes and introducing cycling-safety training in schools.\n\nDedicated cycle lanes offer the most visible solution because they address the primary reason many people hesitate to ride: fear of sharing narrow roads with heavy traffic. Where cyclists are physically separated from cars and buses, commuting feels far safer and more predictable, encouraging families and less confident riders to participate. Nevertheless, constructing such networks is expensive, requires taking space away from parked vehicles, and can be difficult to achieve in historic town centres.\n\nTraining programmes in schools take a longer-term view. When young people learn how to judge road conditions, signal clearly and maintain a bicycle properly, they gain habits and confidence that may last throughout adulthood. However, education on its own cannot guarantee safety if the surrounding streets remain hostile to cyclists. Without suitable infrastructure, even well-trained teenagers are often reluctant to ride once they leave school.\n\nOn balance, I believe building separate cycle lanes is the more effective measure overall. While education prepares future generations, it does little to protect commuters who need safe routes today. Physical infrastructure removes the most immediate barrier for riders of all ages and creates an environment where training can actually be put into practice. Ideally, cities should treat the two approaches as complementary, starting with a connected network of protected routes.",
+    "notes": {
+     "en": "Discusses exactly two methods from the prompt and gives a clear reasoned verdict; paraphrases the panel opinions instead of copying them; cohesive linkers (*Nevertheless, However, On balance*); strong topic vocabulary (*traffic congestion, dedicated cycle lanes, infrastructure, hostile to cyclists*); 249 words.",
+     "vi": "Bàn đúng hai biện pháp trong đề và đưa ra lựa chọn rõ ràng, có lý lẽ; diễn đạt lại ý kiến từ buổi thảo luận bằng lời của mình; từ nối mạch lạc (*Nevertheless, However, On balance*); từ vựng chủ đề tốt (*traffic congestion, dedicated cycle lanes, infrastructure, hostile to cyclists*); 249 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Review (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "An international student magazine has asked readers to send in **reviews of a podcast series** they have listened to recently. Write a review explaining what the series is about, commenting on its strengths and weaknesses, and saying who you would recommend it to. Write **220–260 words**.",
+    "modelBand": "C1 — high pass",
+    "model": "If you have ever wanted to understand complex news stories without spending hours reading long articles, *Curious Minutes* is well worth adding to your playlist. Released twice a week, this independent podcast tackles science, economics and everyday culture in twenty-minute episodes.\n\nWhat sets the series apart is the clarity of its presenters. Each episode opens with a single puzzling question — why train tickets fluctuate so wildly, for instance, or how underwater cables survive storms — and breaks the answer down through interviews with two guests who hold contrasting views. Rather than lecturing listeners, the hosts ask the exact questions an ordinary person would raise, turning unfamiliar subjects into engaging conversations.\n\nThat said, the podcast is not without minor drawbacks. Because the episodes are kept deliberately brief, topics are occasionally simplified more than specialists might appreciate. In addition, the latest series relies heavily on dramatic background music during transitions, which can feel distracting when listening through headphones on a crowded bus. A calmer sound design would let the interviews shine even more clearly.\n\nDespite these small flaws, *Curious Minutes* remains one of the most enjoyable educational podcasts I have come across. I would particularly recommend it to university students and commuters who want reliable, balanced explanations they can fit into a busy schedule. Anyone hoping for academic depth may need to follow up with further reading, but as a lively starting point, few series match its warmth and accessibility.",
+    "notes": {
+     "en": "Engaging magazine review register; clear balance of praise and constructive criticism; concrete examples (*train tickets, underwater cables, background music*); ends with a targeted recommendation; 239 words.",
+     "vi": "Văn phong bài đánh giá tạp chí cuốn hút; cân bằng rõ ràng giữa khen và góp ý mang tính xây dựng; dẫn chứng cụ thể (*train tickets, underwater cables, background music*); kết bài khuyến nghị đúng đối tượng; 239 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "Do you prefer spending your free time indoors or outdoors?",
+      "model": "It depends on the weather, honestly, though most weekends I'd rather be outdoors. After sitting at a desk all week, even a quick walk in a local park helps me clear my head and reset for Monday."
+     },
+     {
+      "q": "Is there a new skill you would like to learn in the near future?",
+      "model": "I'd love to learn how to bake proper bread from scratch. It seems like a relaxing hobby that doesn't involve a screen, and obviously you get something delicious at the end of it."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a large family laughing around a crowded kitchen table at dinner; (2) a small group of friends cheering outdoors at a graduation ceremony; (3) office colleagues sharing a birthday cake around a bright desk.",
+     "points": [
+      "Compare **two** of the celebrations.",
+      "Why might these moments be important to the people involved?",
+      "How might the atmosphere differ in each situation?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "Both the second and the third pictures show people marking a milestone together, though the occasions feel quite different. The friends at the graduation ceremony are celebrating a huge personal achievement after years of hard work, so the atmosphere looks energetic and emotional. By contrast, the colleagues sharing cake in the office seem more relaxed — it's a brief pause during an ordinary working day, probably meant to build team spirit and make someone feel appreciated. While graduation happens once in a lifetime and creates lasting memories, small workplace celebrations matter too because they strengthen everyday relationships."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these celebrations would you enjoy the most? Why?",
+      "model": "Definitely the family dinner. I like loud, informal gatherings where nobody has to dress formally and you can just catch up properly."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways in which small towns could attract more young people to stay and work there.** Talk together about how effective these might be: *affordable housing · better public transport · faster internet for remote work · cultural events and nightlife · support for small businesses*.",
+      "model": "Shall we begin with affordable housing? For young adults starting out, rent is usually the biggest hurdle, so lower housing costs would definitely make a town attractive. — I agree, though cheap rent alone isn't enough if you can't commute easily or work online. Faster internet could let people keep big-city jobs while living somewhere quieter. — True, and cultural events matter too, otherwise young people worry about feeling bored…"
+     },
+     {
+      "q": "Now you have a minute to decide **which two measures would make the biggest difference**.",
+      "model": "So we're both leaning towards affordable housing as the top priority? — Yes, definitely, and I'd pair it with faster internet, because remote workers bring income straight into local shops and cafés."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think living in a big city always gives young people better opportunities than living in a small town?",
+      "model": "Not necessarily anymore. Big cities still offer more variety for specialist careers and networking, of course, but rising rents eat into higher salaries. With remote work growing, a smaller town can actually offer a much better quality of life."
+     },
+     {
+      "q": "What can older generations learn from younger people moving into a community?",
+      "model": "Younger residents often bring fresh energy, new ideas for local businesses and greater confidence with digital tools. At the same time, they benefit enormously from older neighbours' knowledge of local history, so both groups gain when they mix."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,861 @@
+{
+ "id": "ielts-listening-09",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 09",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones a dog boarding kennel to book a stay for his dog.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Good afternoon, Oakridge Kennels, Claire speaking. How can I help you?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Hi there. I'm going on holiday next month and I'd like to book a place for my dog."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Of course. Let me take down a few details first. Can I have your full name, please?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Yes, it's Owen Bramwell. That's B, R, A, M, W, E, double L."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Lovely, thank you. And what's your dog's name and breed?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "He's a golden retriever, and he's called Jasper — J, A, S, P, E, R."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Sweet name! And how old is Jasper?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Well, he'll be five in December, so he's four at the moment."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Fine, I'll put down four. Now, we have two types of accommodation. There's the standard kennel, which has a small indoor bed area and a short covered run, or there's the garden suite, which is larger and opens straight onto a fenced grassy area."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Oh, Jasper loves being outside. I'll go for the garden suite, please."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Great choice. And when would you like him to stay?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "We originally thought about leaving him for a full week, from Saturday the 14th to Saturday the 21st. Actually, our return flight gets in early on Friday, so we can pick him up on Friday the 20th instead. That makes it six nights."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "OK, six nights, checking out on Friday the 20th. Let me just check availability... Yes, we have a garden suite free for those dates."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Brilliant. How much will that cost per night?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Our standard kennel is £22 a night, and the garden suite is £28 a night. That includes all meals and two countryside walks every day."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "That sounds very reasonable. Now, I should mention he has a small health routine."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Right, yes, please tell me about that."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "He used to need ear drops every morning, but the vet checked him last week and said that's cleared up. At the moment he just takes tablets twice a day, mixed in with his breakfast and dinner."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "No problem at all — we're very used to giving tablets with meals. You'll just need to hand them to reception when you arrive, clearly labelled."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Will I need to bring his bed or food bowls?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "No, we supply clean bedding, bowls and plenty of toys. The only thing you must remember to bring on the day is his vaccination card, so we can check everything is up to date."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Of course, I'll put that in the car the night before. What time can we drop him off on Saturday?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "The kennels open at 8.30 in the morning for day visitors, but for new overnight guests we ask you to check in between two o'clock and 5.30 p.m. That gives him time to settle in before we close the gates at six."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Fine, we'll make sure we're there before 5.30. Do you need an emergency contact while we're away?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Yes, please — ideally a relative or friend who lives nearby."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "That would be my sister, Mrs Pritchard. That's P, R, I, T, C, H, A, R, D. She lives ten minutes away. Let me give you her phone number..."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Oakridge Kennels — Booking form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Owner's name: Owen ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "Owen spells out his surname: 'B, R, A, M, W, E, double L'."
+       },
+       {
+        "n": 2,
+        "q": "Dog's name: ________ (golden retriever)",
+        "answer": [
+         "Jasper"
+        ],
+        "explain": "Owen says 'he's called Jasper — J, A, S, P, E, R'."
+       },
+       {
+        "n": 3,
+        "q": "Age: ________ years old",
+        "answer": [
+         "4",
+         "four"
+        ],
+        "explain": "'he'll be five in December, so he's four at the moment.' Five is his upcoming birthday, not his current age."
+       },
+       {
+        "n": 4,
+        "q": "Accommodation type: ________ suite",
+        "answer": [
+         "garden"
+        ],
+        "explain": "Owen chooses 'the garden suite' rather than the standard kennel."
+       },
+       {
+        "n": 5,
+        "q": "Length of stay: ________ nights",
+        "answer": [
+         "6",
+         "six"
+        ],
+        "explain": "He originally considered a full week (seven nights), then corrects himself: 'we can pick him up on Friday the 20th instead. That makes it six nights.'"
+       },
+       {
+        "n": 6,
+        "q": "Price per night: £________",
+        "answer": [
+         "28"
+        ],
+        "explain": "Claire says 'the garden suite is £28 a night'. £22 is the price of the standard kennel."
+       },
+       {
+        "n": 7,
+        "q": "Medication required: ________ (twice a day with meals)",
+        "answer": [
+         "tablets"
+        ],
+        "explain": "'he just takes tablets twice a day, mixed in with his breakfast and dinner'. He no longer needs ear drops."
+       },
+       {
+        "n": 8,
+        "q": "Document to bring on arrival: ________ card",
+        "answer": [
+         "vaccination"
+        ],
+        "explain": "'The only thing you must remember to bring on the day is his vaccination card'. Bedding and bowls are provided."
+       },
+       {
+        "n": 9,
+        "q": "Check-in: between 2.00 p.m. and ________ p.m.",
+        "answer": [
+         "5.30"
+        ],
+        "explain": "'check in between two o'clock and 5.30 p.m.' 8.30 a.m. is opening time for day visitors and 6 p.m. is when the gates close."
+       },
+       {
+        "n": 10,
+        "q": "Emergency contact: Owen's sister, Mrs ________",
+        "answer": [
+         "Pritchard"
+        ],
+        "explain": "Owen spells out her surname: 'P, R, I, T, C, H, A, R, D'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A festival organiser gives an introductory talk about the annual Westbrook Lantern Festival.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Good evening, everyone, and welcome to the twelfth Westbrook Lantern Festival! My name is Martin, and I'm the festival coordinator. Before the parade begins, I'd like to share a few quick details about this evening."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "First, a bit of background for anyone visiting for the first time. Because we hold the festival in autumn, people often assume it started as a way to mark the end of the harvest season. Actually, that's not the case. And although this year's collection tins are raising money for the new town library, the very first festival twelve years ago was organised to celebrate the reopening of our old stone bridge after major repairs."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "There is one important change to the parade this year. Normally we set off at half past six, but because the evenings are still slightly bright this early in October, we're starting half an hour later — at seven o'clock — so that the glowing lanterns really stand out. The route itself hasn't changed: we still avoid the main shopping street and finish right here in Westbrook Park, not by the railway station as one local newspaper printed by mistake."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "If you came by car, please note a couple of practical points. The town centre multi-storey car park is already nearly full and its exit barriers close at nine o'clock, so I'd advise against leaving your vehicle there. Also, the small car park next to the park gates is reserved for performers and wheelchair users, even for people who arrived before five. The easiest option is to park at the industrial estate and use the free bus running every fifteen minutes straight to the entrance."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "I know a few people are looking nervously at the grey clouds! Don't worry — the fireworks over the lake will go ahead even if it rains, and we definitely won't postpone the event until Sunday, because the park is booked for youth football matches tomorrow. If a heavy downpour does arrive, what we'll do is move all the paper lanterns across the road into the sports hall so they stay completely dry and undamaged."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "One last favour before I talk through the park zones: we're still looking for a few extra volunteers to help tidy up after the event. We provide gloves and plenty of rubbish bags, so you don't need to bring your own. And we always finish well before midnight — usually around ten. If you're able to spare half an hour, please meet our team leader by the main stage at 9.30."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Right, let me point out five key areas inside the park so you can find your way around. First, just inside the North Gate, you'll see the blue information tent. Please note that first aid is located separately near the South Entrance this year, so the tent at the North Gate is where you should go if you find a dropped scarf or want to report any lost property."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Walking along the central path, you'll come to the Bandstand. It usually hosts traditional brass bands on Sundays, and in previous festivals hot food stalls were set up beside it. Tonight we've moved all the food and drink stalls over to the West Path so it's quieter here — at the Bandstand you can simply sit back and listen to a local trio playing live folk music throughout the evening."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Next to the Bandstand is the Meadow Lawn. Inside the big white marquee on the grass, local art teachers are running drop-in lantern-making workshops until six o'clock. It's free for families to take part, and you get to carry home whatever you create. Please note we aren't selling finished lanterns there — if you'd like to buy handmade lanterns, those stalls are next to the South Entrance."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Down by the water is the Boathouse Terrace. The little café inside the boathouse is closed tonight for a private event, so you won't be able to get tea or coffee there. However, the terrace itself is easily the best place in the whole park to watch the lit river boats drift past at 8.15."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Finally, near the rose garden stands the Old Fountain. That area is normally very quiet, so it's the ideal stage for our street performers. Every hour on the hour, they're putting on a brilliant fire-juggling show right beside the stone wall. Just stay behind the rope line for safety. Enjoy the evening, everyone!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The Westbrook Lantern Festival was originally started to",
+        "options": [
+         "raise money for a new library.",
+         "celebrate the reopening of the town bridge.",
+         "mark the end of the harvest season."
+        ],
+        "answer": "B",
+        "explain": "'the very first festival twelve years ago was organised to celebrate the reopening of our old stone bridge'. The library is this year's charity, and harvest is what people wrongly assume."
+       },
+       {
+        "n": 12,
+        "q": "What change has been made to the parade this year?",
+        "options": [
+         "It will start later than usual.",
+         "It will pass through the main shopping street.",
+         "It will finish by the railway station."
+        ],
+        "answer": "A",
+        "explain": "'Normally we set off at half past six... we're starting half an hour later — at seven o'clock'. It still avoids the shopping street and ends in the park."
+       },
+       {
+        "n": 13,
+        "q": "What does Martin advise drivers to do?",
+        "options": [
+         "leave their cars in the town centre multi-storey car park.",
+         "arrive at the park entrance before five o'clock.",
+         "use the free bus from the industrial estate."
+        ],
+        "answer": "C",
+        "explain": "'park at the industrial estate and use the free bus running every fifteen minutes'. The multi-storey closes at nine, and the park-side car park is reserved even before five."
+       },
+       {
+        "n": 14,
+        "q": "What will happen if it rains heavily during the festival?",
+        "options": [
+         "The lanterns will be moved inside the sports hall.",
+         "The fireworks display will be cancelled.",
+         "The event will be postponed until Sunday."
+        ],
+        "answer": "A",
+        "explain": "'If a heavy downpour does arrive... move all the paper lanterns across the road into the sports hall'. Fireworks continue in rain, and the park is booked on Sunday."
+       },
+       {
+        "n": 15,
+        "q": "People who volunteer to help clear up should",
+        "options": [
+         "bring their own rubbish bags.",
+         "be prepared to stay until midnight.",
+         "meet near the main stage at 9.30."
+        ],
+        "answer": "C",
+        "explain": "'please meet our team leader by the main stage at 9.30'. Gloves and bags are supplied, and they finish around ten, well before midnight."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What can visitors do at each of the following places in Westbrook Park? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "buy handmade lanterns"
+       },
+       {
+        "key": "B",
+        "text": "watch a fire-juggling show"
+       },
+       {
+        "key": "C",
+        "text": "listen to live folk music"
+       },
+       {
+        "key": "D",
+        "text": "join a lantern-making workshop"
+       },
+       {
+        "key": "E",
+        "text": "buy hot food and drinks"
+       },
+       {
+        "key": "F",
+        "text": "report lost property"
+       },
+       {
+        "key": "G",
+        "text": "get the best view of the river boats"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "North Gate",
+        "answer": "F",
+        "explain": "'the tent at the North Gate is where you should go if you find a dropped scarf or want to report any lost property'."
+       },
+       {
+        "n": 17,
+        "q": "Bandstand",
+        "answer": "C",
+        "explain": "'at the Bandstand you can simply sit back and listen to a local trio playing live folk music'. The food stalls were moved to the West Path."
+       },
+       {
+        "n": 18,
+        "q": "Meadow Lawn",
+        "answer": "D",
+        "explain": "'Inside the big white marquee on the grass, local art teachers are running drop-in lantern-making workshops'. Finished lanterns are sold at the South Entrance."
+       },
+       {
+        "n": 19,
+        "q": "Boathouse Terrace",
+        "answer": "G",
+        "explain": "'the terrace itself is easily the best place in the whole park to watch the lit river boats drift past at 8.15'. The café is closed tonight."
+       },
+       {
+        "n": 20,
+        "q": "Old Fountain",
+        "answer": "B",
+        "explain": "'Every hour on the hour, they're putting on a brilliant fire-juggling show right beside the stone wall'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two university students, Leila and Ben, discuss their project to design a sensory garden for a local primary school.",
+    "script": [
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Thanks for coming to the café, Ben. Let's review our notes from Oakfield Primary School before we start the final design for the courtyard sensory garden."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, good idea. I was really pleased with how clear the teachers were about what they want. I'd expected them to ask for space to grow vegetables, you know, for science lessons."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Me too, but they already have a vegetable patch around the back of the school, so they definitely don't need more. And remember what they said about the old fences? The parents' group has offered to paint those bright colours next term, so that's off our list as well."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "True. I also suggested adding a little pond for frogs, because kids love wildlife, but the headteacher gently ruled it out — too much of a safety worry with five-year-olds running around."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Completely understandable. So the two priorities the teachers really emphasised were plants with strong scents — things like lavender, rosemary and mint, so every child can experience the garden — and safe seating in the shade."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Right, especially because that south-facing courtyard gets so hot in June and July. Oh, I'm glad we went to visit on Tuesday afternoon instead of earlier in the week."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Me too. I did wonder about going before school to avoid the traffic, or staying late to meet the headteacher, though she actually had to leave early on Tuesday anyway."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Going during the afternoon break was much better. Watching the Year 2 pupils actually using the courtyard showed us exactly where they like to run and which corners stay empty."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Definitely. How did your soil checks go, by the way? I saw you digging out there with the spade."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Well, there's good news and bad news. I was worried it might become waterlogged after rain, but the drainage test went smoothly — the water soaked right through. And the nutrient test came back surprisingly healthy, so we won't need much fertiliser."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Oh great! So what's the bad news?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "When I dug down about twenty centimetres, the ground was full of stones and broken bricks — probably left behind when they knocked down the old bike shed. We'll need to clear all that out before planting anything."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Ugh, that'll be hard work, though at least we discovered it now. Have you updated the budget sheet?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "I have. Honestly, when I first saw the sum the university gave us, I thought it sounded tight. But now that the local nursery is donating half the plants and the school already owns spades and forks, we're comfortably inside the limit."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "That's a relief! I feel really confident now that the budget will cover the whole project without us having to cut anything important."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Same here. Now, we should pick the materials for the four main elements before our tutorial with Dr Patel next week."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Let's start with the main pathway. At first I liked the idea of bark chippings, because they look natural, but the teachers pointed out they get kicked everywhere and become slippery when wet."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, a wheelchair or pushchair would struggle on bark too. Gravel is much firmer and drains easily, so let's definitely use gravel for the main pathway."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Agreed. What about the surface in the quiet play area under the big tree? Bark chippings actually make a lot of sense there, because it's cushioned if anyone trips over."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "True — recycled plastic boards would be far too hard for falls. Let's save bark chippings for the quiet play area."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "And the raised flower beds? Building them out of brick would look lovely, though it's expensive and permanent if the school ever wants to rearrange the space."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Right, let's go with thick timber instead. It has a warm look, it's easy to build, and if a plank wears out later it's simple to replace."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Perfect. That just leaves the tool storage box next to the door. I wondered about painted metal, because it looks smart, but it always rusts after a couple of damp winters."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Recycled plastic is much more practical — totally waterproof, light enough to lift if needed, and no painting required."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Sold! So before we meet Dr Patel, how shall we divide the tasks? Do you want to update the scale drawing?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, I've got the drawing software on my laptop, so I'll do the revised scale plan, and I'll also double-check the safety guidelines for the height of the wooden benches."
+     },
+     {
+      "sp": "Leila",
+      "v": "f2",
+      "text": "Brilliant. Then I'll email three local garden centres tomorrow to ask for price quotes on the gravel and timber, so we have exact figures for Dr Patel."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Sounds like a plan. See you on Monday!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO features did the primary school teachers say are most important for the garden?",
+        "options": [
+         "space for growing vegetables",
+         "safe seating in the shade",
+         "a small pond for frogs",
+         "plants with strong scents",
+         "colourful painted fences"
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "'the two priorities the teachers really emphasised were plants with strong scents... and safe seating in the shade.' The school already has a vegetable patch, parents are painting the fences, and a pond was ruled out for safety."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why are the students glad they visited the school on Tuesday afternoon?",
+        "options": [
+         "They avoided the morning drop-off traffic.",
+         "They could watch pupils using the courtyard.",
+         "They had a long meeting with the headteacher."
+        ],
+        "answer": "B",
+        "explain": "'Watching the Year 2 pupils actually using the courtyard showed us exactly where they like to run and which corners stay empty.' They only wondered about avoiding morning traffic, and the headteacher had to leave early."
+       },
+       {
+        "n": 24,
+        "q": "What problem did Ben discover during the soil checks?",
+        "options": [
+         "The soil becomes waterlogged after rain.",
+         "It lacks essential nutrients for plants.",
+         "It contains stones and broken bricks."
+        ],
+        "answer": "C",
+        "explain": "'the ground was full of stones and broken bricks'. Drainage was smooth and the nutrient test was healthy."
+       },
+       {
+        "n": 25,
+        "q": "How do the students feel about their budget now?",
+        "options": [
+         "Confident it will cover the whole project.",
+         "Worried they have spent too much on plants.",
+         "Surprised by how expensive the tools are."
+        ],
+        "answer": "A",
+        "explain": "'I feel really confident now that the budget will cover the whole project'. Half the plants are being donated and the school already owns the tools."
+       },
+       {
+        "n": 26,
+        "q": "What does Leila agree to do before meeting Dr Patel?",
+        "options": [
+         "draw a revised scale plan.",
+         "ask garden centres for price quotes.",
+         "check safety rules for wooden benches."
+        ],
+        "answer": "B",
+        "explain": "'I'll email three local garden centres tomorrow to ask for price quotes on the gravel and timber.' Ben takes responsibility for the scale plan and bench safety rules."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. Which material do the students decide to use for each part of the garden? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "recycled plastic"
+       },
+       {
+        "key": "B",
+        "text": "gravel"
+       },
+       {
+        "key": "C",
+        "text": "painted metal"
+       },
+       {
+        "key": "D",
+        "text": "timber"
+       },
+       {
+        "key": "E",
+        "text": "brick"
+       },
+       {
+        "key": "F",
+        "text": "bark chippings"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Main pathway",
+        "answer": "B",
+        "explain": "'Gravel is much firmer and drains easily, so let's definitely use gravel for the main pathway.' Bark chippings get slippery and kicked around."
+       },
+       {
+        "n": 28,
+        "q": "Quiet play area surface",
+        "answer": "F",
+        "explain": "'Let's save bark chippings for the quiet play area' because they cushion falls, unlike recycled plastic boards."
+       },
+       {
+        "n": 29,
+        "q": "Raised flower beds",
+        "answer": "D",
+        "explain": "'let's go with thick timber instead.' Brick is rejected as expensive and too permanent."
+       },
+       {
+        "n": 30,
+        "q": "Tool storage box",
+        "answer": "A",
+        "explain": "'Recycled plastic is much more practical — totally waterproof, light enough to lift'. Painted metal tends to rust."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A biology lecturer talks about cork oak trees and the uses of natural cork.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Good morning, everyone. Today we're going to look at one of the most sustainable raw materials in the world: natural cork. We'll consider where it comes from, how it is harvested without harming the forest, and why its microscopic structure makes it useful in so many industries."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Natural cork comes from the cork oak tree, which thrives in the warm, dry climates around the Mediterranean — in countries such as Spain, Italy, Morocco and Tunisia. However, one country dominates the global market: more than half of all the cork produced worldwide comes from Portugal, where vast cork oak forests cover huge areas of the south."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "What makes the cork oak unusual is that cork is actually the tree's thick outer bark. Unlike most trees, which die if large sections of their covering are removed, the cork oak has evolved to protect itself from heat and summer forest fires. As long as harvesters leave the thin inner layer untouched, the tree is completely unharmed and simply continues to grow, producing a brand-new layer of outer material over the following years."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Harvesting requires tremendous patience. A young cork oak cannot be stripped for the first time until it is about twenty-five years old, and even then the early harvests are rough and irregular. After that first strip, the bark can be harvested once every nine years, and a single healthy tree can produce high-quality cork for well over a century and a half."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Timing is critical too. The harvest always takes place in summer, usually between May and August. That's the season when the warm temperatures and sap flow allow the outer layer to separate easily from the living trunk beneath. If workers tried to remove it in winter or spring, they would risk tearing the living wood underneath."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Remarkably, no heavy machinery is used to do the job. Skilled workers stand beside the tree — or climb into its lower branches — and cut carefully by hand using a small axe. It takes years of training to judge the exact depth of each cut, so that the curved sheets peel away cleanly without scarring the tree. The exposed trunk briefly turns a bright reddish-orange before darkening over the next few months."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "So what makes this material so special? If you place a thin slice of cork under a microscope, you see millions of tiny, closed cells packed together like a honeycomb. The surprising thing is that these cells are filled mainly with air — in fact, gas makes up roughly ninety per cent of the volume of a piece of cork."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Because each tiny cell is completely sealed, water cannot seep through it, and because it holds so much gas, the material weighs almost nothing. Better still, if you squeeze a piece of cork, the trapped gas simply compresses and then pushes back out again when you release it. Together, these qualities make natural cork waterproof, remarkably light, and flexible."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "For centuries, the single most famous use of cork was sealing glass bottles, especially wine. However, towards the end of the twentieth century, cork wine stoppers declined dramatically after many winemakers switched to plastic plugs and metal caps, which were cheaper to manufacture and eliminated the risk of a rare chemical taint that can spoil wine."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "For a while, environmental scientists feared that falling demand would threaten the survival of cork oak forests — forests that shelter rare wildlife such as the Iberian lynx. Fortunately, designers and engineers have discovered dozens of fresh applications for the material. Today, cork is widely used in lightweight footwear, quiet wooden flooring, and even in modern building construction as natural heat and sound insulation. That new demand is helping keep one of Europe's oldest managed ecosystems alive. Next week, we'll examine another renewable forest product: natural rubber."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Cork oak trees and natural cork",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Over half of the world's cork supply comes from ________.",
+        "answer": [
+         "Portugal"
+        ],
+        "explain": "'more than half of all the cork produced worldwide comes from Portugal'."
+       },
+       {
+        "n": 32,
+        "q": "Cork is taken from the tree's thick outer ________.",
+        "answer": [
+         "bark"
+        ],
+        "explain": "'cork is actually the tree's thick outer bark'."
+       },
+       {
+        "n": 33,
+        "q": "If the inner layer is left untouched, the tree continues to ________.",
+        "answer": [
+         "grow"
+        ],
+        "explain": "'the tree is completely unharmed and simply continues to grow'."
+       },
+       {
+        "n": 34,
+        "q": "After the first harvest, cork is removed once every ________ years.",
+        "answer": [
+         "nine"
+        ],
+        "explain": "'After that first strip, the bark can be harvested once every nine years'. Twenty-five years is the age of the first harvest."
+       },
+       {
+        "n": 35,
+        "q": "Harvesting is carried out in ________ when the outer layer separates easily.",
+        "answer": [
+         "summer"
+        ],
+        "explain": "'The harvest always takes place in summer... allow the outer layer to separate easily'."
+       },
+       {
+        "n": 36,
+        "q": "Skilled workers cut the cork by hand using a small ________.",
+        "answer": [
+         "axe"
+        ],
+        "explain": "'cut carefully by hand using a small axe'."
+       },
+       {
+        "n": 37,
+        "q": "Under a microscope, cork cells are filled mainly with ________.",
+        "answer": [
+         "air"
+        ],
+        "explain": "'these cells are filled mainly with air'."
+       },
+       {
+        "n": 38,
+        "q": "This cell structure makes cork waterproof, light and ________.",
+        "answer": [
+         "flexible"
+        ],
+        "explain": "'make natural cork waterproof, remarkably light, and flexible'."
+       },
+       {
+        "n": 39,
+        "q": "Cork bottle stoppers declined after winemakers introduced plastic plugs and metal ________.",
+        "answer": [
+         "caps"
+        ],
+        "explain": "'many winemakers switched to plastic plugs and metal caps'."
+       },
+       {
+        "n": 40,
+        "q": "In modern buildings, cork is used for heat and sound ________.",
+        "answer": [
+         "insulation"
+        ],
+        "explain": "'even in modern building construction as natural heat and sound insulation'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
