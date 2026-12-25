@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-08",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 08",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Are you naturally a morning person, or do you prefer staying up late?",
+      "model": "I'm definitely more of a night owl, to be honest. My concentration tends to peak in the late evening when the house is quiet, whereas waking up before seven feels like an uphill battle. That said, once I've had a strong coffee and some sunlight, I usually get into gear fairly quickly."
+     },
+     {
+      "q": "What does your typical weekday morning look like?",
+      "model": "I try to keep things fairly streamlined so I don't start the day feeling rushed. I normally get up around seven-thirty, skim the headlines over breakfast, and pack my bag the night before so I can head out without hunting for my keys. If I have an extra twenty minutes, I'll walk part of the way to work rather than taking the bus straight from my door."
+     },
+     {
+      "q": "Has your daily routine changed much over the last few years?",
+      "model": "Quite significantly, yes. Back at university, my timetable was unpredictable, so I used to sleep at odd hours and study late into the night. Since starting full-time work, I've had to build much more structure into my weekdays, though I still let myself sleep in on Sundays."
+     },
+     {
+      "q": "Do you enjoy taking photographs?",
+      "model": "I do, though I'm very much a casual photographer rather than someone who carries around expensive gear. For me, snapping pictures on my phone is simply a quick way to hold onto small details I might otherwise forget, like an unusual shopfront or a great meal with friends."
+     },
+     {
+      "q": "What kinds of things do you usually like to photograph?",
+      "model": "I'm drawn mostly to candid moments and interesting lighting rather than posed portraits. Whenever I'm walking through an unfamiliar neighbourhood, I'll often stop to capture old street signs, morning shadows, or sudden bursts of colour in a market. Looking back at those shots later always brings back the atmosphere of the place."
+     },
+     {
+      "q": "Do you think people nowadays take too many photos instead of enjoying the moment?",
+      "model": "I think there's some truth to that, especially at concerts or scenic viewpoints where half the crowd is watching through a screen. At the same time, taking a couple of quick shots doesn't have to ruin an experience, as long as you put the phone back in your pocket afterwards."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a time when you had to adapt to an unexpected change in your plans.",
+     "points": [
+      "when and where this happened",
+      "what the original plan was",
+      "what caused the change"
+     ],
+     "final": "and explain how you handled the situation and what you learned from it.",
+     "model": "This happened about two years ago, during a long weekend trip I'd organised to a mountainous area in the north with two close friends from university.\n\nOur original plan was fairly ambitious: we had booked a homestay in a remote valley and intended to spend two full days hiking along a ridge trail that was famous for its cloud views. We'd packed specific gear, mapped out the route weeks in advance, and were really looking forward to escaping the city.\n\nHowever, the evening before our first hike, a severe tropical storm swept through the province. By morning, heavy rain had triggered minor landslides along the mountain road, and the local authorities rightly closed all the trails for safety reasons. We woke up to a grey sky and a notification that our guided trek was cancelled, which left us completely caught off guard.\n\nAt first, we were genuinely disappointed and spent an hour refreshing weather apps, hoping the forecast would magically clear. Eventually, we realised there was no point dwelling on what we couldn't control, so we asked our host for local alternatives down in the valley. She recommended a small tea-processing workshop and a covered market in a nearby village. We ended up spending the afternoon chatting with a family who had been roasting tea leaves for generations, followed by a warm meal watching the rain from a wooden veranda. In hindsight, it turned out to be far more memorable than a rushed hike would have been, and it taught me that having a rigid itinerary often matters much less than being willing to pivot when circumstances shift."
+    },
+    "questions": [
+     {
+      "q": "Do you generally prefer planning things carefully in advance, or leaving room for spontaneity?",
+      "model": "I tend to land somewhere in the middle. I like having the practical essentials sorted out beforehand, like transport and accommodation, because it takes away unnecessary stress, yet I deliberately leave gaps in my schedule so I can follow local recommendations or simply change my mind on the day."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do some people find sudden changes in their routine so stressful?",
+      "model": "A big part of it comes down to a sense of control and predictability. Routines reduce mental effort because you already know what comes next, so when something disrupts that rhythm, your brain suddenly has to make dozens of fresh decisions under time pressure. For people who are naturally cautious or already juggling heavy responsibilities, an unexpected detour can feel less like an adventure and more like a threat to everything else they need to get done."
+     },
+     {
+      "q": "In a workplace or university setting, is it better to follow strict schedules or allow employees and students more flexibility?",
+      "model": "It really depends on the nature of the work, though in most modern environments a balanced approach works best. Clearly, certain fields—such as healthcare, aviation, or collaborative lab projects—depend on tight coordination and fixed deadlines, so strict scheduling is non-negotiable. On the other hand, for creative or analytical tasks, giving people some autonomy over when and how they work often boosts both morale and productivity, because it acknowledges that individuals have different peak focus hours and personal commitments."
+     },
+     {
+      "q": "Do smartphones and real-time messaging apps make people better at handling sudden changes, or do they encourage unreliable planning?",
+      "model": "Interestingly, I think they do both at once. On the practical side, having instant access to live maps, transport updates, and group chats makes it remarkably easy to reroute a journey or rearrange a meeting within minutes. At the same time, knowing that everyone is always reachable seems to make people a bit more casual about commitments, since cancelling or pushing back a plan by half an hour now takes nothing more than a quick text message."
+     },
+     {
+      "q": "How can societies or education systems help young people become more adaptable in an uncertain world?",
+      "model": "Rather than focusing purely on memorising fixed answers, schools could put greater emphasis on open-ended problem-solving and project-based learning, where there isn't a single neat solution. When students are encouraged to test ideas, handle setbacks, and collaborate with peers who think differently, they gradually build confidence in navigating unfamiliar situations. Beyond the classroom, giving young people opportunities to volunteer, travel independently, or manage part-time work also teaches practical resilience far better than any textbook can."
+     }
+    ]
+   }
+  ]
+ }
+}

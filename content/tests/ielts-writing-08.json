@@ -1,0 +1,104 @@
+{
+ "id": "ielts-writing-08",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 08",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below compares the proportion of male and female secondary school teachers across five different subjects in a European country in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Proportion of male and female secondary school teachers by subject, 2023",
+     "unit": "%",
+     "labels": [
+      "Physical Education",
+      "Mathematics",
+      "Science",
+      "English Literature",
+      "Modern Languages"
+     ],
+     "series": [
+      {
+       "name": "Male",
+       "values": [
+        68,
+        58,
+        54,
+        32,
+        24
+       ]
+      },
+      {
+       "name": "Female",
+       "values": [
+        32,
+        42,
+        46,
+        68,
+        76
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt by stating what the chart compares (percentage of male and female secondary teachers across five subjects in a European country in 2023).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ biểu đồ so sánh tỉ lệ giáo viên nam và nữ ở bậc trung học theo năm môn học tại một quốc gia châu Âu vào năm 2023."
+     },
+     {
+      "en": "Overview: highlight that men formed the majority in Physical Education, Maths, and Science, whereas women dominated language subjects; identify the most balanced and most imbalanced subjects.",
+      "vi": "Tổng quan: nêu bật nam giới chiếm đa số ở môn Thể dục, Toán và Khoa học, trong khi nữ giới áp đảo ở các môn ngôn ngữ; chỉ ra môn có sự cân bằng nhất và môn có khoảng cách lớn nhất."
+     },
+     {
+      "en": "Body 1: describe the three male-dominated subjects (PE, Mathematics, Science) with specific percentages and comparisons.",
+      "vi": "Thân bài 1: mô tả ba môn có tỉ lệ nam chiếm ưu thế (Thể dục, Toán, Khoa học) kèm số liệu phần trăm cụ thể và các so sánh."
+     },
+     {
+      "en": "Body 2: detail the two female-dominated subjects (Modern Languages, English Literature) and make contrasting comparisons with the male figures.",
+      "vi": "Thân bài 2: chi tiết hai môn có tỉ lệ nữ chiếm ưu thế (Ngoại ngữ hiện đại, Văn học Anh) và so sánh đối chiếu với số liệu của nam giới."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The bar chart compares the percentage of male and female teachers working in secondary schools across five academic subjects in one European nation in 2023.\n\nOverall, male teachers outnumbered females in Physical Education, Mathematics, and Science, whereas women represented the majority in language-related subjects. Furthermore, the greatest gender imbalance occurred in Modern Languages and Physical Education, while Science showed the most balanced distribution.\n\nLooking first at the subjects dominated by men, Physical Education recorded the highest proportion of male teachers, at 68%, which was more than double the female figure of 32%. A similar pattern was evident in Mathematics, where 58% of educators were men compared with 42% who were women. In Science, male staff also held a majority at 54%, outnumbering female teachers by eight percentage points.\n\nBy contrast, female teachers accounted for the vast majority in the humanities and language subjects. In Modern Languages, women made up just over three-quarters of all teachers (76%), more than three times the male share of 24%. Finally, in English Literature, 68% of the teaching workforce was female, exactly matching the percentage of men teaching Physical Education and more than doubling the male proportion in the same subject (32%).",
+    "notes": {
+     "en": "Clear overview highlighting gender dominance across subject categories; logical organization into male-majority and female-majority disciplines; accurate comparative expressions (more than double, outnumbering by eight percentage points, just over three-quarters); appropriate Band 6.5 vocabulary and linking phrases; about 190 words.",
+     "vi": "Đoạn tổng quan rõ ràng nêu bật xu hướng giới tính theo từng nhóm môn học; bố cục logic chia thành nhóm môn nam chiếm đa số và nữ chiếm đa số; sử dụng cấu trúc so sánh chuẩn xác (more than double, outnumbering by eight percentage points, just over three-quarters); từ vựng và liên kết câu phù hợp mức Band 6.5; khoảng 190 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people think that physical education (PE) should be compulsory for all students throughout secondary school. Others believe that sports in school should become optional for older teenagers so they can focus on academic subjects.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: introduce the controversy over compulsory versus optional physical education for senior students; clearly present your thesis (PE should remain mandatory because physical health and mental relief support academic progress).",
+      "vi": "Mở bài: dẫn dắt vấn đề tranh luận về việc nên bắt buộc hay để học sinh lớn tự chọn môn thể dục; nêu rõ quan điểm cá nhân (thể dục nên tiếp tục bắt buộc vì sức khỏe thể chất và giải tỏa tâm lý hỗ trợ học tập tốt hơn)."
+     },
+     {
+      "en": "Body 1: examine the argument for making sports optional (older students face demanding graduation exams; replacing PE with revision or tutoring could improve core academic results).",
+      "vi": "Thân bài 1: phân tích lý do ủng hộ biến thể dục thành môn tự chọn (học sinh lớn đối mặt với các kỳ thi tốt nghiệp căng thẳng; việc thay giờ thể dục bằng thời gian ôn tập hoặc học phụ đạo có thể nâng cao điểm số các môn cốt lõi)."
+     },
+     {
+      "en": "Body 2: discuss why PE should stay compulsory (teenagers sit for long hours leading to obesity and poor posture; exercise relieves exam pressure and enhances cognitive focus).",
+      "vi": "Thân bài 2: bàn luận lý do thể dục nên tiếp tục là môn bắt buộc (thanh thiếu niên ngồi nhiều dẫn đến béo phì và sai tư thế; rèn luyện thể chất giúp giải tỏa áp lực thi cử và tăng cường sự tập trung)."
+     },
+     {
+      "en": "Conclusion: summarize both perspectives and reaffirm that physical fitness and mental wellbeing are too vital to be abandoned in senior school.",
+      "vi": "Kết bài: tóm tắt lại hai luồng quan điểm và khẳng định lại rằng rèn luyện thể lực và sức khỏe tinh thần là quá quan trọng, không nên bỏ qua ở những năm cuối trung học."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "In recent years, there has been a debate about whether secondary schools should require all students to participate in physical education (PE) until they graduate. While some people argue that older teenagers should have the freedom to drop sports and focus entirely on academic subjects, I believe that regular exercise should remain compulsory for everyone throughout their school years.\n\nOn the one hand, many people think that older students need to dedicate all their time to academic study. In the final years of high school, teenagers must prepare for crucial university entrance examinations and complete heavy coursework in subjects such as mathematics, sciences, and languages. For students who do not enjoy sports or plan to pursue non-athletic careers, mandatory PE classes may feel like a distraction or a waste of valuable revision time. If schools made physical education optional, these pupils could spend those hours in the library or receive extra tutoring, which might help them achieve higher grades.\n\nOn the other hand, there are compelling reasons to keep physical education mandatory for all age groups. Firstly, modern teenagers spend long hours sitting at desks, studying or using electronic devices, which can lead to health issues such as poor posture, obesity, and back pain. Regular PE sessions ensure that young people get at least some physical activity each week to maintain their cardiovascular health. Secondly, physical exercise plays a crucial role in reducing mental stress. Playing team sports or exercising releases endorphins, which improve mood and boost cognitive focus. For instance, many students find that taking a break to play football or run actually helps them concentrate better when they return to their textbooks.\n\nIn conclusion, although allowing senior students to drop sports could give them more time for revision, I believe that the physical and mental benefits of exercise are far too valuable to ignore. Secondary schools should keep PE compulsory for all pupils to promote healthy lifestyles and balanced personal development.",
+    "notes": {
+     "en": "Balanced discussion examining both sides before presenting a decisive personal viewpoint; well-developed body paragraphs with clear topic sentences and supporting examples; cohesive devices used naturally (On the one hand, On the other hand, Firstly, Secondly, For instance, In conclusion); accurate Band 6.5 vocabulary and grammar; about 335 words.",
+     "vi": "Bài viết thảo luận cân bằng hai quan điểm trước khi đưa ra lập trường cá nhân dứt khoát; các đoạn thân bài phát triển mạch lạc với câu chủ đề rõ ràng và ví dụ minh họa; sử dụng từ nối tự nhiên (On the one hand, On the other hand, Firstly, Secondly, For instance, In conclusion); ngữ pháp và từ vựng chuẩn xác ở mức Band 6.5; khoảng 335 từ."
+    }
+   }
+  ]
+ }
+}

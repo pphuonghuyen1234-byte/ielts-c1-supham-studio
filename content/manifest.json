@@ -1455,6 +1455,42 @@
    "added": "2026-12-25",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "ielts-writing-08",
+   "exam": "ielts",
+   "kind": "writing",
+   "title": "IELTS Writing Test 08",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-writing-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-speaking-08",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "IELTS Speaking Test 08",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-speaking-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-reading-08",
+   "exam": "cambridge",
+   "kind": "reading",
+   "title": "C1 Advanced Reading Test 08",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-reading-08.json",
+   "added": "2026-12-25",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {
