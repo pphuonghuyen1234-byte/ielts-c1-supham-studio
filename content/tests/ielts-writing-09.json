@@ -1,0 +1,114 @@
+{
+ "id": "ielts-writing-09",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 09",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the number of memberships (in thousands) at three types of fitness venues in one city between 2014 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Memberships at three types of fitness venues (thousands), 2014–2022",
+     "unit": "thousands",
+     "labels": [
+      "2014",
+      "2016",
+      "2018",
+      "2020",
+      "2022"
+     ],
+     "series": [
+      {
+       "name": "Commercial gyms",
+       "values": [
+        42,
+        48,
+        55,
+        34,
+        60
+       ]
+      },
+      {
+       "name": "Swimming pools",
+       "values": [
+        30,
+        31,
+        32,
+        18,
+        28
+       ]
+      },
+      {
+       "name": "Yoga and Pilates studios",
+       "values": [
+        10,
+        15,
+        22,
+        20,
+        35
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt and mention the three types of fitness venues, the unit (thousands), and the time period (2014–2022).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ ba loại cơ sở tập luyện, đơn vị tính (nghìn người) và giai đoạn thời gian (2014–2022)."
+     },
+     {
+      "en": "Overview: gyms and yoga/Pilates studios grew overall while swimming pools fell slightly; all three dropped in 2020, gyms stayed highest throughout, and yoga/Pilates overtook pools.",
+      "vi": "Tổng quan: phòng gym thương mại và studio yoga/Pilates nhìn chung tăng trong khi hồ bơi giảm nhẹ; cả ba đều giảm vào năm 2020, phòng gym luôn đứng đầu và yoga/Pilates đã vượt lên trên hồ bơi."
+     },
+     {
+      "en": "Body 1: describe the two venues with overall growth (commercial gyms and yoga and Pilates studios), reporting key figures from 2014 to 2022.",
+      "vi": "Thân bài 1: mô tả hai loại hình có xu hướng tăng chung (phòng gym thương mại và studio yoga/Pilates), nêu các số liệu chính từ năm 2014 đến 2022."
+     },
+     {
+      "en": "Body 2: describe swimming pool memberships, noting their stability up to 2018, the drop below yoga/Pilates in 2020, and only partial recovery by 2022.",
+      "vi": "Thân bài 2: mô tả số lượng thành viên hồ bơi, chỉ ra sự ổn định cho đến năm 2018, cú giảm xuống dưới yoga/Pilates năm 2020 và sự phục hồi chưa hoàn toàn vào năm 2022."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The line graph illustrates the number of memberships, measured in thousands, at three different types of fitness venues in a single city between 2014 and 2022.\n\nOverall, commercial gyms and yoga and Pilates studios gained members over the period, while swimming pools ended slightly lower than they started. All three venues saw a drop in 2020, although commercial gyms remained the most popular throughout, and yoga and Pilates studios overtook swimming pools in that year.\n\nLooking at the two venues that grew overall, commercial gyms started at 42,000 members in 2014, rose steadily to 48,000 in 2016 and 55,000 in 2018, and then fell sharply to 34,000 in 2020. However, they recovered strongly to reach a peak of 60,000 in 2022. Similarly, yoga and Pilates studios began as the smallest category with just 10,000 members in 2014, rising continuously to 22,000 in 2018. Unlike the other venues, they dipped only slightly to 20,000 in 2020 before jumping to 35,000 in 2022, more than three times their starting figure.\n\nBy contrast, swimming pool memberships remained fairly stable between 2014 and 2018, moving gently from 30,000 to 32,000. They then dropped to 18,000 in 2020, falling behind yoga and Pilates studios, and only partially recovered to 28,000 in 2022.",
+    "notes": {
+     "en": "Clear overview highlighting main trends and the crossover without listing figures; venues grouped logically (overall growth vs slight net decline); accurate trend language and comparisons (*rose steadily, dipped only slightly, more than three times*); well suited to Band 6–6.5; about 210 words.",
+     "vi": "Đoạn tổng quan rõ ràng, nêu bật các xu hướng chính và điểm giao nhau mà không liệt kê số liệu; các loại hình được nhóm hợp lý (nhóm tăng chung và nhóm giảm nhẹ); từ vựng mô tả xu hướng và so sánh chính xác (*rose steadily, dipped only slightly, more than three times*); phù hợp mức Band 6–6.5; khoảng 210 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, people are increasingly using cards and mobile apps to pay for goods and services instead of cash.\n\nDo the advantages of a cashless society outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the growing shift to cashless payments and give a clear opinion (the advantages outweigh the disadvantages overall).",
+      "vi": "Mở bài: diễn đạt lại xu hướng chuyển sang thanh toán không dùng tiền mặt và nêu rõ quan điểm (lợi ích nhìn chung lớn hơn bất lợi)."
+     },
+     {
+      "en": "Body 1: advantages — faster and more convenient transactions, greater safety against loss or theft, and easier budgeting (with a student example).",
+      "vi": "Thân bài 1: lợi ích — giao dịch nhanh hơn và tiện lợi hơn, an toàn hơn trước nguy cơ mất cắp hoặc thất lạc, và dễ quản lý ngân sách hơn (kèm ví dụ về sinh viên)."
+     },
+     {
+      "en": "Body 2: disadvantages — risk of excluding older or low-income residents without smartphones, dependence on electricity and internet, and fraud/privacy concerns.",
+      "vi": "Thân bài 2: bất lợi — nguy cơ gây khó khăn cho người lớn tuổi hoặc người thu nhập thấp không có điện thoại thông minh, sự phụ thuộc vào điện và mạng internet, cùng lo ngại về gian lận và quyền riêng tư."
+     },
+     {
+      "en": "Conclusion: summarise both sides, confirm that the advantages outweigh the drawbacks, and suggest keeping basic cash options available.",
+      "vi": "Kết bài: tóm tắt hai mặt của vấn đề, khẳng định lợi ích vượt trội hơn bất lợi và đề xuất vẫn duy trì lựa chọn tiền mặt cơ bản cho những người cần đến."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "In many countries around the world, cashless payments through bank cards and mobile apps are rapidly replacing coins and banknotes. While this shift creates a few problems for some groups, I believe that its advantages outweigh its disadvantages overall.\n\nOn the one hand, digital payments offer clear practical benefits in daily life. First, paying by card or phone is much faster and more convenient than counting physical money and waiting for change, especially in busy places such as supermarkets or coffee shops. It is also safer, because people do not need to carry large amounts of cash that can be lost or stolen; if a bank card goes missing, it can easily be blocked using a mobile app. Furthermore, cashless systems make it easier for individuals to manage their budgets, as every purchase is recorded automatically on a digital statement. For example, a university student can quickly check their banking app at the end of the week to see how much they spent on food and transport.\n\nOn the other hand, moving completely away from cash has notable drawbacks. Older residents, people with low incomes, and those who do not own smartphones may struggle to use digital payment methods and risk being excluded from everyday services. In addition, electronic systems depend entirely on electricity and internet connections. When a network fails or a phone battery runs out, customers may be unable to pay for essential items. There are also concerns about online fraud and personal privacy, since digital transactions store data about what people buy and where they go.\n\nIn conclusion, although a cashless society brings challenges related to accessibility, technical reliability, and privacy, I think the gains in speed, safety, and money management are more significant. Governments and banks should support digital payments while still keeping basic cash options available for those who need them.",
+    "notes": {
+     "en": "Directly answers the 'outweigh' question in both the introduction and conclusion; well-organised four-paragraph structure with clear topic sentences; practical everyday example in Body 1; natural cohesive devices (*on the one hand, furthermore, in addition, although*); accurate Band 6–6.5 vocabulary and grammar; about 306 words.",
+     "vi": "Trả lời trực tiếp câu hỏi so sánh lợi – hại ở cả mở bài và kết bài; bố cục bốn đoạn rõ ràng với các câu chủ đề mạch lạc; ví dụ đời sống gần gũi ở thân bài 1; sử dụng từ nối tự nhiên (*on the one hand, furthermore, in addition, although*); từ vựng và ngữ pháp chính xác ở mức Band 6–6.5; khoảng 306 từ."
+    }
+   }
+  ]
+ }
+}

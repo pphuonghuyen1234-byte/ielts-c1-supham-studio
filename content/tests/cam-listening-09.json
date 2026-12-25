@@ -1,0 +1,634 @@
+{
+ "id": "cam-listening-09",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 09",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Trying a voice-coaching workshop (Questions 1–2)",
+    "context": "You hear two colleagues talking about a voice-coaching workshop they recently attended at work.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "So, what did you make of that voice-coaching workshop yesterday? I thought you looked a bit shell-shocked coming out of the room."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I was, a bit. I'd braced myself to feel deeply embarrassed doing all those humming exercises in front of the rest of the team, but everyone sounded equally ridiculous, so I got over that in about five minutes. The breathing stuff made total sense too once we slowed down. No, what really threw me was having to listen back to the recording of my own voice. I knew I spoke fairly quickly, sure — I just hadn't realised I was swallowing half my sentences whenever I got nervous."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Honestly, you weren't the only one. You sound fine in normal meetings, though. I'm glad I went, even if I haven't chaired a meeting since Tuesday so I can't tell whether it's given me any more authority yet. What's already changed, though, is how I get ready before a pitch. I used to rehearse my slides silently in my head, without making a sound. Now I actually read the opening out loud and mark where to pause. It makes a world of difference."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Good tip. Maybe I won't dread next week's client call quite so much."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What did the woman find most challenging about the workshop?",
+        "options": [
+         "doing vocal exercises in front of colleagues",
+         "realising how fast she normally speaks",
+         "trying to remember the breathing techniques"
+        ],
+        "answer": "B",
+        "explain": "She says 'what really threw me was having to listen back to the recording of my own voice. I knew I spoke fairly quickly, sure — I just hadn't realised I was swallowing half my sentences whenever I got nervous.' She got over the humming exercises 'in about five minutes', and the breathing techniques 'made total sense'."
+       },
+       {
+        "n": 2,
+        "q": "Why does the man think the workshop was worthwhile?",
+        "options": [
+         "It gave him more confidence when chairing meetings.",
+         "It helped him understand why clients misunderstood him.",
+         "It changed how he prepares for presentations."
+        ],
+        "answer": "C",
+        "explain": "'What's already changed, though, is how I get ready before a pitch. I used to rehearse my slides silently… Now I actually read the opening out loud and mark where to pause.' He explicitly says he hasn't chaired a meeting yet, and client misunderstandings are not mentioned."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · A street traffic-calming scheme (Questions 3–4)",
+    "context": "You hear two neighbours talking about a new traffic-calming scheme on their street.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "So now the new planters and speed bumps have been in for a month, what's the verdict?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Well, I'm still annoyed about how the council handled the consultation. To be fair, they pushed leaflets through every letterbox months beforehand and invited us to that meeting in the hall. What got to me was that they nodded politely at every single suggestion we raised — especially about that tight turning by the school — and then went ahead and built the exact layout they'd drawn up six months earlier."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Yeah, I didn't get the impression they were really listening either. Still, I think the wooden planters brighten the street up a bit, don't you?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Maybe in summer, though half the shrubs already look dead to me. And I worry cyclists are having to swerve out slightly when vans pass."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Most cyclists seem fine once they spot the gap, honestly — it's the delivery vans that struggle. I will say, though, cars aren't tearing down here at fifty anymore."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "No, fair point. You don't hear engines roaring past at night like you used to. It really has slowed them right down."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "How does the woman feel about the council's consultation process?",
+        "options": [
+         "disappointed that residents' views were ignored",
+         "frustrated that she was not informed about it sooner",
+         "relieved that the final design took feedback into account"
+        ],
+        "answer": "A",
+        "explain": "'What got to me was that they nodded politely at every single suggestion… and then went ahead and built the exact layout they'd drawn up six months earlier.' She acknowledges leaflets arrived 'months beforehand', ruling out B."
+       },
+       {
+        "n": 4,
+        "q": "What do the speakers agree about the effect of the new planters?",
+        "options": [
+         "They have made the street look much more attractive.",
+         "They have created an unexpected problem for cyclists.",
+         "They have successfully reduced traffic speed."
+        ],
+        "answer": "C",
+        "explain": "The man says 'cars aren't tearing down here at fifty anymore', and the woman agrees: 'fair point… It really has slowed them right down.' They disagree about both appearance (A) and the impact on cyclists (B)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · A colour consultant for public buildings (Questions 5–6)",
+    "context": "You hear part of a radio interview with Priya Nair, a colour consultant who advises hospitals and schools.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "m1",
+      "text": "Priya, when you're hired to advise on a hospital, what's the very first thing you think about?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "People always assume I walk in waving a chart of soothing pastels because everyone says hospitals need to feel calm. And of course, you don't want anything harsh or glaring. Pale shades can help narrow corridors feel a little airier, too. Yet when you actually talk to people who've spent a stressful afternoon there, the biggest complaint isn't the mood of the walls — it's getting lost. So first and foremost, I use distinct colour bands on floors and doorframes to guide visitors from one department to another."
+     },
+     {
+      "sp": "Presenter",
+      "v": "m1",
+      "text": "And you work in schools as well. Do they make similar mistakes?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Quite the opposite, really. Teachers often assume primary colours mean energy and enthusiasm, so they paint an entire classroom bright yellow or vivid blue — and then they're baffled why children struggle to settle down. Keeping walls muted actually lets the pupils' own artwork stand out. Letting classes vote on a shade for a quiet reading corner can work wonders, though; it gives them a sense of ownership."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "Priya says that when choosing colours for a hospital, her main priority is",
+        "options": [
+         "creating a calming atmosphere for anxious patients.",
+         "helping visitors find their way around the building.",
+         "making small corridors feel brighter and wider."
+        ],
+        "answer": "B",
+        "explain": "'the biggest complaint isn't the mood of the walls — it's getting lost. So first and foremost, I use distinct colour bands on floors and doorframes to guide visitors from one department to another.' A and C are mentioned as secondary considerations."
+       },
+       {
+        "n": 6,
+        "q": "What mistake does Priya say schools frequently make when redecorating?",
+        "options": [
+         "repainting classrooms in overly bright colours",
+         "letting students vote on the colour scheme",
+         "changing colours too frequently to follow trends"
+        ],
+        "answer": "A",
+        "explain": "'Teachers often assume primary colours mean energy and enthusiasm, so they paint an entire classroom bright yellow or vivid blue — and then they're baffled why children struggle to settle down.' Voting on a shade for a reading corner is praised as something that 'can work wonders'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Studying coastal kelp forests (Questions 7–14)",
+    "context": "You hear a marine biologist called Dr Nadia Brooks talking about her work studying coastal kelp forests.",
+    "script": [
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Good evening, everyone. I'm Nadia Brooks, and for the past decade I've been studying underwater kelp forests along cold northern coastlines. People often assume I grew up beside the sea in Wales, where I later went to university, and simply carried on from there. In fact, my childhood was miles inland. What hooked me was a family holiday in Scotland when I was fourteen — I put on a borrowed wetsuit, swam over a swaying golden forest of giant seaweed, and completely forgot how freezing the water was."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "From the surface, you could be forgiven for thinking kelp is just a messy tangle of wet weeds. Down below, though, it functions remarkably like a rainforest, with a tall upper canopy filtering the light, a middle layer of younger fronds, and hundreds of smaller creatures sheltering along the seabed underneath."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "When our team dives in to check whether a kelp bed is healthy, most outsiders expect us to start by counting fish. We do record wildlife later, of course, but the very first reading we take is how much sunlight is actually reaching the seabed. If coastal water becomes too muddy or cloudy, new shoots simply can't grow."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Why should people on dry land care about these submerged forests? You'll have heard a lot about their role in climate science, which is vital, yet local fishing villages value them for an even more immediate reason. Dense belts of kelp protect vulnerable harbours during winter storms by absorbing wave energy long before heavy swells hit the shore."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Kelp ecosystems are surprisingly fragile, though. One creature in particular, the sea urchin, grazes directly on young kelp stems. Normally, sea otters, crabs and larger fish keep urchin populations nicely in check. However, whenever those natural predators vanish from a bay, urchin numbers explode and they can chew through an entire forest in a single season."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "In areas where beds have disappeared, we're now trying to bring them back. At first we tied young kelp plants to heavy metal frames, which rusted and broke apart in rough tides. Our much simpler method now is growing tiny kelp shoots directly on pebbles inside laboratory tanks, and then carefully dropping them over the side of a boat so they settle naturally onto the rocky floor."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Tracking whether our restoration sites survive takes patience. Satellite pictures are wonderful on sunny days, but they're useless whenever there's cloud cover, and human divers can only stay underwater for an hour or so. What has transformed our monitoring is sending out underwater drones that glide quietly along set paths and film the same metre of seabed month after month."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Finally, people always ask me what worries me most. Local pollution and tangled fishing gear certainly cause damage, and we work closely with crews to reduce that. Really, though, the biggest long-term threat along our coast is rising water temperatures. Cold-water kelp simply can't thrive once the sea stays warm for too long in summer, so protecting cool, resilient pockets of forest has never been more urgent."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Nadia first became interested in kelp forests during a holiday in ________.",
+        "answer": [
+         "Scotland"
+        ],
+        "explain": "'What hooked me was a family holiday in Scotland when I was fourteen'. Wales is where she went to university, not where her interest began."
+       },
+       {
+        "n": 8,
+        "q": "She compares the structure of a healthy kelp forest to that of a ________.",
+        "answer": [
+         "rainforest"
+        ],
+        "explain": "'it functions remarkably like a rainforest, with a tall upper canopy… a middle layer… and hundreds of smaller creatures sheltering… underneath.'"
+       },
+       {
+        "n": 9,
+        "q": "To measure the health of a kelp forest, Nadia's team first records how much ________ reaches the seabed.",
+        "answer": [
+         "sunlight"
+        ],
+        "explain": "'the very first reading we take is how much sunlight is actually reaching the seabed.' Counting fish is what outsiders wrongly expect them to start with."
+       },
+       {
+        "n": 10,
+        "q": "Coastal communities benefit because kelp forests protect harbours by absorbing ________.",
+        "answer": [
+         "wave energy"
+        ],
+        "explain": "'Dense belts of kelp protect vulnerable harbours during winter storms by absorbing wave energy long before heavy swells hit the shore.'"
+       },
+       {
+        "n": 11,
+        "q": "Sea urchins can destroy a kelp forest when their ________ disappear from the area.",
+        "answer": [
+         "natural predators"
+        ],
+        "explain": "'whenever those natural predators vanish from a bay, urchin numbers explode and they can chew through an entire forest in a single season.'"
+       },
+       {
+        "n": 12,
+        "q": "Instead of using metal frames, Nadia's team now grows young kelp on ________.",
+        "answer": [
+         "pebbles"
+        ],
+        "explain": "'Our much simpler method now is growing tiny kelp shoots directly on pebbles inside laboratory tanks'."
+       },
+       {
+        "n": 13,
+        "q": "Nadia believes the most reliable way to monitor changes over time is by using ________.",
+        "answer": [
+         "underwater drones"
+        ],
+        "explain": "'What has transformed our monitoring is sending out underwater drones that glide quietly along set paths and film the same metre of seabed month after month.' Satellites struggle with cloud cover, and divers have limited time."
+       },
+       {
+        "n": 14,
+        "q": "In her view, the biggest long-term threat to kelp forests along her coast is rising ________.",
+        "answer": [
+         "water temperatures"
+        ],
+        "explain": "'the biggest long-term threat along our coast is rising water temperatures.' Local pollution and fishing gear cause damage but are not the biggest threat."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a stadium turf manager (Questions 15–20)",
+    "context": "You hear an interview with Callum Reid, who works as head turf manager at a major sports stadium.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "My guest today is Callum Reid, whose job it is to keep the grass pitch at one of the country's biggest stadiums in spotless condition. Callum, how on earth did you get into this line of work?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Well, I definitely wasn't talented enough to play on the pitch myself! My dad was a park gardener, so I took a summer job helping out at a county cricket ground. Anyone who thinks being outside in sideways freezing rain in February is glamorous hasn't tried it, and I didn't know a thing about soil chemistry back then — I've picked that up later. What hooked me was stepping back after mowing the first crisp stripes across an untidy field. You could stand there at five o'clock and actually see what you'd achieved."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "Those stripes always look incredible on television. Do fans ask about them when they tour the stadium?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Constantly. Most visitors already know they're not just for show — they really do help match officials spot offside lines more clearly. What amazes them is how quick it is. They imagine we spend half a day measuring carefully with laser guides and string, when really, once you've got your first straight edge, it's just a steady hand and forty minutes on the mower."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "What would you say is the toughest challenge you face across a busy year?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "People always guess it's heavy winter matches in the pouring rain, with sliding tackles tearing up chunks of mud. Sure, that's messy, and managing the grow-lights and underground heating takes concentration, but we're trained for all that. What genuinely keeps me awake at night is when a major rock band books the stadium on a Friday in July, puts down heavy floor covering for forty-eight hours, and we have to turn a flattened, yellow carpet back into a top-flight pitch by the following Wednesday."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "I read that your team has dramatically cut back on chemical fertilisers recently. Was that driven by stadium budgets?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Everyone assumes it was a cost-cutting move or new league regulations, and admittedly artificial feed isn't cheap. Actually, though, we discovered that pouring synthetic fertiliser onto the turf creates lush, fast-growing leaves on top, yet lazy, shallow roots underneath. Once we switched to seaweed extracts and composted teas, the grass was forced to send roots much deeper, so the whole surface holds together far better under pressure."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "And a couple of seasons ago, the club installed a hybrid pitch — real grass woven with synthetic fibres. How did you feel about that?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "I'll be honest, I dragged my feet for a whole year. I told the directors it felt like cheating — sewing tiny plastic threads into proper soil. I was convinced it wouldn't play right. Turns out I was completely wrong; the fibres simply lock the roots in place so divots don't fly up everywhere, and you still cut, water and care for it like living grass. It's saved us countless headaches."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "Finally, what would you say to someone leaving school who wants to follow in your footsteps?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Don't assume you have to jump straight into a university degree in sports science — plenty of brilliant managers started with hands-on apprenticeships, and you don't need to be a mechanic either, since specialist firms service our machines. My main tip is not to hold out for a famous stadium on day one. Spend two seasons at a tiny local club. When you've got no fancy heating pipes or huge budget, you really learn how soil and weather behave."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What initially attracted Callum to working with sports turf?",
+        "options": [
+         "He wanted a career that kept him outdoors all day.",
+         "He hoped to play professionally for a local club.",
+         "He enjoyed seeing the immediate visual result of his work.",
+         "He was fascinated by the science behind grass growth."
+        ],
+        "answer": "C",
+        "explain": "'What hooked me was stepping back after mowing the first crisp stripes across an untidy field. You could stand there at five o'clock and actually see what you'd achieved.' He jokes about bad weather outdoors, admits he lacked playing talent, and picked up soil chemistry later."
+       },
+       {
+        "n": 16,
+        "q": "What does Callum say about visitors who ask about the patterns mowed into the pitch?",
+        "options": [
+         "They wrongly assume the patterns are purely decorative.",
+         "They overestimate how much time it takes to create them.",
+         "They are surprised that players prefer plain grass.",
+         "They rarely notice the difference between matches."
+        ],
+        "answer": "B",
+        "explain": "'What amazes them is how quick it is. They imagine we spend half a day measuring… when really… it's just a steady hand and forty minutes on the mower.' He says most visitors already know the stripes help officials judge offsides."
+       },
+       {
+        "n": 17,
+        "q": "According to Callum, the hardest part of managing a modern stadium pitch is",
+        "options": [
+         "coping with heavy damage from winter matches.",
+         "operating complex lighting and heating equipment.",
+         "balancing the demands of players and television crews.",
+         "repairing the grass quickly after non-sporting events."
+        ],
+        "answer": "D",
+        "explain": "'What genuinely keeps me awake at night is when a major rock band books the stadium… and we have to turn a flattened, yellow carpet back into a top-flight pitch by the following Wednesday.' Winter matches and equipment are described as things 'we're trained for'."
+       },
+       {
+        "n": 18,
+        "q": "Why has Callum's team reduced the amount of chemical fertiliser they use?",
+        "options": [
+         "Using organic alternatives produced stronger roots.",
+         "It was costing the club too much each season.",
+         "New stadium regulations forced them to switch.",
+         "It made the grass grow too slowly between games."
+        ],
+        "answer": "A",
+        "explain": "'Once we switched to seaweed extracts and composted teas, the grass was forced to send roots much deeper, so the whole surface holds together far better under pressure.' He denies it was driven by cost-cutting or league rules."
+       },
+       {
+        "n": 19,
+        "q": "How did Callum react when the club decided to install a hybrid pitch?",
+        "options": [
+         "He actively campaigned for the board to approve it.",
+         "He felt disappointed that traditional skills would be lost.",
+         "He was sceptical at first but now sees its advantages.",
+         "He worried players would complain about the harder surface."
+        ],
+        "answer": "C",
+        "explain": "'I dragged my feet for a whole year. I told the directors it felt like cheating… Turns out I was completely wrong… It's saved us countless headaches.'"
+       },
+       {
+        "n": 20,
+        "q": "What advice does Callum give to young people considering this career?",
+        "options": [
+         "Complete a university degree in sports science first.",
+         "Focus on learning how to repair the machinery.",
+         "Be prepared to travel abroad for the best jobs.",
+         "Gain experience at a small club before aiming for a stadium."
+        ],
+        "answer": "D",
+        "explain": "'My main tip is not to hold out for a famous stadium on day one. Spend two seasons at a tiny local club.' He dismisses needing a degree straight away or being a mechanic."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Completing an evening course (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about an evening course they recently completed.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I work ten-hour days in finance staring at spreadsheets, so I signed up for a calligraphy class purely to give my brain two hours a week off from screens and numbers. My flatmate had talked about joining too, though she dropped out before term started, so I went solo. What completely caught me off guard was how much of a workout it turned out to be! I'd pictured sitting serenely with a cup of tea. Nobody warned me how badly my shoulders, wrist and forearm would ache from holding the nib at a strict forty-five-degree angle all evening. My hand was actually trembling after week one."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m2",
+      "text": "When a garage charged me a small fortune just to replace a blown bulb and a pair of wiper blades, I thought, right, that's it — I'm learning to do the simple jobs myself so I stop throwing cash away. So I enrolled on a basic car maintenance course at the local college. Honestly, I didn't expect to put any of it into practice for months. Then, just three days after the session on flat batteries, my neighbour's hatchback wouldn't start in the pouring rain before work. I popped the bonnet, checked the terminals, got her going with jump leads. Felt like a proper hero!"
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "I love my job at the library — I've no desire to swap careers — yet since secondary school I'd kept drawers stuffed with half-finished short stories, always promising myself I'd take a proper workshop once life calmed down. When I hit fifty, I stopped making excuses and finally booked a place. Before the first evening, I'd braced myself for ruthless criticism, picturing strangers tearing my draft apart while I blushed in the corner. Instead, everyone found something honest to praise before suggesting gentle, sharp ways to tighten the plot. I walked home buzzing every single Tuesday night."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m1",
+      "text": "A few months back, a cyclist skidded badly right outside the station near my flat. I stood there waiting for the ambulance feeling completely useless because I hadn't the foggiest idea how to help, and I vowed never to freeze like that again. That's what pushed me onto a six-week first-aid certificate. I walked in expecting a stern former paramedic barking orders and reading from dense manuals. In fact, our tutor cracked jokes constantly, had us laughing our way through bandage practice, and welcomed even the most obvious questions. Oddly enough, that easy-going vibe made all the steps stick far better."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "Friends joke that I signed up for a family-history course to settle some long-running debate with my uncles about where our great-grandfather came from, though honestly nothing like that happened — my best friend simply didn't want to go on her own and begged me to tag along for moral support. I'm so glad I agreed, and the biggest shock was looking round the classroom on night one. I'd pictured a room packed with retirees peering at old church records. Instead, sitting beside me were two nineteen-year-old students, a young dad in his thirties, and an eighty-two-year-old who put all of us to shame with her online archive skills."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for enrolling on the course.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to save money on future expenses"
+       },
+       {
+        "key": "B",
+        "text": "to prepare for a change of career"
+       },
+       {
+        "key": "C",
+        "text": "to keep a friend company"
+       },
+       {
+        "key": "D",
+        "text": "to switch off from a demanding job"
+       },
+       {
+        "key": "E",
+        "text": "to solve a recurring family debate"
+       },
+       {
+        "key": "F",
+        "text": "to fulfil a long-held ambition"
+       },
+       {
+        "key": "G",
+        "text": "to feel more prepared in an emergency"
+       },
+       {
+        "key": "H",
+        "text": "to meet new people after moving house"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'I work ten-hour days in finance staring at spreadsheets, so I signed up… purely to give my brain two hours a week off from screens and numbers.' Her flatmate dropped out beforehand, so C does not apply."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'When a garage charged me a small fortune… I'm learning to do the simple jobs myself so I stop throwing cash away.'"
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "'since secondary school I'd kept drawers stuffed with half-finished short stories, always promising myself I'd take a proper workshop… When I hit fifty, I stopped making excuses'. She explicitly says she has 'no desire to swap careers'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "G",
+        "explain": "'feeling completely useless because I hadn't the foggiest idea how to help, and I vowed never to freeze like that again. That's what pushed me onto a six-week first-aid certificate.'"
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "C",
+        "explain": "'my best friend simply didn't want to go on her own and begged me to tag along for moral support.' She explicitly dismisses the idea of settling a family debate (E)."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most about the course. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how quickly their confidence grew"
+       },
+       {
+        "key": "B",
+        "text": "how much homework was involved"
+       },
+       {
+        "key": "C",
+        "text": "the wide age range of the other students"
+       },
+       {
+        "key": "D",
+        "text": "how supportive the feedback from classmates was"
+       },
+       {
+        "key": "E",
+        "text": "the relaxed teaching style of the tutor"
+       },
+       {
+        "key": "F",
+        "text": "how physically demanding the lessons were"
+       },
+       {
+        "key": "G",
+        "text": "discovering an unexpected talent for the subject"
+       },
+       {
+        "key": "H",
+        "text": "how soon they were able to use what they learned"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "F",
+        "explain": "'What completely caught me off guard was how much of a workout it turned out to be!… how badly my shoulders, wrist and forearm would ache… My hand was actually trembling'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "H",
+        "explain": "'I didn't expect to put any of it into practice for months. Then, just three days after the session on flat batteries, my neighbour's hatchback wouldn't start'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "'I'd braced myself for ruthless criticism… Instead, everyone found something honest to praise before suggesting gentle, sharp ways to tighten the plot.'"
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "E",
+        "explain": "'I walked in expecting a stern former paramedic… In fact, our tutor cracked jokes constantly… that easy-going vibe made all the steps stick far better.'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "C",
+        "explain": "'the biggest shock was looking round the classroom on night one… sitting beside me were two nineteen-year-old students, a young dad in his thirties, and an eighty-two-year-old'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

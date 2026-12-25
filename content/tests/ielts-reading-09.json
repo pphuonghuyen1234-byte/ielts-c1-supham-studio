@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-09",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 09",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Cold cargo: the rise and fall of the nineteenth-century ice trade",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Before mechanical refrigeration, preserving perishable food across warm seasons or long sea voyages depended on luck, salt, smoking, or cellars dug deep beneath the earth. Yet throughout much of the nineteenth century, urban households from New Orleans to Calcutta chilled their drinks and kept meat fresh using blocks of ice hacked from frozen ponds in New England. What began as an eccentric gamble became a vast, global industry whose logistics were as demanding as those of any commodity trade of its era."
+     },
+     {
+      "label": "",
+      "text": "The figure most closely associated with launching this commerce was Frederic Tudor, a young Boston merchant who resolved in 1806 to ship pond ice to the Caribbean island of Martinique. At the time, the notion seemed absurd; dockworkers refused to handle the slippery freight, shipowners feared it would melt and destabilise their hulls, and Tudor was forced to purchase his own brig, the Favorite, to make the voyage. His early cargoes largely liquefied in the tropical heat, and when a lack of insulated storage ashore prevented him from preserving what remained, he suffered severe financial losses. Even after an embargo and war halted his shipments and left him briefly imprisoned for debt, Tudor persisted, gradually refining the one factor that governed profitability: slowing the rate of melt."
+     },
+     {
+      "label": "",
+      "text": "The breakthrough came not from exotic materials but from an abundant industrial waste product. Following experiments led by his associate Nathaniel Wyeth, Tudor discovered that tightly packed sawdust—plentiful from New England’s timber mills—provided remarkably effective insulation both inside the holds of ships and between the double-walled wooden icehouses built at destination ports. Wyeth also transformed how ice was harvested. Previously, workers had chipped blocks free with hand axes, yielding jagged, irregular chunks that trapped warm air between them and wasted precious cargo space. In 1825, Wyeth invented a horse-drawn ice cutter fitted with parallel blades that scored a frozen lake into a neat grid, allowing crews to saw out uniform rectangular blocks that stacked tightly like masonry and melted far more slowly."
+     },
+     {
+      "label": "",
+      "text": "With standardised geometry came speed and scale. Cutting crews waited until winter frosts thickened pond ice to at least a foot, scraped away any insulating layer of snow so the cold could penetrate downward, and floated the scored slabs along narrow channels cut directly to lakeside warehouses. From there, ice moved by rail to coastal docks, especially in Boston, before embarking on voyages lasting weeks or even months. By the 1840s, shipments regularly rounded Cape Horn to San Francisco and crossed the equator to Bombay and Madras, where British colonial residents prized Wenham Lake ice for its optical clarity and purity—qualities marketed vigorously even though much of the product sold under that name actually originated from nearby ponds."
+     },
+     {
+      "label": "",
+      "text": "Ice reshaped everyday life far beyond the elite circles that initially afforded it. As supply expanded and prices fell, brewers could ferment lager year-round, dairy farmers could send chilled milk into crowded industrial cities, and urban grocers began stocking fresh meat and fish delivered in insulated railway wagons. Domestic iceboxes—wooden cabinets lined with zinc or tin—became common kitchen fixtures, turning ice delivery into a daily ritual handled by local wagons carrying tongs and burlap sacks. Paradoxically, the trade even stimulated ancillary industries in its home region, boosting local shipbuilding and giving sawmill operators a paying market for sawdust that they had previously dumped into rivers or burned."
+     },
+     {
+      "label": "",
+      "text": "Natural ice was not without its hazards, however. Because harvesting sites often lay close to growing towns, rapid industrialisation and inadequate sewage systems gradually polluted once-pristine ponds and rivers. Physicians grew alarmed when outbreaks of typhoid and other waterborne illnesses were traced to contaminated ice, challenging the popular assumption that freezing automatically killed dangerous bacteria. Although exporters tried shifting operations northward to remote lakes in Maine and Norway, the reputational damage lingered—and more importantly, it coincided with a technological rival that no amount of geographic retreat could overcome."
+     },
+     {
+      "label": "",
+      "text": "By the late nineteenth century, artificial ice plants driven by steam engines and ammonia compressors were producing ice reliably on demand, even in subtropical climates. At first, manufacturers competed primarily on convenience and hygiene, appealing to consumers wary of dirty river water, while natural ice harvesters countered by advertising lower prices during cold winters. Yet mild winters in the 1890s exposed the fragility of a harvest dictated by weather: when New England ponds failed to freeze deeply enough, prices spiked and customers permanently switched to machine-made ice. By the 1920s, home refrigerators began rendering even daily ice deliveries obsolete, leaving behind only massive rotting warehouse foundations and the faded lettering of forgotten ice companies."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Frederic Tudor bought his own ship because existing shipowners were unwilling to transport ice.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'shipowners feared it would melt and destabilise their hulls, and Tudor was forced to purchase his own brig, the Favorite, to make the voyage.' (Tudor buộc phải tự mua tàu vì các chủ tàu sợ băng tan làm mất ổn định thân tàu.)"
+       },
+       {
+        "n": 2,
+        "q": "Tudor’s early ice shipments to Martinique produced immediate financial profits.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'His early cargoes largely liquefied in the tropical heat... he suffered severe financial losses.' (Những chuyến hàng đầu tiên khiến ông thua lỗ nặng chứ không có lãi ngay.)"
+       },
+       {
+        "n": 3,
+        "q": "Nathaniel Wyeth received a cash prize from the Boston government for inventing the ice cutter.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 states that in 1825 Wyeth invented a horse-drawn ice cutter, but makes no mention of any government prize or reward. (Bài đọc không nhắc đến việc Wyeth nhận giải thưởng tiền mặt nào từ chính quyền Boston.)"
+       },
+       {
+        "n": 4,
+        "q": "Rectangular blocks of ice melted more slowly than irregular hand-chipped chunks.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: uniform rectangular blocks 'stacked tightly like masonry and melted far more slowly' compared with jagged chunks that 'trapped warm air between them'. (Các khối băng chữ nhật đồng đều xếp khít nên tan chậm hơn nhiều so với các mảnh đẽo thủ công lởm chởm.)"
+       },
+       {
+        "n": 5,
+        "q": "All of the ice advertised overseas as Wenham Lake ice genuinely came from Wenham Lake.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: 'much of the product sold under that name actually originated from nearby ponds.' (Phần lớn băng được bán dưới thương hiệu Wenham Lake thực ra lấy từ các ao gần đó.)"
+       },
+       {
+        "n": 6,
+        "q": "Before the ice trade developed, New England sawmills already sold most of their sawdust for profit.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5: the trade gave sawmill operators 'a paying market for sawdust that they had previously dumped into rivers or burned.' (Trước đó các xưởng cưa thường đổ bỏ hoặc đốt mùn cưa chứ không bán kiếm lời.)"
+       },
+       {
+        "n": 7,
+        "q": "Ice cut from lakes in Norway was regarded as purer than ice harvested in Maine.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 6 mentions shifting operations northward to remote lakes in Maine and Norway, but does not compare the purity of ice from the two places. (Bài đọc không so sánh độ tinh khiết giữa băng Na Uy và băng Maine.)"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Insulation: Tudor slowed melting inside ship holds and double-walled warehouses by using tightly packed ________.",
+        "answer": [
+         "sawdust"
+        ],
+        "explain": "Paragraph 3: 'tightly packed sawdust... provided remarkably effective insulation both inside the holds of ships and between the double-walled wooden icehouses'. (Mùn cưa nén chặt giúp cách nhiệt rất hiệu quả.)"
+       },
+       {
+        "n": 9,
+        "q": "Harvesting: Wyeth’s 1825 horse-drawn cutter used parallel blades to score frozen lakes into a neat ________.",
+        "answer": [
+         "grid"
+        ],
+        "explain": "Paragraph 3: 'parallel blades that scored a frozen lake into a neat grid'. (Lưỡi dao song song kẻ mặt hồ đóng băng thành một mạng lưới gọn gàng.)"
+       },
+       {
+        "n": 10,
+        "q": "Preparation: workers cleared away ________ from the ice surface so cold air could freeze the water deeper.",
+        "answer": [
+         "snow"
+        ],
+        "explain": "Paragraph 4: 'scraped away any insulating layer of snow so the cold could penetrate downward'. (Công nhân cạo sạch lớp tuyết cách nhiệt để hơi lạnh xuyên sâu hơn.)"
+       },
+       {
+        "n": 11,
+        "q": "Household use: domestic iceboxes consisted of wooden ________ lined with zinc or tin.",
+        "answer": [
+         "cabinets"
+        ],
+        "explain": "Paragraph 5: 'Domestic iceboxes—wooden cabinets lined with zinc or tin—became common kitchen fixtures'. (Tủ đá gia đình là những tủ gỗ lót kẽm hoặc thiếc.)"
+       },
+       {
+        "n": 12,
+        "q": "Health risks: outbreaks of waterborne illness showed that freezing did not automatically kill harmful ________.",
+        "answer": [
+         "bacteria"
+        ],
+        "explain": "Paragraph 6: 'challenging the popular assumption that freezing automatically killed dangerous bacteria.' (Việc đóng băng không tự động tiêu diệt vi khuẩn nguy hiểm.)"
+       },
+       {
+        "n": 13,
+        "q": "Decline: unusually ________ winters in the 1890s disrupted natural harvests and pushed customers toward artificial ice.",
+        "answer": [
+         "mild"
+        ],
+        "explain": "Paragraph 7: 'Yet mild winters in the 1890s exposed the fragility of a harvest dictated by weather'. (Những mùa đông ấm áp bất thường vào thập niên 1890 khiến sản lượng thu hoạch sụt giảm.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Living with fire: how ecosystems depend on burning",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For much of the twentieth century, official land-management policy across North America, Australia and parts of Europe treated wildfire as an unmitigated enemy. Whenever lightning or human carelessness ignited dry brush, agencies dispatched aircraft, bulldozers and crews instructed to extinguish the blaze before it could spread. On the surface, the campaign appeared extraordinarily effective: annual area burned dropped sharply for decades. Yet ecologists gradually uncovered an unsettling paradox. In landscapes shaped by periodic fire for millennia, removing flames entirely did not make forests safer; it quietly re-engineered them into far more volatile systems waiting for a single hot, windy afternoon to ignite."
+     },
+     {
+      "label": "B",
+      "text": "Understanding why requires recognising that fire is not merely a destructive accident but a biological force that selects which species thrive. Across Mediterranean shrublands, eucalyptus woodlands and boreal pine forests, plants have evolved intricate strategies for enduring—and even exploiting—heat. Some trees grow thick, corky bark that shields living tissue from passing surface flames, while others survive by sprouting new shoots from protected buds buried deep underground or hidden beneath charred trunks. Even more strikingly, certain conifers and banksias exhibit serotiny, keeping their cones or seed pods sealed with resin until extreme heat melts the bond, releasing seeds directly onto nutrient-rich ash emptied of competing undergrowth."
+     },
+     {
+      "label": "C",
+      "text": "Beneath the forest canopy, the absence of regular low-intensity burns reshapes habitat structure as dramatically as it alters vegetation. Historically, frequent surface fires crept through dry grass and fallen needles, thinning crowded saplings and creating a mosaic of sunlit clearings alongside mature stands. Without those intermittent cleansings, shade-tolerant young trees pack into dense thickets, and dead branches accumulate on the forest floor. Wildlife specialists note that this uniform, darkened structure disadvantages species dependent on open ground, wildflowers or dead standing timber, while forming continuous vertical 'ladders' of flammable material that enable ground flames to leap straight into the treetops."
+     },
+     {
+      "label": "D",
+      "text": "Long before modern foresters arrived at these conclusions, many Indigenous communities actively harnessed fire as a stewardship tool. In northern Australia, California and southern Africa, cultural burning practices relied on reading seasonal moisture, wind direction and plant cycles with remarkable precision. Rather than waiting for peak summer dryness, practitioners lit cool, patchy fires during transitional months when flames crept slowly along the ground, clearing heavy fuel loads, stimulating edible tubers and fresh grazing grasses, and leaving sheltered refuges for insects and small mammals. Colonial bans that outlawed these traditions did not merely erase cultural heritage; they severed ecological routines that had maintained landscape stability for thousands of years."
+     },
+     {
+      "label": "E",
+      "text": "Today, climate change amplifies the consequences of past fire suppression. Longer droughts, earlier snowmelt and record-breaking heatwaves dry out both living foliage and dead wood earlier in the season, creating conditions under which fires behave unpredictably. When flames finally enter overgrown forests loaded with decades of accumulated fuel, they frequently erupt into megafires—vast crown blazes capable of generating their own weather systems, hurling burning embers kilometres ahead of the main front and scorching soil so severely that even fire-adapted trees struggle to regenerate. What once functioned as a renewing pulse increasingly risks converting resilient forests permanently into scrubland or grass."
+     },
+     {
+      "label": "F",
+      "text": "Reintroducing 'good fire' through prescribed burning sounds straightforward in theory, yet executing it at meaningful scale proves extraordinarily difficult. Controlled burns require narrow meteorological windows—humidity low enough for flames to carry, yet winds gentle enough to keep them contained—and climate warming has paradoxically shrunk those safe periods while extending dangerous summer seasons. Social and legal barriers further complicate matters. Smoke drifting into expanding suburbs triggers respiratory complaints and political opposition, while residents who have built homes inside fire-prone woodlands often resist deliberate burns near their property boundaries. In many jurisdictions, liability laws penalise land managers harshly if an escaped prescribed fire causes property damage, while rarely assigning equal blame for catastrophic wildfires fuelled by inaction."
+     },
+     {
+      "label": "G",
+      "text": "Consequently, researchers argue that fire resilience cannot depend on a single technique or agency alone. Combining strategic prescribed burns with mechanical thinning near towns, reviving Indigenous-led fire governance, and enforcing stricter building codes—such as ember-resistant vents and non-flammable roofing—offers a more durable defence than relying solely on ever larger firefighting fleets. Crucially, societies must abandon the illusion that fire can be permanently excluded from flammable landscapes. The practical choice facing modern communities is rarely between fire and no fire, but between planned, manageable burns conducted under favourable conditions and uncontrollable infernos arriving on the worst days of the year."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Plant adaptations that turn heat into an advantage"
+       },
+       {
+        "key": "ii",
+        "text": "How suppressing fires altered forest structure and wildlife habitats"
+       },
+       {
+        "key": "iii",
+        "text": "The practical and political obstacles to deliberate burning"
+       },
+       {
+        "key": "iv",
+        "text": "A successful policy that created an unintended danger"
+       },
+       {
+        "key": "v",
+        "text": "Why modern fire management requires a combination of approaches"
+       },
+       {
+        "key": "vi",
+        "text": "Traditional knowledge of controlled seasonal burning"
+       },
+       {
+        "key": "vii",
+        "text": "How global warming intensifies the impact of accumulated fuel"
+       },
+       {
+        "key": "viii",
+        "text": "The economic cost of rebuilding homes after major fires"
+       },
+       {
+        "key": "ix",
+        "text": "Why boreal forests face fewer climate threats than tropical forests"
+       },
+       {
+        "key": "x",
+        "text": "New satellite technology for detecting lightning strikes early"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "Paragraph A describes twentieth-century fire suppression: it looked effective on the surface but 'quietly re-engineered them into far more volatile systems'—an unintended danger. (Chính sách dập lửa triệt để tưởng thành công nhưng lại tạo ra nguy cơ cháy dữ dội hơn.)"
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B explains thick bark, underground buds and serotiny as biological strategies for 'enduring—and even exploiting—heat'. (Các cơ chế thích nghi giúp thực vật chịu nhiệt và tận dụng nhiệt độ cao để nảy mầm.)"
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "ii",
+        "explain": "Paragraph C shows how the absence of low-intensity burns creates dense thickets, reduces habitats for open-ground wildlife and builds vertical 'ladders' of fuel. (Việc vắng bóng cháy nhỏ định kỳ làm thay đổi cấu trúc rừng và môi trường sống của động vật.)"
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "vi",
+        "explain": "Paragraph D focuses on cultural burning by Indigenous communities using seasonal moisture, wind and plant cycles. (Tri thức truyền thống của cộng đồng bản địa về việc đốt có kiểm soát theo mùa.)"
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vii",
+        "explain": "Paragraph E links longer droughts and heatwaves with overgrown, fuel-rich forests, triggering destructive megafires. (Biến đổi khí hậu làm trầm trọng thêm hậu quả của lượng nhiên liệu sinh học tích tụ.)"
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "iii",
+        "explain": "Paragraph F examines narrow weather windows, smoke complaints, resident resistance and liability laws that hinder prescribed burning. (Những rào cản thời tiết, xã hội và pháp lý đối với việc đốt chủ động.)"
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "v",
+        "explain": "Paragraph G argues that fire resilience requires combining prescribed burns, mechanical thinning, Indigenous governance and stricter building codes. (Cần kết hợp nhiều biện pháp quản lý cháy rừng thay vì dựa vào một giải pháp duy nhất.)"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What happens when certain serotinous plants experience extreme heat?",
+        "options": [
+         "Their deep underground buds are permanently destroyed.",
+         "Resin holding their seed pods or cones shut melts, allowing seeds to disperse.",
+         "Their thick bark turns into ash to enrich nearby grass.",
+         "They produce new shoots only after several decades of shade."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B: serotinous conifers and banksias keep 'their cones or seed pods sealed with resin until extreme heat melts the bond, releasing seeds directly onto nutrient-rich ash'. (Nhựa gắn kín quả nón tan chảy dưới nhiệt cao, giải phóng hạt xuống lớp tro giàu dinh dưỡng.)"
+       },
+       {
+        "n": 22,
+        "q": "Why does the writer mention continuous vertical 'ladders' in Paragraph C?",
+        "options": [
+         "to describe how mature trees absorb sunlight in open clearings",
+         "to explain how insects escape cool seasonal burns",
+         "to illustrate how loggers climb steep woodland slopes",
+         "to show how dense undergrowth allows ground fires to reach the treetops"
+        ],
+        "answer": "D",
+        "explain": "Paragraph C: thickets and dead branches form 'continuous vertical \"ladders\" of flammable material that enable ground flames to leap straight into the treetops.' (Tầng cây rậm rạp tạo thành cầu dẫn thẳng đứng để lửa mặt đất lan lên ngọn cây.)"
+       },
+       {
+        "n": 23,
+        "q": "According to Paragraph F, liability laws often make prescribed burning harder because they",
+        "options": [
+         "punish managers more severely for escaped planned burns than for inaction.",
+         "ban the use of firefighting aircraft near suburban homes.",
+         "require Indigenous communities to pay for smoke damage.",
+         "force residents to construct ember-resistant roofs before winter."
+        ],
+        "answer": "A",
+        "explain": "Paragraph F: 'liability laws penalise land managers harshly if an escaped prescribed fire causes property damage, while rarely assigning equal blame for catastrophic wildfires fuelled by inaction.' (Luật trách nhiệm pháp lý phạt nặng nếu đám cháy chủ động vượt kiểm soát nhưng ít quy trách nhiệm tương đương cho thảm họa do không hành động.)"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "Before colonial bans disrupted them, traditional fire practitioners lit patchy fires during transitional months to reduce heavy **(24)** loads and encourage fresh grazing plants. Today, rising temperatures and longer droughts dry out forests earlier, increasing the risk of **(25)** that can even create their own weather. To protect communities near woodlands, experts recommend adding measures such as mechanical thinning and ember-resistant **(26)** alongside carefully planned burns.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "fuel"
+        ],
+        "explain": "Paragraph D: 'clearing heavy fuel loads, stimulating edible tubers and fresh grazing grasses'. (Giảm lượng nhiên liệu dễ cháy tích tụ dày đặc.)"
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "megafires"
+        ],
+        "explain": "Paragraph E: 'frequently erupt into megafires—vast crown blazes capable of generating their own weather systems'. (Các siêu cháy rừng có khả năng tự tạo ra hệ thống thời tiết riêng.)"
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "vents"
+        ],
+        "explain": "Paragraph G: 'enforcing stricter building codes—such as ember-resistant vents and non-flammable roofing'. (Các lỗ thông gió chống tàn lửa theo quy chuẩn xây dựng nghiêm ngặt hơn.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Should the past look new? The ethics of conservation and restoration",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When visitors stand before a newly cleaned Renaissance fresco or step inside a gleaming cathedral façade scrubbed of centuries of soot, their first reaction is frequently one of astonishment—and occasionally dismay. The muted, golden-brown tones long assumed to reflect an old master’s restrained palette vanish overnight, replaced by startling pinks, electric blues and sharp contours that some admirers accuse of looking garish or synthetic. Such clashes reveal a question that rarely admits a neat technical answer: when we preserve historic artworks and buildings, are we trying to recover the moment of their creation, or to protect the accumulated record of every century they have survived?"
+     },
+     {
+      "label": "",
+      "text": "During the nineteenth century, European thinkers fractured sharply over precisely this dilemma. In France, the architect Eugène Viollet-le-Duc championed bold restoration, famously arguing that to restore a building was to reinstate it in a condition of completeness that might never actually have existed at any single point in its history. Where medieval spires had fallen or wings remained unfinished, his teams rebuilt them in harmonious Gothic style. Across the Channel, the English critic John Ruskin reacted with horror, condemning restoration as 'the most total destruction which a building can suffer.' For Ruskin, the genuine beauty of historic stonework lay in its weathering, moss and subtle scars—what later theorists called patina—and replacing worn stones with crisp new carvings destroyed the very authenticity visitors came to witness."
+     },
+     {
+      "label": "",
+      "text": "Modern international charters, most notably the 1964 Venice Charter, largely sided against speculative reconstruction while recognising that complete neglect is no alternative either. Contemporary professionals draw a careful distinction between conservation—stabilising materials to slow further decay with minimal interference—and restoration, which returns damaged elements toward a known earlier appearance. Crucial to this consensus is the principle of reversibility: whenever modern adhesives, fills or coatings are introduced, future specialists armed with better science should be able to remove them without harming the original fabric. Equally important is honesty; if missing sections of stone or plaster must be replaced to ensure structural safety, contemporary guidelines favour subtle differentiation so observant viewers can tell old work from new."
+     },
+     {
+      "label": "",
+      "text": "Yet principles forged in committee rooms often prove slippery on the scaffold. Consider the celebrated cleaning of the Sistine Chapel ceiling in the 1980s and 1990s. Conservators demonstrated through chemical analysis that layers of candle smoke, animal glue and darkened varnish obscured Michelangelo’s vibrant brushwork, turning shadows muddy and flattening spatial depth. Critics countered that removing every trace of later varnish stripped away deliberate final adjustments—subtle glazes Michelangelo himself might have applied after the plaster dried. Because no photographic record exists from the sixteenth century, scientific evidence alone could not settle an aesthetic and historical judgement. Even today, art historians disagree over whether the restored ceiling represents a triumphant recovery or an irreversible over-cleaning."
+     },
+     {
+      "label": "",
+      "text": "Architectural heritage poses still knottier trade-offs, particularly when communities depend on historic structures as living spaces rather than sealed museum exhibits. If a medieval wooden bridge serves daily commuters, insisting on absolute material preservation risks either unsafe collapse or barring the public altogether. Elsewhere, cultural traditions complicate Western assumptions about physical permanence. In Japan, the Grand Shrine of Ise is dismantled and rebuilt from fresh cypress timber every twenty years on an adjacent plot, maintaining ancient joinery techniques and spiritual continuity precisely by renewing the material substance. From that perspective, Western obsession with clinging to original molecules can appear strangely narrow—mistaking static objects for living heritage."
+     },
+     {
+      "label": "",
+      "text": "My own conviction is that transparency matters more than rigid doctrinal purity. Digital tools now allow museums and heritage agencies to present both reality and hypothesis simultaneously: damaged artefacts can be stabilised conservatively on the plinth while interactive projections reveal how they probably shone in antiquity, letting visitors compare evidence with conjecture without permanently altering the underlying object. Where physical intervention is unavoidable, conservators owe the public an explicit record of what was removed, what was added and which uncertainties remained unresolved. Historic works are never merely time capsules delivered untouched from a single afternoon; they are conversations across generations, and good stewardship ensures our own voice informs the dialogue rather than shouting over every voice that came before."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Viollet-le-Duc believed restored buildings should strictly mirror their earliest documented imperfections.",
+        "answer": "NO",
+        "explain": "Paragraph 2: Viollet-le-Duc argued that restoration meant reinstating a building 'in a condition of completeness that might never actually have existed at any single point in its history.' (Ông ủng hộ phục dựng hoàn chỉnh theo phong cách lý tưởng chứ không giữ lại khuyết điểm ban đầu.)"
+       },
+       {
+        "n": 28,
+        "q": "John Ruskin viewed signs of age and weathering as essential to a historic building’s authenticity.",
+        "answer": "YES",
+        "explain": "Paragraph 2: 'For Ruskin, the genuine beauty of historic stonework lay in its weathering, moss and subtle scars... replacing worn stones with crisp new carvings destroyed the very authenticity visitors came to witness.' (Ruskin xem dấu vết thời gian và phong hóa là cốt lõi của tính xác thực.)"
+       },
+       {
+        "n": 29,
+        "q": "The 1964 Venice Charter was signed by representatives from more than fifty countries.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions the 1964 Venice Charter and its principles, but does not state how many countries signed it. (Bài viết không đề cập số lượng quốc gia ký Hiến chương Venice 1964.)"
+       },
+       {
+        "n": 30,
+        "q": "Scientific analysis alone was enough to resolve the debate over the Sistine Chapel ceiling.",
+        "answer": "NO",
+        "explain": "Paragraph 4: 'scientific evidence alone could not settle an aesthetic and historical judgement. Even today, art historians disagree'. (Phân tích khoa học đơn thuần không đủ để chấm dứt tranh cãi thẩm mỹ và lịch sử.)"
+       },
+       {
+        "n": 31,
+        "q": "Digital projections allow museums to share hypotheses about the past without physically changing original objects.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'interactive projections reveal how they probably shone in antiquity, letting visitors compare evidence with conjecture without permanently altering the underlying object.' (Công nghệ chiếu tương tác giúp thể hiện giả thuyết mà không biến đổi hiện vật gốc.)"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "make it possible for future experts to undo modern treatments safely."
+       },
+       {
+        "key": "B",
+        "text": "conceal modern repairs so buildings look completely uniform."
+       },
+       {
+        "key": "C",
+        "text": "preserve traditional craftsmanship by renewing building materials on a fixed cycle."
+       },
+       {
+        "key": "D",
+        "text": "ban the public from entering historic structures that are still in use."
+       },
+       {
+        "key": "E",
+        "text": "strip away subtle final layers intended by the artist himself."
+       },
+       {
+        "key": "F",
+        "text": "allow attentive observers to recognise where modern material begins."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "The principle of reversibility is designed to",
+        "answer": "A",
+        "explain": "Paragraph 3: 'future specialists armed with better science should be able to remove them without harming the original fabric.' (Nguyên tắc khả nghịch cho phép các chuyên gia tương lai gỡ bỏ lớp xử lý hiện đại mà không làm hỏng hiện vật gốc.)"
+       },
+       {
+        "n": 33,
+        "q": "Contemporary guidelines for replacing missing sections aim to",
+        "answer": "F",
+        "explain": "Paragraph 3: 'contemporary guidelines favour subtle differentiation so observant viewers can tell old work from new.' (Các hướng dẫn hiện đại ưu tiên sự phân biệt tinh tế để người xem tinh ý nhận ra phần cũ và phần mới.)"
+       },
+       {
+        "n": 34,
+        "q": "Critics of the Sistine Chapel cleaning feared that conservators might",
+        "answer": "E",
+        "explain": "Paragraph 4: 'Critics countered that removing every trace of later varnish stripped away deliberate final adjustments—subtle glazes Michelangelo himself might have applied'. (Giới phê bình lo ngại việc tẩy sạch vecni làm mất lớp men hoàn thiện tinh tế của Michelangelo.)"
+       },
+       {
+        "n": 35,
+        "q": "The periodic rebuilding of the Grand Shrine of Ise is intended to",
+        "answer": "C",
+        "explain": "Paragraph 5: rebuilt every twenty years 'maintaining ancient joinery techniques and spiritual continuity precisely by renewing the material substance.' (Việc xây lại định kỳ 20 năm giúp bảo tồn kỹ thuật mộc cổ truyền bằng cách làm mới vật liệu.)"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "In the first paragraph, why do some visitors feel dismay when seeing a newly cleaned fresco?",
+        "options": [
+         "They think modern lighting hides the true colours of the paint.",
+         "They believe historic artworks should never be open to tourists.",
+         "The bright, sharp appearance clashes with the muted tones they expected.",
+         "They notice that soot and dust have been deliberately painted onto the surface."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 1: the muted golden-brown tones vanish, 'replaced by startling pinks, electric blues and sharp contours that some admirers accuse of looking garish or synthetic.' (Vẻ tươi sáng và sắc nét tương phản mạnh với gam màu trầm mà người xem vốn quen thuộc.)"
+       },
+       {
+        "n": 37,
+        "q": "What distinguishes conservation from restoration, according to Paragraph 3?",
+        "options": [
+         "Conservation stabilises existing material with minimal change, whereas restoration aims toward an earlier look.",
+         "Conservation uses irreversible glues, while restoration avoids chemical adhesives.",
+         "Restoration is applied only to paintings, whereas conservation applies only to stone.",
+         "Conservation was rejected by the Venice Charter in favour of bold reconstruction."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: conservation means 'stabilising materials to slow further decay with minimal interference', while restoration 'returns damaged elements toward a known earlier appearance.' (Bảo tồn ổn định vật liệu với can thiệp tối thiểu, còn phục chế hướng về diện mạo trước đây.)"
+       },
+       {
+        "n": 38,
+        "q": "Why did the debate over the Sistine Chapel ceiling remain unresolved?",
+        "options": [
+         "Conservators refused to publish their chemical findings.",
+         "The plaster had completely collapsed before cleaning began.",
+         "Most historians agreed the ceiling had never been touched since the 1500s.",
+         "There is no visual record from Michelangelo’s time to prove whether final glazes were intentional."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4: 'Because no photographic record exists from the sixteenth century, scientific evidence alone could not settle an aesthetic and historical judgement.' (Không có tư liệu hình ảnh từ thế kỷ 16 để kiểm chứng chắc chắn các lớp men hoàn thiện.)"
+       },
+       {
+        "n": 39,
+        "q": "Why does the writer discuss the Grand Shrine of Ise in Paragraph 5?",
+        "options": [
+         "to show that wooden structures cannot survive longer than two decades",
+         "to challenge the assumption that authenticity always requires keeping original materials",
+         "to prove that European architects copied Japanese joinery techniques",
+         "to argue that Western museums should demolish historic stone buildings"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 5: 'From that perspective, Western obsession with clinging to original molecules can appear strangely narrow—mistaking static objects for living heritage.' (Ví dụ đền Ise thách thức quan niệm phương Tây rằng tính xác thực luôn gắn với việc giữ nguyên vật liệu gốc.)"
+       },
+       {
+        "n": 40,
+        "q": "What is the writer’s main recommendation in the final paragraph?",
+        "options": [
+         "Heritage agencies should ban all physical restoration of ancient works.",
+         "Conservators should conceal uncertainty so the public feels confident in restorations.",
+         "Openness about interventions and combining cautious repair with digital display is preferable to rigid rules.",
+         "Historic objects should be treated purely as untouched snapshots of a single historical moment."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6: 'transparency matters more than rigid doctrinal purity', advocating conservative stabilisation, digital projections and 'an explicit record of what was removed, what was added and which uncertainties remained'. (Sự minh bạch và kết hợp bảo tồn thận trọng với trình chiếu số tốt hơn các giáo điều cứng nhắc.)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
