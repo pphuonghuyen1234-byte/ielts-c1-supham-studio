@@ -1,0 +1,634 @@
+{
+ "id": "cam-listening-10",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 10",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Starting a car-sharing scheme (Questions 1–2)",
+    "context": "You hear two colleagues talking about a car-sharing scheme they have joined for their journey to work.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Well, we survived our first month of car-sharing! How are you finding it?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Better than I thought, honestly. I'd pictured myself stuck in traffic listening to the radio while waiting for someone who's always five minutes late. But everyone's been remarkably punctual. What really won me over, though, is not having to drive every single morning. Reading the news on the back seat twice a week feels like a luxury."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I know what you mean, and splitting the petrol money has made a noticeable dent in my monthly budget. Still, I do miss being able to nip to the supermarket on the way home without checking with the others first."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "True. I had to leave early for a dentist appointment yesterday and it took ages rearranging the rota. I think we need a clearer back-up plan for when someone's schedule changes."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Fair point. Maybe we should agree on a cut-off time the evening before, so nobody's left scrambling at seven in the morning."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "That sounds sensible. I'll send a message to the group chat tonight."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What has the man appreciated most about the car-sharing scheme?",
+        "options": [
+         "The money he has saved on petrol.",
+         "Having breaks from driving during the week.",
+         "The chance to get to know his colleagues better."
+        ],
+        "answer": "B",
+        "explain": "'What really won me over, though, is not having to drive every single morning. Reading the news on the back seat twice a week feels like a luxury.' It is the woman who mentions saving money on petrol."
+       },
+       {
+        "n": 2,
+        "q": "What change does the man think the group should make?",
+        "options": [
+         "Agree on a fixed pick-up order each morning.",
+         "Allow drivers to stop at shops on the way home.",
+         "Decide how to handle last-minute changes of plan."
+        ],
+        "answer": "C",
+        "explain": "After struggling to rearrange the rota for his dentist appointment, he says 'I think we need a clearer back-up plan for when someone's schedule changes.' Stopping at the supermarket is raised by the woman, not as a proposed rule change."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Renovating an old farmhouse kitchen (Questions 3–4)",
+    "context": "You hear two friends talking about renovating a kitchen in an old house.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "So the kitchen is finally finished! Was it as stressful as everyone warned you it would be?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Worse, actually — at least during week three, when we discovered the floor wasn't level and had to cancel the cabinet fitters twice. We ended up eating cold sandwiches in the living room for a fortnight. Looking back, though, I wouldn't have paid a project manager to oversee it. Dealing directly with the builders meant I understood every decision, and it stopped us blowing the entire budget on things we didn't need."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That's brave. What about the island unit you weren't sure about?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Oh, we kept going back and forth on that! In the end we went ahead with it, even though the room isn't huge. The funny thing is, I thought I'd use it mainly for chopping vegetables and baking, but it's become the spot where my teenagers sit with their laptops every evening. I actually love having them in there while I cook."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What is the woman's attitude towards managing the renovation herself?",
+        "options": [
+         "She is glad she took on the responsibility.",
+         "She regrets not hiring an experienced manager.",
+         "She thinks it caused the delay with the floor."
+        ],
+        "answer": "A",
+        "explain": "'I wouldn't have paid a project manager to oversee it. Dealing directly with the builders meant I understood every decision, and it stopped us blowing the entire budget.' The delay happened because the floor turned out not to be level."
+       },
+       {
+        "n": 4,
+        "q": "What has pleased the woman about installing the kitchen island?",
+        "options": [
+         "It gives her far more room to prepare meals.",
+         "It encourages her family to spend time in the kitchen.",
+         "It makes the small room appear much larger."
+        ],
+        "answer": "B",
+        "explain": "'it's become the spot where my teenagers sit with their laptops every evening. I actually love having them in there while I cook.' Chopping and baking is what she originally expected to use it for."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Writing subtitles for live television (Questions 5–6)",
+    "context": "You hear part of a radio interview with a man called David Price, who writes live subtitles for television programmes.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "David, most viewers only notice live subtitles when a hilarious typo appears on screen. How do you actually keep up with people speaking at full speed?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Well, I don't type on an ordinary keyboard. Instead, I listen to the programme and quietly repeat every word into a special microphone connected to voice-recognition software. It's a bit like being a parrot, except you also have to speak all the punctuation out loud — 'comma', 'full stop', 'new speaker'. Because there's a delay of a few seconds, the trickiest bit is resisting the urge to rush when two panellists talk over each other."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And presumably the job is getting easier as automated software improves?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "People keep telling me I'll be replaced next year! Automated tools are impressive for scripted drama or recorded interviews, where the audio is clean. On live news or sport, though, background crowd noise and regional accents still trip them up regularly. For now, a human ear judging which words actually matter to the viewer isn't something you can simply switch off."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What does David say is most difficult about producing live subtitles?",
+        "options": [
+         "Remembering to use the correct punctuation.",
+         "Training the voice-recognition software accurately.",
+         "Staying calm when several speakers interrupt each other."
+        ],
+        "answer": "C",
+        "explain": "'the trickiest bit is resisting the urge to rush when two panellists talk over each other.' Saying punctuation out loud is simply part of how the system works."
+       },
+       {
+        "n": 6,
+        "q": "What is David's opinion of automated subtitling software?",
+        "options": [
+         "It still struggles in unpredictable live broadcasts.",
+         "It is already more reliable than human subtitlers.",
+         "It works poorly even on pre-recorded programmes."
+        ],
+        "answer": "A",
+        "explain": "'On live news or sport, though, background crowd noise and regional accents still trip them up regularly.' He praises the software for scripted drama and recorded interviews."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Conserving historic neon signs (Questions 7–14)",
+    "context": "You hear a specialist called Martin Brooks talking about his work restoring historic neon signs.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Good evening, everyone. My name's Martin Brooks, and for the past fifteen years I've been restoring vintage neon signs across the country. People often assume I trained as an electrician or an engineer, because of all the wiring involved. Actually, I started out as a sign painter, lettering shop fronts by hand with a brush, and it was a customer with a broken bakery sign who first pushed me towards neon."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "One thing that surprises most visitors to my workshop is the chemistry. When people say 'neon', they usually picture any glowing glass tube. In fact, pure neon gas only produces an orange-red light. To get blues and greens, we fill the tubes with argon instead, often adding a tiny drop of mercury to brighten the glow."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Every damaged letter has to be bent again over a gas burner while the glass is soft. Before heating anything, I lay out the original bends on large paper templates spread across my workbench. Having those guides stops the letters from leaning too far left or right when the glass cools back into a solid shape."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Another detail viewers rarely notice from the street is that not every centimetre of a tube is supposed to glow. Once a section is finished, the connecting parts between individual letters are carefully covered with black paint so that each letter stands out sharply against the night sky instead of blurring into a single line."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "People always ask what wrecks an old sign fastest. Outdoor signs have to cope with wind, frost and nesting birds, of course. Strangely, though, the biggest enemy over the years isn't a storm — it's condensation building up inside the metal casing and slowly rusting the wiring from the inside out."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "When a museum or a local council asks us to restore a vintage sign, we try to save as much of the original glass and painted metal as possible. The one component we almost always replace is the old transformers, because modern versions are far safer and use considerably less electricity."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "I'm frequently asked which project I'm proudest of. There's a huge coffee-cup sign downtown that everyone stops to photograph, yet my personal favourite is a modest arrow sign we rescued from a closed-down cinema. After eight months of repair work, it now hangs inside our town library."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Finally, if you ever get involved in saving an old sign in your own neighbourhood, resist the urge to start taking it apart immediately. Always begin by taking detailed photographs from several angles, because once the glass is down on the ground, it's astonishing how easy it is to forget where each bracket sat."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before learning to work with neon, Martin began his career as a ________.",
+        "answer": [
+         "sign painter"
+        ],
+        "explain": "'Actually, I started out as a sign painter, lettering shop fronts by hand with a brush'. Electrician and engineer are what people wrongly assume."
+       },
+       {
+        "n": 8,
+        "q": "Tubes that give off blue or green light are filled with ________ rather than pure neon.",
+        "answer": [
+         "argon"
+        ],
+        "explain": "'To get blues and greens, we fill the tubes with argon instead'. Pure neon gives only an orange-red light."
+       },
+       {
+        "n": 9,
+        "q": "Martin uses full-size ________ on his workbench to keep the shape of each letter accurate.",
+        "answer": [
+         "paper templates"
+        ],
+        "explain": "'I lay out the original bends on large paper templates spread across my workbench. Having those guides stops the letters from leaning'."
+       },
+       {
+        "n": 10,
+        "q": "To hide the sections between letters, workers cover them with ________.",
+        "answer": [
+         "black paint"
+        ],
+        "explain": "'the connecting parts between individual letters are carefully covered with black paint so that each letter stands out sharply'."
+       },
+       {
+        "n": 11,
+        "q": "Martin says that ________ inside the casing causes the most long-term damage to outdoor signs.",
+        "answer": [
+         "condensation"
+        ],
+        "explain": "'the biggest enemy over the years isn't a storm — it's condensation building up inside the metal casing'."
+       },
+       {
+        "n": 12,
+        "q": "For safety and energy reasons, Martin normally replaces the original ________.",
+        "answer": [
+         "transformers"
+        ],
+        "explain": "'The one component we almost always replace is the old transformers, because modern versions are far safer and use considerably less electricity.'"
+       },
+       {
+        "n": 13,
+        "q": "Martin's favourite rescued sign once belonged to a local ________.",
+        "answer": [
+         "cinema"
+        ],
+        "explain": "'my personal favourite is a modest arrow sign we rescued from a closed-down cinema.' The coffee-cup sign is popular with the public, and the library is where the cinema sign now hangs."
+       },
+       {
+        "n": 14,
+        "q": "Martin's main advice for restorers is to take ________ before removing a sign.",
+        "answer": [
+         "detailed photographs"
+        ],
+        "explain": "'Always begin by taking detailed photographs from several angles, because once the glass is down on the ground, it's astonishing how easy it is to forget where each bracket sat.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a food stylist (Questions 15–20)",
+    "context": "You hear an interview with Clara Bennett, who works as a food stylist for magazines and television.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Welcome to the studio, Clara. When people hear 'food stylist', they usually picture someone painting roast turkeys with shoe polish or using mashed potato instead of ice cream. How fair is that?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "It used to happen decades ago, mostly because studio lights were unbearably hot and melted everything in minutes. These days, lighting runs cool, and honestly, readers can spot fake food a mile off. In advertising there are strict rules anyway — if you're photographing a brand of soup, you have to use the actual soup from the tin. My real job isn't tricking the camera; it's picking the freshest herbs, keeping a plate tidy, and making sure the dish reaches the table at the exact second it looks most appetising."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "And how did you end up doing this for a living? Did you train as a chef?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "I did actually spend two years at catering college, and my tutors expected me to go straight into a busy restaurant kitchen. What pulled me sideways was a part-time summer job assisting a commercial photographer. I spent all day watching how shifting a fork by two centimetres or turning a plate slightly changed the whole mood of a shot. By the end of August, I realised I cared far more about how a meal looked in a frame than about feeding eighty customers in an hour."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "I've heard food stylists arrive on set with enormous suitcases. What's actually inside yours?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Nothing glamorous, I promise! Tweezers for placing a single sesame seed, a small paintbrush for oil, cotton buds for wiping tiny drips off a rim, and an astonishing number of kitchen towels. People always expect some expensive secret gadget, and I'm often asked which specialist tool I'd recommend first. Honestly, the item I'd panic without is a cheap water spray bottle — a quick mist makes salad leaves look like they've just been washed."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What tends to cause the biggest headache during a typical studio shoot?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Everyone assumes it's delicate dishes collapsing — soufflés sinking or ice cream turning to liquid. Those moments are tense, sure, though you can usually prepare three or four spares in advance. What really tests my patience is waiting for the client or the art director to agree on an angle. A dish can sit ready under the camera for twenty minutes while four people debate whether the napkin should be blue or grey, and by the time they decide, the pasta has gone dull and sticky."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Listeners often wonder what happens to all that gorgeous food once the camera stops clicking."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "It's a question I'm glad people ask. On magazine shoots where everything is completely edible, the crew usually demolishes it for lunch the moment we finish. That feels great. When a shoot creates huge leftovers, though — say, twelve roast chickens for a supermarket brochure — we arrange beforehand to send the untouched ones to a local community kitchen. I refuse to work with any production company that just expects us to tip perfectly good ingredients into the bin."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Finally, has the rise of phone cameras and social media changed your work at all?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Massively. Fifteen years ago, people admired glossy, almost impossibly neat magazine covers where every crumb was brushed away. Nowadays, if a burger looks too flawless, audiences scroll right past because it feels unnatural. Clients actively ask me for a slightly messy table — a torn piece of bread, a smear of jam. I actually find that refreshing, because it lets food look like something real people genuinely want to eat, even if creating 'effortless mess' takes just as long as perfection used to!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What point does Clara make about the work of a food stylist today?",
+        "options": [
+         "Modern photographers still rely heavily on artificial substitutes.",
+         "Strict rules prevent stylists from using fresh ingredients.",
+         "Studio lighting today melts dishes faster than it used to.",
+         "Her role is mainly about timing and careful presentation."
+        ],
+        "answer": "D",
+        "explain": "'My real job isn't tricking the camera; it's picking the freshest herbs, keeping a plate tidy, and making sure the dish reaches the table at the exact second it looks most appetising.' Substitutes were used decades ago when lights were hot."
+       },
+       {
+        "n": 16,
+        "q": "What led Clara to choose food styling as a career?",
+        "options": [
+         "A recommendation from one of her catering-college tutors.",
+         "Experience gained while helping a photographer.",
+         "Disappointment with the food served at a restaurant.",
+         "A course she took in magazine design."
+        ],
+        "answer": "B",
+        "explain": "'What pulled me sideways was a part-time summer job assisting a commercial photographer.' Her tutors had expected her to work in a restaurant kitchen."
+       },
+       {
+        "n": 17,
+        "q": "What does Clara suggest about the tools she carries to a shoot?",
+        "options": [
+         "The simplest everyday items are often the most essential.",
+         "Professional tweezers are the hardest tool to replace.",
+         "Beginners should invest in specialist photographic equipment.",
+         "Most stylists carry far more equipment than they need."
+        ],
+        "answer": "A",
+        "explain": "'People always expect some expensive secret gadget... Honestly, the item I'd panic without is a cheap water spray bottle.'"
+       },
+       {
+        "n": 18,
+        "q": "What does Clara find most frustrating during a studio shoot?",
+        "options": [
+         "Preparing enough backup dishes before filming starts.",
+         "Working with delicate desserts that spoil quickly.",
+         "Delays caused by people changing their minds about the shot.",
+         "Disagreements with chefs over which recipe to use."
+        ],
+        "answer": "C",
+        "explain": "'What really tests my patience is waiting for the client or the art director to agree on an angle... by the time they decide, the pasta has gone dull and sticky.' Delicate dishes can be prepared with spares."
+       },
+       {
+        "n": 19,
+        "q": "What does Clara say about leftover food after a shoot?",
+        "options": [
+         "Most food from magazine shoots has to be thrown away.",
+         "Supermarkets refuse to let crews eat unused ingredients.",
+         "She prefers to cook smaller portions so nothing is left over.",
+         "She will not take jobs that ignore the problem of waste."
+        ],
+        "answer": "D",
+        "explain": "'I refuse to work with any production company that just expects us to tip perfectly good ingredients into the bin.' Magazine crews normally eat the food for lunch, and large leftovers go to a community kitchen."
+       },
+       {
+        "n": 20,
+        "q": "How has social media changed the way Clara styles food?",
+        "options": [
+         "It has reduced demand for professional food stylists.",
+         "It has made audiences expect dishes to look completely neat.",
+         "It has encouraged a more relaxed and realistic visual style.",
+         "It has made it quicker to arrange plates for the camera."
+        ],
+        "answer": "C",
+        "explain": "'Clients actively ask me for a slightly messy table... it lets food look like something real people genuinely want to eat'. She notes that creating this look takes just as long as perfection used to."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Hosting an exchange student (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about hosting a teenage exchange student from another country.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "People sometimes think we do it for the money, but our local school doesn't pay host families anything at all. The truth is, when I was sixteen, a lovely family in Spain took me in for an entire term and never charged a penny. I'd always wanted to repay that kindness somehow, so when our school put out a call for volunteers, I jumped at it. I'd assumed I'd spend weekends cooking huge meals and staying indoors. Instead, our student kept asking about local history, and I ended up visiting the canal museum and doing a guided river walk I'd never bothered with before. I'd lived here twenty years and felt like a tourist in my own hometown!"
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "My wife and I have two children in primary school, and we didn't want them growing up assuming every family in the world eats the same dinner at six o'clock or follows the same school rules. Hosting a sixteen-year-old from Norway seemed a wonderful way to broaden their horizons without leaving the sofa. I'd braced myself for being an unpaid taxi driver all fortnight, ferrying him from place to place. Within two days, though, he'd worked out the local bus timetable, offered to cook supper for us all, and finished his homework without a single reminder. I hadn't expected someone his age to be quite so self-sufficient."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "Both of my sons moved away for university last autumn, and honestly, the silence in the house was hard to take. My husband suggested taking in a long-term lodger to help cover the heating bills, though I wasn't keen on sharing our home all year round. A three-week exchange student gave us lively conversation around the kitchen table again without a permanent commitment. Our guest arrived from Japan with fairly basic English, and I know hardly a word of Japanese, so I worried about endless awkward silences. Yet somehow hand gestures, quick sketches on napkins and laughing at our mistakes carried us through every evening. I was astonished how little vocabulary we actually needed to understand each other."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "I hadn't even put my name on the host list originally — I'd have been far too nervous about getting everything right. Then my next-door neighbour, who's a close friend from work, fell and broke her ankle the week before the exchange group arrived. The school coordinator asked if I could possibly step in for her, so I agreed to take the boy for a fortnight. Before he came, I stocked the cupboard with pasta and plain pizza because that's what teenagers supposedly eat. Instead, he begged to try traditional stews, pickled vegetables, even porridge at breakfast — things my own kids refuse to touch. Seeing someone clear their bowl of cabbage soup with genuine enthusiasm completely threw me!"
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "My daughter is due to go on her first study trip overseas next summer, and she was terrified about the idea of living with complete strangers. I figured hosting a visitor here first would be the best rehearsal imaginable — giving her a chance to see how two families adapt to each other before it was her turn to pack a suitcase. Polishing my rusty school French was a tiny bonus, nothing more. I fully expected the two girls to be polite for three weeks, swap email addresses, and drift apart once term ended. Instead, they clicked immediately, chatting for hours in the kitchen, and two years later they're still calling each other every Sunday and planning a summer trip together."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for deciding to host an exchange student.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to improve their own foreign-language skills"
+       },
+       {
+        "key": "B",
+        "text": "to prepare a family member for travelling abroad"
+       },
+       {
+        "key": "C",
+        "text": "to earn some extra household income"
+       },
+       {
+        "key": "D",
+        "text": "to help out a friend who could no longer host"
+       },
+       {
+        "key": "E",
+        "text": "to give their children insight into another culture"
+       },
+       {
+        "key": "F",
+        "text": "to fill an empty room after their children left home"
+       },
+       {
+        "key": "G",
+        "text": "to return hospitality received in the past"
+       },
+       {
+        "key": "H",
+        "text": "to encourage a shy teenager to make friends"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "G",
+        "explain": "'a lovely family in Spain took me in for an entire term and never charged a penny. I'd always wanted to repay that kindness somehow.' She explicitly rejects doing it for money."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "E",
+        "explain": "'we didn't want them growing up assuming every family in the world eats the same dinner... seemed a wonderful way to broaden their horizons'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "'Both of my sons moved away for university last autumn, and honestly, the silence in the house was hard to take.' Her husband suggested a lodger for income, which she rejected."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "'my next-door neighbour, who's a close friend from work, fell and broke her ankle... The school coordinator asked if I could possibly step in for her'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "'My daughter is due to go on her first study trip overseas next summer... hosting a visitor here first would be the best rehearsal imaginable'. Practising French was only 'a tiny bonus'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most about the experience. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how much their guest enjoyed local food"
+       },
+       {
+        "key": "B",
+        "text": "how quickly a lasting friendship developed"
+       },
+       {
+        "key": "C",
+        "text": "how independent the teenager was"
+       },
+       {
+        "key": "D",
+        "text": "how much they learned about their own town"
+       },
+       {
+        "key": "E",
+        "text": "how easy it was to overcome language barriers"
+       },
+       {
+        "key": "F",
+        "text": "how tiring the extra housework became"
+       },
+       {
+        "key": "G",
+        "text": "how quietly the guest settled into family routines"
+       },
+       {
+        "key": "H",
+        "text": "how interested their neighbours were in the visit"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'I ended up visiting the canal museum and doing a guided river walk I'd never bothered with before. I'd lived here twenty years and felt like a tourist in my own hometown!'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "'he'd worked out the local bus timetable, offered to cook supper for us all, and finished his homework without a single reminder. I hadn't expected someone his age to be quite so self-sufficient.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'I was astonished how little vocabulary we actually needed to understand each other' — gestures, sketches and laughter carried them through every evening."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "'he begged to try traditional stews, pickled vegetables, even porridge... Seeing someone clear their bowl of cabbage soup with genuine enthusiasm completely threw me!'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "'they clicked immediately... and two years later they're still calling each other every Sunday and planning a summer trip together.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,804 @@
+{
+ "id": "ielts-listening-10",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 10",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a community woodworking workshop to enquire about membership and an introductory course.",
+    "script": [
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "Good afternoon, Oakridge Woodcraft Guild, Graham speaking. How can I help you?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Hi there. I saw a flyer in the library about joining the workshop, and I wanted to check how membership works — plus ask about your beginner course."
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "You're very welcome. Let me open an enquiry form so I can send you the full pack afterwards. Could I start with your name?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Sure, it's Claire Bramwell. That's B, R, A, M, W, E, double L."
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "Got that, Bramwell. And what's your street address for our mailing list?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "14 Sycamore Road. I'll spell Sycamore — S, Y, C, A, M, O, R, E."
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "Lovely, that's only ten minutes from us. Now, we offer three tiers of workshop access: daytime, weekend, and evening. Which one suits you best?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I work full time during the week, and my Saturdays are usually tied up with volunteering, so evening would be the only realistic option."
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "No problem — in fact, the daytime tier has a short waitlist at the moment, so evening works out well. Just so you know the figures, the standard evening fee is £65 a month. Most members also rent a personal locker for their chisels and planes, which adds £13."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Oh, a locker would save me hauling heavy tools back and forth every week. I'd definitely want one of those, so £78 a month altogether."
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "That's right, £78 total. Now, before anyone uses the larger machines independently, they have to complete our four-week introductory course."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Yes, I read that. What do beginners actually make? Someone told me it was wooden chopping boards."
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "We actually switched that up last autumn because boards didn't cover enough joinery. Nowadays everyone builds a small three-legged stool. If you fancy dining chairs later on, that's covered in the intermediate module."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "A stool sounds far more rewarding! When's the next intake?"
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "The group starting on 7 May is completely full, unfortunately, but I have two places left on the one beginning 14 May."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "14 May works perfectly — I'm away the week before anyway. And what are the session times?"
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "The doors open at 6.30 for tea and setup, teaching starts promptly at 6.45, and we formally finish at 9.15 p.m., though everyone usually lingers for fifteen minutes to sweep up the sawdust before we lock up at 9.30."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Right, I'll make a note of 9.15. Is there any protective gear I need to buy in advance?"
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "We supply safety goggles and canvas aprons, and there are ear defenders hanging beside every bench. The one thing you must bring yourself is a pair of sturdy boots — leather or steel-capped, with covered toes, in case anything heavy slips."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Fair enough, I've got an old pair I wear for gardening. One last thing — I'll probably drive over after work. Is there parking outside?"
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "Not on Mill Lane, because the council pedestrianised that side last year — it's only bikes there now. Drive round the block and use the main yard entrance off Tanner Street. There's usually plenty of space after six."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Great. And who should I ask for on the first night?"
+     },
+     {
+      "sp": "Graham",
+      "v": "m1",
+      "text": "Our lead instructor for beginners is Mr Kerrigan — that's K, E, double R, I, G, A, N. He'll get you signed in and show you around the timber store."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Wonderful. Thanks so much for your help, Graham."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Oakridge Woodcraft Guild — Membership enquiry",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Claire ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "The caller spells her surname: 'B, R, A, M, W, E, double L'."
+       },
+       {
+        "n": 2,
+        "q": "Address: 14 ________ Road",
+        "answer": [
+         "Sycamore"
+        ],
+        "explain": "She gives her address as '14 Sycamore Road' and spells it 'S, Y, C, A, M, O, R, E'."
+       },
+       {
+        "n": 3,
+        "q": "Preferred membership tier: ________",
+        "answer": [
+         "evening"
+        ],
+        "explain": "She works full time on weekdays and volunteers on Saturdays, so 'evening would be the only realistic option'."
+       },
+       {
+        "n": 4,
+        "q": "Total monthly fee (including locker): £________",
+        "answer": [
+         "78"
+        ],
+        "explain": "The standard evening fee is £65, plus £13 for a locker, making '£78 total'. Both 65 and 13 are distractors."
+       },
+       {
+        "n": 5,
+        "q": "Introductory course project: making a small ________",
+        "answer": [
+         "stool"
+        ],
+        "explain": "'Nowadays everyone builds a small three-legged stool.' Chopping boards were used in the past, and dining chairs are intermediate."
+       },
+       {
+        "n": 6,
+        "q": "Next available start date: ________ May",
+        "answer": [
+         "14"
+        ],
+        "explain": "The group starting on 7 May is full; Claire chooses '14 May'."
+       },
+       {
+        "n": 7,
+        "q": "Class finish time: ________ p.m.",
+        "answer": [
+         "9.15"
+        ],
+        "explain": "'we formally finish at 9.15 p.m.' 9.30 is when the building is locked after sweeping up."
+       },
+       {
+        "n": 8,
+        "q": "Item caller must bring: sturdy ________",
+        "answer": [
+         "boots"
+        ],
+        "explain": "'The one thing you must bring yourself is a pair of sturdy boots'. Goggles, aprons and ear defenders are provided."
+       },
+       {
+        "n": 9,
+        "q": "Parking entrance: off ________ Street",
+        "answer": [
+         "Tanner"
+        ],
+        "explain": "'use the main yard entrance off Tanner Street.' Mill Lane is pedestrianised and for bicycles only."
+       },
+       {
+        "n": 10,
+        "q": "Lead instructor: Mr ________",
+        "answer": [
+         "Kerrigan"
+        ],
+        "explain": "Spelled out as 'K, E, double R, I, G, A, N'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A volunteer coordinator gives an orientation talk to new volunteers at Marnmouth Seal Rescue Centre.",
+    "script": [
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Good morning, everyone, and welcome to Marnmouth Seal Rescue Centre. I'm Nora, the volunteer coordinator, and before I show you around the site I'd like to talk through a bit of our background, your duties over the next few weeks, and what each building is used for."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Those of you who grew up locally might remember our old wooden shed down by the commercial harbour. People often assume winter gales wrecked it, or that we moved up the coast to be nearer the veterinary hospital — in fact, the hospital is slightly further away from here, and the shed is still standing as a ferry ticket office. What actually forced the move six years ago was simple: autumn admissions rose so sharply that we ran completely out of pen space for injured pups. This headland site lets us double our intake when necessary."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Speaking of autumn, that's our busiest season by far, so your shifts will feel quite different from the quieter summer rota — expect longer days and wet clothes. Interestingly, while adult seals are more prone to getting tangled in discarded fishing gear, only a minority of the autumn pups arrive with net injuries. The overwhelming reason they wash up here is that severe Atlantic storm surges separate very young, unweaned pups from their mothers before they've built up enough blubber to survive alone."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Now, a couple of firm ground rules for your first month. You'll be doing plenty of practical work right away: preparing the fish buckets in the kitchen, scrubbing mats, and updating each animal's daily feeding chart — though a supervisor will check those logs at the end of the afternoon. What you are strictly prohibited from doing until you've passed your handling assessment is restraining or physically handling any seal without a senior keeper at your side. Even a tiny pup can deliver a nasty bite when frightened."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "You'll quickly notice two different marking systems in use. When a pup first arrives, we dab a coloured veterinary paint mark on its back so keepers can identify it instantly across the pen. The paint doesn't bother the seals at all, and it stays vivid in salt water — it just disappears when they moult. Before older pups are released, however, we attach small numbered plastic tags to a hind flipper. The reason isn't to replace paint inside the centre; it's so marine biologists can keep tracking survival rates and migration routes long after the seals return to the ocean."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "People always ask how we judge when a pup is ready to go back. Target weight gets mentioned a lot, yet some seals are naturally smaller in frame, so relying purely on a number on the scales can be misleading. We also discourage bonding from day one, meaning most pups steer clear of volunteers weeks before they're fit to leave. For our vets, the most convincing proof is watching a pup dive smoothly and compete aggressively with others for thrown fish out in our deep pool — that shows it can feed itself in the wild."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Let's walk through the main areas on the site map before we head outside. First, just past the gate, is the Harbour Cabin. You might see old leaflets claiming it hosts school groups, but those moved elsewhere last year. Today, every rescued seal brought in by our response van goes straight into the Harbour Cabin to be weighed, checked for fever, and assessed by the vet on duty."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Beyond the cabin sits the Cedar Ward, easily spotted by the double security doors. That's our strict quarantine wing for animals that arrive with suspected lungworm or respiratory infections, keeping them well away from healthy pups. Next to it is a small clean pantry where we blend the nutrient formula for newborns — don't confuse the two, and always change boots at the threshold."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "In the centre of the grounds is the Courtyard Pool. It's far deeper than the indoor pens and filled with cold, filtered seawater. Recovered pups move out here for their final stage, where we toss whole herring and mackerel across the surface so they learn to chase and catch moving prey. Visitors can't walk right up to it, as we want the seals focused on the water rather than spectators."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Over by the car park stands the Boathouse. Despite the name, it no longer stores spare nets, waterproof gear or laundry — all of that shifted into the rear steel container. Two years ago we renovated the Boathouse as our public education hub, and it's where local schools and weekend tourists come for talks on beach etiquette and coastal conservation."
+     },
+     {
+      "sp": "Nora",
+      "v": "f2",
+      "text": "Finally, around the corner facing the marsh is the Pebble Enclosure. It's shallower and calmer than the Courtyard Pool because it houses our permanent residents — two older seals with severe vision loss and flipper damage who simply couldn't cope in the open sea. Right, grab your waterproofs and let's start at the Harbour Cabin."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why did the centre move from its previous harbour site?",
+        "options": [
+         "It needed closer access to a veterinary hospital.",
+         "Winter storms had damaged the old wooden building.",
+         "The rising number of injured pups exceeded its capacity."
+        ],
+        "answer": "C",
+        "explain": "'autumn admissions rose so sharply that we ran completely out of pen space for injured pups'. The hospital is actually slightly further away now, and the old shed is still standing."
+       },
+       {
+        "n": 12,
+        "q": "What does Nora say about the autumn pup season?",
+        "options": [
+         "Most admitted pups are injured by discarded fishing nets.",
+         "Severe storms frequently separate young pups from their mothers.",
+         "Volunteer shifts are generally shorter than in the summer."
+        ],
+        "answer": "B",
+        "explain": "'The overwhelming reason they wash up here is that severe Atlantic storm surges separate very young, unweaned pups from their mothers'. Net injuries are a minority among pups, and shifts are longer."
+       },
+       {
+        "n": 13,
+        "q": "During their first month, new volunteers are forbidden to",
+        "options": [
+         "handle the seals without a senior keeper present.",
+         "prepare fish buckets in the feeding kitchen.",
+         "enter information onto the daily feeding charts."
+        ],
+        "answer": "A",
+        "explain": "'strictly prohibited from doing... is restraining or physically handling any seal without a senior keeper at your side.' They do prepare fish buckets and update feeding charts."
+       },
+       {
+        "n": 14,
+        "q": "Why are numbered plastic tags attached to older pups?",
+        "options": [
+         "Temporary paint marks fade too rapidly in salt water.",
+         "Tags help scientists monitor seals after they are released.",
+         "Young seals react negatively to the smell of veterinary paint."
+        ],
+        "answer": "B",
+        "explain": "'it's so marine biologists can keep tracking survival rates and migration routes long after the seals return to the ocean.' Paint stays vivid in salt water and does not bother the seals."
+       },
+       {
+        "n": 15,
+        "q": "Nora says the clearest sign a pup is ready for release is that it",
+        "options": [
+         "reaches a fixed target body weight.",
+         "competes effectively for food in the deep pool.",
+         "consistently avoids approaching human volunteers."
+        ],
+        "answer": "B",
+        "explain": "'the most convincing proof is watching a pup dive smoothly and compete aggressively with others for thrown fish out in our deep pool'. Weight alone can be misleading, and pups avoid humans weeks earlier."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What is the main purpose of each of the following areas at the centre? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "isolating animals with suspected infections"
+       },
+       {
+        "key": "B",
+        "text": "storing waterproof gear and laundry supplies"
+       },
+       {
+        "key": "C",
+        "text": "weighing and examining newly rescued seals"
+       },
+       {
+        "key": "D",
+        "text": "hosting school groups and public talks"
+       },
+       {
+        "key": "E",
+        "text": "helping recovered pups learn to catch fish in deep water"
+       },
+       {
+        "key": "F",
+        "text": "mixing nutrient formula for the youngest pups"
+       },
+       {
+        "key": "G",
+        "text": "housing seals with long-term disabilities that cannot survive in the wild"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "The Harbour Cabin",
+        "answer": "C",
+        "explain": "'every rescued seal brought in by our response van goes straight into the Harbour Cabin to be weighed, checked for fever, and assessed by the vet on duty.' School talks moved elsewhere."
+       },
+       {
+        "n": 17,
+        "q": "The Cedar Ward",
+        "answer": "A",
+        "explain": "'our strict quarantine wing for animals that arrive with suspected lungworm or respiratory infections'. Formula is prepared in an adjacent pantry, not the ward itself."
+       },
+       {
+        "n": 18,
+        "q": "The Courtyard Pool",
+        "answer": "E",
+        "explain": "'we toss whole herring and mackerel across the surface so they learn to chase and catch moving prey.'"
+       },
+       {
+        "n": 19,
+        "q": "The Boathouse",
+        "answer": "D",
+        "explain": "'renovated the Boathouse as our public education hub, and it's where local schools and weekend tourists come for talks'. Gear and laundry moved to the rear steel container."
+       },
+       {
+        "n": 20,
+        "q": "The Pebble Enclosure",
+        "answer": "G",
+        "explain": "'houses our permanent residents — two older seals with severe vision loss and flipper damage who simply couldn't cope in the open sea.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two sociolinguistics students, Tomas and Mei, discuss their research project on bilingual signage and public announcements at regional railway stations.",
+    "script": [
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "Thanks for bringing the printed transcripts from the pilot survey, Tomas. Before we lock down the methodology for our main study, we ought to look closely at what didn't go quite to plan."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Agreed. Honestly, the response rate itself was much better than I'd feared — commuters were surprisingly happy to pause for a chat, and our six-question sheet took less than two minutes, so we've even got room to add an open-ended prompt if we want."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "True, and we managed to catch a decent mix of regular season-ticket holders and day-trippers. The glaring gap, though, was timing. Because both of us had morning seminars, we only collected responses between ten and two o'clock, which completely skipped the weekday rush hour and evening commuters."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Definitely something to fix next month. The other headache was the platform audio recordings we took to evaluate announcement clarity. Gusts of wind and freight trains rumbling through wiped out half of those clips, so we couldn't run a fair acoustic comparison across the platforms."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "We'll borrow a proper directional microphone for the full fieldwork. Still, the interviews we did get threw up some fascinating patterns. What caught me completely off guard? Well, I'd assumed younger locals would see the bilingual boards as a badge of cultural pride — and they did, so no surprise there."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Right. Tourists didn't seem fazed either; a couple paused over long station names, yet most called the signage distinctive rather than confusing. What genuinely surprised me was the older fluent speakers. Even people who chat happily in the regional language at home admitted they almost always glanced at the national wording first for times and destinations, purely out of decades of habit."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "That's a really sharp insight for our discussion section — layout hierarchy overrides fluency when someone's hurrying for a train. Incidentally, I looked up the rail operator's published ridership figures last night to frame the context, and I'm a bit sceptical about relying on them."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Oh? I thought they released them annually and covered the entire network, including the tiny rural branch lines."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "They do — updated every year, full network coverage. The catch is that they lump weekend leisure travellers and weekday commuters into one single total. Without separating them, you can't tell what share of passengers already know the routes by heart and don't actually read the signs."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Good catch — we should flag that limitation in the literature review. What about the spoken announcements? A few people hinted we should ask the operator to put the national language first, though that feels politically delicate and I doubt it fixes the core problem."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "And volume isn't the real culprit either — only the far ends of the exposed platforms sounded faint."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Exactly. What actually blurs the message is that the system runs the two languages straight back to back without a beat. Inserting even a two-second pause between them would give travellers a chance to register the platform change before the second version kicks in."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "That's a super practical recommendation. Now, Dr Halvorsen emailed asking whether we'd consider adding a third major station to our main sample. The department grant covers all our rail passes, so cost isn't stopping us, yet repeating the whole quantitative survey at another hub would wreck our submission deadline."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Waiting until after the interim report wouldn't help either, since he wants the comparison inside our main analysis. How about compromising? Instead of a third big hub, we spend one afternoon observing a tiny unstaffed rural stop purely as a brief qualitative contrast."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "I like that — realistic scope, and it answers his concern nicely. Before we wrap up, let's sort out how different groups reacted so our coding table is clear. What stood out from the station staff?"
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Mostly fatigue with the Tannoy loop. Several guards said hearing every five-minute delay read out twice gets exhausting, and regulars simply tune the whole thing out."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "Whereas the shopkeepers right outside the station concourse couldn't praise the signs enough — they felt the bilingual lettering gives the high street real character and makes the town far more appealing to visitors."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Yes, a total contrast with one angry commenter we saw online complaining about public spending — none of the people we actually interviewed brought up cost. The first-time visitors we spoke to had a very specific gripe, though: those alternating LED screens on the concourse flicker from one language to the other before you've finished reading the connecting platform."
+     },
+     {
+      "sp": "Mei",
+      "v": "f1",
+      "text": "I remember noticing that myself. I wondered whether pictorial icons would help them, though none of them actually suggested symbols — it was purely the screen timing. Oh, and don't forget the older commuters."
+     },
+     {
+      "sp": "Tomas",
+      "v": "m2",
+      "text": "Right — a handful of pensioners pointed out that the regional line is printed in tiny italics underneath the main bold heading, and said it ought to be enlarged so both languages are equally legible from a distance."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO limitations of their pilot survey do the students identify?",
+        "options": [
+         "Most commuters refused to stop for interviews.",
+         "The questionnaire took far too long to complete.",
+         "Data were collected only during off-peak daytime hours.",
+         "Their sample was restricted to regular season-ticket holders.",
+         "The audio recordings of platform announcements were unclear."
+        ],
+        "answer": [
+         "C",
+         "E"
+        ],
+        "explain": "They only surveyed 'between ten and two o'clock, which completely skipped the weekday rush hour and evening commuters' (C), and wind plus freight trains 'wiped out half of those clips' of platform audio (E). Commuters were happy to chat, the sheet took under two minutes, and they interviewed both regulars and day-trippers."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Tomas most about passengers' reactions to bilingual signs?",
+        "options": [
+         "Tourists found the regional language confusing on departure boards.",
+         "Younger locals treated the signs mainly as a symbol of cultural pride.",
+         "Older fluent speakers rarely used the regional wording for travel details."
+        ],
+        "answer": "C",
+        "explain": "'What genuinely surprised me was the older fluent speakers... they almost always glanced at the national wording first for times and destinations'. Tourists found the signs distinctive, and younger locals' pride was expected."
+       },
+       {
+        "n": 24,
+        "q": "Why is Mei sceptical about the rail operator's published passenger statistics?",
+        "options": [
+         "They combine leisure visitors and daily commuters in one figure.",
+         "They exclude smaller rural branch lines from the dataset.",
+         "They are updated too infrequently to reflect current habits."
+        ],
+        "answer": "A",
+        "explain": "'they lump weekend leisure travellers and weekday commuters into one single total.' The statistics are updated annually and cover the entire network including rural lines."
+       },
+       {
+        "n": 25,
+        "q": "How does Tomas suggest improving spoken platform announcements?",
+        "options": [
+         "inserting a brief pause between the two language versions",
+         "placing the national language before the regional one",
+         "reducing the volume on enclosed station platforms"
+        ],
+        "answer": "A",
+        "explain": "'Inserting even a two-second pause between them would give travellers a chance to register the platform change'. Changing the order is delicate and volume is only faint at exposed platform ends."
+       },
+       {
+        "n": 26,
+        "q": "What do the students decide about Dr Halvorsen's suggestion to include a third station?",
+        "options": [
+         "They reject it because rail travel would exceed their grant.",
+         "They will add it after submitting their interim report.",
+         "They will observe a small rural stop as a brief contrast."
+        ],
+        "answer": "C",
+        "explain": "'we spend one afternoon observing a tiny unstaffed rural stop purely as a brief qualitative contrast.' Cost is covered by the grant, and waiting until after the interim report would not help."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What opinion did each of the following groups express during the interviews? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "felt the regional text should appear in a larger font"
+       },
+       {
+        "key": "B",
+        "text": "complained that announcements were too repetitive"
+       },
+       {
+        "key": "C",
+        "text": "believed bilingual signs boosted the town's appeal"
+       },
+       {
+        "key": "D",
+        "text": "worried that the signage was a waste of public funds"
+       },
+       {
+        "key": "E",
+        "text": "thought digital screens displayed translations too briefly"
+       },
+       {
+        "key": "F",
+        "text": "suggested adding pictorial icons alongside the text"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Station staff",
+        "answer": "B",
+        "explain": "'hearing every five-minute delay read out twice gets exhausting, and regulars simply tune the whole thing out.'"
+       },
+       {
+        "n": 28,
+        "q": "Local shopkeepers",
+        "answer": "C",
+        "explain": "'they felt the bilingual lettering gives the high street real character and makes the town far more appealing to visitors.'"
+       },
+       {
+        "n": 29,
+        "q": "First-time visitors",
+        "answer": "E",
+        "explain": "'those alternating LED screens on the concourse flicker from one language to the other before you've finished reading the connecting platform.' Icons (F) were only Mei's own thought."
+       },
+       {
+        "n": 30,
+        "q": "Older commuters",
+        "answer": "A",
+        "explain": "'the regional line is printed in tiny italics underneath the main bold heading, and said it ought to be enlarged'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on the nineteenth-century development of submarine telegraph cables and their lasting impact.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning, everyone. Today we're turning from overland railways to a far less visible piece of nineteenth-century infrastructure: the submarine telegraph cable. By the late 1830s, electric telegraphs already linked cities across Europe and North America, yet any expanse of sea still forced messages back onto slow sailing ships or steamers. The central engineering hurdle was straightforward to state and painfully difficult to solve: sea water conducts electricity, so simply dropping a copper wire off a boat caused the signal to leak away instantly. Unless engineers found reliable, waterproof insulation capable of surviving immense pressure and freezing temperatures on the seabed, intercontinental telegraphy was impossible."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Ordinary rubber proved disappointing; it degraded quickly and grew brittle in cold brine. The breakthrough arrived in the 1840s when British engineers encountered gutta-percha, a natural latex tapped from tropical trees growing across Southeast Asia. Unlike rubber, gutta-percha could be softened in hot water, moulded tightly around a copper core, and set into a tough, flexible jacket that remained watertight for decades underground or underwater."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "With gutta-percha in hand, the first underwater link across the English Channel was laid in August 1850. Unfortunately, it consisted of little more than coated copper wire, and it went silent within hours after a passing fisherman hauled it up and severed a section. Returning the very next year, engineers redesigned the cable with a thick outer armour of twisted iron wire to guard against abrasion and accidental damage. That 1851 Channel line proved an immediate triumph, working dependably for years."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Buoyed by that success, entrepreneurs quickly raised capital to span the Atlantic — a vastly deeper, stormier and more hazardous route. After several broken cables and aborted voyages, the first transatlantic link finally connected Ireland and Newfoundland in August 1858. Celebrations erupted on both sides of the ocean, yet the triumph was remarkably short-lived: after barely three weeks of erratic service, the line fell permanently silent."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Why did it fail so abruptly? Because long submarine cables behaved like giant capacitors, causing electrical pulses to smear and blur into one another before reaching the far shore. Panicking over the slow, faint output, the company's chief electrician ignored warnings and fed progressively higher voltage through the wire, trying to force sharper signals across the Atlantic. Instead, the excessive charge burned straight through the gutta-percha jacket."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The person who turned theory into reliable practice was the Scottish physicist William Thomson, later Lord Kelvin. Thomson demonstrated mathematically that signals should be kept extraordinarily weak to preserve the cable, and he invented a remarkably delicate galvanometer capable of reading those tiny currents. Inside the instrument, a speck-sized magnet moved a lightweight mirror that reflected a beam of lamplight onto a numbered scale, turning an almost invisible deflection into a readable flash."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The remaining problem was carrying enough heavy cable in a single unbroken length. Fortunately, a vessel already existed that had failed commercially in its intended role: the SS Great Eastern, originally built as a giant liner to carry passengers between Europe and the Americas. Its colossal hull housed vast cylindrical tanks large enough to coil more than two thousand miles of armoured cable, enabling a successful, permanent Atlantic crossing in 1866."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The consequences were immediate and profound. Previously, urgent diplomatic dispatches or news of a financial panic took roughly a fortnight by the fastest mail steamer; once the 1866 line settled into routine operation, transmission dropped to a matter of minutes. Global commerce adjusted almost overnight. No longer forced to speculate blindly on weeks-old letters, merchants and brokers in London and New York could respond instantly to fluctuations in commodity and market prices, pulling distant economies into a single synchronized trading day."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, it's tempting to think satellites rendered these seabed lines obsolete — in reality, quite the opposite happened. Nearly all intercontinental internet traffic still crosses the oceans beneath the waves, though copper cores have given way to fibre-optic cables sending rapid pulses of light down hair-thin strands of glass. Remarkably, even after a century and a half of progress, those delicate modern lifelines still face the very hazard that doomed the 1850 Channel wire: fishing trawls and dragged ship anchors."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Connecting the continents: submarine telegraph cables",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Because sea water conducts electricity, copper cables required durable ________.",
+        "answer": [
+         "insulation"
+        ],
+        "explain": "'Unless engineers found reliable, waterproof insulation capable of surviving immense pressure and freezing temperatures... intercontinental telegraphy was impossible.'"
+       },
+       {
+        "n": 32,
+        "q": "Gutta-percha, a natural ________ from Southeast Asia, outperformed ordinary rubber.",
+        "answer": [
+         "latex"
+        ],
+        "explain": "'gutta-percha, a natural latex tapped from tropical trees growing across Southeast Asia.'"
+       },
+       {
+        "n": 33,
+        "q": "The 1851 Channel cable was protected by outer layers of twisted ________ wire.",
+        "answer": [
+         "iron"
+        ],
+        "explain": "'engineers redesigned the cable with a thick outer armour of twisted iron wire'."
+       },
+       {
+        "n": 34,
+        "q": "The first transatlantic cable (1858) functioned for only three ________.",
+        "answer": [
+         "weeks"
+        ],
+        "explain": "'after barely three weeks of erratic service, the line fell permanently silent.'"
+       },
+       {
+        "n": 35,
+        "q": "It broke down after the chief electrician applied excessive ________ to clarify signals.",
+        "answer": [
+         "voltage"
+        ],
+        "explain": "'the company's chief electrician ignored warnings and fed progressively higher voltage through the wire'."
+       },
+       {
+        "n": 36,
+        "q": "William Thomson's sensitive galvanometer detected weak currents using a tiny ________.",
+        "answer": [
+         "mirror"
+        ],
+        "explain": "'a speck-sized magnet moved a lightweight mirror that reflected a beam of lamplight onto a numbered scale'."
+       },
+       {
+        "n": 37,
+        "q": "The 1866 cable was laid by a huge ship originally intended to carry ________.",
+        "answer": [
+         "passengers"
+        ],
+        "explain": "'the SS Great Eastern, originally built as a giant liner to carry passengers between Europe and the Americas.'"
+       },
+       {
+        "n": 38,
+        "q": "Message transit between Europe and North America fell from a fortnight to a few ________.",
+        "answer": [
+         "minutes"
+        ],
+        "explain": "'transmission dropped to a matter of minutes.'"
+       },
+       {
+        "n": 39,
+        "q": "Merchants could react swiftly to changes in market ________.",
+        "answer": [
+         "prices"
+        ],
+        "explain": "'merchants and brokers in London and New York could respond instantly to fluctuations in commodity and market prices'."
+       },
+       {
+        "n": 40,
+        "q": "Modern undersea cables transmit light signals through thin strands of ________.",
+        "answer": [
+         "glass"
+        ],
+        "explain": "'sending rapid pulses of light down hair-thin strands of glass.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

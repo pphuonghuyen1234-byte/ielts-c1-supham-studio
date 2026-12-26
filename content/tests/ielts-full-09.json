@@ -1,0 +1,1499 @@
+{
+ "id": "ielts-full-09",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 09",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a local music school to arrange lessons for her son.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Good afternoon, Oakfield Music School. How can I help you?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Hello. I'm calling to enquire about music lessons for my son. I saw your leaflet at the library and wanted to check if you have any spaces."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Yes, we do have a few places left for the new term. I can take some details and put a booking form together for you. What's your full name, please?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "It's Sarah Hargreaves."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Could you spell your surname for me?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Sure. H, A, R, G, R, E, A, V, E, S. Hargreaves."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Thank you. And what's your postcode?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "It's CT9 2PL."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Lovely. And a mobile number in case we need to reschedule a lesson?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Yes, it's 07428 619305."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Let me read that back: 07428 619305. Great. Now, which instrument is your son interested in?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Well, he thought about piano at first, because his cousin plays it, but he decided he'd much rather learn the guitar."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "That works out well, actually, as our piano classes are completely full this term anyway. And how old is he?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "He's 11. He turns 12 in the summer."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Right, so he'll be in our junior beginner group for one-to-one tuition. Which day would suit you best after school?"
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "We're busy with football on Mondays and Wednesdays. Could we do Tuesday?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Let me check. I'm afraid Tuesday is fully booked, but there is a slot free on Thursday at four o'clock."
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Thursday at four sounds ideal."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Now, for lesson length: we offer 30-minute lessons for younger children, but for beginners his age we recommend 45 minutes so they have time to practise chords properly."
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Okay, let's go with 45 minutes then."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "And the cost. The standard monthly fee for four lessons is £76, but because you live in the local area, you qualify for our resident discount, so it comes to £68 a month."
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Oh, that's really helpful. Does he need to bring anything with him? We haven't bought an instrument yet."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "That's no problem at all — we lend instruments for the first four weeks while students decide if they want to continue. All he needs to bring is a notebook so his teacher can write down songs and practice tips."
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "I'll make sure he packs one."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "One last thing: the main front entrance is closed for painting this week, so when you arrive for your first lesson, please use the blue side door right next to the bakery."
+     },
+     {
+      "sp": "Sarah",
+      "v": "f1",
+      "text": "Next to the bakery. Got it. Thanks very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Oakfield Music School — Lesson enquiry form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Parent's surname: Sarah ________",
+        "answer": [
+         "Hargreaves"
+        ],
+        "explain": "The surname is spelled out: H-A-R-G-R-E-A-V-E-S."
+       },
+       {
+        "n": 2,
+        "q": "Postcode: ________",
+        "answer": [
+         "CT9 2PL",
+         "CT92PL"
+        ],
+        "explain": "Sarah states her postcode as 'CT9 2PL'."
+       },
+       {
+        "n": 3,
+        "q": "Mobile number: ________",
+        "answer": [
+         "07428 619305",
+         "07428619305"
+        ],
+        "explain": "The mobile number is given and read back: 07428 619305."
+       },
+       {
+        "n": 4,
+        "q": "Instrument: ________",
+        "answer": [
+         "guitar"
+        ],
+        "explain": "Piano is mentioned first as a thought, but he decided on the guitar (and piano is full)."
+       },
+       {
+        "n": 5,
+        "q": "Student's age: ________",
+        "answer": [
+         "11"
+        ],
+        "explain": "'He's 11.' Twelve is when he turns older in the summer (distractor)."
+       },
+       {
+        "n": 6,
+        "q": "Lesson day: ________",
+        "answer": [
+         "Thursday"
+        ],
+        "explain": "Tuesday is fully booked; the free slot is on Thursday."
+       },
+       {
+        "n": 7,
+        "q": "Lesson length: ________ minutes",
+        "answer": [
+         "45"
+        ],
+        "explain": "Thirty-minute lessons are for younger children; she chooses 45 minutes."
+       },
+       {
+        "n": 8,
+        "q": "Monthly fee (discounted): £________",
+        "answer": [
+         "68"
+        ],
+        "explain": "£76 is the standard monthly fee; local residents pay £68."
+       },
+       {
+        "n": 9,
+        "q": "Item to bring: a ________",
+        "answer": [
+         "notebook"
+        ],
+        "explain": "Instruments are lent for the first four weeks; he only needs to bring a notebook."
+       },
+       {
+        "n": 10,
+        "q": "Entrance: side door next to the ________",
+        "answer": [
+         "bakery"
+        ],
+        "explain": "The front entrance is being painted, so visitors should use the side door next to the bakery."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "An event coordinator briefs a group of volunteers about the annual Meadowbrook Lantern Festival.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Hello everyone, and thank you for giving up your Saturday to help with the Meadowbrook Lantern Festival. I'll run through a few key changes this year and then show you where everything is located."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "First, the location. In previous years we held the festival inside the town park, and last year we briefly thought about using the market square, but building work made that impossible. So this year the whole festival will take place by the river, where the lanterns look wonderful reflecting on the water."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "As usual, visitors have to buy a small ticket for the evening boat parade, and hot food stalls charge standard prices. However, thanks to sponsorship from a local art charity, the lantern-making workshop is completely free for everyone — no booking needed."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "We're expecting big crowds, so please remind anyone who asks about transport that the car park beside the station will be full early, and the council has closed the high street to traffic from four o'clock. The best advice is to use the shuttle bus from the station, which runs every ten minutes."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Finally, regarding your shifts. Please arrive at half past four for your briefing. Most volunteers used to stay until the fireworks finished at ten o'clock, but this year there are no fireworks, so you will finish your shift at 9.30 p.m. That gives you plenty of time to catch the last train home."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Now let's look at the site map so you can direct visitors accurately. Starting at the North Gate, that's where you'll find the volunteer check-in desk, so please pick up your high-visibility vest there when you arrive."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Walk down towards the Old Boathouse. Last year it housed the lost-property office, but this time lost property is being handled at the town hall. Instead, the Old Boathouse is now our hot drinks kiosk, selling tea, coffee and spiced apple juice."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Just past that is Willow Lawn, where we've put up the children's craft marquee. Families can paint paper stars and collect battery-powered tea lights inside."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Keep walking south and you reach the Stone Bridge. Because the pavement there is wide and completely flat, we've turned one side into our accessible viewing area for wheelchair users and anyone who needs seating."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Across on the far side is South Terrace. That's where the acoustic music stage will be set up, with local folk bands playing throughout the evening. Vegetarian food stalls aren't on the terrace this time — they're lined up along Market Lane instead."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "And lastly, right in the centre at Clocktower Square, we have the first-aid tent, staffed by two paramedics all evening. If anyone feels unwell or twists an ankle, please walk them straight there."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Where will the festival take place this year?",
+        "options": [
+         "in the town park",
+         "by the river",
+         "in the market square"
+        ],
+        "answer": "B",
+        "explain": "The town park was used previously and market square has building work; this year it is 'by the river'."
+       },
+       {
+        "n": 12,
+        "q": "What is free for everyone at the festival?",
+        "options": [
+         "the lantern-making workshop",
+         "the evening boat parade",
+         "the hot food stalls"
+        ],
+        "answer": "A",
+        "explain": "Sponsored by a local art charity, 'the lantern-making workshop is completely free for everyone'."
+       },
+       {
+        "n": 13,
+        "q": "What advice should volunteers give visitors about travelling to the festival?",
+        "options": [
+         "park beside the station",
+         "drive along the high street",
+         "use the shuttle bus from the station"
+        ],
+        "answer": "C",
+        "explain": "The station car park fills early and the high street is closed; visitors should 'use the shuttle bus from the station'."
+       },
+       {
+        "n": 14,
+        "q": "When will volunteers finish their shift?",
+        "options": [
+         "at 4.30 p.m.",
+         "at 9.30 p.m.",
+         "at 10.00 p.m."
+        ],
+        "answer": "B",
+        "explain": "Half past four is the start briefing, and ten o'clock was in previous years with fireworks. This year they finish 'at 9.30 p.m.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which facility is found at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "first-aid tent"
+       },
+       {
+        "key": "B",
+        "text": "volunteer check-in desk"
+       },
+       {
+        "key": "C",
+        "text": "lost-property office"
+       },
+       {
+        "key": "D",
+        "text": "acoustic music stage"
+       },
+       {
+        "key": "E",
+        "text": "vegetarian food stalls"
+       },
+       {
+        "key": "F",
+        "text": "hot drinks kiosk"
+       },
+       {
+        "key": "G",
+        "text": "children's craft marquee"
+       },
+       {
+        "key": "H",
+        "text": "accessible viewing area"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "North Gate",
+        "answer": "B",
+        "explain": "'at the North Gate, that's where you'll find the volunteer check-in desk'."
+       },
+       {
+        "n": 16,
+        "q": "Old Boathouse",
+        "answer": "F",
+        "explain": "Lost property moved to the town hall; 'the Old Boathouse is now our hot drinks kiosk'."
+       },
+       {
+        "n": 17,
+        "q": "Willow Lawn",
+        "answer": "G",
+        "explain": "'Willow Lawn, where we've put up the children's craft marquee'."
+       },
+       {
+        "n": 18,
+        "q": "Stone Bridge",
+        "answer": "H",
+        "explain": "Wide and flat, turned into 'our accessible viewing area'."
+       },
+       {
+        "n": 19,
+        "q": "South Terrace",
+        "answer": "D",
+        "explain": "'the acoustic music stage will be set up' here; vegetarian food stalls are along Market Lane."
+       },
+       {
+        "n": 20,
+        "q": "Clocktower Square",
+        "answer": "A",
+        "explain": "'at Clocktower Square, we have the first-aid tent'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two university students, Ben and Nadia, discuss their research project on food waste in the campus canteen with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Ben, Nadia. So, how did the data collection go for your canteen food waste project?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Pretty well overall, though we had to change our plan a bit. We originally wanted to interview the kitchen chefs, but they were too busy during lunch service."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And the catering office turned down our request to look at last year's purchasing records. We also thought about sending out an online survey, but decided students probably wouldn't fill it in."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "So in the end we stuck to direct evidence. Every afternoon for a week we stood by the clearing station and weighed the leftover food in the bins."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And while Nadia did the weighing, I spent lunchtime watching and noting down what students actually left on their trays."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good, practical approach. Did anything stand out in the numbers?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, Friday was completely different from Monday to Thursday — waste dropped by almost half. At first we thought the canteen served nicer meals on Fridays, or maybe the weather kept people away, but then we checked the campus calendar and saw a major sports event took place that afternoon. Most students grabbed a sandwich and left early."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Always good to spot an anomaly like that. And Nadia, what surprised you most?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I expected loads of leftover burgers and pasta — the main meals — or untouched fruit and desserts. What really surprised me was that most waste came from side dishes, like chips, rice and salads. People often took them just because they were included in the meal deal, not because they wanted them."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Interesting finding. Now, when you write up your recommendations, keep them realistic. Installing expensive smart bins or asking the university to hire extra kitchen staff won't happen this year. What I'd advise is focusing on offering smaller portion options, so students can ask for half a scoop of rice or fewer chips."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "That makes total sense. And for our next meeting on Thursday, Nadia's going to tidy up the bar charts. I'll leave the conclusion until we've talked about it together, and I'll rewrite the methodology section because I didn't clearly explain how we handled Friday's figures."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good plan. Finally, I saw you listed four possible canteen initiatives at the bottom of your draft. What do you both think of them?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Well, removing dining trays is something the canteen could do tomorrow — it's easy to test immediately and stops people carrying too much food at once."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "We also looked at displaying waste statistics on screens above the tills. To be honest, from similar studies we read, posters and screens rarely change behaviour for long, so it's unlikely to reduce waste significantly."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Donating unused meals to a local charity sounds wonderful, of course, but it needs approval from health officials before the kitchen is allowed to pass cooked food outside."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And the last one, introducing higher prices for large portions — we're pretty sure that would be unpopular with students, especially on a tight budget. We don't think the union would support it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO methods did the students use to collect their data?",
+        "options": [
+         "weighing leftover food in the bins",
+         "interviewing kitchen chefs",
+         "sending out an online survey",
+         "observing what students left on their trays",
+         "reviewing last year's purchasing records"
+        ],
+        "answer": [
+         "A",
+         "D"
+        ],
+        "explain": "They weighed leftover food in the bins and noted what students left on their trays. Chefs were too busy, purchasing records were refused, and they decided against a survey."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why was the Friday data unusual?",
+        "options": [
+         "A major sports event took place.",
+         "The canteen served better meals.",
+         "Bad weather reduced student numbers."
+        ],
+        "answer": "A",
+        "explain": "Ben says they checked the campus calendar and 'a major sports event took place that afternoon'. The other two ideas were rejected guesses."
+       },
+       {
+        "n": 24,
+        "q": "What surprised Nadia most about the results?",
+        "options": [
+         "How many desserts were thrown away",
+         "How much main-meal food was left",
+         "That most waste came from side dishes"
+        ],
+        "answer": "C",
+        "explain": "'What really surprised me was that most waste came from side dishes, like chips, rice and salads.'"
+       },
+       {
+        "n": 25,
+        "q": "Dr Patel advises the students to focus their recommendation on",
+        "options": [
+         "installing smart recycling bins.",
+         "offering smaller portion options.",
+         "hiring additional kitchen staff."
+        ],
+        "answer": "B",
+        "explain": "'What I'd advise is focusing on offering smaller portion options'. Smart bins and extra staff are too unrealistic."
+       },
+       {
+        "n": 26,
+        "q": "What will Ben do before the next meeting?",
+        "options": [
+         "produce new bar charts",
+         "draft the conclusion",
+         "rewrite the methodology section"
+        ],
+        "answer": "C",
+        "explain": "Nadia is doing the bar charts, the conclusion will wait until they meet, and Ben says 'I'll rewrite the methodology section'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What do the students say about each possible canteen initiative? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "too expensive to introduce"
+       },
+       {
+        "key": "B",
+        "text": "likely to be unpopular with students"
+       },
+       {
+        "key": "C",
+        "text": "already being tried elsewhere on campus"
+       },
+       {
+        "key": "D",
+        "text": "easy to test immediately"
+       },
+       {
+        "key": "E",
+        "text": "needs approval from health officials"
+       },
+       {
+        "key": "F",
+        "text": "unlikely to reduce waste significantly"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Removing dining trays",
+        "answer": "D",
+        "explain": "'something the canteen could do tomorrow — it's easy to test immediately'."
+       },
+       {
+        "n": 28,
+        "q": "Displaying waste statistics on screens",
+        "answer": "F",
+        "explain": "'posters and screens rarely change behaviour for long, so it's unlikely to reduce waste significantly'."
+       },
+       {
+        "n": 29,
+        "q": "Donating unused meals to a charity",
+        "answer": "E",
+        "explain": "'it needs approval from health officials before the kitchen is allowed to pass cooked food outside'."
+       },
+       {
+        "n": 30,
+        "q": "Introducing higher prices for large portions",
+        "answer": "B",
+        "explain": "'pretty sure that would be unpopular with students, especially on a tight budget'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A university lecturer gives a talk about the history and modern uses of salt.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning, everyone. Today I'd like to talk about something most of us barely notice sitting on the kitchen table: salt. For thousands of years, salt was far more than a way to improve flavour. Before the invention of refrigeration, salt was essential for food preservation. It kept meat, fish and vegetables safe to eat during long winters and ocean voyages."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The science behind this is straightforward. Salt draws water out of food and creates a dry environment that prevents the growth of bacteria, the tiny organisms that cause food to rot."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Because it was so vital for survival, salt also shaped language and trade. In ancient Rome, soldiers were sometimes given an allowance specifically to buy salt, and the Latin word for this salt payment eventually gave us the English word salary."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Elsewhere in the world, salt drove vast trade networks. For centuries, merchant caravans carried heavy blocks of salt south across the hot deserts of West Africa, often walking for weeks in extreme heat. When they reached the southern kingdoms, salt was so scarce and valuable that it was sometimes exchanged for gold of the very same weight."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Unsurprisingly, rulers soon realised they could make huge profits by controlling the supply. Across Europe and Asia, governments raised reliable revenue by placing a heavy tax on salt. People resented these charges deeply, because everyone needed salt to survive, regardless of wealth."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "In Britain during the eighteenth century, mining salt in places like Cheshire created enormous local wealth. Profits from the salt industry helped fund the construction of new roads and canals, making it much easier to transport goods across the country."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "By the twentieth century, refrigeration had reduced our reliance on salt for storage, and medical attention turned to its role in public health. In the 1920s, producers in several countries began adding iodine to table salt, a simple step that dramatically reduced illnesses caused by low levels of this nutrient in the diet."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "So where does most salt go today? Surprisingly, only a small proportion ends up on our plates. In colder countries, a large share of mined salt is spread on streets to melt snow and ice during winter, helping to keep drivers and pedestrians safe."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "However, this convenience comes with environmental costs. When the ice melts, runoff carrying road salt washes into drains and soil, where it can slowly damage concrete and harm roadside plants and freshwater life. For this reason, many cities are now looking for cleaner alternatives, such as beet juice mixtures or better snow-clearing equipment."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Salt: history and modern uses",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Before refrigeration, salt was essential for food ________.",
+        "answer": [
+         "preservation"
+        ],
+        "explain": "'salt was essential for food preservation'."
+       },
+       {
+        "n": 32,
+        "q": "It draws out water and stops the growth of ________.",
+        "answer": [
+         "bacteria"
+        ],
+        "explain": "'prevents the growth of bacteria'."
+       },
+       {
+        "n": 33,
+        "q": "Roman soldiers' salt allowance gave us the English word ________.",
+        "answer": [
+         "salary"
+        ],
+        "explain": "'eventually gave us the English word salary'."
+       },
+       {
+        "n": 34,
+        "q": "Caravans carried blocks of salt across ________ in West Africa.",
+        "answer": [
+         "deserts"
+        ],
+        "explain": "'carried heavy blocks of salt south across the hot deserts of West Africa'."
+       },
+       {
+        "n": 35,
+        "q": "Salt was sometimes exchanged for ________ of the same weight.",
+        "answer": [
+         "gold"
+        ],
+        "explain": "'exchanged for gold of the very same weight'."
+       },
+       {
+        "n": 36,
+        "q": "Governments raised money by putting a heavy ________ on salt.",
+        "answer": [
+         "tax"
+        ],
+        "explain": "'placing a heavy tax on salt'."
+       },
+       {
+        "n": 37,
+        "q": "In Britain, salt profits helped pay for building ________ and canals.",
+        "answer": [
+         "roads"
+        ],
+        "explain": "'helped fund the construction of new roads and canals'."
+       },
+       {
+        "n": 38,
+        "q": "In the twentieth century, producers began adding ________ to table salt.",
+        "answer": [
+         "iodine"
+        ],
+        "explain": "'began adding iodine to table salt'."
+       },
+       {
+        "n": 39,
+        "q": "Today, mined salt is widely used to clear ________ and ice from streets.",
+        "answer": [
+         "snow"
+        ],
+        "explain": "'spread on streets to melt snow and ice'."
+       },
+       {
+        "n": 40,
+        "q": "Runoff from salted streets can slowly damage ________ and roadside plants.",
+        "answer": [
+         "concrete"
+        ],
+        "explain": "'slowly damage concrete and harm roadside plants'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Washi: Japan's enduring handmade paper",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Hold a sheet of traditional Japanese washi paper up to a window and the first thing you notice is its warmth and strength. Unlike ordinary factory-made paper, which tears easily and turns yellow after a few decades, fine washi is flexible, slightly translucent and can last for more than a thousand years. Its name simply combines the Japanese words for 'Japan' and 'paper', and the craft has been practised in rural mountain valleys for well over a millennium."
+     },
+     {
+      "label": "",
+      "text": "The remarkable durability of washi begins with its raw materials. While modern industrial paper is usually produced from wood pulp, which has short fibres and contains acidic chemicals, authentic washi is made from the long, tough fibres of native plants, most commonly the kozo shrub. Farmers harvest kozo branches in winter, when the sap is low and the bark separates cleanly. After the branches are steamed, craftspeople peel away the outer dark skin and carefully strip the inner bark. This pale bark is then soaked and washed repeatedly in cold water from nearby mountain streams, which naturally helps to whiten the fibres without harsh industrial bleaches."
+     },
+     {
+      "label": "",
+      "text": "Next comes a slow, physical process that cannot easily be rushed. The cleaned bark is boiled in an alkaline solution to soften it, rinsed again and picked over by hand to remove tiny specks of dark dirt. Once pure, the softened fibres are placed on a heavy stone table and beaten by hand with a wooden mallet. This step separates the individual strands without cutting them, keeping them long and intertwined — the secret behind washi's unusual strength."
+     },
+     {
+      "label": "",
+      "text": "The sheet itself is formed inside a cool workshop. The beater's fibres are stirred into a large vat filled with water and a sticky liquid squeezed from the root of a plant called tororo-aoi. This plant juice keeps the fibres evenly suspended so they do not sink to the bottom. Using a bamboo screen set in a wooden frame, the papermaker scoops up the mixture and gently rocks it forwards, backwards and sideways. The motion locks the long fibres together in every direction, giving the finished sheet equal strength across its surface. Finally, the wet sheets are stacked, pressed slowly overnight to remove moisture, and brushed onto smooth wooden boards to dry in the sun."
+     },
+     {
+      "label": "",
+      "text": "For centuries, washi was part of everyday Japanese life. Because it lets daylight pass softly through while blocking cold draughts, it was stretched across wooden frames to make lightweight sliding doors, windows and lanterns. Today, cheaper factory materials have replaced washi in most modern homes, and the number of full-time handmade workshops has fallen sharply over the last hundred years. Yet the craft is far from forgotten. Paper conservators and museums around the world rely on ultra-thin washi to repair fragile old books and paintings, because it is strong, acid-free and barely visible once applied. At the same time, younger Japanese designers are finding fresh uses for the material in lampshades, packaging and even woven clothing, ensuring that this quiet mountain craft remains alive."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Traditional washi paper is less likely to turn yellow over time than ordinary factory paper.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1 says ordinary factory-made paper 'turns yellow after a few decades', whereas fine washi 'can last for more than a thousand years'."
+       },
+       {
+        "n": 2,
+        "q": "Washi was originally invented to wrap expensive gifts.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage explains the name and age of the craft, but never mentions gift wrapping as its original purpose."
+       },
+       {
+        "n": 3,
+        "q": "Kozo branches are usually harvested during the summer months.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 states: 'Farmers harvest kozo branches in winter, when the sap is low'."
+       },
+       {
+        "n": 4,
+        "q": "Harsh chemical bleaches are used to whiten kozo fibres in traditional washi making.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 says cold water from mountain streams 'naturally helps to whiten the fibres without harsh industrial bleaches'."
+       },
+       {
+        "n": 5,
+        "q": "Beating the fibres with a mallet is intended to keep them long rather than cut them.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3 says beating 'separates the individual strands without cutting them, keeping them long and intertwined'."
+       },
+       {
+        "n": 6,
+        "q": "The best bamboo screens are made by specialists in northern Japan.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage mentions bamboo screens in wooden frames, but says nothing about where they are made."
+       },
+       {
+        "n": 7,
+        "q": "The number of traditional handmade washi workshops has declined over the past century.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5 notes that 'the number of full-time handmade workshops has fallen sharply over the last hundred years'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "After steaming kozo branches, workers remove the dark outer skin and strip the ________.",
+        "answer": [
+         "inner bark"
+        ],
+        "explain": "Paragraph 2: 'peel away the outer dark skin and carefully strip the inner bark'."
+       },
+       {
+        "n": 9,
+        "q": "The pale bark is soaked and washed several times in ________.",
+        "answer": [
+         "cold water"
+        ],
+        "explain": "Paragraph 2: 'soaked and washed repeatedly in cold water'."
+       },
+       {
+        "n": 10,
+        "q": "Workers beat the pure fibres on a stone table using a ________.",
+        "answer": [
+         "wooden mallet"
+        ],
+        "explain": "Paragraph 3: 'beaten by hand with a wooden mallet'."
+       },
+       {
+        "n": 11,
+        "q": "Fibres are mixed in a vat with water and a ________ from the tororo-aoi root.",
+        "answer": [
+         "sticky liquid"
+        ],
+        "explain": "Paragraph 4: 'a sticky liquid squeezed from the root of a plant called tororo-aoi'."
+       },
+       {
+        "n": 12,
+        "q": "In traditional Japanese houses, washi was used to cover windows, lanterns and ________.",
+        "answer": [
+         "sliding doors"
+        ],
+        "explain": "Paragraph 5: 'make lightweight sliding doors, windows and lanterns'."
+       },
+       {
+        "n": 13,
+        "q": "Conservators and ________ worldwide use washi to restore damaged artworks and books.",
+        "answer": [
+         "museums"
+        ],
+        "explain": "Paragraph 5: 'Paper conservators and museums around the world rely on ultra-thin washi to repair fragile old books and paintings'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · The puzzle of left-handedness",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Around nine out of every ten people prefer to write, throw a ball or use a pair of scissors with their right hand. That leaves roughly ten per cent of the human population who are left-handed — a figure that has remained remarkably steady across cultures and throughout recorded history. Paintings, stone tools and ancient skeletal remains all suggest that left-handers existed in similar numbers thousands of years ago. Yet scientists still cannot give a single, complete answer to a surprisingly simple question: why do left-handers exist at all?"
+     },
+     {
+      "label": "B",
+      "text": "For much of the twentieth century, societies often viewed left-handedness as a problem to be corrected. In many schools, children who reached for a pencil with their left hand were pushed to switch to their right, and several European languages still carry negative echoes in words for 'left'. In English, for example, the word 'sinister' originally came from the Latin word for left. Today, teachers and parents accept that forcing a child to swap hands is unhelpful and can make writing slow and frustrating."
+     },
+     {
+      "label": "C",
+      "text": "Researchers now know that hand preference begins very early — even before birth. Ultrasound scans have shown that unborn babies often suck their right or left thumb consistently while still in the womb, and this early preference frequently predicts which hand they will use as children. Genetics clearly plays a part too: children with two left-handed parents are more likely to be left-handed themselves than children of two right-handed parents. However, genes cannot be the whole story, because identical twins — who share the exact same DNA — sometimes have opposite dominant hands."
+     },
+     {
+      "label": "D",
+      "text": "If being right-handed is so common, why did evolution not eliminate left-handedness completely? One popular theory involves competition. In physical contests such as boxing, fencing or tennis, right-handed players spend most of their lives practising against other right-handers. When they suddenly face a left-handed opponent, the angles and timing feel unfamiliar. Because left-handers are rare, they enjoy an element of surprise — which may explain why they appear much more frequently among elite athletes in one-on-one sports than in the general population."
+     },
+     {
+      "label": "E",
+      "text": "On the other hand, modern life was largely designed with the majority in mind. Everyday tools such as tin openers, camera buttons, spiral notebooks and computer mice are typically positioned for the right hand. Even simple school desks with a fixed writing tray on the right side can cause left-handed students to twist their bodies awkwardly. While left-handed versions of many products exist today, they are often harder to find in ordinary shops and sometimes cost slightly more than standard models."
+     },
+     {
+      "label": "F",
+      "text": "Despite these small daily inconveniences, left-handedness continues to fascinate psychologists and biologists. Recent studies have rejected older myths that left-handers are automatically more creative or less healthy than right-handers. Instead, researchers increasingly view handedness as a normal variation in how the human brain develops. Having a small minority of left-handed individuals may never make every pair of scissors easy to use, yet it remains a striking example of natural diversity within our species."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A steady minority throughout history"
+       },
+       {
+        "key": "ii",
+        "text": "Past attitudes toward using the left hand"
+       },
+       {
+        "key": "iii",
+        "text": "Evidence from early life and genetics"
+       },
+       {
+        "key": "iv",
+        "text": "A surprising advantage in direct competition"
+       },
+       {
+        "key": "v",
+        "text": "Living in a world built for the majority"
+       },
+       {
+        "key": "vi",
+        "text": "Changing scientific views on handedness"
+       },
+       {
+        "key": "vii",
+        "text": "How left-handers design their own tools"
+       },
+       {
+        "key": "viii",
+        "text": "Why right-handers score higher in exams"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A introduces the consistent 10% figure across cultures and history."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B describes how schools pushed left-handed children to switch and negative meanings in language."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C covers thumb-sucking before birth, genetics and identical twins."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D explains the 'element of surprise' for left-handed athletes in one-on-one sports."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E lists everyday objects and desks made for right-handers. Heading vii is not discussed."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F notes older myths have been rejected and handedness is seen as normal brain variation."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What does the writer say about identical twins in paragraph C?",
+        "options": [
+         "They always prefer the same hand as their parents.",
+         "They usually suck their thumbs later than other babies.",
+         "They do not always share the same dominant hand.",
+         "They prove that genetics has no link to handedness."
+        ],
+        "answer": "C",
+        "explain": "'identical twins — who share the exact same DNA — sometimes have opposite dominant hands'."
+       },
+       {
+        "n": 21,
+        "q": "According to paragraph D, why might left-handed athletes do well in sports like tennis?",
+        "options": [
+         "Right-handed opponents are less used to playing against them.",
+         "Left-handers generally have faster reaction times.",
+         "They spend more hours practising alone.",
+         "The rules of these sports favour left-handers."
+        ],
+        "answer": "A",
+        "explain": "Right-handed players mostly practise against other right-handers, so facing a left-hander feels unfamiliar."
+       },
+       {
+        "n": 22,
+        "q": "What problem does paragraph E mention about left-handed products?",
+        "options": [
+         "They are banned in most schools.",
+         "They are less durable than right-handed versions.",
+         "They are rarely useful for everyday tasks.",
+         "They can be harder to find and slightly more expensive."
+        ],
+        "answer": "D",
+        "explain": "'they are often harder to find in ordinary shops and sometimes cost slightly more'."
+       },
+       {
+        "n": 23,
+        "q": "What is the writer's main point in paragraph F?",
+        "options": [
+         "Left-handed people are generally more creative.",
+         "Handedness is best understood as a natural variation.",
+         "Everyone should learn to use both hands equally.",
+         "Scientists should stop studying left-handedness."
+        ],
+        "answer": "B",
+        "explain": "'researchers increasingly view handedness as a normal variation in how the human brain develops'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Roughly ten per cent of people are left-handed, a proportion that has stayed **(24)** over time. Hand preference appears before birth, and although genes influence it, studies of identical twins show they do not explain everything. In one-on-one sports, left-handers may benefit from being **(25)** opponents. In everyday life, however, they often deal with **(26)** caused by products designed for the right-handed majority.",
+      "options": [
+       {
+        "key": "A",
+        "text": "steady"
+       },
+       {
+        "key": "B",
+        "text": "unfamiliar"
+       },
+       {
+        "key": "C",
+        "text": "inconveniences"
+       },
+       {
+        "key": "D",
+        "text": "wealthy"
+       },
+       {
+        "key": "E",
+        "text": "growing"
+       },
+       {
+        "key": "F",
+        "text": "familiar"
+       },
+       {
+        "key": "G",
+        "text": "injuries"
+       },
+       {
+        "key": "H",
+        "text": "popular"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph A: 'remained remarkably steady across cultures and throughout recorded history'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph D: 'the angles and timing feel unfamiliar'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph F refers to 'these small daily inconveniences' caused by right-handed products."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Why we buy what we don't need: the design of modern supermarkets",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Most shoppers believe that when they walk into a supermarket with a short list, they are firmly in control of what ends up in their basket. Yet retail researchers have long understood that the layout of a grocery store is rarely accidental. Every corridor, shelf height and background song is carefully planned to slow people down, guide their eyes and encourage extra purchases that were never on their list."
+     },
+     {
+      "label": "",
+      "text": "The journey usually begins just inside the entrance. Supermarkets rarely place essential goods immediately by the front door; instead, they create what designers call a 'decompression zone' where shoppers step out of the busy street, pick up a trolley and adjust their pace. Almost always, the first section beyond this zone displays fresh flowers, fruit and vegetables. In my view, placing bright colours and pleasant smells here is a clever psychological trick: seeing healthy, fresh produce puts shoppers in a positive mood and makes them feel less guilty about buying treats later on."
+     },
+     {
+      "label": "",
+      "text": "Where everyday staples are stored matters just as much. Milk, bread and eggs — the items people pop in to buy most often — are almost universally placed at the very back or along the far side wall. This forces customers to walk past rows of snacks, biscuits and bottled drinks just to collect the basics. As the British retail analyst Paco Underhill famously observed in his studies of shopper behaviour, the more time people spend walking through a store, the more unplanned items they are likely to pick up."
+     },
+     {
+      "label": "",
+      "text": "Shelf height is another quiet persuader. Products placed at adult eye level tend to sell far better than identical alternatives sitting near the floor or above head height. Manufacturers frequently pay supermarkets extra fees to secure these prime middle shelves for their most profitable brands. Lower down, at a child's eye level, stores often arrange sugary cereals and brightly wrapped sweets, where young passengers in shopping trolleys can easily spot them and ask their parents to put them in the basket."
+     },
+     {
+      "label": "",
+      "text": "Even sound and trolley size play a subtle role. Experiments conducted by psychologist Ronald Milliman showed that when supermarkets played slow background music, shoppers moved more calmly through the aisles and spent significantly more money than when fast music was playing. Similarly, larger trolleys quietly invite people to fill the extra space; a trolley that is only a quarter full somehow looks incomplete. Meanwhile, the final chance to tempt waiting customers comes right at the checkout queue, where small, low-cost items such as chocolate bars, batteries and magazines stand within easy reach."
+     },
+     {
+      "label": "",
+      "text": "Of course, none of these techniques actually force anyone to buy a product they do not want, and supermarkets are simply responding to commercial pressure to run profitably. Still, I believe that being aware of how stores are built helps shoppers make calmer, more sensible choices. Writing a clear list before leaving home, avoiding shopping when hungry and remembering to check the bottom shelves for better-value brands are simple habits that protect both our budgets and our kitchen cupboards from unnecessary extras."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The arrangement of items in a supermarket is carefully planned rather than accidental.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'the layout of a grocery store is rarely accidental. Every corridor, shelf height and background song is carefully planned'."
+       },
+       {
+        "n": 28,
+        "q": "Placing fresh produce near the entrance may reduce shoppers' guilt about buying treats later.",
+        "answer": "YES",
+        "explain": "Paragraph 2: 'puts shoppers in a positive mood and makes them feel less guilty about buying treats later on'."
+       },
+       {
+        "n": 29,
+        "q": "Most shoppers prefer buying fruit and vegetables from small local markets.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses supermarket displays of fruit and vegetables, never shoppers' preferences for local markets."
+       },
+       {
+        "n": 30,
+        "q": "Supermarket design techniques force customers to buy goods against their will.",
+        "answer": "NO",
+        "explain": "Paragraph 6 states clearly: 'none of these techniques actually force anyone to buy a product they do not want'."
+       },
+       {
+        "n": 31,
+        "q": "Checking lower shelves can help customers find better-value products.",
+        "answer": "YES",
+        "explain": "Paragraph 6 recommends 'remembering to check the bottom shelves for better-value brands'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct supermarket feature or researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "decompression zone"
+       },
+       {
+        "key": "B",
+        "text": "Paco Underhill"
+       },
+       {
+        "key": "C",
+        "text": "adult eye-level shelves"
+       },
+       {
+        "key": "D",
+        "text": "Ronald Milliman"
+       },
+       {
+        "key": "E",
+        "text": "checkout queue"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "found that slow background music encouraged customers to spend more",
+        "answer": "D",
+        "explain": "Paragraph 5: 'Ronald Milliman showed that when supermarkets played slow background music, shoppers… spent significantly more money'."
+       },
+       {
+        "n": 33,
+        "q": "gives shoppers space to slow down after entering from the street",
+        "answer": "A",
+        "explain": "Paragraph 2: 'a \"decompression zone\" where shoppers step out of the busy street, pick up a trolley and adjust their pace'."
+       },
+       {
+        "n": 34,
+        "q": "often paid for by manufacturers wanting higher sales for profitable brands",
+        "answer": "C",
+        "explain": "Paragraph 4: 'Manufacturers frequently pay supermarkets extra fees to secure these prime middle shelves'."
+       },
+       {
+        "n": 35,
+        "q": "linked longer walking time in stores with more unplanned purchases",
+        "answer": "B",
+        "explain": "Paragraph 3: 'Paco Underhill famously observed… the more time people spend walking through a store, the more unplanned items they are likely to pick up'."
+       },
+       {
+        "n": 36,
+        "q": "targets waiting customers with inexpensive items within easy reach",
+        "answer": "E",
+        "explain": "Paragraph 5: 'right at the checkout queue, where small, low-cost items… stand within easy reach'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why are milk, bread and eggs usually placed at the back of a supermarket?",
+        "options": [
+         "They need to be stored close to delivery doors.",
+         "So shoppers must walk past other products to reach them.",
+         "To keep them further away from the entrance music.",
+         "Because they take up more space than snacks."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 3: 'This forces customers to walk past rows of snacks, biscuits and bottled drinks just to collect the basics.'"
+       },
+       {
+        "n": 38,
+        "q": "According to paragraph 4, sugary cereals are often placed on lower shelves because",
+        "options": [
+         "they are heavier than healthy cereals.",
+         "supermarkets want to hide them from adults.",
+         "those shelves are cheaper for companies to rent.",
+         "children sitting in trolleys can notice them easily."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4: 'at a child's eye level… young passengers in shopping trolleys can easily spot them'."
+       },
+       {
+        "n": 39,
+        "q": "What does the writer say about larger shopping trolleys?",
+        "options": [
+         "They make a small number of items look incomplete.",
+         "They stop customers from walking too fast.",
+         "They are mainly used by shoppers with lists.",
+         "They help parents control their children."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5: 'larger trolleys quietly invite people to fill the extra space; a trolley that is only a quarter full somehow looks incomplete.'"
+       },
+       {
+        "n": 40,
+        "q": "Which is the best title for the passage?",
+        "options": [
+         "The rise of online grocery shopping",
+         "Why supermarkets are closing in city centres",
+         "How store layout shapes what we buy",
+         "A history of food advertising"
+        ],
+        "answer": "C",
+        "explain": "The passage explores how supermarket design, placement, music and trolleys influence shopping behaviour."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of adults in four age groups who took part in regular community volunteering in one region in 2015 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Regular community volunteering by age group (%), 2015 vs 2025",
+     "unit": "%",
+     "labels": [
+      "18–29",
+      "30–44",
+      "45–59",
+      "60+"
+     ],
+     "series": [
+      {
+       "name": "2015",
+       "values": [
+        14,
+        18,
+        25,
+        32
+       ]
+      },
+      {
+       "name": "2025",
+       "values": [
+        24,
+        21,
+        23,
+        36
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the task prompt.",
+      "vi": "Mở bài: diễn đạt lại đề bài."
+     },
+     {
+      "en": "Overview: 60+ had the highest rate in both years; 18–29 rose most sharply; middle age groups changed slightly.",
+      "vi": "Tổng quan: nhóm 60+ cao nhất cả hai năm; nhóm 18–29 tăng mạnh nhất; hai nhóm tuổi giữa thay đổi ít."
+     },
+     {
+      "en": "Body 1: report 18–29 and 60+ (the biggest increases).",
+      "vi": "Thân bài 1: số liệu nhóm 18–29 và 60+ (hai nhóm tăng rõ nhất)."
+     },
+     {
+      "en": "Body 2: report 30–44 and 45–59 (small rise vs slight drop and rank change).",
+      "vi": "Thân bài 2: số liệu nhóm 30–44 và 45–59 (tăng nhẹ so với giảm nhẹ và thay đổi thứ hạng)."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of adults across four age groups who volunteered regularly in their local community in a single region in 2015 and 2025.\n\nOverall, people aged 60 and over had the highest volunteering rates in both years, while participation among the youngest group increased the most sharply. By contrast, volunteering levels among the two middle age groups showed relatively small changes.\n\nIn 2015, the 18–29 group recorded the lowest figure, at 14%. Over the following ten years, however, this figure rose substantially by 10 percentage points to reach 24%, overtaking both the 30–44 and 45–59 groups. Similarly, adults aged 60 and over saw a steady increase from 32% in 2015 to 36% in 2025, extending their lead at the top of the chart.\n\nLooking at the middle age groups, volunteering among 30–44-year-olds rose slightly from 18% to 21%. Conversely, the rate for those aged 45–59 edged down from 25% to 23%. As a result, by 2025 this group was no longer the second most active, falling just behind the youngest adults.",
+    "notes": {
+     "en": "Clear overview highlighting main contrasts without listing every figure; accurate reporting of percentages and percentage-point increase (*10 percentage points, overtaking*); clear grouping of trends; about 181 words.",
+     "vi": "Đoạn tổng quan rõ ràng, nêu bật sự tương phản chính mà không liệt kê mọi con số; báo cáo số liệu phần trăm và mức tăng điểm phần trăm chính xác (*10 percentage points, overtaking*); nhóm xu hướng mạch lạc; khoảng 181 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some students choose to take a year off between finishing school and starting university, either to work or to travel. Do the advantages of taking a gap year outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the situation and state your clear position (advantages outweigh disadvantages if well planned).",
+      "vi": "Mở bài: diễn đạt lại tình huống và nêu lập trường rõ (lợi ích lớn hơn bất lợi nếu có kế hoạch tốt)."
+     },
+     {
+      "en": "Body 1: disadvantages — losing study habits, drifting without a plan, cost of travelling.",
+      "vi": "Thân bài 1: bất lợi — mất thói quen học tập, thiếu định hướng, chi phí đi lại cao."
+     },
+     {
+      "en": "Body 2: advantages — career clarity, money awareness, maturity and independence at university.",
+      "vi": "Thân bài 2: lợi ích — rõ định hướng nghề nghiệp, hiểu giá trị tiền bạc, trưởng thành và tự lập hơn ở đại học."
+     },
+     {
+      "en": "Conclusion: summarise both sides and restate why planned gap years are beneficial.",
+      "vi": "Kết bài: tóm lại hai mặt và khẳng định lại lý do một năm nghỉ có kế hoạch mang lại nhiều lợi ích."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "Between leaving secondary school and beginning university, an increasing number of students decide to take a gap year to work, volunteer or travel. Although delaying higher education carries certain risks, I believe that the advantages of a well-planned gap year generally outweigh the disadvantages.\n\nAdmittedly, there are some valid concerns about taking a year out. Some students lose their academic routine and find it difficult to return to regular reading, writing and exam preparation once their break ends. Others, particularly those who do not have a clear plan, may waste several months doing low-paid casual jobs that teach them little, or simply staying at home. In addition, spending a year travelling can be expensive, which means that the opportunity is not equally available to young people from lower-income families.\n\nHowever, when a gap year is used purposefully, the benefits can be significant. Working full time helps teenagers understand the value of money and often encourages them to choose a university course more carefully, since they gain a clearer idea of what different careers involve. Travelling or volunteering in a new community also builds independence, confidence and communication skills that are rarely developed inside a classroom. As a result, university lecturers often report that gap-year students are more mature, better organised and more motivated than classmates who enter directly from school.\n\nIn conclusion, while a poorly organised break can cause students to lose momentum or waste money, these problems are largely avoidable with sensible planning. For young people who set clear goals, such as saving for tuition, gaining work experience or contributing to a community project, the personal growth and direction gained during a gap year clearly outweigh the drawbacks.",
+    "notes": {
+     "en": "Directly answers the 'outweigh' question with a consistent stance; well-developed arguments with concrete examples; natural linking (*Admittedly, However, As a result*); clear academic vocabulary (*academic routine, purposefully, momentum*); about 284 words.",
+     "vi": "Trả lời trực tiếp câu hỏi 'outweigh' với lập trường nhất quán; lập luận chặt chẽ kèm ví dụ cụ thể; từ nối tự nhiên (*Admittedly, However, As a result*); từ vựng học thuật rõ ràng (*academic routine, purposefully, momentum*); khoảng 284 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Where is your hometown?",
+      "model": "I'm from a medium-sized coastal city in central Vietnam. It's much quieter than Hanoi or Ho Chi Minh City, and I really like how easy it is to reach the beach in ten minutes."
+     },
+     {
+      "q": "What do you like most about your neighbourhood?",
+      "model": "Probably the atmosphere in the evenings. There's a small night market and a wide pavement along the river where families walk and chat, so it always feels friendly and safe."
+     },
+     {
+      "q": "Do you enjoy cooking?",
+      "model": "Yes, quite a bit, especially on weekends when I'm not rushed. I'm definitely not an expert chef, but I like making simple Vietnamese dishes like stir-fried vegetables or noodle soup for my roommates."
+     },
+     {
+      "q": "What kind of food do you usually eat during the week?",
+      "model": "During the week I keep things quick and practical. I usually have rice with some protein and soup for lunch and dinner, because it's cheap, healthy and easy to prepare between classes."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a local park or green space that you enjoy visiting.",
+     "points": [
+      "where this park is",
+      "what it looks like",
+      "what people usually do there"
+     ],
+     "final": "and explain why you enjoy going there.",
+     "model": "I'd like to talk about a riverside park about a fifteen-minute walk from my apartment. It's not enormous, but it stretches along the water for nearly two kilometres, so it feels quite spacious.\n\nWhat makes it nice is the mix of trees and open grass. There are shaded paths lined with tall flame trees, a few benches facing the river, and a small pond filled with lotus flowers in summer. In the late afternoon, it gets really lively. Older people gather in groups to do tai chi or play chess, parents bring their children to ride bicycles, and students like me go there to jog or sit on the grass with a drink.\n\nThe main reason I enjoy visiting it is that it helps me switch off after a busy day staring at my laptop. Even twenty minutes walking by the water in the cool evening air makes me feel much calmer and gives me more energy for studying the next morning. It's also completely free, which is a big plus as a student."
+    },
+    "questions": [
+     {
+      "q": "Do you think there are enough parks in your city?",
+      "model": "Honestly, I think newer districts could use a few more. The older centre has lovely tree-lined spaces, but new apartment areas often seem to forget about green space."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why are green spaces important in modern cities?",
+      "model": "First, they give residents somewhere to exercise and relax outdoors, which is great for both physical and mental health. Beyond that, trees and grass actually improve air quality and keep streets noticeably cooler during hot summers, so parks aren't just a luxury — they're a practical part of city design."
+     },
+     {
+      "q": "Should cities spend more money on parks or on building new housing?",
+      "model": "That's a tough balance because housing is obviously urgent when populations grow. Still, I think cities should try not to treat them as opposites. Even small pocket parks, rooftop gardens or planting more trees along pavements can bring nature into busy neighbourhoods without taking up huge plots of land."
+     },
+     {
+      "q": "Have people's outdoor habits changed compared to the past?",
+      "model": "Yes, I'd say so. Decades ago children spent most of their free time playing outside in the street or in local fields, whereas now smartphones and video games keep many people indoors. At the same time, though, jogging, cycling clubs and outdoor fitness classes seem much more popular among young adults than they used to be."
+     }
+    ]
+   }
+  ]
+ }
+}
