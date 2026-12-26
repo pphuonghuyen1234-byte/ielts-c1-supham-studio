@@ -1,0 +1,1527 @@
+{
+ "id": "cam-full-12",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 12",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Designing a sensory garden (Questions 1–2)",
+    "context": "You hear two landscape designers talking about a sensory garden they created for a hospital.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I walked through the hospital courtyard yesterday and saw patients actually sitting beside the lavender beds. It's a relief to see it used."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "It is, though I have to admit the raised planters caused us no end of trouble during construction. The drainage pipes didn't match the old site drawings."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Yes, that held things up for weeks. Still, my one real disappointment is the water feature. We chose it for the gentle sound, yet the pump is loud enough to drown out conversation on a quiet afternoon."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "You're right there. At least the textured stone paths worked out — wheelchair users told the staff they feel safe on them, and the herbs along the edge are thriving."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What aspect of the completed garden is the woman dissatisfied with?",
+        "options": [
+         "the delay in building the raised planters",
+         "the noise produced by the water feature",
+         "the position of the stone paths"
+        ],
+        "answer": "B",
+        "explain": "She says 'my one real disappointment is the water feature… the pump is loud enough to drown out conversation'."
+       },
+       {
+        "n": 2,
+        "q": "Both speakers agree that the garden",
+        "options": [
+         "is fulfilling its purpose for visitors.",
+         "cost more than originally planned.",
+         "requires less maintenance than expected."
+        ],
+        "answer": "A",
+        "explain": "The woman says 'It's a relief to see it used' and the man agrees ('It is'), noting that wheelchair users feel safe and the herbs are thriving."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Working as a court interpreter (Questions 3–4)",
+    "context": "You hear part of an interview with a woman who works as a court interpreter.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "People often imagine court interpreting is all about knowing obscure legal terms. Is that the hardest part?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "You certainly have to master the legal vocabulary, or you won't last a day. But honestly, what catches most newcomers off guard is the emotional neutrality required. You might hear deeply distressing testimony and you have to reproduce not just the words, but the speaker's hesitation or anger, without showing any personal reaction of your own."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "And do judges give you time to check anything you're unsure of?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Usually, yes, if you ask politely. What I find trickier is when witnesses use regional idioms or speak over each other. You can't tidy up someone's grammar or make them sound more polite than they were — the court needs an exact mirror, flaws and all."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 3,
+        "q": "According to the woman, what surprises new court interpreters most?",
+        "options": [
+         "the speed at which legal hearings move",
+         "the complexity of specialised legal terms",
+         "the need to stay emotionally detached while conveying tone"
+        ],
+        "answer": "C",
+        "explain": "She says 'what catches most newcomers off guard is the emotional neutrality required' while reproducing hesitation or anger without personal reaction."
+       },
+       {
+        "n": 4,
+        "q": "Why does she compare an interpreter to an 'exact mirror'?",
+        "options": [
+         "Interpreters must not improve or alter a speaker's language.",
+         "Interpreters should dress and behave like legal officials.",
+         "Interpreters have to repeat every statement twice."
+        ],
+        "answer": "A",
+        "explain": "She explains that 'You can't tidy up someone's grammar or make them sound more polite than they were'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Producing radio dramas (Questions 5–6)",
+    "context": "You hear a producer talking about directing drama for radio.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "When I moved from television to radio drama, colleagues warned me I'd miss the visual side — the cameras, the lighting, the costumes. In fact, working purely with sound has been extraordinarily liberating. On television, if a scene is set in a crowded train station, you have to hire fifty extras and close a platform. On radio, two actors, a handful of footsteps and a distant whistle put an entire station inside the listener's head. Of course, there's a catch: if a listener can't tell which character just entered the room, the scene collapses, so every pause and sound cue has to earn its place."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 5,
+        "q": "How does the producer feel about leaving television for radio?",
+        "options": [
+         "He misses working with large crews.",
+         "He finds the lack of visuals creatively freeing.",
+         "He regrets having a smaller production budget."
+        ],
+        "answer": "B",
+        "explain": "He says 'working purely with sound has been extraordinarily liberating', contrasting it with what colleagues warned him."
+       },
+       {
+        "n": 6,
+        "q": "What difficulty does he mention about radio drama?",
+        "options": [
+         "Listeners can easily become confused about who is speaking.",
+         "Actors struggle to perform without costumes.",
+         "Sound effects often distract from the dialogue."
+        ],
+        "answer": "A",
+        "explain": "He notes that 'if a listener can't tell which character just entered the room, the scene collapses'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Monitoring migrating dragonflies (Questions 7–14)",
+    "context": "You hear an entomologist called Dr Thomas Lind talking about studying migrating dragonflies.",
+    "script": [
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "Most people think of dragonflies as local insects hovering over a garden pond for a single summer. Yet certain species are extraordinary long-distance travellers. The globe skimmer, for example, completes multi-generational journeys that stretch across four continents every year."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "A dragonfly weighs less than a paperclip, so you might wonder how it manages ocean crossings. Rather than flying continuously by muscle power, these insects conserve energy by rising into the sky and gliding on warm air currents high above the ground."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "For decades, studying their routes was pure guesswork. Today, however, we attach microscopic transmitters to the largest individuals and combine that data with readings from specialised radar to map their altitude and speed."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "One of the most striking discoveries involves the Indian Ocean. Dragonflies crossing between India and East Africa appear to time their departure to coincide with the arrival of monsoon rains, which fill the temporary freshwater pools they need to lay eggs."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "Because no single insect lives long enough to make the whole round trip, we cannot simply tag one and wait for it to return. Instead, we carry out chemical analysis on tiny fragments of wing tissue, which reveals the mineral signature of the water where that dragonfly originally hatched."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "Technology alone isn't enough, though. Our global sightings database relies heavily on citizen scientists — thousands of amateur naturalists who upload dated photographs and coordinates from parks and coastlines."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "Migration also brings unexpected hazards. Dragonflies that continue travelling after sunset can become fatally disoriented by light pollution radiating from bright coastal cities and offshore platforms."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m2",
+      "text": "If there is one message I always share with planners and conservationists, it is that safeguarding these astonishing travellers depends above all on protecting wetland habitats, where their aquatic larvae spend up to ninety per cent of their lives."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "The globe skimmer dragonfly travels across ________ during its yearly migration.",
+        "answer": [
+         "four continents"
+        ],
+        "explain": "'stretch across four continents every year'."
+       },
+       {
+        "n": 8,
+        "q": "To save energy over long distances, migrating dragonflies glide on warm ________.",
+        "answer": [
+         "air currents"
+        ],
+        "explain": "'gliding on warm air currents high above the ground'."
+       },
+       {
+        "n": 9,
+        "q": "Researchers track the height and speed of dragonflies using small transmitters and ________.",
+        "answer": [
+         "specialised radar",
+         "radar"
+        ],
+        "explain": "'combine that data with readings from specialised radar'."
+       },
+       {
+        "n": 10,
+        "q": "Dragonflies crossing the Indian Ocean time their journeys with the arrival of ________.",
+        "answer": [
+         "monsoon rains"
+        ],
+        "explain": "'coincide with the arrival of monsoon rains'."
+       },
+       {
+        "n": 11,
+        "q": "Scientists discover where a dragonfly hatched by conducting ________ on wing tissue.",
+        "answer": [
+         "chemical analysis"
+        ],
+        "explain": "'carry out chemical analysis on tiny fragments of wing tissue'."
+       },
+       {
+        "n": 12,
+        "q": "The project's global database receives large numbers of photographs from ________.",
+        "answer": [
+         "citizen scientists"
+        ],
+        "explain": "'relies heavily on citizen scientists'."
+       },
+       {
+        "n": 13,
+        "q": "Dragonflies flying after dark are frequently confused by ________ near coastlines.",
+        "answer": [
+         "light pollution"
+        ],
+        "explain": "'disoriented by light pollution radiating from bright coastal cities'."
+       },
+       {
+        "n": 14,
+        "q": "According to Thomas, conserving migrating dragonflies depends mainly on protecting ________.",
+        "answer": [
+         "wetland habitats"
+        ],
+        "explain": "'depends above all on protecting wetland habitats'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Training search-and-rescue dogs (Questions 15–20)",
+    "context": "You hear an interview with Hannah Reed, who trains dogs for mountain search-and-rescue teams.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Hannah, when people see a rescue dog locating someone buried in snow, they assume the dog must be exceptionally obedient. Is obedience the main quality you look for?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Actually, extreme obedience can be a drawback. On a mountainside, the dog can smell things we can't, so it has to be confident enough to ignore a handler's guess and follow its own nose. What we look for first is an almost obsessive desire to play with a toy. If a dog will search tirelessly through thick undergrowth just for five seconds with a rubber ball, we can turn that drive into life-saving work."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "How long does the training take before a dog joins a real call-out?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Usually around two years, and the dog is never the only one learning. Handlers spend just as long studying wind patterns, because scent behaves like smoke — it pools in hollows and rises up warm slopes. Many failures happen not because the dog missed a scent, but because the handler walked on the wrong side of a ridge."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Are certain breeds noticeably better suited to the work?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Collies and retrievers are common, mainly because they're athletic and handle cold weather well. That said, we've had brilliant mixed-breed dogs from shelters. Size matters more than pedigree — a dog needs enough stamina for a six-hour climb, yet still be light enough for a handler to lift over a fence or carry out if it injures a paw."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What happens when a search ends without finding anyone, or when conditions are extreme?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Dogs get discouraged just like people do. If a search lasts hours with no reward, a dog's concentration starts to dip. So at the end of a fruitless real search, we often quietly hide a teammate behind a rock and let the dog 'find' them, get their ball and finish on a high."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "And what do you find hardest about the job yourself?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Waiting for the phone to ring is fine; you get used to odd hours. What drains me is retiring a dog at eight or nine years old. They're still eager to jump into the van every morning, and explaining to an animal that its working days are over is impossible."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "When selecting a future rescue dog, Hannah prioritises",
+        "options": [
+         "strict obedience to every command.",
+         "calmness around strangers.",
+         "previous experience in cold climates.",
+         "intense enthusiasm for chasing a toy."
+        ],
+        "answer": "D",
+        "explain": "She says 'What we look for first is an almost obsessive desire to play with a toy' and warns that extreme obedience can be a drawback."
+       },
+       {
+        "n": 16,
+        "q": "Why must handlers study wind patterns during training?",
+        "options": [
+         "to predict sudden storms on mountains",
+         "to prevent dogs from losing their balance",
+         "to understand how human scent travels across terrain",
+         "to keep the team warm during long searches"
+        ],
+        "answer": "C",
+        "explain": "She explains that 'scent behaves like smoke — it pools in hollows and rises up warm slopes', so handler positioning matters."
+       },
+       {
+        "n": 17,
+        "q": "What does Hannah say about choosing particular dog breeds?",
+        "options": [
+         "Physical build and endurance are more important than breed.",
+         "Mixed-breed dogs rarely pass the final assessment.",
+         "Heavier dogs cope better with steep climbs.",
+         "Purebred collies have the strongest sense of smell."
+        ],
+        "answer": "A",
+        "explain": "She says 'Size matters more than pedigree', noting the balance between stamina and being light enough to lift."
+       },
+       {
+        "n": 18,
+        "q": "Why do teams sometimes stage a mock find at the end of a real search?",
+        "options": [
+         "to test whether a younger dog is ready to qualify",
+         "to keep the dog motivated after an unsuccessful search",
+         "to demonstrate techniques to new volunteers",
+         "to check if the wind direction has changed"
+        ],
+        "answer": "B",
+        "explain": "She says 'Dogs get discouraged just like people do… we quietly hide a teammate… and finish on a high'."
+       },
+       {
+        "n": 19,
+        "q": "How does Hannah feel about working unpredictable hours?",
+        "options": [
+         "It puts strain on her family life.",
+         "It makes training sessions harder to schedule.",
+         "She has adapted to it without difficulty.",
+         "She wishes call-outs were shared among more teams."
+        ],
+        "answer": "C",
+        "explain": "She remarks 'Waiting for the phone to ring is fine; you get used to odd hours.'"
+       },
+       {
+        "n": 20,
+        "q": "What does Hannah find most difficult emotionally in her role?",
+        "options": [
+         "telling families when a search has failed",
+         "ending a veteran dog's active service",
+         "working in severe winter weather",
+         "rejecting puppies that lack the right temperament"
+        ],
+        "answer": "B",
+        "explain": "'What drains me is retiring a dog at eight or nine years old… explaining to an animal that its working days are over is impossible.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Volunteering at a heritage railway (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about volunteering at a restored steam railway.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "m1",
+      "text": "I'd spent thirty years sitting behind a desk in an insurance office, and when I retired I worried I'd turn into a sofa ornament. Seeing an advert for platform assistants at the local steam line gave me the push I needed. Everyone assumes I joined out of nostalgia for old trains, though honestly I knew nothing about engines. What shocked me was the sheer physical effort of shifting heavy coal sacks in January — my back ached for a month before I built up the strength."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "f2",
+      "text": "My grandfather was a stationmaster, so I grew up hearing stories about signal boxes and brass levers, and I always promised myself I'd help keep that history alive one day. I train as a ticket inspector now. The hardest adjustment has been dealing with visitors who treat volunteers like paid theme-park staff and get snappy when a century-old locomotive runs ten minutes late. You have to bite your tongue and stay cheerful."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "m2",
+      "text": "I moved to the valley last autumn knowing scarcely a soul, and my neighbour suggested I come down to the railway workshop on Saturdays. I've ended up painting carriage doors, which suits me down to the ground. The only snag is how early the rosters start — getting out of bed at five-thirty on a frosty morning to light the shed stove takes serious willpower, even when you love the company."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "f1",
+      "text": "I'm studying mechanical engineering at university, and a tutor told me there's no better place to see how nineteenth-century valves and boilers actually behave under pressure than a heritage line. She wasn't wrong — it's far better than any textbook. Still, I'd expected to spend my weekends learning technical skills straight away, whereas I spent the first six months cleaning soot out of fireboxes before anyone trusted me near a wrench."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "m1",
+      "text": "I'd always been a keen photographer of old railways, and when the society appealed for people to help run the station café and bookshop, I felt guilty just standing on the bridge taking pictures without giving anything back. I enjoy the regulars, though I hadn't bargained for all the safety paperwork and food-hygiene forms we have to complete. There are days when it feels like we run on regulations rather than steam."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for starting to volunteer.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to support a project they already benefited from"
+       },
+       {
+        "key": "B",
+        "text": "to gain practical experience for their studies"
+       },
+       {
+        "key": "C",
+        "text": "to stay active after finishing full-time work"
+       },
+       {
+        "key": "D",
+        "text": "to honour a family connection with railways"
+       },
+       {
+        "key": "E",
+        "text": "to build a social circle in a new area"
+       },
+       {
+        "key": "F",
+        "text": "to pass on professional driving skills"
+       },
+       {
+        "key": "G",
+        "text": "to relieve stress from an office job"
+       },
+       {
+        "key": "H",
+        "text": "to earn a discount on family travel"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'when I retired I worried I'd turn into a sofa ornament… gave me the push I needed'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "D",
+        "explain": "'My grandfather was a stationmaster… promised myself I'd help keep that history alive'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "E",
+        "explain": "'moved to the valley… knowing scarcely a soul' and joined on a neighbour's suggestion."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "Studying mechanical engineering and wanted to see boilers and valves in practice."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'felt guilty just standing on the bridge taking pictures without giving anything back'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker found most challenging or frustrating.",
+      "options": [
+       {
+        "key": "A",
+        "text": "the amount of administrative procedures"
+       },
+       {
+        "key": "B",
+        "text": "having to do menial tasks before technical work"
+       },
+       {
+        "key": "C",
+        "text": "the demanding physical nature of the work"
+       },
+       {
+        "key": "D",
+        "text": "disagreements among senior volunteers"
+       },
+       {
+        "key": "E",
+        "text": "impatient attitudes from some members of the public"
+       },
+       {
+        "key": "F",
+        "text": "the cost of travelling to the station"
+       },
+       {
+        "key": "G",
+        "text": "the very early start times"
+       },
+       {
+        "key": "H",
+        "text": "a shortage of proper restoration tools"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'the sheer physical effort of shifting heavy coal sacks… my back ached for a month'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "E",
+        "explain": "'visitors who treat volunteers like paid theme-park staff and get snappy'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "G",
+        "explain": "'getting out of bed at five-thirty on a frosty morning… takes serious willpower'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "'spent the first six months cleaning soot out of fireboxes before anyone trusted me near a wrench'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'hadn't bargained for all the safety paperwork and food-hygiene forms'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The quiet power of daydreaming",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Most of us were scolded at school for staring out of the window when we should have been paying attention. For generations, mind-wandering was (1) ________ as a harmless flaw at best and a sign of laziness at worst. Yet over the past two decades, neuroscientists have radically revised that view. Brain-imaging studies reveal that when we stop concentrating on an external task, a whole network of regions springs into (2) ________, linking memories, emotions and plans for the future."
+     },
+     {
+      "label": "",
+      "text": "Far from being wasted time, gentle daydreaming appears to (3) ________ creative problem-solving. In one well-known experiment, participants who were given a mildly boring task between brainstorming sessions consistently (4) ________ up with more original ideas than those who worked straight through or rested without distraction. Letting the mind drift seems to allow distant concepts to bump into one another without the strict (5) ________ of conscious logic."
+     },
+     {
+      "label": "",
+      "text": "Of course, not all daydreaming is beneficial. When our thoughts get stuck in repetitive loops of worry, mind-wandering can leave us feeling anxious and (6) ________. The crucial difference (7) ________ in whether we are drifting playfully or ruminating on past mistakes. In a world where every spare second on a train or in a queue is filled by checking a smartphone, psychologists warn that we may be depriving ourselves of the unstructured mental space that insight (8) ________ upon."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "dismissed",
+         "rejected",
+         "abandoned",
+         "neglected"
+        ],
+        "answer": "A",
+        "explain": "*be dismissed as* something = be regarded as unimportant or unworthy of serious consideration."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "motion",
+         "force",
+         "action",
+         "effect"
+        ],
+        "answer": "C",
+        "explain": "Fixed idiom: *spring into action* = suddenly become active."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "assist",
+         "foster",
+         "advance",
+         "raise"
+        ],
+        "answer": "B",
+        "explain": "*foster* collocates naturally with abstract nouns like *creativity* and *creative problem-solving* (meaning encourage the development of)."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "turned",
+         "brought",
+         "kept",
+         "came"
+        ],
+        "answer": "D",
+        "explain": "Phrasal verb: *come up with* ideas = think of or produce ideas."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "supervision",
+         "command",
+         "direction",
+         "guidance"
+        ],
+        "answer": "A",
+        "explain": "*under the strict supervision of* = being closely monitored and restricted by."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "drained",
+         "emptied",
+         "consumed",
+         "spent"
+        ],
+        "answer": "A",
+        "explain": "*feel drained* = feel exhausted of emotional or mental energy."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "stays",
+         "stands",
+         "lies",
+         "sits"
+        ],
+        "answer": "C",
+        "explain": "Collocation: *the difference lies in* + noun clause."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "leans",
+         "depends",
+         "rests",
+         "hinges"
+        ],
+        "answer": "B",
+        "explain": "*depend upon* = require in order to exist or succeed; *hinge upon* is used for uncertain outcomes, whereas here it is a general condition (*space that insight depends upon*)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Why bridges sometimes sway",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When London's Millennium Footbridge opened in June 2000, thousands of pedestrians poured onto it to admire the view of St Paul's Cathedral. Within minutes, (9) ________, people noticed something unsettling: the sleek steel deck had begun to wobble sideways. Engineers closed the bridge two days later to investigate (10) ________ had gone wrong."
+     },
+     {
+      "label": "",
+      "text": "The explanation turned (11) ________ to be a fascinating example of feedback between human behaviour and physics. Every footbridge has a natural frequency at (12) ________ it sways slightly when pushed. When the first crowd crossed, a tiny sideways movement caused a few walkers to adjust their balance (13) ________ stepping in time with the sway. That small adjustment pushed the bridge a little harder, prompting even more pedestrians to fall into step. In less than a minute, hundreds of people were unintentionally marching in unison, amplifying a harmless vibration (14) ________ a dramatic wobble."
+     },
+     {
+      "label": "",
+      "text": "Once the cause was understood, the solution was straightforward: engineers fitted dozens of shock absorbers underneath the deck to absorb sideways energy. Today, no major footbridge is built (15) ________ first modelling how crowds move. What looked like an embarrassment actually taught civil engineering a lesson that has made modern bridges safer (16) ________ ever."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "however",
+         "though"
+        ],
+        "explain": "Contrastive adverbial between commas (*Within minutes, however/though, …*)."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "what"
+        ],
+        "explain": "Nominal relative pronoun: *investigate what had gone wrong*."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "out"
+        ],
+        "explain": "Phrasal verb: *turn out to be*."
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "which"
+        ],
+        "explain": "Relative pronoun after preposition *at*: *a natural frequency at which it sways*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "by"
+        ],
+        "explain": "*by + -ing* expresses means/method: *adjust their balance by stepping in time*."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "into"
+        ],
+        "explain": "*amplify X into Y* (change/escalate into a dramatic wobble)."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "without"
+        ],
+        "explain": "*no bridge is built without first modelling…*."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "than"
+        ],
+        "explain": "Comparative structure: *safer than ever*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Lichens as environmental detectives",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Growing silently on gravestones, tree bark and bare mountain rock, lichens look so unassuming that most hikers walk straight past them. Yet these crusty patches are (17) ________ (REMARK) organisms. Rather than being a single plant, every lichen is a close (18) ________ (PARTNER) between a fungus and an alga or bacterium, each supplying nutrients vital to the other's (19) ________ (SURVIVE) in harsh environments."
+     },
+     {
+      "label": "",
+      "text": "What makes lichens especially valuable to ecologists is their extreme (20) ________ (SENSITIVE) to air quality. Because they have no roots, they absorb water and minerals directly from rain and mist across their entire surface. Consequently, they also soak up airborne (21) ________ (POLLUTE) such as sulphur dioxide and heavy metals. Where industrial emissions are high, delicate bushy lichens die out first; their total (22) ________ (ABSENT) from city parks is a clear warning sign."
+     },
+     {
+      "label": "",
+      "text": "By mapping which species grow on local trees, scientists gain a (23) ________ (RELY) picture of long-term air purity without installing costly electronic sensors. As a result, lichen surveys have become an (24) ________ (EXPENSIVE) and surprisingly accurate way for communities to monitor environmental recovery."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "REMARK",
+        "answer": [
+         "remarkable"
+        ],
+        "explain": "Adjective before noun: *remarkable organisms*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "PARTNER",
+        "answer": [
+         "partnership"
+        ],
+        "explain": "Abstract noun after *a close*: *a close partnership*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "SURVIVE",
+        "answer": [
+         "survival"
+        ],
+        "explain": "Noun after possessive *other's*: *the other's survival*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "SENSITIVE",
+        "answer": [
+         "sensitivity"
+        ],
+        "explain": "Noun after *extreme*: *extreme sensitivity to*."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "POLLUTE",
+        "answer": [
+         "pollutants"
+        ],
+        "explain": "Plural countable noun before examples (*such as sulphur dioxide and heavy metals*): *airborne pollutants*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "ABSENT",
+        "answer": [
+         "absence"
+        ],
+        "explain": "Noun after *their total*: *their total absence from city parks*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "RELY",
+        "answer": [
+         "reliable"
+        ],
+        "explain": "Adjective before *picture*: *a reliable picture*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "EXPENSIVE",
+        "answer": [
+         "inexpensive"
+        ],
+        "explain": "Negative prefix required by context (*without installing costly electronic sensors*): *an inexpensive and surprisingly accurate way*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Rewriting sentences (Questions 25–30)",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "It was unnecessary for you to bring a printed copy of the ticket.",
+        "key": "NEED",
+        "second": "You ________ a printed copy of the ticket.",
+        "answer": [
+         "need not have brought"
+        ],
+        "explain": "*need not have + past participle* expresses an unnecessary action that was nevertheless carried out (4 words)."
+       },
+       {
+        "n": 26,
+        "first": "People think that the manuscript was lost during the fire of 1890.",
+        "key": "THOUGHT",
+        "second": "The manuscript ________ during the fire of 1890.",
+        "answer": [
+         "is thought to have been lost"
+        ],
+        "explain": "Passive reporting structure with perfect passive infinitive: *is thought to have been lost* (6 words)."
+       },
+       {
+        "n": 27,
+        "first": "Nobody could understand why the manager resigned so suddenly.",
+        "key": "MYSTERY",
+        "second": "The manager's sudden resignation ________ to everyone.",
+        "answer": [
+         "was a complete mystery",
+         "remained a complete mystery",
+         "was a mystery"
+        ],
+        "explain": "Fixed phrase *be / remain a (complete) mystery to someone* (3–4 words)."
+       },
+       {
+        "n": 28,
+        "first": "Clara's parents wouldn't let her go camping with her friends.",
+        "key": "PREVENTED",
+        "second": "Clara's parents ________ camping with her friends.",
+        "answer": [
+         "prevented her from going"
+        ],
+        "explain": "Verb pattern: *prevent somebody from doing something* (4 words)."
+       },
+       {
+        "n": 29,
+        "first": "As soon as the museum opened, visitors rushed to see the new exhibition.",
+        "key": "HAD",
+        "second": "Hardly ________ when visitors rushed to see the new exhibition.",
+        "answer": [
+         "had the museum opened"
+        ],
+        "explain": "Negative inversion: *Hardly + had + subject + past participle + when…* (4 words)."
+       },
+       {
+        "n": 30,
+        "first": "I'd prefer you not to mention this plan to anyone else.",
+        "key": "RATHER",
+        "second": "I ________ mention this plan to anyone else.",
+        "answer": [
+         "would rather you did not",
+         "would rather you didn't"
+        ],
+        "explain": "*would rather + subject + past simple* to express a preference about someone else's action (5 words)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · A season at a tidal observatory",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "At the end of a narrow stone jetty in northern Brittany stands a white concrete tower no wider than a garden shed. To passing holidaymakers it looks like an abandoned lighthouse, yet for six months last year it was my workplace. Inside, bolted to a granite pillar sunk deep into the seabed, sits a nineteenth-century tide gauge whose brass pens still trace every rise and fall of the Atlantic onto a rotating drum of paper."
+     },
+     {
+      "label": "",
+      "text": "My task, funded by a coastal heritage grant, was to digitise forty years of paper rolls stored in the basement while keeping the mechanical gauge running alongside the modern electronic sensors mounted outside. On my first morning I expected quiet monotony. Instead, I found a stubborn piece of machinery that demanded constant negotiation. Sea salt crept into the gears, winter storms rattled the shutters, and the ink froze on two mornings in January."
+     },
+     {
+      "label": "",
+      "text": "Visitors often asked why anyone bothered maintaining a clockwork instrument when satellites can measure sea level to the millimetre from orbit. The chief oceanographer, who visited once a month, gave a concise reply: satellites fail, software formats become unreadable, and calibration drifts. A mechanical float rising inside a stilling well measures water the same way in 2025 as it did in 1885. Without those continuous paper curves, climate scientists trying to separate a genuine long-term rise in sea level from decades of natural tidal variation would be working partly in the dark."
+     },
+     {
+      "label": "",
+      "text": "Working through the archive felt oddly intimate. Every roll carried handwritten notes in the margin by previous keepers: 'severe gale, float jammed', 'spring tide flooded lower steps', 'pelican seen on breakwater'. Reading them, I began to notice how calm the entries were, even during storms that must have shaken the tower to its foundations. These were people who treated catastrophe as an administrative detail — something to be recorded legibly before the ink ran out."
+     },
+     {
+      "label": "",
+      "text": "By May, my own handwriting had started to resemble theirs: concise, dated to the minute, stripped of adjectives. When my contract ended and I handed back the heavy brass key, I realised how rare it is in modern employment to feel part of a single unbroken sentence stretching back over a century. Most jobs ask you to invent something new every quarter; the tower simply asked me to keep the line continuous."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article by a researcher who spent six months working at a coastal tidal observatory. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the second paragraph, how did the reality of the job differ from the writer's expectations?",
+        "options": [
+         "The mechanical gauge required far more hands-on attention than expected.",
+         "The modern electronic sensors proved less reliable than the old equipment.",
+         "The basement archive contained fewer paper rolls than promised.",
+         "The isolation of the tower made the work feel endlessly dull."
+        ],
+        "answer": "A",
+        "explain": "She 'expected quiet monotony' but found 'a stubborn piece of machinery that demanded constant negotiation' due to salt, storms and freezing ink."
+       },
+       {
+        "n": 32,
+        "q": "According to the chief oceanographer, why is the nineteenth-century gauge still valuable today?",
+        "options": [
+         "It measures coastal tides more accurately than satellites.",
+         "It provides an unchanging historical baseline for climate data.",
+         "It costs less to repair than electronic sensors.",
+         "It warns local authorities earlier about winter storms."
+        ],
+        "answer": "B",
+        "explain": "It 'measures water the same way in 2025 as it did in 1885', helping scientists separate long-term sea-level rise from natural variation."
+       },
+       {
+        "n": 33,
+        "q": "What struck the writer most about the handwritten notes left by earlier keepers?",
+        "options": [
+         "how poetic their descriptions of the sea were",
+         "how often they complained about equipment failures",
+         "how matter-of-fact they remained even in extreme weather",
+         "how much wildlife had disappeared since the nineteenth century"
+        ],
+        "answer": "C",
+        "explain": "She noticed 'how calm the entries were, even during storms… people who treated catastrophe as an administrative detail'."
+       },
+       {
+        "n": 34,
+        "q": "What does the writer mean by saying her handwriting became 'stripped of adjectives' in the final paragraph?",
+        "options": [
+         "She had grown bored with writing daily reports.",
+         "She adopted the brief, factual style of the earlier keepers.",
+         "She was running out of space on the paper rolls.",
+         "She wanted to hide her feelings about leaving the tower."
+        ],
+        "answer": "B",
+        "explain": "'my own handwriting had started to resemble theirs: concise, dated to the minute, stripped of adjectives'."
+       },
+       {
+        "n": 35,
+        "q": "What did the writer value most about her time at the observatory?",
+        "options": [
+         "developing technical skills she could use in future jobs",
+         "contributing to a long-running, continuous record",
+         "proving that older technology outperforms modern systems",
+         "escaping the pressure of working with colleagues"
+        ],
+        "answer": "B",
+        "explain": "She valued feeling 'part of a single unbroken sentence stretching back over a century… simply asked me to keep the line continuous'."
+       },
+       {
+        "n": 36,
+        "q": "What is the main purpose of the article as a whole?",
+        "options": [
+         "to campaign for increased funding for coastal heritage sites",
+         "to explain the technical workings of mechanical tide gauges",
+         "to reflect on the quiet significance of maintaining a long-term record",
+         "to criticise society's over-reliance on satellite measurements"
+        ],
+        "answer": "C",
+        "explain": "The article blends personal experience, scientific rationale and reflection on continuity ('keep the line continuous')."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should artificial turf replace grass pitches?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Any sports council serious about widening participation should back third-generation artificial turf. Natural grass pitches in wet climates spend half the winter waterlogged or churned into mud, forcing youth matches to be cancelled week after week. An artificial surface can take forty hours of play a week in all seasons, which means more girls' teams, veterans' leagues and school clubs actually get onto a pitch. Concerns about plastic infill migrating into rivers are real, yet modern pitches with cork or coconut-fibre infill and perimeter filters largely solve that issue."
+     },
+     {
+      "label": "B",
+      "text": "Clubs are seduced by the promise of all-weather play, yet rarely calculate the full cost. Installing a synthetic pitch is hugely expensive, and after ten to twelve years the worn carpet has to be torn up and replaced, often creating a mountain of mixed plastic waste that few facilities can genuinely recycle. Worse, in hot summers artificial turf absorbs heat and radiates temperatures far above air temperature, making afternoon matches uncomfortable or unsafe. Upgrading drainage under existing grass fields achieves much greater reliability without turning playing fields into plastic carpets."
+     },
+     {
+      "label": "C",
+      "text": "As a physiotherapist working with amateur footballers, I see a clear pattern: players switching frequently between damp grass and springy synthetic surfaces suffer higher rates of ankle and knee strain. The problem is not simply the turf itself, but the mismatch in grip when boots designed for mud catch on artificial fibres. Artificial pitches undeniably expand access during winter months, and for urban schools with limited land they may be the only practical option. However, players deserve honest guidance on footwear and recovery rather than marketing claims that synthetic turf feels identical to grass."
+     },
+     {
+      "label": "D",
+      "text": "The environmental case against conventional synthetic turf is overwhelming. Even with improved containment, microplastics shed by worn blades and rubber crumb inevitably wash into local drainage systems, while the pitch itself seals soil that once supported insects and soaked up heavy rain. Proponents point to new plant-based infills as a clean fix, yet the underlying carpet and backing remain petrochemical plastics with a short working life. Before councils dig up another square metre of living turf, they should invest in modern hybrid drainage for natural grass."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which commentators discuss replacing natural grass sports pitches with artificial turf. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer shares Writer A's view that artificial turf increases opportunities for more groups to play sport?",
+        "answer": "C",
+        "explain": "A states artificial surfaces let more groups play; C agrees that 'Artificial pitches undeniably expand access during winter months'."
+       },
+       {
+        "n": 38,
+        "q": "Which writer agrees with Writer B that improving drainage on natural grass is a better alternative?",
+        "answer": "D",
+        "explain": "B recommends 'Upgrading drainage under existing grass fields'; D concludes councils 'should invest in modern hybrid drainage for natural grass'."
+       },
+       {
+        "n": 39,
+        "q": "Which writer disagrees with Writer A about whether natural infill materials solve the environmental drawbacks of synthetic pitches?",
+        "answer": "D",
+        "explain": "A claims cork or coconut-fibre infill largely solves pollution issues, whereas D explicitly rejects 'new plant-based infills as a clean fix' because the backing remains plastic."
+       },
+       {
+        "n": 40,
+        "q": "Which writer focuses on a physical health risk linked specifically to alternating between different playing surfaces?",
+        "answer": "C",
+        "explain": "C highlights 'higher rates of ankle and knee strain' when players switch frequently between damp grass and synthetic surfaces."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Learning to carve stone",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I signed up for a five-day stone-carving workshop in a converted quarry barn, I pictured myself politely tapping away with a tiny hammer while listening to birdsong. Within twenty minutes of picking up a steel mallet, my forearm was aching and dust coated my eyebrows."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "Our tutor, an architectural mason named Gareth, watched my tense grip and told me to put the heavy tools down. For the next hour he had us practise nothing but drawing straight parallel lines across scrap blocks with a flat chisel."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "Only on the second afternoon were we allowed to begin our chosen relief designs. I had sketched an ambitious curl of oak leaves, forgetting that every curve in stone has to be approached from the outside inward."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "At first I panicked, convinced I had ruined three days' work. Gareth picked up the broken fragment, turned it in his palm and calmly suggested turning the accident into a folded leaf tip."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "By Thursday, the rhythm of the barn had changed completely. The frantic tapping of the first morning had given way to a steady, unhurried cadence across six workbenches."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "My finished block still sits on the garden wall at home, slightly asymmetrical where that leaf gave way. Most visitors assume the irregularity was planned."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about learning to carve stone. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "It felt tedious at the time, like doing scales on a piano before learning a tune, yet by lunchtime my chisel had stopped skidding sideways and started biting cleanly into the limestone."
+       },
+       {
+        "key": "B",
+        "text": "I never correct them, partly out of pride, and partly because Gareth was right: the stone had taught me to work with what remained rather than mourning what I had lost."
+       },
+       {
+        "key": "C",
+        "text": "Limestone, I quickly discovered, does not yield smoothly to impatience. Strike it too timidly and the blade bounces off; strike it at the wrong angle and a chunk flakes away where you least want it."
+       },
+       {
+        "key": "D",
+        "text": "Sure enough, late on Wednesday afternoon, a single careless blow along a hidden fault line snapped the central stem clean off."
+       },
+       {
+        "key": "E",
+        "text": "Several participants had brought electric grinders from home, though Gareth banned them inside the workshop because of the fine silica dust."
+       },
+       {
+        "key": "F",
+        "text": "People had stopped checking their phones between cuts; when you are shaping something that took millions of years to form, rushing for a train feels faintly absurd."
+       },
+       {
+        "key": "G",
+        "text": "That remark shifted how I thought about the material. Unlike clay, you cannot stick a piece back on, so progress depends on adapting your plan to every surprise hidden inside the block."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "C",
+        "explain": "Explains why her arm was aching and introduces the behaviour of limestone before Gareth steps in."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "A",
+        "explain": "'It felt tedious at the time' refers to Gareth's one-hour exercise drawing straight parallel lines."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "D",
+        "explain": "Predicts and describes the accident ('snapped the central stem clean off') that leads directly to 'At first I panicked'."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "G",
+        "explain": "'That remark' refers to Gareth's suggestion about turning the accident into a folded leaf tip."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "F",
+        "explain": "Expands on the changed, unhurried atmosphere in the barn on Thursday."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "B",
+        "explain": "'I never correct them' refers back to 'Most visitors assume the irregularity was planned'. E is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five museum curators on their favourite objects",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "People walk straight past the glass case containing our eighteenth-century pocket sundial because it looks like an ordinary brass compass. Yet inside its lid is a tiny list of thirty European towns with their latitudes engraved by hand. When I examine it under magnification, I notice a spelling mistake in one town name that the maker hastily scratched out and corrected. That slip turns a spotless scientific instrument into something intensely human. School groups often expect museums to showcase royal treasures, so watching their faces light up when they realise a working traveller actually carried this through mud and rain never gets old."
+     },
+     {
+      "label": "B",
+      "text": "My favourite piece in our collection is a wooden loom shuttle worn smooth by decades of use in a nineteenth-century mill. When we first acquired it from a local family, it was listed simply as an agricultural tool, and it sat mislabelled in storage for fifteen years until a retired weaver spotted it during an open-day tour. What moves me most is the faint initials carved into the handle — probably by a teenager who spent twelve hours a day guiding thread across a noisy floor. Compared with grand paintings of factory owners, a scratched piece of boxwood tells a far truer story."
+     },
+     {
+      "label": "C",
+      "text": "At first glance, the Roman terracotta lamp on my desk looks completely unremarkable, the ancient equivalent of a cheap plastic torch. Thousands survive across Europe. What makes ours special is the thumbprint pressed accidentally into the wet clay near the spout before it was fired. Every curator talks about connecting visitors with the distant past, yet nothing bridges two thousand years quite like seeing the exact skin ridges of the person who shaped the clay. I keep meaning to write a longer caption for it, though I suspect over-explaining would spoil the quiet shock of noticing it for yourself."
+     },
+     {
+      "label": "D",
+      "text": "I have a soft spot for a battered tin biscuit box returned to us by a former railway clerk. During wartime blackouts, he used it to store station timetable amendments, spare pencil stubs and pressed wildflowers gathered beside the tracks. Honestly, I was initially reluctant to accept it because our display shelves were already overflowing with twentieth-century domestic items. My predecessor insisted, arguing that future historians would care as much about ordinary pocket clutter as official documents. Two exhibitions later, it consistently draws more handwritten comments in our visitor book than anything else in the gallery."
+     },
+     {
+      "label": "E",
+      "text": "For sheer craftsmanship, nothing beats our nineteenth-century shipwright's toolkit, still packed in its original oak chest. Every chisel and plane has been sharpened so many times that the steel blades are half their original length. Unlike fragile ceramics that we can never let the public touch, we commissioned replica handles for two of the planes so visitors can feel how heavy and balanced they are. Watching a carpenter pick one up and instantly recognise the grip of a fellow tradesperson bridges generations in a way no display label ever could."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read an article in which five museum curators describe their favourite object in their collections. For questions 47–56, choose from the curators (A–E). The curators may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Curator A"
+       },
+       {
+        "key": "B",
+        "text": "Curator B"
+       },
+       {
+        "key": "C",
+        "text": "Curator C"
+       },
+       {
+        "key": "D",
+        "text": "Curator D"
+       },
+       {
+        "key": "E",
+        "text": "Curator E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "admits having doubted the value of acquiring the object at first",
+        "answer": "D",
+        "explain": "'I was initially reluctant to accept it because our display shelves were already overflowing'."
+       },
+       {
+        "n": 48,
+        "q": "explains that an object's true identity was discovered by chance by an outsider",
+        "answer": "B",
+        "explain": "'sat mislabelled in storage for fifteen years until a retired weaver spotted it during an open-day tour'."
+       },
+       {
+        "n": 49,
+        "q": "deliberately avoids giving visitors too much written information about the piece",
+        "answer": "C",
+        "explain": "'I suspect over-explaining would spoil the quiet shock of noticing it for yourself'."
+       },
+       {
+        "n": 50,
+        "q": "found a way for visitors to experience the physical feel of the object",
+        "answer": "E",
+        "explain": "'commissioned replica handles for two of the planes so visitors can feel how heavy and balanced they are'."
+       },
+       {
+        "n": 51,
+        "q": "appreciates a visible mistake made by the person who created the object",
+        "answer": "A",
+        "explain": "'a spelling mistake in one town name that the maker hastily scratched out and corrected'."
+       },
+       {
+        "n": 52,
+        "q": "mentions that the item has attracted unexpectedly strong audience feedback",
+        "answer": "D",
+        "explain": "'consistently draws more handwritten comments in our visitor book than anything else in the gallery'."
+       },
+       {
+        "n": 53,
+        "q": "points out that the object represents a group often overlooked by grander artworks",
+        "answer": "B",
+        "explain": "'Compared with grand paintings of factory owners, a scratched piece of boxwood tells a far truer story.'"
+       },
+       {
+        "n": 54,
+        "q": "notes that signs of heavy wear demonstrate how long the items were used",
+        "answer": "E",
+        "explain": "'sharpened so many times that the steel blades are half their original length'."
+       },
+       {
+        "n": 55,
+        "q": "highlights an accidental mark left during the manufacturing process",
+        "answer": "C",
+        "explain": "'the thumbprint pressed accidentally into the wet clay near the spout before it was fired'."
+       },
+       {
+        "n": 56,
+        "q": "enjoys seeing younger visitors revise their expectations of what belongs in a museum",
+        "answer": "A",
+        "explain": "'School groups often expect museums to showcase royal treasures, so watching their faces light up… never gets old'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a seminar on ways in which cities could make public spaces safer and more welcoming after dark. You have made the notes below.\n\n**Ways cities could improve public spaces after dark:**\n- upgrading street and park lighting\n- extending evening public transport services\n- organising supervised community events\n\n*Some opinions expressed in the seminar:*\n'Brighter lights alone don't help if streets are completely deserted.'\n'Late buses are vital for shift workers and students.'\n'Cultural events bring a mix of ages onto the streets.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: why evening safety matters + state the two chosen methods.",
+      "vi": "Mở bài: vì sao sự an toàn vào buổi tối quan trọng + nêu hai biện pháp sẽ bàn."
+     },
+     {
+      "en": "Method 1 (lighting): clear visibility benefits, plus the limitation that empty streets still feel uneasy.",
+      "vi": "Biện pháp 1 (chiếu sáng): lợi ích về tầm nhìn, kèm hạn chế rằng đường vắng vẫn gây bất an."
+     },
+     {
+      "en": "Method 2 (evening public transport): keeps people moving safely, supports shift workers and social life.",
+      "vi": "Biện pháp 2 (giao thông công cộng buổi tối): giúp người dân di chuyển an toàn, hỗ trợ người làm ca và sinh hoạt tối."
+     },
+     {
+      "en": "Conclusion: compare effectiveness and justify why one has wider, lasting impact.",
+      "vi": "Kết luận: so sánh hiệu quả và lý giải vì sao một biện pháp có tác động rộng và bền vững hơn."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 4–5, Organisation 5, Language 5)",
+    "model": "In many cities, parks and squares that thrive during the day become intimidating once night falls. Two practical measures frequently proposed to reverse this pattern are upgrading street lighting and extending evening public transport.\n\nImproved lighting is often the first step local authorities consider, and its appeal is obvious. Warm, well-placed lamps eliminate dark corners around underpasses and bus stops, allowing pedestrians to spot hazards and feel more confident when walking alone. Nevertheless, visibility on its own has clear limits. A brightly lit square that remains completely deserted can still feel unsettling, and harsh floodlighting may even disturb nearby residents or nocturnal wildlife without drawing people outside.\n\nExtending evening public transport addresses the issue from a different angle by keeping streets naturally populated. When reliable buses and trams continue running past midnight, students, hospitality staff and older residents can travel without relying on expensive taxis or walking long distances through quiet neighbourhoods. Steady foot traffic around stations and main avenues creates informal surveillance, making public areas feel lively rather than empty.\n\nOn balance, expanding evening transport is the more effective measure of the two. While better lighting improves the physical environment, regular late services actively encourage ordinary citizens to remain part of city life after dark. Without people using the streets, even the brightest lamps can only achieve so much; paired with accessible transport, however, urban spaces become genuinely welcoming.",
+    "notes": {
+     "en": "Covers two methods clearly and argues which is more effective; incorporates seminar points in original wording (*informal surveillance*, *harsh floodlighting*, *relying on expensive taxis*); cohesive signposting (*Nevertheless, On balance*); 247 words.",
+     "vi": "Bàn rõ hai biện pháp và lập luận rõ biện pháp nào hiệu quả hơn; lồng ghép ý kiến từ buổi hội thảo bằng cách diễn đạt riêng (*informal surveillance*, *harsh floodlighting*, *relying on expensive taxis*); liên kết mạch lạc (*Nevertheless, On balance*); 247 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Report (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your university recently trialled a **campus bike-sharing scheme** for students and staff. The transport coordinator has asked you to write a **report** evaluating how well the scheme worked during its first term, identifying any problems users experienced and recommending practical improvements for next semester. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThe purpose of this report is to evaluate the campus bike-sharing scheme trialled during the autumn term, identify operational difficulties reported by users and recommend improvements before the programme expands.\n\n**Strengths of the trial**\nOverall, the scheme proved highly popular, particularly among students living in halls of residence twenty minutes from the main library. Users praised the simple mobile app and the fact that the first thirty minutes of every journey were free, which reduced crowding on morning campus shuttle buses.\n\n**Problems identified**\nDespite strong demand, two recurring issues undermined reliability. First, bicycles accumulated at downhill stops such as the sports complex, leaving uphill racks near lecture theatres empty before nine o'clock. Second, maintenance could not keep pace with heavy use: around a quarter of the fleet had minor faults, notably flat tyres and stiff brakes, yet there was no straightforward way to flag damaged bikes through the app.\n\n**Recommendations**\nTo resolve these weaknesses, I would make three recommendations:\n- Employ student assistants to redistribute bicycles from downhill racks to academic buildings twice daily.\n- Introduce a one-tap fault-reporting button in the app so broken bikes are locked out of service immediately.\n- Offer small credit rewards to riders who return bicycles to uphill stations.\n\n**Conclusion**\nImplementing these targeted measures would substantially improve reliability and ensure the scheme remains a practical alternative to motorised transport across campus.",
+    "notes": {
+     "en": "Clear report headings and bulleted recommendations; objective, formal register; directly addresses evaluation, problems and actionable solutions; 241 words.",
+     "vi": "Có tiêu đề báo cáo rõ ràng và phần đề xuất gạch đầu dòng mạch lạc; văn phong khách quan, trang trọng; giải quyết đủ các yêu cầu đánh giá, nêu vấn đề và đề xuất khả thi; 241 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "What part of your daily routine do you enjoy most, and why?",
+      "model": "Probably my early morning walk before classes start. The streets are still quiet, and having twenty minutes without looking at a screen helps me clear my head and plan the day properly."
+     },
+     {
+      "q": "Do you prefer getting news from articles, podcasts or video clips?",
+      "model": "I usually listen to a short news podcast while making breakfast, then read in-depth articles at the weekend. Audio is convenient for headlines, whereas written journalism gives me time to think critically about complex topics."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a potter shaping a bowl on a spinning wheel in a studio; (2) a carpenter repairing an antique wooden chair in a bright workshop; (3) a botanist carefully pressing dried leaves onto paper in a laboratory.",
+     "points": [
+      "Compare **two** of the activities.",
+      "What skills or qualities might each person need?",
+      "What satisfaction might they get from working with their hands?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "I'd like to compare the potter in the first picture and the carpenter in the second. Both of them are working directly with natural materials in quiet workshops, yet the nature of their tasks is quite different. The potter is creating something from scratch on a spinning wheel, which requires steady hands, intuition and rapid decisions before the clay dries out. In contrast, the carpenter is restoring an existing piece of furniture, so patience, precision and respect for the original craftsmanship would be essential. As for satisfaction, I imagine the potter enjoys watching a formless lump of clay turn into a functional object in minutes, whereas the carpenter takes pride in preserving something historical so it can last another generation."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these three activities would you find hardest to learn? Why?",
+      "model": "Definitely pottery. Once clay goes off-centre on a fast wheel, it collapses immediately, whereas with woodworking or pressing plants you can pause and think between steps."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways in which employers can encourage lifelong learning among staff.** Talk together about how effective each option might be: *funding external courses · pairing junior and senior staff as mentors · holding informal lunchtime talks · offering paid study leave · providing online course subscriptions*.",
+      "model": "Shall we begin with online subscriptions? They're relatively cheap for a company to provide, though in practice many employees never finish them because daily work takes priority. — True, which is why paid study leave makes such a difference: it shows the employer values learning enough to protect time for it. — Definitely. Mentoring pairs are great for practical workplace knowledge too, even if they don't lead to formal qualifications…"
+     },
+     {
+      "q": "Now you have a minute to decide **which two would benefit employees most in the long run**.",
+      "model": "I'd say paid study leave is essential, because without time, other resources go unused. — Agreed, and pairing that with funding external courses gives staff recognised skills they can carry throughout their careers."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Why do you think some adults feel hesitant about returning to formal education later in life?",
+      "model": "Partly it's practical — juggling family commitments and full-time work leaves very little spare energy. There's also a psychological barrier: adults often fear looking foolish alongside younger students who have recently left school and are used to taking exams."
+     },
+     {
+      "q": "Do you think practical skills learned on the job are valued as highly as university degrees?",
+      "model": "It depends heavily on the sector. In technology or skilled trades, employers increasingly care about what you can actually build or solve. In traditional professions, though, degrees still act as an initial filter, even when real competence comes mainly from experience."
+     }
+    ]
+   }
+  ]
+ }
+}

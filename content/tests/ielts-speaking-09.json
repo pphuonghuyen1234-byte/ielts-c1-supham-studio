@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-09",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 09",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you usually wear a wristwatch?",
+      "model": "Most days, yes, though it's more out of habit than necessity. I wear a simple analogue watch because it lets me check the time discreetly during meetings or lectures without pulling out my phone and getting distracted by notifications."
+     },
+     {
+      "q": "Are you generally good at managing your time?",
+      "model": "I'd like to think I'm reasonably organised, especially when I have tight deadlines. That said, I do have a tendency to underestimate how long everyday errands will take, so I've started building a fifteen-minute buffer into my schedule before important appointments."
+     },
+     {
+      "q": "Have you ever been late for an event that mattered to you?",
+      "model": "Unfortunately, yes—last winter I arrived twenty minutes late for a friend's graduation ceremony after a sudden downpour brought traffic to a standstill. I still caught the main part of the event, thankfully, though sneaking into the back row felt pretty embarrassing."
+     },
+     {
+      "q": "Did you collect anything when you were a child?",
+      "model": "I went through a brief phase of collecting colourful postage stamps from letters my relatives sent from abroad. What fascinated me most wasn't their monetary value, of course, but the miniature illustrations of distant landmarks and wildlife on each one."
+     },
+     {
+      "q": "Do you like keeping small souvenirs from places you visit?",
+      "model": "I do, although I try to be selective so my room doesn't fill up with clutter. Instead of buying generic keychains, I usually hold on to ticket stubs, postcards, or small locally made items that carry a specific memory of the trip."
+     },
+     {
+      "q": "Why do you think some people enjoy collecting old or unusual objects?",
+      "model": "For many collectors, it's a way of preserving a tangible link to the past or expressing a niche interest that sets them apart. Tracking down a rare item also involves a bit of detective work, which I imagine makes finding the next piece deeply satisfying."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a local festival or cultural celebration you attended.",
+     "points": [
+      "when and where it took place",
+      "what people did and what you saw there",
+      "who you went with"
+     ],
+     "final": "and explain how you felt about the experience.",
+     "model": "I'd like to describe a traditional autumn lantern festival I attended two years ago in a historic riverside town not far from my home. It takes place each year on the night of the full moon in September, when the old quarter closes to traffic and transforms into a pedestrian zone.\n\nI went with two close friends from university, and we arrived just before dusk so we could watch the streets light up gradually. Virtually every wooden shopfront had hung hand-painted silk lanterns outside, casting a warm amber glow over the cobblestones. Along the riverbank, local families were releasing tiny paper candle boats onto the water, while a group of folk musicians performed near a covered bridge. There were also dozens of pop-up stalls selling steamed rice cakes and herbal tea, which gave the whole evening a lively yet unhurried rhythm.\n\nWhat made the night truly memorable for me was the contrast between the festive energy and the quiet sense of tradition. Even though the alleys were packed with visitors, nobody seemed stressed or impatient; strangers were chatting easily and taking turns at the best viewpoints along the canal. Having only recently finished a gruelling set of exams, I felt a genuine sense of relief and connection to the community. It reminded me how rare it is nowadays to share an evening outdoors that isn't centred around screens or rushing from one place to another."
+    },
+    "questions": [
+     {
+      "q": "Would you recommend this celebration to visitors from other countries?",
+      "model": "Without hesitation, yes, provided they go with an open mind and don't mind walking through busy streets. Unlike events staged purely for tourists, it still feels rooted in everyday local life, so outsiders get an authentic glimpse into how neighbours gather and celebrate together."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do traditional festivals continue to play an important role in modern societies?",
+      "model": "I think they offer a sense of continuity in a world that often feels fast-paced and fragmented. When people take part in rituals that their grandparents also observed, it reinforces shared values and reminds communities where they come from. Beyond that, festivals create a sanctioned pause from work and study, giving extended families and neighbours an obvious reason to reconnect in person."
+     },
+     {
+      "q": "In what ways can tourism change the character of local cultural events?",
+      "model": "It tends to cut both ways. On the positive side, visitor spending can revive craftspeople's livelihoods and generate the funding needed to keep elaborate traditions alive. However, once an event becomes a major commercial attraction, organisers sometimes simplify or exaggerate customs to suit short-attention-span sightseeing schedules, which can gradually dilute the authentic meaning those practices originally held for residents."
+     },
+     {
+      "q": "Some people argue that younger generations are losing interest in traditional celebrations. Why might this be happening?",
+      "model": "There are probably two main factors at work. Firstly, many young people migrate to large cities for education or employment, separating them from the rural towns or tight-knit neighbourhoods where these celebrations are anchored. Secondly, traditional events often compete with an endless stream of digital entertainment and globalised trends that feel more immediate to teenagers. Still, whenever festivals adapt slightly—by involving local schools or letting young artists reinterpret folk music—participation usually rebounds."
+     },
+     {
+      "q": "Should governments fund cultural festivals, or should such events rely on private sponsorship?",
+      "model": "In my view, a modest level of public funding is worthwhile, because not every valuable tradition is commercially profitable. Smaller regional festivals, in particular, might vanish altogether if they had to attract corporate sponsors who naturally favour mass-market appeal. At the same time, public budgets are finite, so partnering with ethical private sponsors for logistics or staging can make sense, provided local cultural groups retain final control over the event's content."
+     }
+    ]
+   }
+  ]
+ }
+}
