@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-10",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 10",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What is your usual routine in the morning?",
+      "model": "I usually wake up at around six-thirty on weekdays so I don't have to rush. After washing my face and getting dressed, I make a quick breakfast, normally toast or noodles, and check my schedule before leaving the house."
+     },
+     {
+      "q": "Do you prefer mornings or evenings?",
+      "model": "Definitely mornings, because my mind feels much fresher after a good night's sleep. I find it much easier to concentrate on studying or finishing important tasks before midday, whereas by evening I'm usually quite tired."
+     },
+     {
+      "q": "Does your daily routine change much at the weekend?",
+      "model": "Yes, quite a lot. On Saturdays and Sundays I turn off my alarm and sleep in for an extra hour or two, and I usually spend more time relaxing with friends or catching up on household chores instead of following a strict timetable."
+     },
+     {
+      "q": "Do you enjoy taking photos?",
+      "model": "Yes, I really do, though I'm definitely not a professional photographer. I mostly take pictures with my phone when I visit somewhere new or spend time with family, because it's a nice way to keep those memories."
+     },
+     {
+      "q": "What kind of things do you like to take photos of?",
+      "model": "Mostly scenery and food, to be honest. If I see a bright sunset or a quiet street with interesting buildings, I like to capture it, and I also enjoy taking photos of colourful dishes whenever I try a new café."
+     },
+     {
+      "q": "Do you prefer to keep your photos on your phone or print them out?",
+      "model": "Most of the time I just keep them on my phone and back them up online, because it's convenient and doesn't take up any space. However, for special occasions like a family holiday or graduation, I still think printing a few out for an album feels much more meaningful."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a gift you gave to someone that made them happy.",
+     "points": [
+      "who you gave the gift to",
+      "what the gift was and why you chose it",
+      "when and how you gave it to them"
+     ],
+     "final": "and explain why you think it made them so happy.",
+     "model": "I'd like to talk about a birthday gift I gave to my younger sister about a year ago. At the time, she had just started her first year at university, so she was living away from home and feeling quite stressed about her new schedule.\n\nThe gift was a sturdy, waterproof backpack in her favourite dark green colour, along with a small handwritten card inside the front pocket. I chose it because I'd noticed her old bag was starting to tear at the straps, and she had to carry a heavy laptop and thick textbooks across campus every day. Instead of buying something decorative, I wanted to get her something practical that she could actually use every morning.\n\nI gave it to her on the evening of her birthday when our family met up for dinner at a local restaurant. Before we ordered dessert, I handed her a plain paper bag with the backpack inside. She seemed surprised at first because she didn't expect me to notice that her old bag was wearing out, and when she found the short note I'd written inside, she smiled straight away.\n\nI think it made her so happy mainly because it showed I had really been paying attention to her daily life. It wasn't an expensive luxury item, just something thoughtful and useful. Even now, whenever we video-call, she still tells me how comfortable it is to carry and how glad she is to have it on rainy days."
+    },
+    "questions": [
+     {
+      "q": "Do you usually spend a lot of time choosing gifts for friends and family?",
+      "model": "It depends on how close I am to the person. For close friends and family members, I like to think carefully for a few days beforehand so I can pick something personal, rather than buying something at the last minute."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "On what occasions do people usually give gifts in your country?",
+      "model": "There are quite a few traditional and modern occasions for giving presents. Birthdays and weddings are probably the most common times, especially among younger people, while major national holidays like Lunar New Year are important moments to bring small gifts such as fruit baskets or tea to older relatives. People also often buy gifts to celebrate achievements like graduating from university or moving into a new home."
+     },
+     {
+      "q": "Do you think expensive gifts are always better than simple or handmade ones?",
+      "model": "Not necessarily, though I understand why some people assume a higher price tag shows more respect. In reality, an expensive present can feel a bit impersonal if it doesn't match the person's taste, whereas a simple or handmade gift often takes more time and effort. For example, a home-baked cake or a framed photo from a shared trip can mean far more to a close friend than something bought quickly from a luxury shop."
+     },
+     {
+      "q": "Why do some people find it difficult to choose presents for others?",
+      "model": "I think the main reason is that nowadays many adults already buy whatever everyday items they need for themselves, so it's hard to think of something original. On top of that, people worry about picking the wrong size, style, or colour, especially if they don't know the recipient very well. That's probably why gift vouchers and cash have become so popular in recent years, even though they feel a little less personal."
+     },
+     {
+      "q": "How has online shopping changed the way people buy gifts?",
+      "model": "It has made gift-buying much faster and more convenient, particularly for people with busy schedules or friends who live in different cities. You can easily compare prices, read reviews, and have a present wrapped and delivered straight to someone's door. At the same time, though, shopping online can sometimes take away the fun of walking around stores to look for inspiration, and there's always a small risk that the item won't look as good in real life as it did in the photos."
+     }
+    ]
+   }
+  ]
+ }
+}

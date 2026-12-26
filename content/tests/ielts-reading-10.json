@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-10",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 10",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · A letter for a penny: the birth of the modern postal service",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In early nineteenth-century Britain, sending a letter was an expensive, slow and often confusing affair. There was no standard price: the charge depended on both the distance the letter travelled and the number of sheets of paper it contained, so even a single folded envelope could double the fee. Worse still, postage was almost always paid by the recipient rather than the sender. When a postman knocked at the door, the addressee had to find the coins before the letter would be handed over. For ordinary working families, a single letter from a distant relative could cost more than a day's wages. Some people responded with quiet ingenuity, placing coded marks or small scratches on the outside of a letter to pass along a simple message—such as confirming safe arrival—so that the recipient could inspect the outside, read the signal and politely refuse to accept or pay for the item."
+     },
+     {
+      "label": "",
+      "text": "The man who challenged this unwieldy system was Rowland Hill, a former schoolteacher and social reformer who had never been employed by the Post Office. In 1837, Hill published a short pamphlet titled Post Office Reform, in which he examined the service's own accounts with a mathematician's eye. What he noticed overturned conventional wisdom. The actual cost of carrying a letter along an existing mail-coach route from London to Edinburgh, he calculated, was tiny—a small fraction of a penny. Nearly all the expense came from handling each letter individually: calculating distance-based charges, keeping complex records, and waiting at doorsteps to collect cash from recipients."
+     },
+     {
+      "label": "",
+      "text": "Hill proposed a remarkably simple alternative. Every ordinary letter weighing under half an ounce should travel anywhere in the United Kingdom for a uniform rate of one penny, regardless of the distance between sender and destination. Just as importantly, postage would be paid in advance by the sender. To prove quickly that the fee had already been covered, Hill recommended printing pre-paid envelopes and small adhesive squares of printed paper that could be stuck onto the corner of any letter—what the world would soon call postage stamps."
+     },
+     {
+      "label": "",
+      "text": "At first, senior Post Office officials dismissed the plan as reckless. They warned that a sudden drop in prices would overwhelm sorting offices with mail and severely reduce government revenue. Several politicians also criticised the uniform rate as unfair, arguing that charging the same amount for a short trip across town and a journey of hundreds of miles made no practical sense. Outside Westminster, however, the idea caught fire. Merchants, bankers and ordinary citizens formed committees to campaign for reform, flooding Parliament with thousands of petitions demanding cheaper, simpler mail."
+     },
+     {
+      "label": "",
+      "text": "In January 1840, Parliament's decision took effect and the Uniform Penny Post was introduced across Britain. Four months later, in May 1840, the world's first adhesive postage stamp went on sale: the Penny Black, bearing a simple side profile of the young Queen Victoria. Officials had worried that widespread forgery might ruin the scheme, yet fraud proved far less serious than feared. A small number of dishonest users did try to wash off the red ink cancellation marks so they could reuse stamps, but the Post Office quickly responded in 1841 by switching to black cancellation ink and reprinting the stamp in reddish brown, creating the long-lived Penny Red."
+     },
+     {
+      "label": "",
+      "text": "The practical effects of the reform were immediate and dramatic. Within its first year, the number of letters delivered in Britain more than doubled, quickly compensating for the lower charge per item. Cheap, reliable mail allowed families separated by industrialisation and urban migration to stay in regular contact. Businesses began sending invoices, catalogues and orders across the country with confidence, boosting trade far beyond local markets. Historians also note an unexpected educational benefit: the new system actively encouraged literacy among working-class citizens, who suddenly had a clear, affordable reason to learn to read and write."
+     },
+     {
+      "label": "",
+      "text": "What began as a British experiment rapidly became a global standard. Over the next three decades, governments across Europe, North America and Asia introduced their own prepaid adhesive stamps and uniform domestic rates. In 1874, twenty-two nations signed a treaty in Bern establishing the organisation that soon became known as the Universal Postal Union. This agreement created a single framework for international mail, ending the need for complicated bilateral agreements between individual countries. More than a century before email, Hill's quiet insight—that simpler rules and lower prices could turn a luxury service into a shared public habit—transformed how human beings stay connected."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Before 1840, the person who sent a letter usually paid for its delivery.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: 'postage was almost always paid by the recipient rather than the sender.' (Trước năm 1840, người nhận thường phải trả tiền cước, không phải người gửi.)"
+       },
+       {
+        "n": 2,
+        "q": "Some people avoided paying postage by using coded marks on the outside of a letter.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: people placed 'coded marks or small scratches on the outside of a letter to pass along a simple message… so that the recipient could inspect the outside, read the signal and politely refuse to accept or pay for the item.'"
+       },
+       {
+        "n": 3,
+        "q": "Rowland Hill had previously been employed by the Post Office before writing Post Office Reform.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 explicitly states that Hill was 'a former schoolteacher and social reformer who had never been employed by the Post Office.'"
+       },
+       {
+        "n": 4,
+        "q": "Hill argued that collecting payment at the doorstep was more costly than carrying the letter along a route.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'The actual cost of carrying a letter along an existing mail-coach route… was tiny' while 'nearly all the expense came from handling each letter individually… and waiting at doorsteps to collect cash'."
+       },
+       {
+        "n": 5,
+        "q": "Every merchant in London supported Hill's proposals immediately.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 4 notes that 'Merchants, bankers and ordinary citizens formed committees to campaign for reform', but does not claim that every merchant in London backed the plan immediately."
+       },
+       {
+        "n": 6,
+        "q": "The introduction of the Penny Red was linked to efforts to stop people reusing stamps.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5: dishonest users washed off red cancellation ink to reuse stamps, so the Post Office switched to black ink and reprinted the stamp in reddish brown, 'creating the long-lived Penny Red.'"
+       },
+       {
+        "n": 7,
+        "q": "Early stamp collectors preferred the Penny Black to the Penny Red.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage never mentions stamp collectors or their preferences between the two stamps."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Before 1840, the price of a letter depended on distance and the number of ________ it contained.",
+        "answer": [
+         "sheets"
+        ],
+        "explain": "Paragraph 1: 'the charge depended on both the distance the letter travelled and the number of sheets of paper it contained'."
+       },
+       {
+        "n": 9,
+        "q": "Hill proposed a uniform one-penny fee for letters weighing less than half an ________.",
+        "answer": [
+         "ounce"
+        ],
+        "explain": "Paragraph 3: 'Every ordinary letter weighing under half an ounce should travel anywhere in the United Kingdom for a uniform rate of one penny'."
+       },
+       {
+        "n": 10,
+        "q": "Advance payment was shown using small ________ squares of printed paper.",
+        "answer": [
+         "adhesive"
+        ],
+        "explain": "Paragraph 3: 'small adhesive squares of printed paper that could be stuck onto the corner of any letter'."
+       },
+       {
+        "n": 11,
+        "q": "Supporters pressed Parliament for change by sending large numbers of ________.",
+        "answer": [
+         "petitions"
+        ],
+        "explain": "Paragraph 4: 'flooding Parliament with thousands of petitions demanding cheaper, simpler mail'."
+       },
+       {
+        "n": 12,
+        "q": "Affordable mail encouraged ________ among working-class people because they had a reason to read and write.",
+        "answer": [
+         "literacy"
+        ],
+        "explain": "Paragraph 6: 'the new system actively encouraged literacy among working-class citizens'."
+       },
+       {
+        "n": 13,
+        "q": "The Universal Postal Union removed the need for complex ________ agreements between nations.",
+        "answer": [
+         "bilateral"
+        ],
+        "explain": "Paragraph 7: 'ending the need for complicated bilateral agreements between individual countries'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Reading tree rings: what timber reveals about past climates",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Look closely at the sawn stump of a pine or oak from a temperate forest and you will see a pattern of concentric circles. Each circle marks a single year of the tree's life. In spring, when moisture is abundant and daylight lengthens, the tree grows rapidly, producing wide, pale-coloured wood known as earlywood. Later in the summer, as growth slows, it adds a thinner, denser and darker band called latewood. When winter arrives, growth halts entirely until the following spring. Together, one light band and one dark band form a single annual ring. Counting these rings to find a tree's age has been familiar to foresters for centuries, yet the real scientific value lies in the fact that the rings are rarely the same width."
+     },
+     {
+      "label": "B",
+      "text": "In a mild, wet growing season, a tree puts on a generous layer of wood, creating a wide ring. During a harsh drought or an unusually cold summer, growth stalls and the ring is narrow. The systematic study of these variations is called dendrochronology. It was pioneered in the early twentieth century by an American astronomer, A. E. Douglass, who was not originally interested in trees for their own sake. Douglass hoped that ancient trunks in the American Southwest might preserve long-term evidence of changes in solar activity. Instead, he made an equally useful discovery: trees living across the same region share a remarkably consistent sequence of thick and thin rings, acting like a natural barcode written by regional weather."
+     },
+     {
+      "label": "C",
+      "text": "Even the oldest living trees, such as the bristlecone pines of California, reach only a few thousand years in age. To see much further back into history, researchers must extend the timeline beyond any single tree's lifetime. They do this through cross-dating: overlapping the ring pattern from the inner part of a living tree with the outer rings of a dead log, a buried stump or a wooden beam salvaged from an old building. By locking together matching sequences of dry and wet years like pieces of a puzzle, scientists have built continuous master chronologies stretching back more than ten thousand years in parts of North America and Europe."
+     },
+     {
+      "label": "D",
+      "text": "Because every individual calendar year leaves its own distinctive pattern across a region, dendrochronology has become indispensable to archaeologists and art historians. A wooden beam recovered from the roof of a medieval cathedral, or an oak panel used as the backing for a Renaissance oil painting, can be compared directly against a master chronology. If the outermost ring beneath the original bark is still intact, experts can pinpoint the exact year—and sometimes even the season—in which the tree was felled. Even when carpenters have trimmed away the outer layers, scientists can still establish the earliest possible date after which the object could have been created."
+     },
+     {
+      "label": "E",
+      "text": "Climatologists value tree rings just as highly. Instrument-based weather records rarely reach back more than two centuries, and satellite observations cover only the last few decades. Trees bridge this enormous gap by serving as reliable natural archives of past rainfall and temperature. Using ring samples collected across Europe and Asia, researchers have verified severe multi-year droughts that coincided with failed harvests, widespread migration and political instability. Such evidence gives historians a clearer picture of the environmental pressures that shaped earlier civilisations."
+     },
+     {
+      "label": "F",
+      "text": "Weather is not the only story hidden inside wood. Non-climatic disturbances leave lasting marks as well. A passing wildfire may burn one side of a trunk without killing the tree, leaving a dark crescent-shaped scar inside the ring for that year; by mapping these marks across old forests, ecologists can calculate how frequently fires once swept through a landscape. Outbreaks of leaf-eating insects produce clusters of unusually thin rings for several consecutive years. In industrial regions, chemical analysis of individual rings has even traced rising concentrations of heavy metals during eras of intense coal burning and smelting, followed by measurable declines after clean-air laws were introduced."
+     },
+     {
+      "label": "G",
+      "text": "Despite their precision, tree rings should never be read uncritically. A tree rooted on a thin, rocky slope reacts sharply to a shortage of rain, whereas a tree of the same species growing beside a permanent stream may show almost no narrowing during the very same drought. Competition from taller neighbours, shallow soils and past logging can all distort annual growth. Furthermore, many tropical trees grow in warm environments without a sharp winter stop, so they often fail to produce clear annual rings altogether. For these reasons, modern dendrochronologists sample dozens of carefully chosen sites and combine ring data with lake sediments, cave formations and ice cores before drawing firm conclusions about the past."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Putting exact dates on historic buildings and artworks"
+       },
+       {
+        "key": "ii",
+        "text": "Using tree rings to predict future earthquakes"
+       },
+       {
+        "key": "iii",
+        "text": "Filling the gap left by short written records"
+       },
+       {
+        "key": "iv",
+        "text": "Why ring evidence must be interpreted with care"
+       },
+       {
+        "key": "v",
+        "text": "How individual rings are formed each year"
+       },
+       {
+        "key": "vi",
+        "text": "The fastest-growing timber species in tropical forests"
+       },
+       {
+        "key": "vii",
+        "text": "Stretching timelines far beyond a single tree's life"
+       },
+       {
+        "key": "viii",
+        "text": "Other events and human impacts trapped in wood"
+       },
+       {
+        "key": "ix",
+        "text": "An astronomer's unexpected discovery of a shared pattern"
+       },
+       {
+        "key": "x",
+        "text": "How modern satellites replace traditional fieldwork"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "v",
+        "explain": "Paragraph A explains how earlywood (spring), latewood (summer) and the winter halt together create one annual ring."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ix",
+        "explain": "Paragraph B introduces astronomer A. E. Douglass, who searched for solar clues but discovered a shared regional sequence of thick and thin rings."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "explain": "Paragraph C describes cross-dating living trees, dead logs and old beams to build chronologies stretching over ten thousand years."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "i",
+        "explain": "Paragraph D explains how master chronologies allow experts to date medieval cathedral beams and Renaissance painting panels."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "iii",
+        "explain": "Paragraph E notes that instrument weather records rarely reach back over two centuries and shows how tree rings fill this gap."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "viii",
+        "explain": "Paragraph F describes non-climatic marks such as wildfire scars, insect outbreaks and heavy metals from coal burning."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "iv",
+        "explain": "Paragraph G warns that rings 'should never be read uncritically' because local conditions, competition and tropical climates can distort them."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did A. E. Douglass originally begin studying ancient tree rings?",
+        "options": [
+         "To estimate the age of commercial forests in North America.",
+         "To look for evidence of patterns in solar activity.",
+         "To compare growth rates of trees in dry and wet regions.",
+         "To determine when medieval cathedrals were constructed."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B: 'Douglass hoped that ancient trunks in the American Southwest might preserve long-term evidence of changes in solar activity.'"
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph D, what is required to identify the exact year a wooden object's tree was cut down?",
+        "options": [
+         "It must come from a species living longer than a thousand years.",
+         "It must be compared with ice cores from the same region.",
+         "It must show dark scars caused by past wildfires.",
+         "The outer edge containing the bark must remain undamaged."
+        ],
+        "answer": "D",
+        "explain": "Paragraph D: 'If the outermost ring beneath the original bark is still intact, experts can pinpoint the exact year—and sometimes even the season—in which the tree was felled.'"
+       },
+       {
+        "n": 23,
+        "q": "Why does the writer mention trees growing beside a stream in paragraph G?",
+        "options": [
+         "To show that local conditions can reduce how clearly rings reflect drought.",
+         "To explain why tropical trees rarely form clear annual rings.",
+         "To illustrate how competition slows down tree growth in wet soil.",
+         "To prove that rocky slopes preserve timber longer than riverbanks."
+        ],
+        "answer": "A",
+        "explain": "Paragraph G contrasts a rocky slope with a tree beside a permanent stream, which 'may show almost no narrowing during the very same drought.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "The scientific study of tree rings, known as **(24)**, relies on matching ring sequences from living trees, dead logs and historic timber to build long timelines. Beyond rainfall and temperature, individual rings can retain a dark **(25)** left by past wildfires, or show chemical traces of heavy metals from coal burning. Because some trees do not clearly reflect regional climate, researchers combine ring data with lake sediments, cave formations and ice **(26)**.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "dendrochronology"
+        ],
+        "explain": "Paragraph B: 'The systematic study of these variations is called dendrochronology.'"
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "scar"
+        ],
+        "explain": "Paragraph F: 'leaving a dark crescent-shaped scar inside the ring for that year'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "cores"
+        ],
+        "explain": "Paragraph G: 'combine ring data with lake sediments, cave formations and ice cores'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · First impressions in sound: what we hear in a stranger's voice",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Answer a phone call from an unfamiliar number, or press play on a podcast hosted by someone you have never met, and something remarkable happens inside your head. Within a fraction of a second—often before you have even processed the literal meaning of the words—you begin assembling a detailed portrait of the speaker. They sound friendly or guarded, anxious or assured, trustworthy or slightly evasive. I am not convinced that this instant habit is merely a harmless quirk of human curiosity. Rather, it reveals how heavily our social judgements rely on fleeting acoustic cues that we rarely pause to examine."
+     },
+     {
+      "label": "",
+      "text": "Psychological research confirms just how little audio is required to trigger these evaluations. In a widely cited study conducted by Phil McAleer and colleagues at the University of Glasgow, listeners heard short recordings of strangers uttering nothing more than the single word 'hello'. Although each clip lasted less than half a second, participants confidently rated the speakers on traits such as trustworthiness, warmth and dominance. Strikingly, different listeners tended to agree closely with one another about which voices sounded reliable or commanding. Yet shared agreement is not the same thing as accuracy—a vital distinction that everyday confidence easily obscures. Hearing ten people describe a stranger as 'honest' tells us plenty about shared social expectations, and very little about how the speaker actually behaves."
+     },
+     {
+      "label": "",
+      "text": "What features of a voice drive these rapid impressions? Pitch is one of the most influential. Lower-pitched voices are widely perceived as more authoritative or dominant, a preference so strong that mock-voting experiments routinely find participants favouring lower-voiced candidates regardless of the policies being described. However, pitch never acts alone. Speech rate, vocal clarity, deliberate pauses and slight rises at the ends of phrases all interact to guide how listeners judge a speaker's mood and competence. Even brief physical states complicate the picture. Tiredness, mild illness or nervousness can tighten vocal muscles and alter pitch or pace, changes that listeners often misread as permanent characteristics of a person's personality rather than passing reactions to the moment."
+     },
+     {
+      "label": "",
+      "text": "The consequences reach well beyond casual chat. In telephone job interviews, remote meetings and customer service calls, voices are quietly weighed against unspoken standards. Speakers with unfamiliar regional or foreign accents frequently encounter a subtle scepticism that has nothing to do with their clarity of thought or professional expertise. Psycholinguists link this effect to 'processing fluency': when a listener's ear meets an unfamiliar accent, the brain expends a tiny amount of extra effort to decode the sounds. Unconsciously, that small friction can feel like doubt, reducing how credible the message seems. It is an uncomfortable reminder that what feels like a fair assessment of character is sometimes just the listener's own preference for what sounds familiar."
+     },
+     {
+      "label": "",
+      "text": "Naturally, people ask whether awareness alone can erase these biases. Some commentators optimistically suggest that simply briefing interviewers or committee members about vocal stereotypes will ensure fairer decisions. I doubt that awareness on its own is enough. Our auditory system evolved to respond instantly to sound—detecting warmth, tension or potential danger in real time—so vocal impressions form largely outside conscious control. Practical redesign tends to work far better than good intentions. Using structured interview questions paired with written scoring criteria, consulting written transcripts alongside recordings when appropriate, and assembling diverse evaluation panels whose members are accustomed to a variety of accents can all reduce the power of an unexamined first impression."
+     },
+     {
+      "label": "",
+      "text": "None of this is an argument for silencing the human voice. In a world saturated with flat text messages and cautious emails, spoken tone carries genuine emotional nuance—hesitation, relief, humour, quiet kindness—that written punctuation struggles to imitate. The mistake lies not in paying attention to how people speak, but in treating a swift acoustic reaction as a permanent truth about who they are. If we learn to regard a stranger's voice as an opening clue rather than a final verdict, we can keep the richness of human speech without letting our ears do all of our thinking for us."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "People generally need several full sentences before forming an impression of a stranger's voice.",
+        "answer": "NO",
+        "explain": "Paragraph 1 says we form an impression 'within a fraction of a second—often before you have even processed the literal meaning of the words', and paragraph 2 describes judgements from a single word ('hello')."
+       },
+       {
+        "n": 28,
+        "q": "When many listeners agree about a speaker's trustworthiness, their judgement is usually correct.",
+        "answer": "NO",
+        "explain": "Paragraph 2: 'Yet shared agreement is not the same thing as accuracy—a vital distinction that everyday confidence easily obscures.'"
+       },
+       {
+        "n": 29,
+        "q": "Voice coaching is now mandatory for most political candidates in Europe.",
+        "answer": "NOT GIVEN",
+        "explain": "The writer mentions mock-voting studies involving lower-voiced candidates, but never discusses voice coaching or European elections."
+       },
+       {
+        "n": 30,
+        "q": "Listeners sometimes confuse temporary vocal changes caused by nerves with fixed aspects of personality.",
+        "answer": "YES",
+        "explain": "Paragraph 3: 'Tiredness, mild illness or nervousness can tighten vocal muscles… changes that listeners often misread as permanent characteristics of a person's personality'."
+       },
+       {
+        "n": 31,
+        "q": "Simply warning interviewers about vocal bias is unlikely to prevent unfair judgements.",
+        "answer": "YES",
+        "explain": "Paragraph 5: 'I doubt that awareness on its own is enough.' (Chỉ nhắc nhở về định kiến giọng nói thôi thì khó mà đủ để tránh phán xét thiếu công bằng.)"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "give higher ratings to candidates whose voices are lower in pitch."
+       },
+       {
+        "key": "B",
+        "text": "misread temporary tiredness or nerves as a lasting character trait."
+       },
+       {
+        "key": "C",
+        "text": "doubt a speaker's reliability because an unfamiliar accent takes extra effort to decode."
+       },
+       {
+        "key": "D",
+        "text": "replace written interview scores with recorded audio assessments."
+       },
+       {
+        "key": "E",
+        "text": "remain largely accurate regardless of the speaker's cultural background."
+       },
+       {
+        "key": "F",
+        "text": "capture emotional nuances that written messages struggle to show."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Participants in mock-voting experiments tend to",
+        "answer": "A",
+        "explain": "Paragraph 3: 'mock-voting experiments routinely find participants favouring lower-voiced candidates regardless of the policies being described.'"
+       },
+       {
+        "n": 33,
+        "q": "Because of processing fluency, listeners may unconsciously",
+        "answer": "C",
+        "explain": "Paragraph 4: decoding an unfamiliar accent takes extra effort, and 'that small friction can feel like doubt, reducing how credible the message seems.'"
+       },
+       {
+        "n": 34,
+        "q": "When judging strangers rapidly, people frequently",
+        "answer": "B",
+        "explain": "Paragraph 3: tiredness, mild illness or nervousness alter the voice and are 'often misread as permanent characteristics of a person's personality'."
+       },
+       {
+        "n": 35,
+        "q": "Unlike plain text messages, spoken tone is able to",
+        "answer": "F",
+        "explain": "Paragraph 6: 'spoken tone carries genuine emotional nuance… that written punctuation struggles to imitate.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "Why does the writer describe the McAleer study in paragraph 2?",
+        "options": [
+         "To prove that listeners can accurately measure a stranger's honesty.",
+         "To show that vocal impressions depend on the speaker's topic.",
+         "To illustrate how quickly listeners form shared judgements from minimal speech.",
+         "To argue that the word 'hello' should be avoided in psychological tests."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 2 introduces the study to show 'just how little audio is required'—less than half a second—for listeners to agree closely on traits like trustworthiness."
+       },
+       {
+        "n": 37,
+        "q": "What does paragraph 3 suggest about the acoustic cues that influence impressions?",
+        "options": [
+         "Pitch interacts with several other features, such as speed, clarity and pauses.",
+         "Lower-pitched voices are consistently judged as less authoritative in politics.",
+         "Phrase endings have little effect on how competence is perceived.",
+         "Permanent personality traits cannot be altered by nervousness or tiredness."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: 'pitch never acts alone. Speech rate, vocal clarity, deliberate pauses and slight rises at the ends of phrases all interact to guide how listeners judge a speaker's mood and competence.'"
+       },
+       {
+        "n": 38,
+        "q": "According to paragraph 4, why do speakers with unfamiliar accents often face scepticism?",
+        "options": [
+         "Employers assume unfamiliar accents signal lower formal education.",
+         "Automated systems cannot transcribe regional accents accurately.",
+         "Call centre scripts prevent listeners from asking speakers to repeat themselves.",
+         "The small extra effort needed to process their speech creates unconscious doubt."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4 links scepticism to processing fluency: 'the brain expends a tiny amount of extra effort to decode the sounds. Unconsciously, that small friction can feel like doubt'."
+       },
+       {
+        "n": 39,
+        "q": "Which solution does the writer favour in paragraph 5 to reduce unfair vocal judgements?",
+        "options": [
+         "Training interviewers to ignore pitch and pauses completely during conversations.",
+         "Changing evaluation procedures, such as using structured criteria and diverse panels.",
+         "Relying purely on subconscious instinct rather than written scoring guidelines.",
+         "Replacing all telephone interviews with anonymous text-message exchanges."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 5 recommends 'practical redesign': structured interview questions with written scoring criteria, transcripts alongside recordings, and diverse evaluation panels."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main message in the final paragraph?",
+        "options": [
+         "Emails and text messages are safer than phone calls for important decisions.",
+         "Humans will eventually outgrow their tendency to judge strangers by sound.",
+         "First impressions from a voice should be treated as tentative clues, not final conclusions.",
+         "Listeners should focus exclusively on the literal meaning of spoken words."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 concludes: 'If we learn to regard a stranger's voice as an opening clue rather than a final verdict, we can keep the richness of human speech'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

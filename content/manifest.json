@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Danh mục nội dung. Thêm đề: tạo file trong tests/ rồi khai báo ở đây. status: new (mới, chờ duyệt) | reviewed (đã soát).",
  "tests": [
   {
@@ -1681,6 +1681,54 @@
    "stage": 1,
    "file": "tests/cam-listening-10.json",
    "added": "2026-12-26",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-full-13",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 13",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-full-13.json",
+   "added": "2026-12-27",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-reading-10",
+   "exam": "ielts",
+   "kind": "reading",
+   "title": "IELTS Reading Test 10",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-reading-10.json",
+   "added": "2026-12-27",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-writing-10",
+   "exam": "ielts",
+   "kind": "writing",
+   "title": "IELTS Writing Test 10",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-writing-10.json",
+   "added": "2026-12-27",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-speaking-10",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "IELTS Speaking Test 10",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-speaking-10.json",
+   "added": "2026-12-27",
    "status": "new",
    "source": "gemini"
   }

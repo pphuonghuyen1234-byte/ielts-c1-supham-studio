@@ -1,0 +1,134 @@
+{
+ "id": "ielts-writing-10",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 10",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the average yield (in tonnes per hectare) of four cereal crops in a single agricultural region between 2000 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Average cereal crop yields (tonnes per hectare), 2000–2024",
+     "unit": "tonnes per hectare",
+     "labels": [
+      "2000",
+      "2004",
+      "2008",
+      "2012",
+      "2016",
+      "2020",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Maize",
+       "values": [
+        6.2,
+        6.8,
+        7.5,
+        7.1,
+        8.4,
+        9.0,
+        9.6
+       ]
+      },
+      {
+       "name": "Wheat",
+       "values": [
+        5.4,
+        5.7,
+        5.9,
+        6.2,
+        6.1,
+        6.3,
+        6.4
+       ]
+      },
+      {
+       "name": "Barley",
+       "values": [
+        4.1,
+        4.3,
+        4.0,
+        4.5,
+        4.8,
+        4.4,
+        4.9
+       ]
+      },
+      {
+       "name": "Oats",
+       "values": [
+        3.8,
+        3.5,
+        3.6,
+        3.3,
+        3.1,
+        3.0,
+        2.8
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the title, specify the measurement unit (tonnes per hectare), name the four cereal crops, and state the time span (2000–2024).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ đơn vị đo (tấn trên hecta), liệt kê bốn loại ngũ cốc và khoảng thời gian (2000–2024)."
+     },
+     {
+      "en": "Overview: highlight the divergent trends (sharp rise in maize, modest gains in wheat and barley, decline in oats) and observe that rankings stayed fixed while the gap widened substantially.",
+      "vi": "Tổng quan: làm nổi bật các xu hướng trái chiều (ngô tăng mạnh, lúa mì và lúa mạch tăng khiêm tốn, yến mạch giảm) và nhận xét rằng thứ hạng không đổi nhưng khoảng cách năng suất nới rộng đáng kể."
+     },
+     {
+      "en": "Body 1: higher-yielding crops (maize and wheat) — track exact turning points, calculate percentage growth, and compare the widening margin between them (0.8 to 3.2 tonnes).",
+      "vi": "Thân bài 1: hai cây trồng có năng suất cao hơn (ngô và lúa mì) — mô tả các mốc biến động chính xác, nêu tỷ lệ tăng trưởng và so sánh khoảng cách mở rộng giữa chúng (từ 0,8 lên 3,2 tấn)."
+     },
+     {
+      "en": "Body 2: lower-yielding crops (barley and oats) — detail barley's narrow fluctuation and oats' near-continuous contraction, ending with a high-level comparison of maize versus oats and the overall spread.",
+      "vi": "Thân bài 2: hai cây trồng có năng suất thấp hơn (lúa mạch và yến mạch) — phân tích sự dao động trong biên độ hẹp của lúa mạch và đà giảm gần như liên tục của yến mạch, kết thúc bằng so sánh giữa ngô với yến mạch và độ chênh lệch chung."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The line graph illustrates changes in the average yield, measured in tonnes per hectare, of four cereal crops (maize, wheat, barley, and oats) in a single agricultural region between 2000 and 2024.\n\nOverall, the four crops followed divergent trajectories over the 24-year period. Maize achieved by far the strongest expansion, wheat and barley recorded more modest gains, and oats was the only cereal to decline. Although the ranking remained unchanged throughout, the productivity gap between the highest- and lowest-yielding crops widened considerably.\n\nMaize dominated throughout, rising from 6.2 tonnes per hectare in 2000 to 7.5 in 2008. After a brief setback to 7.1 in 2012, output surged to 8.4 in 2016 and climbed steadily to a peak of 9.6 tonnes in 2024, an overall rise of roughly 55%. By comparison, wheat progressed more gradually, edging up from 5.4 tonnes to 6.2 in 2012, dipping marginally to 6.1 four years later, and finishing at 6.4 tonnes (nearly a fifth above its initial figure). Consequently, the margin separating maize from wheat quadrupled from 0.8 to 3.2 tonnes per hectare.\n\nBy contrast, barley fluctuated within a narrow band of 0.9 tonnes, bottoming out at 4.0 in 2008 and slipping to 4.4 in 2020 before peaking at 4.9 tonnes in 2024, up 0.8 from its 2000 level of 4.1. Aside from a slight uptick to 3.6 in 2008, oats moved steadily downwards from 3.8 to 2.8 tonnes per hectare, a contraction of just over a quarter. By 2024, maize yielded more than three times as much as oats (9.6 versus 2.8), widening the overall spread from 2.4 to 6.8 tonnes.",
+    "notes": {
+     "en": "Insightful overview capturing both trends and unchanged rankings without figures; logical grouping into higher- and lower-yielding crops; precise proportional comparisons (*roughly 55%, nearly a fifth, quadrupled, just over a quarter, more than three times as much*); natural Band 7.5–8.0 collocations (*divergent trajectories, brief setback, bottoming out, slight uptick, narrow band*); about 265 words.",
+     "vi": "Đoạn tổng quan sâu sắc, nắm bắt cả xu hướng lẫn việc thứ hạng không đổi mà không đưa số liệu; phân nhóm logic giữa cây trồng năng suất cao và thấp; so sánh tỷ lệ chính xác (*roughly 55%, nearly a fifth, quadrupled, just over a quarter, more than three times as much*); cụm từ tự nhiên ở mức Band 7.5–8.0 (*divergent trajectories, brief setback, bottoming out, slight uptick, narrow band*); khoảng 265 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people argue that national healthcare budgets should be directed primarily towards preventing illness through public education, screening, and healthier living environments. Others believe that the bulk of funding should remain focused on hospitals and advanced treatments for people who are already sick.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the debate on healthcare budget allocation and present a clear, nuanced position (acute care cannot be neglected, yet governments should steadily shift more funding towards prevention).",
+      "vi": "Mở bài: diễn đạt lại cuộc tranh luận về phân bổ ngân sách y tế và nêu lập trường rõ ràng, có chiều sâu (không thể lơ là điều trị cấp thiết, nhưng chính phủ nên từng bước chuyển dịch thêm nguồn lực sang phòng bệnh)."
+     },
+     {
+      "en": "Body 1: case for hospital and treatment-led funding — immediate ethical duty to treat severe illness and injury, inevitability of genetic disorders and accidents, and the life-saving value of diagnostics and advanced therapies.",
+      "vi": "Thân bài 1: lập luận ủng hộ ưu tiên bệnh viện và điều trị — nghĩa vụ đạo đức cấp bách đối với bệnh nặng và chấn thương, tính không thể tránh khỏi của bệnh di truyền và tai nạn, cùng giá trị cứu sống người bệnh của chẩn đoán và liệu pháp tiên tiến."
+     },
+     {
+      "en": "Body 2: case for prevention (and the writer's stronger weighting) — rising burden of modifiable chronic diseases, superior cost-effectiveness of upstream measures, concrete example of cancer screening programmes preventing costly late-stage care.",
+      "vi": "Thân bài 2: lập luận ủng hộ phòng bệnh (và lý do tác giả nghiêng về hướng này) — gánh nặng ngày càng tăng của các bệnh mãn tính có thể phòng ngừa, hiệu quả chi phí vượt trội của các giải pháp từ gốc, ví dụ cụ thể về chương trình tầm soát ung thư giúp giảm chi phí điều trị giai đoạn muộn."
+     },
+     {
+      "en": "Conclusion: synthesise both perspectives — maintain essential acute care capacity while progressively expanding preventive investment for long-term fiscal and public-health sustainability.",
+      "vi": "Kết bài: tổng hợp hai góc nhìn — duy trì năng lực điều trị cấp thiết nhưng mở rộng dần đầu tư phòng bệnh để bảo đảm bền vững lâu dài cho cả ngân sách lẫn sức khỏe cộng đồng."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Deciding how to allocate finite national healthcare budgets is an increasingly pressing challenge for governments worldwide. While some contend that spending should prioritise preventing disease before it develops, others maintain that hospitals and advanced treatments for those already unwell must continue to receive the majority of resources. Although acute care can never be neglected, I believe governments should steadily shift a larger proportion of funding towards prevention.\n\nAdvocates of treatment-led funding point to an immediate ethical imperative. When citizens suffer strokes, severe injuries, or aggressive cancers, society has a duty to provide timely, effective intervention regardless of cost. Moreover, no amount of public health messaging can eliminate every form of illness; genetic disorders, accidents, and many age-related conditions still arise in populations with exemplary lifestyles. Investing heavily in specialist staff, diagnostic equipment, and innovative therapies, such as targeted immunotherapies or minimally invasive surgery, therefore directly preserves lives and sustains public confidence in the healthcare system.\n\nNevertheless, the argument for prioritising prevention carries compelling long-term weight. Across both wealthy and developing nations, a growing share of medical expenditure is driven by chronic, non-communicable diseases such as type 2 diabetes and cardiovascular illness, many of which stem from modifiable risk factors including poor diet, smoking, and physical inactivity. Addressing these upstream causes through vaccination campaigns, nutrition policy, safer urban environments, and routine screening delivers far greater value per unit of public money than managing advanced complications. Early colorectal or cervical cancer screening programmes, for instance, detect abnormalities at a curable stage, sparing patients debilitating treatment while costing a fraction of late-stage hospital oncology care. Without such measures, hospitals risk being perpetually overwhelmed by avoidable demand, leaving less capacity for genuinely unavoidable emergencies.\n\nIn conclusion, funding curative care remains indispensable because illness and injury cannot be wholly eradicated. Even so, treating prevention as a secondary priority is fiscally shortsighted. A well-balanced strategy would safeguard essential hospital services while progressively expanding preventive investment to protect both public health and the long-term viability of national health systems.",
+    "notes": {
+     "en": "Both perspectives thoroughly examined before reinforcing a clear, nuanced stance throughout; cohesive progression anchored by concession (*although, nevertheless, even so*); precise Band 7.5–8.0 academic vocabulary (*finite national healthcare budgets, ethical imperative, modifiable risk factors, upstream causes, debilitating treatment, fiscally shortsighted*); well-integrated concrete screening example; accurate control of complex syntax and punctuation; about 340 words.",
+     "vi": "Cả hai quan điểm đều được phân tích thấu đáo trước khi củng cố lập trường rõ ràng, giàu sắc thái xuyên suốt bài; mạch lạc cao nhờ cấu trúc nhượng bộ hợp lý (*although, nevertheless, even so*); từ vựng học thuật chính xác ở mức Band 7.5–8.0 (*finite national healthcare budgets, ethical imperative, modifiable risk factors, upstream causes, debilitating treatment, fiscally shortsighted*); ví dụ thực tiễn về tầm soát ung thư gắn kết chặt chẽ; kiểm soát tốt cấu trúc câu phức và dấu câu; khoảng 340 từ."
+    }
+   }
+  ]
+ }
+}
