@@ -1,0 +1,129 @@
+{
+ "id": "ielts-writing-11",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 11",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of global demand for refined lithium accounted for by four end-use sectors between 2010 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Share of global refined lithium demand by end-use sector (%), 2010–2024",
+     "unit": "%",
+     "labels": [
+      "2010",
+      "2013",
+      "2016",
+      "2019",
+      "2022",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Electric vehicle batteries",
+       "values": [
+        4,
+        11,
+        22,
+        41,
+        60,
+        68
+       ]
+      },
+      {
+       "name": "Consumer electronics",
+       "values": [
+        36,
+        35,
+        31,
+        23,
+        15,
+        13
+       ]
+      },
+      {
+       "name": "Ceramics and glass",
+       "values": [
+        33,
+        29,
+        26,
+        20,
+        14,
+        11
+       ]
+      },
+      {
+       "name": "Industrial lubricants and other uses",
+       "values": [
+        27,
+        25,
+        21,
+        16,
+        11,
+        8
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt by naming the unit (percentage share), the four end-use sectors, and the timeframe (2010–2024).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ đơn vị (tỷ trọng phần trăm), bốn lĩnh vực sử dụng và giai đoạn thời gian (2010–2024)."
+     },
+     {
+      "en": "Overview: highlight the major structural shift — electric vehicle batteries surged from a minor share to dominate demand, while the three traditional sectors declined steadily and converged.",
+      "vi": "Tổng quan: làm nổi bật sự dịch chuyển cơ cấu mạnh mẽ — pin xe điện tăng vọt từ tỷ trọng rất nhỏ lên vị trí thống lĩnh, trong khi ba lĩnh vực truyền thống đều giảm đều và thu hẹp về cùng một khoảng thấp."
+     },
+     {
+      "en": "Body 1: trace the upward trajectory of electric vehicle batteries, noting exact figures, crossover points (2016 and 2019), the pace of acceleration, and the seventeen-fold overall increase.",
+      "vi": "Thân bài 1: phân tích xu hướng tăng của pin xe điện, nêu số liệu chính xác, các mốc vượt qua những nhóm khác (năm 2016 và 2019), tốc độ tăng tốc và mức tăng gấp 17 lần trong cả giai đoạn."
+     },
+     {
+      "en": "Body 2: group the three declining sectors together, comparing starting shares, consistent drops, and the contrast between absolute (percentage-point) and proportional declines.",
+      "vi": "Thân bài 2: nhóm ba lĩnh vực cùng giảm, so sánh tỷ trọng ban đầu, đà suy giảm liên tục và sự khác biệt giữa mức giảm tuyệt đối (điểm phần trăm) và mức giảm tương đối (tỷ lệ phần trăm)."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The line graph illustrates the proportion of global demand for refined lithium accounted for by four end-use sectors between 2010 and 2024.\n\nOverall, the market underwent a dramatic structural shift over the fourteen-year period. Electric vehicle (EV) batteries surged from a marginal share to become the dominant driver of demand, whereas all three traditional sectors contracted steadily and converged into a narrow band by 2024.\n\nIn 2010, EV batteries represented just 4% of total demand — by far the smallest category. Their share rose rapidly thereafter, nearly tripling to 11% in 2013 and doubling to 22% in 2016, edging past industrial lubricants and other uses (21%). Growth then accelerated, adding 19 percentage points in each of the next two three-year intervals to reach 41% in 2019 — overtaking the remaining two sectors — and 60% in 2022. Over the final two years, expansion moderated slightly, ending at 68% in 2024, a seventeen-fold increase on 2010.\n\nBy contrast, the three non-EV categories followed a remarkably uniform downward trajectory. Consumer electronics led in 2010 at 36%, slightly above ceramics and glass (33%) and industrial lubricants and other uses (27%). Each declined at every recorded interval. By 2024, consumer electronics had fallen to 13% and ceramics and glass to 11% — drops of roughly two-thirds — while industrial lubricants and other uses posted the smallest absolute decline (19 percentage points) but the steepest proportional loss (just over 70%), finishing lowest at 8%.",
+    "notes": {
+     "en": "Strong Band 7.5–8.0 Task 1 response: sharp structural overview with zero raw data; logical grouping (surging EV sector vs contracting traditional sectors); accurate reporting of crossover points and pace changes (distinguishing three-year intervals from the final two-year span); precise distinction between percentage-point loss and proportional decline; concise academic vocabulary (*underwent a dramatic structural shift, marginal share, downward trajectory, converged into a narrow band*); about 235 words.",
+     "vi": "Bài viết Task 1 đạt mức Band 7.5–8.0 vững chắc: tổng quan sắc nét về sự chuyển dịch cơ cấu mà không đưa số liệu thô; cách nhóm thông tin hợp lý (lĩnh vực pin xe điện tăng mạnh đối lập với ba lĩnh vực truyền thống suy giảm); báo cáo chính xác các điểm cắt nhau và sự thay đổi tốc độ (phân biệt rõ khoảng 3 năm và khoảng 2 năm cuối); phân biệt tinh tế giữa mức giảm theo điểm phần trăm và mức giảm theo tỷ lệ phần trăm; từ vựng học thuật cô đọng (*underwent a dramatic structural shift, marginal share, downward trajectory, converged into a narrow band*); khoảng 235 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that public funding for scientific research should be directed primarily towards projects that offer immediate practical benefits, such as new medicines or clean energy technologies. Others argue that governments should continue to invest substantially in fundamental research driven purely by curiosity, even when it has no obvious short-term application.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: frame the tension around allocating scarce public science budgets, paraphrase both positions, and state a clear stance (applied work is urgent, yet fundamental research remains indispensable for long-term progress).",
+      "vi": "Mở bài: đặt vấn đề về bài toán phân bổ ngân sách khoa học công còn hạn hẹp, diễn đạt lại cả hai quan điểm và nêu lập trường rõ ràng (nghiên cứu ứng dụng là cấp thiết, nhưng nghiên cứu cơ bản vẫn không thể thiếu cho tiến bộ dài hạn)."
+     },
+     {
+      "en": "Body 1: examine the case for prioritising applied research — urgent global challenges (health, climate, energy), measurable returns, and democratic accountability to taxpayers.",
+      "vi": "Thân bài 1: phân tích lập luận ủng hộ ưu tiên nghiên cứu ứng dụng — các thách thức toàn cầu cấp bách (y tế, khí hậu, năng lượng), lợi ích có thể đo lường và trách nhiệm giải trình trước người nộp thuế."
+     },
+     {
+      "en": "Body 2: defend fundamental research and develop the writer's own view — historical evidence that major technologies stem from blue-sky inquiry (general relativity enabling satellite navigation) and the division of labour between profit-driven firms and public funders.",
+      "vi": "Thân bài 2: bảo vệ nghiên cứu cơ bản và phát triển quan điểm cá nhân — bằng chứng lịch sử cho thấy công nghệ lớn bắt nguồn từ khám phá thuần túy (thuyết tương đối rộng làm nền tảng cho định vị vệ tinh) và sự phân công vai trò giữa khu vực tư nhân chạy theo lợi nhuận với nhà nước."
+     },
+     {
+      "en": "Conclusion: synthesise both arguments and recommend a deliberate balance between solving pressing practical problems and safeguarding long-term funding for curiosity-driven discovery.",
+      "vi": "Kết bài: tổng hợp cả hai lập luận và khuyến nghị duy trì sự cân bằng có chủ đích giữa việc giải quyết các vấn đề thực tiễn cấp bách và việc bảo đảm nguồn vốn dài hạn cho khám phá khoa học thuần túy."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "With public budgets under constant strain, governments frequently face difficult choices about how to allocate scientific research funding. While some argue that taxpayers' money should favour applied projects promising immediate practical returns, others contend that curiosity-driven, fundamental science deserves sustained support. Although urgent global challenges clearly justify investment in applied work, I believe that fundamental research remains an indispensable pillar of long-term progress.\n\nProponents of prioritising applied research advance a pragmatic and morally compelling case. Societies currently confront pressing threats — from antibiotic resistance and emerging infectious diseases to extreme weather and energy insecurity — that demand tangible solutions within tight timeframes. Directing public grants towards clinical trials, renewable grid infrastructure, or drought-resistant crops delivers measurable benefits in terms of saved lives, lower emissions, and economic productivity. Furthermore, because public funding ultimately derives from taxpayers, elected officials are under legitimate pressure to demonstrate accountability by supporting projects whose real-world payoff can be clearly evaluated within a single political cycle.\n\nNevertheless, focusing exclusively on short-term utility would be profoundly short-sighted. History repeatedly demonstrates that the most transformative technologies originated in blue-sky inquiry carried out with no commercial objective in mind. Research into general relativity, for instance, began as an abstract attempt to understand gravity and spacetime, yet modern satellite navigation systems depend directly on its equations. Equally crucial is the division of labour between the public and private sectors: profit-driven corporations are well positioned to refine market-ready products, whereas they seldom absorb the decades of uncertainty associated with basic science. If governments withdraw from that role, the wellspring of future breakthroughs inevitably narrows, leaving applied researchers with fewer foundational insights to draw upon.\n\nIn conclusion, directing resources exclusively to immediately useful projects may yield quicker political and economic returns, yet it risks sacrificing the intellectual foundation on which future innovation depends. In my view, public science budgets should strike a deliberate balance — responding effectively to urgent practical needs while firmly safeguarding substantial, long-term funding for curiosity-driven discovery.",
+    "notes": {
+     "en": "High-band Band 7.5–8.0 essay: addresses both views fairly while maintaining an unmistakable personal position from introduction to conclusion; develops nuanced arguments beyond clichés (taxpayer accountability, political cycles, and public–private division of labour); uses an accurate, academically apt example (general relativity and satellite navigation); natural cohesion (*nevertheless, equally crucial, that role*) and idiomatic academic collocations (*tangible solutions, blue-sky inquiry, absorb the decades of uncertainty, strike a deliberate balance*); about 325 words.",
+     "vi": "Bài luận đạt chuẩn Band 7.5–8.0: thảo luận công bằng cả hai quan điểm đồng thời duy trì lập trường cá nhân rõ ràng từ mở bài đến kết bài; phát triển lập luận có chiều sâu, tránh sáo rỗng (trách nhiệm giải trình với người nộp thuế, chu kỳ chính trị và sự phân công vai trò công – tư); đưa ví dụ chính xác và giàu tính học thuật (thuyết tương đối rộng và hệ thống định vị vệ tinh); liên kết mạch lạc tự nhiên (*nevertheless, equally crucial, that role*) cùng các cụm từ học thuật tự nhiên (*tangible solutions, blue-sky inquiry, absorb the decades of uncertainty, strike a deliberate balance*); khoảng 325 từ."
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,824 @@
+{
+ "id": "cam-reading-11",
+ "exam": "cambridge",
+ "title": "C1 Advanced Reading Test 11",
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The hidden geometry of paper folding",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Although many people still associate origami with schoolchildren making cranes, the ancient craft is far (1) ________ being merely a decorative pastime. In recent decades, physicists and engineers have been (2) ________ inspiration from folding techniques to solve complex practical problems. In aerospace design, for example, folding patterns allow bulky structures such as solar panels to be packed into a tight (3) ________ inside a rocket before unfolding smoothly once they (4) ________ orbit."
+     },
+     {
+      "label": "",
+      "text": "Similar principles are now (5) ________ to the design of microscopic medical devices, including tiny stents that can travel safely along narrow blood vessels. Even so, turning clever mathematics into reliable hardware is rarely straightforward. Scientists still have to (6) ________ with the fact that real materials have thickness, unlike idealised sheets of paper. Thin metal panels can also wear (7) ________ quickly if bent repeatedly along the exact same line. Despite these hurdles, specialists are convinced that folding geometry will play a central (8) ________ in everyday engineering."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "away",
+         "off",
+         "from",
+         "out"
+        ],
+        "answer": "C",
+        "explain": "Fixed phrase: *far from being* = not at all. *Away, off* and *out* cannot introduce a gerund in this expression. (Cụm cố định: *far from + V-ing* = còn xa mới là / hoàn toàn không phải là.)"
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "drawing",
+         "pulling",
+         "dragging",
+         "lifting"
+        ],
+        "answer": "A",
+        "explain": "Collocation: *draw inspiration from something*. The other verbs do not collocate naturally with *inspiration*. (Kết hợp từ: *draw inspiration from* = lấy cảm hứng từ.)"
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "room",
+         "zone",
+         "area",
+         "space"
+        ],
+        "answer": "D",
+        "explain": "*a tight space* is a natural collocation for a small enclosed volume inside a rocket. *Room* is uncountable in this sense and *zone / area* refer to flat surfaces or regions. (Chỉ không gian chật hẹp trong khoang tên lửa dùng *a tight space*.)"
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "arrive",
+         "reach",
+         "meet",
+         "approach"
+        ],
+        "answer": "B",
+        "explain": "*reach orbit* takes a direct object without a preposition. *Arrive* needs *in/at*, *meet* does not fit movement into orbit, and *approach* means 'come near' rather than 'get to'. (*Reach* không cần giới từ khi đi với tân ngữ *orbit*.)"
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "applied",
+         "fitted",
+         "laid",
+         "placed"
+        ],
+        "answer": "A",
+        "explain": "Fixed collocation: *principles are applied to (the design of)*. The other verbs do not collocate with *principles* followed by *to*. (*Be applied to* = được ứng dụng vào.)"
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "handle",
+         "manage",
+         "tackle",
+         "contend"
+        ],
+        "answer": "D",
+        "explain": "Only *contend* is followed by the preposition *with* to mean 'deal with a difficult situation'. *Handle, manage* and *tackle* are transitive and take no preposition. (*Contend with* = đối mặt với khó khăn.)"
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "off",
+         "out",
+         "down",
+         "away"
+        ],
+        "answer": "B",
+        "explain": "Phrasal verb: *wear out* = become damaged or unusable through repeated use. *Wear off* applies to effects fading, *wear down* means weaken gradually, and *wear away* usually refers to erosion. (*Wear out* = hỏng/mòn do dùng nhiều.)"
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "share",
+         "post",
+         "role",
+         "rank"
+        ],
+        "answer": "C",
+        "explain": "Fixed collocation: *play a central role in something*. *Share, post* and *rank* do not combine with *play a … in*. (Cụm cố định: *play a central role in* = đóng vai trò trung tâm.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · The slow success of the zip fastener",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Most of us open and close zips dozens of times a day (9) ________ giving them a second thought, yet the device took more than twenty years to catch (10) ________. Early versions patented in the late nineteenth century were clumsy and unreliable, prone to jamming just (11) ________ they were needed most. It was not (12) ________ a Swedish-American engineer named Gideon Sundback redesigned the interlocking teeth in 1913 that the fastener began to work smoothly."
+     },
+     {
+      "label": "",
+      "text": "Even then, clothing manufacturers were slow to adopt it, partly (13) ________ of the extra expense and partly because shoppers worried it might come undone in public. Its breakthrough arrived in the 1920s, when a boot company started fitting the fastener to rubber overshoes (14) ________ could be slipped on quickly in bad weather. (15) ________ the end of the following decade, fashion designers had embraced it for trousers and jackets as well. Today it is hard to imagine modern clothing without an invention that very nearly ended (16) ________ being forgotten."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "without"
+        ],
+        "explain": "Preposition followed by a gerund expressing absence: *without giving them a second thought*. (*Without + V-ing* = mà không.)"
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "on"
+        ],
+        "explain": "Phrasal verb: *catch on* = become popular or widely adopted. (*Catch on* = trở nên phổ biến.)"
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "when"
+        ],
+        "explain": "Time conjunction meaning 'at the exact moment': *just when they were needed most*. (*Just when* = đúng lúc.)"
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "until",
+         "till"
+        ],
+        "explain": "Cleft structure for emphasis: *It was not until … that …*. (Cấu trúc nhấn mạnh: *mãi cho đến khi … thì mới …*.)"
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "because"
+        ],
+        "explain": "Prepositional phrase of reason: *partly because of + noun phrase*. (*Because of* = vì / do.)"
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "that",
+         "which"
+        ],
+        "explain": "Relative pronoun referring to *rubber overshoes* in a defining relative clause. (Đại từ quan hệ thay cho danh từ chỉ vật.)"
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "by"
+        ],
+        "explain": "Time preposition used with the past perfect (*had embraced*) to mean 'no later than': *By the end of the following decade*. (*By + mốc thời gian* đi với quá khứ hoàn thành.)"
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "up"
+        ],
+        "explain": "Phrasal verb: *end up + V-ing* = eventually find oneself in a particular situation. (*End up being forgotten* = rốt cuộc suýt bị lãng quên.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · The growing challenge of space debris",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Decades of satellite launches have left Earth surrounded by millions of fragments of orbiting rubbish, ranging from spent rocket stages to tiny flecks of paint. Because these objects travel at (17) ________ (EXTREME) high speeds, even a piece the size of a marble can cause severe damage on impact. The situation has raised serious concerns about the (18) ________ (SAFE) of future missions and the reliability of services such as navigation and weather forecasting. Scientists warn that a major (19) ________ (COLLIDE) could generate thousands of new fragments, creating a dangerous chain reaction."
+     },
+     {
+      "label": "",
+      "text": "In response, space agencies are testing several (20) ________ (INNOVATE) ways of clearing the most crowded orbits, including giant nets and robotic arms designed to capture defunct satellites. At the same time, stricter rules now require operators to ensure that new spacecraft are disposed of (21) ________ (PROPER) once their working lives end. However, reaching international (22) ________ (AGREE) on who should pay for clean-up operations remains difficult. Until that happens, the task of keeping orbital space (23) ________ (USE) will grow steadily more urgent and (24) ________ (COST)."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, read the text. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "EXTREME",
+        "answer": [
+         "extremely"
+        ],
+        "explain": "An adverb is needed to modify the adjective *high*: *extremely high speeds*. (Cần trạng từ bổ nghĩa cho tính từ *high*.)"
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "SAFE",
+        "answer": [
+         "safety"
+        ],
+        "explain": "A noun is required after *the*: *the safety of future missions*. (Cần danh từ sau mạo từ *the*.)"
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "COLLIDE",
+        "answer": [
+         "collision"
+        ],
+        "explain": "A singular noun follows *a major*: *a major collision* (= crash between objects). (Cần danh từ đếm được số ít sau *a major*.)"
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "INNOVATE",
+        "answer": [
+         "innovative"
+        ],
+        "explain": "An adjective is needed before the noun *ways*: *innovative ways*. (Cần tính từ đứng trước danh từ *ways*.)"
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "PROPER",
+        "answer": [
+         "properly"
+        ],
+        "explain": "An adverb is needed to modify the verb phrase *are disposed of*: *disposed of properly*. (Cần trạng từ bổ nghĩa cho động từ.)"
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "AGREE",
+        "answer": [
+         "agreement"
+        ],
+        "explain": "A noun follows the adjective *international*: *reaching international agreement*. (Cần danh từ sau tính từ *international*.)"
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "USE",
+        "answer": [
+         "usable",
+         "useable"
+        ],
+        "explain": "An adjective is required in the pattern *keep + object + adjective*: *keeping orbital space usable* (= able to be used). (Cấu trúc *keep sth + adj* = giữ cho không gian quỹ đạo có thể sử dụng được.)"
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "COST",
+        "answer": [
+         "costly"
+        ],
+        "explain": "An adjective in parallel with *urgent* after *more*: *more urgent and costly* (= expensive). (Cần tính từ song song với *urgent* sau *more*.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Using key words to rewrite sentences",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "I haven't spoken to my cousin since we graduated from university.",
+        "key": "LAST",
+        "second": "The ________ to my cousin was when we graduated from university.",
+        "answer": [
+         "last time i spoke",
+         "last time that i spoke",
+         "last occasion i spoke"
+        ],
+        "explain": "Present perfect + *since* transforms into *The last time I spoke … was when …* (past simple). (Cấu trúc *The last time + S + V2/ed … was when …*.)"
+       },
+       {
+        "n": 26,
+        "first": "Even though the weather was terrible, the charity walk went ahead as planned.",
+        "key": "SPITE",
+        "second": "The charity walk went ahead as planned ________ weather.",
+        "answer": [
+         "in spite of the terrible",
+         "in spite of terrible"
+        ],
+        "explain": "*Even though + clause* is rewritten with the prepositional phrase *in spite of + noun phrase*: *in spite of the terrible weather*. (*In spite of* đi với cụm danh từ.)"
+       },
+       {
+        "n": 27,
+        "first": "It's possible that Daniel forgot to lock the laboratory door.",
+        "key": "MAY",
+        "second": "Daniel ________ to lock the laboratory door.",
+        "answer": [
+         "may have forgotten",
+         "may well have forgotten"
+        ],
+        "explain": "*It's possible that + past simple* becomes *may have + past participle* for past possibility. (*May have forgotten* diễn tả khả năng đã xảy ra trong quá khứ.)"
+       },
+       {
+        "n": 28,
+        "first": "It isn't worth carrying an umbrella because the forecast is dry.",
+        "key": "POINT",
+        "second": "There is ________ an umbrella because the forecast is dry.",
+        "answer": [
+         "no point in carrying",
+         "no point carrying",
+         "little point in carrying"
+        ],
+        "explain": "*It isn't worth + V-ing* has the same meaning as *There is no point (in) + V-ing*. (*There is no point (in) + V-ing* = không có ích gì khi làm gì.)"
+       },
+       {
+        "n": 29,
+        "first": "You should definitely not leave your luggage unattended at any time.",
+        "key": "CIRCUMSTANCES",
+        "second": "Under ________ leave your luggage unattended.",
+        "answer": [
+         "no circumstances should you",
+         "no circumstances must you",
+         "no circumstances are you to",
+         "no circumstances ought you to"
+        ],
+        "explain": "Starting with the negative adverbial *Under no circumstances* requires subject-auxiliary inversion: *should you / must you leave*. (Đảo ngữ sau cụm phủ định *Under no circumstances* ở đầu câu.)"
+       },
+       {
+        "n": 30,
+        "first": "Maya found it hard to get used to working night shifts.",
+        "key": "DIFFICULTY",
+        "second": "Maya ________ used to working night shifts.",
+        "answer": [
+         "had difficulty getting",
+         "had difficulty in getting",
+         "experienced difficulty getting",
+         "experienced difficulty in getting",
+         "had great difficulty getting"
+        ],
+        "explain": "*find it hard to do something* becomes *have difficulty (in) doing something*. (Cụm *have difficulty (in) + V-ing* = gặp khó khăn khi làm gì.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · Restoring a historic watermill",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "I never imagined myself spending two years knee-deep in river mud. I am an office engineer who spends weekdays staring at spreadsheets, and I have no sentimental attachment to heritage buildings. A friend persuaded me to attend a meeting of the local watermill trust simply because there were free biscuits. Halfway through the evening, someone mentioned a jammed eighteenth-century gear mechanism that nobody had dared to dismantle. Something clicked. After months of abstract digital work, the idea of wrestling with a real, stubborn piece of machinery on my weekends felt strangely appealing."
+     },
+     {
+      "label": "",
+      "text": "Before anyone lifted a spanner, the trust hired a specialist surveyor, who spent three days crawling beneath the millstones and climbing inside the dark wheel pit. We had all braced ourselves for bad news about the crumbling stone wall facing the lane, which we assumed would swallow our entire budget. In fact, that masonry turned out to be remarkably sound. The real shock lay inside the floor timbers. Decades of damp air from the stream had quietly hollowed out the massive oak beams from beneath, leaving a crisp outer shell that looked completely reassuring to anyone glancing across the room."
+     },
+     {
+      "label": "",
+      "text": "My biggest disappointment came when we turned to the waterwheel itself. I had spent several evenings sketching clever steel brackets that would bolt onto the original oak spokes and keep the old wheel turning for another generation. When a veteran millwright examined my drawings, he chuckled kindly and explained that trapping moisture between steel and rotting wood would wreck the frame within five winters. I felt genuinely deflated — not merely because of the extra expense of commissioning fresh timber, but because throwing out the work of eighteenth-century carpenters felt oddly disrespectful. Only later did I come to see that rebuilding the wheel faithfully was the truer tribute to their skill."
+     },
+     {
+      "label": "",
+      "text": "Finding enough hands for the rebuild taught us a sharp lesson about communication. Our initial posters appealing for 'experienced joiners and metalworkers' drew just three enquiries, two of which were from people offering advice rather than time. Out of frustration, we rewrote the notice to spell out the actual Saturday jobs: scraping flaking paint from iron brackets, numbering wooden pegs, keeping a photo log and keeping the kettle full. Within a fortnight the workshop was crowded with retired accountants, art students and off-duty nurses. Several turned out to possess an astonishingly steady hand once given a clear task."
+     },
+     {
+      "label": "",
+      "text": "Even with a full team, the moment we raised the river sluice gate for our first trial run left twenty of us holding our breath in the drizzle. Water crashed against the wooden paddles. For ten agonising seconds nothing budged. Then a deep wooden groan travelled up through the floor, the iron axle shivered, and the wheel crept forward, throwing icy spray across our coats. It was hardly graceful: the upper stones rattled out of alignment, and we had to shut the flow off after barely two minutes. Yet nobody looked discouraged. That brief, clumsy rotation proved that months of tedious measuring had finally paid off."
+     },
+     {
+      "label": "",
+      "text": "Today the mill grinds a modest batch of local wheat twice a month, mainly for visiting school groups and weekend walkers. Takings from our small flour bags barely cover grease and replacement belts, and nobody pretends a single village mill can compete with modern industrial factories. What caught me completely off guard, however, was not the enthusiasm of visiting tourists, nor the occasional engineering student turning up with a notebook. It was the quiet pride of long-standing residents who had walked past that derelict shell for thirty years without glancing inside — people who now linger by the bridge every Saturday, pointing out the massive beams to their grandchildren."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article about restoring an eighteenth-century watermill. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Why did the writer initially agree to help restore the watermill?",
+        "options": [
+         "He had fond childhood memories of visiting old flour mills.",
+         "He wanted a practical challenge away from his usual work.",
+         "He hoped to gain qualifications in historical architecture.",
+         "He felt obliged to support a friend's tourism campaign."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1: 'After months of abstract digital work, the idea of wrestling with a real, stubborn piece of machinery on my weekends felt strangely appealing.' He explicitly says he has no sentimental attachment to heritage buildings (ruling out A), and he is an engineer rather than seeking architectural qualifications (C). (Tác giả muốn thử sức với công việc cơ khí thực tế sau nhiều tháng làm việc số hóa trừu tượng.)"
+       },
+       {
+        "n": 32,
+        "q": "What does the writer reveal about the specialist surveyor's report in the second paragraph?",
+        "options": [
+         "It took far longer than the trust had budgeted for.",
+         "It confirmed their worst fears about the outside stone wall.",
+         "It failed to identify the source of dampness in the pit.",
+         "It uncovered hidden decay that looked harmless on the surface."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 2: 'hollowed out the massive oak beams from beneath, leaving a crisp outer shell that looked completely reassuring'. B is directly contradicted because the masonry 'turned out to be remarkably sound'. (Báo cáo phát hiện phần gỗ bị mục rỗng bên trong dù bề mặt trông vẫn chắc chắn.)"
+       },
+       {
+        "n": 33,
+        "q": "How did the writer initially react when told the waterwheel had to be rebuilt?",
+        "options": [
+         "He felt reluctant to discard original craftsmanship.",
+         "He felt annoyed by the millwright's dismissive tone.",
+         "He remained convinced that his steel brackets would work.",
+         "He felt relieved that fresh timber would be supplied."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: 'throwing out the work of eighteenth-century carpenters felt oddly disrespectful.' B is wrong because the millwright 'chuckled kindly'. (Tác giả thấy buồn và ngần ngại khi phải loại bỏ thành quả của các thợ mộc thế kỷ 18.)"
+       },
+       {
+        "n": 34,
+        "q": "What point does the writer make about recruiting volunteers in the fourth paragraph?",
+        "options": [
+         "Retired workers proved much more reliable than students.",
+         "Most local people preferred outdoor tasks to indoor jobs.",
+         "Listing specific duties attracted a wider mix of volunteers.",
+         "Word-of-mouth invitations were more effective than posters."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 4: rewriting the notice 'to spell out the actual Saturday jobs' brought in 'retired accountants, art students and off-duty nurses'. (Việc nêu rõ các công việc cụ thể thu hút được nhóm tình nguyện viên đa dạng hơn.)"
+       },
+       {
+        "n": 35,
+        "q": "Why does the writer describe the first test run of the wheel in such detail?",
+        "options": [
+         "To suggest that the team had rushed the alignment process.",
+         "To illustrate how even an imperfect result felt like a triumph.",
+         "To explain why bad weather forced them to close early.",
+         "To highlight the danger of standing too close to the paddles."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 5: although the wheel rattled and stopped after two minutes, 'nobody looked discouraged. That brief, clumsy rotation proved that months of tedious measuring had finally paid off.' (Dù lần chạy thử chưa hoàn hảo, kết quả đó chứng minh tính toán của cả nhóm đã đúng.)"
+       },
+       {
+        "n": 36,
+        "q": "What does the writer say has surprised him most since the mill reopened?",
+        "options": [
+         "The renewed connection local residents feel towards it.",
+         "The steady income generated by selling flour to visitors.",
+         "The level of interest shown by engineering students.",
+         "The low cost of maintaining the restored machinery."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 6: 'What caught me completely off guard… was the quiet pride of long-standing residents who had walked past that derelict shell for thirty years'. Income 'barely covers grease and replacement belts', ruling out B. (Điều khiến tác giả bất ngờ nhất là niềm tự hào và sự gắn kết của người dân địa phương đối với cối xay gió.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should carbon labels appear on everyday food?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Supermarket trials consistently show that when environmental scores are colour-coded clearly next to price tags, shoppers do gravitate towards lower-emission products. Equally encouraging, manufacturers dislike seeing poor ratings beside their logo and quietly reformulate recipes or adjust suppliers to earn a better mark. That said, I have reservations about printing a single precise figure on every packet. Farming conditions, seasonal transport and national energy grids vary so dramatically that one fixed number often misleads buyers. Until measurement standards settle down, governments would be wise to keep carbon labelling voluntary rather than rushing into rigid legislation that invites endless legal disputes over disputed data."
+     },
+     {
+      "label": "B",
+      "text": "The enthusiasm for carbon labels rests on an optimistic view of how people actually shop. Most households are already overwhelmed by nutritional charts and allergen symbols; in the rush of a weekday trip, price and habit still win almost every time, leaving environmental scores largely ignored. Using broad industry averages is perfectly adequate for showing the gulf between, say, beef and lentils, so accuracy is not the main problem. What troubles me far more is that labelling asks individual shoppers to solve an industrial issue that governments should tackle directly through regulation. Still, if schemes are rolled out at all, they must be compulsory so that every brand faces identical scrutiny."
+     },
+     {
+      "label": "C",
+      "text": "No one expects a small sticker on a jar of sauce to halt climate change overnight, yet modest shifts in buying habits do occur quickly whenever consumers can compare similar items side by side. Transparency also nudges supermarkets to press suppliers for cleaner packaging and greener delivery routes. My hesitation concerns the numbers themselves: emissions fluctuate so widely from farm to farm that a label printed in January may look wildly inaccurate six months later. Even with those imperfections, voluntary schemes simply fail, because only already eco-friendly brands opt in while high-emission products hide behind blank packaging. Mandatory labelling is therefore the only sensible way forward."
+     },
+     {
+      "label": "D",
+      "text": "Approximate figures do not need to be mathematically flawless to be useful; they reliably steer buyers towards lower-impact food categories, and even slight dips in demand signal to retailers that shoppers care about sustainability. Where I part company with ardent supporters is over who carries the burden. Without direct taxes or incentives aimed at farming practices, labels simply shift responsibility onto ordinary consumers while leaving major producers free to carry on as before. Nevertheless, if consumers are to make fair comparisons across every aisle, universal compulsory standards are essential rather than a patchwork of competing private logos."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which writers give their views on placing carbon labels on everyday food. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer takes a different view from the others about whether carbon labels influence shoppers' choices?",
+        "answer": "B",
+        "explain": "A ('shoppers do gravitate towards lower-emission products'), C ('modest shifts in buying habits do occur quickly') and D ('reliably steer buyers towards lower-impact food categories') all believe labels influence shoppers. B argues that 'price and habit still win almost every time, leaving environmental scores largely ignored'. (Chỉ có tác giả B cho rằng nhãn carbon phần lớn bị người mua phớt lờ.)"
+       },
+       {
+        "n": 38,
+        "q": "Which writer shares A's doubts about the accuracy of a single carbon figure?",
+        "answer": "C",
+        "explain": "A says 'one fixed number often misleads buyers' because conditions vary dramatically. C agrees that 'emissions fluctuate so widely from farm to farm that a label printed in January may look wildly inaccurate six months later'. B and D both say approximate/average figures are adequate. (A và C cùng nghi ngờ độ chính xác của một con số carbon cố định.)"
+       },
+       {
+        "n": 39,
+        "q": "Which writer expresses a similar view to B that labelling places too much responsibility on consumers?",
+        "answer": "D",
+        "explain": "B says labelling 'asks individual shoppers to solve an industrial issue that governments should tackle directly'. D similarly argues that 'labels simply shift responsibility onto ordinary consumers while leaving major producers free to carry on as before'. (B và D đều cho rằng nhãn carbon đẩy trách nhiệm sang người tiêu dùng.)"
+       },
+       {
+        "n": 40,
+        "q": "Which writer has a different view from the others on whether carbon labelling should be compulsory?",
+        "answer": "A",
+        "explain": "B ('they must be compulsory'), C ('Mandatory labelling is therefore the only sensible way forward') and D ('universal compulsory standards are essential') all back mandatory rules. Only A says governments should 'keep carbon labelling voluntary'. (Chỉ riêng A ủng hộ việc giữ nhãn carbon ở mức tự nguyện.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Learning the craft of traditional sign painting",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "I first decided to try sign painting after watching an elderly craftsman letter the window of a bakery in my street. Standing calmly in the morning breeze, he pulled crisp gold capitals across the glass using nothing more than a tiny brush and steady breathing. Ten minutes after he packed up his toolbox, I had booked myself onto a weekend workshop."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "The first hour was dedicated entirely to holding that unfamiliar brush. Instead of gripping it like a pen, our instructor, Nora, showed us how to roll the thin handle between thumb and fingers so the bristles glided cleanly around curves without twisting or splitting."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "Before long I realised that sign painting had just as much to do with arithmetic and illusion as it did with a steady hand. I had started out trying to measure every gap strictly with a ruler, only to stand back and discover that my words looked strangely lopsided."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "On the second morning, Nora trusted each of us with a small wooden panel to letter for an imaginary neighbourhood café. Feeling surprisingly nervous, I sketched my layout lightly in chalk, dipped into the tin of cream enamel and painted the first border line."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "By late afternoon the finished panel was propped against the studio wall to dry, and I walked across the narrow street outside to inspect my handiwork properly."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "Ever since that weekend, I have noticed hand-painted lettering everywhere — on canal-boat hulls, faded brick gable ends and old greengrocers' awnings that I must have walked past a hundred times without truly looking."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about a weekend sign-painting workshop. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Everything went smoothly until I accidentally nudged the open pot with my sleeve, sending a thick bead of paint straight across the clean dark background. Seeing my panic, Nora calmly dipped a cotton rag into mineral spirit, lifted the mistake away without leaving a smear, and reminded me that wet enamel is far more forgiving than people imagine."
+       },
+       {
+        "key": "B",
+        "text": "I have since bought a modest starter kit and now practise for twenty minutes most evenings on scrap cardboard tucked beside my desk. I have no ambition to leave my day job or open a workshop, yet there is something quietly restorative about concentrating entirely on the width of a single stroke."
+       },
+       {
+        "key": "C",
+        "text": "Even with that demonstration fresh in my mind, my first row of practice strokes looked hesitant and jagged, resembling a child's attempt at cursive. Nora merely grinned and pointed out that effortless curves are built through hundreds of dull repetitions, never in a single afternoon."
+       },
+       {
+        "key": "D",
+        "text": "Close up on the easel, the tiny wobbles along the edges of the letters had irritated me immensely. Viewed from across the pavement, however, those subtle irregularities seemed to vanish, leaving behind a warmth and liveliness that flat, machine-cut plastic vinyl rarely achieves."
+       },
+       {
+        "key": "E",
+        "text": "Arriving at her sunlit workshop on Saturday morning, I half expected to find drafting computers and printed stencils laid out on benches. Instead, there were only scratched wooden trestles, rows of colourful enamel tins, sticks of soft chalk and slender brushes made with long squirrel hair."
+       },
+       {
+        "key": "F",
+        "text": "During the 1990s, the rapid spread of cheap vinyl-cutting machines put thousands of traditional sign shops out of business. Many experienced craftsmen had no choice but to retrain in digital graphics or commercial printing simply to keep paying their rent."
+       },
+       {
+        "key": "G",
+        "text": "Nora explained that certain letter pairs — an open T beside an O, for instance — naturally trap pockets of empty air. Rather than trusting ruler marks blindly, painters judge optical spacing by eye, balancing the volume of background visible between each shape."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "E",
+        "explain": "E describes arriving on Saturday morning and seeing the 'slender brushes made with long squirrel hair', which the next paragraph refers back to with 'that unfamiliar brush'. (E giới thiệu cây cọ lạ mà đoạn sau nhắc lại bằng *that unfamiliar brush*.)"
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "C",
+        "explain": "'that demonstration' in C picks up Nora showing how to roll the handle in the previous paragraph, contrasting the writer's jagged letters with Nora's advice. (C liên kết trực tiếp với phần hướng dẫn cách cầm cọ ngay trước đó.)"
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "G",
+        "explain": "G explains why 'words looked strangely lopsided' when measured strictly with a ruler — introducing optical spacing by eye. (G giải thích lý do đo bằng thước bị lệch bằng khái niệm *optical spacing*.)"
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "A",
+        "explain": "A narrates an accident with the enamel pot on the 'clean dark background' right after the writer started painting the café panel, and Nora showing how to fix it cleanly. (A tiếp nối mạch kể khi tác giả bắt đầu vẽ bảng gỗ cho quán cà phê.)"
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "D",
+        "explain": "'Viewed from across the pavement' echoes 'walked across the narrow street outside to inspect my handiwork properly' in the previous paragraph. (D nối tiếp việc tác giả bước sang bên kia đường để ngắm tấm bảng.)"
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "B",
+        "explain": "B provides a natural conclusion, describing how the writer continued practising after the weekend. F is the distractor: a general historical remark about vinyl machines in the 1990s does not fit anywhere in the personal narrative. (B khép lại bài viết một cách tự nhiên; F là đoạn gây nhiễu.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five people on changing careers into renewable energy",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Tariq — Heat-pump and solar-thermal installer\nAfter twelve years repairing diesel cars, I retrained to install domestic heat pumps and solar water heaters. Physically the job feels cleaner and far kinder on my back than crawling under greasy engines, and homeowners are genuinely pleased to see their fuel bills drop. What caught me off guard was the mountain of compliance paperwork and grant-claim forms waiting after every single installation; nobody mentions that in the glossy training brochures. I am glad I switched, though I always warn fellow mechanics not to assume renewable-energy employers automatically pay more than conventional trades right from day one."
+     },
+     {
+      "label": "B",
+      "text": "Hannah — Community energy coordinator\nI left secondary-school geography teaching to coordinate shared solar rooftops and small hydro projects for rural villages. I accepted a temporary dip in salary during the move, which was manageable only because I had budgeted carefully beforehand. Surprisingly, the knack I developed in classrooms for breaking complicated topics into plain language turned out to be my strongest asset when persuading cautious parish councils. On the frustrating side, I had no idea how painfully slow official planning permissions would be; a modest roof array that takes three days to bolt down can sit awaiting council sign-off for nearly a year."
+     },
+     {
+      "label": "C",
+      "text": "David — Offshore wind turbine engineer\nSpending a decade doing electrical maintenance on oil platforms meant that long rotations at sea and strict helicopter safety briefings already felt second nature, so settling into offshore wind proved far smoother than my family had expected. The real adjustment was working in tight-knit teams of three rather than alongside dozens of colleagues on a huge rig. Last autumn I was offered a senior desk-based planning post, complete with weekends at home, yet I turned it down. Standing at the top of a turbine nacelle on a crisp morning, looking out over miles of calm water, still beats any office view."
+     },
+     {
+      "label": "D",
+      "text": "Priya — Grid battery-storage analyst\nI stumbled into my current role after reading an article about how large battery sites balance wind power across the national grid. Coming straight from bank data analysis, I felt completely out of my depth during my first few technical meetings and spent most evenings poring over introductory engineering guides just to keep up with specialist terminology. That initial steep curve was well worth climbing. People often assume the green-energy sector belongs solely to mechanical engineers, whereas in reality there is huge demand for financial planners, coders and analysts who have never touched a spanner in their lives."
+     },
+     {
+      "label": "E",
+      "text": "Tomas — Commercial rooftop solar surveyor\nFor years I worked as a landscape gardener, so stepping back from hands-on building to measure roofs and assess shading made me worry that the work might prove dull. In practice, visiting a different warehouse, farm or factory every couple of days keeps things lively, and solving awkward structural layouts feels remarkably creative. My one piece of advice to anyone considering a similar leap is to arrange a day shadowing someone already doing the job before spending savings on formal certificates. Watching the daily routine up close tells you far more than any prospectus ever could."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read an article in which five people describe changing careers into renewable energy. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "found that previous experience of explaining difficult ideas clearly proved unexpectedly useful",
+        "answer": "B",
+        "explain": "B (Hannah): 'the knack I developed in classrooms for breaking complicated topics into plain language turned out to be my strongest asset'. (Hannah tận dụng kỹ năng giảng giải vấn đề phức tạp một cách dễ hiểu.)"
+       },
+       {
+        "n": 48,
+        "q": "was surprised by the amount of administrative work required",
+        "answer": "A",
+        "explain": "A (Tariq): 'What caught me off guard was the mountain of compliance paperwork and grant-claim forms'. (Tariq bất ngờ vì khối lượng lớn giấy tờ tuân thủ và hồ sơ trợ cấp.)"
+       },
+       {
+        "n": 49,
+        "q": "suggests observing someone doing the job before paying for qualifications",
+        "answer": "E",
+        "explain": "E (Tomas): 'arrange a day shadowing someone already doing the job before spending savings on formal certificates'. (Tomas khuyên nên đi theo quan sát công việc thực tế trước khi bỏ tiền học chứng chỉ.)"
+       },
+       {
+        "n": 50,
+        "q": "believes the industry welcomes more non-technical professionals than people imagine",
+        "answer": "D",
+        "explain": "D (Priya): 'People often assume the green-energy sector belongs solely to mechanical engineers, whereas in reality there is huge demand for financial planners, coders and analysts'. (Priya nhấn mạnh nhu cầu lớn dành cho nhân sự phi kỹ thuật.)"
+       },
+       {
+        "n": 51,
+        "q": "chose to stay in a practical role instead of accepting a senior office position",
+        "answer": "C",
+        "explain": "C (David): 'offered a senior desk-based planning post… yet I turned it down' because he prefers climbing turbines. (David từ chối vị trí bàn giấy cấp cao để tiếp tục làm kỹ thuật thực địa.)"
+       },
+       {
+        "n": 52,
+        "q": "warns newcomers that starting pay may not surpass that in traditional trades",
+        "answer": "A",
+        "explain": "A (Tariq): 'not to assume renewable-energy employers automatically pay more than conventional trades right from day one'. (Tariq cảnh báo mức lương khởi điểm không chắc cao hơn ngành nghề truyền thống.)"
+       },
+       {
+        "n": 53,
+        "q": "spent free time studying to understand specialist vocabulary",
+        "answer": "D",
+        "explain": "D (Priya): 'spent most evenings poring over introductory engineering guides just to keep up with specialist terminology'. (Priya dành buổi tối đọc sách cơ bản để nắm bắt thuật ngữ chuyên ngành.)"
+       },
+       {
+        "n": 54,
+        "q": "found that past experience of working at sea made adapting straightforward",
+        "answer": "C",
+        "explain": "C (David): 'long rotations at sea and strict helicopter safety briefings already felt second nature, so settling into offshore wind proved far smoother'. (Kinh nghiệm trên giàn khoan giúp David thích nghi dễ dàng với điện gió ngoài khơi.)"
+       },
+       {
+        "n": 55,
+        "q": "was shocked by how long official approval processes could take",
+        "answer": "B",
+        "explain": "B (Hannah): 'I had no idea how painfully slow official planning permissions would be… nearly a year'. (Hannah bất ngờ trước thời gian chờ cấp phép quy hoạch quá lâu.)"
+       },
+       {
+        "n": 56,
+        "q": "had feared that moving away from manual work might prove uninteresting",
+        "answer": "E",
+        "explain": "E (Tomas): 'stepping back from hands-on building… made me worry that the work might prove dull'. (Tomas từng lo lắng rằng việc ngừng lao động chân tay sẽ trở nên nhàm chán.)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

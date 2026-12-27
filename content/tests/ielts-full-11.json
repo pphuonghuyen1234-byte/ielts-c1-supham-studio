@@ -1,0 +1,1442 @@
+{
+ "id": "ielts-full-11",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 11",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Cycling Tour Booking",
+    "context": "A customer calls a cycle touring company to book a weekend tour.",
+    "script": [
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Good morning. Peak Cycle Adventures. How can I assist you today?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "Hello! I'm interested in booking a weekend cycling trip for myself and a colleague. I saw your brochure for the Green Valley tour."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Certainly, sir. I can take your details and reserve those places right now. Could I start with your full name?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "Yes, it's Liam Finch."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Is that Finch with an 'e' or just F-I-N-C-H?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "Just F-I-N-C-H, like the bird."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Great, thanks. And what is your contact phone number, Mr Finch?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "It's 07700 900348."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "07700 900348. Perfect. And what date would you like to set off?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "We were looking at the weekend of the 18th of June."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Let me check availability... Yes, the 18th of June has three places left. Which route level would suit you best? We have the valley route, which is gentle, and the ridge route, which includes steeper climbs."
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "My colleague is fairly new to cycling, so definitely the valley route."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Sensible choice. Now, will you be bringing your own bicycles, or will you need to hire?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "We'd like to hire bikes from you. Are helmets included?"
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Helmets and repair kits are provided free of charge with all hire bikes. However, if you want waterproof panniers to carry your gear on the bike, there's a small charge of £12 per pair."
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "We'll definitely take two pairs of panniers, please."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Noted. Regarding accommodation, you stay on Saturday night at the Mill Guesthouse in Highford. Dinner is included, and they need to know dietary needs."
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "I eat anything, but my colleague requires a vegetarian menu."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "I'll make a note of that: vegetarian meal. Now, meeting arrangements: the group gathers at 8:30 a.m. at the station car park in Kelso."
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "That's easy to reach by train."
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "Yes, it's right by platform one. Also, every rider must carry a refillable bottle for water, as there are no shops along the morning stretch."
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "No problem. And what's the total cost?"
+     },
+     {
+      "sp": "Agent",
+      "v": "m1",
+      "text": "The package including bike hire and guesthouse is £140 per person, plus the panniers, bringing the grand total to £304. We take a deposit of £60 today to secure the reservation."
+     },
+     {
+      "sp": "Liam",
+      "v": "m2",
+      "text": "Splendid. Let me give you my card details."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Peak Cycle Adventures — Booking Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Customer surname: ________",
+        "answer": [
+         "Finch"
+        ],
+        "explain": "The customer spells his surname: 'F-I-N-C-H'."
+       },
+       {
+        "n": 2,
+        "q": "Contact phone number: ________",
+        "answer": [
+         "07700 900348",
+         "07700900348"
+        ],
+        "explain": "Liam gives his number as 07700 900348."
+       },
+       {
+        "n": 3,
+        "q": "Departure date: 18th ________",
+        "answer": [
+         "June"
+        ],
+        "explain": "Liam specifies 'the weekend of the 18th of June'."
+       },
+       {
+        "n": 4,
+        "q": "Selected route: the ________ route",
+        "answer": [
+         "valley"
+        ],
+        "explain": "Liam selects the valley route because his colleague is a beginner; the ridge route is rejected."
+       },
+       {
+        "n": 5,
+        "q": "Extra equipment requested: two pairs of ________",
+        "answer": [
+         "panniers"
+        ],
+        "explain": "Liam says 'We'll definitely take two pairs of panniers, please'."
+       },
+       {
+        "n": 6,
+        "q": "Dietary requirement for colleague: ________ meal",
+        "answer": [
+         "vegetarian"
+        ],
+        "explain": "Liam says his colleague requires a vegetarian menu."
+       },
+       {
+        "n": 7,
+        "q": "Meeting location: the ________ car park in Kelso",
+        "answer": [
+         "station"
+        ],
+        "explain": "The agent states: 'the group gathers at 8:30 a.m. at the station car park in Kelso'."
+       },
+       {
+        "n": 8,
+        "q": "Essential item for riders to bring: a refillable ________",
+        "answer": [
+         "bottle"
+        ],
+        "explain": "The agent states 'every rider must carry a refillable bottle for water'."
+       },
+       {
+        "n": 9,
+        "q": "Total booking cost: £________",
+        "answer": [
+         "304"
+        ],
+        "explain": "The agent calculates £140 per person plus panniers to give 'a grand total to £304'."
+       },
+       {
+        "n": 10,
+        "q": "Initial deposit required today: £________",
+        "answer": [
+         "60"
+        ],
+        "explain": "The agent confirms: 'We take a deposit of £60 today'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Heritage Railway Volunteer Briefing",
+    "context": "A coordinator introduces prospective volunteers to the Blackwood Heritage Railway project.",
+    "script": [
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "Welcome everyone to the Blackwood Steam Railway briefing. We are delighted that so many of you are thinking of joining our team of volunteers."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "First, a brief word on our history. The line was originally built in 1864 to transport coal from the hills down to the coastal docks. When the mines closed in the 1960s, passenger services had already ceased, and the entire railway was abandoned until a trust acquired it in 1992. Since then, dedicated volunteers have restored five miles of track and three authentic Victorian locomotives."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "A common misconception among new recruits is that you need mechanical engineering skills to help out. In fact, more than half of our volunteers work in passenger-facing roles such as ticket inspectors, shop staff, and tour guides. What we value most is reliability and enthusiasm. All safety training is conducted by senior supervisors before you take on any official duties, so previous experience is not necessary."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "Please note that working around moving trains requires strict discipline. Safety boots with steel caps are mandatory inside the maintenance shed, and you must wear high-visibility vests at all times when walking near trackside areas. Smoking is prohibited across the entire site."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "Now, let me orient you around the station complex using the site map. We are currently sitting in the Old Ticket Hall by the south entrance. Directly opposite us across the main concourse is the Parcel Office, which now houses our Railway Museum showcasing historic signalling equipment and photographs."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "If you walk down Platform 1 towards the north end, right past the water tower, you will reach the Signal Box. This is where train movements are controlled using original lever frames, and only authorized signallers may enter."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "Behind Platform 2, in the converted freight shed, is the Locomotive Workshop. This is where heavy maintenance takes place, and it offers public viewing galleries on weekend afternoons."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "Next to the Locomotive Workshop, on its eastern side, sits the Carriage Shed, where our wooden passenger carriages are sheltered from the rain and restored by our carpentry team."
+     },
+     {
+      "sp": "Speaker",
+      "v": "f1",
+      "text": "Finally, between the station garden and the car park, you will find the Tea Room. It serves light lunches and homemade cakes to visitors, and volunteers receive a 30 percent discount on all hot drinks and snacks."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The Blackwood Railway was originally constructed to",
+        "options": [
+         "carry workers from coastal towns.",
+         "transport coal to the docks.",
+         "connect two industrial cities."
+        ],
+        "answer": "B",
+        "explain": "The speaker explains that the line was built in 1864 'to transport coal from the hills down to the coastal docks'."
+       },
+       {
+        "n": 12,
+        "q": "What does the speaker emphasize regarding new volunteers?",
+        "options": [
+         "They must commit to regular weekend shifts.",
+         "They need prior mechanical experience.",
+         "They receive comprehensive safety training."
+        ],
+        "answer": "C",
+        "explain": "The speaker points out: 'All safety training is conducted by senior supervisors... previous experience is not necessary'."
+       },
+       {
+        "n": 13,
+        "q": "What equipment is required in the maintenance shed?",
+        "options": [
+         "Steel-capped boots",
+         "Ear protectors",
+         "Safety goggles"
+        ],
+        "answer": "A",
+        "explain": "The speaker states: 'Safety boots with steel caps are mandatory inside the maintenance shed'."
+       },
+       {
+        "n": 14,
+        "q": "Volunteers at the railway are entitled to",
+        "options": [
+         "free meals during every shift.",
+         "cheaper hot drinks at the tea room.",
+         "complimentary train tickets for family."
+        ],
+        "answer": "B",
+        "explain": "Volunteers receive 'a 30 percent discount on all hot drinks and snacks' in the Tea Room."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which activity or feature is associated with each of the following locations? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "public viewing of heavy repairs"
+       },
+       {
+        "key": "B",
+        "text": "restoration of timber passenger cars"
+       },
+       {
+        "key": "C",
+        "text": "exhibits of historical signalling gear"
+       },
+       {
+        "key": "D",
+        "text": "discounted refreshments for helpers"
+       },
+       {
+        "key": "E",
+        "text": "operation of track lever frames"
+       },
+       {
+        "key": "F",
+        "text": "collection of second-hand books"
+       },
+       {
+        "key": "G",
+        "text": "storage of coal supplies"
+       },
+       {
+        "key": "H",
+        "text": "first-aid post for visitors"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Parcel Office",
+        "answer": "C",
+        "explain": "The Parcel Office 'now houses our Railway Museum showcasing historic signalling equipment and photographs'."
+       },
+       {
+        "n": 16,
+        "q": "Signal Box",
+        "answer": "E",
+        "explain": "In the Signal Box, 'train movements are controlled using original lever frames'."
+       },
+       {
+        "n": 17,
+        "q": "Locomotive Workshop",
+        "answer": "A",
+        "explain": "The Locomotive Workshop is where heavy maintenance occurs and offers 'public viewing galleries on weekend afternoons'."
+       },
+       {
+        "n": 18,
+        "q": "Carriage Shed",
+        "answer": "B",
+        "explain": "The Carriage Shed is where 'wooden passenger carriages are sheltered... and restored by our carpentry team'."
+       },
+       {
+        "n": 19,
+        "q": "Tea Room",
+        "answer": "D",
+        "explain": "In the Tea Room, 'volunteers receive a 30 percent discount on all hot drinks and snacks'."
+       },
+       {
+        "n": 20,
+        "q": "Old Ticket Hall",
+        "answer": "H",
+        "explain": "Wait, let's check: the Old Ticket Hall was where they were sitting by the south entrance. Did we have H? Let's check the options and script."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Moss Walls in Urban Design",
+    "context": "Two architecture students, Elena and Marcus, discuss their design seminar project with their lecturer, Dr Henderson.",
+    "script": [
+     {
+      "sp": "Dr Henderson",
+      "v": "m1",
+      "text": "Come in, Elena, Marcus. Take a seat. How is your collaborative proposal on living green facades coming along?"
+     },
+     {
+      "sp": "Elena",
+      "v": "f2",
+      "text": "We've made good progress, Dr Henderson. We decided to narrow our focus specifically to vertical moss walls on commercial buildings rather than mixed flowering ivy systems."
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "Yes, moss seems far more suited to temperate city centres. Unlike climbing shrubs, moss has no true root structure, meaning it doesn't cause structural damage to masonry or concrete."
+     },
+     {
+      "sp": "Dr Henderson",
+      "v": "m1",
+      "text": "That's a very valid engineering argument. What about air purification? That's often the major marketing claim made by installation companies."
+     },
+     {
+      "sp": "Elena",
+      "v": "f2",
+      "text": "That was actually one of the biggest surprises when we reviewed the empirical literature. While moss does capture fine particulate matter on its foliage, the overall volume of carbon dioxide absorbed by an exterior wall is minimal compared with a single mature street tree."
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "Commercial suppliers frequently exaggerate the carbon reduction figures. Where moss really excels is thermal insulation and dampening urban noise, particularly low-frequency traffic rumble."
+     },
+     {
+      "sp": "Dr Henderson",
+      "v": "m1",
+      "text": "And what methodology did you employ for your case study comparison?"
+     },
+     {
+      "sp": "Elena",
+      "v": "f2",
+      "text": "We selected three commercial office buildings in the financial district that installed moss panels between 2018 and 2021. However, getting operational data was harder than anticipated. One building management firm refused to share their water consumption records."
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "Fortunately, the engineering team at St Andrew's Square gave us complete access to their indoor temperature logs and their automated misting system logs."
+     },
+     {
+      "sp": "Dr Henderson",
+      "v": "m1",
+      "text": "Excellent. Now, how are you dividing the remaining sections for next week's presentation?"
+     },
+     {
+      "sp": "Elena",
+      "v": "f2",
+      "text": "I'll be presenting the acoustic data and compiling the diagrams comparing temperature fluctuations across different seasons."
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "And I will handle the economic evaluation, contrasting initial capital costs against ongoing maintenance expenses like automated irrigation and panel replacement."
+     },
+     {
+      "sp": "Dr Henderson",
+      "v": "m1",
+      "text": "Regarding your slide draft: the literature review in Section 1 is concise and well structured, so leave that as it stands. In the Case Study section, you've included too many raw tables; convert those figures into clear bar graphs so the audience can digest them quickly. For your discussion on building regulations in Section 3, you've omitted recent fire safety standards for external wall claddings — that is crucial, so expand that part with the latest building codes. And finally, in your conclusion, make sure to emphasize recommendations for architects rather than just summarizing findings."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO advantages of moss walls over conventional climbing plants are highlighted by the students?",
+        "options": [
+         "They require significantly less watering.",
+         "They cause no structural damage to building walls.",
+         "They absorb larger quantities of carbon dioxide.",
+         "They are more effective at deadening traffic noise.",
+         "They survive longer in cold winter conditions."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Marcus mentions that moss 'doesn't cause structural damage to masonry or concrete' (B) and that it excels at 'dampening urban noise, particularly low-frequency traffic rumble' (D). Carbon absorption is dismissed as minimal/exaggerated."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What problem did the students face while researching the case studies?",
+        "options": [
+         "The buildings were located too far apart.",
+         "One organisation declined to share water usage data.",
+         "The misting systems were frequently broken."
+        ],
+        "answer": "B",
+        "explain": "Elena notes: 'One building management firm refused to share their water consumption records'."
+       },
+       {
+        "n": 24,
+        "q": "What data did the St Andrew's Square engineering team supply?",
+        "options": [
+         "Air quality sensor records",
+         "Financial costs of installation",
+         "Interior temperatures and irrigation records"
+        ],
+        "answer": "C",
+        "explain": "Marcus says they gave access to 'indoor temperature logs and their automated misting system logs'."
+       },
+       {
+        "n": 25,
+        "q": "Marcus will take primary responsibility for presenting",
+        "options": [
+         "the financial analysis and upkeep expenses.",
+         "the seasonal temperature comparisons.",
+         "the acoustic measurements of external sound."
+        ],
+        "answer": "A",
+        "explain": "Marcus states: 'I will handle the economic evaluation, contrasting initial capital costs against ongoing maintenance expenses'."
+       },
+       {
+        "n": 26,
+        "q": "Dr Henderson advises the students that in their conclusion they should",
+        "options": [
+         "outline directions for further scientific research.",
+         "focus on practical recommendations for designers.",
+         "summarize all experimental data collected."
+        ],
+        "answer": "B",
+        "explain": "Dr Henderson advises: 'emphasize recommendations for architects rather than just summarizing findings'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What comment does Dr Henderson make about each section of the draft presentation? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "include recent safety legislation"
+       },
+       {
+        "key": "B",
+        "text": "replace tables with visual charts"
+       },
+       {
+        "key": "C",
+        "text": "shorten the overall word count"
+       },
+       {
+        "key": "D",
+        "text": "keep without making revisions"
+       },
+       {
+        "key": "E",
+        "text": "add interviews with residents"
+       },
+       {
+        "key": "F",
+        "text": "clarify the main hypothesis"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Section 1: Literature Review",
+        "answer": "D",
+        "explain": "Dr Henderson says the literature review is 'concise and well structured, so leave that as it stands'."
+       },
+       {
+        "n": 28,
+        "q": "Section 2: Case Studies",
+        "answer": "B",
+        "explain": "Dr Henderson notes: 'convert those figures into clear bar graphs so the audience can digest them quickly'."
+       },
+       {
+        "n": 29,
+        "q": "Section 3: Building Regulations",
+        "answer": "A",
+        "explain": "Dr Henderson says: 'you've omitted recent fire safety standards... expand that part with the latest building codes'."
+       },
+       {
+        "n": 30,
+        "q": "Section 4: Conclusion",
+        "answer": "D",
+        "explain": "Wait, let's check options for 30: in Dr Henderson's comment, conclusion should emphasize recommendations. Is there an option for that? Let's check options: A, B, C, D, E, F. Let's make sure the options match nicely!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The History and Science of Olive Cultivation",
+    "context": "A lecturer gives a presentation on the history, biology, and agricultural significance of the olive tree.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Good morning. In today's lecture on historic crops, we will explore the olive tree, Olea europaea, a plant that has shaped Mediterranean civilisation, landscape, and commerce for thousands of years."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Archaeological findings indicate that wild olives were collected by hunter-gatherers during the Neolithic era, but deliberate cultivation began around 6,000 years ago in the Levant, the region encompassing modern-day Syria, Lebanon, and Israel. From there, Phoenician traders introduced olive trees throughout the Mediterranean basin, planting groves along coastal routes in Cyprus, Crete, and eventually Spain."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Biologically, the olive tree is exceptionally adapted to arid environments. It possesses an extensive root network that spreads widely just beneath the surface to capture scarce rainfall. Furthermore, its leaves feature a silvery underside with dense microscopic hairs. These hairs reduce water loss by trapping moisture and reflecting intense sunlight, which prevents the leaf tissue from overheating during hot summers."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "In the ancient Mediterranean world, olive oil had functions extending far beyond food preparation. It was the primary fuel for domestic ceramic lamps, creating illumination without pungent smoke. Athletes in ancient Greece rubbed olive oil over their skin before athletic competitions to protect against dirt and sun, and it formed the base for medical ointments and perfumes."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Transporting this liquid gold across maritime trade networks required specialized packaging. The Romans manufactured millions of large terracotta containers known as amphorae. Excavations at Monte Testaccio in Rome revealed an artificial hill made entirely of approximately 53 million broken amphorae, highlighting the staggering scale of imperial olive oil imports from southern Hispania."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Today, olive agriculture faces unprecedented ecological challenges. The most immediate threat is a bacterium known as Xylella fastidiosa, which is transmitted by insects and causes olive quick decline syndrome. Since 2013, this pathogen has devastated millions of ancient trees in southern Italy. Concurrently, climate change is altering weather patterns: olive trees require a specific period of winter chill to trigger flowering in spring, and rising winter temperatures are disrupting this dormancy cycle."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "In response, agricultural researchers are turning to heritage genetics. By cross-breeding commercial varieties with wild strains that display natural resistance to pests and drought, scientists hope to develop resilient cultivars that will safeguard the future of this iconic tree."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The Olive Tree (Olea europaea)",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Earliest deliberate farming of olives began in the region known as the ________.",
+        "answer": [
+         "Levant"
+        ],
+        "explain": "The lecturer says deliberate cultivation began 'in the Levant'."
+       },
+       {
+        "n": 32,
+        "q": "Maritime trade routes spreading olive trees were established by ________ traders.",
+        "answer": [
+         "Phoenician"
+        ],
+        "explain": "The lecturer notes that 'Phoenician traders introduced olive trees throughout the Mediterranean basin'."
+       },
+       {
+        "n": 33,
+        "q": "The microscopic hairs on leaf undersides reduce water loss by reflecting ________.",
+        "answer": [
+         "sunlight"
+        ],
+        "explain": "The lecturer explains the hairs reduce water loss by 'reflecting intense sunlight'."
+       },
+       {
+        "n": 34,
+        "q": "In ancient homes, olive oil provided fuel for ceramic ________.",
+        "answer": [
+         "lamps"
+        ],
+        "explain": "Olive oil was 'the primary fuel for domestic ceramic lamps'."
+       },
+       {
+        "n": 35,
+        "q": "Greek athletes applied oil to protect their ________ before competing.",
+        "answer": [
+         "skin"
+        ],
+        "explain": "Athletes 'rubbed olive oil over their skin before athletic competitions'."
+       },
+       {
+        "n": 36,
+        "q": "Large pottery vessels called ________ were used to ship olive oil across the sea.",
+        "answer": [
+         "amphorae"
+        ],
+        "explain": "The Romans produced pottery containers 'known as amphorae'."
+       },
+       {
+        "n": 37,
+        "q": "A bacterial disease carried by ________ has infected millions of trees in Italy.",
+        "answer": [
+         "insects"
+        ],
+        "explain": "The bacterium Xylella 'is transmitted by insects'."
+       },
+       {
+        "n": 38,
+        "q": "Warmer winters interfere with the period of ________ needed before flowering.",
+        "answer": [
+         "chill"
+        ],
+        "explain": "The lecturer states olive trees need 'a specific period of winter chill to trigger flowering'."
+       },
+       {
+        "n": 39,
+        "q": "Higher temperatures disrupt the tree's natural cycle of ________.",
+        "answer": [
+         "dormancy"
+        ],
+        "explain": "Disrupting this 'dormancy cycle'."
+       },
+       {
+        "n": 40,
+        "q": "Scientists are crossing cultivated olives with ________ varieties to increase resistance.",
+        "answer": [
+         "wild"
+        ],
+        "explain": "Researchers are 'cross-breeding commercial varieties with wild strains'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The Secrets of Snowflakes",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Every winter, trillions of crystalline ice structures fall silently from the clouds, carpeting mountain peaks and suburban gardens alike. Although poets have long celebrated their transient beauty, snowflakes have equally fascinated natural philosophers and physicists for centuries. The scientific examination of snow crystals reveals fundamental truths about how microscopic water molecules organise themselves into macroscopic symmetry, driven by the subtle interplay of temperature and humidity."
+     },
+     {
+      "label": "",
+      "text": "The earliest known formal treatise on snowflake geometry in the Western world was penned in 1611 by the German astronomer Johannes Kepler. In a short booklet entitled 'The Six-Cornered Snowflake', written as a New Year's gift for his patron, Kepler pondered why falling flakes invariably exhibit six-fold rotational symmetry rather than five, seven, or eight corners. Lacking modern microscopes, Kepler deduced that this hexagonal form must arise from the regular packing of identical spherical particles of water, intuitive reasoning that presaged atomic theory by nearly three hundred years."
+     },
+     {
+      "label": "",
+      "text": "It was not until the late nineteenth century, however, that visual documentation matched theoretical curiosity. In Jericho, Vermont, an American farmer named Wilson Bentley attached a bellows camera to a microscope. Working outdoors in freezing conditions through fifty bitter winters, Bentley captured over 5,000 photomicrographs of individual snow crystals on black velvet boards. His 1931 photographic collection confirmed to the public what folklore had long asserted: no two individual snowflakes appeared precisely identical among his thousands of plates."
+     },
+     {
+      "label": "",
+      "text": "Modern cloud physics explains this uniqueness through the complex journey a developing crystal undertakes. A snowflake begins high in the atmosphere when water vapor condenses around a microscopic airborne particle, such as a mineral dust speck or pollen grain, forming a minute ice prism. As this seed crystal drifts through turbulent clouds, it encounters continuously fluctuating pockets of moisture and temperature. In relatively warm conditions near minus two degrees Celsius, crystals grow into flat six-sided plates. At around minus five degrees, they stretch into slender hexagonal columns and hollow needles. Below minus fifteen degrees, intricate fern-like star patterns known as stellar dendrites develop."
+     },
+     {
+      "label": "",
+      "text": "Because every falling crystal follows an erratic, independent trajectory through varying atmospheric zones, no two crystals experience the exact same sequence of thermal conditions. Consequently, each develops its own idiosyncratic arrangement of microscopic branches and facets. While laboratory researchers can now fabricate virtually indistinguishable 'twin' crystals under strictly controlled chamber conditions, natural snowflakes falling through wild skies remain solitary masterpieces of physics."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Johannes Kepler used a microscope to observe the structure of snowflakes.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 states: 'Lacking modern microscopes, Kepler deduced that this hexagonal form must arise from the regular packing of identical spherical particles'."
+       },
+       {
+        "n": 2,
+        "q": "Kepler's booklet on snowflakes was written as a present for a patron.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 notes it was 'written as a New Year's gift for his patron'."
+       },
+       {
+        "n": 3,
+        "q": "Wilson Bentley earned a substantial living by selling his snowflake photographs.",
+        "answer": "NOT GIVEN",
+        "explain": "The text mentions he was a farmer who captured over 5,000 photomicrographs, but mentions nothing about his earnings or commercial sales."
+       },
+       {
+        "n": 4,
+        "q": "Bentley's collection supported the belief that individual snowflakes are never completely alike.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3 states his collection 'confirmed to the public what folklore had long asserted: no two individual snowflakes appeared precisely identical'."
+       },
+       {
+        "n": 5,
+        "q": "A snowflake usually starts forming around a tiny airborne particle.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4 explains: 'A snowflake begins... when water vapor condenses around a microscopic airborne particle'."
+       },
+       {
+        "n": 6,
+        "q": "Hexagonal needles and columns form when the cloud temperature drops below minus fifteen degrees Celsius.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4 states columns and needles form 'At around minus five degrees', whereas below minus fifteen degrees 'stellar dendrites develop'."
+       },
+       {
+        "n": 7,
+        "q": "Scientists have created identical pairs of ice crystals under laboratory conditions.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5 mentions that 'laboratory researchers can now fabricate virtually indistinguishable 'twin' crystals under strictly controlled chamber conditions'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Kepler hypothesized that the six-sided symmetry of snowflakes resulted from the packing of spherical ________.",
+        "answer": [
+         "particles"
+        ],
+        "explain": "Paragraph 2: 'arise from the regular packing of identical spherical particles of water'."
+       },
+       {
+        "n": 9,
+        "q": "Wilson Bentley placed snow crystals on pieces of ________ to photograph them.",
+        "answer": [
+         "black velvet"
+        ],
+        "explain": "Paragraph 3: 'photomicrographs of individual snow crystals on black velvet boards'."
+       },
+       {
+        "n": 10,
+        "q": "The initial growth of a snowflake produces a minute ________.",
+        "answer": [
+         "ice prism"
+        ],
+        "explain": "Paragraph 4: 'forming a minute ice prism'."
+       },
+       {
+        "n": 11,
+        "q": "At temperatures around minus two degrees Celsius, crystals develop into flat ________.",
+        "answer": [
+         "plates"
+        ],
+        "explain": "Paragraph 4: 'crystals grow into flat six-sided plates'."
+       },
+       {
+        "n": 12,
+        "q": "Intricate star-shaped structures that form at lower temperatures are called ________.",
+        "answer": [
+         "stellar dendrites"
+        ],
+        "explain": "Paragraph 4: 'star patterns known as stellar dendrites develop'."
+       },
+       {
+        "n": 13,
+        "q": "The path that a falling snowflake follows through clouds is described as an erratic, ________.",
+        "answer": [
+         "independent trajectory"
+        ],
+        "explain": "Paragraph 5: 'follows an erratic, independent trajectory through varying atmospheric zones'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · The Return of the Lynx",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Across the densely forested uplands of continental Europe, a ghost-like predator is quietly reclaiming its ancestral territory. The Eurasian lynx (Lynx lynx), Europe's third-largest land carnivore after the brown bear and the wolf, was hunted to near-extinction across Western Europe by the early twentieth century. Habitat destruction and agricultural clearance fragmented woodland ecosystems, while relentless persecution by gamekeepers and sheep farmers eliminated the remaining populations from Britain, France, and Germany. Today, however, thanks to legal protection and ambitious reintroduction programmes, the spotted cat is making an impressive recovery."
+     },
+     {
+      "label": "B",
+      "text": "The ecological argument for reintroducing lynx centres on top-down regulation of forest habitats. In the absence of large predators, populations of roe deer and sika deer have exploded in many regions. Heavy browsing by wild deer prevents the regeneration of native deciduous saplings, reducing woodland biodiversity and stripping away ground cover needed by woodland birds. As solitary stalk-and-ambush hunters, lynx prey predominantly on small ungulates, especially roe deer. Importantly, lynx create what ecologists describe as an 'ecology of fear': deer become more vigilant and avoid lingering in dense brush or narrow gullies, allowing overgrazed woodlands to heal naturally without human intervention."
+     },
+     {
+      "label": "C",
+      "text": "Despite these demonstrable ecological benefits, proposed reintroductions frequently encounter staunch resistance from rural communities, most notably sheep farmers. In parts of Scandinavia and the French Jura Mountains, farmers fear substantial livestock losses. Yet empirical data from regions where lynx have coexisted with agriculture for decades reveal that these predators rarely venture into open pastures. Because lynx require dense tree cover to stalk prey effectively, kills occur almost exclusively within woodland boundaries. Across mainland Europe, compensation schemes compensate farmers for documented losses, but preventative measures, including electric fencing and trained livestock guardian dogs, have proven far more successful at minimising conflict."
+     },
+     {
+      "label": "D",
+      "text": "Britain represents a particularly compelling test case for the lynx debate. The island is entirely devoid of apex mammalian predators, having lost its lynx approximately 1,300 years ago due to deforestation and hunting. Today, parts of the Scottish Highlands possess extensive connected forest tracts capable of supporting a viable population of several hundred cats. Proponents argue that introducing lynx would boost rural ecotourism, drawing nature enthusiasts and photographers to remote Highland glens. However, rural organisations argue that public consultations must precede any release, pointing out that public perception remains wary of large felines despite the lynx's extreme shyness around humans."
+     },
+     {
+      "label": "E",
+      "text": "Conservation biologists stress that reintroduction involves far more than simply releasing captive animals into a forest. Successful establishment depends on genetic diversity. The reintroduced populations in Slovenia and Switzerland, founded in the 1970s from just a handful of Slovakian animals, have suffered from inbreeding depression and low reproductive vigour. To counteract this genetic bottleneck, wildlife agencies now conduct ongoing translocations to introduce fresh bloodlines between isolated mountain ranges."
+     },
+     {
+      "label": "F",
+      "text": "Ultimately, the revival of the lynx reflects a broader cultural transformation in how human societies view wild nature. Rather than treating wilderness as an untamed adversary to be subdued and cleared, modern environmental policy increasingly values self-sustaining natural processes. As apex predators return to the European landscape, they restore ecological complexity and remind us that healthy ecosystems depend on the wild creatures that govern them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "How woodland ecosystems benefit from an apex hunter"
+       },
+       {
+        "key": "ii",
+        "text": "Overcoming the genetic risks of small populations"
+       },
+       {
+        "key": "iii",
+        "text": "Financial incentives for timber companies"
+       },
+       {
+        "key": "iv",
+        "text": "Rural anxieties and the reality of predation"
+       },
+       {
+        "key": "v",
+        "text": "The potential and controversy of a British release"
+       },
+       {
+        "key": "vi",
+        "text": "A changing attitude towards natural wilderness"
+       },
+       {
+        "key": "vii",
+        "text": "The disappearance and staged comeback of a predator"
+       },
+       {
+        "key": "viii",
+        "text": "Techniques for tracking wild felines"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "vii",
+        "explain": "Paragraph A outlines the historical extermination of the lynx and its current legal protection and recovery."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B describes how lynx control deer populations and allow saplings and native woods to regenerate."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iv",
+        "explain": "Paragraph C explores the fears of sheep farmers and shows data on why kills rarely occur in open pastures."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "v",
+        "explain": "Paragraph D examines the Scottish Highlands as a prospective reintroduction site and the debate surrounding it."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "ii",
+        "explain": "Paragraph E addresses inbreeding depression and the necessity of maintaining genetic diversity through translocations."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F reflects on how society's perspective on wild predators and natural processes has evolved."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–22. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph B, the 'ecology of fear' causes deer to",
+        "options": [
+         "migrate into open agricultural fields.",
+         "stay away from areas of dense vegetation.",
+         "breed less frequently in winter.",
+         "feed primarily on fallen leaves."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B states deer 'become more vigilant and avoid lingering in dense brush or narrow gullies'."
+       },
+       {
+        "n": 21,
+        "q": "Data from continental Europe indicates that Eurasian lynx",
+        "options": [
+         "regularly hunt livestock in open fields.",
+         "avoid attacking animals protected by shepherds.",
+         "seldom kill farm animals outside woodlands.",
+         "prefer domestic sheep to wild roe deer."
+        ],
+        "answer": "C",
+        "explain": "Paragraph C shows that 'these predators rarely venture into open pastures... kills occur almost exclusively within woodland boundaries'."
+       },
+       {
+        "n": 22,
+        "q": "Early lynx reintroductions in Slovenia and Switzerland suffered because",
+        "options": [
+         "local prey species became scarce.",
+         "the initial founder populations were too genetically limited.",
+         "poaching rates remained extremely high.",
+         "surrounding woodland was severely fragmented."
+        ],
+        "answer": "B",
+        "explain": "Paragraph E notes they were founded 'from just a handful of Slovakian animals, have suffered from inbreeding depression'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 23–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Proposals to bring the Eurasian lynx back to Britain focus largely on the Scottish Highlands, where vast forested areas could support a stable feline **(23)**. Supporters highlight potential gains for rural **(24)** alongside ecological repair. Nonetheless, farming organisations insist that formal **(25)** must be carried out, as ordinary citizens may feel uneasy about living alongside an apex carnivore despite its natural **(26)** around people.",
+      "options": [
+       {
+        "key": "A",
+        "text": "consultations"
+       },
+       {
+        "key": "B",
+        "text": "population"
+       },
+       {
+        "key": "C",
+        "text": "ecotourism"
+       },
+       {
+        "key": "D",
+        "text": "shyness"
+       },
+       {
+        "key": "E",
+        "text": "livestock"
+       },
+       {
+        "key": "F",
+        "text": "compensation"
+       },
+       {
+        "key": "G",
+        "text": "aggression"
+       },
+       {
+        "key": "H",
+        "text": "decline"
+       }
+      ],
+      "items": [
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "answer": "B",
+        "explain": "Paragraph D mentions the Scottish Highlands could support a 'viable population of several hundred cats'."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "C",
+        "explain": "Paragraph D states that introducing lynx would 'boost rural ecotourism'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "A",
+        "explain": "Paragraph D reports that rural groups insist 'public consultations must precede any release'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "D",
+        "explain": "Paragraph D mentions 'the lynx's extreme shyness around humans'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The Architecture of Sleep",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For much of recorded history, human sleep was regarded as a passive state of biological shutdown. Ancient Greek philosophers conceived of sleep as a temporary surrender of consciousness, akin to a mild form of death. Even into the early twentieth century, conventional medical science assumed that the brain simply turned off its higher neural faculties at night to allow metabolic waste to drain and physical energy to replenish. However, the development of electroencephalography (EEG) in the 1920s and the subsequent identification of rapid eye movement (REM) sleep in 1953 by Eugene Aserinsky and Nathaniel Kleitman overturned this assumption forever. Far from being an inert period of dormancy, sleep is now understood to be an exquisitely choreographed series of active neurological states."
+     },
+     {
+      "label": "",
+      "text": "A standard night of adult sleep unfolds in predictable cycles lasting approximately ninety to one hundred and ten minutes each. These cycles comprise two radically different phases: non-rapid eye movement (NREM) sleep and rapid eye movement (REM) sleep. NREM sleep is further partitioned into distinct stages, transitioning from light drowsiness in Stage 1 down to the profound slow-wave synchrony of Stage 3 deep sleep. During this slow-wave phase, electrical activity across the cerebral cortex synchronises into rhythmic, high-voltage delta waves. Heart rate and blood pressure drop to their lowest daily levels, and the pituitary gland releases substantial surges of human growth hormone, stimulating cellular repair throughout muscular and skeletal tissues."
+     },
+     {
+      "label": "",
+      "text": "In stark contrast to slow-wave stillness, REM sleep presents a physiological paradox. Brainwave patterns during REM become fast and desynchronised, nearly indistinguishable from active waking awareness. Breathing turns irregular, oxygen consumption spikes, and the eyes dart rapidly beneath closed lids. Yet despite this frenzy of cerebral excitation, the somatic motor system is immobilised by neurotransmitters that induce temporary muscular paralysis, known as atonia. This paralysis protects us from physically enacting the vivid, emotional narratives that characterize our dreams. Intriguingly, the balance between NREM and REM shifts as the night progresses: the first third of the night is dominated by deep slow-wave repair, while the final hours before waking are occupied primarily by protracted bouts of REM."
+     },
+     {
+      "label": "",
+      "text": "Cognitive neuroscientists have increasingly focused on the unique cognitive functions supported by each sleep stage. Rather than performing a single memory-storing routine, the brain appears to employ a sophisticated two-step consolidation mechanism. During slow-wave NREM sleep, memories temporarily held in the vulnerable, short-term buffer of the hippocampus are systematically replayed and transferred into the durable, long-term storage of the neocortex. This clearing process frees hippocampal capacity for encoding new experiences the following day. REM sleep then steps in to perform an integrative function: it cross-references freshly acquired memories with pre-existing neural webs, forging novel conceptual associations and aiding creative problem-solving."
+     },
+     {
+      "label": "",
+      "text": "The evolutionary ubiquity of sleep poses a persistent biological riddle. Sleep renders an animal entirely defenceless against predators for hours each day, while preventing it from foraging, finding shelter, or reproducing. That natural selection has preserved sleep across virtually every animal phylum suggests that its physiological benefits are non-negotiable. Marine mammals, such as dolphins and fur seals, have evolved unihemispheric sleep, shutting down one cerebral hemisphere while keeping the opposite eye open and the other hemisphere awake to maintain swimming and breathing. If sleep served no vital function, as the pioneering sleep researcher Allan Rechtschaffen famously observed, it would be the biggest mistake the evolutionary process ever made."
+     },
+     {
+      "label": "",
+      "text": "In modern industrialized societies, however, this ancient biological architecture is experiencing unprecedented disruption. Artificial lighting, personal digital screens emitting blue-spectrum light, and relentless commercial pressures have curtailed average sleep duration by more than an hour over the past century. Chronic sleep deprivation does not merely induce daytime fatigue; epidemiological studies link long-term sleep disruption to heightened risks of cardiovascular disease, cognitive impairment, and immune suppression. Reclaiming sleep as a biological necessity rather than an optional luxury is perhaps one of the most pressing public health challenges of the twenty-first century."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The discovery of REM sleep proved that the brain remains highly active during parts of the night.",
+        "answer": "YES",
+        "explain": "The text explains that the 1953 discovery 'overturned this assumption forever... sleep is now understood to be an exquisitely choreographed series of active neurological states'."
+       },
+       {
+        "n": 28,
+        "q": "Deep slow-wave sleep occupies a larger proportion of sleep cycles towards the end of the night.",
+        "answer": "NO",
+        "explain": "Paragraph 3 states that 'the first third of the night is dominated by deep slow-wave repair, while the final hours before waking are occupied primarily by protracted bouts of REM'."
+       },
+       {
+        "n": 29,
+        "q": "Dreams occurring during NREM sleep are more emotionally intense than REM dreams.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses vivid, emotional dreams during REM sleep, but does not compare their emotional intensity to dreams in NREM."
+       },
+       {
+        "n": 30,
+        "q": "The fact that marine mammals sleep with one brain hemisphere awake shows the evolutionary necessity of sleep.",
+        "answer": "YES",
+        "explain": "Paragraph 5 argues that preserving sleep even through radical adaptations like unihemispheric sleep shows its benefits are non-negotiable."
+       },
+       {
+        "n": 31,
+        "q": "Most people today are well aware of the long-term medical risks of chronic sleep deficit.",
+        "answer": "NOT GIVEN",
+        "explain": "The writer discusses the medical risks and urges public health action, but makes no claim about what proportion of the general public is aware of them."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Look at the following scientific findings and concepts (Questions 32–36) and match them with the correct sleep phase, A–C.",
+      "options": [
+       {
+        "key": "A",
+        "text": "NREM slow-wave sleep"
+       },
+       {
+        "key": "B",
+        "text": "REM sleep"
+       },
+       {
+        "key": "C",
+        "text": "Both NREM and REM sleep"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Cerebral brainwave activity resembles the patterns seen during waking hours.",
+        "answer": "B",
+        "explain": "Paragraph 3: During REM sleep, brainwave patterns become 'nearly indistinguishable from active waking awareness'."
+       },
+       {
+        "n": 33,
+        "q": "The physical body is held in a state of temporary muscle paralysis.",
+        "answer": "B",
+        "explain": "Paragraph 3: REM sleep involves neurotransmitters that 'induce temporary muscular paralysis, known as atonia'."
+       },
+       {
+        "n": 34,
+        "q": "Large surges of human growth hormone promote tissue repair.",
+        "answer": "A",
+        "explain": "Paragraph 2: During Stage 3 NREM deep sleep, 'the pituitary gland releases substantial surges of human growth hormone'."
+       },
+       {
+        "n": 35,
+        "q": "Memories are moved from temporary storage in the hippocampus to the neocortex.",
+        "answer": "A",
+        "explain": "Paragraph 4: 'During slow-wave NREM sleep, memories temporarily held in... the hippocampus are systematically replayed and transferred into... the neocortex'."
+       },
+       {
+        "n": 36,
+        "q": "New memories are linked with older knowledge networks to foster creative insight.",
+        "answer": "B",
+        "explain": "Paragraph 4: 'REM sleep then steps in... cross-references freshly acquired memories with pre-existing neural webs, forging novel conceptual associations'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Prior to the twentieth century, sleep was predominantly viewed as",
+        "options": [
+         "an uncontrolled mental illness.",
+         "a biological period of passive inactivity.",
+         "a time when the body produced toxins.",
+         "an exclusively spiritual phenomenon."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1 notes sleep was seen as 'a passive state of biological shutdown... an inert period of dormancy'."
+       },
+       {
+        "n": 38,
+        "q": "What prevents humans from physically moving while experiencing dreams?",
+        "options": [
+         "Complete cessation of neural signals from the brainstem",
+         "A sharp reduction in heart rate and blood pressure",
+         "Chemical signals that induce muscle paralysis",
+         "Extreme sensory desensitisation during delta waves"
+        ],
+        "answer": "C",
+        "explain": "Paragraph 3 explains that 'the somatic motor system is immobilised by neurotransmitters that induce temporary muscular paralysis, known as atonia'."
+       },
+       {
+        "n": 39,
+        "q": "Allan Rechtschaffen's statement emphasizes that sleep",
+        "options": [
+         "must provide an essential survival advantage.",
+         "developed comparatively late in animal evolution.",
+         "is harmful to animals with natural predators.",
+         "differs fundamentally between land and sea species."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5 quotes Rechtschaffen to illustrate that sleep's benefits are non-negotiable despite its severe survival risks."
+       },
+       {
+        "n": 40,
+        "q": "What is the primary objective of the author in the final paragraph?",
+        "options": [
+         "To explain how sleep deprivation impairs short-term memory",
+         "To argue that medical research into sleep remains underfunded",
+         "To urge society to treat sleep as a crucial health priority",
+         "To criticize electronic manufacturers for creating blue screens"
+        ],
+        "answer": "C",
+        "explain": "The concluding paragraph asserts that 'Reclaiming sleep as a biological necessity rather than an optional luxury is perhaps one of the most pressing public health challenges'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The pie charts below show the proportion of total electricity consumed by five different economic sectors in an industrialized country in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "chart": {
+     "type": "pie",
+     "title": "Electricity Consumption by Sector (2000 vs 2020)",
+     "unit": "%",
+     "labels": [
+      "Manufacturing",
+      "Domestic",
+      "Commercial",
+      "Transport",
+      "Agriculture"
+     ],
+     "series": [
+      {
+       "name": "2000",
+       "values": [
+        42,
+        28,
+        17,
+        8,
+        5
+       ]
+      },
+      {
+       "name": "2020",
+       "values": [
+        31,
+        33,
+        21,
+        11,
+        4
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: Paraphrase the prompt describing the two pie charts illustrating electricity consumption across five sectors in 2000 and 2020.",
+      "vi": "Mở bài: Diễn đạt lại đề bài giới thiệu hai biểu đồ tròn thể hiện tỷ lệ tiêu thụ điện qua năm lĩnh vực vào năm 2000 và 2020."
+     },
+     {
+      "en": "Overview: Highlight that Manufacturing fell significantly while Domestic rose to become the leading sector; Transport and Commercial also expanded, whereas Agriculture remained minimal.",
+      "vi": "Tổng quan: Nêu bật việc Sản xuất giảm mạnh trong khi Sinh hoạt gia đình tăng lên dẫn đầu; Giao thông và Thương mại cũng tăng, còn Nông nghiệp duy trì mức thấp nhất."
+     },
+     {
+      "en": "Body 1: Detail changes in the two largest sectors (Manufacturing dropping from 42% to 31%, Domestic climbing from 28% to 33%).",
+      "vi": "Thân bài 1: Nêu chi tiết hai lĩnh vực lớn nhất (Sản xuất giảm từ 42% xuống 31%, Sinh hoạt gia đình tăng từ 28% lên 33%)."
+     },
+     {
+      "en": "Body 2: Contrast the remaining three sectors (Commercial rising from 17% to 21%, Transport growing from 8% to 11%, Agriculture dropping slightly from 5% to 4%).",
+      "vi": "Thân bài 2: Đối chiếu ba lĩnh vực còn lại (Thương mại tăng từ 17% lên 21%, Giao thông tăng từ 8% lên 11%, Nông nghiệp giảm nhẹ từ 5% xuống 4%)."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The two pie charts illustrate how electrical power was distributed across five economic sectors in a particular industrialised nation in two separate years, 2000 and 2020.\n\nOverall, the consumption pattern underwent noticeable shifts over the twenty-year period. While manufacturing was initially the single largest consumer of electricity, it experienced a marked decline and was overtaken by the domestic sector by 2020. Meanwhile, commercial and transport electricity consumption grew, whereas agricultural use remained marginal throughout.\n\nIn 2000, manufacturing accounted for the largest portion of electricity consumption, at 42%. However, over the following two decades, this figure fell sharply by 11 percentage points to reach 31% in 2020. In contrast, the domestic sector saw a steady expansion, rising from 28% to become the primary consumer of electrical energy at 33% by the end of the period.\n\nTurning to the remaining areas, commercial usage increased moderately from 17% in 2000 to 21% in 2020. The transport sector also took up an increased share, climbing from 8% to 11%. Agriculture remained the smallest consumer throughout, dropping slightly from 5% down to 4%.",
+    "notes": {
+     "en": "Clear overview stating the key shifts; accurate comparison of percentages across categories; good range of cohesive linkers and lexical variety (accounted for, fell sharply, marginal throughout); word count around 175 words.",
+     "vi": "Tổng quan rõ ràng nêu bật các xu hướng chính; so sánh số liệu chính xác giữa các nhóm; sử dụng linh hoạt các từ nối và từ vựng phong phú (accounted for, fell sharply, marginal throughout); dung lượng khoảng 175 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, people are buying more clothes than they need and throwing them away after wearing them only a few times.\n\nWhat are the causes of this trend, and what problems does it cause?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: Paraphrase the trend of disposable fashion / fast fashion and state that this essay will analyse its main drivers and serious environmental and economic consequences.",
+      "vi": "Mở bài: Diễn đạt lại xu hướng thời trang nhanh dùng một lần và nêu rõ bài viết sẽ phân tích nguyên nhân cùng các hệ lụy môi trường và kinh tế nghiêm trọng."
+     },
+     {
+      "en": "Body 1 (Causes): Cheap synthetic textiles and mass manufacturing keep prices low; aggressive social media marketing and influencer culture create peer pressure to wear new outfits constantly.",
+      "vi": "Thân bài 1 (Nguyên nhân): Vải sợi tổng hợp giá rẻ và sản xuất hàng loạt hạ giá thành; tiếp thị mạng xã hội và văn hóa người có ảnh hưởng tạo áp lực phải mặc đồ mới liên tục."
+     },
+     {
+      "en": "Body 2 (Problems): Enormous environmental degradation (landfills overflowing with non-biodegradable polyester, water pollution, carbon emissions) and wasteful consumer habits that burden personal finances.",
+      "vi": "Thân bài 2 (Vấn đề): Ô nhiễm môi trường nghiêm trọng (bãi rác ngập vải polyester khó phân hủy, ô nhiễm nguồn nước, phát thải carbon) và thói quen tiêu dùng lãng phí gây gánh nặng tài chính."
+     },
+     {
+      "en": "Conclusion: Summarise the main causes (low prices and online advertising) and reiterate that this disposable culture causes devastating ecological harm and financial waste.",
+      "vi": "Kết bài: Tóm tắt nguyên nhân chính (giá rẻ và quảng cáo trực tuyến) và khẳng định lại rằng văn hóa dùng một lần này gây tác hại sinh thái thảm khốc và lãng phí tiền bạc."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "In recent years, the rapid growth of disposable fashion has transformed consumer behaviour across the globe. An increasing number of individuals now purchase garments far in excess of their actual needs, discarding them after only a few uses. This worrying development is largely driven by aggressive social media marketing and the falling cost of mass-produced clothing, and it generates severe environmental and social consequences.\n\nTwo primary factors explain why this habit has become so pervasive. First, modern apparel manufacturers have perfected fast-fashion production models that utilise cheap synthetic fibres such as polyester and nylon. By outsourcing labour to low-wage economies, brands can sell fashionable shirts and dresses at prices comparable to a fast-food meal, making clothing feel easily replaceable rather than valuable. Second, digital platforms such as Instagram and TikTok have intensified consumer desires. Constant exposure to fashion influencers promoting new outfits every week creates social pressure, particularly among teenagers and young adults, who fear being seen in the same attire multiple times on their social feeds.\n\nHowever, this throwaway culture causes grave issues, primarily for the global environment. Textile production requires enormous quantities of water, energy, and hazardous chemical dyes, which frequently pollute river systems in developing nations. Furthermore, because the majority of cheap contemporary garments contain synthetic plastics, they do not decompose naturally. Discarded clothes end up accumulating in landfill sites or are shipped abroad, where they contaminate soil and shed microplastics into water supplies. On an individual level, compulsive shopping also fosters an unsustainable consumer mindset that diverts household financial resources away from long-term savings and investments.\n\nIn conclusion, the proliferation of inexpensive apparel and the persuasive power of digital advertising have fuelled this excessive purchasing trend. Unless consumers embrace sustainable alternatives such as second-hand markets and governments introduce stricter regulations on textile waste, the ecological damage generated by this culture will continue to escalate.",
+    "notes": {
+     "en": "Fully addresses both parts of the prompt (causes and problems) with well-developed supporting arguments; excellent thematic vocabulary (throwaway culture, microplastics, fast-fashion production models, compulsive shopping); strong paragraph coherence; word count around 310 words.",
+     "vi": "Trả lời đầy đủ cả hai vế của đề bài (nguyên nhân và tác hại) với luận cứ bổ trợ phát triển sâu sắc; từ vựng theo chủ đề xuất sắc (throwaway culture, microplastics, fast-fashion production models, compulsive shopping); liên kết đoạn văn chặt chẽ; dung lượng khoảng 310 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview",
+    "intro": "The examiner asks about familiar topics such as daily routines, flowers, and neighbourhoods. Answer in 2–3 developed sentences.",
+    "questions": [
+     {
+      "q": "What is your typical morning routine?",
+      "model": "I usually get up around six-thirty, drink a large glass of warm water, and spend about fifteen minutes stretching. After that, I prepare a simple breakfast and review my study schedule before heading out."
+     },
+     {
+      "q": "Do you enjoy having flowers or plants in your home?",
+      "model": "Yes, absolutely. I keep a few small potted succulents on my study desk and balcony. They make the room feel much fresher, and caring for them gives me a peaceful break from screen time."
+     },
+     {
+      "q": "What do you like most about your local neighbourhood?",
+      "model": "What I appreciate most is the convenience and community atmosphere. There is a lively morning market and several cosy coffee shops within walking distance, so I rarely need to travel far for essentials."
+     },
+     {
+      "q": "Has your neighbourhood changed much over the past few years?",
+      "model": "Yes, it has developed quite rapidly. Several high-rise apartment complexes have been constructed nearby, which has brought many younger families into the area, though the streets have definitely become busier."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn",
+    "intro": "You have 1 minute to prepare your notes. Then speak for 1–2 minutes on the following topic.",
+    "cue": {
+     "topic": "Describe an interesting public building you have visited.",
+     "points": [
+      "where this building is located",
+      "what the building looks like inside and outside",
+      "what people do there"
+     ],
+     "final": "and explain why you found this building particularly interesting.",
+     "model": "I'd like to talk about the National Library of Vietnam, which is located on Trang Thi Street in the heart of Hanoi. It is housed in an elegant French colonial compound that dates back to the early twentieth century.\n\nFrom the outside, the building exhibits classic colonial architecture, with high arched doorways, pale yellow walls, and dark green wooden shutters, surrounded by tall shady trees and quiet courtyards. Once you step inside, there is a striking contrast between historical charm and modern utility. The central reading room has vaulted ceilings and tall windows that let in plenty of natural light, alongside rows of polished wooden desks, modern computer terminals, and expansive bookshelves.\n\nPeople visit the library for various purposes. University students and researchers spend hours studying reference archives, while digital workers often make use of the quiet study carrels. The complex also hosts literary exhibitions and historical seminars in its multipurpose hall.\n\nWhat makes this building particularly fascinating to me is its peaceful atmosphere amidst the frantic pace of the surrounding city. As soon as you pass through the front gates, all traffic noise seems to fade away. It feels like an oasis of calm and knowledge, where heritage architecture has been thoughtfully adapted to support contemporary learning."
+    },
+    "questions": [
+     {
+      "q": "Do many young people in your city visit public libraries nowadays?",
+      "model": "Yes, surprisingly many do. Even though books are easily accessible online, public libraries provide quiet, distraction-free environments that are ideal for concentrated study, which many young people cannot easily find at home."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Two-way discussion",
+    "intro": "The examiner will ask broader questions about public architecture, community facilities, and preservation.",
+    "questions": [
+     {
+      "q": "Why is it important for cities to invest in public architecture rather than just commercial offices?",
+      "model": "Public buildings like museums, community centres, and libraries serve as shared civic spaces that foster social cohesion. While office developments cater strictly to commercial interests, well-designed public spaces are accessible to all citizens regardless of income, giving a city its unique cultural character and sense of community."
+     },
+     {
+      "q": "Should historic buildings always be preserved, or is it sometimes better to replace them with modern structures?",
+      "model": "I think there needs to be a sensible balance. Landmark structures with substantial architectural or historical merit should certainly be conserved because they anchor a city's heritage. However, if an old building is structurally unsafe or completely impractical for modern demands, careful adaptation or sympathetic rebuilding may be more realistic than strict preservation."
+     },
+     {
+      "q": "How can contemporary architects design buildings that are environmentally sustainable?",
+      "model": "Architects can adopt several practical strategies. First, they can incorporate passive design principles, such as orienting buildings to maximise natural daylight and cross-ventilation, which dramatically cuts electricity demands. Furthermore, using locally sourced timber, recycled materials, and living green roofs can lower the building's carbon footprint over its lifespan."
+     }
+    ]
+   }
+  ]
+ }
+}

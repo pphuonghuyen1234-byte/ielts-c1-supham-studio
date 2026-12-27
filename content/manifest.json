@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Danh mục nội dung. Thêm đề: tạo file trong tests/ rồi khai báo ở đây. status: new (mới, chờ duyệt) | reviewed (đã soát).",
  "tests": [
   {
@@ -2047,6 +2047,54 @@
    "source": "claude",
    "collection": "reading-pred-2612",
    "collectionLabel": "Dự đoán Reading thi máy 12/2026 đến 1/2027"
+  },
+  {
+   "id": "ielts-full-11",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 11",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-full-11.json",
+   "added": "2026-12-28",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-writing-11",
+   "exam": "ielts",
+   "kind": "writing",
+   "title": "IELTS Writing Test 11",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-writing-11.json",
+   "added": "2026-12-28",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-speaking-11",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "IELTS Speaking Test 11",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-speaking-11.json",
+   "added": "2026-12-28",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-reading-11",
+   "exam": "cambridge",
+   "kind": "reading",
+   "title": "C1 Advanced Reading Test 11",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-reading-11.json",
+   "added": "2026-12-28",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {
