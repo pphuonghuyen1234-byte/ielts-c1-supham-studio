@@ -2019,6 +2019,20 @@
    "collectionLabel": "Bộ 6 biểu đồ 12/2026",
    "task": 2,
    "vis": "map"
+  },
+  {
+   "id": "ielts-reading-pred-2612-01",
+   "exam": "ielts",
+   "kind": "reading",
+   "title": "Dự đoán Reading thi máy 12/2026 đến 1/2027 · Listening with their feet",
+   "level": "Dự đoán Reading thi máy 12/2026 đến 1/2027",
+   "stage": 2,
+   "file": "tests/ielts-reading-pred-2612-01.json",
+   "added": "2026-12-27",
+   "status": "new",
+   "source": "claude",
+   "collection": "reading-pred-2612",
+   "collectionLabel": "Dự đoán Reading thi máy 12/2026 đến 1/2027"
   }
  ],
  "targets": {

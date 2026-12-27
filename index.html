@@ -4331,7 +4331,7 @@
           : md(it.q) + (it.root ? ` <strong style="letter-spacing:.04em;">(${esc(it.root)})</strong>` : '');
         return `<div class="qitem" data-item="${k}">${num}${q}<div style="margin-top:6px;">${ctl}</div><div class="qfeed" data-feed="${k}"></div></div>`;
       }).join('');
-      return `<div class="qgroup">${g.title ? `<strong style="display:block; margin-bottom:4px;">${md(g.title)}</strong>` : ''}<div class="qinstr">${md(g.instruction || '')}${g.wordLimit ? ` <strong>${esc(g.wordLimit)}</strong>` : ''}</div>${g.stem ? `<div class="card-soft" style="margin-bottom:8px; font-size:13px;">${md(g.stem)}</div>` : ''}${g.page && g.needsImage ? `<button class="btn btn-outline btn-sm" type="button" data-srcpage="${+g.page}" style="margin-bottom:8px;">Xem trang gốc (tr. ${+g.page})</button><div class="srcpage"></div>` : ''}${opts}${items}</div>`;
+      return `<div class="qgroup">${g.title ? `<strong style="display:block; margin-bottom:4px;">${md(g.title)}</strong>` : ''}<div class="qinstr">${md(g.instruction || '')}${g.wordLimit ? ` <strong>${esc(g.wordLimit)}</strong>` : ''}</div>${(g.charts || []).map(renderVisual).join('')}${g.stem ? `<div class="card-soft" style="margin-bottom:8px; font-size:13px;">${md(g.stem)}</div>` : ''}${g.page && g.needsImage ? `<button class="btn btn-outline btn-sm" type="button" data-srcpage="${+g.page}" style="margin-bottom:8px;">Xem trang gốc (tr. ${+g.page})</button><div class="srcpage"></div>` : ''}${opts}${items}</div>`;
     }
 
     /* Listening: đọc bản ghi bằng giọng máy, mỗi người nói một giọng */
