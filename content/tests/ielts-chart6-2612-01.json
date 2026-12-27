@@ -1,0 +1,94 @@
+{
+ "id": "ielts-chart6-2612-01",
+ "exam": "ielts",
+ "title": "Bộ 6 biểu đồ 12/2026 · Task 1 · Electronic devices in Australia 2008",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart illustrates the percentage of people in four age groups in Australia who used different types of electronic devices in 2008.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "charts": [
+     {
+      "type": "bar",
+      "title": "Electronic devices used in Australia, 2008 (% of each age group)",
+      "unit": "%",
+      "min": 0,
+      "max": 70,
+      "ticks": 7,
+      "labels": [
+       "12-24",
+       "25-50",
+       "51-75",
+       "76+"
+      ],
+      "series": [
+       {
+        "name": "Smartphone",
+        "values": [
+         67,
+         42,
+         32,
+         8
+        ]
+       },
+       {
+        "name": "Tablet",
+        "values": [
+         30,
+         40,
+         21,
+         4
+        ]
+       },
+       {
+        "name": "Laptop",
+        "values": [
+         4,
+         10,
+         41,
+         27
+        ]
+       },
+       {
+        "name": "E-reader",
+        "values": [
+         1,
+         5,
+         4,
+         62
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart (four devices, four age groups, Australia, 2008).",
+      "vi": "Mở bài: diễn đạt lại biểu đồ (bốn thiết bị, bốn nhóm tuổi, Úc, 2008)."
+     },
+     {
+      "en": "Overview: smartphones and tablets were mainly used by younger people; laptops peaked in late middle age; e-readers were dominant only among the oldest.",
+      "vi": "Tổng quan: điện thoại thông minh và máy tính bảng chủ yếu do người trẻ dùng; máy tính xách tay cao nhất ở nhóm trung niên lớn tuổi; máy đọc sách chỉ áp đảo ở nhóm già nhất."
+     },
+     {
+      "en": "Body 1: smartphones 67% to 8%; tablets peak 40% among 25 to 50, then fall to 4%.",
+      "vi": "Thân bài 1: điện thoại 67% xuống 8%; máy tính bảng cao nhất 40% ở nhóm 25 đến 50, rồi giảm còn 4%."
+     },
+     {
+      "en": "Body 2: laptops 4% rising to 41% for 51 to 75, then 27%; e-readers 1 to 5% before jumping to 62% for those over 75.",
+      "vi": "Thân bài 2: máy tính xách tay 4% tăng lên 41% ở nhóm 51 đến 75 rồi 27%; máy đọc sách 1 đến 5% trước khi vọt lên 62% ở nhóm trên 75."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The bar chart shows what proportion of Australians in four age brackets used smartphones, tablets, laptops and e-readers in 2008.\n\nOverall, there was a clear link between age and the type of device people preferred. Smartphones and tablets were most popular with younger Australians, laptops were most widely used by people in late middle age, and e-readers were common only among the oldest group, where they were the leading device.\n\nSmartphone use declined steadily with age. Two thirds of people aged 12 to 24 (67%) used one, compared with 42% of those aged 25 to 50 and 32% of the 51 to 75 group, while the figure for people over 75 was just 8%. Tablets followed a slightly different pattern, peaking at 40% among 25 to 50 year olds before falling to 21% and then only 4% in the oldest bracket.\n\nLaptops and e-readers showed the opposite tendency. Only 4% of the youngest group used a laptop, but the figure rose to 41% among people aged 51 to 75, making it the most popular device for that group, before easing to 27%. E-readers were barely used by anyone under 76, at between 1% and 5%, yet they were used by 62% of people aged 76 and over.",
+    "notes": {
+     "en": "The overview links each device to an age profile instead of listing bars; comparisons are precise (two thirds, peaking at, the opposite tendency); every figure is accurate; about 205 words.",
+     "vi": "Tổng quan gắn mỗi thiết bị với một nhóm tuổi thay vì liệt kê từng cột; so sánh chính xác (two thirds, peaking at, the opposite tendency); mọi số liệu đúng; khoảng 205 từ."
+    }
+   }
+  ]
+ }
+}

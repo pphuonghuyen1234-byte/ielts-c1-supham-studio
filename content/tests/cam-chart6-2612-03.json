@@ -1,0 +1,160 @@
+{
+ "id": "cam-chart6-2612-03",
+ "exam": "cambridge",
+ "title": "Bộ 6 biểu đồ 12/2026 · Proposal: When to visit Melbourne or Darwin",
+ "writing": {
+  "minutes": 45,
+  "tasks": [
+   {
+    "title": "Part 2 · Proposal",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your English club is planning a two-week study trip to Australia next year and must choose between Melbourne and Darwin. A member has found information about the climate in both cities (see the graphs).\n\nThe club secretary has asked members to send in **proposals**. Your proposal should **compare** the weather in the two cities at different times of year, **recommend** which city to visit and when, and **explain** what activities the weather would allow.\n\nWrite your **proposal** in **220 to 260 words**.",
+    "charts": [
+     {
+      "type": "line",
+      "title": "Average daily hours of sunshine",
+      "unit": "hours",
+      "min": 0,
+      "max": 12,
+      "ticks": 6,
+      "labels": [
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr",
+       "May",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Oct",
+       "Nov",
+       "Dec"
+      ],
+      "series": [
+       {
+        "name": "Melbourne",
+        "values": [
+         10,
+         9,
+         8,
+         7,
+         6,
+         6,
+         6,
+         6,
+         6,
+         7,
+         8,
+         10
+        ],
+        "dashed": true
+       },
+       {
+        "name": "Darwin",
+        "values": [
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         11,
+         11,
+         11,
+         10,
+         9,
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "type": "line",
+      "title": "Average temperature",
+      "unit": "°C",
+      "min": 0,
+      "max": 33,
+      "ticks": 11,
+      "labels": [
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr",
+       "May",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Oct",
+       "Nov",
+       "Dec"
+      ],
+      "series": [
+       {
+        "name": "Melbourne",
+        "values": [
+         6,
+         9,
+         11,
+         13,
+         15,
+         17,
+         18,
+         17,
+         14.5,
+         12,
+         10,
+         7.5
+        ],
+        "dashed": true
+       },
+       {
+        "name": "Darwin",
+        "values": [
+         18,
+         20.5,
+         23,
+         25.5,
+         26.5,
+         27.5,
+         29,
+         30,
+         27.5,
+         25.5,
+         24,
+         21
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: aim of the proposal.",
+      "vi": "Mở đầu: mục đích đề xuất."
+     },
+     {
+      "en": "Comparing the cities: Darwin hot all year, sunniest June to September; Melbourne cooler, sunniest December to February, grey mid year.",
+      "vi": "So sánh hai thành phố: Darwin nóng quanh năm, nhiều nắng tháng 6 đến 9; Melbourne mát hơn, nắng nhất tháng 12 đến 2, âm u giữa năm."
+     },
+     {
+      "en": "Recommendation: Melbourne in January, or Darwin in July if the trip must be in the middle of the year.",
+      "vi": "Đề xuất: Melbourne vào tháng 1, hoặc Darwin vào tháng 7 nếu phải đi giữa năm."
+     },
+     {
+      "en": "Activities: beaches, outdoor lessons, walking tours; pack for cool evenings.",
+      "vi": "Hoạt động: biển, học ngoài trời, đi bộ tham quan; mang áo ấm buổi tối."
+     }
+    ],
+    "modelBand": "C1 Advanced · Grade A",
+    "model": "Proposal for the club study trip to Australia\n\nIntroduction\nThis proposal compares the climate of Melbourne and Darwin in order to recommend the best destination and timing for our two-week study trip.\n\nComparing the two cities\nThe two cities have very different climates. Darwin is warm all year round, with average temperatures between about 18°C and 30°C, and it is at its sunniest from June to September, when it enjoys around 11 hours of sunshine a day. Melbourne is much cooler, ranging from roughly 6°C to 18°C, and its sunshine pattern is the reverse of Darwin's: it is brightest from December to February, with up to 10 hours a day, but rather grey in the middle of the year.\n\nRecommendation\nIf our trip takes place during the winter holidays in January, I would recommend Melbourne. At that time it offers long sunny days without extreme heat. If, however, the trip has to be in July, Darwin would be the better choice, as Melbourne would be cold and dull, whereas Darwin would be sunny and pleasantly warm, though not at its hottest.\n\nPossible activities\nGood weather would allow us to spend much of our time outdoors. In Melbourne we could combine language classes with walking tours of the city, visits to the beach and trips along the coast. In Darwin, we could visit national parks and outdoor markets. In either case, members should pack a light jacket, since evenings can be cool.",
+    "notes": {
+     "en": "A proposal looks forward and persuades: the writer makes a conditional recommendation (if the trip is in January..., if it has to be in July...); climate data are interpreted for a practical purpose; about 240 words.",
+     "vi": "Đề xuất hướng tới tương lai và thuyết phục: người viết đưa khuyến nghị có điều kiện (if the trip is in January..., if it has to be in July...); số liệu khí hậu được diễn giải cho mục đích thực tế; khoảng 240 từ."
+    }
+   }
+  ]
+ }
+}

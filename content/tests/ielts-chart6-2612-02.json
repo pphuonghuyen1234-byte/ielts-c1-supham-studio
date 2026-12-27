@@ -1,0 +1,98 @@
+{
+ "id": "ielts-chart6-2612-02",
+ "exam": "ielts",
+ "title": "Bộ 6 biểu đồ 12/2026 · Task 1 · Choosing a student representative",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The charts below show the reasons why students in two age groups voted for a particular candidate to be their student representative.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "charts": [
+     {
+      "type": "pie",
+      "title": "Reasons for voting for a student representative (%)",
+      "pies": [
+       {
+        "title": "Students aged 18-22",
+        "slices": [
+         [
+          "Easy to talk to",
+          32
+         ],
+         [
+          "Good speaker",
+          24
+         ],
+         [
+          "Can be trusted",
+          20
+         ],
+         [
+          "Can handle negotiations",
+          16
+         ],
+         [
+          "Knows local traditions",
+          8
+         ]
+        ]
+       },
+       {
+        "title": "Students aged 23-50",
+        "slices": [
+         [
+          "Easy to talk to",
+          22
+         ],
+         [
+          "Good speaker",
+          20
+         ],
+         [
+          "Can be trusted",
+          26
+         ],
+         [
+          "Can handle negotiations",
+          22
+         ],
+         [
+          "Knows local traditions",
+          10
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase (reasons for voting, two age groups, five reasons).",
+      "vi": "Mở bài: diễn đạt lại (lý do bỏ phiếu, hai nhóm tuổi, năm lý do)."
+     },
+     {
+      "en": "Overview: younger students valued approachability most, older students valued trust most; local traditions mattered least to both.",
+      "vi": "Tổng quan: sinh viên trẻ coi trọng sự dễ gần nhất, sinh viên lớn tuổi coi trọng sự tin cậy nhất; hiểu truyền thống địa phương ít quan trọng nhất với cả hai."
+     },
+     {
+      "en": "Body 1: 18 to 22 group in order 32, 24, 20, 16, 8.",
+      "vi": "Thân bài 1: nhóm 18 đến 22 theo thứ tự 32, 24, 20, 16, 8."
+     },
+     {
+      "en": "Body 2: 23 to 50 group, trust 26, approachability and negotiation 22 each, speaking 20, traditions 10; compare with the younger group.",
+      "vi": "Thân bài 2: nhóm 23 đến 50, tin cậy 26, dễ gần và đàm phán mỗi mục 22, ăn nói 20, truyền thống 10; so sánh với nhóm trẻ."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The two pie charts compare the reasons given by students aged 18 to 22 and those aged 23 to 50 for voting for a particular candidate as their student representative.\n\nOverall, the younger students were most influenced by how approachable the candidate was, whereas older students placed the greatest value on trustworthiness. For both groups, the candidate's knowledge of local traditions was the least important consideration.\n\nAmong students aged 18 to 22, almost a third (32%) voted for the candidate because they were easy to talk to. Being a good speaker was the second most common reason, at 24%, followed by being trustworthy at 20%. Fewer students mentioned the ability to handle negotiations (16%), and only 8% were swayed by knowledge of local traditions.\n\nThe older students had a more evenly balanced set of priorities. Trustworthiness was cited by 26%, six points more than among the younger voters. Being easy to talk to and being able to negotiate were each chosen by 22%, which meant that approachability was ten points less important than for the 18 to 22 group, while negotiation skills were six points more important. Good speaking skills accounted for 20% of votes, and local traditions remained the least significant factor at 10%.",
+    "notes": {
+     "en": "The overview contrasts the top reason in each group and the common lowest reason; differences between the groups are calculated in percentage points; about 205 words.",
+     "vi": "Tổng quan đối chiếu lý do hàng đầu của mỗi nhóm và lý do thấp nhất chung; chênh lệch giữa hai nhóm được tính bằng điểm phần trăm; khoảng 205 từ."
+    }
+   }
+  ]
+ }
+}

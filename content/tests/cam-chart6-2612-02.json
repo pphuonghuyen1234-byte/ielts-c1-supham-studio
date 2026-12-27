@@ -1,0 +1,98 @@
+{
+ "id": "cam-chart6-2612-02",
+ "exam": "cambridge",
+ "title": "Bộ 6 biểu đồ 12/2026 · Report: Student representative elections",
+ "writing": {
+  "minutes": 45,
+  "tasks": [
+   {
+    "title": "Part 2 · Report",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your college recently held an election for student representative, and students were asked why they voted for their chosen candidate. The results for two age groups are shown in the charts.\n\nThe college principal has asked you to write a **report** for the student council. In your report you should **summarise** the main differences between the two groups, **suggest** reasons for these differences, and **recommend** what future candidates should do to win the support of all students.\n\nWrite your **report** in **220 to 260 words**.",
+    "charts": [
+     {
+      "type": "pie",
+      "title": "Reasons for voting for a student representative (%)",
+      "pies": [
+       {
+        "title": "Students aged 18-22",
+        "slices": [
+         [
+          "Easy to talk to",
+          32
+         ],
+         [
+          "Good speaker",
+          24
+         ],
+         [
+          "Can be trusted",
+          20
+         ],
+         [
+          "Can handle negotiations",
+          16
+         ],
+         [
+          "Knows local traditions",
+          8
+         ]
+        ]
+       },
+       {
+        "title": "Students aged 23-50",
+        "slices": [
+         [
+          "Easy to talk to",
+          22
+         ],
+         [
+          "Good speaker",
+          20
+         ],
+         [
+          "Can be trusted",
+          26
+         ],
+         [
+          "Can handle negotiations",
+          22
+         ],
+         [
+          "Knows local traditions",
+          10
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: purpose and data source.",
+      "vi": "Mở đầu: mục đích và nguồn số liệu."
+     },
+     {
+      "en": "Main differences: younger students choose approachable candidates (32%), older students choose trustworthy ones (26%) and value negotiation more.",
+      "vi": "Khác biệt chính: sinh viên trẻ chọn người dễ gần (32%), sinh viên lớn tuổi chọn người đáng tin (26%) và coi trọng đàm phán hơn."
+     },
+     {
+      "en": "Possible reasons: older students have jobs and families, need a representative who gets results.",
+      "vi": "Lý do có thể: sinh viên lớn tuổi đi làm, có gia đình, cần người đại diện mang lại kết quả."
+     },
+     {
+      "en": "Recommendations: be visible and friendly, keep promises, report back, show negotiation results.",
+      "vi": "Đề xuất: hiện diện và thân thiện, giữ lời hứa, báo cáo lại, cho thấy kết quả đàm phán."
+     }
+    ],
+    "modelBand": "C1 Advanced · Grade A",
+    "model": "Report on voting in the student representative election\n\nPurpose\nThis report examines why students of different ages voted as they did in the recent election, and suggests how future candidates could appeal to the whole student body.\n\nMain differences\nThe most striking contrast concerns what students valued most. Among 18 to 22 year olds, nearly a third chose their candidate because he or she was easy to talk to, whereas only 22% of students aged 23 to 50 gave this reason. Older students placed more weight on trustworthiness (26%) and on the ability to negotiate (22%, compared with 16% of younger students). Knowledge of local traditions mattered little to either group.\n\nPossible explanations\nYounger students, many of whom have recently left home, may simply want a representative who is friendly and approachable when they have a problem. Mature students, on the other hand, often combine their studies with work or family responsibilities. They are likely to have less time to attend meetings and therefore need someone they can rely on to represent their interests effectively, particularly in discussions with college management.\n\nRecommendations\nFuture candidates should aim to combine both sets of qualities. Firstly, they should make themselves visible and easy to contact, for example through regular drop-in sessions and online question times. Secondly, to build trust, they should make only realistic promises and report back regularly on what they have achieved. Finally, sharing concrete examples of successful negotiations, such as changes to timetables, would reassure older students that their concerns are taken seriously.",
+    "notes": {
+     "en": "Explains differences instead of only reporting them, which is what a C1 report requires; uses hedging for speculation (may simply want, are likely to); recommendations are specific and sequenced; about 255 words.",
+     "vi": "Giải thích sự khác biệt thay vì chỉ báo cáo, đúng yêu cầu báo cáo C1; dùng ngôn ngữ rào đón khi suy đoán (may simply want, are likely to); đề xuất cụ thể và có trình tự; khoảng 255 từ."
+    }
+   }
+  ]
+ }
+}

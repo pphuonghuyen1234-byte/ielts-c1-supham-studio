@@ -1,0 +1,89 @@
+{
+ "id": "ielts-chart6-2612-05",
+ "exam": "ielts",
+ "title": "Bộ 6 biểu đồ 12/2026 · Task 1 · Satisfaction with healthcare in four countries",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The graph below shows people's level of satisfaction with the health care system in four countries between 1991 and 2007.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "charts": [
+     {
+      "type": "line",
+      "title": "Satisfaction with the healthcare system (% of people)",
+      "unit": "%",
+      "min": 0,
+      "max": 70,
+      "ticks": 7,
+      "labels": [
+       "1991",
+       "1998",
+       "2007"
+      ],
+      "series": [
+       {
+        "name": "Canada",
+        "values": [
+         58,
+         19,
+         40
+        ]
+       },
+       {
+        "name": "UK",
+        "values": [
+         23,
+         25,
+         29
+        ]
+       },
+       {
+        "name": "Netherlands",
+        "values": [
+         48,
+         49,
+         47
+        ]
+       },
+       {
+        "name": "US",
+        "values": [
+         10,
+         11,
+         12
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase (four countries, 1991, 1998, 2007, percentage satisfied).",
+      "vi": "Mở bài: diễn đạt lại (bốn nước, 1991, 1998, 2007, tỷ lệ hài lòng)."
+     },
+     {
+      "en": "Overview: Canada fluctuated sharply, the other three were stable; the Netherlands was highest for most of the period, the US always lowest.",
+      "vi": "Tổng quan: Canada biến động mạnh, ba nước còn lại ổn định; Hà Lan cao nhất phần lớn giai đoạn, Mỹ luôn thấp nhất."
+     },
+     {
+      "en": "Body 1: Canada 58 to 19 to 40; the Netherlands 48, 49, 47.",
+      "vi": "Thân bài 1: Canada 58 xuống 19 rồi 40; Hà Lan 48, 49, 47."
+     },
+     {
+      "en": "Body 2: UK 23 to 25 to 29; US 10 to 11 to 12.",
+      "vi": "Thân bài 2: Anh 23 lên 25 rồi 29; Mỹ 10 lên 11 rồi 12."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The line graph shows the percentage of people in Canada, the UK, the Netherlands and the US who were satisfied with their country's healthcare system in 1991, 1998 and 2007.\n\nOverall, satisfaction in Canada fluctuated dramatically, while the figures for the other three countries changed relatively little. The Netherlands had the highest level of satisfaction for most of the period, whereas the US consistently recorded the lowest.\n\nIn 1991, Canada had the most satisfied population of the four countries, at 58%. However, this proportion collapsed to just 19% in 1998, the lowest figure apart from the US, before recovering to 40% in 2007. The Netherlands, in contrast, was remarkably stable: around 48% of people were satisfied in 1991 and 49% in 1998, with a slight fall to 47% in the final year. As a result, the Netherlands overtook Canada in 1998 and remained ahead in 2007.\n\nThe UK and the US both saw small but steady improvements. Satisfaction in the UK rose from 23% to 25% and then to 29%, which meant that it briefly moved above Canada in 1998. In the US, the figure edged up from 10% to 11% and finally to 12%, so it remained far below the other three countries throughout.",
+    "notes": {
+     "en": "The overview separates the volatile country from the stable ones and names the highest and lowest; rankings and overtaking are described, which shows real comparison; about 205 words.",
+     "vi": "Tổng quan tách nước biến động khỏi các nước ổn định và nêu nước cao nhất, thấp nhất; mô tả thứ hạng và việc vượt lên cho thấy so sánh thật sự; khoảng 205 từ."
+    }
+   }
+  ]
+ }
+}

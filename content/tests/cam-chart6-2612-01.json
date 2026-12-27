@@ -1,0 +1,94 @@
+{
+ "id": "cam-chart6-2612-01",
+ "exam": "cambridge",
+ "title": "Bộ 6 biểu đồ 12/2026 · Report: Technology for all ages",
+ "writing": {
+  "minutes": 45,
+  "tasks": [
+   {
+    "title": "Part 2 · Report",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You are a member of a community group in a town in Australia. The group wants to run free technology classes for local residents and has looked at national figures on the devices people of different ages use (see the chart).\n\nThe group leader has asked you to write a **report** in which you **describe** what the figures show about different age groups, **explain** which groups would benefit most from classes, and **recommend** which devices the classes should focus on.\n\nWrite your **report** in **220 to 260 words**.",
+    "charts": [
+     {
+      "type": "bar",
+      "title": "Electronic devices used in Australia, 2008 (% of each age group)",
+      "unit": "%",
+      "min": 0,
+      "max": 70,
+      "ticks": 7,
+      "labels": [
+       "12-24",
+       "25-50",
+       "51-75",
+       "76+"
+      ],
+      "series": [
+       {
+        "name": "Smartphone",
+        "values": [
+         67,
+         42,
+         32,
+         8
+        ]
+       },
+       {
+        "name": "Tablet",
+        "values": [
+         30,
+         40,
+         21,
+         4
+        ]
+       },
+       {
+        "name": "Laptop",
+        "values": [
+         4,
+         10,
+         41,
+         27
+        ]
+       },
+       {
+        "name": "E-reader",
+        "values": [
+         1,
+         5,
+         4,
+         62
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Heading and introduction: purpose of the report and source of the data.",
+      "vi": "Tiêu đề và mở đầu: mục đích báo cáo và nguồn số liệu."
+     },
+     {
+      "en": "Section 1 Findings: young people use smartphones and tablets, older adults laptops, the oldest e-readers.",
+      "vi": "Mục 1 Kết quả: người trẻ dùng điện thoại và máy tính bảng, người lớn tuổi dùng máy tính xách tay, nhóm già nhất dùng máy đọc sách."
+     },
+     {
+      "en": "Section 2 Who needs help: people over 75 use smartphones very little, so they risk missing online services.",
+      "vi": "Mục 2 Ai cần hỗ trợ: người trên 75 rất ít dùng điện thoại nên dễ bỏ lỡ dịch vụ trực tuyến."
+     },
+     {
+      "en": "Section 3 Recommendations: smartphone basics for older residents, laptop skills for 51 to 75, young volunteers as tutors.",
+      "vi": "Mục 3 Đề xuất: điện thoại cơ bản cho người cao tuổi, kỹ năng máy tính xách tay cho nhóm 51 đến 75, tình nguyện viên trẻ làm người hướng dẫn."
+     }
+    ],
+    "modelBand": "C1 Advanced · Grade A",
+    "model": "Report on planned technology classes\n\nIntroduction\nThe aim of this report is to identify which local residents would benefit most from our free technology classes. It is based on national figures showing the devices used by four age groups.\n\nWhat the figures show\nDevice use varies sharply with age. Smartphones are used by two thirds of people aged 12 to 24, but by only 8% of those over 75. Tablets are most popular among 25 to 50 year olds, while laptops are used most widely by people aged 51 to 75 (41%). Interestingly, e-readers are used by 62% of the oldest residents, although hardly anyone younger uses them.\n\nWho would benefit most\nThe clearest need is among residents over 75. Their high use of e-readers suggests that they are willing to adopt technology, yet very few use smartphones, which are now needed for banking, medical appointments and contacting family. People aged 51 to 75 already use laptops, but many may lack confidence with mobile devices.\n\nRecommendations\nI would recommend that the classes concentrate on smartphones, starting with basic skills such as making video calls, using maps and booking appointments online. A second course could help people aged 51 to 75 transfer their laptop skills to tablets and phones. Finally, since young people are by far the most confident smartphone users, we could invite local students to volunteer as tutors. This would keep costs low and also bring different generations together.",
+    "notes": {
+     "en": "Clear report layout with headings; data are used selectively to support a purpose rather than described in full; recommendations follow logically from the findings; neutral, formal register; about 240 words.",
+     "vi": "Bố cục báo cáo rõ ràng có tiêu đề mục; số liệu được chọn lọc để phục vụ mục đích thay vì mô tả hết; đề xuất xuất phát hợp lý từ kết quả; văn phong trung tính, trang trọng; khoảng 240 từ."
+    }
+   }
+  ]
+ }
+}

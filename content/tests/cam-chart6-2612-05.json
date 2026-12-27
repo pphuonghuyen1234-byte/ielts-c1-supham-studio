@@ -1,0 +1,89 @@
+{
+ "id": "cam-chart6-2612-05",
+ "exam": "cambridge",
+ "title": "Bộ 6 biểu đồ 12/2026 · Report: Lessons from four healthcare systems",
+ "writing": {
+  "minutes": 45,
+  "tasks": [
+   {
+    "title": "Part 2 · Report",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You are studying public policy, and your tutor has asked the class to examine survey data on satisfaction with healthcare in four countries (see the graph).\n\nWrite a **report** for your tutor in which you **describe** the main patterns in the data, **suggest** possible reasons for the changes in one country, and **recommend** what other countries might learn from the results.\n\nWrite your **report** in **220 to 260 words**.",
+    "charts": [
+     {
+      "type": "line",
+      "title": "Satisfaction with the healthcare system (% of people)",
+      "unit": "%",
+      "min": 0,
+      "max": 70,
+      "ticks": 7,
+      "labels": [
+       "1991",
+       "1998",
+       "2007"
+      ],
+      "series": [
+       {
+        "name": "Canada",
+        "values": [
+         58,
+         19,
+         40
+        ]
+       },
+       {
+        "name": "UK",
+        "values": [
+         23,
+         25,
+         29
+        ]
+       },
+       {
+        "name": "Netherlands",
+        "values": [
+         48,
+         49,
+         47
+        ]
+       },
+       {
+        "name": "US",
+        "values": [
+         10,
+         11,
+         12
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: purpose, countries and years.",
+      "vi": "Mở đầu: mục đích, các nước và mốc năm."
+     },
+     {
+      "en": "Main patterns: Netherlands stable high, Canada sharp fall then recovery, UK slow rise, US lowest.",
+      "vi": "Xu hướng chính: Hà Lan ổn định ở mức cao, Canada giảm mạnh rồi phục hồi, Anh tăng chậm, Mỹ thấp nhất."
+     },
+     {
+      "en": "Possible reasons for Canada: spending cuts in the 1990s, longer waiting times, later reinvestment.",
+      "vi": "Lý do có thể ở Canada: cắt giảm chi tiêu thập niên 1990, thời gian chờ dài hơn, sau đó tái đầu tư."
+     },
+     {
+      "en": "Recommendations: stable long-term funding, measure satisfaction regularly, learn from the Netherlands.",
+      "vi": "Đề xuất: ngân sách ổn định dài hạn, đo mức hài lòng định kỳ, học hỏi Hà Lan."
+     }
+    ],
+    "modelBand": "C1 Advanced · Grade A",
+    "model": "Report on satisfaction with healthcare systems\n\nIntroduction\nThis report analyses survey data on public satisfaction with healthcare in Canada, the UK, the Netherlands and the US in 1991, 1998 and 2007, and considers what lessons might be drawn from it.\n\nMain patterns\nThe Netherlands showed the most consistent results, with just under half of its population satisfied in all three years. In contrast, Canada experienced remarkable volatility: satisfaction fell from 58%, the highest figure recorded, to only 19% in 1998, before recovering to 40%. The UK saw a modest but steady improvement from 23% to 29%, while the US remained by far the lowest, with only around one person in ten satisfied.\n\nPossible reasons for the changes in Canada\nIt is not possible to identify causes from these figures alone, but one plausible explanation is that public spending on healthcare was reduced during the 1990s, which may have led to longer waiting times and staff shortages. The later recovery could reflect renewed investment once these problems attracted public attention. Further research would be needed to confirm this.\n\nRecommendations\nThree lessons seem worth considering. Firstly, sudden changes in funding appear risky, as public confidence can collapse much faster than it can be rebuilt. Secondly, governments should measure satisfaction regularly, so that problems are noticed early. Finally, countries with low satisfaction, such as the US, might study the Dutch system, whose stability suggests that it has found a sustainable balance between cost and quality.",
+    "notes": {
+     "en": "Careful academic hedging (it is not possible to identify causes, one plausible explanation, further research would be needed) suits a report for a tutor; recommendations are framed as lessons; about 240 words.",
+     "vi": "Rào đón học thuật cẩn thận (không thể xác định nguyên nhân, một cách giải thích hợp lý, cần nghiên cứu thêm) phù hợp báo cáo gửi giảng viên; đề xuất được trình bày như bài học; khoảng 240 từ."
+    }
+   }
+  ]
+ }
+}

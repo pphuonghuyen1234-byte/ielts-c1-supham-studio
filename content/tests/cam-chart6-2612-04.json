@@ -1,0 +1,104 @@
+{
+ "id": "cam-chart6-2612-04",
+ "exam": "cambridge",
+ "title": "Bộ 6 biểu đồ 12/2026 · Report: Living alone and our community",
+ "writing": {
+  "minutes": 45,
+  "tasks": [
+   {
+    "title": "Part 2 · Report",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "A local council is planning services for people who live alone. As a volunteer researcher, you have found historical data on the number of people living alone in the USA (see the chart).\n\nWrite a **report** for the council in which you **outline** the main trends shown in the data, **suggest** what problems people living alone may face, and **recommend** services the council could provide.\n\nWrite your **report** in **220 to 260 words**.",
+    "charts": [
+     {
+      "type": "bar",
+      "title": "People living alone in the USA, 1850-2000 (millions)",
+      "unit": "million people",
+      "min": 0,
+      "max": 18,
+      "ticks": 9,
+      "decimals": 1,
+      "labels": [
+       "1850",
+       "1900",
+       "1950",
+       "2000"
+      ],
+      "series": [
+       {
+        "name": "17-26",
+        "values": [
+         2.4,
+         2.2,
+         1.8,
+         5.0
+        ]
+       },
+       {
+        "name": "27-36",
+        "values": [
+         2.4,
+         2.5,
+         2.4,
+         8.0
+        ]
+       },
+       {
+        "name": "37-46",
+        "values": [
+         2.6,
+         3.0,
+         2.8,
+         7.0
+        ]
+       },
+       {
+        "name": "47-54",
+        "values": [
+         2.5,
+         3.2,
+         3.2,
+         13.0
+        ]
+       },
+       {
+        "name": "55-64",
+        "values": [
+         3.0,
+         3.6,
+         9.0,
+         17.0
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: purpose and data.",
+      "vi": "Mở đầu: mục đích và số liệu."
+     },
+     {
+      "en": "Main trends: stable until 1950, then sharp rise, especially among people aged 47 to 64.",
+      "vi": "Xu hướng chính: ổn định đến 1950 rồi tăng mạnh, nhất là nhóm 47 đến 64."
+     },
+     {
+      "en": "Possible problems: loneliness, health emergencies, cost of running a home alone.",
+      "vi": "Vấn đề có thể gặp: cô đơn, sự cố sức khỏe, chi phí sống một mình."
+     },
+     {
+      "en": "Recommendations: community hubs, check-in calls, shared housing schemes, targeted at older residents.",
+      "vi": "Đề xuất: trung tâm cộng đồng, gọi điện hỏi thăm, mô hình nhà ở chung, ưu tiên người lớn tuổi."
+     }
+    ],
+    "modelBand": "C1 Advanced · Grade A",
+    "model": "Report on people living alone\n\nIntroduction\nThe purpose of this report is to outline long-term trends in the number of people living alone, using data from the USA between 1850 and 2000, and to suggest how the council might respond.\n\nMain trends\nFor a century, the number of people living alone changed very little, with most age groups remaining between two and three million. After 1950, however, figures rose in every age group. The most dramatic growth was among older adults: by 2000 there were 17 million people aged 55 to 64 living alone and 13 million aged 47 to 54, several times more than in 1850. Although these figures come from another country, similar trends have been reported in many places.\n\nPossible problems\nPeople who live alone can enjoy independence, but they may also face difficulties. Loneliness is perhaps the most serious, as it has been linked to poor mental and physical health. Older people in particular may have no one to help them in an emergency, such as a fall. In addition, running a home on a single income can be expensive.\n\nRecommendations\nFirstly, the council could set up community hubs offering affordable meals and social activities, which would give residents a reason to meet others. Secondly, a volunteer telephone service could check regularly on older people living alone. Finally, the council might support home-sharing schemes, in which older homeowners rent a room to students in return for help around the house. These services should mainly target residents over 45, the group most likely to live alone.",
+    "notes": {
+     "en": "Acknowledges the limitation of foreign data, a sign of a mature report writer; problems and recommendations are clearly linked; a balanced view (independence versus loneliness); about 260 words.",
+     "vi": "Thừa nhận hạn chế của số liệu nước ngoài, dấu hiệu người viết báo cáo chín chắn; vấn đề và đề xuất gắn kết chặt chẽ; nhìn nhận cân bằng (tự do và cô đơn); khoảng 260 từ."
+    }
+   }
+  ]
+ }
+}

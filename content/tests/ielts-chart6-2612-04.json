@@ -1,0 +1,104 @@
+{
+ "id": "ielts-chart6-2612-04",
+ "exam": "ielts",
+ "title": "Bộ 6 biểu đồ 12/2026 · Task 1 · Living alone in the USA 1850 to 2000",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the number of people, in millions, who were living alone in the USA between 1850 and 2000, by age group.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "charts": [
+     {
+      "type": "bar",
+      "title": "People living alone in the USA, 1850-2000 (millions)",
+      "unit": "million people",
+      "min": 0,
+      "max": 18,
+      "ticks": 9,
+      "decimals": 1,
+      "labels": [
+       "1850",
+       "1900",
+       "1950",
+       "2000"
+      ],
+      "series": [
+       {
+        "name": "17-26",
+        "values": [
+         2.4,
+         2.2,
+         1.8,
+         5.0
+        ]
+       },
+       {
+        "name": "27-36",
+        "values": [
+         2.4,
+         2.5,
+         2.4,
+         8.0
+        ]
+       },
+       {
+        "name": "37-46",
+        "values": [
+         2.6,
+         3.0,
+         2.8,
+         7.0
+        ]
+       },
+       {
+        "name": "47-54",
+        "values": [
+         2.5,
+         3.2,
+         3.2,
+         13.0
+        ]
+       },
+       {
+        "name": "55-64",
+        "values": [
+         3.0,
+         3.6,
+         9.0,
+         17.0
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase (five age groups, four years, millions).",
+      "vi": "Mở bài: diễn đạt lại (năm nhóm tuổi, bốn mốc năm, đơn vị triệu người)."
+     },
+     {
+      "en": "Overview: all groups grew, mostly after 1950; the 55 to 64 group was always highest and grew most.",
+      "vi": "Tổng quan: mọi nhóm đều tăng, chủ yếu sau 1950; nhóm 55 đến 64 luôn cao nhất và tăng mạnh nhất."
+     },
+     {
+      "en": "Body 1: 1850 to 1950 broadly stable at 2 to 3.6 million, except 55 to 64 rising to 9 million in 1950.",
+      "vi": "Thân bài 1: 1850 đến 1950 khá ổn định ở mức 2 đến 3,6 triệu, trừ nhóm 55 đến 64 tăng lên 9 triệu năm 1950."
+     },
+     {
+      "en": "Body 2: 2000; 55 to 64 at 17, 47 to 54 at 13, 27 to 36 at 8, 37 to 46 at 7, 17 to 26 at 5.",
+      "vi": "Thân bài 2: năm 2000; 55 đến 64 đạt 17, 47 đến 54 đạt 13, 27 đến 36 đạt 8, 37 đến 46 đạt 7, 17 đến 26 đạt 5."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The bar chart compares the number of people in five age groups who lived alone in the USA in 1850, 1900, 1950 and 2000.\n\nOverall, the number of people living alone increased in every age group, with most of the growth taking place in the second half of the period. The oldest group, those aged 55 to 64, had the highest figure in every year and also saw by far the largest rise.\n\nBetween 1850 and 1950, the figures for most groups changed very little. The number of people aged 17 to 26 living alone actually fell slightly, from 2.4 million to 1.8 million, while the totals for the 27 to 36, 37 to 46 and 47 to 54 groups stayed between about 2.4 and 3.2 million. The exception was the 55 to 64 group, which rose from 3 million in 1850 to 9 million in 1950.\n\nBy 2000, however, every group had grown substantially. The number of 55 to 64 year olds living alone reached 17 million, and the 47 to 54 group had climbed to 13 million, about five times its 1850 level. The figures for people aged 27 to 36 and 37 to 46 rose to 8 million and 7 million respectively, while the youngest group, although still the smallest, more than doubled to 5 million.",
+    "notes": {
+     "en": "Data are grouped by period (stable until 1950, sharp growth afterwards) rather than by bar; the one exception is singled out; multiplication language (five times, more than doubled) is accurate; about 220 words.",
+     "vi": "Số liệu được nhóm theo giai đoạn (ổn định đến 1950, tăng mạnh sau đó) thay vì từng cột; trường hợp ngoại lệ được tách riêng; ngôn ngữ cấp số (five times, more than doubled) chính xác; khoảng 220 từ."
+    }
+   }
+  ]
+ }
+}

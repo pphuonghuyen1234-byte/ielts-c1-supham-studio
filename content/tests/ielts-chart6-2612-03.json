@@ -1,0 +1,160 @@
+{
+ "id": "ielts-chart6-2612-03",
+ "exam": "ielts",
+ "title": "Bộ 6 biểu đồ 12/2026 · Task 1 · Sunshine and temperature in Melbourne and Darwin",
+ "writing": {
+  "minutes": 20,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The graphs illustrate the average daily hours of sunshine and the average temperatures throughout the year in Melbourne and Darwin, two Australian cities.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "charts": [
+     {
+      "type": "line",
+      "title": "Average daily hours of sunshine",
+      "unit": "hours",
+      "min": 0,
+      "max": 12,
+      "ticks": 6,
+      "labels": [
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr",
+       "May",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Oct",
+       "Nov",
+       "Dec"
+      ],
+      "series": [
+       {
+        "name": "Melbourne",
+        "values": [
+         10,
+         9,
+         8,
+         7,
+         6,
+         6,
+         6,
+         6,
+         6,
+         7,
+         8,
+         10
+        ],
+        "dashed": true
+       },
+       {
+        "name": "Darwin",
+        "values": [
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         11,
+         11,
+         11,
+         10,
+         9,
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "type": "line",
+      "title": "Average temperature",
+      "unit": "°C",
+      "min": 0,
+      "max": 33,
+      "ticks": 11,
+      "labels": [
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr",
+       "May",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Oct",
+       "Nov",
+       "Dec"
+      ],
+      "series": [
+       {
+        "name": "Melbourne",
+        "values": [
+         6,
+         9,
+         11,
+         13,
+         15,
+         17,
+         18,
+         17,
+         14.5,
+         12,
+         10,
+         7.5
+        ],
+        "dashed": true
+       },
+       {
+        "name": "Darwin",
+        "values": [
+         18,
+         20.5,
+         23,
+         25.5,
+         26.5,
+         27.5,
+         29,
+         30,
+         27.5,
+         25.5,
+         24,
+         21
+        ]
+       }
+      ]
+     }
+    ],
+    "outline": [
+     {
+      "en": "Introduction: paraphrase (two line graphs, sunshine and temperature, two cities, twelve months).",
+      "vi": "Mở bài: diễn đạt lại (hai biểu đồ đường, nắng và nhiệt độ, hai thành phố, mười hai tháng)."
+     },
+     {
+      "en": "Overview: sunshine patterns are opposite (Darwin sunniest mid year, Melbourne at the start and end); both cities warm up until July or August, but Darwin is always much hotter.",
+      "vi": "Tổng quan: số giờ nắng trái ngược (Darwin nhiều nắng giữa năm, Melbourne đầu và cuối năm); cả hai ấm dần đến tháng 7 hoặc 8 nhưng Darwin luôn nóng hơn nhiều."
+     },
+     {
+      "en": "Body 1: sunshine; Melbourne 10 to 6 hours (May to September) then 10; Darwin 6 to 11 (June to September) then 8.",
+      "vi": "Thân bài 1: giờ nắng; Melbourne 10 xuống 6 giờ (tháng 5 đến 9) rồi 10; Darwin 6 lên 11 (tháng 6 đến 9) rồi 8."
+     },
+     {
+      "en": "Body 2: temperature; Darwin 18 to 30 in August then 21; Melbourne 6 to 18 in July then about 8.",
+      "vi": "Thân bài 2: nhiệt độ; Darwin 18 lên 30 vào tháng 8 rồi 21; Melbourne 6 lên 18 vào tháng 7 rồi khoảng 8."
+     }
+    ],
+    "modelBand": "Band 8.0",
+    "model": "The two line graphs show the average number of hours of sunshine per day and the average temperature in Melbourne and Darwin over a twelve month period.\n\nOverall, the two cities had opposite sunshine patterns: Darwin was sunniest in the middle of the year, whereas Melbourne enjoyed the most sunshine at the beginning and end. Temperatures in both cities rose until July or August and then fell, but Darwin was considerably warmer throughout the year.\n\nIn terms of sunshine, Melbourne began the year with 10 hours a day, but this figure fell steadily to 6 hours in May and stayed at that level until September. It then climbed back to 10 hours by December. Darwin followed the reverse trend, rising from 6 hours in January to 11 hours in June and remaining there until September, before dropping to 8 hours at the end of the year. The two cities had the same amount of sunshine in March and again in November.\n\nAs for temperature, Darwin started at about 18°C and warmed gradually to a peak of 30°C in August, after which it cooled to around 21°C in December. Melbourne was roughly 12 degrees cooler in most months, rising from just 6°C in January to a high of 18°C in July and falling back to about 8°C by December.",
+    "notes": {
+     "en": "Two graphs are linked in one overview; the crossing points (March and November) add a useful comparison; temperature difference is summarised rather than repeated month by month; about 220 words.",
+     "vi": "Hai biểu đồ được nối trong một đoạn tổng quan; điểm giao nhau (tháng 3 và tháng 11) là so sánh đắt giá; chênh lệch nhiệt độ được khái quát thay vì nhắc từng tháng; khoảng 220 từ."
+    }
+   }
+  ]
+ }
+}
