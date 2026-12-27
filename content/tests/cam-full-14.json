@@ -1,0 +1,1529 @@
+{
+ "id": "cam-full-14",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 14",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A neighbourhood seed swap (Questions 1–2)",
+    "context": "You hear two neighbours talking about a seed-swapping evening they attended.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Did you manage to get any interesting vegetable seeds at the hall last night?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Plenty — far too many, probably, given the size of my balcony. To be honest, I was slightly disappointed there weren't more experienced growers on hand to explain when to sow everything. I came home with five packets and no real clue where to start."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I know what you mean. I actually had to look up half of mine online this morning. Still, meeting people from the street who'd never spoken to each other before made it well worth going."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Definitely. I ended up chatting for nearly an hour with a retired botanist two doors down who I'd only ever nodded to at the bus stop."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Next time, maybe we should ask the organisers to hand out simple planting cards along with the seeds."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What reservation does the man express about the seed-swapping evening?",
+        "options": [
+         "There was not enough variety of vegetable seeds.",
+         "The hall was too crowded to move around comfortably.",
+         "Little practical advice was available for beginners."
+        ],
+        "answer": "C",
+        "explain": "He says he was 'slightly disappointed there weren't more experienced growers on hand to explain when to sow everything'."
+       },
+       {
+        "n": 2,
+        "q": "What do the two speakers agree was the best aspect of the event?",
+        "options": [
+         "Getting free seeds for their balconies.",
+         "Connecting with neighbours they barely knew.",
+         "Receiving printed planting guides."
+        ],
+        "answer": "B",
+        "explain": "The woman says 'meeting people from the street who'd never spoken to each other before made it well worth going', and the man replies 'Definitely' and shares his own example."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Painting public murals (Questions 3–4)",
+    "context": "You hear part of a radio interview with an artist who painted a giant mural on an apartment block.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Maya, your giant coastal mural on the side of Station Road flats has attracted huge attention. Was it tricky working at that height?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Oddly enough, the scaffolding stopped bothering me after the first morning. What caught me off guard was how exposed you feel to passers-by's opinions before the work is even half done. People shout advice up from the pavement when all they can see is a grey outline and a patch of blue."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f2",
+      "text": "Did you ever change the design in response to what residents said?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Once, yes. An elderly woman reminded me that the old harbour crane used to stand right across the street before it was knocked down. Adding a subtle silhouette of it in the background gave the whole wall a sense of local memory that my original sketch lacked."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What surprised Maya most while painting the mural?",
+        "options": [
+         "Being judged by the public before the painting was finished.",
+         "Feeling dizzy on the tall scaffolding every day.",
+         "Running out of blue paint halfway through the project."
+        ],
+        "answer": "A",
+        "explain": "'What caught me off guard was how exposed you feel to passers-by's opinions before the work is even half done.'"
+       },
+       {
+        "n": 4,
+        "q": "Why did Maya decide to add a harbour crane to her mural?",
+        "options": [
+         "The city council insisted she include industrial landmarks.",
+         "It helped hide an awkward window in the apartment wall.",
+         "It anchored the artwork in the neighbourhood's past."
+        ],
+        "answer": "C",
+        "explain": "She explains that adding the silhouette 'gave the whole wall a sense of local memory that my original sketch lacked'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Audio description for live theatre (Questions 5–6)",
+    "context": "You hear a man talking about his work providing live audio descriptions for blind theatregoers.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Most people think audio description is just reading out stage directions between lines of dialogue, so I always tell newcomers to forget that idea completely. If a character enters holding a torn letter and avoiding everyone's eyes, I have maybe three seconds of silence to convey both the prop and the tension without talking over the actors. I sit in a soundproof booth above the stalls watching every breath. When I started, I used to panic and fill every pause with adjectives, which only exhausted listeners. These days, trusting the audience to read tone of voice themselves is what turns a technical service into real storytelling."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What mistake does the speaker admit he made early in his career?",
+        "options": [
+         "Reading directly from the playwright's stage directions.",
+         "Overloading silent moments with too much description.",
+         "Forgetting to coordinate with the actors onstage."
+        ],
+        "answer": "B",
+        "explain": "'When I started, I used to panic and fill every pause with adjectives, which only exhausted listeners.'"
+       },
+       {
+        "n": 6,
+        "q": "What point does he make about good audio description today?",
+        "options": [
+         "It allows listeners to interpret emotion from the actors' voices.",
+         "It replaces the need for dialogue during quiet scenes.",
+         "It works best when delivered from inside the main auditorium."
+        ],
+        "answer": "A",
+        "explain": "'trusting the audience to read tone of voice themselves is what turns a technical service into real storytelling.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Restoring upland peat bogs (Questions 7–14)",
+    "context": "You hear an ecologist called Helen Okafor giving a talk about restoring upland peat bogs.",
+    "script": [
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Most people think of upland peat bogs as bleak, empty stretches of moorland, yet they are among the most effective natural stores of carbon on the planet. They cover only about three percent of the Earth's land surface, though their dark, spongy soil holds roughly twice as much carbon as all the world's forests put together."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "The secret lies in water. Because the ground stays permanently waterlogged, oxygen cannot get in, so dead plants do not rot away normally. Over thousands of years, those half-preserved mosses build up layer by layer, forming deep beds of peat."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "For decades, though, farmers and landowners dug huge drainage ditches across the moors to make the land drier for grazing sheep. Once a bog dries out, air reaches the peat and it starts breaking down, releasing greenhouse gases into the atmosphere instead of trapping them."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Our restoration team spends much of the winter reversing that damage. Using timber or small blocks of compressed peat, we construct simple barriers called leaky dams along the ditches to slow the water down and raise the water table again."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "On the steepest slopes, the bare soil washes away completely during heavy rain, leaving dark gullies with nothing growing in them. Before we can plant anything, we sometimes have to spread cut heather across the surface to hold the loose peat in place while it stabilises."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Once the surface is damp and stable, volunteers help us plug it with tiny clumps of sphagnum moss, which acts like a living sponge. In our region, we grow the moss in trays at a local nursery so we don't damage healthy bogs elsewhere."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Farmers sometimes worry that wetter ground will ruin their livelihoods, so we work closely with them from the start. Actually, healthy peat bogs benefit downstream towns too, because they hold back storm water and reduce the risk of severe flooding."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Whenever people visit our sites in spring, they are amazed by the soundscape — skylarks overhead, golden plovers calling across the heather. My colleagues and I always remind sceptics that we aren't merely repairing soil; we're bringing back a rare wildlife habitat."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Although peat bogs cover just three percent of land on Earth, they store roughly twice as much ________ as every forest combined.",
+        "answer": [
+         "carbon"
+        ],
+        "explain": "'holds roughly twice as much carbon as all the world's forests put together'."
+       },
+       {
+        "n": 8,
+        "q": "Because the soil stays waterlogged, there is not enough ________ for dead vegetation to decay completely.",
+        "answer": [
+         "oxygen"
+        ],
+        "explain": "'oxygen cannot get in, so dead plants do not rot away normally'."
+       },
+       {
+        "n": 9,
+        "q": "Historically, landowners cut ________ through peat bogs so the land would be drier for sheep.",
+        "answer": [
+         "drainage ditches"
+        ],
+        "explain": "'dug huge drainage ditches across the moors to make the land drier for grazing sheep'."
+       },
+       {
+        "n": 10,
+        "q": "To raise the water level again, workers build small barriers known as ________ across the old channels.",
+        "answer": [
+         "leaky dams"
+        ],
+        "explain": "'we construct simple barriers called leaky dams along the ditches'."
+       },
+       {
+        "n": 11,
+        "q": "On exposed slopes, the team spreads ________ over the bare peat to stop it washing away.",
+        "answer": [
+         "cut heather",
+         "heather"
+        ],
+        "explain": "'spread cut heather across the surface to hold the loose peat in place'."
+       },
+       {
+        "n": 12,
+        "q": "The restoration team grows young sphagnum moss in trays at a ________ rather than taking it from wild bogs.",
+        "answer": [
+         "local nursery"
+        ],
+        "explain": "'we grow the moss in trays at a local nursery so we don't damage healthy bogs elsewhere'."
+       },
+       {
+        "n": 13,
+        "q": "By retaining heavy rainwater, restored bogs help lower the danger of ________ in nearby towns.",
+        "answer": [
+         "severe flooding",
+         "flooding"
+        ],
+        "explain": "'reduce the risk of severe flooding'."
+       },
+       {
+        "n": 14,
+        "q": "Helen emphasises that restoration is not just about fixing the soil, but also about reviving a ________.",
+        "answer": [
+         "rare wildlife habitat",
+         "wildlife habitat"
+        ],
+        "explain": "'we aren't merely repairing soil; we're bringing back a rare wildlife habitat'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Composing music for video games (Questions 15–20)",
+    "context": "You hear an interview with Priya Nair, a composer who writes music for independent video games.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Priya, you trained at a conservatoire for film scoring before moving into games. What surprised you most about the switch?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Definitely letting go of control over timing. In a film, if a character opens a door at one minute forty-two, I hit that exact second with a chord and it stays that way forever. In a game, one player sprints through the corridor in ten seconds while another wanders around looking at bookshelves for five minutes. So instead of writing a fixed linear piece, I have to write flexible layers that can stretch or shift seamlessly at any moment."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Does that stop the music from sounding cohesive?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "It can if you're careless, yes. The trick is choosing a limited palette of instruments and motifs early on so that even when the track changes mood — say, from calm exploration to sudden danger — it still feels like it belongs to the same world. I used to throw entire orchestras at every scene; nowadays, three distinctive sounds often carry far more emotional weight."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "How early in development do you like to join a project?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "As soon as the artists have rough concept drawings, ideally. A lot of small studios only call a composer right at the end when there's no budget or room left to adjust the gameplay around audio. When I'm in from the start, sometimes a single melody ends up shaping the pacing of an entire level, which makes the game feel far more unified."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What do you think about players who turn the background music off completely?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Honestly, I try not to take it personally! Sometimes a soundtrack simply loops too often during a difficult puzzle, and even my own favourite piece starts driving me up the wall after forty minutes. Knowing that encourages me to leave pockets of silence — wind, footsteps, distant birds — rather than filling every second with notes."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Finally, what advice would you give aspiring composers wanting to break into independent games?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Don't wait around for a famous studio to notice your polished portfolio online. Go to weekend game jams, meet programmers and illustrators face to face, and actually finish tiny projects together. Nine times out of ten, your first paid job comes from someone who remembers how reliable and easy to collaborate with you were under a tight deadline."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What did Priya find most surprising when she began writing music for games?",
+        "options": [
+         "Players prefer shorter tracks than cinema audiences.",
+         "She could no longer predict exactly when musical cues would happen.",
+         "Independent game developers rarely use chords.",
+         "She had to learn complex computer programming."
+        ],
+        "answer": "B",
+        "explain": "'letting go of control over timing' — players move at different speeds, unlike a fixed film timeline."
+       },
+       {
+        "n": 16,
+        "q": "How does Priya keep her interactive soundtracks feeling unified?",
+        "options": [
+         "By hiring the same orchestra for every game.",
+         "By keeping the tempo unchanged during action scenes.",
+         "By limiting each level to a single melody.",
+         "By restricting herself to a small set of instruments and themes."
+        ],
+        "answer": "D",
+        "explain": "'choosing a limited palette of instruments and motifs early on... three distinctive sounds often carry far more emotional weight'."
+       },
+       {
+        "n": 17,
+        "q": "Why does Priya prefer joining a game project during its early stages?",
+        "options": [
+         "Music can actively influence how a level is paced.",
+         "Small studios pay higher fees before launch.",
+         "She enjoys drawing rough concept sketches herself.",
+         "Audio files take longer to programme than graphics."
+        ],
+        "answer": "A",
+        "explain": "'sometimes a single melody ends up shaping the pacing of an entire level, which makes the game feel far more unified'."
+       },
+       {
+        "n": 18,
+        "q": "What is Priya's attitude towards players muting her music?",
+        "options": [
+         "She feels frustrated that her work is ignored.",
+         "She believes it happens only in poorly designed games.",
+         "She accepts it and uses it as a reminder to include silence.",
+         "She advises studios to remove the mute button during puzzles."
+        ],
+        "answer": "C",
+        "explain": "'I try not to take it personally! ... Knowing that encourages me to leave pockets of silence'."
+       },
+       {
+        "n": 19,
+        "q": "What does Priya recommend to people hoping to enter the industry?",
+        "options": [
+         "Spend several years perfecting an online showreel.",
+         "Focus exclusively on applying to major studios.",
+         "Study traditional film scoring before trying games.",
+         "Collaborate on short, completed projects at live events."
+        ],
+        "answer": "D",
+        "explain": "'Go to weekend game jams, meet programmers and illustrators face to face, and actually finish tiny projects together.'"
+       },
+       {
+        "n": 20,
+        "q": "According to Priya, what most often secures a composer's first paid commission?",
+        "options": [
+         "Winning an international music award.",
+         "Demonstrating dependability while working to a deadline.",
+         "Having a large following on social media.",
+         "Offering to compose the entire soundtrack for free."
+        ],
+        "answer": "B",
+        "explain": "'your first paid job comes from someone who remembers how reliable and easy to collaborate with you were under a tight deadline'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Training as a volunteer lifeguard (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about training to become volunteer coastal lifeguards.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "My cousin had a scary moment with a rip current two summers ago and was pulled out by local volunteers. Seeing how calmly they handled everything made me determined to repay the debt by signing up myself. I thought the cold sea swims would break me, yet it turned out I coped fine with the water — what really drained me was memorising all the radio call signs and emergency protocols for the written exam."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "I'd spent a decade working alone behind a computer and was desperate to belong to a practical team where people relied on each other. Every Sunday morning we drilled rescue board launches from the slipway. Honestly, the toughest hurdle wasn't lifting heavy equipment; it was staying decisive in rough surf when instructions over the loudspeaker get swallowed by the wind and everyone looks at you."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "People assume I joined because I'm a competitive swimmer, but I actually signed up because I wanted an outdoor routine that would keep my fitness levels up without staring at gym walls. I sailed through the timed pool tests. My real stumbling block came later, during the first-aid assessments, trying to stay composed while simulating a serious spinal injury on a shivering volunteer in the rain."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "My sister is a paramedic and kept teasing me that I spent every weekend just sitting on the beach watching waves. Eventually I took her hint and applied to train. Looking back, I underestimated the sheer amount of sleep I'd lose trying to balance early-morning coastal shifts with a demanding weekday job in logistics."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "After retiring from teaching, I worried my days would suddenly feel aimless, so volunteering on the beach tower gave me structure and a real sense of usefulness. Physically, I wasn't quite as fast as the twenty-somethings on the sand sprint, though my biggest struggle was actually letting go of control — learning to follow commands from a team leader half my age without questioning them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the reason each speaker gives for starting lifeguard training.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to stay physically fit outdoors"
+       },
+       {
+        "key": "B",
+        "text": "to give something back after a rescue"
+       },
+       {
+        "key": "C",
+        "text": "to prepare for a career in medicine"
+       },
+       {
+        "key": "D",
+        "text": "to react to a relative's remark"
+       },
+       {
+        "key": "E",
+        "text": "to work closely with other people"
+       },
+       {
+        "key": "F",
+        "text": "to gain a qualification for travel"
+       },
+       {
+        "key": "G",
+        "text": "to have purposeful routine after retiring"
+       },
+       {
+        "key": "H",
+        "text": "to overcome a lifelong fear of deep water"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "Her cousin was rescued by volunteers and she was 'determined to repay the debt by signing up myself'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "E",
+        "explain": "After working alone, he was 'desperate to belong to a practical team where people relied on each other'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'wanted an outdoor routine that would keep my fitness levels up'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "His sister teased him and 'Eventually I took her hint and applied to train'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "G",
+        "explain": "'After retiring from teaching... volunteering on the beach tower gave me structure and a real sense of usefulness'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker found most challenging about training.",
+      "options": [
+       {
+        "key": "A",
+        "text": "accepting instructions from younger colleagues"
+       },
+       {
+        "key": "B",
+        "text": "swimming fast enough in cold sea water"
+       },
+       {
+        "key": "C",
+        "text": "retaining technical information for a test"
+       },
+       {
+        "key": "D",
+        "text": "passing the first-aid practical scenario"
+       },
+       {
+        "key": "E",
+        "text": "making clear decisions in noisy conditions"
+       },
+       {
+        "key": "F",
+        "text": "fitting early shifts around full-time work"
+       },
+       {
+        "key": "G",
+        "text": "lifting heavy rescue equipment"
+       },
+       {
+        "key": "H",
+        "text": "dealing with impatient members of the public"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'what really drained me was memorising all the radio call signs and emergency protocols for the written exam'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "E",
+        "explain": "'staying decisive in rough surf when instructions over the loudspeaker get swallowed by the wind'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "'My real stumbling block came later, during the first-aid assessments'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "F",
+        "explain": "'balance early-morning coastal shifts with a demanding weekday job in logistics'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'learning to follow commands from a team leader half my age without questioning them'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The history of the shipping container",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few objects look less glamorous than a corrugated steel box, yet the standard shipping container quietly transformed the global economy. Before the mid-twentieth century, loading a cargo ship was a slow, labour-intensive process. Goods arrived at the docks in barrels, crates and sacks of every shape and size, and teams of workers spent days (1) ________ them manually into the ship's hold. Breakage and theft were common, and ports were regularly (2) ________ by delays."
+     },
+     {
+      "label": "",
+      "text": "In 1956, an American trucking entrepreneur named Malcolm McLean hit upon the idea of lifting entire trailer bodies straight off lorries and stacking them aboard vessels without unpacking their contents. At first, traditional dock operators were reluctant to (3) ________ the system, fearing it would render existing cranes and warehouses obsolete. Yet once nations agreed on uniform dimensions, the advantages proved impossible to (4) ________. Transfer times fell from days to hours, cutting transport costs dramatically and allowing factories to (5) ________ components from suppliers thousands of miles away. Although the steel boxes rarely (6) ________ the public's imagination, they enabled an era of interconnected trade that touches almost every item we buy. Today, millions of containers are constantly on the (7) ________ across the world's oceans, silently keeping supermarket shelves (8) ________."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "lodging",
+         "heaping",
+         "stowing",
+         "settling"
+        ],
+        "answer": "C",
+        "explain": "*stow* is the standard verb for packing cargo neatly into a ship's hold."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "plagued",
+         "afflicted",
+         "pestered",
+         "haunted"
+        ],
+        "answer": "A",
+        "explain": "*be plagued by delays* is the natural collocation for suffering repeated problems."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "assume",
+         "engross",
+         "recruit",
+         "adopt"
+        ],
+        "answer": "D",
+        "explain": "*adopt a system* = start using a new method or approach."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "discard",
+         "ignore",
+         "neglect",
+         "omit"
+        ],
+        "answer": "B",
+        "explain": "*impossible to ignore* fits the idea that the benefits were too obvious to overlook."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "source",
+         "mine",
+         "harvest",
+         "extract"
+        ],
+        "answer": "A",
+        "explain": "*source components from suppliers* is the precise business collocation."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "grasp",
+         "hold",
+         "seize",
+         "capture"
+        ],
+        "answer": "D",
+        "explain": "Fixed collocation: *capture the public's imagination*."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "shift",
+         "run",
+         "move",
+         "go"
+        ],
+        "answer": "C",
+        "explain": "Fixed phrase: *on the move* = constantly travelling from place to place."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "loaded",
+         "stocked",
+         "charged",
+         "crammed"
+        ],
+        "answer": "B",
+        "explain": "*keep shelves stocked* is the natural collocation for keeping shops supplied with goods."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Why we tend to remember unfinished tasks",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Have you ever noticed how a half-written email keeps nagging at you long after you close your laptop, (9) ________ a message you actually sent disappears from your thoughts within minutes? Psychologists have a name for this quirk of memory: the Zeigarnik effect, first described in the 1920s by researcher Bluma Zeigarnik after she noticed waiters could recall unpaid orders far (10) ________ accurately than settled bills."
+     },
+     {
+      "label": "",
+      "text": "In laboratory experiments, participants who were interrupted halfway (11) ________ a simple puzzle remembered twice as many details about it as those allowed to finish. Completing a task seems to tell the brain that it can safely file the information (12) ________ and move on. When something is left undone, however, a low level of mental tension keeps the item active."
+     },
+     {
+      "label": "",
+      "text": "Modern workplaces, (13) ________ dozens of notifications compete for attention at once, can turn this helpful mechanism into a source of stress. Unanswered messages pile up, making it almost impossible to switch (14) ________ at the end of the day. Ironically, one effective remedy does not require finishing everything (15) ________ all. Simply writing down a concrete plan for when you will resume an unfinished job appears to convince the mind that the task is under control, (16) ________ easing the pressure to keep thinking about it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "whereas",
+         "while"
+        ],
+        "explain": "Subordinating conjunction introducing a contrast between the half-written email and the sent message."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "more"
+        ],
+        "explain": "Comparative adverb structure: *far more accurately than*."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "through"
+        ],
+        "explain": "Fixed expression: *halfway through* an activity or puzzle."
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "away"
+        ],
+        "explain": "Phrasal verb: *file information away* = store it neatly and stop actively considering it."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "where"
+        ],
+        "explain": "Non-defining relative adverb referring to *Modern workplaces*."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "off"
+        ],
+        "explain": "Phrasal verb: *switch off* = stop thinking about work and relax."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "at"
+        ],
+        "explain": "Fixed emphatic phrase with a negative: *not… at all*."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "thereby",
+         "thus"
+        ],
+        "explain": "Adverb introducing a result before a participle clause: *thereby / thus easing the pressure*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Building quieter aircraft",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Over the past half-century, commercial aircraft have become dramatically quieter, largely thanks to advances in acoustic engineering. Early jet engines produced a (17) ________ (DEAF) roar that made living near major airports deeply unpleasant. Modern turbofan engines surround a fast-moving inner core with a much slower outer stream of air, a design that brings a substantial (18) ________ (REDUCE) in exhaust noise."
+     },
+     {
+      "label": "",
+      "text": "Surprisingly, during landing, the engine is no longer the main culprit. At low thrust settings, the rushing of air over the landing gear and wing flaps creates the most (19) ________ (NOTICE) disturbance on the ground. Engineers now use wind tunnels and computer simulations to smooth out sharp edges and install small acoustic panels that absorb unwanted (20) ________ (VIBRATE) before they radiate outwards."
+     },
+     {
+      "label": "",
+      "text": "Noise reduction is not just about passenger comfort or neighbourly goodwill; it is also a matter of strict (21) ________ (REGULATE). Many airports levy steep surcharges on louder planes and restrict night-time flights altogether. Consequently, manufacturers face intense pressure to balance quieter performance against fuel (22) ________ (EFFICIENT). Adding heavy insulating materials lowers volume, yet extra weight burns more fuel and increases emissions. Finding clever, lightweight solutions that satisfy both goals remains an (23) ________ (GO) challenge — one that will shape how future airliners look and sound, making air travel far more (24) ________ (TOLERATE) for communities beneath busy flight paths."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "DEAF",
+        "answer": [
+         "deafening"
+        ],
+        "explain": "Adjective meaning extremely loud: *a deafening roar*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "REDUCE",
+        "answer": [
+         "reduction"
+        ],
+        "explain": "Noun after *a substantial*: *a substantial reduction*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "NOTICE",
+        "answer": [
+         "noticeable"
+        ],
+        "explain": "Adjective before *disturbance*: *the most noticeable disturbance*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "VIBRATE",
+        "answer": [
+         "vibrations"
+        ],
+        "explain": "Plural noun matching the pronoun *they* in *before they radiate*."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "REGULATE",
+        "answer": [
+         "regulation"
+        ],
+        "explain": "Uncountable noun: *a matter of strict regulation*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "EFFICIENT",
+        "answer": [
+         "efficiency"
+        ],
+        "explain": "Compound noun phrase: *fuel efficiency*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "GO",
+        "answer": [
+         "ongoing"
+        ],
+        "explain": "Adjective after *an*: *an ongoing challenge* (= continuing)."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "TOLERATE",
+        "answer": [
+         "tolerable"
+        ],
+        "explain": "Adjective meaning acceptable or bearable: *far more tolerable for communities*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Key word transformations",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "Sarah had no intention of resigning until she received a much better offer.",
+        "key": "MIND",
+        "second": "Sarah only ________ resigning after receiving a much better offer.",
+        "answer": [
+         "changed her mind about"
+        ],
+        "explain": "Fixed phrase: *change one's mind about* + -ing."
+       },
+       {
+        "n": 26,
+        "first": "I regret not asking my manager for clarification before starting the report.",
+        "key": "WISH",
+        "second": "I ________ my manager for clarification before starting the report.",
+        "answer": [
+         "wish i had asked"
+        ],
+        "explain": "Regret about a past action: *wish + past perfect* (*wish I had asked*)."
+       },
+       {
+        "n": 27,
+        "first": "The train was delayed for three hours because of a signalling fault.",
+        "key": "RESULTED",
+        "second": "A signalling fault ________ delayed for three hours.",
+        "answer": [
+         "resulted in the train being"
+        ],
+        "explain": "*result in + object + -ing* (passive gerund: *the train being delayed*)."
+       },
+       {
+        "n": 28,
+        "first": "It takes time to feel comfortable speaking in front of large audiences.",
+        "key": "USED",
+        "second": "It takes time ________ in front of large audiences.",
+        "answer": [
+         "to get used to speaking"
+        ],
+        "explain": "*get used to + -ing* = become comfortable/familiar with."
+       },
+       {
+        "n": 29,
+        "first": "The exhibition was so popular that the gallery extended it by a fortnight.",
+        "key": "SUCH",
+        "second": "________ of the exhibition that the gallery extended it by a fortnight.",
+        "answer": [
+         "such was the popularity"
+        ],
+        "explain": "Emphatic inversion: *Such was + noun phrase + that…*"
+       },
+       {
+        "n": 30,
+        "first": "Nobody in the department realised they should check whether the data had been backed up.",
+        "key": "OCCURRED",
+        "second": "It ________ in the department to check whether the data had been backed up.",
+        "answer": [
+         "never occurred to anyone",
+         "never occurred to anybody"
+        ],
+        "explain": "Fixed structure: *it never occurred to anyone/anybody to do something*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · The view from the ticket booth",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "People who spend their working days travelling rarely notice the person behind the glass at a ferry terminal. To them, I am a brief obstacle between their luggage and the boarding ramp: a voice asking whether they have a return booking, a pair of hands sliding a damp card back under the slot. After eleven years in Booth Three, however, I have concluded that a ticket window is one of the finest vantage points from which to observe human character."
+     },
+     {
+      "label": "",
+      "text": "The morning commuter crossing teaches you speed and economy of speech. Regulars know the choreography by heart, tapping exact fare before I have finished greeting them, their eyes already tracking the departure board over my shoulder. Summer tourists are an altogether different rhythm. They arrive armed with colour-coded itineraries and anxieties far larger than the forty-minute voyage warrants, convinced that sitting on the wrong side of the vessel will somehow deprive them of the island's best views. I used to tell them gently that the ferry turns around halfway to dock, so both sides win; now I just smile and recommend the port rail, because people appreciate a little secret more than a lesson in geography."
+     },
+     {
+      "label": "",
+      "text": "What catches outsiders off guard is how much of the job has nothing to do with tickets. I have minded a toddler while a frantic mother dashed back to the car park for a passport, lent my spare reading glasses to an elderly man filling out a customs form, and calmed a wedding party convinced a mild sea fog meant their ceremony would be cancelled. Management's latest efficiency handbook praises 'frictionless transactions' and encourages self-service kiosks, yet a machine cannot notice when a passenger's hands are shaking before a hospital visit on the mainland and offer the quieter upper lounge."
+     },
+     {
+      "label": "",
+      "text": "Not that every hour feels noble. When winter gales suspend the late crossing, the booth becomes a lightning rod for exhaustion and anger. You learn quickly not to match a raised voice with a raised voice, though the temptation is real when someone demands to know why I personally arranged a force-eight storm on a Friday evening. Over time, I have developed a professional shell — polite, immovable, and largely impervious to insults directed at the uniform rather than at me."
+     },
+     {
+      "label": "",
+      "text": "Still, I would hesitate to trade Booth Three for an office with a proper view. The sea changes colour six times before noon, and every sailing carries a small drama of reunions and farewells. Last autumn, a young student who used to buy a single ticket every Monday stopped by with a box of pastries on his way to collect his university degree. He did not remember my name, and I barely recognised him without his school coat, yet he said my morning nod had made leaving home less frightening. That quiet acknowledgement outweighed a hundred impatient queues."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article written by a ferry terminal ticket clerk. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, how does the writer feel about being largely overlooked by commuters?",
+        "options": [
+         "Resentful that passengers treat him rudely.",
+         "Content because it gives him a rewarding perspective on people.",
+         "Anxious that automation will soon remove his booth.",
+         "Surprised that commuters remember his name."
+        ],
+        "answer": "B",
+        "explain": "He describes Booth Three as 'one of the finest vantage points from which to observe human character'."
+       },
+       {
+        "n": 32,
+        "q": "Why does the writer now tell summer tourists to sit by the port rail?",
+        "options": [
+         "The opposite side of the ferry gets splashed by waves.",
+         "He prefers to keep the starboard side quiet for regular commuters.",
+         "Management instructed staff to spread passengers evenly.",
+         "He realises travellers enjoy feeling they have insider advice."
+        ],
+        "answer": "D",
+        "explain": "'now I just smile and recommend the port rail, because people appreciate a little secret more than a lesson in geography.'"
+       },
+       {
+        "n": 33,
+        "q": "What criticism does the writer make of self-service kiosks in the third paragraph?",
+        "options": [
+         "They cannot perceive passengers' emotional needs or offer human reassurance.",
+         "They break down frequently during busy holiday periods.",
+         "They make passengers wait longer for customs clearance.",
+         "They prevent staff from checking return bookings accurately."
+        ],
+        "answer": "A",
+        "explain": "'a machine cannot notice when a passenger's hands are shaking before a hospital visit on the mainland and offer the quieter upper lounge.'"
+       },
+       {
+        "n": 34,
+        "q": "In paragraph four, what does the writer suggest helps him cope with angry passengers during storms?",
+        "options": [
+         "Refusing to serve customers who raise their voices.",
+         "Explaining detailed weather forecasts to calm them down.",
+         "Separating himself personally from frustration aimed at his role.",
+         "Asking security staff to stand inside the booth beside him."
+        ],
+        "answer": "C",
+        "explain": "'largely impervious to insults directed at the uniform rather than at me'."
+       },
+       {
+        "n": 35,
+        "q": "What do we learn about the former student who returned last autumn?",
+        "options": [
+         "He had worked briefly alongside the writer at the terminal.",
+         "He credited a small daily gesture with easing a difficult transition.",
+         "He brought pastries every week before leaving for university.",
+         "He remembered the writer's full name after many years."
+        ],
+        "answer": "B",
+        "explain": "'he said my morning nod had made leaving home less frightening'."
+       },
+       {
+        "n": 36,
+        "q": "What is the main purpose of the article as a whole?",
+        "options": [
+         "To highlight the understated human value of a seemingly routine job.",
+         "To campaign against ferry cancellations during winter gales.",
+         "To complain about how management monitors staff efficiency.",
+         "To offer practical advice to first-time island tourists."
+        ],
+        "answer": "A",
+        "explain": "Throughout, the writer shows how ordinary ticket-booth work involves empathy, observation, and meaningful human contact."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should national parks cap daily visitor numbers?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Our most celebrated landscapes are being loved to death. On peak summer weekends, narrow mountain trails turn into slow-moving queues, soil compacts beneath thousands of boots and fragile alpine flora struggles to recover. Setting a firm daily quota through advance booking is no longer a drastic measure; it is basic stewardship. Critics claim caps turn nature into an exclusive club, yet if access remains unrestricted, the very tranquillity and biodiversity visitors travel to see will disappear for everyone."
+     },
+     {
+      "label": "B",
+      "text": "Closing the gates to ordinary families who cannot plan a holiday six months ahead risks eroding public support for conservation. People protect what they can experience, and turning national parks into scarce commodities reserved for wealthy tourists with flexible diaries is short-sighted. Rather than capping total numbers, park authorities should invest in better public transport, clear trail signage and dispersing crowds towards lesser-known valleys that currently sit nearly empty even in August."
+     },
+     {
+      "label": "C",
+      "text": "Reservation systems undoubtedly solve acute bottlenecks at iconic viewpoints, and I cannot deny that unmanaged foot traffic leaves visible scars on steep paths. Even so, rigid caps treat symptoms rather than causes. Much of the congestion occurs within a tiny fraction of each park's territory, usually near car parks and photograph spots promoted heavily online. Redirecting visitors through smarter infrastructure and timed entry to sensitive zones offers the ecological protection environmentalists rightly demand without shutting the public out entirely."
+     },
+     {
+      "label": "D",
+      "text": "Experience from reserves that have already introduced daily permits is broadly encouraging. Wildlife sightings rebound almost immediately once peak noise drops, maintenance budgets go further and rangers report far calmer interactions with hikers who feel fortunate to be there. Some argue that spreading tourists into quieter valleys merely exports the damage to previously undisturbed habitats. While booking platforms must clearly keep a share of passes free for last-minute local visitors, firm limits remain the cleanest tool we have."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which commentators discuss whether national parks should cap daily visitor numbers. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer shares A's view that strict overall visitor caps are necessary to protect parks?",
+        "answer": "D",
+        "explain": "A argues 'Setting a firm daily quota through advance booking is no longer a drastic measure'; D agrees that 'firm limits remain the cleanest tool we have'."
+       },
+       {
+        "n": 38,
+        "q": "Which writer expresses scepticism about moving crowds into quieter parts of a park?",
+        "answer": "D",
+        "explain": "D notes that 'spreading tourists into quieter valleys merely exports the damage to previously undisturbed habitats', countering B and C."
+       },
+       {
+        "n": 39,
+        "q": "Which writer agrees with B that advance booking systems can unfairly exclude spontaneous or less privileged visitors?",
+        "answer": "D",
+        "explain": "While supporting limits, D specifically concedes 'booking platforms must clearly keep a share of passes free for last-minute local visitors', echoing B's concern for families who cannot plan months ahead."
+       },
+       {
+        "n": 40,
+        "q": "Which writer puts the greatest emphasis on social media and concentrated hotspots as the root of overcrowding?",
+        "answer": "C",
+        "explain": "C points out that congestion happens 'within a tiny fraction of each park's territory, usually near car parks and photograph spots promoted heavily online'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Helping to build a traditional thatched roof",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I signed up for a week-long heritage building workshop in a rural village, I pictured myself politely passing tools from ground level. Instead, at seven o'clock on Monday morning, the master thatcher handed me a leather knee pad and pointed straight up a steep wooden ladder."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "My instructor, Owen, had been re-roofing cottages for nearly forty years, and he moved across the sloping eaves as casually as if strolling down a pavement. Every bundle of dried reed — heavy, fragrant and tightly bound — had to be laid at a precise angle so rainwater would run cleanly away from the walls below."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "What fascinated me most was how little the work relied on modern machinery. There were no power drills or synthetic adhesives anywhere in sight; everything was held down with split hazel rods twisted by hand until they locked firmly into the base coat."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "By Wednesday afternoon, my shoulders ached in places I had not known existed, yet my hands had stopped fighting the material. Watching Owen finish a section with a wooden bat called a leggett was almost hypnotic."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "On the final morning, the sky turned slate grey and a steady drizzle began to drum against the newly combed surface. We climbed down soaked to the skin and stood in the orchard lane watching the cottage from below."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "Back in the city the following week, I caught myself staring up at ordinary slate and tiled roofs on my walk to work. I had spent five days helping shelter one small house, yet the experience subtly altered how I notice every building around me."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about learning traditional thatching. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Not a single drop leaked beneath the eaves; instead, the rain gathered into a neat silver curtain along the lower edge and fell cleanly into the drainage trench we had cleared."
+       },
+       {
+        "key": "B",
+        "text": "Up there, the wind felt twice as strong as in the lane, and my first instinct was to cling tightly to the roof battens rather than lift a single bundle."
+       },
+       {
+        "key": "C",
+        "text": "With swift, rhythmic taps he tamped the loose ends neatly upward, turning a shaggy tangle of stalks into a sleek, sculpted surface that looked strangely soft against the sky."
+       },
+       {
+        "key": "D",
+        "text": "Even the reeds themselves carried a story of landscape and climate, harvested from shallow coastal marshes each winter once frost had dried the stalks."
+       },
+       {
+        "key": "E",
+        "text": "Most modern roofing tiles are manufactured in automated factories designed to withstand high winds without requiring specialist maintenance."
+       },
+       {
+        "key": "F",
+        "text": "Whenever I rushed that step, he simply lifted my patch free and shook his head, reminding me that a tiny gap left unseen today becomes a rotten beam ten winters from now."
+       },
+       {
+        "key": "G",
+        "text": "Craftsmanship, I realised, is rarely about making something look effortless for a camera; it is about showing quiet respect for the people who will live beneath your work decades after you have gone."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "B",
+        "explain": "'Up there' refers directly back to climbing the steep wooden ladder in the preceding sentence."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "F",
+        "explain": "'that step' links to laying each bundle at a precise angle so rainwater runs cleanly away."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "D",
+        "explain": "Continues the theme of natural, traditional materials following 'split hazel rods'."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "C",
+        "explain": "Describes the action of the wooden bat called a leggett mentioned just before the gap."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "A",
+        "explain": "Shows what they saw when standing in the orchard lane watching the drizzle hit the newly thatched roof."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "G",
+        "explain": "Provides a reflective conclusion about craftsmanship following the shift back to city life. E is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five science communicators on explaining complex ideas",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Early in my broadcasting career, I thought sounding authoritative meant using accurate technical terms at every turn. A producer cured me of that habit in ten seconds by asking me to explain magnetic fields to her nine-year-old nephew without using the words 'charge' or 'force'. Once I stripped away jargon, I realised how often I had been hiding gaps in my own understanding behind impressive vocabulary. Now, if I cannot picture an everyday analogy that genuinely holds up, I know I need to go back to the textbooks myself before switching on a microphone."
+     },
+     {
+      "label": "B",
+      "text": "People often assume the toughest part of science journalism is simplifying equations, yet I find the real trap is oversimplifying uncertainty. Audiences understandably crave crisp answers — tell us whether a diet works or a storm will strike. When you explain that a study found a modest correlation rather than proof, editors sometimes worry readers will click away. Still, pretending preliminary findings are settled fact destroys credibility the moment new evidence arrives. My guiding rule is to show the process of doubt openly so the public understands how science actually corrects itself."
+     },
+     {
+      "label": "C",
+      "text": "Before launching my online chemistry channel, I spent years teaching teenagers who told me plainly whenever a lesson dragged. That blunt feedback was priceless. Online viewers rarely have the patience for a slow historical introduction, so I always open with an unexpected visual result — a metal floating, a colourless liquid flashing violet — and let curiosity do the heavy lifting. Only after people genuinely want to know why it happened do I unpack the underlying reaction step by step."
+     },
+     {
+      "label": "D",
+      "text": "As a museum exhibition writer, I have roughly thirty seconds to hold the attention of someone walking past with a restless child and a sore back. Space on a wall panel is brutally tight, which forces absolute clarity. Sometimes colleagues argue that omitting context makes an idea look too simple, and occasionally I do lose a subtle detail I love. Yet watching a grandparent read my sixty-word caption aloud and spark a debate with a grandchild reminds me that clarity is a form of hospitality, not a compromise."
+     },
+     {
+      "label": "E",
+      "text": "I specialise in climate data, a field where graphs often intimidate people before they read a single sentence. I learned the hard way that overwhelming an audience with rising curves triggers defensiveness rather than action. What changed my talks was grounding abstract global averages in familiar local memory — comparing decades of orchard blossom dates or river freezing records from the listener's own town. Once data touches something people already care about, they stop treating science as a distant lecture and start asking practical questions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read about five people who communicate science to the public. For questions 47–56, choose from the writers (A–E). The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       },
+       {
+        "key": "E",
+        "text": "Writer E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "discovered that avoiding specialist language revealed weaknesses in their own grasp of a topic",
+        "answer": "A",
+        "explain": "'Once I stripped away jargon, I realised how often I had been hiding gaps in my own understanding behind impressive vocabulary.'"
+       },
+       {
+        "n": 48,
+        "q": "connects large-scale statistics to personal or regional experiences to engage listeners",
+        "answer": "E",
+        "explain": "'grounding abstract global averages in familiar local memory — comparing decades of orchard blossom dates or river freezing records'."
+       },
+       {
+        "n": 49,
+        "q": "prefers to reveal a surprising phenomenon before explaining the theory behind it",
+        "answer": "C",
+        "explain": "'I always open with an unexpected visual result... Only after people genuinely want to know why it happened do I unpack the underlying reaction'."
+       },
+       {
+        "n": 50,
+        "q": "is willing to sacrifice minor nuances in order to keep brief texts accessible",
+        "answer": "D",
+        "explain": "'occasionally I do lose a subtle detail I love. Yet watching a grandparent read my sixty-word caption aloud... reminds me that clarity is a form of hospitality'."
+       },
+       {
+        "n": 51,
+        "q": "believes honesty about tentative evidence builds long-term public trust",
+        "answer": "B",
+        "explain": "'pretending preliminary findings are settled fact destroys credibility the moment new evidence arrives'."
+       },
+       {
+        "n": 52,
+        "q": "was helped by candid reactions from a young classroom audience",
+        "answer": "C",
+        "explain": "'teaching teenagers who told me plainly whenever a lesson dragged. That blunt feedback was priceless.'"
+       },
+       {
+        "n": 53,
+        "q": "changed approach after noticing that alarming visuals alienated audiences",
+        "answer": "E",
+        "explain": "'overwhelming an audience with rising curves triggers defensiveness rather than action'."
+       },
+       {
+        "n": 54,
+        "q": "views clear writing as a welcoming gesture toward busy readers",
+        "answer": "D",
+        "explain": "'clarity is a form of hospitality, not a compromise'."
+       },
+       {
+        "n": 55,
+        "q": "resists pressure to present uncertain research conclusions as definitive",
+        "answer": "B",
+        "explain": "'editors sometimes worry readers will click away. Still, pretending preliminary findings are settled fact destroys credibility'."
+       },
+       {
+        "n": 56,
+        "q": "uses everyday comparisons to check whether they are ready to present on air",
+        "answer": "A",
+        "explain": "'if I cannot picture an everyday analogy that genuinely holds up, I know I need to go back to the textbooks myself before switching on a microphone'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a panel discussion on ways in which towns and cities could reduce light pollution at night. You have made the notes below.\n\n**Ways towns and cities could reduce light pollution:**\n- replacing harsh street lamps with shielded lighting\n- limiting the brightness of commercial signs after midnight\n- educating residents and businesses about artificial light\n\n*Some opinions expressed in the discussion:* 'New street lamps cost councils too much upfront.' 'Empty streets do not need glowing billboards at two in the morning.' 'Most people do not realise light pollution harms wildlife.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: state the issue and name the two methods (shielded street lighting and limiting overnight commercial signs).",
+      "vi": "Mở bài: nêu vấn đề ô nhiễm ánh sáng và hai biện pháp sẽ phân tích (đèn đường có chao chắn và giới hạn biển quảng cáo ban đêm)."
+     },
+     {
+      "en": "Method 1 (shielded street lamps): directs light downward, saves energy long term, addresses upfront cost concern.",
+      "vi": "Biện pháp 1 (đèn đường có chao chắn): chiếu sáng xuống dưới, tiết kiệm điện lâu dài, phản biện chi phí đầu tư ban đầu."
+     },
+     {
+      "en": "Method 2 (commercial signage limits): negligible public cost, reduces wasted power and sleep disruption, counters business fears.",
+      "vi": "Biện pháp 2 (giới hạn biển quảng cáo): hầu như không tốn ngân sách công, giảm lãng phí điện và giúp cư dân ngủ ngon, phản biện lo ngại của cửa hàng."
+     },
+     {
+      "en": "Conclusion: judge which measure is more effective overall and why.",
+      "vi": "Kết luận: đánh giá biện pháp nào hiệu quả hơn về tổng thể và giải thích lý do."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 5, Organisation 5, Language 4–5)",
+    "model": "Artificial lighting has transformed modern cities, enabling people to work and socialise safely long after sunset. Yet excessive night-time illumination now obscures the night sky, wastes energy and disrupts nocturnal wildlife. Among the measures councils could adopt, replacing harsh street lamps with shielded fixtures and restricting the brightness of commercial signage after midnight are two of the most practical.\n\nUpgrading street lighting offers immediate, widespread benefits. Older lamps scatter light upwards and sideways into bedroom windows, whereas modern shielded LEDs direct illumination downwards where pedestrians and drivers actually need it. Although councils often hesitate because of the initial expense, energy-efficient bulbs consume far less electricity and quickly repay the investment. Properly directed lighting also maintains public safety without bathing entire neighbourhoods in unnecessary glare.\n\nLimiting illuminated advertisements and office fronts overnight, by contrast, carries virtually no public cost. Bright billboards serve little purpose in empty streets at two in the morning, and switching them off or dimming them automatically reduces wasted power and helps residents sleep more soundly. Some business owners fear that darker high streets will deter customers, yet simple curfews applied only after closing time overcome that objection.\n\nOn balance, replacing street lighting is the more effective measure overall. Because municipal lamps operate continuously across every road, improving their design delivers permanent, city-wide reductions in skyglow. Nevertheless, combining better street fixtures with sensible limits on commercial lighting would achieve the clearest results for both citizens and urban ecosystems.",
+    "notes": {
+     "en": "Discusses exactly two methods from the notes, paraphrases the panel opinions naturally, weighs costs and objections, and arrives at a clear reasoned conclusion. Strong C1 collocations (*nocturnal wildlife, repay the investment, bathing neighbourhoods in glare, urban ecosystems*). About 240 words.",
+     "vi": "Phân tích đúng hai biện pháp trong ghi chú, diễn đạt lại ý kiến thảo luận bằng ngôn từ riêng, cân nhắc chi phí và phản biện, đồng thời đưa ra kết luận rõ ràng, có lý lẽ. Từ vựng C1 tự nhiên (*nocturnal wildlife, repay the investment, bathing neighbourhoods in glare, urban ecosystems*). Khoảng 240 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Report (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You are a member of a regional arts committee. The committee recently trialled a **free monthly outdoor classical music concert** in the town park during the summer. You have been asked to write a **report** evaluating how well the trial went, identifying any problems that arose, and recommending whether the concerts should continue next year and how they could be improved. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThis report evaluates the trial series of free monthly classical concerts held in Central Park between June and August, drawing on audience surveys and feedback from performers. It also makes recommendations for next summer's programme.\n\n**Positive outcomes**\nAttendance comfortably exceeded expectations, with roughly four hundred residents gathering on the lawn for each performance. Surveys indicated that nearly half had never attended a live orchestral concert before, demonstrating that an informal outdoor setting successfully broadens access to classical music. Performers praised the relaxed, attentive atmosphere, and local cafés bordering the park reported noticeably higher evening trade.\n\n**Issues identified**\nDespite the enthusiastic response, several practical problems emerged. First, noise from passing buses along North Avenue occasionally drowned out quieter string passages. Second, the lack of printed programmes meant many newcomers were unsure when to applaud or what pieces were being performed. Finally, on the July evening, insufficient litter bins led to overflowing rubbish near the east gate.\n\n**Recommendations**\nI strongly recommend continuing the series next year, incorporating three modest improvements:\n- relocate the temporary stage closer to the sheltered bandstand away from North Avenue\n- distribute concise, bilingual programme cards briefly explaining each piece and its context\n- provide four additional recycling and litter bins alongside clear exit signage\n\n**Conclusion**\nOverall, the trial proved highly successful in bringing live music to a wider public and strengthening community life. With these minor logistical adjustments, the concerts should become a valued annual fixture of the town's summer calendar.",
+    "notes": {
+     "en": "Clear report headings, objective and evaluative tone, balanced summary of strengths and weaknesses, actionable bullet-point recommendations linked directly to identified problems. About 248 words.",
+     "vi": "Tiêu đề báo cáo rõ ràng, giọng văn khách quan và mang tính đánh giá, cân bằng giữa điểm mạnh và hạn chế, các kiến nghị dạng gạch đầu dòng cụ thể gắn trực tiếp với từng vấn đề nêu ra. Khoảng 248 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "How do you usually like to spend your evenings after studying or working?",
+      "model": "I try to step away from screens for at least an hour, usually by going for a brisk walk or cooking something simple from scratch. It helps draw a clear line between the working day and my own time."
+     },
+     {
+      "q": "Is there a practical skill you would like to learn in the future?",
+      "model": "I'd love to learn basic carpentry. Spending so much of my life doing digital work makes the idea of building a sturdy shelf or repairing wooden furniture with my own hands really appealing."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a cyclist repairing a flat tyre beside a quiet road with a tutorial open on a phone; (2) an experienced carpenter showing an apprentice how to plane a piece of timber in a workshop; (3) two young adults assembling flat-pack furniture together in a living room.",
+     "points": [
+      "Compare **two** of the situations.",
+      "What challenges might the people face while learning these skills?",
+      "Which way of learning might be more effective in the long term?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "Both the first and the second pictures show someone acquiring a practical skill, though under very different conditions. The cyclist beside the road is relying on a phone tutorial to fix a puncture on the spot, which must be quite stressful if it starts raining or the video skips an important step. By contrast, the apprentice in the workshop benefits from immediate, hands-on feedback from a skilled carpenter who can correct posture or technique right away. In the long term, guided apprenticeship is almost certainly more effective for mastering complex craftsmanship, whereas online tutorials are invaluable for solving urgent, everyday problems independently."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these situations would you feel most confident handling yourself?",
+      "model": "Probably assembling flat-pack furniture with a friend. At least you're indoors, you can laugh about mistakes, and nobody gets stranded by the roadside!"
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways in which local councils could encourage more people to use public libraries.** Talk together about how effective these might be: *extending evening opening hours · hosting author talks and workshops · creating quiet co-working spaces · upgrading children's play and reading corners · offering a free home-delivery service for elderly residents*.",
+      "model": "Let's start with extending evening opening hours. A lot of full-time workers can't visit before five, so staying open until eight would instantly widen the audience. — True, though staffing costs might be tricky for smaller councils. Creating quiet co-working spaces could attract freelancers and students during the day when libraries are often half empty. — Good point, and upgrading children's corners brings in young families who often become lifelong readers."
+     },
+     {
+      "q": "Now you have a minute to decide **which two measures would attract the widest range of people**.",
+      "model": "So, should we choose extended evening hours, because it helps both students and working adults? — Definitely, and alongside that I'd pick author talks and workshops, since they turn the library into a lively community hub rather than just a place to borrow books."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think public libraries will still be needed if most books are available digitally?",
+      "model": "Yes, perhaps more than ever. Libraries aren't simply warehouses for paper; they're among the very few indoor public spaces left where anyone can sit, learn or shelter for free without being expected to buy anything."
+     },
+     {
+      "q": "Should local governments spend more money on cultural spaces or on transport and infrastructure?",
+      "model": "Clearly transport has to function reliably, otherwise people struggle to get to work or school. Even so, treating arts venues and libraries as optional luxuries is short-sighted, because they shape the quality of civic life and bring diverse generations together."
+     }
+    ]
+   }
+  ]
+ }
+}

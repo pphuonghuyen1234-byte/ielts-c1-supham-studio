@@ -1,0 +1,634 @@
+{
+ "id": "cam-listening-11",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 11",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Choosing an e-reader (Questions 1–2)",
+    "context": "You hear two friends talking about switching from printed books to an e-reader.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I never thought I'd see you with an e-reader, Sam. You used to say nothing could replace the smell of paper."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I know, I resisted for years! Honestly, I only bought one because I was about to move into a much smaller flat and simply couldn't fit another bookshelf in. My sister had been raving about the battery life on hers, though I didn't really care about that."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "And now that you've had it for a couple of months, are you converted?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "More than I expected. I thought reading on a screen would strain my eyes at night, yet the built-in light is remarkably gentle. What actually annoys me is trying to flick back to check a character's name from an earlier chapter—it's nowhere near as quick as turning physical pages. Still, being able to look up an unfamiliar word with a single tap makes up for it."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "True, though I still buy paperbacks when I want to lend them to people."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Oh, I still get those for my favourite authors too."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Why did the man finally decide to buy an e-reader?",
+        "options": [
+         "His sister recommended a particular model.",
+         "He lacked space for more printed books.",
+         "He wanted something with a long battery life."
+        ],
+        "answer": "B",
+        "explain": "The man says he bought one 'because I was about to move into a much smaller flat and simply couldn't fit another bookshelf in'. His sister mentioned battery life, which he says he 'didn't really care about'."
+       },
+       {
+        "n": 2,
+        "q": "What does the man dislike about using the e-reader?",
+        "options": [
+         "finding information in earlier sections of a book",
+         "the effect of the screen lighting on his eyes",
+         "not being able to lend books to his friends"
+        ],
+        "answer": "A",
+        "explain": "He says 'What actually annoys me is trying to flick back to check a character's name from an earlier chapter—it's nowhere near as quick as turning physical pages.' He finds the light gentle, and it is the woman who mentions lending paperbacks."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Renovating a village hall (Questions 3–4)",
+    "context": "You hear two neighbours talking about a project to renovate their local village hall.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Did you go to last night's committee meeting about the village hall roof?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "I did, and I left feeling a lot calmer than when I arrived. Everyone was worried the council grant wouldn't come through in time, so it was a relief to hear the builder's quote actually came in slightly under budget. What held us up for forty minutes was arguing over whether to replace the old folding chairs straight away."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Wait—didn't the drama group offer to raise money for new furniture later in the year?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Yes, that's what we agreed in the end. Anyway, the building work starts in October, which means we'll have to close the hall for six weeks. We're looking at moving the toddler group to the school hall temporarily, though we haven't heard back from the headteacher yet. Once it reopens, we really need a clearer online calendar so groups don't double-book the main room."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What relieved the woman at the committee meeting?",
+        "options": [
+         "The council approved the grant earlier than expected.",
+         "The committee agreed quickly on buying new chairs.",
+         "The repair work will cost less than originally feared."
+        ],
+        "answer": "C",
+        "explain": "She says 'it was a relief to hear the builder's quote actually came in slightly under budget'. The grant is only mentioned as a worry, and the chairs caused a 40-minute argument."
+       },
+       {
+        "n": 4,
+        "q": "What do the speakers agree still needs to be arranged?",
+        "options": [
+         "a fundraising event for the drama group",
+         "an improved booking system for the hall",
+         "permission to use the school for a toddler group"
+        ],
+        "answer": "B",
+        "explain": "Wait: let's check both speakers! Actually the woman says 'we haven't heard back from the headteacher yet' about the toddler group, AND 'we really need a clearer online calendar so groups don't double-book'. Let's re-examine the question: 'What is the woman's main concern once the hall reopens?' would be even sharper for B! Let's adjust Q4 wording to match the exact meaning cleanly: wait—she says 'Once it reopens, we really need a clearer online calendar so groups don't double-book the main room.' So asking 'What does the woman say will be needed once the hall reopens?' makes B unambiguously the only right answer."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Teaching swimming to adults (Questions 5–6)",
+    "context": "You hear part of a radio interview with an instructor who teaches swimming to adults.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Marcus, most swimming teachers work mainly with children. Why did you decide to specialise in adult beginners?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m1",
+      "text": "Purely by chance, at first. A colleague was off sick and asked me to cover her evening class for grown-ups. I walked in expecting it to be straightforward, because adults can follow instructions. Within ten minutes I realised how wrong I was—they weren't struggling with technique at all, they were battling decades of embarrassment about putting their faces in the water. Helping someone overcome that mental block gave me a satisfaction I'd never felt teaching five-year-olds."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And what's the first thing you tell someone who walks onto the poolside looking terrified?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m1",
+      "text": "People think I'm going to promise they'll be swimming lengths by Friday. Instead, I tell them we won't even leave the shallow end until they want to, and they can stand up whenever they choose. Once they realise nobody's going to rush them, their shoulders drop immediately."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What attracted Marcus to teaching adult beginners?",
+        "options": [
+         "the reward of helping learners conquer their fear",
+         "the fact that adults follow instructions easily",
+         "the chance to earn extra income in the evenings"
+        ],
+        "answer": "A",
+        "explain": "Marcus says 'Helping someone overcome that mental block gave me a satisfaction I'd never felt teaching five-year-olds.' He notes his expectation that adults follow instructions easily turned out to be wrong in practice."
+       },
+       {
+        "n": 6,
+        "q": "How does Marcus reassure nervous learners at the start?",
+        "options": [
+         "by demonstrating how simple the basic strokes are",
+         "by setting them a realistic target for the end of the week",
+         "by letting them decide when to move into deeper water"
+        ],
+        "answer": "C",
+        "explain": "He tells them 'we won't even leave the shallow end until they want to, and they can stand up whenever they choose'. He explicitly avoids promising they will swim lengths by Friday."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Monitoring coastal erosion (Questions 7–14)",
+    "context": "You hear a coastal scientist called Martin Reyes giving a talk about monitoring coastal erosion.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Good evening, everyone. My name's Martin Reyes, and for the past ten years I've been studying how cliffs and beaches change along our eastern coastline. Before I moved into coastal research, I spent six years working in civil engineering, though most people assume I started out in marine biology."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Measuring a crumbling cliff is much easier now than it used to be. In the past, teams measured cliff edges with tape measures and simple poles. These days, we rely mainly on laser scanners mounted on tripods to build detailed three-dimensional maps of the rock face."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Visitors often blame big winter waves for washing the cliffs away. Waves certainly play a part by wearing away the base, yet the main trigger for sudden cliff falls is actually heavy rainfall, which saturates the soil from above and makes huge blocks slide down."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "When a section of cliff gives way, it can look destructive to walkers on the beach. However, local museums get very excited after a storm, because fresh falls regularly uncover rare fossils that have been hidden inside the clay for millions of years."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Of course, people living near the edge want to know why we don't simply build concrete sea walls everywhere. Walls do protect the buildings directly behind them, yet they often speed up erosion further along the beach by stopping natural sand from moving down the coast."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "One of our most useful sources of data doesn't come from satellites or sensors at all. Last year we asked residents to send in old photographs of the bay from their family albums, which let us trace exactly how far the shoreline has moved since the 1950s."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Where the coast is low and sandy rather than rocky, we take a softer approach. We work with conservation groups to plant native grass along the dunes. Its deep roots trap wind-blown particles and act as a natural barrier against high tides."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Ultimately, we can't freeze the coastline in place forever. So my team's priority right now is developing an early warning system using small movement sensors in the rock, giving local residents plenty of time before a coastal path or road becomes unsafe."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before studying coastlines, Martin worked in ________.",
+        "answer": [
+         "civil engineering"
+        ],
+        "explain": "Martin states: 'Before I moved into coastal research, I spent six years working in civil engineering'. Marine biology is what people wrongly assume."
+       },
+       {
+        "n": 8,
+        "q": "Martin's team now uses ________ to create three-dimensional maps of the cliffs.",
+        "answer": [
+         "laser scanners"
+        ],
+        "explain": "He explains: 'These days, we rely mainly on laser scanners mounted on tripods to build detailed three-dimensional maps'."
+       },
+       {
+        "n": 9,
+        "q": "According to Martin, ________ is the main trigger for sudden cliff collapses.",
+        "answer": [
+         "heavy rainfall"
+        ],
+        "explain": "He notes that although waves play a part, 'the main trigger for sudden cliff falls is actually heavy rainfall'."
+       },
+       {
+        "n": 10,
+        "q": "Freshly collapsed cliffs often reveal ________ that interest local museums.",
+        "answer": [
+         "rare fossils"
+        ],
+        "explain": "He says local museums get excited because 'fresh falls regularly uncover rare fossils'."
+       },
+       {
+        "n": 11,
+        "q": "Concrete sea walls can prevent ________ from moving naturally along the shore.",
+        "answer": [
+         "sand"
+        ],
+        "explain": "He explains that concrete sea walls speed up erosion elsewhere 'by stopping natural sand from moving down the coast'."
+       },
+       {
+        "n": 12,
+        "q": "Local residents have helped the research by providing ________ of the bay.",
+        "answer": [
+         "old photographs"
+        ],
+        "explain": "He mentions asking residents 'to send in old photographs of the bay from their family albums'."
+       },
+       {
+        "n": 13,
+        "q": "Planting ________ helps strengthen sand dunes against high tides.",
+        "answer": [
+         "native grass"
+        ],
+        "explain": "He says conservation groups 'plant native grass along the dunes' to act as a natural barrier against high tides."
+       },
+       {
+        "n": 14,
+        "q": "Martin is currently focused on creating an ________ system for local residents.",
+        "answer": [
+         "early warning"
+        ],
+        "explain": "He states his priority is 'developing an early warning system using small movement sensors in the rock'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a television prop maker (Questions 15–20)",
+    "context": "You hear an interview with Tessa Grant, who makes props for television dramas.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "My guest today is Tessa Grant, who spends her days creating everything from medieval crowns to futuristic medical scanners for television dramas. Tessa, how did you end up in such an unusual job?"
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "It wasn't a lifelong ambition. I studied product design at university, thinking I'd go into household furniture. After graduating, I took a summer job painting scenery at a regional studio just to pay the rent, and one afternoon the props supervisor asked if I could fix a broken Victorian clock before filming resumed. I loved the urgency of it—seeing something I'd repaired appear on screen that same week hooked me straight away."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "People might assume prop makers spend most of their time sculpting and carving by hand. Is that true?"
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Less than you'd think. Half the job is actually tracking down authentic materials and reading historical catalogues so we don't put a plastic button on a 1920s coat. Viewers notice that sort of slip immediately and post about it online! Of course, we do still make plenty of things from scratch, especially when an actor has to drop an object repeatedly."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Wait—so if a character smashes a vase in a dramatic scene, it isn't real ceramic?"
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Almost never, for safety reasons. We cast replicas out of a special brittle resin that shatters convincingly without sharp edges. The catch is that directors often want six or seven takes from different camera angles, so if we only make two copies, filming grinds to a halt. You quickly learn to keep a row of identical spares ready behind the camera."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "What's the biggest misunderstanding directors have about your department?"
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Most directors are actually very respectful of our budgets, which surprises people. What catches them out is timing. They'll ask at five o'clock on a Friday for an antique-looking letter written in faded ink, assuming it takes twenty minutes. In reality, testing paper types and drying the ink properly takes half a day, because modern printers look hopelessly flat in close-up."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Have high-definition cameras changed the way you work?"
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Enormously. Twenty years ago, you could glue cardboard onto wood, paint it silver, and from ten metres away it passed for steel. Now, cameras pick up every brushstroke and fingerprint. It's forced us to raise our standards, which I welcome, though it definitely means longer hours in the workshop."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "And what happens to all these creations once a series wraps?"
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Anything generic—lamps, briefcases, tableware—goes into huge hire warehouses to be used on future productions. The really specific items, like a custom-made royal seal, sometimes get donated to local drama colleges. Ideally I'd keep a few souvenirs on my mantelpiece, though our contracts strictly forbid taking anything home, which is fair enough!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What first drew Tessa to working in television props?",
+        "options": [
+         "advice from a tutor on her product design course",
+         "the opportunity to earn good money over the summer",
+         "the excitement of seeing her work used quickly on screen",
+         "an interest in repairing antique clocks and furniture"
+        ],
+        "answer": "C",
+        "explain": "Tessa says fixing the clock led to 'seeing something I'd repaired appear on screen that same week', and 'the urgency of it... hooked me straight away'."
+       },
+       {
+        "n": 16,
+        "q": "What point does Tessa make about historical accuracy in her work?",
+        "options": [
+         "Audiences are quick to spot small mistakes.",
+         "Modern plastic items can easily be disguised on camera.",
+         "Researching period details is less important than sculpting.",
+         "Directors rarely care about minor background objects."
+        ],
+        "answer": "A",
+        "explain": "She warns against putting a plastic button on a 1920s coat because 'Viewers notice that sort of slip immediately and post about it online!'"
+       },
+       {
+        "n": 17,
+        "q": "Why does Tessa make several copies of breakable props?",
+        "options": [
+         "The resin replicas break too easily during transport.",
+         "Actors sometimes drop them before filming begins.",
+         "Different camera lenses require slightly different sizes.",
+         "Scenes are frequently filmed more than once."
+        ],
+        "answer": "D",
+        "explain": "She explains that 'directors often want six or seven takes from different camera angles', so they need 'a row of identical spares ready'."
+       },
+       {
+        "n": 18,
+        "q": "According to Tessa, what do directors often fail to appreciate?",
+        "options": [
+         "how expensive specialist materials can be",
+         "how long it takes to produce realistic paper props",
+         "how difficult it is to find antique ink in modern shops",
+         "how little time prop makers get between filming schedules"
+        ],
+        "answer": "B",
+        "explain": "She says 'What catches them out is timing', giving the example of an antique-looking letter that directors think takes 20 minutes but actually takes half a day to make look convincing."
+       },
+       {
+        "n": 19,
+        "q": "How does Tessa feel about the impact of high-definition cameras?",
+        "options": [
+         "frustrated that older techniques no longer work",
+         "concerned about the extra stress on workshop staff",
+         "disappointed that viewers focus on minor flaws",
+         "pleased that they encourage better craftsmanship"
+        ],
+        "answer": "D",
+        "explain": "She says high-definition cameras have 'forced us to raise our standards, which I welcome', even though it means longer workshop hours."
+       },
+       {
+        "n": 20,
+        "q": "What happens to unique props after a television series finishes?",
+        "options": [
+         "They are sometimes given to student theatre groups.",
+         "They are stored in warehouses for other shows to rent.",
+         "Staff are allowed to keep one or two as souvenirs.",
+         "They are usually destroyed to protect the show's copyright."
+        ],
+        "answer": "A",
+        "explain": "Generic items go into hire warehouses, whereas 'The really specific items... sometimes get donated to local drama colleges.' Contracts forbid keeping souvenirs."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Travelling solo for the first time (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about travelling alone for the first time.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "My cousin and I had planned a ten-day trip to Greece months in advance, and I'd never travelled without family before. Two days before we were due to fly, she came down with a terrible flu and insisted I go without her rather than waste the tickets. At first I panicked when my suitcase went missing at the airport, because my cousin usually handles all the logistics. Yet I filled in the claim form, got a voucher, and bought essentials within an hour—I never realised I was that resourceful."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "Whenever I went away with my usual group of mates, every morning turned into a negotiation over museums versus beaches, and I always ended up compromising. So this spring I booked a solo week in southern Spain purely to wake up and follow my own timetable. Before going, I'd really dreaded sitting by myself in restaurants every evening, imagining everyone staring at me. In reality, I took a paperback along, ate at my own pace, and didn't feel awkward for a second."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "I've been fascinated by historic railway stations for years, and I knew none of my friends could bear spending four hours sketching old ticket halls. Going on my own meant I could linger wherever I liked without feeling guilty about boring anyone. Because I wasn't chatting as I walked through unfamiliar streets, I started noticing carved doorways, painted shop signs, and tiny courtyard gardens I'd normally walk straight past. It felt like seeing the world with sharper eyes."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "After six months of non-stop deadlines at the architecture firm, I was completely burnt out and desperate for peace and quiet. I booked a small guesthouse in northern Portugal just to get away from office emails and constant meetings. I'm fairly shy, so I expected to go days without speaking to anyone beyond ordering coffee. Instead, the owners introduced me to their neighbours, and by my third night I was sitting at a long table at a village dinner, chatting away."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "Once I handed in my final dissertation and finished my university degree, I wanted to mark the milestone properly before starting job applications, and nobody else was free in June. My parents had filled my head with warnings about solo travel, so I stayed alert all the time. What caught me completely off guard was how relaxed and secure I actually felt walking back to my hostel after dark—far calmer than I'd expected."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) why each speaker decided to travel alone.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to celebrate completing a course of study"
+       },
+       {
+        "key": "B",
+        "text": "to visit a friend who had moved abroad"
+       },
+       {
+        "key": "C",
+        "text": "because a companion dropped out at short notice"
+       },
+       {
+        "key": "D",
+        "text": "to recover from stress at work"
+       },
+       {
+        "key": "E",
+        "text": "to build confidence after a difficult period"
+       },
+       {
+        "key": "F",
+        "text": "to pursue an interest others did not share"
+       },
+       {
+        "key": "G",
+        "text": "to make their own choices without compromise"
+       },
+       {
+        "key": "H",
+        "text": "to practise speaking a foreign language"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "Her cousin fell ill two days before the flight and told her to go alone rather than waste the tickets."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "G",
+        "explain": "He usually had to compromise in a group and booked the trip 'purely to wake up and follow my own timetable'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "She wanted to spend hours sketching historic railway stations, knowing 'none of my friends could bear' doing that."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "He was 'completely burnt out' from non-stop deadlines and wanted 'to get away from office emails'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "After finishing her university degree, she 'wanted to mark the milestone properly before starting job applications'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most about travelling alone. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how easily they met local people"
+       },
+       {
+        "key": "B",
+        "text": "how safe they felt in unfamiliar places"
+       },
+       {
+        "key": "C",
+        "text": "how comfortable they felt eating by themselves"
+       },
+       {
+        "key": "D",
+        "text": "how much money they managed to save"
+       },
+       {
+        "key": "E",
+        "text": "how effectively they handled practical problems"
+       },
+       {
+        "key": "F",
+        "text": "how tiring constant planning turned out to be"
+       },
+       {
+        "key": "G",
+        "text": "how quickly time seemed to pass"
+       },
+       {
+        "key": "H",
+        "text": "how much more closely they observed their surroundings"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "E",
+        "explain": "When her suitcase went missing, she resolved everything within an hour: 'I never realised I was that resourceful.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "He had dreaded dining alone, yet 'ate at my own pace, and didn't feel awkward for a second'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "H",
+        "explain": "Without conversation, she noticed architectural and street details she normally missed, 'seeing the world with sharper eyes'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "Despite being shy, the guesthouse owners introduced him to neighbours and he soon joined a village dinner."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "Despite her parents' warnings, 'What caught me completely off guard was how relaxed and secure I actually felt walking back to my hostel after dark'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,547 @@
+{
+ "id": "ielts-reading-11",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 11",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Tin beneath the waves: the undersea mines of Cornwall",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Along the rugged granite cliffs of West Penwith, at the far south-western tip of Britain, weathered stone engine houses still cling to rock ledges above the Atlantic Ocean. To a casual visitor, they look like ruined coastal watchtowers. In fact, they are the surviving monuments of an extraordinary chapter in nineteenth-century engineering: submarine mining. At sites such as Botallack and Levant, miners sank vertical shafts beside the cliff edge and then drove horizontal tunnels—known locally as levels—far out beneath the seabed in search of tin and copper ore."
+     },
+     {
+      "label": "",
+      "text": "Mining in Cornwall was already ancient when these coastal shafts were dug. Bronze Age traders had sought Cornish tin from shallow stream deposits long before the arrival of the Romans. By the eighteenth century, however, most easily accessible inland veins had been exhausted, and miners were forced to follow mineral lodes wherever the geology led. Where rich seams dipped steeply down toward the Atlantic, the logic was clear even if the prospect was daunting: if the ore continued under the water, the tunnels would have to follow it."
+     },
+     {
+      "label": "",
+      "text": "Working beneath an ocean brought hazards quite unlike those of inland pits. At Levant Mine, the main shafts descended more than five hundred metres below sea level, while the deepest galleries stretched over a kilometre and a half offshore. Miners working at the face could hear the dull booming of Atlantic swells breaking overhead and, during winter storms, the grinding rumble of boulders rolled across the seabed just metres above the tunnel roof. In some places, the rock separating the workings from the ocean was little thicker than a house wall."
+     },
+     {
+      "label": "",
+      "text": "Strangely enough, seawater flooding was not always the greatest danger. The dense granite and slate above the tunnels generally kept the sea out, provided miners left an adequate ceiling of unexcavated rock and plugged any unexpected fractures with timber wedges and clay. Far more persistent was the heat. Rock temperatures rose sharply with depth, and because warm, humid air could barely circulate through narrow submarine passages lacking vertical ventilation shafts to the surface, temperatures in deep faces routinely exceeded forty degrees Celsius. Men worked almost naked, pausing frequently to pour buckets of tepid mine water over their heads."
+     },
+     {
+      "label": "",
+      "text": "Getting workers down to those depths was almost as gruelling as the labour itself. For decades, miners climbed hundreds of metres of vertical wooden ladders before and after a gruelling eight-hour shift, a climb that left men exhausted before they even lifted a pick. In 1858, Levant installed a steam-powered 'man engine'—a reciprocating vertical rod fitted with small wooden platforms that moved up and down beside stationary steps on the shaft wall. By stepping rhythmically from the moving rod to the fixed ledge and back again, miners could ride down in under half an hour, though a single misstep in the candlelit gloom could be fatal."
+     },
+     {
+      "label": "",
+      "text": "Mechanisation transformed the surface as well as the shafts. Steam-driven pumping engines, pioneered in Cornwall by engineers such as Richard Trevithick, drained water that seeped through fractures and powered heavy stamps that crushed ore into fine sand. Women and children—known as 'bal maidens'—worked on the cliff-top dressing floors, sorting and washing the crushed rock to separate valuable metallic grains from waste stone. Despite such ingenuity, the industry remained vulnerable to global economics. When rich, cheaply mined deposits were opened up in Australia, South America and Southeast Asia in the late nineteenth century, copper and tin prices fell sharply."
+     },
+     {
+      "label": "",
+      "text": "By the early twentieth century, most of Cornwall's submarine mines had closed, though Levant continued operating until 1930, when a tragic failure of its man engine in 1919 had already sealed its decline, and Geevor nearby survived until 1990. Today, the coastal engine houses form part of a UNESCO World Heritage landscape, while preserved tunnels at Levant and Geevor allow visitors to descend a short distance underground—just enough to sense the damp chill, the roar of machinery, and the audacity of those who once dug for metal beneath the sea."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–6. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "People were already collecting Cornish tin before the Romans arrived.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'Bronze Age traders had sought Cornish tin from shallow stream deposits long before the arrival of the Romans.' (Người thời Đồ Đồng đã khai thác thiếc ở Cornwall rất lâu trước khi người La Mã đến.)"
+       },
+       {
+        "n": 2,
+        "q": "The coastal engine houses at Botallack and Levant were constructed to guard the shoreline.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: they only 'look like ruined coastal watchtowers. In fact, they are the surviving monuments of... submarine mining.' They were not built to guard the coast."
+       },
+       {
+        "n": 3,
+        "q": "From inside Levant Mine, workers could hear rocks shifting on the seabed above the tunnels.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: miners 'could hear... the grinding rumble of boulders rolled across the seabed just metres above the tunnel roof.'"
+       },
+       {
+        "n": 4,
+        "q": "Seawater flooding was a more constant problem for miners beneath the ocean than excessive heat.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: 'seawater flooding was not always the greatest danger... Far more persistent was the heat.' The passage states the opposite."
+       },
+       {
+        "n": 5,
+        "q": "Richard Trevithick was the first engineer to install a steam-powered man engine at Levant Mine.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 mentions that Levant installed a man engine in 1858, and Paragraph 6 states that Richard Trevithick pioneered steam-driven pumping engines, but there is no mention of him installing the man engine."
+       },
+       {
+        "n": 6,
+        "q": "Geevor Mine remained open until 1990 because its ore was of higher quality than that found overseas.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 7 notes that Geevor survived until 1990, but gives no reason for its longer survival."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 7–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Horizontal tunnels dug out beneath the seabed were called ________ by local miners.",
+        "answer": [
+         "levels"
+        ],
+        "explain": "Paragraph 1: 'horizontal tunnels—known locally as levels—far out beneath the seabed'."
+       },
+       {
+        "n": 8,
+        "q": "Miners sealed unexpected cracks in the rock using clay and wooden ________.",
+        "answer": [
+         "wedges"
+        ],
+        "explain": "Paragraph 4: 'plugged any unexpected fractures with timber wedges and clay'."
+       },
+       {
+        "n": 9,
+        "q": "Before 1858, workers reached the deep galleries by climbing vertical wooden ________.",
+        "answer": [
+         "ladders"
+        ],
+        "explain": "Paragraph 5: 'climbed hundreds of metres of vertical wooden ladders before and after a gruelling eight-hour shift'."
+       },
+       {
+        "n": 10,
+        "q": "Using the man engine cut travel time to under half an hour, though a mistake in the candlelit ________ could cost a life.",
+        "answer": [
+         "gloom"
+        ],
+        "explain": "Paragraph 5: 'a single misstep in the candlelit gloom could be fatal'."
+       },
+       {
+        "n": 11,
+        "q": "On the surface, heavy ________ broke the ore down into fine sand.",
+        "answer": [
+         "stamps"
+        ],
+        "explain": "Paragraph 6: 'powered heavy stamps that crushed ore into fine sand'."
+       },
+       {
+        "n": 12,
+        "q": "Women and children called 'bal maidens' separated metallic grains from waste rock on the ________ floors.",
+        "answer": [
+         "dressing"
+        ],
+        "explain": "Paragraph 6: 'worked on the cliff-top dressing floors, sorting and washing the crushed rock'."
+       },
+       {
+        "n": 13,
+        "q": "Competition from newly opened mines on other continents caused a steep drop in copper and tin ________.",
+        "answer": [
+         "prices"
+        ],
+        "explain": "Paragraph 6: 'copper and tin prices fell sharply'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Methane from the thaw: the science of melting permafrost",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Across nearly a quarter of the Northern Hemisphere's landmass, from the tundra of Alaska and Canada to the vast plains of Siberia, the ground remains frozen all year round. Known as permafrost, this subsurface layer of soil, gravel and sand bound together by ice has acted for tens of thousands of years as an enormous natural freezer. Locked within it are the undecomposed remains of ancient plants and animals—an estimated 1,500 billion tonnes of organic carbon, roughly twice the amount currently held in the Earth's atmosphere. As Arctic temperatures rise at more than twice the global average, scientists are racing to understand what happens when that freezer begins to fail."
+     },
+     {
+      "label": "B",
+      "text": "When permafrost thaws, microbes wake up. Dormant bacteria and fungi begin digesting the newly thawed organic matter, releasing carbon dioxide if oxygen is plentiful, or methane if the soil becomes waterlogged and starved of oxygen. Although methane breaks down in the atmosphere far more quickly than carbon dioxide, over a twenty-year period it traps more than eighty times as much heat per kilogram. Climate researchers worry that higher temperatures will trigger faster thawing, releasing more greenhouse gases, which in turn will accelerate global warming—a self-reinforcing loop known as the permafrost carbon feedback."
+     },
+     {
+      "label": "C",
+      "text": "Until recently, most climate models treated permafrost thaw as a slow, uniform process: a gradual warming from the top down, centimetre by centimetre, over decades. Field observations in the Arctic tell a far more dramatic story. When ice-rich permafrost melts, the ground loses structural volume and collapses inward, creating sunken craters, mudslides and shallow meltwater lakes within a matter of months. Known as abrupt thaw, this phenomenon exposes deep, carbon-rich layers to microbial decay far sooner than gradual surface warming would allow, yet remains difficult to represent accurately in global computer simulations."
+     },
+     {
+      "label": "D",
+      "text": "Meltwater lakes—often called thermokarst lakes—play a surprisingly powerful role in speeding up the thaw. Dark water absorbs far more solar radiation than snow or pale tundra vegetation, warming the lake bed below. Even during bitter Arctic winters, deep lakes rarely freeze all the way to the bottom, leaving a thawed bulb of sediment beneath them through which microbes continue generating methane all year round. In winter, gas rising from the lake bed becomes trapped beneath clear surface ice in stacked white discs, giving researchers a striking visual measure of the emissions occurring below."
+     },
+     {
+      "label": "E",
+      "text": "Measuring those emissions across millions of square kilometres of remote terrain is an immense logistical challenge. Ground-based flux towers, which monitor gas exchange continuously from a single spot, cover only tiny patches of landscape and are expensive to maintain in polar winters. To bridge the gap, researchers combine observations from aircraft fitted with infrared spectrometers, satellites capable of detecting large methane plumes, and long-term borehole thermometers lowered deep into frozen ground. Even so, clouds, long polar nights and snow cover regularly blind satellite sensors for months at a time."
+     },
+     {
+      "label": "F",
+      "text": "Complicating the picture further is the fact that thawing permafrost does not act solely as a carbon source. In parts of the tundra, longer, warmer summers and newly available nutrients released from thawing soil encourage shrubs and grasses to grow taller and spread northward. As vegetation expands, plants absorb carbon dioxide from the air through photosynthesis, partially offsetting microbial emissions. Whether this 'Arctic greening' can keep pace with carbon losses from deep soil—especially when abrupt thaw and increasingly frequent tundra wildfires are factored in—remains one of the sharpest debates in climate science."
+     },
+     {
+      "label": "G",
+      "text": "Permafrost thaw is already reshaping daily life across the far north long before its full global climate consequences arrive. In Arctic towns and villages, melting ground undercuts roads, twists railway lines, tilts apartment blocks and ruptures pipelines that were engineered on the assumption of permanently solid foundations. For engineers and local communities alike, adapting to a softening landscape requires costly redesigns, such as installing thermosyphons—passive cooling pipes driven beneath buildings to keep the underlying soil frozen. What happens in the Arctic, residents point out, is no longer a distant forecast; it is an immediate crisis underfoot."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "An underground store of ancient organic matter"
+       },
+       {
+        "key": "ii",
+        "text": "How microbes convert thawed soil into warming gases"
+       },
+       {
+        "key": "iii",
+        "text": "Sudden land collapse that models struggle to capture"
+       },
+       {
+        "key": "iv",
+        "text": "Why Arctic lakes release gas even in winter"
+       },
+       {
+        "key": "v",
+        "text": "The obstacles to tracking emissions across the north"
+       },
+       {
+        "key": "vi",
+        "text": "Plant growth that may partly balance carbon release"
+       },
+       {
+        "key": "vii",
+        "text": "Immediate damage to northern towns and infrastructure"
+       },
+       {
+        "key": "viii",
+        "text": "Attempts to harvest Arctic methane as a fuel"
+       },
+       {
+        "key": "ix",
+        "text": "Why permafrost formed during the last ice age"
+       },
+       {
+        "key": "x",
+        "text": "International agreements to protect tundra wildlife"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A describes permafrost as a natural freezer holding 'the undecomposed remains of ancient plants and animals—an estimated 1,500 billion tonnes of organic carbon'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B explains how dormant bacteria and fungi wake up when permafrost thaws and release carbon dioxide or methane, driving the permafrost carbon feedback."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C contrasts slow gradual models with 'abrupt thaw', where melting ice causes ground collapse in months and 'remains difficult to represent accurately in global computer simulations'."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D explains why deep thermokarst lakes stay unfrozen at the bottom in winter, allowing microbes to continue generating methane all year round."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E outlines the practical difficulties of monitoring emissions across remote Arctic terrain using towers, aircraft and satellites."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F discusses 'Arctic greening': expanding shrubs and grasses absorb carbon dioxide through photosynthesis, partially offsetting microbial emissions."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "vii",
+        "explain": "Paragraph G details how thawing ground already damages roads, railways, apartment blocks and pipelines in Arctic communities."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why are scientists particularly concerned about methane released from waterlogged permafrost?",
+        "options": [
+         "It remains in the atmosphere for longer than carbon dioxide.",
+         "It traps far more heat per kilogram over two decades than carbon dioxide.",
+         "It prevents dormant bacteria and fungi from breaking down plant matter.",
+         "It stops oxygen from entering frozen layers of gravel and sand."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B: 'Although methane breaks down in the atmosphere far more quickly than carbon dioxide, over a twenty-year period it traps more than eighty times as much heat per kilogram.' (Mê-tan giữ nhiệt mạnh gấp hơn 80 lần CO2 trong giai đoạn 20 năm.)"
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph D, why do deep thermokarst lakes continue to emit methane in winter?",
+        "options": [
+         "Heat from geothermal vents warms the lake water from below.",
+         "Thick snow on the ice prevents cold air from reaching the water.",
+         "The water does not freeze down to the bed, allowing microbes to stay active.",
+         "Ice bubbles crack open the surface and let sunlight reach the sediment."
+        ],
+        "answer": "C",
+        "explain": "Paragraph D: 'deep lakes rarely freeze all the way to the bottom, leaving a thawed bulb of sediment beneath them through which microbes continue generating methane all year round.'"
+       },
+       {
+        "n": 23,
+        "q": "What limitation of satellite monitoring is mentioned in paragraph E?",
+        "options": [
+         "Satellites cannot distinguish methane from carbon dioxide.",
+         "Satellites are unable to measure emissions from small meltwater lakes.",
+         "Satellites are far more expensive to operate than ground-based towers.",
+         "Weather and seasonal darkness prevent sensors from collecting data for long periods."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: 'clouds, long polar nights and snow cover regularly blind satellite sensors for months at a time.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "Longer summers and extra nutrients allow northern **(24)** and grasses to spread, taking in carbon dioxide through **(25)** and partly balancing out soil emissions. Meanwhile, communities in the Arctic face urgent practical problems as thawing ground damages buildings and pipelines, forcing engineers to place cooling **(26)** beneath structures to keep the soil frozen.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "shrubs"
+        ],
+        "explain": "Paragraph F: 'encourage shrubs and grasses to grow taller and spread northward'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "photosynthesis"
+        ],
+        "explain": "Paragraph F: 'plants absorb carbon dioxide from the air through photosynthesis'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "pipes"
+        ],
+        "explain": "Paragraph G: 'installing thermosyphons—passive cooling pipes driven beneath buildings to keep the underlying soil frozen'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Shared remembering: how conversations reshape individual memory",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When two friends reminisce about a holiday they took ten years ago, or when two witnesses compare notes after seeing a traffic accident, they tend to assume they are simply pooling separate records of the past. Common sense treats human memory like a digital archive: each person stores an independent file, and talking about an event merely brings two files side by side. Over the past three decades, however, cognitive and social psychologists have shown that this picture is fundamentally misleading. Remembering in conversation is not a passive retrieval of stored facts; it is an active negotiation that alters what both speakers remember afterwards."
+     },
+     {
+      "label": "",
+      "text": "One of the most counter-intuitive discoveries in this field is a phenomenon known as collaborative inhibition. In laboratory experiments, researchers ask people to memorise a list of words or a detailed story, and then test how much they recall. Intuition suggests that a group of three people working together ought to remember far more than three people recalling alone, since one person's recollection should prompt another's. Yet time and again, collaborative groups recall significantly less than the combined output of the same number of individuals working separately. The main culprit appears to be disruption of retrieval strategy: each person organises memories in a personal way, and hearing someone else recount details in a different order interrupts that internal search, blocking access to items one would otherwise have retrieved."
+     },
+     {
+      "label": "",
+      "text": "Conversation does not merely suppress recall in the moment; it leaves lasting edits on individual memory. In a series of studies on what psychologists call socially shared retrieval-induced forgetting, pairs of participants read the same story and then discussed only selected details together. When tested individually later, listeners were worse at remembering the unmentioned details that were closely related to what the speaker had brought up—almost as if hearing a friend mention half a memory suppressed the other half in the listener's own mind. Remarkably, unrelated details that neither person discussed were remembered much better. What is left unsaid in a conversation can quietly fade from everyone's personal record, not because it was unimportant, but because talking selectively about parts of an event weakens rival details."
+     },
+     {
+      "label": "",
+      "text": "Equally powerful is the opposite process: social contagion of memory, in which one person's error becomes another person's certainty. In landmark experiments conducted by Henry Roediger and colleagues, participants viewed slides of familiar scenes—such as a kitchen or an office—alongside a partner who was secretly working for the researchers. When the partner casually mentioned an object that had never appeared, such as a toaster on a kitchen counter, many participants later swore they had seen it themselves. Crucially, this distortion was not mere politeness or conformity; when tested privately afterwards, participants still reported the false item with high confidence, having woven their partner's suggestion into their own visual memory of the scene."
+     },
+     {
+      "label": "",
+      "text": "These findings carry unsettling implications outside the psychology laboratory, particularly for law enforcement and the courts. Police investigators naturally prefer to interview eyewitnesses separately, yet witnesses often talk to one another before officers arrive, or discuss dramatic events with family members and journalists over the following days. Studies of real-world cases and mock crimes show that once witnesses compare accounts, errors introduced by one confident speaker rapidly spread to others, creating a false sense of independent corroboration: two witnesses appear to confirm each other precisely because their memories have merged. Even well-meaning interviewers can inadvertently reinforce such distortions by praising details that match an emerging narrative."
+     },
+     {
+      "label": "",
+      "text": "Yet it would be a mistake to view the social malleability of memory as purely a flaw. From an evolutionary perspective, human beings rarely needed to preserve solitary, verbatim transcripts of every passing event. What mattered for survival in small communities was building a shared version of the past that strengthened social bonds, coordinated future plans and preserved collective knowledge across generations. In everyday life, reminiscing with a partner helps couples and families agree on what their experiences meant, even if minor factual details are smoothed away in the process. Understanding how conversation reshapes recall does not mean we should stop talking about the past; rather, it reminds us that when accuracy is vital—as in a courtroom or a historical inquiry—individual accounts must be gathered before shared storytelling begins."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Most people assume that discussing a past event leaves each person's original memory unchanged.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'Common sense treats human memory like a digital archive: each person stores an independent file, and talking about an event merely brings two files side by side.'"
+       },
+       {
+        "n": 28,
+        "q": "In laboratory experiments, collaborative groups usually recall more items than the combined total of individuals working alone.",
+        "answer": "NO",
+        "explain": "Paragraph 2: 'time and again, collaborative groups recall significantly less than the combined output of the same number of individuals working separately.'"
+       },
+       {
+        "n": 29,
+        "q": "Collaborative inhibition is stronger among strangers than among close friends or married couples.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 describes collaborative inhibition in groups of three, but makes no comparison between strangers and close friends or married couples."
+       },
+       {
+        "n": 30,
+        "q": "Participants in Roediger's experiments only agreed with their partner's false claims because they wanted to be polite.",
+        "answer": "NO",
+        "explain": "Paragraph 4: 'Crucially, this distortion was not mere politeness or conformity; when tested privately afterwards, participants still reported the false item with high confidence'."
+       },
+       {
+        "n": 31,
+        "q": "The human tendency to reshape memories through conversation can serve useful social purposes.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'it would be a mistake to view the social malleability of memory as purely a flaw... building a shared version of the past that strengthened social bonds, coordinated future plans and preserved collective knowledge'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "disrupts the personal sequence in which others search their memory."
+       },
+       {
+        "key": "B",
+        "text": "causes listeners to forget related details that were not mentioned."
+       },
+       {
+        "key": "C",
+        "text": "prevents participants from forming visual images of familiar places."
+       },
+       {
+        "key": "D",
+        "text": "leads people to incorporate someone else's mistake into their own memory."
+       },
+       {
+        "key": "E",
+        "text": "reduces the time police officers spend interviewing witnesses."
+       },
+       {
+        "key": "F",
+        "text": "gives courts the misleading impression that two accounts support each other independently."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Hearing another person recall an event in a different order",
+        "answer": "A",
+        "explain": "Paragraph 2: 'hearing someone else recount details in a different order interrupts that internal search, blocking access to items one would otherwise have retrieved.'"
+       },
+       {
+        "n": 33,
+        "q": "Discussing only selected parts of a shared story",
+        "answer": "B",
+        "explain": "Paragraph 3: 'listeners were worse at remembering the unmentioned details that were closely related to what the speaker had brought up'."
+       },
+       {
+        "n": 34,
+        "q": "Listening to a confident partner describe an object that was never present",
+        "answer": "D",
+        "explain": "Paragraph 4: participants 'reported the false item with high confidence, having woven their partner's suggestion into their own visual memory'."
+       },
+       {
+        "n": 35,
+        "q": "Allowing eyewitnesses to compare their stories before giving evidence",
+        "answer": "F",
+        "explain": "Paragraph 5: 'creating a false sense of independent corroboration: two witnesses appear to confirm each other precisely because their memories have merged.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "In the first paragraph, the writer compares common sense ideas about memory to a digital archive in order to",
+        "options": [
+         "show why people mistakenly believe individual memories stay separate during conversation.",
+         "explain how modern computers have improved research into human recall.",
+         "argue that visual memories are stored differently from spoken facts.",
+         "suggest that people forget events more quickly when they talk about them online."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 1 contrasts the digital archive metaphor ('each person stores an independent file') with psychological evidence showing this picture is 'fundamentally misleading'."
+       },
+       {
+        "n": 37,
+        "q": "What happens in studies of socially shared retrieval-induced forgetting, according to paragraph 3?",
+        "options": [
+         "Listeners remember every detail mentioned by a speaker except the most important ones.",
+         "People forget an entire story if they hear another person tell it inaccurately.",
+         "Unmentioned facts closely linked to the topic of conversation become harder to recall later.",
+         "Speakers forget more details than listeners when discussing a shared experience."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 3: 'listeners were worse at remembering the unmentioned details that were closely related to what the speaker had brought up' because 'talking selectively about parts of an event weakens rival details'."
+       },
+       {
+        "n": 38,
+        "q": "Why did Roediger's researchers include a partner who was secretly working for them?",
+        "options": [
+         "to test whether participants could spot deliberate lies about a familiar room",
+         "to measure how quickly participants could memorise objects in an office",
+         "to encourage shy participants to speak more openly during group tasks",
+         "to introduce a false detail naturally and observe whether participants adopted it"
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4: the partner 'casually mentioned an object that had never appeared', allowing researchers to see whether participants later incorporated it into their own memory."
+       },
+       {
+        "n": 39,
+        "q": "In paragraph 5, why does the writer express concern about eyewitnesses talking to one another before police arrive?",
+        "options": [
+         "Their merged memories can make a shared error look like independent proof.",
+         "They often refuse to speak to investigators once they have told their families.",
+         "Journalists may publish their accounts before a trial can take place.",
+         "Confident witnesses tend to discourage quieter observers from testifying at all."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5: 'errors introduced by one confident speaker rapidly spread to others, creating a false sense of independent corroboration' (tạo cảm giác giả rằng hai nhân chứng xác nhận độc lập cho nhau)."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the final paragraph?",
+        "options": [
+         "Families should avoid reminiscing together if they want to preserve accurate histories.",
+         "Social reshaping of memory has real benefits, though independent recall is needed when facts are crucial.",
+         "Legal systems should stop relying on eyewitness evidence because human memory is unreliable.",
+         "Evolutionary changes have made modern humans worse at remembering exact details than earlier generations."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6 argues that shared remembering builds social bonds and collective knowledge, so we should not stop talking about the past, 'rather, it reminds us that when accuracy is vital... individual accounts must be gathered before shared storytelling begins'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

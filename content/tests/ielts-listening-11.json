@@ -1,0 +1,819 @@
+{
+ "id": "ielts-listening-11",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 11",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones a community pottery studio to book an evening course.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Good morning, Clayworks Studio, Claire speaking. How can I help?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Hi there. I'd like to book a place on one of your evening pottery courses for beginners."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Certainly. Let me open the booking form and take a few details. Could I have your full name, please?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Yes, it's Liam Garrett. That's G, A, double R, E, double T."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Got it, thanks. And what's your address, Liam?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "It's 24 Bramley Road. That's B, R, A, M, L, E, Y."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Thank you. Now, we run the beginners' class on Tuesday and Wednesday evenings. Which one suits you better?"
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Tuesday would be ideal, if there's space."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Let me check... I'm sorry, Tuesday filled up yesterday. We still have three places left on Wednesday, though."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Wednesday works fine for me. I'll take that."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Great. The studio opens at 6.15 so you can put your things away, and the class itself runs from 6.30 until 8.30."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Two hours, lovely. How much is the course?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "It's a six-week block. The tuition fee is 95 pounds, and there's an extra 20 pounds to cover clay and firing in the kiln, so 115 pounds altogether."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "That's reasonable. Do I need to buy any equipment beforehand?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "No, we provide all the clay and shaping tools, plus aprons to keep your clothes clean. The only thing we ask you to bring is an old hand towel for drying your hands."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "I can easily bring a towel. Is there anything special I should wear?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Just old clothes you don't mind getting dusty. And please wear flat shoes — high heels or heavy boots make it awkward to use the foot pedals on the wheels."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Good to know. What's the parking like near the studio?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Don't use the supermarket car park across the street, because they lock the gates at eight. Instead, there's free evening parking right behind the library, just two minutes away."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Great. Though I might actually take the bus if it's raining."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "If you come by bus, don't get off at the station — that's a long walk. The closest bus stop is right outside the museum, on the corner of our street."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Perfect. And who should I ask for when I arrive on my first Wednesday?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I only work daytime shifts, so ask for your tutor, Nadia Foster. That's N, A, D, I, A. She'll show you round."
+     },
+     {
+      "sp": "Liam",
+      "v": "m1",
+      "text": "Thanks very much, Claire. See you soon!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Clayworks Studio — Evening Course Booking",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Liam ________",
+        "answer": [
+         "Garrett"
+        ],
+        "explain": "The surname is spelled out: 'G, A, double R, E, double T'."
+       },
+       {
+        "n": 2,
+        "q": "Address: 24 ________ Road",
+        "answer": [
+         "Bramley"
+        ],
+        "explain": "The street name is spelled out: 'B, R, A, M, L, E, Y'."
+       },
+       {
+        "n": 3,
+        "q": "Evening booked: ________",
+        "answer": [
+         "Wednesday"
+        ],
+        "explain": "Tuesday is full, so Liam books Wednesday: 'Wednesday works fine for me. I'll take that.'"
+       },
+       {
+        "n": 4,
+        "q": "Class finishes at: ________ p.m.",
+        "answer": [
+         "8.30"
+        ],
+        "explain": "'the class itself runs from 6.30 until 8.30'. 6.15 is when the studio opens."
+       },
+       {
+        "n": 5,
+        "q": "Total cost (including materials): £________",
+        "answer": [
+         "115"
+        ],
+        "explain": "'115 pounds altogether' (95 pounds tuition plus 20 pounds for clay and firing)."
+       },
+       {
+        "n": 6,
+        "q": "Studio provides: clay, tools, and ________",
+        "answer": [
+         "aprons"
+        ],
+        "explain": "'we provide all the clay and shaping tools, plus aprons'. Students bring their own hand towel."
+       },
+       {
+        "n": 7,
+        "q": "Footwear required: ________ shoes",
+        "answer": [
+         "flat"
+        ],
+        "explain": "'please wear flat shoes'. Heels and heavy boots are discouraged."
+       },
+       {
+        "n": 8,
+        "q": "Free parking: behind the ________",
+        "answer": [
+         "library"
+        ],
+        "explain": "'there's free evening parking right behind the library'. The supermarket car park locks at eight."
+       },
+       {
+        "n": 9,
+        "q": "Nearest bus stop: outside the ________",
+        "answer": [
+         "museum"
+        ],
+        "explain": "'The closest bus stop is right outside the museum'. The station is a long walk."
+       },
+       {
+        "n": 10,
+        "q": "Tutor to ask for on arrival: ________ Foster",
+        "answer": [
+         "Nadia"
+        ],
+        "explain": "'ask for your tutor, Nadia Foster. That's N, A, D, I, A.' Claire works daytime shifts only."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A reserve manager welcomes visitors to the Alderfen Wetland Reserve.",
+    "script": [
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "Hello everyone, and welcome to the Alderfen Wetland Reserve. My name is Sandra, and I'm the site manager here. Before you set off to explore, let me give you a quick introduction to the reserve and what you can see today."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "People sometimes look at the flat fields around us and assume this area was always farmland, either for growing wheat or for grazing sheep. In fact, for most of the last century it was a commercial quarry, where companies spent decades digging gravel for road building. When the pits flooded naturally in the 1980s, wildlife moved in, and we took over the site."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "We're currently halfway through a five-year conservation project. The river water is already in good condition, and the rare orchids on the northern bank are doing well without much intervention. Our real focus right now is creating shallow muddy pools where wading birds can feed and raise their chicks safely."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "A couple of reminders before you start walking. Dogs aren't permitted anywhere on the reserve except in the car park, and we've no restrictions on flash photography today because the nesting season hasn't begun yet. However, after yesterday's heavy rain the grass banks are very slippery, so please stick to the main wooden paths at all times."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "When you come back to the visitor centre later, you'll notice a few changes. Entrance is still free, as it's always been, and we're hoping to extend our small café next spring. What we have just finished installing is a new interactive display showing live underwater video from the main pond, which has been a big hit with families."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "Finally, if you live locally and want to support us, we already have plenty of tools in the shed, and our trained staff handle the daily wildlife counts. Where we really need extra hands is with our weekend work parties — clearing reeds and repairing fences."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "Now, let me point out five places on your map so you know what to expect along the route. First, the Reedbed Trail. There used to be a small refreshment kiosk halfway along, though that closed last autumn. The highlight here is our three-storey wooden viewing tower, which gives you a wonderful view over the reeds."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "Next is Willow Meadow. Some visitors ask if there's a children's play area there, as it looks like a park, but we prefer to keep the grass wild. What you will find under the trees are several sturdy outdoor picnic tables, ideal if you brought lunch."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "Further down the channel you'll pass the Old Boathouse. You can't hire boats there any more — the jetty isn't safe — but we've converted the upper room into a quiet photography hide with narrow windows overlooking the water."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "Beyond the boathouse is Mill Stream. It's a very popular stop for families because at two o'clock our education officer runs a guided pond dipping session there, with nets and trays provided for everyone."
+     },
+     {
+      "sp": "Sandra",
+      "v": "f2",
+      "text": "Your walk finishes back at the Courtyard Barn. The bicycle racks have moved round to the front car park, but inside the barn there's a second-hand bookstall selling donated nature books to raise funds for the reserve. Enjoy your visit!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Before becoming a nature reserve, the land at Alderfen was used for",
+        "options": [
+         "growing crops.",
+         "digging gravel.",
+         "grazing sheep."
+        ],
+        "answer": "B",
+        "explain": "'for most of the last century it was a commercial quarry, where companies spent decades digging gravel'. Wheat and sheep are what people wrongly assume."
+       },
+       {
+        "n": 12,
+        "q": "What is the main aim of the reserve's current conservation project?",
+        "options": [
+         "to increase the number of rare plants",
+         "to improve water quality in the river",
+         "to create better habitats for wading birds"
+        ],
+        "answer": "C",
+        "explain": "'Our real focus right now is creating shallow muddy pools where wading birds can feed and raise their chicks'. The river and rare orchids are already doing well."
+       },
+       {
+        "n": 13,
+        "q": "Sandra reminds visitors that today they should",
+        "options": [
+         "keep to the main wooden paths.",
+         "keep dogs on a short lead.",
+         "avoid using flash photography."
+        ],
+        "answer": "A",
+        "explain": "'please stick to the main wooden paths at all times' because the grass banks are slippery. Dogs are not allowed on the reserve, and there are no flash restrictions today."
+       },
+       {
+        "n": 14,
+        "q": "What change has recently been made at the visitor centre?",
+        "options": [
+         "The entrance fee has been reduced.",
+         "A larger café has opened.",
+         "An interactive display has been added."
+        ],
+        "answer": "C",
+        "explain": "'What we have just finished installing is a new interactive display showing live underwater video'. Entrance is free and the café extension is planned for next spring."
+       },
+       {
+        "n": 15,
+        "q": "According to Sandra, what is the best way for local people to help the reserve?",
+        "options": [
+         "by donating old gardening tools",
+         "by joining the weekend work parties",
+         "by recording wildlife sightings"
+        ],
+        "answer": "B",
+        "explain": "'Where we really need extra hands is with our weekend work parties'. They already have plenty of tools, and staff handle wildlife counts."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What feature or activity is available at each of the following places in the reserve? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "boat trips"
+       },
+       {
+        "key": "B",
+        "text": "children's play area"
+       },
+       {
+        "key": "C",
+        "text": "guided pond dipping"
+       },
+       {
+        "key": "D",
+        "text": "outdoor picnic tables"
+       },
+       {
+        "key": "E",
+        "text": "photography hide"
+       },
+       {
+        "key": "F",
+        "text": "viewing tower"
+       },
+       {
+        "key": "G",
+        "text": "second-hand bookstall"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Reedbed Trail",
+        "answer": "F",
+        "explain": "'The highlight here is our three-storey wooden viewing tower'. The refreshment kiosk closed last autumn."
+       },
+       {
+        "n": 17,
+        "q": "Willow Meadow",
+        "answer": "D",
+        "explain": "'What you will find under the trees are several sturdy outdoor picnic tables'. There is no play area."
+       },
+       {
+        "n": 18,
+        "q": "Old Boathouse",
+        "answer": "E",
+        "explain": "'we've converted the upper room into a quiet photography hide'. Boats can no longer be hired there."
+       },
+       {
+        "n": 19,
+        "q": "Mill Stream",
+        "answer": "C",
+        "explain": "'at two o'clock our education officer runs a guided pond dipping session there'."
+       },
+       {
+        "n": 20,
+        "q": "Courtyard Barn",
+        "answer": "G",
+        "explain": "'inside the barn there's a second-hand bookstall selling donated nature books'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two environmental science students, Maya and Toby, discuss their fieldwork project measuring noise levels in different parts of their city.",
+    "script": [
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "Hi Maya. Have you finished going through the audio files from our city noise survey?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Almost. All in all the fieldwork went well, though we certainly hit a couple of snags along the way."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "You mean the microphone we borrowed from the lab? Did it cut out on Tuesday?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "No, the equipment itself held up fine. The trouble on Tuesday afternoon was that it got so gusty the wind blew straight across the mic and ruined half the files. We should have used the foam wind shield."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "True. At least nobody bothered us while we stood there with tripods. I'd expected shoppers to keep stopping and asking what we were filming, but nobody paid any attention."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "And checking with the council beforehand meant we had no trouble with permission anywhere. The other annoying thing was outside the station — they'd dug up the road to fix a water pipe, so all we recorded were pneumatic drills instead of normal traffic."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "Yes, we'll have to explain that in the report. Looking at the sites that did work, though, what did you make of the city park? I knew it wouldn't be completely silent — you can still hear distant buses over the birds — so the overall average wasn't a shock."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Same here. What surprised you about it, then?"
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "What really caught me off guard was the difference between eight in the morning and six in the evening: the evening readings were nearly twice as high because of sports clubs and people socialising on the grass."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Good point. And look at the market square — those readings were way lower than I'd expected."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "Maybe the tall narrow buildings around the square blocked the main road noise, or the pedestrian-only layout kept it quiet?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Actually, those brick walls bounce sound around, and pedestrians can be pretty loud. It was simply that we arrived after ten, once all the delivery vans had left for the day."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "Oh, right, that makes sense. Now, what about the river footpath? I thought we might have to drop it because of the railway bridge nearby, though no trains came past while we were there, and the steady rush of the water was useful as a baseline."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "We still have to exclude it, I'm afraid. It started pouring after five minutes, so we had to pack up early. Five minutes isn't long enough to compare fairly with twenty-minute samples."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "Fair enough. So before we write the final report, should we ask Dr Patel to check our averages, or read that Manchester urban noise paper first?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Dr Patel's away at a conference until Friday, and we've already cited enough background studies. What we really lack are weekend figures — everything so far was Monday to Friday. Let's go back out this Saturday morning."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "Good idea. Now let's plan what goes into each section of the report. I thought we could put a map of our recording sites in the introduction."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Let's save the map for the methodology section. To open the introduction, why not include two or three short quotes from the local residents we chatted to? It shows right away why street noise matters to people."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "I like that. Then in the methodology, we'll put the map of recording sites so readers can see exactly where we stood. Do we need a full list of equipment settings?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Not really — just naming the meter model is enough. For the results, I tried putting all the numbers into a comparison table, but it looked far too dense. A simple bar chart makes the difference between sites jump right off the page."
+     },
+     {
+      "sp": "Toby",
+      "v": "m2",
+      "text": "Definitely go with the bar chart. And in the conclusion, rather than just repeating the averages, let's finish with practical recommendations for city planners — like planting denser hedges along the main roads."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Perfect. Let's meet at nine on Saturday to grab those last recordings."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did the students have when collecting their sound recordings?",
+        "options": [
+         "One of the microphones stopped working.",
+         "Strong wind affected the quality of the audio.",
+         "Passers-by kept interrupting them to ask questions.",
+         "They did not have permission to record in one street.",
+         "Roadworks distorted the normal traffic noise."
+        ],
+        "answer": [
+         "B",
+         "E"
+        ],
+        "explain": "Maya says gusty wind 'ruined half the files' (B), and outside the station 'they'd dug up the road… so all we recorded were pneumatic drills instead of normal traffic' (E). The equipment worked, nobody interrupted them, and they had permission."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Toby most about the results from the city park?",
+        "options": [
+         "It was quieter than he had expected.",
+         "Birdsong was louder than traffic noise.",
+         "Noise levels varied greatly between morning and evening."
+        ],
+        "answer": "C",
+        "explain": "'What really caught me off guard was the difference between eight in the morning and six in the evening: the evening readings were nearly twice as high'."
+       },
+       {
+        "n": 24,
+        "q": "Maya thinks the low readings in the market square were mainly due to",
+        "options": [
+         "the absence of delivery vans.",
+         "the narrow shape of the buildings.",
+         "the pedestrian-only layout."
+        ],
+        "answer": "A",
+        "explain": "Maya rejects Toby's ideas about buildings and pedestrians: 'It was simply that we arrived after ten, once all the delivery vans had left for the day.'"
+       },
+       {
+        "n": 25,
+        "q": "Why did the students decide to exclude the data from the river footpath?",
+        "options": [
+         "They recorded for too short a time.",
+         "A passing train spoiled the measurement.",
+         "The background sound of water was too constant."
+        ],
+        "answer": "A",
+        "explain": "'It started pouring after five minutes, so we had to pack up early. Five minutes isn't long enough to compare fairly with twenty-minute samples.'"
+       },
+       {
+        "n": 26,
+        "q": "What does Maya suggest they do before writing the final report?",
+        "options": [
+         "check their averages with their tutor",
+         "repeat the measurements at the weekend",
+         "read another study on urban noise"
+        ],
+        "answer": "B",
+        "explain": "'What we really lack are weekend figures… Let's go back out this Saturday morning.' Dr Patel is away and they have already cited enough papers."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What do the students decide to include for each section of their report? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a map of recording sites"
+       },
+       {
+        "key": "B",
+        "text": "a list of equipment settings"
+       },
+       {
+        "key": "C",
+        "text": "a comparison table"
+       },
+       {
+        "key": "D",
+        "text": "a bar chart"
+       },
+       {
+        "key": "E",
+        "text": "short quotes from residents"
+       },
+       {
+        "key": "F",
+        "text": "recommendations for planners"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Introduction",
+        "answer": "E",
+        "explain": "'To open the introduction, why not include two or three short quotes from the local residents we chatted to?'"
+       },
+       {
+        "n": 28,
+        "q": "Methodology",
+        "answer": "A",
+        "explain": "'in the methodology, we'll put the map of recording sites'. Equipment settings are left out."
+       },
+       {
+        "n": 29,
+        "q": "Results",
+        "answer": "D",
+        "explain": "They reject the dense comparison table and choose 'A simple bar chart'."
+       },
+       {
+        "n": 30,
+        "q": "Conclusion",
+        "answer": "F",
+        "explain": "'let's finish with practical recommendations for city planners'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A botany lecturer gives a talk about cork oak trees and how cork is harvested.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning, everyone. Today we're looking at a remarkable natural material that most of us recognise immediately in a wine bottle, yet rarely stop to think about: cork. Cork is not wood from the centre of a trunk, as people sometimes suppose; it is actually the thick outer bark of the cork oak tree, known scientifically as Quercus suber."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Cork oaks grow naturally across the western Mediterranean and North Africa, in countries such as Spain, Italy, and Morocco. However, more than half of the world's total supply comes from a single country: Portugal, where vast cork forests have been carefully managed for generations."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Why does the tree grow such an unusually thick layer in the first place? In dry Mediterranean summers, wildfires are common, and this light, insulating coat evolved to protect the living tree against fire, allowing it to survive and sprout new leaves even after flames pass through."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Workers harvest the bark only during the summer months, from May to August. At that time of year, the tree is actively growing and full of sap, which means the outer layer separates much more easily from the trunk beneath without damaging the tree."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Even today, harvesting cannot be done by machines. Skilled workers use a curved, long-handled axe to make careful vertical and horizontal cuts, and then lever the large sheets of bark off by hand. It takes years of training to avoid cutting too deep."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The remarkable thing is that stripping the bark does not harm the tree — in fact, it stimulates healthy new growth. A tree is first stripped when it is around twenty-five years old, and after that it can be harvested every nine years for up to two centuries."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Once stripped from the tree, the curved sheets of raw cork are carried out of the forest and stacked in open yards. They are left outside for about six months to dry in the sun, wind, and rain, which also washes out bitter natural substances."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Next, the boards are moved to a factory and boiled in large tanks of clean water. This steams out dirt, flattens the curved pieces, and makes the material soft and flexible enough for machines to punch out wine stoppers cleanly."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Nothing goes to waste. Around seventy percent of each sheet is left behind after the bottle stoppers are cut out. Those scraps are ground into tiny granules, heated, and pressed into blocks used for wall panels or durable flooring in homes and public buildings."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, these managed forests are much more than a crop. Because no chemical pesticides are used and the trees live so long, cork oak woodlands support extraordinary biodiversity, providing a vital habitat for rare wildlife, including the Iberian lynx and imperial eagle. Next week we'll compare cork with synthetic alternatives."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The Cork Oak and Cork Production",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Cork comes from the thick outer ________ of the cork oak tree.",
+        "answer": [
+         "bark"
+        ],
+        "explain": "'it is actually the thick outer bark of the cork oak tree'."
+       },
+       {
+        "n": 32,
+        "q": "Over half of the world's cork supply comes from ________.",
+        "answer": [
+         "Portugal"
+        ],
+        "explain": "'more than half of the world's total supply comes from a single country: Portugal'."
+       },
+       {
+        "n": 33,
+        "q": "The thick layer evolved to protect the tree against ________.",
+        "answer": [
+         "fire"
+        ],
+        "explain": "'this light, insulating coat evolved to protect the living tree against fire'."
+       },
+       {
+        "n": 34,
+        "q": "Harvesting takes place in summer when the bark separates more ________.",
+        "answer": [
+         "easily"
+        ],
+        "explain": "'the outer layer separates much more easily from the trunk beneath'."
+       },
+       {
+        "n": 35,
+        "q": "Workers use a small long-handled ________ to cut the bark by hand.",
+        "answer": [
+         "axe"
+        ],
+        "explain": "'Skilled workers use a curved, long-handled axe to make careful vertical and horizontal cuts'."
+       },
+       {
+        "n": 36,
+        "q": "A tree can continue producing cork for up to two ________.",
+        "answer": [
+         "centuries"
+        ],
+        "explain": "'it can be harvested every nine years for up to two centuries'."
+       },
+       {
+        "n": 37,
+        "q": "Fresh sheets are stacked outdoors to ________ in the sun, wind, and rain.",
+        "answer": [
+         "dry"
+        ],
+        "explain": "'They are left outside for about six months to dry in the sun, wind, and rain'."
+       },
+       {
+        "n": 38,
+        "q": "Before bottle stoppers are punched out, boiling makes the cork ________.",
+        "answer": [
+         "flexible"
+        ],
+        "explain": "'makes the material soft and flexible enough for machines to punch out wine stoppers'."
+       },
+       {
+        "n": 39,
+        "q": "Leftover pieces are ground up and pressed into wall panels or ________.",
+        "answer": [
+         "flooring"
+        ],
+        "explain": "'pressed into blocks used for wall panels or durable flooring'."
+       },
+       {
+        "n": 40,
+        "q": "Cork oak woodlands provide an important habitat for rare ________.",
+        "answer": [
+         "wildlife"
+        ],
+        "explain": "'providing a vital habitat for rare wildlife, including the Iberian lynx and imperial eagle'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
