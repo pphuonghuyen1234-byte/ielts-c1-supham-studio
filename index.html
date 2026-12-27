@@ -3848,6 +3848,7 @@
       if (/Invalid login credentials/i.test(msg)) return 'Sai email hoặc mật khẩu.';
       if (/already registered|already been registered/i.test(msg)) return 'Email này đã có tài khoản, hãy chọn Đăng nhập.';
       if (/Email not confirmed/i.test(msg)) return 'Email chưa xác nhận. Hãy mở hộp thư và bấm link xác nhận.';
+      if (/email rate limit|over_email_send_rate_limit/i.test(msg) || e?.code === 'over_email_send_rate_limit') return 'Máy chủ đã gửi đủ số email xác nhận cho phép trong một giờ. Nếu bạn vừa đăng ký, hãy mở hộp thư (cả mục Spam), bấm link xác nhận rồi chọn Đăng nhập. Nếu chưa nhận được email nào, hãy thử lại sau khoảng một giờ.';
       if (/rate limit|too many/i.test(msg)) return 'Thao tác quá nhiều lần, hãy thử lại sau ít phút.';
       if (/Password should be|weak password/i.test(msg)) return 'Mật khẩu quá yếu, hãy dùng ít nhất 8 ký tự gồm chữ và số.';
       if (/Failed to fetch|NetworkError|network/i.test(msg)) return 'Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại.';
