@@ -2033,6 +2033,20 @@
    "source": "claude",
    "collection": "reading-pred-2612",
    "collectionLabel": "Dự đoán Reading thi máy 12/2026 đến 1/2027"
+  },
+  {
+   "id": "cam-reading-pred-2612-01",
+   "exam": "cambridge",
+   "kind": "reading",
+   "title": "Dự đoán Reading thi máy 12/2026 đến 1/2027 · C1 Part 5 và 8 · Listening with their feet",
+   "level": "Dự đoán Reading thi máy 12/2026 đến 1/2027",
+   "stage": 3,
+   "file": "tests/cam-reading-pred-2612-01.json",
+   "added": "2026-12-27",
+   "status": "new",
+   "source": "claude",
+   "collection": "reading-pred-2612",
+   "collectionLabel": "Dự đoán Reading thi máy 12/2026 đến 1/2027"
   }
  ],
  "targets": {

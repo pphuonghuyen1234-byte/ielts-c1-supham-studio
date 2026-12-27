@@ -73,6 +73,46 @@ READING = {
  }],
 }
 
+PARAS = READING["passages"][0]["paragraphs"]
+SECS = opts(*[(k, f"Paragraph {k}") for k in "ABCDEFG"])
+CAM_READING = {
+ "minutes": 30,
+ "instructions": "Reading and Use of English, Parts 5 and 8 in C1 Advanced style. Read the article and answer Questions 1 to 16.",
+ "passages": [{
+  "title": "Part 5 · Questions 1 to 6",
+  "subtitle": "Listening with their feet: how elephants communicate through the ground",
+  "paragraphs": PARAS,
+  "groups": [
+   G("mcq", "mcq", "You are going to read an article about elephant communication. For questions 1 to 6, choose the answer (A, B, C or D) which you think fits best according to the text.", [
+     mcq(1, "What point does the writer make in paragraph A?", ["People near elephants miss much of what the animals communicate.", "Trumpeting is the most important way elephants communicate.", "Elephant rumbles were unknown to scientists before the 1980s.", "Ground vibrations travel further than any airborne call."], "A", "Paragraph A: 'most of the conversation goes unnoticed', because much of the rumble is below human hearing."),
+     mcq(2, "Why did the elephants' postures in paragraph B interest the scientists?", ["They showed that elephants were frightened at waterholes.", "They were only seen in older members of the herd.", "They seemed unsuited to listening for sounds in the air.", "They happened every time the elephants drank."], "C", "Paragraph B: the postures 'made little sense if the elephants were listening for sounds in the air'."),
+     mcq(3, "What is the writer's attitude in paragraph C to the claim that seismic signals travel further?", ["enthusiastic, because it has been proved in every habitat", "cautious, because it depends on the type of ground", "dismissive, because wind weakens all signals", "uncertain, because no estimates have been made"], "B", "Paragraph C: 'The conditions matter, though': in soft sand the ground signal 'does not always outperform' airborne sound."),
+     mcq(4, "The weaker reaction to the Kenyan calls in paragraph D suggests that elephants", ["are less afraid of lions in Kenya.", "cannot feel vibrations from distant shakers.", "only respond to calls made by adults.", "can tell familiar callers from unfamiliar ones."], "D", "Paragraph D: 'elephants could not only feel the vibrations but also recognise who was calling'."),
+     mcq(5, "According to paragraph E, the fatty cushion in an elephant's foot", ["is the only part of the body that senses vibration.", "may serve more than one purpose.", "is similar to the human fingertip.", "makes the feet less sensitive."], "B", "Paragraph E: it 'spreads the animal's weight but may also carry vibrations upwards'."),
+     mcq(6, "In the final paragraph, the writer emphasises that", ["much about elephant communication is still to be discovered.", "farmers have accepted the use of warning vibrations.", "conflict between elephants and people has ended.", "seismic research is more useful in Asia than in Africa."], "A", "Paragraph G: 'much remains unknown' and humans 'have only just begun to notice' this world."),
+   ]),
+  ],
+ }, {
+  "title": "Part 8 · Questions 7 to 16",
+  "subtitle": "The same article, paragraphs A to G",
+  "paragraphs": [],
+  "groups": [
+   G("match", "matching-information", "For questions 7 to 16, choose from the paragraphs (A to G) of the article above. The paragraphs may be chosen more than once. In which paragraph does the writer mention", [
+     item(7, "a comparison with a part of the human body?", "E", "Paragraph E: receptors 'similar to those found in human fingertips'."),
+     item(8, "a possible practical use of the research?", "G", "Paragraph G: warning vibrations might keep herds away from fields."),
+     item(9, "a reason why the type of ground affects a signal?", "C", "Paragraph C: 'soft sand and loose soil absorb vibrations quickly'."),
+     item(10, "when scientists first learned how far low sounds travel through the air?", "A", "Paragraph A: 'Biologists have known since the 1980s'."),
+     item(11, "how the youngest animals were protected?", "D", "Paragraph D: the herds 'gathered into tight groups with the young in the middle'."),
+     item(12, "another animal with a similar ability?", "F", "Paragraph F: 'some burrowing animals, such as the golden mole'."),
+     item(13, "an admission that some questions remain unanswered?", "G", "Paragraph G: 'much remains unknown, including how far the signals really travel'."),
+     item(14, "behaviour that seemed to show the animals were concentrating?", "B", "Paragraph B: they 'stood completely still, as if listening'."),
+     item(15, "a feature that makes the head lighter?", "F", "Paragraph F: the sinuses 'lighten the head'."),
+     item(16, "an experiment comparing reactions to known and unknown animals?", "D", "Paragraph D: local alarm calls versus calls from elephants in Kenya."),
+   ], options=SECS),
+  ],
+ }],
+}
+
 def build():
     tid = 'ielts-reading-pred-2612-01'
     title = f'{LABEL} · Listening with their feet'
@@ -80,6 +120,9 @@ def build():
     man_p = os.path.join(ROOT, 'content', 'manifest.json'); man = json.load(open(man_p, encoding='utf-8'))
     man['tests'] = [m for m in man['tests'] if m.get('collection') != COL]
     man['tests'].append({'id': tid, 'exam': 'ielts', 'kind': 'reading', 'title': title, 'level': LABEL, 'stage': 2, 'file': f'tests/{tid}.json', 'added': ADDED, 'status': 'new', 'source': 'claude', 'collection': COL, 'collectionLabel': LABEL})
+    cid = 'cam-reading-pred-2612-01'; ctitle = f'{LABEL} · C1 Part 5 và 8 · Listening with their feet'
+    json.dump({'id': cid, 'exam': 'cambridge', 'title': ctitle, 'reading': CAM_READING}, open(os.path.join(ROOT, 'content', 'tests', cid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    man['tests'].append({'id': cid, 'exam': 'cambridge', 'kind': 'reading', 'title': ctitle, 'level': LABEL, 'stage': 3, 'file': f'tests/{cid}.json', 'added': ADDED, 'status': 'new', 'source': 'claude', 'collection': COL, 'collectionLabel': LABEL})
     json.dump(man, open(man_p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(tid, sum(len(p['text'].split()) for p in READING['passages'][0]['paragraphs']), 'words')
 
