@@ -1,0 +1,1485 @@
+{
+ "id": "ielts-full-10",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 10",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones a local rowing club to enquire about joining an adult beginners' course.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good morning, Estuary Rowing Club. Sarah speaking. How can I help you?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Hello. I've just moved to the area and I'm interested in signing up for your adult learn-to-row course."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "You're very welcome. Let me take a few details so I can send you the registration pack. Could I start with your full name?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Yes, it's Daniel Whitmarsh."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Sure. W, H, I, T, M, A, R, S, H. Whitmarsh."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Thank you, Mr Whitmarsh. And your street address?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "It's 19 Foundry Street. That's F, O, U, N, D, R, Y. Foundry."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Got it. And the postcode?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "EX4 2LN."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "EX4 2LN, lovely. Now, we run two beginners' groups over eight weeks. The Saturday morning session is already full, I'm afraid, but we have two places left on the Wednesday evening course."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Wednesday evening actually works much better with my shift pattern."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "That's ideal then. The new block starts on the twelfth of October, and runs right through until early December."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Great. How much does the eight-week course cost?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The standard rate is £140 if you pay week by week, though if you pay for the whole block in advance it comes down to £125."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "I'll definitely pay in advance for the £125 rate. Do I need to buy any special gear beforehand?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "No, we provide the boats, oars and life jackets. Just wear close-fitting sports clothes so nothing catches on the seat, and bring an old pair of trainers that you don't mind getting wet when you step onto the slipway."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Old trainers, no problem. Is there anything else required before the first session on the water?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Yes. Everyone needs to be able to swim fifty metres in light clothing, and we also ask you to fill in a medical form before you get into a boat for the first time."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Understood, I'll complete that as soon as you email it."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Just two quick questions before we finish. First, how did you hear about the club? Was it through the city council website?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "No, actually a colleague at my office recommended you—she took the course last summer and loved it."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Oh, wonderful! And one practical point for your first evening: our main car park is closed this month while they lay new drainage, so please park next to the tennis courts instead. It's only a two-minute walk down the path to the boathouse."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Next to the tennis courts. Thanks very much for all your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Estuary Rowing Club — Beginners' Course Enquiry",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Daniel ________",
+        "answer": [
+         "Whitmarsh"
+        ],
+        "explain": "The surname is spelled out: W-H-I-T-M-A-R-S-H."
+       },
+       {
+        "n": 2,
+        "q": "Address: 19 ________ Street",
+        "answer": [
+         "Foundry"
+        ],
+        "explain": "The street name is spelled out: F-O-U-N-D-R-Y."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "EX4 2LN"
+        ],
+        "explain": "Daniel gives the postcode as EX4 2LN."
+       },
+       {
+        "n": 4,
+        "q": "Chosen session: Wednesday ________",
+        "answer": [
+         "evening"
+        ],
+        "explain": "Saturday morning is full; places are available on the Wednesday evening course."
+       },
+       {
+        "n": 5,
+        "q": "Start date: 12th ________",
+        "answer": [
+         "October"
+        ],
+        "explain": "The course starts on the twelfth of October; December is when it ends (distractor)."
+       },
+       {
+        "n": 6,
+        "q": "Fee (paid in advance): £________",
+        "answer": [
+         "125"
+        ],
+        "explain": "£140 is the pay-weekly rate; paying in advance reduces the fee to £125."
+       },
+       {
+        "n": 7,
+        "q": "Must bring: old ________",
+        "answer": [
+         "trainers"
+        ],
+        "explain": "Boats, oars and life jackets are provided; learners must bring old trainers."
+       },
+       {
+        "n": 8,
+        "q": "Required before first session: a ________ form",
+        "answer": [
+         "medical"
+        ],
+        "explain": "Every participant must complete a medical form before getting into a boat."
+       },
+       {
+        "n": 9,
+        "q": "Heard about the club from: a ________",
+        "answer": [
+         "colleague"
+        ],
+        "explain": "The city council website is suggested by the coordinator, but Daniel heard from a colleague."
+       },
+       {
+        "n": 10,
+        "q": "Parking: next to the ________",
+        "answer": [
+         "tennis courts"
+        ],
+        "explain": "The main car park is closed for drainage work, so visitors should park next to the tennis courts."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A guide welcomes a group of visitors to Calder Valley Woollen Mill, a restored nineteenth-century textile museum.",
+    "script": [
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Welcome everyone to Calder Valley Woollen Mill. Before you explore the site, I'd like to give you a brief introduction to its history and show you what's in each building."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "When cloth production ceased here in 1979, the mill stood empty for almost ten years and was scheduled for demolition. A local clothing firm considered buying it, and the regional council briefly looked at using the floors for storage, though neither scheme went ahead. In the end, a community campaign raised enough money through public donations to buy and restore the buildings."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Inside the main hall you'll see our 1894 steam engine. Visitors often assume it's a purely static exhibit, or that it's the only survivor of its kind, though two identical engines still exist in museums in Belgium. What makes ours unusual is that on weekends it is still steamed up to drive a row of historic weaving looms via overhead leather belts."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "A quick word about photography. You're welcome to take pictures throughout most of the site, and normal flash won't harm the ironwork or stonework. However, in the Dye Collection Gallery, where rare nineteenth-century naturally dyed fabrics are displayed, no photography is allowed at all because even brief light exposure fades the colours. Also, tripods are not permitted anywhere on the site, even outside in the courtyard, to keep walkways clear."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Later this afternoon we're running guided tours of the spinning loft upstairs, limited to eight people per group. Visitors sometimes assume that's because the old timber floorboards can't support a crowd, which isn't the case—they were reinforced with steel beams during restoration, and the aisles are surprisingly wide. The real issue is acoustics: when the demonstration looms are running downstairs, the noise travels straight up, making it impossible for a larger group to hear the guide clearly."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Now, let's look at your site map so you can plan your visit. Right beside the entrance is the Engine House, where we show a ten-minute introductory film about how raw fleece was turned into cloth. Across the yard, the Packing Shed now houses our museum shop, selling blankets, scarves and knitting yarn woven here in the valley."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "If you have children with you, don't miss the Old Stables, where we've set up small wooden hand-looms and carding brushes so younger visitors can try making a woven coaster. Just beyond that is the Manager's Office, which preserves our archive of nineteenth-century pattern books—hundreds of leather-bound volumes filled with original fabric swatches."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "If you get hungry, the tearoom used to be in the central courtyard, but last spring we moved it out to the Canal Wharf, where you can buy hot soup, sandwiches and homemade cakes overlooking the water. Finally, take the stairs up to the Top Gallery for our exhibition of wage ledgers, photographs and recorded memories exploring the daily lives of the mill workers. Oh, and if you've brought your own lunch, the picnic tables are down by the river gate."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What saved the mill from being demolished in the 1980s?",
+        "options": [
+         "A community campaign raised money to restore it.",
+         "It was bought by a local clothing company.",
+         "The regional council turned it into storage space."
+        ],
+        "answer": "A",
+        "explain": "Plans by the clothing firm and the council did not go ahead; a community campaign raised public donations to restore the site."
+       },
+       {
+        "n": 12,
+        "q": "What is unusual about the steam engine in the main hall?",
+        "options": [
+         "It still powers some of the weaving looms.",
+         "It was brought from a factory in Belgium.",
+         "It is the only surviving model of its type."
+        ],
+        "answer": "A",
+        "explain": "On weekends the engine is fired up to drive historic weaving looms. Two identical engines survive in Belgium (contradicting B and C)."
+       },
+       {
+        "n": 13,
+        "q": "What does the guide say about taking photographs?",
+        "options": [
+         "Flash photography is forbidden everywhere.",
+         "Visitors may take photos except in one gallery.",
+         "Tripods are permitted only in the courtyard."
+        ],
+        "answer": "B",
+        "explain": "Photos are allowed across most of the site, but no photography is permitted in the Dye Collection Gallery. Tripods are banned everywhere, even in the courtyard."
+       },
+       {
+        "n": 14,
+        "q": "Why are guided tours of the spinning loft restricted to small groups?",
+        "options": [
+         "The floorboards are too weak for large crowds.",
+         "The space between the machines is very narrow.",
+         "The noise level makes it hard to hear a guide."
+        ],
+        "answer": "C",
+        "explain": "The floors were reinforced and aisles are wide; the restriction is due to noise travelling up from the demonstration looms downstairs."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What feature is found in each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "live weaving demonstrations"
+       },
+       {
+        "key": "B",
+        "text": "an interactive activity for children"
+       },
+       {
+        "key": "C",
+        "text": "a collection of historic pattern books"
+       },
+       {
+        "key": "D",
+        "text": "refreshments and light meals"
+       },
+       {
+        "key": "E",
+        "text": "a short documentary film"
+       },
+       {
+        "key": "F",
+        "text": "locally made woollen goods for sale"
+       },
+       {
+        "key": "G",
+        "text": "an exhibition on mill workers' daily lives"
+       },
+       {
+        "key": "H",
+        "text": "a quiet picnic area"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "The Engine House",
+        "answer": "E",
+        "explain": "Shows 'a ten-minute introductory film about how raw fleece was turned into cloth'."
+       },
+       {
+        "n": 16,
+        "q": "The Packing Shed",
+        "answer": "F",
+        "explain": "Houses the museum shop selling 'blankets, scarves and knitting yarn woven here in the valley'."
+       },
+       {
+        "n": 17,
+        "q": "The Old Stables",
+        "answer": "B",
+        "explain": "Has small wooden hand-looms and carding brushes where younger visitors can make a coaster."
+       },
+       {
+        "n": 18,
+        "q": "The Manager's Office",
+        "answer": "C",
+        "explain": "Preserves the archive of nineteenth-century pattern books with original fabric swatches."
+       },
+       {
+        "n": 19,
+        "q": "The Canal Wharf",
+        "answer": "D",
+        "explain": "The tearoom moved here, serving soup, sandwiches and homemade cakes."
+       },
+       {
+        "n": 20,
+        "q": "The Top Gallery",
+        "answer": "G",
+        "explain": "Features wage ledgers, photographs and recorded memories exploring the mill workers' daily lives."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two environmental science students, Priya and Sam, discuss their campus food-waste composting trial with their tutor, Dr Lawson.",
+    "script": [
+     {
+      "sp": "Dr Lawson",
+      "v": "m2",
+      "text": "Come in, Priya and Sam. So, you've finished the first month of your food-waste composting trial in the student halls. How did it go?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Mixed at first, Dr Lawson. The biggest headache in week one was contamination—residents kept tossing plastic coffee lids and foil wrappers into the kitchen food caddies, even though we'd put picture labels on every lid."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "And because the outdoor collection bins didn't seal tightly enough initially, bad smells built up during a warm spell and attracted swarms of fruit flies."
+     },
+     {
+      "sp": "Dr Lawson",
+      "v": "m2",
+      "text": "What about the logistics? Did you struggle to get hall kitchen staff on board, or find enough volunteers to empty the caddies?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Actually, the catering manager was enthusiastic from day one, and we had more student volunteers than we needed. Even the delivery of the compost bins arrived right on schedule."
+     },
+     {
+      "sp": "Dr Lawson",
+      "v": "m2",
+      "text": "Good. Remind me why you chose Northfield Hall for the pilot rather than one of the other residences?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Well, Oakwood has nearly twice as many residents, and the warden at Elm Court actually asked us to run it there, which was tempting. We picked Northfield in the end because each corridor has a wide shared kitchen with plenty of room for separate sorting bins, which made the layout far easier to manage."
+     },
+     {
+      "sp": "Dr Lawson",
+      "v": "m2",
+      "text": "Makes sense. Now, looking at your weight measurements—did anything jump out at you?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Yes! We expected waste to peak on Saturdays and Sundays when students have time to cook proper meals, so seeing the weekend totals come out noticeably lower than Tuesday to Thursday really surprised us. It turns out lots of residents go home or eat out at weekends. As predicted, vegetable peelings made up the vast majority of the weight, and weekly totals didn't drop much after week one."
+     },
+     {
+      "sp": "Dr Lawson",
+      "v": "m2",
+      "text": "Interesting. You're planning some follow-up interviews now. Who should you target next?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "We've already interviewed the volunteers and the hall cleaners, and we thought about approaching the university sustainability officers."
+     },
+     {
+      "sp": "Dr Lawson",
+      "v": "m2",
+      "text": "Leave the sustainability officers until your final presentation. What's missing from your evidence is why around thirty per cent of Northfield residents ignored the caddies altogether—those are the people you need to speak to next."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Good point. Before we expand the scheme to other halls, Sam and I were debating what to adjust. Sam wasn't keen on getting bigger kitchen caddies."
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Right, if they're larger, people won't empty them as often and they'll start smelling. And moving the outdoor bins further down the lane would just put people off walking out there."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Whereas once we started giving ten-minute briefings face to face at floor meetings, contamination dropped dramatically. We've agreed to make that induction standard for new halls."
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Definitely."
+     },
+     {
+      "sp": "Dr Lawson",
+      "v": "m2",
+      "text": "Smart move. Now, I've read your draft interim report. In the literature review, you've summarised the key studies nicely, though when you state your own aims at the end, you need to link them much more explicitly back to those earlier papers. In the site selection section, it isn't enough just to name Northfield—you should explain the exact criteria you used to compare all three halls. Your background context is crisp with no waffle, and your sample size is solid. For the data charts, though, stacking five waste categories into a single narrow bar makes them hard to interpret—split them or redesign the layout so the trends stand out. Finally, the ethical statement is clear and thorough; I wouldn't change a word there."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did the students encounter during the first month of the trial?",
+        "options": [
+         "Some residents put non-compostable items into the bins.",
+         "The catering staff refused to participate.",
+         "Odours attracted insects around the outdoor bins.",
+         "Too few residents volunteered to empty the caddies.",
+         "The compost bins arrived later than expected."
+        ],
+        "answer": [
+         "A",
+         "C"
+        ],
+        "explain": "Residents put plastic lids and foil wrappers in the caddies (A), and poorly sealed outdoor bins caused smells that attracted fruit flies (C). Staff, volunteers and bin delivery were not problems."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did Priya and Sam choose Northfield Hall for the trial?",
+        "options": [
+         "It had the largest number of residents.",
+         "Its kitchen layout made sorting easier.",
+         "The hall warden asked them to run it there."
+        ],
+        "answer": "B",
+        "explain": "Each corridor had a wide shared kitchen with space for separate sorting bins. Oakwood was largest and Elm Court's warden had invited them (distractors)."
+       },
+       {
+        "n": 24,
+        "q": "What surprised the students about the weight data they collected?",
+        "options": [
+         "Weekend waste was lower than weekday waste.",
+         "Vegetable peelings made up the smallest share.",
+         "Total waste dropped sharply after the first week."
+        ],
+        "answer": "A",
+        "explain": "Weekend totals came out lower than Tuesday to Thursday because many students went home or ate out."
+       },
+       {
+        "n": 25,
+        "q": "Dr Lawson advises the students to focus their next round of interviews on",
+        "options": [
+         "hall cleaners.",
+         "university sustainability officers.",
+         "students who did not take part."
+        ],
+        "answer": "C",
+        "explain": "Dr Lawson says they need to talk to the 30% of residents who ignored the caddies. Cleaners were already interviewed and officers can wait."
+       },
+       {
+        "n": 26,
+        "q": "What do Priya and Sam agree to change before expanding the trial?",
+        "options": [
+         "Replace the indoor caddies with larger ones.",
+         "Move the collection point further from the building.",
+         "Hold short briefing sessions for new residents."
+        ],
+        "answer": "C",
+        "explain": "They reject larger caddies and moving the outdoor bins, and agree to make ten-minute face-to-face briefings standard."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What comment does Dr Lawson make about each part of the draft report? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "needs clearer visual presentation"
+       },
+       {
+        "key": "B",
+        "text": "contains irrelevant background"
+       },
+       {
+        "key": "C",
+        "text": "relies on too small a sample"
+       },
+       {
+        "key": "D",
+        "text": "should explain the criteria more fully"
+       },
+       {
+        "key": "E",
+        "text": "is ready to submit as it stands"
+       },
+       {
+        "key": "F",
+        "text": "should link back to earlier research"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Literature review",
+        "answer": "F",
+        "explain": "Dr Lawson says their aims need to link 'much more explicitly back to those earlier papers'."
+       },
+       {
+        "n": 28,
+        "q": "Site selection section",
+        "answer": "D",
+        "explain": "They should 'explain the exact criteria you used to compare all three halls'."
+       },
+       {
+        "n": 29,
+        "q": "Data charts",
+        "answer": "A",
+        "explain": "Stacking five categories in one narrow bar is hard to read; 'split them or redesign the layout'."
+       },
+       {
+        "n": 30,
+        "q": "Ethical statement",
+        "answer": "E",
+        "explain": "'clear and thorough; I wouldn't change a word there'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on the ecology and conservation of marine kelp forests.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Good afternoon. Today we're going to examine one of the planet's most productive yet often overlooked coastal ecosystems: marine kelp forests."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "First, a common misconception. Although kelp resembles a tall underwater tree, it is not a true plant at all; scientifically, it is a type of large brown algae. Because it relies on photosynthesis to grow—sometimes by thirty centimetres or more in a single day—kelp thrives only in cool, clear water rich in nutrients, where sunlight can penetrate to the seabed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Structurally, kelp also differs from land plants. Instead of roots that absorb water and minerals from soil, kelp clings tightly to rocky reefs with a tough, claw-like anchor known as a holdfast. Gas-filled bladders keep the long blades floating upright towards the light."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Why do kelp forests matter so much? To begin with, they protect shorelines. Dense beds of swaying blades act like a natural underwater breakwater, absorbing wave energy during storms and significantly reducing coastal erosion. Economically and ecologically, they also function as nurseries: their tangled fronds provide shelter from larger predators for young fish, crabs and countless invertebrates."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "In recent years, scientists have focused on kelp's role in the carbon cycle. As kelp grows, it draws dissolved carbon dioxide from seawater. When storm waves break off old blades and carry them offshore, fragments that sink into deep ocean sediment can lock that carbon away for centuries."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Yet kelp forests are vanishing rapidly along several coastlines. One major driver is climate change: increasingly frequent marine heatwaves warm surface waters beyond the narrow temperature range that many kelp species can tolerate, leaving weakened fronds vulnerable to disease."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "A second threat comes from imbalances in the food web. Sea urchins graze on kelp, and normally their numbers are kept in check by predators such as sea otters. Where hunting or overfishing removes those predators, urchin populations explode and strip lush reefs down to bare rock, creating what biologists call 'urchin barrens'."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Fortunately, conservation teams are testing promising ways to bring these forests back. In one technique called 'green gravel', researchers raise microscopic kelp spores onto lengths of twine in indoor tanks, then wind the seeded cord around stones and drop them onto degraded reefs. Meanwhile, in places overwhelmed by grazers, divers manually remove excess urchins; once grazing pressure drops, surviving patches can trigger rapid natural regrowth across the reef."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Marine kelp forests",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Kelp is not a true plant, but a large brown ________.",
+        "answer": [
+         "algae"
+        ],
+        "explain": "'it is a type of large brown algae'."
+       },
+       {
+        "n": 32,
+        "q": "Needs cool, ________ water with abundant nutrients to photosynthesise.",
+        "answer": [
+         "clear"
+        ],
+        "explain": "'thrives only in cool, clear water rich in nutrients'."
+       },
+       {
+        "n": 33,
+        "q": "Attaches to rocky reefs using a structure called a ________.",
+        "answer": [
+         "holdfast"
+        ],
+        "explain": "'a tough, claw-like anchor known as a holdfast'."
+       },
+       {
+        "n": 34,
+        "q": "Slows storm waves, reducing coastal ________.",
+        "answer": [
+         "erosion"
+        ],
+        "explain": "'significantly reducing coastal erosion'."
+       },
+       {
+        "n": 35,
+        "q": "Fronds offer shelter for invertebrates and young ________.",
+        "answer": [
+         "fish"
+        ],
+        "explain": "'provide shelter from larger predators for young fish, crabs and countless invertebrates'."
+       },
+       {
+        "n": 36,
+        "q": "Drifting fragments store carbon when buried in deep ocean ________.",
+        "answer": [
+         "sediment"
+        ],
+        "explain": "'fragments that sink into deep ocean sediment can lock that carbon away'."
+       },
+       {
+        "n": 37,
+        "q": "Rising sea temperatures during marine ________ weaken kelp.",
+        "answer": [
+         "heatwaves"
+        ],
+        "explain": "'increasingly frequent marine heatwaves warm surface waters'."
+       },
+       {
+        "n": 38,
+        "q": "Loss of predators such as sea ________ leads to sea urchin explosions.",
+        "answer": [
+         "otters"
+        ],
+        "explain": "'predators such as sea otters'."
+       },
+       {
+        "n": 39,
+        "q": "Restoration: young kelp is grown on ________ in tanks before deployment.",
+        "answer": [
+         "twine"
+        ],
+        "explain": "'raise microscopic kelp spores onto lengths of twine in indoor tanks'."
+       },
+       {
+        "n": 40,
+        "q": "Removing excess urchins often encourages natural ________ on reefs.",
+        "answer": [
+         "regrowth"
+        ],
+        "explain": "'can trigger rapid natural regrowth across the reef'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Reading the tide: the invention of mechanical tide-predicting machines",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For centuries, entering a busy harbour meant reading the mood of the sea accurately. A merchant vessel arriving too early risked running aground on a sandbar; arriving too late could mean waiting offshore in gathering storms. In the Middle Ages, harbour officials compiled simple printed lists—often anchored to major ports such as London Bridge—from decades of patient local observation. Yet tides behave very differently from one bay to the next. Two ports separated by only a short stretch of coast can experience high water hours apart and at vastly different heights, meaning a table drawn up for London was of little practical use elsewhere."
+     },
+     {
+      "label": "",
+      "text": "The underlying physics was laid bare in 1687, when Isaac Newton showed that ocean tides are driven by the combined gravitational pull of the moon and the sun. In open ocean, that force behaves relatively predictably, but as tidal bulges travel onto continental shelves, shallow coastal waters and irregular coastlines reshape the incoming wave into an intricate pattern. By the nineteenth century, astronomers and engineers realised that any local tidal curve could be broken down mathematically into a sum of separate, regular sine waves—known as harmonic constituents—each corresponding to a specific astronomical cycle, such as the moon's monthly orbit or Earth's yearly tilt."
+     },
+     {
+      "label": "",
+      "text": "Turning that mathematical insight into daily tables for navigators was gruelling work. Calculating even a single port's predictions for twelve months by hand required weeks of tedious arithmetic by teams of clerks, and errors easily crept in. In 1872, the Scottish physicist William Thomson—later famous as Lord Kelvin—proposed an ingenious shortcut. Working alongside a mathematician at the Nautical Almanac Office named Edward Roberts, Thomson designed a mechanical analogue computer that could physically add those harmonic waves together. His goal was straightforward: to help naval and merchant vessels cross shallow harbour bars safely using reliable, port-specific tables."
+     },
+     {
+      "label": "",
+      "text": "The resulting brass machine, completed in 1873, looked like an intricate clockwork harp. Each astronomical constituent was represented by a rotating pulley mounted on an eccentric crank, adjusted to match the amplitude and timing measured at a given port. A single flexible steel wire ran continuously over and under the entire row of pulleys: one end was anchored to the frame, while the other was attached to a weighted ink pen resting against a scrolling roll of paper. As an operator turned a hand crank, every pulley rose and fell at its own mathematically determined rhythm, and the wire automatically summed their vertical displacements. At the far end, the pen traced a smooth continuous curve showing the exact height of the tide hour by hour."
+     },
+     {
+      "label": "",
+      "text": "The speed improvement was astonishing. The first machine combined ten tidal constituents and was capable of calculating an entire year's predictions for a port in about four hours—work that previously occupied skilled human calculators for weeks. Later versions built by Roberts and by engineers at the United States Coast and Geodetic Survey incorporated thirty or even forty pulleys, capturing subtle shallow-water distortions with remarkable accuracy. For nearly a century, these brass devices formed the quiet backbone of maritime publishing."
+     },
+     {
+      "label": "",
+      "text": "Mechanical tide predictors reached the height of their strategic importance during the Second World War, proving essential when planners needed to pinpoint water depths for amphibious landings along unfamiliar beaches. Only in the 1960s, when electronic digital computers became fast and affordable enough to run the same harmonic equations in seconds, were the brass machines gradually retired to museums. Yet even today, modern tidal software operates on the exact mathematical principle Thomson and Roberts mechanised with wire and pulleys."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Early tide tables published for London Bridge could be applied accurately to ports around the rest of Britain.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states that tides vary widely along short stretches of coast, so 'a table drawn up for London was of little practical use elsewhere'."
+       },
+       {
+        "n": 2,
+        "q": "Before the nineteenth century, harbour officials often kept their methods of predicting tides secret.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 1 mentions printed lists compiled from local observation, but makes no mention of secrecy."
+       },
+       {
+        "n": 3,
+        "q": "The gravitational pull of both the moon and the sun influences the timing and height of tides.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'tides are driven by the combined gravitational pull of the moon and the sun'."
+       },
+       {
+        "n": 4,
+        "q": "William Thomson's 1872 machine was originally built to improve railway timetabling.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: his goal was 'to help naval and merchant vessels cross shallow harbour bars safely'."
+       },
+       {
+        "n": 5,
+        "q": "A single wire passing over pulleys was used in Thomson's machine to add different tidal waves together.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: 'A single flexible steel wire ran continuously over and under the entire row of pulleys... automatically summed their vertical displacements.'"
+       },
+       {
+        "n": 6,
+        "q": "The first full-scale tide-predicting machine took more than ten years to build.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraphs 3 and 4 state the idea was proposed in 1872 and the machine was completed in 1873, with no mention of a ten-year build."
+       },
+       {
+        "n": 7,
+        "q": "Mechanical tide-predicting machines remained in practical use well into the twentieth century.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6 notes they were used during the Second World War and were 'only in the 1960s... gradually retired'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Harbour officials originally compiled tide lists from long records of local ________.",
+        "answer": [
+         "observation"
+        ],
+        "explain": "Paragraph 1: 'from decades of patient local observation'."
+       },
+       {
+        "n": 9,
+        "q": "Shallow coastal waters and uneven ________ alter the shape of incoming tidal waves.",
+        "answer": [
+         "coastlines"
+        ],
+        "explain": "Paragraph 2: 'shallow coastal waters and irregular coastlines reshape the incoming wave'."
+       },
+       {
+        "n": 10,
+        "q": "Thomson collaborated with a ________ called Edward Roberts to build the device.",
+        "answer": [
+         "mathematician"
+        ],
+        "explain": "Paragraph 3: 'a mathematician at the Nautical Almanac Office named Edward Roberts'."
+       },
+       {
+        "n": 11,
+        "q": "At the end of the steel wire, a weighted ink pen traced a continuous ________ on moving paper.",
+        "answer": [
+         "curve"
+        ],
+        "explain": "Paragraph 4: 'the pen traced a smooth continuous curve'."
+       },
+       {
+        "n": 12,
+        "q": "The first machine could compute a whole year of tides for one port in roughly four ________.",
+        "answer": [
+         "hours"
+        ],
+        "explain": "'calculating an entire year's predictions for a port in about four hours'."
+       },
+       {
+        "n": 13,
+        "q": "During the Second World War, tide machines helped military planners prepare for amphibious ________.",
+        "answer": [
+         "landings"
+        ],
+        "explain": "Paragraph 6: 'pinpoint water depths for amphibious landings'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Why do animals play? The evolutionary puzzle of non-serious behaviour",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Watch a pair of young foxes tumbling down a grassy bank, or raven chicks dropping twigs in mid-air only to dive and catch them before they hit the ground, and the behaviour feels instantly familiar. Yet to evolutionary biologists, play is a genuine puzzle. Natural selection generally favours economy: every calorie spent chasing a sibling is energy unavailable for growth, and noisy rough-and-tumble games attract predators while risking sprains or broken bones. Because play lacks an obvious immediate payoff, yet appears across virtually all mammals as well as several bird and even invertebrate lineages, researchers have spent over a century debating what evolutionary advantage pays for its costs."
+     },
+     {
+      "label": "B",
+      "text": "One of the earliest attempts to explain play was the 'surplus energy' hypothesis, popularised in the nineteenth century. According to this view, young animals are fed and protected by parents, leaving them with spare vitality that has to be discharged through aimless movement. Field observations, however, soon poked holes in the idea. Studies of juvenile monkeys, kittens and deer showed that malnourished young continue to initiate play whenever brief opportunities arise, even at a cost to their energy reserves. Play also persists in species operating on razor-thin metabolic budgets. Rather than acting as a safety valve for excess energy, play appears to be a priority that developing animals actively defend."
+     },
+     {
+      "label": "C",
+      "text": "A second, highly intuitive theory views play as motor rehearsal: young animals practise adult survival skills—stalking, fleeing, pouncing and fighting—while mistakes are still cheap. Closer scrutiny reveals awkward gaps in this explanation too. Longitudinal studies of domestic cats and meerkats have found surprisingly weak links between how intensely an individual plays as a juvenile and how skilled it becomes at hunting or fighting as an adult. Moreover, social play looks quite unlike real combat. Older or larger participants routinely hold back, letting weaker partners pin them down—a self-handicapping habit that makes no sense if the sole aim were to refine lethal technique."
+     },
+     {
+      "label": "D",
+      "text": "In the early 2000s, ethologist Marek Špinka and his colleagues proposed an influential alternative: play trains animals for the unexpected. During play, juveniles deliberately throw themselves into awkward positions, leap blindly or invite mock ambushes, momentarily surrendering control of their bodies. Experiencing these sudden, self-induced disruptions in a safe context calibrates both physical reflexes and emotional regulation. An animal accustomed to recovering from playful tumbles is less likely to freeze in panic when a real predator lunges or footing gives way on a steep slope."
+     },
+     {
+      "label": "E",
+      "text": "In social species, play also serves as a testing ground for relationships. Wrestling and chasing are governed by strict unspoken rules: a bite delivered too forcefully ends the session immediately, teaching juveniles how to read subtle cues and restrain their own force. Laboratory studies underscore how vital these interactions are for the growing brain. Young rats deprived of social play during a critical juvenile window grow into adults that struggle with social flexibility, overreact to mild threats and show lasting changes in the development of the prefrontal cortex, the region responsible for executive control."
+     },
+     {
+      "label": "F",
+      "text": "Even these insights do not capture every form of play. Adult ravens slide repeatedly down snowy roofs, and captive octopuses jet water at floating pill bottles to bat them back across their tanks—solitary games that look closer to curiosity or relief from boredom than to social bonding or emergency training. Biologists increasingly conclude that play is not a single adaptation with one neat purpose. Instead, evolution appears to have recruited playful curiosity for different jobs across different lineages, fine-tuning growing bodies, adaptable brains and social ties wherever complex lives demand flexibility."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "An early theory challenged by observation"
+       },
+       {
+        "key": "ii",
+        "text": "Preparing for sudden loss of control"
+       },
+       {
+        "key": "iii",
+        "text": "The puzzle of a costly and risky habit"
+       },
+       {
+        "key": "iv",
+        "text": "Why adult animals play less than juveniles"
+       },
+       {
+        "key": "v",
+        "text": "Learning social boundaries and brain development"
+       },
+       {
+        "key": "vi",
+        "text": "Limits of the survival-practice explanation"
+       },
+       {
+        "key": "vii",
+        "text": "A behaviour that resists a single explanation"
+       },
+       {
+        "key": "viii",
+        "text": "How captivity creates abnormal play"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "Paragraph A introduces the paradox that play is energetically costly and risky yet widespread."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B outlines the nineteenth-century surplus energy theory and the field evidence that undermined it."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vi",
+        "explain": "Paragraph C critiques the idea that play is purely motor rehearsal for adult hunting and fighting."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "explain": "Paragraph D presents Špinka's theory that play trains animals to cope with sudden, unexpected disruptions."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E covers social rules, restraining force and prefrontal cortex development in rats."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vii",
+        "explain": "Paragraph F explains that solitary play in ravens and octopuses shows play has no single universal function."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What evidence casts doubt on the 'surplus energy' hypothesis?",
+        "options": [
+         "Young animals still try to play when food is scarce.",
+         "Adult animals possess more spare energy than juveniles.",
+         "Play consumes far less energy than foraging.",
+         "Predators rarely target animals that are playing."
+        ],
+        "answer": "A",
+        "explain": "Paragraph B notes that 'malnourished young continue to initiate play... even at a cost to their energy reserves'."
+       },
+       {
+        "n": 21,
+        "q": "According to paragraph C, why does social play differ from genuine combat?",
+        "options": [
+         "Juveniles refuse to interact with older partners.",
+         "Stronger animals deliberately limit their own strength.",
+         "Playful juveniles perform worse at hunting as adults.",
+         "Only carnivores engage in rough-and-tumble games."
+        ],
+        "answer": "B",
+        "explain": "Paragraph C points out that larger participants 'routinely hold back, letting weaker partners pin them down'."
+       },
+       {
+        "n": 22,
+        "q": "In Špinka's framework, what is the main advantage of losing balance during play?",
+        "options": [
+         "It increases bone density in growing limbs.",
+         "It signals physical dominance to group rivals.",
+         "It trains physical recovery and emotional steadiness under surprise.",
+         "It teaches juveniles to avoid steep slopes."
+        ],
+        "answer": "C",
+        "explain": "Paragraph D explains that self-induced disruptions calibrate 'both physical reflexes and emotional regulation', preventing panic."
+       },
+       {
+        "n": 23,
+        "q": "What did the laboratory experiments on rats in paragraph E show?",
+        "options": [
+         "Social play matters only for female rats.",
+         "Rats develop faster when housed alone.",
+         "Brain structure develops identically regardless of play.",
+         "Lack of juvenile play causes lasting social and brain deficits."
+        ],
+        "answer": "D",
+        "explain": "Rats deprived of social play 'struggle with social flexibility... and show lasting changes in the development of the prefrontal cortex'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Although play was once dismissed as a way of burning off spare **(24)**, modern research shows it serves vital developmental purposes. In particular, deliberately triggering small tumbles helps young animals avoid **(25)** during real emergencies, while rough-and-tumble games teach them to restrain their **(26)** with social partners.",
+      "options": [
+       {
+        "key": "A",
+        "text": "panic"
+       },
+       {
+        "key": "B",
+        "text": "energy"
+       },
+       {
+        "key": "C",
+        "text": "force"
+       },
+       {
+        "key": "D",
+        "text": "appetite"
+       },
+       {
+        "key": "E",
+        "text": "territory"
+       },
+       {
+        "key": "F",
+        "text": "memory"
+       },
+       {
+        "key": "G",
+        "text": "speed"
+       },
+       {
+        "key": "H",
+        "text": "isolation"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "B",
+        "explain": "Paragraph B discusses the 'surplus energy' hypothesis ('excess energy')."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "A",
+        "explain": "Paragraph D: 'less likely to freeze in panic when a real predator lunges'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph E: 'restrain their own force'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Out of sync: the debate over abolishing the leap second",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Since 1967, the international standard for the second has been defined not by the turning Earth, but by the quantum vibrations of caesium atoms. Atomic clocks keep time with extraordinary precision, losing barely a second over tens of millions of years. The planet we inhabit is far less disciplined. Earth's rotation gradually slows over the centuries due to tidal friction from the moon, while wobbling unpredictably from year to year as winds, ocean currents and shifting rock in its molten core redistribute mass. Left uncorrected, atomic time and solar time—the time measured by the sun's daily passage overhead—would slowly drift apart. In 1972, international timekeepers introduced the 'leap second', an occasional extra second inserted into Coordinated Universal Time (UTC) to keep civil clocks within 0.9 seconds of Earth's rotation."
+     },
+     {
+      "label": "",
+      "text": "On paper, adding one second every few years sounds trivial. In an interconnected digital economy, however, an irregular 61-second minute has proved surprisingly disruptive. Unlike leap years, which follow a fixed mathematical rule centuries in advance, leap seconds cannot be predicted long-term because Earth's spin fluctuates irregularly; authorities can announce an insertion only about six months ahead. Many computer systems assume that every minute contains exactly sixty seconds and that time always moves strictly forward. When a clock pauses or repeats a timestamp, databases can jam. During the leap second of June 2012, for instance, a series of software glitches briefly disrupted airline reservation platforms, financial exchanges and major web services around the world."
+     },
+     {
+      "label": "",
+      "text": "To shield their servers from sudden jumps, several large technology firms devised an ingenious workaround known as 'leap smearing'. Instead of inserting a full extra second at midnight, their internal clocks run fractionally slower across a twenty-four-hour window, absorbing the adjustment invisibly. Yet metrology experts have voiced strong reservations about this improvisation. Judah Levine, a veteran physicist at the US National Institute of Standards and Technology (NIST), warns that smearing creates temporary fragmentation: during the smear window, smeared corporate servers disagree with official national time laboratories by up to half a second, violating the core principle of a single, unambiguous global time scale. Rather than patching around leap seconds, many engineers argued, the world should simply stop inserting them."
+     },
+     {
+      "label": "",
+      "text": "In November 2022, that argument carried the day. Delegates at the General Conference on Weights and Measures (CGPM), meeting near Paris, voted overwhelmingly to suspend the insertion of leap seconds by 2035. Under the resolution, UTC will be allowed to drift smoothly away from solar time for at least a century before timekeepers consider making a larger, pre-planned adjustment—potentially a leap minute or leap hour. The proposal had been championed for years by international standards bodies including the International Bureau of Weights and Measures (BIPM) and NIST, which maintained that eliminating irregular one-second jumps was essential for reliable telecommunications, power grids and satellite navigation."
+     },
+     {
+      "label": "",
+      "text": "Still, the vote did not settle every objection. Astronomers and satellite-tracking specialists note that pointing deep-space telescopes and monitoring orbital debris require exact real-time knowledge of Earth's orientation relative to the stars; once UTC decouples from solar time, observatories will have to maintain separate conversion tables and continuously update specialised software. A few philosophers and historians of science have also raised a quieter cultural concern. Severing civil timekeeping entirely from the rising and setting of the sun, they suggest, breaks an ancient link between human civilisation and the physical cosmos—even though a drift of roughly one minute per century would go wholly unnoticed in everyday life."
+     },
+     {
+      "label": "",
+      "text": "Ironically, rapid climate change has complicated the very physics behind the dispute. As polar ice sheets in Greenland and Antarctica melt, trillions of tonnes of water flow towards the equator. Moving mass outward from Earth's spin axis slows the planet's rotation, much as a spinning figure skater slows down by extending her arms. In a recent study, geophysicist Duncan Agnew calculated that this meltwater effect is currently masking an opposite, unexpected acceleration in Earth's liquid outer core—delaying the point at which timekeepers might otherwise have faced an unprecedented 'negative' leap second, subtracting a second rather than adding one. Whatever compromise diplomats reach after 2035, our global clock will remain caught in a delicate negotiation between atomic perfection and a restless planet."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in the passage? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Leap seconds are harder for software developers to plan for than leap years because they cannot be predicted far in advance.",
+        "answer": "YES",
+        "explain": "Paragraph 2 contrasts leap years ('a fixed mathematical rule centuries in advance') with leap seconds ('cannot be predicted long-term... only about six months ahead')."
+       },
+       {
+        "n": 28,
+        "q": "All major technology companies now use 'leap smearing' to manage leap-second adjustments.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 states that 'several large technology firms' devised leap smearing, without claiming that all major firms use it."
+       },
+       {
+        "n": 29,
+        "q": "Judah Levine believes that 'leap smearing' undermines the ideal of a single shared world time standard.",
+        "answer": "YES",
+        "explain": "Paragraph 3: Levine warns it causes fragmentation, 'violating the core principle of a single, unambiguous global time scale'."
+       },
+       {
+        "n": 30,
+        "q": "The 2022 CGPM vote means civil time and solar time will never have to be reconciled again.",
+        "answer": "NO",
+        "explain": "Paragraph 4 states they will drift for at least a century 'before timekeepers consider making a larger, pre-planned adjustment'."
+       },
+       {
+        "n": 31,
+        "q": "A drift of one minute per century between civil clocks and the sun would noticeably disrupt people's daily routines.",
+        "answer": "NO",
+        "explain": "Paragraph 5 states that 'a drift of roughly one minute per century would go wholly unnoticed in everyday life'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct person or group, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Judah Levine"
+       },
+       {
+        "key": "B",
+        "text": "General Conference on Weights and Measures (CGPM)"
+       },
+       {
+        "key": "C",
+        "text": "BIPM and NIST"
+       },
+       {
+        "key": "D",
+        "text": "Astronomers and satellite-tracking specialists"
+       },
+       {
+        "key": "E",
+        "text": "Duncan Agnew"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "warned that gradual clock adjustments cause different systems to show conflicting times",
+        "answer": "A",
+        "explain": "Paragraph 3: Judah Levine warns that smeared servers disagree with national laboratories."
+       },
+       {
+        "n": 33,
+        "q": "calculated that melting polar ice is offsetting faster motion in Earth's outer core",
+        "answer": "E",
+        "explain": "Paragraph 6: Duncan Agnew calculated that meltwater is masking an acceleration in Earth's liquid outer core."
+       },
+       {
+        "n": 34,
+        "q": "approved a plan to halt leap-second insertions by 2035",
+        "answer": "B",
+        "explain": "Paragraph 4: delegates at the CGPM voted overwhelmingly to suspend leap seconds by 2035."
+       },
+       {
+        "n": 35,
+        "q": "had long argued that dropping leap seconds was vital for technical reliability",
+        "answer": "C",
+        "explain": "Paragraph 4: BIPM and NIST 'maintained that eliminating irregular one-second jumps was essential for reliable telecommunications, power grids and satellite navigation'."
+       },
+       {
+        "n": 36,
+        "q": "will need to maintain separate tables if official time separates from Earth's rotation",
+        "answer": "D",
+        "explain": "Paragraph 5: astronomers and satellite-tracking specialists 'will have to maintain separate conversion tables'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why was the leap second introduced in 1972?",
+        "options": [
+         "To correct inaccuracies in early atomic clocks",
+         "To keep civil time closely aligned with Earth's rotation",
+         "To standardise airline schedules across time zones",
+         "To replace the traditional leap-year calendar"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1: introduced 'to keep civil clocks within 0.9 seconds of Earth's rotation'."
+       },
+       {
+        "n": 38,
+        "q": "According to paragraph 2, what happened during the leap second of June 2012?",
+        "options": [
+         "Software errors briefly disrupted several major digital services.",
+         "Observatories lost contact with navigation satellites.",
+         "Governments disagreed over when to apply the extra second.",
+         "Global stock markets suspended trading for a full minute."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 2: 'software glitches briefly disrupted airline reservation platforms, financial exchanges and major web services'."
+       },
+       {
+        "n": 39,
+        "q": "Why does the writer compare Earth to a spinning figure skater in the final paragraph?",
+        "options": [
+         "To show how rapidly sea levels rise near the equator",
+         "To explain how shifting mass outward slows a rotating object",
+         "To illustrate the smooth precision of caesium clocks",
+         "To describe the swirling currents inside Earth's core"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6: 'Moving mass outward from Earth's spin axis slows the planet's rotation, much as a spinning figure skater slows down by extending her arms.'"
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the final sentence?",
+        "options": [
+         "Atomic clocks will eventually be abandoned in favour of solar time.",
+         "Global diplomats should restore the cultural link between clocks and the sun.",
+         "Balancing exact timekeeping with an unpredictable planet will remain an ongoing negotiation.",
+         "Climate change will permanently prevent any further drift in Earth's spin."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 concludes that 'our global clock will remain caught in a delicate negotiation between atomic perfection and a restless planet'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the proportion of newly registered passenger cars by fuel type in four countries in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Newly registered passenger cars by fuel type (%), 2023",
+     "unit": "%",
+     "labels": [
+      "Norway",
+      "Germany",
+      "Japan",
+      "Brazil"
+     ],
+     "series": [
+      {
+       "name": "Petrol / Diesel",
+       "values": [
+        10,
+        52,
+        58,
+        86
+       ]
+      },
+      {
+       "name": "Hybrid",
+       "values": [
+        14,
+        30,
+        38,
+        11
+       ]
+      },
+      {
+       "name": "Battery Electric",
+       "values": [
+        76,
+        18,
+        4,
+        3
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart title and mention the four countries and three fuel categories.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ bốn quốc gia và ba loại nhiên liệu trong năm 2023."
+     },
+     {
+      "en": "Overview: Norway stood apart with battery-electric vehicles dominating; elsewhere petrol/diesel still accounted for the majority, while hybrids held a sizeable share in Japan and Germany.",
+      "vi": "Tổng quan: Na Uy nổi bật với xe thuần điện chiếm đa số; ở ba nước còn lại xe xăng/dầu vẫn chiếm tỷ trọng lớn nhất, trong khi xe lai (hybrid) khá phổ biến tại Nhật Bản và Đức."
+     },
+     {
+      "en": "Body 1: contrast Norway and Brazil (the two extremes — 76% electric vs 86% petrol/diesel).",
+      "vi": "Thân bài 1: đối chiếu hai thái cực là Na Uy (76% xe thuần điện) và Brazil (86% xe xăng/dầu)."
+     },
+     {
+      "en": "Body 2: compare Germany and Japan (similar majority for conventional cars, strong hybrid presence, higher electric uptake in Germany).",
+      "vi": "Thân bài 2: so sánh Đức và Nhật Bản (xe truyền thống vẫn hơn một nửa, xe lai chiếm 30–38%, tỷ lệ xe thuần điện ở Đức cao hơn hẳn Nhật)."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The bar chart compares the percentage of newly registered passenger cars across three fuel categories—petrol or diesel, hybrid, and battery electric—in Norway, Germany, Japan and Brazil in 2023.\n\nOverall, Norway displayed a markedly different market profile from the other three nations, with battery-electric vehicles accounting for roughly three-quarters of new registrations. Elsewhere, conventional petrol and diesel cars still formed the majority, while hybrid models represented a substantial secondary share in Japan and Germany.\n\nNorway and Brazil occupied opposite ends of the spectrum. In Norway, battery-electric cars dominated at 76%, whereas hybrids made up 14% and petrol or diesel vehicles trailed at just 10%. By contrast, Brazil relied overwhelmingly on conventional engines, which represented 86% of new registrations; hybrids accounted for 11%, and purely electric cars stood at only 3%.\n\nGermany and Japan occupied a middle ground. Petrol and diesel models held slim majorities in both markets, at 52% in Germany and 58% in Japan. However, hybrid adoption was stronger in Japan (38%) than in Germany (30%), whereas Germany recorded more than four times Japan's proportion of battery-electric registrations, at 18% compared with 4%.",
+    "notes": {
+     "en": "Clear overview highlighting the main contrast without listing raw figures; logical grouping by extremes (Norway vs Brazil) and middle markets (Germany vs Japan); accurate comparative language (*opposite ends of the spectrum, slim majorities, more than four times*); about 185 words.",
+     "vi": "Đoạn tổng quan rõ ràng, nêu bật sự tương phản chính mà không nhồi số liệu; cách nhóm đoạn hợp lý theo hai thái cực (Na Uy và Brazil) và hai thị trường trung gian (Đức và Nhật Bản); dùng từ so sánh chính xác (*opposite ends of the spectrum, slim majorities, more than four times*); khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In recent years, an increasing number of people are choosing to live alone, particularly in large cities. What are the main reasons for this trend, and is it a positive or negative development for society?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: acknowledge the rise of single-person households in cities; state that economic and cultural shifts explain it, and argue it brings personal freedom alongside social and urban challenges.",
+      "vi": "Mở bài: nêu thực tế hộ gia đình một người tăng mạnh ở đô thị; chỉ ra nguyên nhân kinh tế – văn hóa và lập trường rằng xu hướng này mang lại tự do cá nhân nhưng cũng đặt ra thách thức xã hội và đô thị."
+     },
+     {
+      "en": "Body 1 (Reasons): higher educational/career mobility, financial independence (especially among women), delayed marriage, and growth of compact studio flats.",
+      "vi": "Thân bài 1 (Nguyên nhân): dịch chuyển nghề nghiệp, độc lập tài chính (đặc biệt ở phụ nữ), kết hôn muộn và sự phổ biến của căn hộ nhỏ."
+     },
+     {
+      "en": "Body 2 (Positive vs Negative): autonomy and safety from unhappy arrangements vs loneliness, mental-health strain, and inefficient per-capita housing/energy use.",
+      "vi": "Thân bài 2 (Tích cực và tiêu cực): quyền tự chủ và không bị ép vào cuộc sống chung gò bó đối lập với cô đơn, áp lực tâm lý và tiêu tốn tài nguyên/nhà ở bình quân đầu người."
+     },
+     {
+      "en": "Conclusion: summarise drivers; conclude it is broadly positive for individual choice, provided cities foster shared community spaces.",
+      "vi": "Kết bài: tóm tắt nguyên nhân; khẳng định xu hướng nhìn chung tích cực nếu đô thị phát triển thêm không gian cộng đồng kết nối."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Across major metropolitan areas, single-person households have become one of the fastest-growing living arrangements. This shift is driven primarily by rising financial independence and changing life priorities, and while it reflects welcome gains in personal autonomy, it also poses notable social and environmental challenges if left unaddressed.\n\nTwo main forces explain why more urban residents live alone. First, expanded access to higher education and white-collar employment has enabled young adults—and women in particular—to support themselves without relying on an extended family or a spouse. At the same time, many city dwellers marry later in life or relocate frequently for career opportunities, making solo living a practical default. Property developers have reinforced this pattern by constructing compact studio apartments tailored specifically to single professionals.\n\nEvaluating the impact on society requires weighing individual freedom against collective cohesion. On the positive side, having the means to live independently allows people to choose their own routines and avoids trapping individuals in strained family households for purely economic reasons. Yet the drawbacks are equally real. Living alone increases the risk of chronic loneliness, especially among elderly residents whose relatives live elsewhere. Moreover, single-person dwellings tend to consume more floor space, heating and household appliances per person than shared homes, intensifying both housing shortages and carbon emissions in crowded cities.\n\nIn conclusion, solo urban living is chiefly the result of economic mobility and delayed family formation. Although it represents a positive step for personal independence, societies will need to invest in walkable neighbourhoods, affordable shared spaces and community networks so that living alone does not translate into living in isolation.",
+    "notes": {
+     "en": "Fully addresses both questions (reasons and evaluation); balanced, nuanced thesis; clear paragraphing with topic sentences and smooth transitions; Band 7.5–8.0 lexis (*metropolitan areas, collective cohesion, chronic loneliness, economic mobility*); varied complex structures; about 285 words.",
+     "vi": "Trả lời trọn vẹn cả hai vế câu hỏi (nguyên nhân và đánh giá tích cực/tiêu cực); luận điểm cân bằng, có chiều sâu; chia đoạn mạch lạc với câu chủ đề và chuyển ý tự nhiên; từ vựng Band 7.5–8.0 (*metropolitan areas, collective cohesion, chronic loneliness, economic mobility*); cấu trúc câu phức đa dạng; khoảng 285 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you live in a house or an apartment?",
+      "model": "I currently live in a small two-bedroom apartment near the university with a flatmate. It isn't very spacious, though the balcony gets plenty of morning sun and it's within walking distance of a bus stop."
+     },
+     {
+      "q": "What part of your daily routine do you enjoy most?",
+      "model": "Definitely the first half-hour after I wake up, before checking messages on my phone. I make a pot of filter coffee and listen to a podcast while eating breakfast, which helps me start the day calmly."
+     },
+     {
+      "q": "Do you prefer mornings or evenings for getting work done?",
+      "model": "I'm much more productive in the morning. My concentration tends to fade by late afternoon, so I try to tackle demanding reading or essay writing before lunch whenever my timetable allows."
+     },
+     {
+      "q": "How has your daily routine changed compared with a few years ago?",
+      "model": "Back in secondary school my schedule was completely fixed from seven in the morning until evening. Now at university I have far more flexibility, which means I have to be much more disciplined about managing my own time."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a historic building or monument in your city or region that you find interesting.",
+     "points": [
+      "where it is located",
+      "what it looks like",
+      "what you know about its history"
+     ],
+     "final": "and explain why you find it interesting.",
+     "model": "I'd like to talk about the old municipal post office in the centre of my home city, which sits right opposite a busy square shaded by tamarind trees.\n\nArchitecturally, it's quite striking because it blends late-nineteenth-century European features with local decorative details. The building has tall arched windows painted a soft yellow, a pitched tiled roof, and a large iron clock mounted above the main entrance. Once you step inside, there's a wide vaulted hall with patterned floor tiles and long wooden counters that still look much as they did a century ago.\n\nFrom what I've read, it was constructed in the 1890s as a hub for telegraph and postal services at a time when international mail arrived mainly by steamship. Remarkably, it has never been turned into a museum—it still operates as a working post office today, even though far fewer people send handwritten letters now.\n\nWhat I find most fascinating about it is that sense of living continuity. While gleaming glass office towers have sprung up all around the district, this building remains an ordinary, accessible place where elderly residents post parcels alongside tourists buying postcards. Every time I walk past, it reminds me that heritage doesn't have to be fenced off behind velvet ropes to survive."
+    },
+    "questions": [
+     {
+      "q": "Do many young people in your area visit historic buildings like this?",
+      "model": "Quite a few do, especially at weekends, though often to take photos rather than to read the plaques. Still, once they're inside, places like that usually spark some curiosity about how the city used to look."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why is it important for cities to preserve at least some old buildings?",
+      "model": "Old buildings give a city a distinct identity that glass skyscrapers simply can't replicate. They act as a physical record of how earlier generations worked and lived, which helps residents feel rooted in a particular place rather than living in an anonymous urban centre."
+     },
+     {
+      "q": "Should governments spend public money restoring historic structures when modern housing is urgently needed?",
+      "model": "That's a genuine dilemma, because affordable housing obviously has to be a top priority. That said, the two goals don't always clash—converting disused warehouses or heritage buildings into apartments can actually create housing while keeping the historic facade intact, and public-private partnerships can share the maintenance costs."
+     },
+     {
+      "q": "What are the most effective ways to help young people take an interest in local history?",
+      "model": "Textbooks alone rarely work well. Walking tours led by good storytellers, or digital maps showing old photographs side by side with present-day street views, make history feel immediate and relevant to the streets young people already walk every day."
+     }
+    ]
+   }
+  ]
+ }
+}
