@@ -1,0 +1,1521 @@
+{
+ "id": "cam-full-16",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 16",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Joining a local rowing club (Questions 1–2)",
+    "context": "You hear two colleagues talking about a rowing club they recently joined.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "So, how did your arms feel after our session on Saturday?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Honestly, I could barely lift my coffee cup on Sunday morning. I thought cycling to work every day meant I was reasonably fit, so I didn't expect rowing to tire me out quite like that."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "It uses a totally different set of muscles, doesn't it? Still, getting up at six seemed terrible at first, but once we pushed off from the riverbank and everything was so quiet, I didn't mind at all."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Same here. Watching the mist lift off the water before the city wakes up almost makes you forget how much your shoulders hurt."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man about rowing?",
+        "options": [
+         "How expensive the equipment was.",
+         "How physically demanding he found it.",
+         "How difficult it was to get along with the team."
+        ],
+        "answer": "B",
+        "explain": "He says he thought cycling kept him fit, so he 'didn't expect rowing to tire me out quite like that'."
+       },
+       {
+        "n": 2,
+        "q": "What do both speakers appreciate about the morning sessions?",
+        "options": [
+         "The peaceful atmosphere on the river.",
+         "The chance to avoid commuting traffic.",
+         "The detailed coaching they receive."
+        ],
+        "answer": "A",
+        "explain": "The woman mentions 'everything was so quiet' and the man agrees ('Same here'), describing 'Watching the mist lift off the water before the city wakes up'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Going paperless at work (Questions 3–4)",
+    "context": "You hear part of an interview with an office manager called Leo talking about switching to a paperless system.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "Your company stopped using most printed documents last year, Leo. Was it easy to persuade staff to switch?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Actually, that was the hardest part. The technology worked fine from day one, and nobody complained about the cost of the new tablets. What slowed us down was simply that people felt comfortable holding paper in meetings and scribbling notes in the margins. Habits take months to shift."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "And has the change paid off?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Definitely, though not just in saving trees. Last week a client asked about a tiny clause from a contract signed three years ago. Before, someone would have spent an afternoon searching through dusty cupboards. Now we typed one word and found it in ten seconds."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 3,
+        "q": "According to Leo, what caused the biggest delay when introducing the paperless system?",
+        "options": [
+         "Technical problems with the new tablets.",
+         "Concerns about the overall cost.",
+         "Staff being reluctant to change familiar routines."
+        ],
+        "answer": "C",
+        "explain": "Leo says 'people felt comfortable holding paper in meetings... Habits take months to shift'."
+       },
+       {
+        "n": 4,
+        "q": "Why does Leo mention the client's question about an old contract?",
+        "options": [
+         "To warn about the risk of losing digital files.",
+         "To show how much faster it is to locate information.",
+         "To explain why some documents must still be printed."
+        ],
+        "answer": "B",
+        "explain": "He contrasts spending 'an afternoon searching through dusty cupboards' with finding the clause 'in ten seconds'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Working as a freelance cartoonist (Questions 5–6)",
+    "context": "You hear a woman talking about her career as a freelance cartoonist for magazines.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "People imagine a cartoonist waits patiently for inspiration to strike while sipping tea in a sunny studio. In reality, an editor rings on Tuesday afternoon and needs three drawings about rising food prices by Thursday morning. I love drawing, yet working under that constant pressure to be funny on demand is exhausting. Still, there is a wonderful moment every week when messages arrive from complete strangers saying, 'That drawing sums up my entire Monday.' Knowing something I sketched in my kitchen made someone laugh on their morning train keeps me going through the stressful weeks."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 5,
+        "q": "What does the woman find most tiring about her job?",
+        "options": [
+         "Having to produce funny ideas to strict deadlines.",
+         "Dealing with editors who reject her style.",
+         "Spending too many hours working alone."
+        ],
+        "answer": "A",
+        "explain": "She explains that 'working under that constant pressure to be funny on demand is exhausting'."
+       },
+       {
+        "n": 6,
+        "q": "What motivates her to continue with the work?",
+        "options": [
+         "The freedom to choose her own topics.",
+         "The recognition she gets from magazine editors.",
+         "Hearing that readers connect with her humour."
+        ],
+        "answer": "C",
+        "explain": "She says messages from strangers saying her drawing made them laugh 'keeps me going through the stressful weeks'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Traditional barrel making (Questions 7–14)",
+    "context": "You hear a craftsperson called Sam Fletcher giving a talk about the traditional craft of barrel making.",
+    "script": [
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "Good evening, everyone. I work as a cooper — that's the traditional name for someone who makes wooden barrels. People often think any strong timber will do, but for liquids we use almost always seasoned oak because it is strong, dense and naturally watertight."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "Before we can shape a single board, the wood has to dry properly. If we rush this stage in a hot oven, the planks crack later. Instead, the cut timber is stacked outside in the open air for at least two years so wind and rain gradually remove the harsh chemicals."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "Making a barrel is a bit like building a giant wooden puzzle without glue or nails. Each curved plank is carefully trimmed to fit beside its neighbour, and the whole frame is held tightly together with heavy metal hoops hammered into place."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "Of course, straight pieces of wood don't naturally form a rounded belly. To curve them without snapping, we stand the open barrel over a small open fire until the heat and steam make the wood flexible enough to bend into shape."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "There's a pleasant bonus to this method. The heat lightly browns the inside surface, and this gentle toasting actually gives the liquid stored inside a much richer flavour over time."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "People sometimes assume barrels are museum pieces now that we have stainless steel tanks. Luckily for me, modern demand comes mostly from the whisky industry, which still relies on wooden casks for ageing its products properly."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "If you're wondering how someone enters the trade today, it's definitely not learned from a weekend course. Completing a traditional apprenticeship usually takes around four years, working side by side with experienced craftspeople."
+     },
+     {
+      "sp": "Sam",
+      "v": "m2",
+      "text": "It is deeply satisfying work, though I won't pretend it's easy on the body. Lifting heavy planks and swinging hammers all day is tough on your shoulders, especially on cold winter mornings in the workshop."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Barrels for liquids are usually made from seasoned ________.",
+        "answer": [
+         "oak"
+        ],
+        "explain": "Sam states 'for liquids we use almost always seasoned oak'."
+       },
+       {
+        "n": 8,
+        "q": "Before shaping, the wood stays outdoors for a minimum of ________.",
+        "answer": [
+         "two years"
+        ],
+        "explain": "'stacked outside in the open air for at least two years'."
+       },
+       {
+        "n": 9,
+        "q": "No glue or nails are used; instead, strong ________ keep the planks in place.",
+        "answer": [
+         "metal hoops",
+         "hoops"
+        ],
+        "explain": "'held tightly together with heavy metal hoops'."
+       },
+       {
+        "n": 10,
+        "q": "To bend the wood smoothly, the cooper heats it over a small open ________.",
+        "answer": [
+         "fire"
+        ],
+        "explain": "'stand the open barrel over a small open fire until the heat and steam make the wood flexible'."
+       },
+       {
+        "n": 11,
+        "q": "Toasting the inside of a barrel helps give the liquid a richer ________.",
+        "answer": [
+         "flavour"
+        ],
+        "explain": "'this gentle toasting actually gives the liquid stored inside a much richer flavour'."
+       },
+       {
+        "n": 12,
+        "q": "Most orders for new wooden barrels today come from the ________ industry.",
+        "answer": [
+         "whisky"
+        ],
+        "explain": "'modern demand comes mostly from the whisky industry'."
+       },
+       {
+        "n": 13,
+        "q": "Learning the trade through a traditional ________ lasts roughly four years.",
+        "answer": [
+         "apprenticeship"
+        ],
+        "explain": "'Completing a traditional apprenticeship usually takes around four years'."
+       },
+       {
+        "n": 14,
+        "q": "Sam notes that the physical work can be hard on a cooper's ________.",
+        "answer": [
+         "shoulders"
+        ],
+        "explain": "'is tough on your shoulders, especially on cold winter mornings'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Running a mobile veterinary clinic (Questions 15–20)",
+    "context": "You hear an interview with Dr Hannah Brooks, a vet who runs a mobile clinic out of a converted van.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Hannah, most vets work in a fixed building. What made you decide to put your clinic on wheels?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "It actually began after a conversation with an elderly client. She kept cancelling her cat's check-ups because she didn't drive and the bus journey took nearly an hour. I realised how many older owners in rural areas faced the exact same hurdle, and simply taking the clinic to their doorstep solved it overnight."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Converting a van into a medical space must have been tricky. What's the biggest practical headache?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Definitely space and tidiness. At a normal surgery you have separate cupboards for everything. In a van, you have to secure every bottle and instrument before you drive off, and keeping every surface spotless between appointments in such a tight space takes real discipline."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "How do the animals react compared to visiting a standard clinic?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "That's been the loveliest surprise. Normally dogs start shaking the moment they smell the waiting room or hear another dog barking. When I park outside their own house — or step into their kitchen for a quick examination — they're far calmer because everything around them feels familiar."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Are there limits to what you can treat on the road?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Oh, absolutely. I handle routine vaccinations, minor infections, dental checks and blood tests without any issue. But if an animal needs major surgery or overnight monitoring, I have to refer them to a partner practice in town. I'm always clear with owners about that from the start."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What do you enjoy most about this way of working?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Probably the connections I build. You don't just see a pet on a cold metal table for ten minutes; you meet the family in their home, notice how the animal lives, and chat to neighbours over the garden fence. You genuinely feel part of the local community."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Do you think more vets will follow your lead in future?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "I'm sure of it. It won't replace large animal hospitals — we'll always need those for emergencies. Still, I expect mobile services to become a completely ordinary option sitting alongside traditional practices, especially outside big cities."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What first gave Hannah the idea of starting a mobile clinic?",
+        "options": [
+         "She wanted to reduce the cost of renting a building.",
+         "She disliked working with other vets.",
+         "She wanted to spend more time travelling.",
+         "She saw that older clients struggled to reach the clinic."
+        ],
+        "answer": "D",
+        "explain": "An elderly client cancelled check-ups due to transport, showing Hannah 'how many older owners in rural areas faced the exact same hurdle'."
+       },
+       {
+        "n": 16,
+        "q": "What does Hannah say is the main practical challenge of using a van?",
+        "options": [
+         "Finding places to park legally.",
+         "Keeping equipment tidy and clean in a limited area.",
+         "Dealing with unreliable engines.",
+         "Running out of electricity for machines."
+        ],
+        "answer": "B",
+        "explain": "She mentions securing items and 'keeping every surface spotless between appointments in such a tight space'."
+       },
+       {
+        "n": 17,
+        "q": "Why do pets generally behave better during Hannah's visits?",
+        "options": [
+         "They feel safer in surroundings they already know.",
+         "They receive treats before every examination.",
+         "Appointments are much shorter than usual.",
+         "Hannah uses quieter medical equipment."
+        ],
+        "answer": "A",
+        "explain": "'they're far calmer because everything around them feels familiar.'"
+       },
+       {
+        "n": 18,
+        "q": "What limitation of the mobile service does Hannah mention?",
+        "options": [
+         "She cannot carry out blood tests.",
+         "She only treats cats and small dogs.",
+         "Serious operations must be done at a regular clinic.",
+         "Owners must book several weeks in advance."
+        ],
+        "answer": "C",
+        "explain": "For 'major surgery or overnight monitoring, I have to refer them to a partner practice in town'."
+       },
+       {
+        "n": 19,
+        "q": "What does Hannah value most about her current job?",
+        "options": [
+         "Setting her own working hours.",
+         "Learning to drive a larger vehicle.",
+         "Avoiding administrative paperwork.",
+         "Feeling closely linked to local communities."
+        ],
+        "answer": "D",
+        "explain": "She loves meeting families and neighbours: 'You genuinely feel part of the local community.'"
+       },
+       {
+        "n": 20,
+        "q": "How does Hannah view the future of mobile veterinary care?",
+        "options": [
+         "It will completely replace traditional clinics.",
+         "It will operate as a normal choice beside fixed practices.",
+         "It will only survive inside major cities.",
+         "It will remain too expensive for most pet owners."
+        ],
+        "answer": "B",
+        "explain": "'I expect mobile services to become a completely ordinary option sitting alongside traditional practices'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Volunteering at a community kitchen (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about volunteering at a local community kitchen.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I joined because I hated reading about tonnes of edible vegetables being thrown away by supermarkets every week, and this kitchen cooks meals using donated surplus produce. I'd pictured a rather sad, silent dining hall, so I was amazed by how cheerful and noisy it actually was — music playing, people laughing and swapping stories across long tables."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "When I relocated here for my job, I didn't know a soul outside the office. Volunteering on Wednesday nights felt like the best way to get to know people who lived nearby. What caught me off guard was the pace — chopping fifty onions before six o'clock felt like being on a racing track! I had to learn to move much faster than at home."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "Last autumn I switched to working four days a week, and suddenly I had every Friday free. Rather than wasting it scrolling on my phone, I signed up to serve lunches. Honestly, the biggest surprise has been seeing who comes through the door — retired neighbours, busy students, young families — a real cross-section of the whole town."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "I love cooking for my flatmates, so I volunteered because I wanted to see if I could manage much larger pots and recipes for eighty people. I expected a bit of chaos and people arguing over who does what, yet everyone just slipped into their roles effortlessly. Seeing how calmly the whole team cooperated really impressed me."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "To be honest, I wouldn't have gone without my neighbour Elena constantly encouraging me to try just one shift. I'm glad I listened. The one thing nobody warned me about was how exhausted I'd feel afterwards. Standing on a tiled floor carrying heavy trays for four hours left my legs aching for two days."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the reason each speaker gives for starting to volunteer.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to gain practical experience cooking for big groups"
+       },
+       {
+        "key": "B",
+        "text": "to train as a professional chef"
+       },
+       {
+        "key": "C",
+        "text": "to feel part of their new neighbourhood"
+       },
+       {
+        "key": "D",
+        "text": "to follow a friend's encouragement"
+       },
+       {
+        "key": "E",
+        "text": "to support a family member"
+       },
+       {
+        "key": "F",
+        "text": "to help reduce food waste"
+       },
+       {
+        "key": "G",
+        "text": "to save money on groceries"
+       },
+       {
+        "key": "H",
+        "text": "to use newly available free time usefully"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "F",
+        "explain": "'I hated reading about tonnes of edible vegetables being thrown away'."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "'didn't know a soul outside the office... get to know people who lived nearby'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "H",
+        "explain": "'I had every Friday free. Rather than wasting it... I signed up'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "'wanted to see if I could manage much larger pots and recipes for eighty people'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "D",
+        "explain": "'wouldn't have gone without my neighbour Elena constantly encouraging me'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how smoothly everyone worked together"
+       },
+       {
+        "key": "B",
+        "text": "the speed required to prepare food"
+       },
+       {
+        "key": "C",
+        "text": "the cost of the donated ingredients"
+       },
+       {
+        "key": "D",
+        "text": "the physical tiredness it caused"
+       },
+       {
+        "key": "E",
+        "text": "how lively and cheerful the atmosphere was"
+       },
+       {
+        "key": "F",
+        "text": "the shortage of kitchen equipment"
+       },
+       {
+        "key": "G",
+        "text": "the wide variety of visitors who attended"
+       },
+       {
+        "key": "H",
+        "text": "how quiet mealtimes were"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "E",
+        "explain": "'amazed by how cheerful and noisy it actually was'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "B",
+        "explain": "'caught me off guard was the pace — chopping fifty onions... felt like being on a racing track'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "G",
+        "explain": "'biggest surprise has been seeing who comes through the door... a real cross-section of the whole town'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "A",
+        "explain": "'everyone just slipped into their roles effortlessly... how calmly the whole team cooperated'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "D",
+        "explain": "'nobody warned me about how exhausted I'd feel afterwards... legs aching for two days'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · How street lighting changed city nights",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Before the nineteenth century, going outside after sunset in most cities was a risky adventure. Residents who stepped beyond their front doors carried small lanterns that barely (1) ________ a glow across the muddy streets, and many people simply refused to (2) ________ out once darkness fell. The arrival of gas lamps — and later electric lighting — dramatically altered the (3) ________ of urban life. Shops stayed open later, theatres attracted larger evening crowds, and night shifts became common in factories and print rooms."
+     },
+     {
+      "label": "",
+      "text": "In recent decades, however, brightly lit towns have (4) ________ a lively debate among scientists and planners. Modern illumination may improve safety, yet it has (5) ________ at a cost. Bright lamps shining upward hide the stars from city dwellers and can (6) ________ with the natural sleep patterns of both people and wildlife. Today, many councils are trying to (7) ________ a balance between keeping streets welcoming and protecting the night sky by fitting downward-facing lamps that dim or (8) ________ off automatically when roads are empty."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "cast",
+         "threw",
+         "dropped",
+         "laid"
+        ],
+        "answer": "A",
+        "explain": "Natural collocation: *cast a glow / light / shadow* across something."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "wander",
+         "depart",
+         "venture",
+         "escape"
+        ],
+        "answer": "C",
+        "explain": "*venture out* means go somewhere that feels slightly risky or uncertain."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "rate",
+         "pace",
+         "stride",
+         "rush"
+        ],
+        "answer": "B",
+        "explain": "Fixed phrase: *the pace of (urban) life*."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "lit",
+         "burned",
+         "flashed",
+         "sparked"
+        ],
+        "answer": "D",
+        "explain": "Collocation: *spark a debate* = trigger a discussion or disagreement."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "come",
+         "gone",
+         "fallen",
+         "moved"
+        ],
+        "answer": "A",
+        "explain": "Fixed expression: *come at a cost* = have an unwelcome side effect or price."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "disturb",
+         "interrupt",
+         "interfere",
+         "prevent"
+        ],
+        "answer": "C",
+        "explain": "Only *interfere* collocates with the preposition *with* in this pattern (*interfere with sleep patterns*)."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "reach",
+         "strike",
+         "hit",
+         "hold"
+        ],
+        "answer": "B",
+        "explain": "Fixed collocation: *strike a balance between* two competing needs."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "move",
+         "change",
+         "pass",
+         "switch"
+        ],
+        "answer": "D",
+        "explain": "Phrasal verb for lights and electrical devices: *switch off*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · The habit of keeping a journal",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Keeping a daily journal is a remarkably simple practice, (9) ________ you write in a leather notebook or type into a private app on your phone. For centuries, diarists have used a few quiet minutes each evening to make sense of (10) ________ happened during the day. Psychologists suggest that writing things down helps us step back from stressful events rather (11) ________ repeating the same worries endlessly inside our heads."
+     },
+     {
+      "label": "",
+      "text": "Interestingly, putting feelings (12) ________ words does not require fine grammar or dramatic stories. Even a list of three brief lines is (13) ________ to produce benefits, especially when entries record ordinary positive moments (14) ________ as a pleasant conversation or a small achievement. Over time, a journal also becomes a personal archive. It can be surprisingly reassuring to look (15) ________ over old entries and notice how problems that once felt huge eventually faded away. Perhaps that is why the habit remains popular, (16) ________ matter how busy modern life becomes."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "whether"
+        ],
+        "explain": "Used with *or* to introduce two alternatives: *whether you write... or type...*"
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "what"
+        ],
+        "explain": "Relative pronoun meaning 'the things that': *make sense of what happened*."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "than"
+        ],
+        "explain": "Fixed contrastive linker: *rather than* + *-ing*."
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "into"
+        ],
+        "explain": "Fixed phrase: *put feelings/thoughts into words*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "enough",
+         "sufficient"
+        ],
+        "explain": "*be enough/sufficient to produce benefits*."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "such"
+        ],
+        "explain": "Introducing examples: *such as*."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "back"
+        ],
+        "explain": "Phrasal verb: *look back over* old entries = review the past."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "no"
+        ],
+        "explain": "Concessive expression: *no matter how* + adjective."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Mapping the ocean floor",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Although oceans cover more than seventy per cent of Earth's surface, we know (17) ________ (SURPRISE) little about what lies beneath them. Until the twentieth century, sailors measured the (18) ________ (DEEP) of the sea by lowering heavy weights attached to long ropes — a slow process that rarely worked in stormy weather. The invention of sonar, which uses sound waves reflected from the seabed, produced far more (19) ________ (RELY) results and transformed our (20) ________ (KNOW) of the planet."
+     },
+     {
+      "label": "",
+      "text": "Detailed maps soon revealed the (21) ________ (EXIST) of enormous underwater mountain chains, deep canyons and wide plains. Some volcanic peaks beneath the waves reach (22) ________ (HIGH) comparable to famous mountains on land. Today, satellites and robotic vessels supply (23) ________ (VALUE) information for shipping routes and climate research alike. Better mapping is also essential for the long-term (24) ________ (PROTECT) of fragile deep-sea habitats that humans have only just begun to discover."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "SURPRISE",
+        "answer": [
+         "surprisingly"
+        ],
+        "explain": "Adverb modifying the quantifier *little*: *surprisingly little*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "DEEP",
+        "answer": [
+         "depth",
+         "depths"
+        ],
+        "explain": "Noun after *the*: *the depth(s) of the sea*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "RELY",
+        "answer": [
+         "reliable"
+        ],
+        "explain": "Adjective before *results*: *far more reliable results*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "KNOW",
+        "answer": [
+         "knowledge"
+        ],
+        "explain": "Uncountable noun after *our*: *our knowledge of the planet*."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "EXIST",
+        "answer": [
+         "existence"
+        ],
+        "explain": "Noun after *the*: *the existence of enormous underwater mountain chains*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "HIGH",
+        "answer": [
+         "heights"
+        ],
+        "explain": "Plural noun matching plural *peaks*: *reach heights comparable to*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "VALUE",
+        "answer": [
+         "valuable"
+        ],
+        "explain": "Adjective describing *information*: *valuable information*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "PROTECT",
+        "answer": [
+         "protection"
+        ],
+        "explain": "Noun after *long-term*: *the long-term protection of*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Completing sentences with key words",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "I regret not booking the train tickets earlier.",
+        "key": "WISH",
+        "second": "I ________ the train tickets earlier.",
+        "answer": [
+         "wish i had booked"
+        ],
+        "explain": "Expressing regret about the past uses *wish + past perfect*: *I wish I had booked* (4 words)."
+       },
+       {
+        "n": 26,
+        "first": "We cancelled the picnic because it rained heavily.",
+        "key": "DUE",
+        "second": "The picnic was cancelled ________ rain.",
+        "answer": [
+         "due to heavy",
+         "due to the heavy"
+        ],
+        "explain": "*due to* + noun phrase replaces *because* + clause: *due to (the) heavy rain* (3–4 words)."
+       },
+       {
+        "n": 27,
+        "first": "She started learning Spanish three years ago and she still studies it.",
+        "key": "BEEN",
+        "second": "She ________ for three years.",
+        "answer": [
+         "has been learning spanish",
+         "has been studying spanish"
+        ],
+        "explain": "Present perfect continuous for an unfinished action from the past to now: *has been learning/studying Spanish* (4 words)."
+       },
+       {
+        "n": 28,
+        "first": "You are not allowed to take photographs inside the gallery.",
+        "key": "MUST",
+        "second": "Photographs ________ inside the gallery.",
+        "answer": [
+         "must not be taken"
+        ],
+        "explain": "Passive modal of prohibition: *must not be taken* (4 words). Avoid contracting *mustn't* so the key word *must* remains unchanged."
+       },
+       {
+        "n": 29,
+        "first": "I haven't visited my hometown for five years.",
+        "key": "LAST",
+        "second": "The ________ my hometown was five years ago.",
+        "answer": [
+         "last time i visited"
+        ],
+        "explain": "Common transformation pattern: *The last time I + past simple + was...* (4 words)."
+       },
+       {
+        "n": 30,
+        "first": "Perhaps Sara didn't hear the doorbell.",
+        "key": "MIGHT",
+        "second": "Sara ________ the doorbell.",
+        "answer": [
+         "might not have heard"
+        ],
+        "explain": "Modal of past possibility (negative): *might not have heard* (4 words)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · A summer working at a ferry terminal",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I applied for a temporary job checking tickets at the coastal ferry terminal, I imagined a relaxed summer gazing at fishing boats and chatting politely with holidaymakers. My first Saturday morning shattered that illusion within ten minutes. By eight o'clock, a queue of tired drivers stretched across the car park, a foghorn was booming across the harbour, and my electronic scanner refused to recognise a single barcode. Welcome, my supervisor laughed, to peak season."
+     },
+     {
+      "label": "",
+      "text": "Once I survived that chaotic opening shift, however, the terminal began to reveal a rhythm of its own. The calmest crossings were always at dawn, when delivery vans carrying fresh bread and newspapers drove aboard alongside half-asleep cyclists. By midday, the mood shifted completely: families loaded down with beach umbrellas argued cheerfully about snacks, while anxious tourists asked five different staff members the exact same question about boarding times. It taught me that patience is rarely an inherited talent; it is a muscle you build by repeating the same reassuring sentence forty times before lunch."
+     },
+     {
+      "label": "",
+      "text": "What surprised me most was not the pace of the work, but how often people revealed small fragments of their lives while waiting in line. During a two-hour delay caused by high winds, I spoke to a retired nurse travelling to meet her first grandchild, a guitarist racing to an island wedding, and two brothers who hadn't seen each other in a decade. Normally, a delayed ferry makes passengers irritable. That afternoon, sharing paper cups of tea beneath the shelter, strangers ended up trading snacks and telephone numbers."
+     },
+     {
+      "label": "",
+      "text": "By the end of August, my uniform jacket smelled faintly of salt air and diesel, and I could spot a nervous first-time driver before their car even reached the ticket booth. On my final evening, watching the last ferry pull away into an orange sky, I felt an unexpected tug of sadness. I had taken the job purely to save money for university textbooks, never imagining I would miss the noise of the ramps clanking shut or the small community formed for thirty minutes between land and sea."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an account of a summer job at a ferry terminal. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, what happened during the writer's first shift?",
+        "options": [
+         "He argued with his supervisor about the timetable.",
+         "Reality proved far more stressful than he had expected.",
+         "The ferry was cancelled because of heavy fog.",
+         "He was left to manage the car park completely alone."
+        ],
+        "answer": "B",
+        "explain": "He had imagined a 'relaxed summer', but his first morning 'shattered that illusion within ten minutes'."
+       },
+       {
+        "n": 32,
+        "q": "Why does the writer describe patience as 'a muscle' in paragraph 2?",
+        "options": [
+         "It requires great physical strength to work outdoors.",
+         "Only naturally calm people can develop it.",
+         "Working at dawn makes it easier to stay calm.",
+         "It improves through repeated practice in demanding situations."
+        ],
+        "answer": "D",
+        "explain": "He says it is 'rarely an inherited talent; it is a muscle you build by repeating the same reassuring sentence forty times'."
+       },
+       {
+        "n": 33,
+        "q": "What happened during the two-hour delay mentioned in paragraph 3?",
+        "options": [
+         "Passengers behaved more warmly toward one another than usual.",
+         "The writer had to stop a disagreement between two brothers.",
+         "Most travellers decided to cancel their trips.",
+         "Staff struggled to find enough shelter from the wind."
+        ],
+        "answer": "A",
+        "explain": "Despite delays normally making people irritable, 'strangers ended up trading snacks and telephone numbers'."
+       },
+       {
+        "n": 34,
+        "q": "By the end of the summer, the writer had learned how to",
+        "options": [
+         "repair faulty electronic scanners quickly.",
+         "predict exact weather changes on the coast.",
+         "recognise inexperienced drivers from a distance.",
+         "convince anxious tourists to travel at dawn."
+        ],
+        "answer": "C",
+        "explain": "'I could spot a nervous first-time driver before their car even reached the ticket booth.'"
+       },
+       {
+        "n": 35,
+        "q": "How did the writer feel on his last evening at the terminal?",
+        "options": [
+         "Relieved that he would never hear the ramps again.",
+         "Surprisingly sorry to be leaving the place behind.",
+         "Disappointed that he had saved less money than planned.",
+         "Worried about starting university the following week."
+        ],
+        "answer": "B",
+        "explain": "He 'felt an unexpected tug of sadness' and missed the noises and temporary community."
+       },
+       {
+        "n": 36,
+        "q": "What was the writer's original reason for applying for the job?",
+        "options": [
+         "To pay for study materials he needed for university.",
+         "To meet people from different backgrounds.",
+         "To gain experience in tourism management.",
+         "To spend more time near the sea."
+        ],
+        "answer": "A",
+        "explain": "'I had taken the job purely to save money for university textbooks'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should cities require green roofs on new buildings?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Requiring flat-roofed offices and apartment blocks to carry a layer of soil and plants is one of the smartest rules a modern city can adopt. Above all, green roofs absorb heavy rainfall before it rushes down gutters and overwhelms ageing street drains, reducing the risk of flash flooding after summer storms. They also help lower indoor temperatures slightly during heatwaves, cutting reliance on air conditioning. Concerns about building costs are exaggerated; when spread across the lifespan of a roof, the extra expense is modest."
+     },
+     {
+      "label": "B",
+      "text": "In theory, turning grey rooftops into miniature gardens sounds undeniably appealing. In practice, making green roofs mandatory for every new building places an unfair financial burden on smaller developers. Waterproofing layers, stronger structural frames and specialist irrigation systems add significantly to construction bills — and someone still has to climb up twice a year to weed and check the drains. Where budgets are tight, cities should encourage voluntary planting through grants rather than forcing expensive designs on everyone."
+     },
+     {
+      "label": "C",
+      "text": "From an ecological perspective, the case for compulsory green roofs is compelling. Dense cities fragment natural habitats, leaving insects and birds with nowhere to rest or feed between parks. Even a modest rooftop planted with native grasses and wildflowers acts as a stepping stone across the skyline, quietly restoring urban biodiversity. While initial construction costs deserve careful planning, maintaining hardy local species requires surprisingly little effort once the plants are established."
+     },
+     {
+      "label": "D",
+      "text": "City centres routinely record temperatures several degrees higher than surrounding countryside because concrete and dark tarmac trap heat all afternoon. Replacing bare black roofs with living vegetation reflects sunlight and cools the air directly above each building — a genuine benefit as summers grow warmer. Just as encouragingly, well-designed rooftops offer bees and songbirds vital pockets of shelter. On balance, combining tax incentives with clear rules for larger developments seems far fairer than banning bare roofs overnight."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which urban planners and writers give their views on requiring green roofs on new buildings. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer expresses concern that mandatory green roofs impose excessive costs and maintenance demands?",
+        "answer": "B",
+        "explain": "B argues mandatory green roofs place 'an unfair financial burden on smaller developers' and notes ongoing weeding and drain checks."
+       },
+       {
+        "n": 38,
+        "q": "Which writer shares A's view that green roofs help reduce heat in cities during warm weather?",
+        "answer": "D",
+        "explain": "A says they 'lower indoor temperatures slightly during heatwaves', and D says living vegetation 'reflects sunlight and cools the air directly above each building'."
+       },
+       {
+        "n": 39,
+        "q": "Which writer expresses a similar view to D about the value of green roofs for urban wildlife?",
+        "answer": "C",
+        "explain": "D mentions 'vital pockets of shelter' for bees and songbirds; C describes them as 'a stepping stone' for insects and birds."
+       },
+       {
+        "n": 40,
+        "q": "Which writer highlights the role of green roofs in preventing street flooding?",
+        "answer": "A",
+        "explain": "Only A emphasises that they 'absorb heavy rainfall before it... overwhelms ageing street drains, reducing the risk of flash flooding'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Learning to run a long-distance trail race",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For most of my twenties, my idea of running was jogging around a flat city park for twenty minutes while listening to pop music. When a colleague suggested signing up for a thirty-kilometre trail race in the hills, I assumed she was joking."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "My first training weekend out in the countryside quickly humbled me. Flat tarmac had never prepared my ankles for tree roots, loose stones and narrow mud paths winding steeply between pine trees."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "Gradually, though, I stopped staring anxiously at my watch and began paying attention to the terrain itself. Walking briskly up the steepest slopes turned out not to be cheating, but a smart way to save energy for the second half."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "When race morning finally arrived, thick cloud clung to the ridges and a light drizzle turned the grass shiny. Nervous runners bounced on the spot beside the starting banner, adjusting jackets and checking water flasks."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "The toughest moment came around kilometre twenty-two, when a long rocky climb drained the strength from my legs. For ten miserable minutes I considered sitting on a boulder and waiting for the sweep vehicle."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "Crossing the wooden finish arch an hour later felt completely different from finishing any city race I had ever tried. My shoes were coated in dark mud and my time was nowhere near impressive, yet I was grinning from ear to ear."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about preparing for and running a long-distance trail race. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Halfway up the very first hill, my lungs burned and I tripped clumsily over a hidden branch, landing softly in a bush of wet ferns. I realised immediately that speed would mean nothing on this course."
+       },
+       {
+        "key": "B",
+        "text": "Fortunately, that tension vanished the instant the whistle blew. Within ten minutes the pack thinned out, leaving nothing but rhythmic footsteps, birdsong and the faint sound of a stream below."
+       },
+       {
+        "key": "C",
+        "text": "What stayed with me afterwards wasn't the medal in my pocket, but the discovery that moving steadily through wild places was far more rewarding than chasing numbers on a screen."
+       },
+       {
+        "key": "D",
+        "text": "Yet her enthusiasm proved strangely infectious. Before I had talked myself out of it, I had clicked the registration button, bought a pair of grippy trail shoes and circled a date four months away."
+       },
+       {
+        "key": "E",
+        "text": "Then a stranger beside me handed over a spare handful of salted nuts and joked that the downhill view at the top made every aching step worthwhile. Talking to her carried me past the crest."
+       },
+       {
+        "key": "F",
+        "text": "Once I embraced that slower rhythm, the long Sunday mornings actually became the highlight of my week. I began recognising wildflowers, distant valleys and changes in the wind."
+       },
+       {
+        "key": "G",
+        "text": "Organisers recommended checking the official website for parking permits, since the village car park usually closed two days before the event."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "D",
+        "explain": "'Yet her enthusiasm' responds directly to 'I assumed she was joking', leading smoothly into registering and starting training."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "A",
+        "explain": "Illustrates the writer being 'humbled' on the first countryside run and noticing that speed alone wasn't enough."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "F",
+        "explain": "'that slower rhythm' refers back to walking briskly up steep slopes and noticing the terrain."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "B",
+        "explain": "'that tension' refers to the nervous runners waiting at the starting banner just before the whistle."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "E",
+        "explain": "Provides the turning point after wanting to quit at kilometre twenty-two, leading to crossing the finish arch."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "C",
+        "explain": "Concludes the whole piece by contrasting the experience with chasing numbers (mirroring the opening watch/time theme). G is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five people on living above a shop",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "My flat sits directly above a small family bakery, and friends always joke about how lucky I am to wake up to the smell of fresh bread. They rarely mention the other side of the bargain: heavy metal trays clattering onto stone floors at four in the morning! It took me nearly six months to stop noticing the noise, though thick curtains and earplugs certainly helped. Nowadays I treat the early sounds as a friendly alarm clock, and the owners always keep a warm loaf aside for me on Sundays."
+     },
+     {
+      "label": "B",
+      "text": "Living above a quiet corner bookshop suits me far better than any modern apartment block. Most evenings there's a poetry reading or a book club downstairs, so if I ever feel bored I just slip down the staircase in my slippers. The drawback is winter heating. Older commercial buildings weren't insulated with flats in mind, and cold air creeps steadily through the wooden floorboards once the shop switches off its radiators at six o'clock."
+     },
+     {
+      "label": "C",
+      "text": "When we took the flat above a neighbourhood hardware store, people warned us about dust and deliveries. In fact, the street outside stays calm most of the week. What actually caught me off guard was how convenient everyday life became — needing a lightbulb, glue or a spare key means a twenty-second walk downstairs. I also appreciate keeping an eye on the block; when everyone knows the shopkeepers by name, the whole street feels noticeably safer after dark."
+     },
+     {
+      "label": "D",
+      "text": "Running a tiny flower shop downstairs while sleeping overhead saves me an hour of commuting every single day. Still, the biggest challenge is separating work from home. Even on my day off, I hear delivery vans pulling up or spot a customer knocking optimistically on the glass door, and it takes real willpower not to run down and open up. I've finally learned to lock the connecting door on Sundays and head straight out to the park."
+     },
+     {
+      "label": "E",
+      "text": "My flat above a busy bicycle repair workshop is definitely not for people seeking silence, yet I love watching the street unfold from my bay window. Saturdays are especially lively, with cyclists chatting on the pavement while waiting for punctures to be fixed. The only genuine irritation is parking: delivery lorries regularly block our narrow entrance lane just when I'm rushing to drive to work. Fortunately, the mechanics are always cheerful and quick to help move things out of the way."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read five people's accounts of living in flats above shops. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "mentions struggling to keep the flat warm in cold weather",
+        "answer": "B",
+        "explain": "'cold air creeps steadily through the wooden floorboards once the shop switches off its radiators'."
+       },
+       {
+        "n": 48,
+        "q": "needed several months to adapt to noise very early in the morning",
+        "answer": "A",
+        "explain": "'trays clattering... at four in the morning! It took me nearly six months to stop noticing the noise'."
+       },
+       {
+        "n": 49,
+        "q": "feels the arrangement creates a stronger sense of security in the area",
+        "answer": "C",
+        "explain": "'when everyone knows the shopkeepers by name, the whole street feels noticeably safer after dark'."
+       },
+       {
+        "n": 50,
+        "q": "finds it hard to switch off from work on days off",
+        "answer": "D",
+        "explain": "'the biggest challenge is separating work from home. Even on my day off... it takes real willpower not to run down'."
+       },
+       {
+        "n": 51,
+        "q": "sometimes has trouble leaving home by car because of deliveries",
+        "answer": "E",
+        "explain": "'delivery lorries regularly block our narrow entrance lane just when I'm rushing to drive to work'."
+       },
+       {
+        "n": 52,
+        "q": "receives regular food gifts from the business downstairs",
+        "answer": "A",
+        "explain": "'the owners always keep a warm loaf aside for me on Sundays'."
+       },
+       {
+        "n": 53,
+        "q": "enjoys easy access to cultural events downstairs",
+        "answer": "B",
+        "explain": "'a poetry reading or a book club downstairs, so if I ever feel bored I just slip down the staircase'."
+       },
+       {
+        "n": 54,
+        "q": "values being able to buy household items immediately",
+        "answer": "C",
+        "explain": "'needing a lightbulb, glue or a spare key means a twenty-second walk downstairs'."
+       },
+       {
+        "n": 55,
+        "q": "appreciates saving time that would otherwise be spent travelling",
+        "answer": "D",
+        "explain": "'saves me an hour of commuting every single day'."
+       },
+       {
+        "n": 56,
+        "q": "enjoys observing social activity on the pavement from upstairs",
+        "answer": "E",
+        "explain": "'I love watching the street unfold from my bay window. Saturdays are especially lively, with cyclists chatting'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a seminar on ways in which supermarkets and food retailers could reduce the amount of food they waste. You have made the notes below.\n\n**Ways supermarkets could reduce food waste:**\n- discounting items close to their sell-by date\n- donating unsold food to local charities\n- selling fruit and vegetables without packaging\n\n*Some opinions expressed in the seminar:* 'Lower prices help shoppers and save perfectly good food.' 'Charities need regular deliveries and fridges to store fresh meals.' 'People buy only what they need when produce is sold loose.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: introduce food waste in supermarkets and name the two methods you will compare.",
+      "vi": "Mở bài: giới thiệu vấn đề lãng phí thực phẩm tại siêu thị và nêu hai biện pháp sẽ so sánh."
+     },
+     {
+      "en": "Method 1 (discounting near-date food): why it works quickly for stores and households, plus any drawback.",
+      "vi": "Biện pháp 1 (giảm giá hàng gần hạn): vì sao giúp cả cửa hàng lẫn người mua hiệu quả nhanh, kèm hạn chế."
+     },
+     {
+      "en": "Method 2 (donating to charities): clear social benefit, plus practical storage and transport limits.",
+      "vi": "Biện pháp 2 (quyên góp cho tổ chức từ thiện): lợi ích xã hội rõ rệt, kèm hạn chế về bảo quản và vận chuyển."
+     },
+     {
+      "en": "Conclusion: state clearly which method is more effective overall and justify why.",
+      "vi": "Kết luận: nêu rõ biện pháp nào hiệu quả hơn về tổng thể và giải thích lý do."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 4–5, Organisation 5, Language 4–5)",
+    "model": "Food waste in supermarkets has become an urgent environmental and economic concern, since enormous quantities of edible goods are discarded every day. Two practical measures that retailers frequently adopt are discounting items close to their sell-by date and donating unsold food to local charities.\n\nLowering prices on products approaching their expiry date offers a straightforward way to prevent waste before goods even leave the shelves. Many shoppers welcome the chance to save money on everyday meals, which means supermarkets recover part of their costs while ensuring fresh items are actually eaten. The main drawback is that discounts must be timed carefully; if prices are cut too late, goods still go unsold.\n\nDonating surplus food to community organisations, by contrast, provides vital support to households struggling with rising living costs. Rather than ending up in bins, unsold bread, fruit and prepared dishes reach people who genuinely need them. However, this approach depends heavily on reliable transport and cold storage. Smaller charities often lack sufficient refrigerator space or volunteers to collect perishable stock at the end of each trading day.\n\nOn balance, I believe discounting near-date food is the more effective primary strategy. Because it relies on existing shoppers and everyday store systems, it can be introduced consistently across every branch without extra delivery networks. Charity donations remain extremely valuable, yet they work best as a backup for the smaller amount of surplus left over after prices have already been reduced.",
+    "notes": {
+     "en": "Discusses exactly two methods and gives a clear conclusion; paraphrases the seminar notes naturally; logical paragraphing with linkers (*by contrast, however, on balance*); accurate B2+/C1 vocabulary (*edible goods, recover part of their costs, perishable stock*); about 246 words.",
+     "vi": "Bàn đúng hai biện pháp và nêu kết luận rõ ràng; diễn đạt lại ý trong ghi chú bằng lời của mình; bố cục chặt chẽ với từ nối (*by contrast, however, on balance*); từ vựng B2+/C1 chính xác (*edible goods, recover part of their costs, perishable stock*); khoảng 246 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Report (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "You helped coordinate a one-month **peer study-buddy programme** at your college, which paired first-year students with second-year volunteers to help them settle in and organise their studies. The head of department has asked you to write a **report** describing what worked well, outlining any problems encountered, and recommending whether and how the programme should be run next semester. Write **220–260 words**.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThe aim of this report is to evaluate the one-month peer study-buddy programme run for first-year students in October and to recommend improvements for next semester. Feedback was gathered through a short online survey completed by forty participants.\n\n**Strengths of the programme**\nOverall, the scheme was warmly received. More than eighty per cent of first-year students reported feeling more confident about academic writing and using the college library after meeting their volunteer buddy. Pairing students within the same subject proved especially helpful, as volunteers could recommend reliable textbooks and explain assessment formats in clear, everyday language. Several pairs also continued meeting informally after the trial officially ended.\n\n**Problems encountered**\nTwo main difficulties emerged during the month. Firstly, matching schedules was harder than expected; around a quarter of pairs managed only one meeting because of clashing timetables and part-time jobs. Secondly, some second-year volunteers felt uncertain about how much academic help they were permitted to give, particularly regarding proofreading draft essays.\n\n**Recommendations**\nI strongly recommend running the programme again next semester with two adjustments:\n- Introduce a brief orientation session for volunteers clearly outlining boundaries and study-skills tips.\n- Schedule one fixed weekly drop-in hour in the main study room so busy pairs can meet reliably without exchanging numerous messages.\n\n**Conclusion**\nWith these straightforward changes, the study-buddy programme would require minimal extra effort while offering substantial support to incoming students.",
+    "notes": {
+     "en": "Clear report headings and impersonal, objective tone; directly addresses strengths, problems and recommendations; uses concise bullet points effectively; well-controlled grammar (*More than eighty per cent... reported*, *would require minimal extra effort*); about 242 words.",
+     "vi": "Tiêu đề báo cáo rõ ràng và văn phong khách quan, trang trọng; nêu đầy đủ điểm mạnh, khó khăn và đề xuất; sử dụng gạch đầu dòng gọn gàng, hợp lý; ngữ pháp chắc chắn (*More than eighty per cent... reported*, *would require minimal extra effort*); khoảng 242 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "What do you enjoy most about the neighbourhood where you currently live?",
+      "model": "I live in a lively area with small cafés and a morning market just around the corner. What I appreciate most is how friendly the local shopkeepers are — it feels like a small community inside a big city."
+     },
+     {
+      "q": "Is there a practical skill you would like to learn in the near future?",
+      "model": "I'd really love to learn basic bicycle maintenance. I cycle almost everywhere, and it would save so much time and money if I could fix a puncture or adjust my brakes myself instead of visiting a shop."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a neighbour carrying heavy shopping bags up the stairs for an elderly man; (2) a teenager helping a young child fix a bicycle chain in a park; (3) an experienced colleague showing a new employee how to use a piece of office equipment.",
+     "points": [
+      "Compare **two** of the situations.",
+      "Why might the people have decided to offer help?",
+      "How might the people receiving help feel?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "In both the first and the third pictures, one person is stepping in to make another person's day easier, though the settings are completely different. The neighbour on the stairs is probably helping out of kindness and community spirit, since heavy bags can be difficult to manage safely. In contrast, the colleague in the office is likely offering practical guidance as part of welcoming someone new to the team. The elderly man probably feels grateful and reassured to know someone nearby looks out for him, while the new employee might feel relieved and more confident about settling into the job."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these types of help do you think is easiest to ask for? Why?",
+      "model": "I'd say asking a colleague for help with equipment is the easiest, because everyone expects new staff to have questions during their first week."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways a small town could make its main shopping street more attractive to visitors and locals.** Talk together about how effective these might be: *weekly craft markets · wider pavements with seating · free evening concerts · more trees and planters · better bicycle parking*.",
+      "model": "Let's look at wider pavements with seating first. I think that's really effective because it encourages people to slow down and spend time outdoors rather than rushing past the shops. — Good point. Adding more trees and planters would make it even nicer in summer, though I'm not sure it draws people in by itself. Weekly craft markets might bring bigger crowds straight away…"
+     },
+     {
+      "q": "Now you have a minute to decide **which two ideas would make the biggest long-term difference**.",
+      "model": "So, shall we go with wider pavements and seating, since everyone benefits every day? — Definitely, and I'd pick weekly craft markets too, because they support local makers and give people a regular reason to visit the centre."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Why do you think many people still prefer shopping in person instead of buying everything online?",
+      "model": "Mostly because you can touch things, check sizes straight away and avoid waiting for deliveries. It's also a social activity — meeting a friend for coffee and browsing a few bookshops feels completely different from tapping a screen alone."
+     },
+     {
+      "q": "How important is it for residents to support small independent businesses in their town?",
+      "model": "I think it matters a great deal. Independent shops give a town its character and keep money circulating locally. Of course, people can't always ignore lower prices online, so supporting small shops whenever it's realistic is probably the best balance."
+     }
+    ]
+   }
+  ]
+ }
+}
