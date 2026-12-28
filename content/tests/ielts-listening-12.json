@@ -1,0 +1,819 @@
+{
+ "id": "ielts-listening-12",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 12",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Redbrook Pottery Studio Enquiry",
+    "context": "A man phones a community ceramics studio to enquire about joining as a member and booking kiln access.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Good afternoon, Redbrook Pottery Studio, Hannah speaking. How can I help?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Hi Hannah. I moved into the area last month and I'm looking to join a shared ceramics workshop so I can get back to throwing regularly."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "You've come to the right place. Let me take a few details and talk you through how membership works. Could I start with your full name?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Sure, it's Owen Pembrook. That's P, E, M, B, R, double O, K."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Got that, Pembrook. And your current home address for our register?"
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "It's 24 Hawthorn Crescent. Hawthorn is H, A, W, T, H, O, R, N."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Great. Now, since we offer independent studio access rather than beginner-only classes, we ask what kind of clay you're used to working with."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "I started on earthenware years ago at college, and I briefly experimented with porcelain, though it was far too temperamental for me. These days I work exclusively with stoneware."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Lovely — our kilns are fired specifically for stoneware twice a week, so that fits right in. Next, you'll need to pick a regular evening slot for the wheel room. Tuesday is completely booked up at the moment, I'm afraid. We do have one space left on Wednesday and two on Thursday."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Wednesday clashes with my late shift at work, so Thursday evening would be ideal."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Thursday it is. Let me explain our monthly fees. The off-peak daytime pass is £55 a month. Our standard evening and weekend access is £68, and then there's the full tier at £82, which includes unlimited glaze firings."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "I don't produce nearly enough volume to justify unlimited firings, and I'm busy during the day anyway, so the £68 option makes the most sense."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Fine. What about somewhere to keep your personal gear? Full drying shelves are £20 extra, though there's a waiting list for half-shelves right now. If it's mainly ribs, sponges and turning tools, most members just rent a locker."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Yes, a locker is plenty for my toolkit. I'll take one of those."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "I'll reserve one for you. On the firing side, we used to charge a flat rate per kiln shelf, but members complained it wasn't fair for smaller mugs and bowls. Now everything is weighed and billed per kilogram of dry work."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "That sounds much fairer."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Before you start working solo, you'll need to attend a short health and safety induction. We supply dust masks and safety goggles, and we keep spare aprons on hooks by the sink if you forget yours. The one strict rule is that everyone must wear closed-toe shoes — no sandals or canvas slip-ons in the glaze room."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Understood, I'll wear sturdy trainers or boots."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Perfect. On weekday evenings, the studio opens at 6.00. We ask everyone to start washing down their wheel around 8.45, because the evening session finishes promptly at 9.15."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "OK, 9.15. And who should I look for when I come in for the induction this Thursday?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Ask for our senior studio technician, Mr Bramwell. That's B, R, A, M, W, E, double L. He'll get you set up with your swipe card and show you where the clay bins are."
+     },
+     {
+      "sp": "Owen",
+      "v": "m1",
+      "text": "Brilliant. Thanks very much for your help, Hannah."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Redbrook Pottery Studio — Membership Enquiry",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Applicant name: Owen ________",
+        "answer": [
+         "Pembrook"
+        ],
+        "explain": "Owen spells his surname out clearly: 'P, E, M, B, R, double O, K'."
+       },
+       {
+        "n": 2,
+        "q": "Address: 24 ________ Crescent",
+        "answer": [
+         "Hawthorn"
+        ],
+        "explain": "He gives the street name and spells it: 'H, A, W, T, H, O, R, N'."
+       },
+       {
+        "n": 3,
+        "q": "Main clay type used: ________",
+        "answer": [
+         "stoneware"
+        ],
+        "explain": "'These days I work exclusively with stoneware.' Earthenware was in the past at college, and porcelain was only a brief experiment."
+       },
+       {
+        "n": 4,
+        "q": "Evening wheel-room slot chosen: ________",
+        "answer": [
+         "Thursday"
+        ],
+        "explain": "Tuesday is full and Wednesday clashes with his late shift, so Owen chooses Thursday evening."
+       },
+       {
+        "n": 5,
+        "q": "Monthly membership fee: £________",
+        "answer": [
+         "68"
+        ],
+        "explain": "He selects 'standard evening and weekend access' at £68. £55 is daytime off-peak and £82 is the unlimited-firing tier he rejects."
+       },
+       {
+        "n": 6,
+        "q": "Storage option reserved: ________",
+        "answer": [
+         "locker"
+        ],
+        "explain": "'a locker is plenty for my toolkit. I'll take one of those.' Half-shelves are waitlisted and full shelves are larger than he needs."
+       },
+       {
+        "n": 7,
+        "q": "Kiln firing fees are calculated per ________",
+        "answer": [
+         "kilogram"
+        ],
+        "explain": "'Now everything is weighed and billed per kilogram of dry work.' The studio previously charged per shelf."
+       },
+       {
+        "n": 8,
+        "q": "Compulsory item for safety induction: closed-toe ________",
+        "answer": [
+         "shoes"
+        ],
+        "explain": "'The one strict rule is that everyone must wear closed-toe shoes.' Masks, goggles and spare aprons are provided."
+       },
+       {
+        "n": 9,
+        "q": "Weekday evening session finishes at: ________ p.m.",
+        "answer": [
+         "9.15"
+        ],
+        "explain": "'the evening session finishes promptly at 9.15.' 6.00 is opening time and 8.45 is when washing down begins."
+       },
+       {
+        "n": 10,
+        "q": "Studio technician to ask for on arrival: Mr ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "Hannah spells the technician's surname: 'B, R, A, M, W, E, double L'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Pennine Dark-Sky Observatory Briefing",
+    "context": "A visitor operations officer welcomes new weekend volunteers to a dark-sky observatory park.",
+    "script": [
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Good evening, everyone, and welcome to the Pennine Dark-Sky Observatory Park. My name is Gareth, and I coordinate weekend visitor operations. Before we hand out your badges and high-visibility vests, I'd like to run through a little background, a few essential rules, and the current status of the five main areas you'll be patrolling."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "First, people often wonder why the founders built an observatory up on this particular ridge back in the 1970s. Visitors assume it's the highest peak in the county, though in fact it's only the third tallest. Nor was access easy — there wasn't even a paved road up here until a decade later. What actually sold the astronomers on the spot was the local microclimate. A natural temperature inversion regularly traps low cloud down in the surrounding valleys, leaving this ridge completely clear, and we're far enough inland to stay free of coastal fog."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "As many of you know, our main dome just reopened following a major refurbishment. The engineers preserved the original 1974 cast-iron mount, simply restoring its drive gears, and I'm relieved to say the whole project finished just inside the council's budget cap. Unfortunately, we didn't hit our March launch date — it stayed closed until late June because the curved insulated glazing had to be re-fabricated twice before it fitted properly."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Now, a couple of practical points for your evening shifts. Once the sun drops below the horizon, the single strictest rule you'll need to enforce is lighting. Visitors are welcome to carry phones in flight mode as long as screens stay tucked away, and non-flash tripod photography is permitted down in the lower meadow. What we cannot tolerate on any outdoor path is white torchlight — even a brief flash destroys adapted night vision for up to half an hour. Please hand out spare dim red torches if anyone arrives without one."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Also, dress for winter even in August. Heavy rain drains quickly thanks to our upgraded trenches, so flooding in the car park isn't an issue, and the shuttle bus only cancels when there's black ice in mid-winter — high winds rarely stop it. What really catches people out is the sudden plunge in air temperature after ten o'clock. Standing still on exposed concrete viewing pads pulls heat straight out of your soles, so properly insulated footwear is genuinely essential."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Before we look at the map, note one change to this summer's education programme. University research teams continue to use the site free of charge as they always have, and daytime solar-viewing sessions are still suspended while we wait for replacement filters. Instead, our evening talks this summer will spend far less time tracing traditional constellations and focus primarily on light-pollution ecology — how artificial night lighting disrupts nocturnal insects and migrating birds."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Right, let's quickly go through the five visitor zones so you know where to direct people tonight. Notice on your map that the South Dome is marked off-limits — that one is reserved exclusively for professional researchers. Also, our hands-on exhibits for younger children have been moved indoors to the new Learning Hall behind reception."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Starting at the North Terrace: this is our fully paved, step-free lookout. We've recently installed three pairs of height-adjustable mounted binoculars specifically designed for wheelchair users, so do point visitors with mobility needs up there."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Just below it stands the Old Caretaker's Cottage. Volunteers used to use it as a break room, and some outdated signs still say 'staff only'. In fact, it's now open to the public as a small heritage gallery displaying archived photographic glass plates captured on this ridge throughout the 1970s and 80s."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Across the clearing is the Timber Cabin. Children's craft sessions used to be held there before the Learning Hall opened, so parents occasionally ask. Tonight it serves as our late-night refreshment point, selling hot soup, coffee and herbal tea until one in the morning, with heated benches inside for anyone needing a break from the cold."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Up on the eastern slope is the East Annex, which houses our spectrograph and secondary reflector. The public are welcome to look inside — it isn't restricted to university staff — but you must limit entry to six people at any one time. The optics sit on a suspended wooden floor, and larger groups cause enough vibration to blur the calibration."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Finally, the West Turret. You'll notice orange fencing around the base. Its steel shutter tracks warped badly during January's gales, so it is temporarily closed while contractors carry out structural repairs — we don't expect it back in service until the autumn. Right, let's grab our red torches and head outside."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "According to Gareth, the ridge was originally selected for the observatory because it",
+        "options": [
+         "already had a paved access road.",
+         "was the highest peak in the county.",
+         "often remained above valley clouds and inland of fog."
+        ],
+        "answer": "C",
+        "explain": "Gareth explains that a natural temperature inversion traps cloud in the valleys while keeping the ridge clear, and it is 'far enough inland to stay free of coastal fog'. The road came a decade later, and it is only the third tallest peak."
+       },
+       {
+        "n": 12,
+        "q": "What does Gareth say about the refurbishment of the main dome?",
+        "options": [
+         "It finished later than planned because of glazing problems.",
+         "It ran substantially over the allocated budget.",
+         "It replaced the original 1974 cast-iron mount."
+        ],
+        "answer": "A",
+        "explain": "It missed the March target and stayed closed until late June because 'curved insulated glazing had to be re-fabricated twice'. It finished inside budget, and engineers kept the 1974 mount."
+       },
+       {
+        "n": 13,
+        "q": "Which rule must volunteers enforce most strictly after sunset?",
+        "options": [
+         "Mobile phones must be powered off entirely.",
+         "Only dim red torches may be used on outdoor paths.",
+         "All tripod photography is banned across the park."
+        ],
+        "answer": "B",
+        "explain": "'What we cannot tolerate on any outdoor path is white torchlight' — visitors must use dim red torches. Phones in flight mode and non-flash tripod photography in the meadow are allowed."
+       },
+       {
+        "n": 14,
+        "q": "What weather hazard does Gareth emphasize most for evening shifts?",
+        "options": [
+         "Rapid temperature drops that make insulated footwear necessary.",
+         "High winds that frequently cancel the shuttle bus.",
+         "Flooding in the lower car park after heavy rain."
+        ],
+        "answer": "A",
+        "explain": "Standing on concrete pads after a 'sudden plunge in air temperature' pulls heat through shoes, so insulated footwear is essential. Drainage prevents flooding, and ice rather than wind cancels the bus."
+       },
+       {
+        "n": 15,
+        "q": "How does this summer's education programme differ from previous years?",
+        "options": [
+         "It adds daily solar-viewing workshops for visitors.",
+         "It waives entry charges for university research groups.",
+         "It concentrates more on light-pollution ecology than constellations."
+        ],
+        "answer": "C",
+        "explain": "Evening talks will 'spend far less time tracing traditional constellations and focus primarily on light-pollution ecology'. Solar viewing is suspended, and researchers have always visited free of charge."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What is the main feature or current restriction at each of the following areas of the park? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "reserved exclusively for professional researchers"
+       },
+       {
+        "key": "B",
+        "text": "temporarily closed for structural maintenance"
+       },
+       {
+        "key": "C",
+        "text": "houses interactive displays for younger visitors"
+       },
+       {
+        "key": "D",
+        "text": "offers hot drinks and sheltered seating late at night"
+       },
+       {
+        "key": "E",
+        "text": "provides mounted binoculars for wheelchair users"
+       },
+       {
+        "key": "F",
+        "text": "restricts group numbers to reduce floor vibration"
+       },
+       {
+        "key": "G",
+        "text": "displays archived photographic glass plates"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "North Terrace",
+        "answer": "E",
+        "explain": "'height-adjustable mounted binoculars specifically designed for wheelchair users'."
+       },
+       {
+        "n": 17,
+        "q": "Old Caretaker's Cottage",
+        "answer": "G",
+        "explain": "'now open to the public as a small heritage gallery displaying archived photographic glass plates'."
+       },
+       {
+        "n": 18,
+        "q": "Timber Cabin",
+        "answer": "D",
+        "explain": "'sells hot soup, coffee and herbal tea until one in the morning, with heated benches inside'. Children's activities moved to the Learning Hall."
+       },
+       {
+        "n": 19,
+        "q": "East Annex",
+        "answer": "F",
+        "explain": "'limit entry to six people at any one time… larger groups cause enough vibration to blur the calibration'."
+       },
+       {
+        "n": 20,
+        "q": "West Turret",
+        "answer": "B",
+        "explain": "'shutter tracks warped badly during January's gales, so it is temporarily closed while contractors carry out structural repairs'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Seminar Planning: Whistled Languages",
+    "context": "Two final-year linguistics students, Tamsin and Ravi, plan their joint seminar presentation on whistled speech systems.",
+    "script": [
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Thanks for meeting up, Ravi. Our seminar slot on whistled languages is next Wednesday, so we'd better finalise both the content and the slide order today."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Definitely. Honestly, reading those field studies completely overturned what I assumed about whistled speech. I used to think it was just a code of pre-set warning calls, when in fact speakers carry on full, spontaneous conversations using the exact same grammar and vocabulary as the spoken language."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Right, I knew that part from last semester's lecture. What actually caught me off guard was the neuroimaging paper — the one showing that fluent whistlers process those whistles predominantly in the language areas of the left hemisphere, rather than musical processing regions."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Yes, that amazed me too! And the other huge surprise for me was the acoustics of non-tonal systems like Spanish Silbo Gomero. In tonal languages, pitch tracks lexical tone directly — obvious enough — but in non-tonal languages, whistlers have to encode vowel quality by shifting pitch to mirror tongue position and formant contours."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Exactly — it's far cleverer than I'd realised. Shame about the revitalisation data, though. I'd hoped younger generations were picking it up quickly again, yet nearly every study reports falling fluency despite school classes."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Sad, isn't it? Now, about our case studies. We agreed to compare Silbo Gomero in the Canary Islands with Mazateco in Mexico. Did we definitely drop Turkish Kuş Dili? The recordings on the archive website were super clear."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Yes, remember Dr Okafor encourages cross-regional comparisons, so it wasn't a syllabus issue. It's simply that Maya and Leo confirmed in Tuesday's tutorial that they're presenting an in-depth analysis of Kuş Dili, and we don't want two talks repeating the same valley community."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Fair enough. Let's make sure we critique the 2018 comprehension experiment properly, too. They actually did a good job recruiting over sixty villagers, and they ran the tests across a real 400-metre gorge rather than inside a soundproof booth."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "True, although that wind noise must have been tricky. What bothered you most about their design?"
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "The prompt selection. All the listeners had already seen and practised the exact phrases before the outdoor trial began. So when they scored nearly 90 per cent accuracy, part of that was just anticipation and familiarity rather than pure acoustic decoding."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "That's a really sharp point to raise. Then we should touch on why whistled traditions have declined so steeply over the last forty years. A lot of popular articles blame mobile phones as the single main culprit since 2000."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Wait — aren't phones the primary cause? Once you can call your neighbour instead of whistling across a ravine, why maintain the skill? Mind you, I did wonder whether WhatsApp voice notes might actually be keeping it alive."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "In the studies I read, voice notes are mostly nostalgic novelties swapped among cultural activists, not fluent youth chat. And on the decline itself, phones definitely accelerated the shift, because they removed the last daily practical need. Still, sociolinguists point out that young people leaving for coastal cities and mechanised farming had already broken intergenerational transmission decades before mobiles arrived."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Good catch — I'll phrase that carefully so it doesn't sound overly deterministic. Now, how should we demonstrate pitch mapping live during our talk? I briefly thought about getting everyone to whistle a greeting, but half the room can't whistle loudly and it would just turn chaotic."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Agreed. Passing round printed transcripts of valley conversations won't work either, because words on paper strip away the exact acoustic shift we want them to hear. What if we play a short spoken sentence directly alongside its whistled spectrogram, so they can hear and see the contour match in real time?"
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "That will be way clearer. OK, let's check our four draft sections and tighten them up — we only get ten minutes total."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "First, the historical overview of Canary Islands heritage legislation — the old bans and the 2009 protection decree. Right now it eats up ninety seconds."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Honestly, it feels tangential to our core linguistic argument. Let's cut that section entirely so we stay safely inside the ten-minute mark."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Done. Next is the comparison of tonal versus non-tonal systems. At the moment we've buried it near the end after critiquing the experiments."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "That makes no sense logically. People need that framework before they can appreciate the experimental flaws. Let's move it much earlier, right after the introduction."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Great. Third is the brain-imaging findings. I don't think we need to shorten it or swap it for another paper — the 2021 study is still our strongest evidence — but it's full of dense neuroanatomy labels like inferior frontal gyrus."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Right, half our seminar group are sociolinguistics majors. Let's rewrite those phrases to simplify the technical terminology so everyone follows."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "And finally, our evaluation of current school revitalisation efforts. Wait — I jotted down two conflicting enrolment figures yesterday, one from a 2019 UNESCO brief and another from a regional ministry report. I think I misread a footnote."
+     },
+     {
+      "sp": "Ravi",
+      "v": "m1",
+      "text": "Better not guess. Let's double-check both citations and publication dates before we upload the slides on Friday."
+     },
+     {
+      "sp": "Tamsin",
+      "v": "f2",
+      "text": "Sounds like a solid plan. I'll pull the spectrogram audio clips tonight."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO findings surprised the students most when reading the field studies?",
+        "options": [
+         "Whistled forms share no grammatical structure with spoken languages.",
+         "Fluent whistlers process whistled words mainly in language areas of the brain.",
+         "Whistled speech is restricted to a small set of fixed warning calls.",
+         "Younger speakers are reviving whistled languages faster than expected.",
+         "Non-tonal whistled systems encode vowel quality using pitch shifts."
+        ],
+        "answer": [
+         "B",
+         "E"
+        ],
+        "explain": "Tamsin says the neuroimaging finding that whistles activate 'language areas of the left hemisphere' caught her off guard (B), and Ravi was hugely surprised that in non-tonal systems 'whistlers have to encode vowel quality by shifting pitch' (E). Whistled forms keep full grammar (A false), carry spontaneous conversation (C false), and continue to decline (D false)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students decide NOT to include Turkish Kuş Dili as a case study?",
+        "options": [
+         "The available archive recordings were of poor quality.",
+         "Another group in their seminar was already covering it.",
+         "Their lecturer wanted them to focus solely on Europe."
+        ],
+        "answer": "B",
+        "explain": "Tamsin notes that 'Maya and Leo confirmed… they're presenting an in-depth analysis of Kuş Dili'. Recordings were clear, and Dr Okafor encourages cross-regional comparisons."
+       },
+       {
+        "n": 24,
+        "q": "What methodological flaw does Ravi identify in the 2018 comprehension experiment?",
+        "options": [
+         "Fewer than ten villagers were tested.",
+         "Testing occurred indoors rather than across a gorge.",
+         "Listeners were already familiar with the test phrases beforehand."
+        ],
+        "answer": "C",
+        "explain": "'All the listeners had already seen and practised the exact phrases before the outdoor trial began', inflating accuracy. Over sixty villagers took part across a real 400-metre gorge."
+       },
+       {
+        "n": 25,
+        "q": "What is Tamsin's view on mobile phones and the decline of whistled speech?",
+        "options": [
+         "They sped up a decline already triggered by migration and farming changes.",
+         "They are the single root cause of transmission loss since 2000.",
+         "They have effectively preserved daily fluency through voice-note apps."
+        ],
+        "answer": "A",
+        "explain": "Tamsin explains that phones 'accelerated the shift', while out-migration to coastal cities and mechanised farming had broken transmission decades earlier. Voice notes are mostly nostalgic novelties."
+       },
+       {
+        "n": 26,
+        "q": "How do the students decide to illustrate pitch mapping during their presentation?",
+        "options": [
+         "By inviting the seminar group to whistle a short greeting.",
+         "By playing a spoken sentence alongside its whistled spectrogram.",
+         "By distributing printed transcripts of valley conversations."
+        ],
+        "answer": "B",
+        "explain": "Tamsin proposes playing 'a short spoken sentence directly alongside its whistled spectrogram', which Ravi approves. Group whistling would be chaotic and paper transcripts lose acoustic contours."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What action do Tamsin and Ravi decide to take for each section of their presentation? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "tighten the wording to remove repetition"
+       },
+       {
+        "key": "B",
+        "text": "double-check the source citations before Friday"
+       },
+       {
+        "key": "C",
+        "text": "move it earlier in the slide sequence"
+       },
+       {
+        "key": "D",
+        "text": "swap the case study for a newer paper"
+       },
+       {
+        "key": "E",
+        "text": "simplify the technical acoustic terminology"
+       },
+       {
+        "key": "F",
+        "text": "cut it entirely to stay within the time limit"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Historical overview of Canary Islands legislation",
+        "answer": "F",
+        "explain": "'Let's cut that section entirely so we stay safely inside the ten-minute mark.'"
+       },
+       {
+        "n": 28,
+        "q": "Comparison of tonal vs. non-tonal systems",
+        "answer": "C",
+        "explain": "'Let's move it much earlier, right after the introduction.'"
+       },
+       {
+        "n": 29,
+        "q": "Brain-imaging findings section",
+        "answer": "E",
+        "explain": "'Let's rewrite those phrases to simplify the technical terminology so everyone follows.' They explicitly decide not to swap the paper."
+       },
+       {
+        "n": 30,
+        "q": "Evaluation of current school revitalisation efforts",
+        "answer": "B",
+        "explain": "'Let's double-check both citations and publication dates before we upload the slides on Friday.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Subsea Telegraph Cables",
+    "context": "A lecture on the nineteenth-century engineering breakthroughs behind underwater telegraph cables and their modern parallels.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning. In an era of satellites and cloud computing, most people assume international communication flies overhead through space. In reality, virtually all global internet traffic still rides along the seabed. Today I want to trace how nineteenth-century engineers first solved the immense technical puzzle of laying telegraph cables beneath the oceans, and see how several of those challenges persist right now."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The very first attempt to link Britain and mainland Europe came in August 1850, when a thin copper line coated in insulating material was spooled from Dover across the English Channel to France. Astonishingly, it actually carried faint Morse messages on the first evening. Yet it lasted barely a single day. Before morning, a French fisherman hauled part of it aboard his boat, apparently mistaking the strange cord for an unusual strand of seaweed, and sliced straight through it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Within a year, engineers replaced that fragile prototype with a heavily armoured cable wrapped in iron wire — and at its core was a remarkable insulating material called gutta-percha. Ordinary rubber broke down quickly in freezing brine, so manufacturers turned to gutta-percha, a flexible resin harvested from tropical trees in Southeast Asia. Unlike synthetic coatings of the era, it actually grew firmer and more watertight under the crushing pressure of the deep ocean."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Encouraged by success across the Channel, financiers soon aimed across the Atlantic. The first transatlantic line was finally completed in August 1858, prompting wild celebrations in both London and New York. However, operators immediately ran into bizarre distortion: crisp electric pulses entered one end of the cable and emerged at the other as slow, smeared waves. The project's chief electrician, Wildman Whitehouse, wrongly assumed the slowdown stemmed from high electrical resistance inside the copper wire. His fatal remedy was to crank up the voltage to unprecedented levels — frying the delicate insulation within days."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Ironically, a Scottish physicist named William Thomson had already worked out the true cause — an electrical effect known as capacitance, where the surrounding seawater acted like part of a giant battery, slowing each signal down. Rather than blasting stronger currents down the wire, Thomson urged engineers to lower the voltage and detect far fainter pulses instead. To achieve that, he attached a minuscule mirror to a suspended magnetic needle, so a reflected beam of light magnified every tiny twitch across a darkened wall. Sadly, Whitehouse ignored him until too late. The celebrated 1858 cable limped along for barely three weeks before falling permanently silent."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "It took another eight years — and Thomson's leadership — to succeed permanently. When planning the expeditions of 1865 and 1866, surveyors meticulously mapped the seabed across the North Atlantic to stay on the soft, flat Telegraphic Plateau and avoid sharp underwater ridges capable of snapping or abrading the outer armour. Even more impressively, no ordinary vessel could carry an entire ocean's worth of heavier, redesigned cable at once. Organisers therefore chartered the steamship Great Eastern — the largest iron ship ever built — stripping out its passenger cabins to install three colossal, water-filled tanks. Coiling the cable inside chilled water prevented it from kinking and stopped the gutta-percha from softening in summer heat. In July 1866, the ship finally landed a fully working line that remained in service for decades."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Now fast-forward to the twenty-first century. Today's transoceanic links no longer rely on copper cores sending electrical pulses; instead, they transmit pulses of laser light through hair-thin strands of ultra-pure glass. Remarkably, though, the seabed remains an unforgiving environment. Newspaper headlines often dramatise dramatic footage of shark bites chewing through the outer sheathing of modern lines. While sharks do occasionally investigate faint electromagnetic fields, industry records show that commercial fishing — particularly bottom-trawling nets and dragging anchors — accounts for the vast majority of modern outages."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "And repairing a broken cable remains a surprisingly physical craft. Near the coastline, where water is relatively shallow, technicians can simply send down divers to inspect and secure a damaged section. Yet once a fault lies several kilometres beneath the waves — far beyond human reach — specialist repair ships must deploy unmanned submersible vehicles to locate the severed ends, slice them free, and hoist them up to the deck for meticulous splicing. That blend of nineteenth-century seamanship and cutting-edge optics still underpins almost every digital conversation we have today."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Transoceanic telegraph cables: nineteenth-century challenges and legacies",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "The 1850 English Channel cable failed after a single day when it was cut by a ________.",
+        "answer": [
+         "fisherman"
+        ],
+        "explain": "'a French fisherman hauled part of it aboard his boat… and sliced straight through it'."
+       },
+       {
+        "n": 32,
+        "q": "Engineers used gutta-percha, a flexible ________ from tropical trees, because rubber degraded in cold seawater.",
+        "answer": [
+         "resin"
+        ],
+        "explain": "'gutta-percha, a flexible resin harvested from tropical trees in Southeast Asia'."
+       },
+       {
+        "n": 33,
+        "q": "In 1858, Wildman Whitehouse wrongly blamed signal distortion on electrical ________ and increased the voltage.",
+        "answer": [
+         "resistance"
+        ],
+        "explain": "'wrongly assumed the slowdown stemmed from high electrical resistance inside the copper wire'."
+       },
+       {
+        "n": 34,
+        "q": "William Thomson detected faint currents by attaching a tiny ________ to a suspended magnetic needle.",
+        "answer": [
+         "mirror"
+        ],
+        "explain": "'he attached a minuscule mirror to a suspended magnetic needle, so a reflected beam of light magnified every tiny twitch'."
+       },
+       {
+        "n": 35,
+        "q": "The original 1858 transatlantic line operated for only three ________ before failing completely.",
+        "answer": [
+         "weeks"
+        ],
+        "explain": "'The celebrated 1858 cable limped along for barely three weeks before falling permanently silent.'"
+       },
+       {
+        "n": 36,
+        "q": "To prevent kinking and overheating, the 1866 ship stored the cable inside large water-filled ________.",
+        "answer": [
+         "tanks"
+        ],
+        "explain": "'stripping out its passenger cabins to install three colossal, water-filled tanks'."
+       },
+       {
+        "n": 37,
+        "q": "Surveyors mapped the seabed to avoid steep underwater ________ that might damage the outer armour.",
+        "answer": [
+         "ridges"
+        ],
+        "explain": "'avoid sharp underwater ridges capable of snapping or abrading the outer armour'."
+       },
+       {
+        "n": 38,
+        "q": "Modern cables carry laser pulses through hair-thin ________ of ultra-pure glass.",
+        "answer": [
+         "strands"
+        ],
+        "explain": "'they transmit pulses of laser light through hair-thin strands of ultra-pure glass'."
+       },
+       {
+        "n": 39,
+        "q": "Although media reports highlight ________ bites, commercial fishing causes most cable faults today.",
+        "answer": [
+         "shark"
+        ],
+        "explain": "'Newspaper headlines often dramatise dramatic footage of shark bites… commercial fishing… accounts for the vast majority of modern outages.'"
+       },
+       {
+        "n": 40,
+        "q": "Automated submersibles are needed for deep-sea repairs beyond the reach of human ________.",
+        "answer": [
+         "divers"
+        ],
+        "explain": "Shallow repairs can use 'divers', whereas faults several kilometres deep are beyond human reach and require unmanned submersibles."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
