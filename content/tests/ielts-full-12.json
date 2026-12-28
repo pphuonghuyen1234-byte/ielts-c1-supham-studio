@@ -1,0 +1,1478 @@
+{
+ "id": "ielts-full-12",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 12",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Harbour Kayaking Club Membership",
+    "context": "A man phones a coastal kayaking club to ask about joining as a new member.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good morning, Bayview Kayaking Club, Claire speaking. How can I help you today?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Hello. I've just moved to the area and I'd like to sign up for a beginner membership."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Welcome to Bayview! I can take your details over the phone now. Could I start with your full name?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Sure, it's Daniel Marshfield."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Yes, it's M, A, R, S, H, F, I, E, L, D. Marshfield."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thank you. And what's your email address? We send all safety updates by email."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "It's daniel.marshfield@crestmail.com. That's crestmail, C, R, E, S, T, mail."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Got that. Now, a contact phone number?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "My mobile is 07842 913605."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "07842 913605, lovely. Have you done any kayaking before?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "I tried canoeing once on a lake, but never sea kayaking, so I'm definitely a beginner."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "No problem at all. Everyone starts with a two-hour induction session. We have an afternoon slot on Friday, or a morning slot on Saturday."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "I work on Fridays, so Saturday morning would be much better for me."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Great, let's put you down for Saturday the nineteenth of April. The session starts at nine thirty."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Nineteenth of April, nine thirty. How much is the membership?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "The full adult rate is £140 a year, which includes equipment hire. However, if you join for the summer season only, it's £90. Or you can pay £35 just for the induction first and decide afterwards."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "I think I'll go for the summer season membership at £90, so I can get out on the water regularly."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good choice. We provide the kayak, paddle and buoyancy aid. You just need to wear old trainers and bring a towel for afterwards."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Do I need a wetsuit?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "We lend those out for free until June, so no need to buy one yet. Just bring the towel."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "That's great. Where exactly do we meet?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Come to the boathouse beside the lighthouse — not the main ferry pier, which gets very busy. There's a small blue gate next to the slipway."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Beside the lighthouse. Got it. Also, could I leave my bike somewhere safe while I'm out on the water?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Yes, there's a covered rack inside the courtyard behind the boathouse, and you can use a locker in the changing room for your keys and phone."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Sounds ideal. One last thing — do you need an emergency contact?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Yes, please. A name and relationship will do for now, and you can add their number on the day."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Okay, put down my sister, Hannah Marshfield."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thank you, Daniel. We look forward to seeing you on Saturday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Bayview Kayaking Club — New Member Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Daniel ________",
+        "answer": [
+         "Marshfield"
+        ],
+        "explain": "Daniel spells his surname: M-A-R-S-H-F-I-E-L-D."
+       },
+       {
+        "n": 2,
+        "q": "Email: daniel.marshfield@________.com",
+        "answer": [
+         "crestmail"
+        ],
+        "explain": "He spells out the domain name: C-R-E-S-T-mail."
+       },
+       {
+        "n": 3,
+        "q": "Mobile phone: ________",
+        "answer": [
+         "07842 913605",
+         "07842913605"
+        ],
+        "explain": "He gives the number 07842 913605 and the receptionist repeats it."
+       },
+       {
+        "n": 4,
+        "q": "Induction day: ________ morning",
+        "answer": [
+         "Saturday"
+        ],
+        "explain": "Friday afternoon does not suit him because he works on Fridays, so he chooses Saturday morning."
+       },
+       {
+        "n": 5,
+        "q": "Induction date: 19th ________",
+        "answer": [
+         "April"
+        ],
+        "explain": "The receptionist books him for 'Saturday the nineteenth of April'."
+       },
+       {
+        "n": 6,
+        "q": "Chosen option: summer season membership (£________)",
+        "answer": [
+         "90"
+        ],
+        "explain": "£140 is the full adult annual rate and £35 is for the induction alone; he chooses the £90 summer season membership."
+       },
+       {
+        "n": 7,
+        "q": "Item to bring: old trainers and a ________",
+        "answer": [
+         "towel"
+        ],
+        "explain": "Wetsuits are lent out for free; members only need old trainers and a towel."
+       },
+       {
+        "n": 8,
+        "q": "Meeting point: boathouse beside the ________",
+        "answer": [
+         "lighthouse"
+        ],
+        "explain": "The main ferry pier is mentioned as a distractor; the boathouse is beside the lighthouse."
+       },
+       {
+        "n": 9,
+        "q": "Valuables: store keys and phone in a ________",
+        "answer": [
+         "locker"
+        ],
+        "explain": "The courtyard rack is for bikes, while a locker in the changing room is for keys and phones."
+       },
+       {
+        "n": 10,
+        "q": "Emergency contact: Hannah (________)",
+        "answer": [
+         "sister"
+        ],
+        "explain": "Daniel gives the name of his sister, Hannah Marshfield."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Silverton Clock and Watch Museum",
+    "context": "A museum curator gives an introductory talk to a group of visitors at the Silverton Clock and Watch Museum.",
+    "script": [
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "Good afternoon everyone, and welcome to the Silverton Clock and Watch Museum. Before you explore the galleries, let me give you a quick overview of the building and what to look out for."
+     },
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "People often assume this red-brick building used to be a railway station because of the big clock tower outside, or perhaps a town hall. In fact, it was built in 1892 as a wool warehouse, and the tower was added twenty years later when a local clockmaker bought the site."
+     },
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "Last year we completed a major renovation. Rather than putting up more glass barriers, we decided to rearrange the lighting and install audio guides in six languages, because visitors told us the old information panels were too small to read comfortably."
+     },
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "If you're visiting with children, do pick up a discovery trail sheet at the front desk. Unlike some museums where kids just count objects, ours asks them to sketch clock hands and solve simple time puzzles. And please note that while photographs without flash are fine, we ask everyone not to touch the wooden cases, even the modern replicas."
+     },
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "One highlight you shouldn't miss is the hourly chime in the central courtyard. Most visitors gather there at noon, when it gets quite crowded, but the mechanism actually plays its longest tune at three o'clock, so that's the best time to hear it."
+     },
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "Now, let me point out where the main rooms are on your floor plan. Straight ahead in the North Hall, we have our collection of marine chronometers — accurate clocks once used by sailors to find their position at sea. Just to the left, the West Gallery houses our nineteenth-century pocket watches, including a gold one that belonged to a famous Arctic explorer."
+     },
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "Upstairs on the mezzanine, there's an interactive workshop where you can see how pendulums and gears work by turning handles yourself. Right next to it is the Restoration Room, where our technicians repair damaged clocks behind a large glass window — you can watch them work on Tuesdays and Thursdays."
+     },
+     {
+      "sp": "Curator",
+      "v": "f2",
+      "text": "If you want a break, the Courtyard Café serves hot drinks and pastries, though we don't sell full hot meals. Finally, don't forget the Garden Pavilion out the back, which currently hosts a temporary display of sundials from across Europe."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What was the museum building originally used for?",
+        "options": [
+         "a railway station",
+         "a wool warehouse",
+         "a town hall"
+        ],
+        "answer": "B",
+        "explain": "The curator says it was built in 1892 as a wool warehouse; the other two are wrong assumptions visitors make."
+       },
+       {
+        "n": 12,
+        "q": "Why did the museum add audio guides during last year's renovation?",
+        "options": [
+         "The written labels had been hard to read.",
+         "Glass barriers blocked visitors' views.",
+         "More overseas tourists were visiting."
+        ],
+        "answer": "A",
+        "explain": "'visitors told us the old information panels were too small to read comfortably'."
+       },
+       {
+        "n": 13,
+        "q": "Visitors are asked NOT to",
+        "options": [
+         "take photographs of the exhibits.",
+         "let children complete trail sheets.",
+         "touch the wooden cases."
+        ],
+        "answer": "C",
+        "explain": "Photography without flash is allowed and trail sheets are encouraged, but visitors must not touch the wooden cases."
+       },
+       {
+        "n": 14,
+        "q": "When does the courtyard clock play its longest tune?",
+        "options": [
+         "at midday",
+         "at 3 p.m.",
+         "every hour on the hour"
+        ],
+        "answer": "B",
+        "explain": "Many visitors gather at noon, 'but the mechanism actually plays its longest tune at three o'clock'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What can visitors find in each area of the museum? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "European sundials"
+       },
+       {
+        "key": "B",
+        "text": "light refreshments"
+       },
+       {
+        "key": "C",
+        "text": "clocks used on ships"
+       },
+       {
+        "key": "D",
+        "text": "hands-on mechanical models"
+       },
+       {
+        "key": "E",
+        "text": "live clock repairs"
+       },
+       {
+        "key": "F",
+        "text": "antique pocket watches"
+       },
+       {
+        "key": "G",
+        "text": "a gift shop"
+       },
+       {
+        "key": "H",
+        "text": "a lecture theatre"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "North Hall",
+        "answer": "C",
+        "explain": "Houses marine chronometers — 'accurate clocks once used by sailors'."
+       },
+       {
+        "n": 16,
+        "q": "West Gallery",
+        "answer": "F",
+        "explain": "'houses our nineteenth-century pocket watches'."
+       },
+       {
+        "n": 17,
+        "q": "Mezzanine workshop",
+        "answer": "D",
+        "explain": "Visitors can see how pendulums and gears work 'by turning handles yourself'."
+       },
+       {
+        "n": 18,
+        "q": "Restoration Room",
+        "answer": "E",
+        "explain": "Technicians 'repair damaged clocks behind a large glass window'."
+       },
+       {
+        "n": 19,
+        "q": "Courtyard Café",
+        "answer": "B",
+        "explain": "Serves 'hot drinks and pastries', not full meals."
+       },
+       {
+        "n": 20,
+        "q": "Garden Pavilion",
+        "answer": "A",
+        "explain": "Hosts a temporary display of 'sundials from across Europe'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Campus Food Waste Audit",
+    "context": "Two university students, Priya and Sam, discuss their campus food waste project with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Priya and Sam. How are you getting on with the food waste audit in the university dining halls?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Pretty well overall, though setting it up took longer than we expected. Weighing the leftover food every evening was surprisingly manageable because the kitchen staff were super helpful."
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "The tricky part was getting permission to look at the kitchen ordering records. That took three weeks of emails. And when we ran our short lunchtime survey, hardly any students stopped to answer it — everyone was in a rush between lectures."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Did your scales give you reliable measurements?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Yes, the equipment worked fine, and the dining hall manager gave us plenty of space to sort the trays."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good. What made you pick this topic in the first place?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Dr Lee mentioned it in a lecture, and it's true there's a big sustainability campaign on campus, but really we chose it because we both worked in cafés last summer and were shocked by how much edible food got thrown away."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Personal experience is always a strong starting point. What did your data show?"
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "Well, we expected side salads and bread to be wasted most, and bread was high, as we'd guessed. What surprised us most was that hot main dishes were left uneaten almost as often, especially on Wednesdays."
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Right, and we noticed far more waste at dinner than at lunch, though we'd actually predicted that."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Interesting. For the next stage, you could visit another college to compare menus, or extend the weighing for another month, though I think you'd run out of time before your deadline. Instead, I'd like you to shadow two kitchen shifts so you can observe how portion sizes are served."
+     },
+     {
+      "sp": "Priya",
+      "v": "f1",
+      "text": "That would explain a lot. How should we split the remaining tasks, Sam?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Well, you're much better with statistical software, so could you run the numbers? I'll draft the recommendations for the catering team. We can decide who edits the final slides next week."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Let's quickly review your draft report. Your background section is really clear and well referenced — leave that as it is. In the methodology, you forgot to include the exact times of day you weighed the bins, so add those details. For the data section, the tables are accurate, but a couple of bar charts would make the patterns much easier to follow. Finally, your discussion just repeats the numbers; try to link them back to the studies you read at the start."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO difficulties did Priya and Sam face during the project?",
+        "options": [
+         "uncooperative kitchen staff",
+         "slow access to kitchen ordering records",
+         "faulty weighing equipment",
+         "low student participation in their survey",
+         "lack of space in the dining hall"
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Getting permission for kitchen ordering records took three weeks, and students were too busy to answer the lunchtime survey. Kitchen staff, equipment, and space were all fine."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students decide to study food waste?",
+        "options": [
+         "A lecturer asked them to investigate it.",
+         "The university launched a green campaign.",
+         "They had seen high waste in summer jobs."
+        ],
+        "answer": "C",
+        "explain": "Sam says they chose it because both of them worked in cafés last summer and were shocked by how much food was thrown away."
+       },
+       {
+        "n": 24,
+        "q": "What surprised the students most in their findings?",
+        "options": [
+         "how much hot main food was left behind",
+         "how much bread was thrown away",
+         "that dinner produced more waste than lunch"
+        ],
+        "answer": "A",
+        "explain": "Priya says 'What surprised us most was that hot main dishes were left uneaten almost as often'; they had predicted the bread and dinner results."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel advise the students to do next?",
+        "options": [
+         "weigh the waste for one more month",
+         "observe kitchen staff serving meals",
+         "compare results with a nearby college"
+        ],
+        "answer": "B",
+        "explain": "Dr Patel rejects the other two ideas as too time-consuming and recommends shadowing two kitchen shifts to observe portion sizes."
+       },
+       {
+        "n": 26,
+        "q": "Which task will Sam take responsibility for?",
+        "options": [
+         "editing the presentation slides",
+         "running the statistical software",
+         "writing suggestions for the catering team"
+        ],
+        "answer": "C",
+        "explain": "Priya will run the numbers, slides are undecided, and Sam will draft the recommendations for the catering team."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Patel say about each section of the draft report? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "add visual charts"
+       },
+       {
+        "key": "B",
+        "text": "connect findings to earlier research"
+       },
+       {
+        "key": "C",
+        "text": "keep it unchanged"
+       },
+       {
+        "key": "D",
+        "text": "shorten the paragraphs"
+       },
+       {
+        "key": "E",
+        "text": "include missing timing details"
+       },
+       {
+        "key": "F",
+        "text": "check the references"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Background",
+        "answer": "C",
+        "explain": "Dr Patel says it is 'really clear and well referenced — leave that as it is'."
+       },
+       {
+        "n": 28,
+        "q": "Methodology",
+        "answer": "E",
+        "explain": "They forgot to include 'the exact times of day' they weighed the bins."
+       },
+       {
+        "n": 29,
+        "q": "Data",
+        "answer": "A",
+        "explain": "Dr Patel suggests adding 'a couple of bar charts' so patterns are easier to follow."
+       },
+       {
+        "n": 30,
+        "q": "Discussion",
+        "answer": "B",
+        "explain": "He advises them to 'link them back to the studies you read at the start'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Making Packaging from Seaweed",
+    "context": "A lecturer gives a talk on using seaweed as an alternative to conventional plastic packaging.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning, everyone. Today we're looking at a fast-growing area of sustainable materials: packaging made from seaweed. Every year, millions of tonnes of single-use plastic end up in landfills and oceans, so researchers have been searching for natural materials that break down safely."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Why seaweed? First, unlike land crops such as corn or sugar cane, seaweed needs no fresh water to grow. It also grows rapidly without any chemical fertiliser, absorbing nutrients directly from the sea. And because it floats in coastal waters, it doesn't compete with food crops for farmland."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "To make a packaging film, manufacturers extract natural polymers from brown or red seaweed. One key ingredient is alginate, a substance that forms a flexible gel when mixed with calcium. By adjusting the drying process, engineers can turn this gel into thin sheets suitable for wrapping dry snacks, or even edible sachets that hold single portions of sauce."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Another big advantage comes at the end of a product's life. While many bioplastics made from corn require high temperatures in an industrial facility to break down, seaweed film can decompose in ordinary home compost within four to six weeks, leaving no microplastics behind."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Of course, seaweed packaging still faces practical hurdles. The biggest technical challenge is moisture: because seaweed naturally absorbs water, thin films can soften in humid conditions. Companies are solving this by adding thin coatings made from plant wax to keep products dry."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Price is another barrier. At present, seaweed wrappers cost more to produce than oil-based plastics, mainly because seaweed farming in Europe and North America is still relatively small in scale. In addition, the harvested seaweed must be cleaned carefully to remove sand and salt before processing, which adds labour and energy costs."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Even so, interest is rising fast. Several major food brands have tested seaweed-lined takeaway boxes and coffee pods, and governments in coastal regions see seaweed cultivation as a way to create new employment in fishing towns while improving local water quality."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Seaweed-based packaging",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Advantages of farming: does not require fresh ________ or chemical fertiliser.",
+        "answer": [
+         "water"
+        ],
+        "explain": "'seaweed needs no fresh water to grow'."
+       },
+       {
+        "n": 32,
+        "q": "Does not take up ________ needed for food crops.",
+        "answer": [
+         "farmland"
+        ],
+        "explain": "'doesn't compete with food crops for farmland'."
+       },
+       {
+        "n": 33,
+        "q": "Production: brown or red seaweed provides alginate, which forms a flexible ________.",
+        "answer": [
+         "gel"
+        ],
+        "explain": "'alginate, a substance that forms a flexible gel when mixed with calcium'."
+       },
+       {
+        "n": 34,
+        "q": "Can be made into sheets for snacks or edible sachets for ________.",
+        "answer": [
+         "sauce"
+        ],
+        "explain": "'edible sachets that hold single portions of sauce'."
+       },
+       {
+        "n": 35,
+        "q": "Disposal: breaks down in home ________ in four to six weeks.",
+        "answer": [
+         "compost"
+        ],
+        "explain": "'can decompose in ordinary home compost within four to six weeks'."
+       },
+       {
+        "n": 36,
+        "q": "Leaves behind no ________.",
+        "answer": [
+         "microplastics"
+        ],
+        "explain": "'leaving no microplastics behind'."
+       },
+       {
+        "n": 37,
+        "q": "Challenges: films can soften in ________ conditions; plant wax coatings help.",
+        "answer": [
+         "humid"
+        ],
+        "explain": "'thin films can soften in humid conditions'."
+       },
+       {
+        "n": 38,
+        "q": "Production is costly partly because local farming is small in ________.",
+        "answer": [
+         "scale"
+        ],
+        "explain": "'relatively small in scale'."
+       },
+       {
+        "n": 39,
+        "q": "Harvested seaweed has to be washed to remove ________ and salt.",
+        "answer": [
+         "sand"
+        ],
+        "explain": "'cleaned carefully to remove sand and salt'."
+       },
+       {
+        "n": 40,
+        "q": "Outlook: seaweed farming may provide ________ for coastal communities.",
+        "answer": [
+         "employment"
+        ],
+        "explain": "'create new employment in fishing towns'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The Harvest of Sea Salt in Guérande",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "On the Atlantic coast of Brittany in western France lies Guérande, a town famous not for grand cathedrals or royal palaces, but for a patchwork of shallow rectangular ponds stretching across two thousand hectares of coastal marsh. For more than a thousand years, local salt workers known as paludiers have harvested grey sea salt here using nothing more than tides, sun, wind and wooden tools. In an age of industrial mining and huge mechanical refineries, the survival of this slow, seasonal craft is remarkable."
+     },
+     {
+      "label": "",
+      "text": "The system works through gravity rather than pumps. Twice a month, at high spring tides, ocean water enters a network of narrow channels and flows into a large reservoir called a vasière. Here, heavy mud settles to the bottom. Over the next several days, the water moves slowly through a series of progressively shallower basins. As it travels, the summer sun and coastal breeze evaporate the water, steadily raising the salt concentration until it is nearly ten times saltier than the open sea."
+     },
+     {
+      "label": "",
+      "text": "The final stage takes place in small square crystallising beds called oeillets, where the brine is only a few centimetres deep. When conditions are dry and breezy, sparkling white crystals begin to form on the surface of the water. Workers skim these delicate flakes off carefully with a long-handled wooden rake called a lousse. This fine top layer, known as fleur de sel — literally 'flower of salt' — is prized by chefs around the world for its crisp texture and mild flavour. Meanwhile, heavier crystals sink to the clay floor of the basin and are raked towards the edges in small pyramids as coarse grey salt, which gets its colour from natural minerals in the clay."
+     },
+     {
+      "label": "",
+      "text": "Despite its long history, Guérande's salt industry nearly vanished in the twentieth century. Cheap industrial salt flooded supermarkets, and many young people left the marshes for steadier factory or office jobs. By the 1970s, fewer than two hundred paludiers remained, and property developers proposed draining the wetlands to build holiday apartments and a marina. A determined campaign by local workers and conservationists blocked the development and convinced the French government to protect the marshes."
+     },
+     {
+      "label": "",
+      "text": "To secure their future, the salt workers formed a cooperative in 1988, pooling their harvests so they could market Guérande salt together under a protected geographical label. Strict rules ensure that no artificial bleaching or anti-caking chemicals are added, and machines are banned from the basins themselves so the delicate clay lining is never damaged. Today, around three hundred paludiers work the marshes, and training courses attract newcomers from across France."
+     },
+     {
+      "label": "",
+      "text": "The marshes are also valued as a haven for wildlife. Migratory birds such as avocets and black-winged stilts feed on tiny brine shrimp in the warm pools, while salt-tolerant plants thrive along the muddy banks. Yet climate change poses a fresh challenge: unusually wet summers dilute the brine and cut harvests sharply, reminding workers that their craft still depends entirely on the weather."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Salt workers in Guérande have used traditional methods for over a millennium.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1 states that 'For more than a thousand years, local salt workers... have harvested grey sea salt here using nothing more than tides, sun, wind and wooden tools.'"
+       },
+       {
+        "n": 2,
+        "q": "Electric pumps are used to move seawater into the first reservoir.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 states: 'The system works through gravity rather than pumps.'"
+       },
+       {
+        "n": 3,
+        "q": "Coarse grey salt gets its colour from the clay at the bottom of the pools.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3 notes that coarse grey salt 'gets its colour from natural minerals in the clay'."
+       },
+       {
+        "n": 4,
+        "q": "Fleur de sel is sold at a lower price than coarse grey salt.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 says fleur de sel is prized by chefs, but gives no comparison of prices."
+       },
+       {
+        "n": 5,
+        "q": "In the 1970s, plans were made to replace the marshes with tourist housing and a marina.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4 states: 'property developers proposed draining the wetlands to build holiday apartments and a marina'."
+       },
+       {
+        "n": 6,
+        "q": "Machines are permitted inside the crystallising beds during busy harvests.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5 states: 'machines are banned from the basins themselves so the delicate clay lining is never damaged'."
+       },
+       {
+        "n": 7,
+        "q": "Guérande's salt workers now export most of their salt outside France.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage mentions chefs around the world prizing fleur de sel, but says nothing about what proportion of total output is exported."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "As seawater enters the vasière, heavy ________ sinks to the bottom.",
+        "answer": [
+         "mud"
+        ],
+        "explain": "Paragraph 2: 'Here, heavy mud settles to the bottom.'"
+       },
+       {
+        "n": 9,
+        "q": "By the final basins, the water is almost ten times ________ than ocean water.",
+        "answer": [
+         "saltier"
+        ],
+        "explain": "Paragraph 2: 'nearly ten times saltier than the open sea'."
+       },
+       {
+        "n": 10,
+        "q": "Workers collect floating crystals from the surface using a wooden ________.",
+        "answer": [
+         "rake"
+        ],
+        "explain": "Paragraph 3: 'a long-handled wooden rake called a lousse'."
+       },
+       {
+        "n": 11,
+        "q": "In 1988, the paludiers created a ________ to sell their salt together.",
+        "answer": [
+         "cooperative"
+        ],
+        "explain": "Paragraph 5: 'the salt workers formed a cooperative in 1988, pooling their harvests'."
+       },
+       {
+        "n": 12,
+        "q": "Migratory birds visit the ponds to eat ________.",
+        "answer": [
+         "brine shrimp"
+        ],
+        "explain": "Paragraph 6: 'feed on tiny brine shrimp in the warm pools'."
+       },
+       {
+        "n": 13,
+        "q": "Recent unusually wet ________ have reduced the amount of salt produced.",
+        "answer": [
+         "summers"
+        ],
+        "explain": "Paragraph 6: 'unusually wet summers dilute the brine and cut harvests sharply'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Harvesting Fog: From Desert Beetles to Mountain Nets",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "In the Namib Desert of southern Africa, rain may not fall for years at a time. Yet a tiny insect, the Namib Desert beetle, survives by climbing to the top of a sand dune before dawn and tilting its body into the ocean mist. Its wing covers are covered in microscopic bumps whose tips attract water, while the surrounding troughs repel it. As mist drifts across its back, tiny droplets merge until they are heavy enough to roll straight down into the beetle's mouth."
+     },
+     {
+      "label": "B",
+      "text": "Engineers and communities in arid coastal regions have been drawing inspiration from similar principles for decades. Along parts of the Atacama coast in northern Chile, and in the Anti-Atlas mountains of Morocco, thick blankets of fog roll inland from the sea almost every morning, even though rainfall is scarce. People cannot drink fog directly, of course, but if it is intercepted by a vertical mesh net, water droplets cling to the fibres, trickle down into a gutter, and flow through pipes into storage tanks."
+     },
+     {
+      "label": "C",
+      "text": "The idea is surprisingly simple, yet designing an effective fog collector requires careful science. Early nets made from flat plastic sheets failed because wind pushed the fog around the solid barrier instead of through it. Modern collectors use a finely woven mesh that lets around half the air pass through while trapping tiny droplets on the threads. In 2013, researchers in Morocco and Germany tested a more durable double-layer mesh called CloudFisher, which can withstand mountain winds of over 100 kilometres per hour without tearing."
+     },
+     {
+      "label": "D",
+      "text": "In the Moroccan village of Boutmezguida, a network of more than thirty large fog nets now supplies clean water to over a thousand residents across sixteen settlements. Before the nets were installed, women and girls often walked up to four hours a day to fetch water from distant wells, leaving little time for school or paid work. The piped water has not only freed up hours each day, but also allowed families to water small vegetable gardens and keep livestock healthier."
+     },
+     {
+      "label": "E",
+      "text": "Nevertheless, fog harvesting has clear limitations. It only works in places with regular coastal or mountain mist, and output drops sharply during calm, dry months when winds fail to push fog through the mesh. Furthermore, nets must be cleaned periodically to clear away dust and bird droppings, and storage tanks need tight covers so the collected water stays safe to drink. In several early pilot projects during the 1990s, villages abandoned their nets after a few years because no local team had been trained to carry out basic repairs."
+     },
+     {
+      "label": "F",
+      "text": "Researchers are now experimenting with new surface coatings inspired directly by the Namib beetle's dual-textured shell. In laboratory tests, mesh fibres coated with alternating water-attracting and water-repelling strips have increased water collection by up to thirty per cent compared with standard plastic netting. While fog nets will never replace dams or desalination plants in large cities, they offer a low-energy, reliable lifeline for isolated communities living beneath the clouds."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Why early designs failed and how meshes improved"
+       },
+       {
+        "key": "ii",
+        "text": "An insect that turns morning mist into a drink"
+       },
+       {
+        "key": "iii",
+        "text": "Social benefits for a rural community"
+       },
+       {
+        "key": "iv",
+        "text": "Where fog forms and how nets capture it"
+       },
+       {
+        "key": "v",
+        "text": "Comparing the cost of fog nets and dams"
+       },
+       {
+        "key": "vi",
+        "text": "Practical drawbacks and lessons from abandoned sites"
+       },
+       {
+        "key": "vii",
+        "text": "Next-generation materials tested in the lab"
+       },
+       {
+        "key": "viii",
+        "text": "Why ocean currents are warming"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "ii",
+        "explain": "Paragraph A describes how the Namib Desert beetle collects mist droplets on its wing covers and drinks them."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "iv",
+        "explain": "Paragraph B explains where coastal fog forms (Chile, Morocco) and the basic mechanism of mesh nets, gutters and tanks."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "i",
+        "explain": "Paragraph C explains why flat plastic sheets failed and describes stronger woven meshes like CloudFisher."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iii",
+        "explain": "Paragraph D shows how piped fog water saved hours of walking for women and girls and supported gardens and livestock."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vi",
+        "explain": "Paragraph E covers geographical and seasonal limits, cleaning needs, and why 1990s pilot nets were abandoned."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vii",
+        "explain": "Paragraph F focuses on laboratory tests of beetle-inspired coated fibres that collect more water."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "Why did early fog collectors made of flat plastic sheets fail?",
+        "options": [
+         "They tore easily in light breezes.",
+         "Wind carried the mist around them rather than through them.",
+         "Plastic absorbed too much water.",
+         "They were too expensive for rural villages."
+        ],
+        "answer": "B",
+        "explain": "Paragraph C: 'Early nets made from flat plastic sheets failed because wind pushed the fog around the solid barrier instead of through it.'"
+       },
+       {
+        "n": 21,
+        "q": "According to paragraph D, what changed in Boutmezguida after the fog nets were built?",
+        "options": [
+         "The village stopped using wells completely.",
+         "People moved away from smaller settlements.",
+         "Local rainfall increased slightly.",
+         "Women and girls saved hours of walking each day."
+        ],
+        "answer": "D",
+        "explain": "Previously women and girls walked up to four hours a day; the piped water 'freed up hours each day'."
+       },
+       {
+        "n": 22,
+        "q": "Why were several 1990s pilot projects abandoned?",
+        "options": [
+         "Local people lacked training to repair the nets.",
+         "The water tasted strongly of plastic.",
+         "Fog stopped reaching the coastline.",
+         "The storage tanks leaked constantly."
+        ],
+        "answer": "A",
+        "explain": "Paragraph E: 'because no local team had been trained to carry out basic repairs'."
+       },
+       {
+        "n": 23,
+        "q": "What is the writer's conclusion in paragraph F?",
+        "options": [
+         "Fog nets will soon replace desalination plants.",
+         "Coated nets are too fragile for outdoor use.",
+         "Fog harvesting is best suited to remote communities rather than big cities.",
+         "Only desert insects can collect water efficiently."
+        ],
+        "answer": "C",
+        "explain": "Paragraph F states fog nets 'will never replace dams or desalination plants in large cities', but offer a 'reliable lifeline for isolated communities'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Inspired by the Namib beetle's **(24)**, modern fog collectors use woven **(25)** that allow wind to pass through while catching tiny water droplets. Although they require regular **(26)** and depend on steady mist, new coated fibres promise to boost collection rates even further.",
+      "options": [
+       {
+        "key": "A",
+        "text": "shell"
+       },
+       {
+        "key": "B",
+        "text": "mesh"
+       },
+       {
+        "key": "C",
+        "text": "maintenance"
+       },
+       {
+        "key": "D",
+        "text": "rainfall"
+       },
+       {
+        "key": "E",
+        "text": "pipes"
+       },
+       {
+        "key": "F",
+        "text": "funding"
+       },
+       {
+        "key": "G",
+        "text": "energy"
+       },
+       {
+        "key": "H",
+        "text": "wings"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph F refers to 'the Namib beetle's dual-textured shell'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph C: 'Modern collectors use a finely woven mesh that lets around half the air pass through'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph E explains that nets must be cleaned periodically and repaired by a trained local team — i.e., regular maintenance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The Illusion of Understanding: Why Everyday Objects Fool Us",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "How well do you understand a standard bicycle? Most adults ride one without thinking twice and would rate their grasp of how it works as fairly solid. Yet when the British psychologist Rebecca Lawson asked university students and regular cyclists to draw a bicycle from memory — showing where the frame, pedals and chain connect — nearly half made basic mechanical errors. Many drew chains looping around the front wheel as well as the back, or placed the frame in a triangle that would prevent the handlebars from turning. Even people who used a bike every day struggled to explain its structure accurately."
+     },
+     {
+      "label": "",
+      "text": "This gap between what we think we know and what we can actually explain has a name: the illusion of explanatory depth. First demonstrated systematically in 2002 by Yale researchers Leonid Rozenblit and Frank Keil, the effect appears whenever people are asked to judge their understanding of complex systems, from sewing machines and cylinder locks to flush toilets. Participants typically begin by rating their knowledge as moderate to high. However, as soon as they are asked to write down a step-by-step explanation of how the device works, their confidence drops sharply. Simply trying to explain reveals how thin their mental picture really is."
+     },
+     {
+      "label": "",
+      "text": "Why does this illusion happen so easily? In everyday life, we rarely need to know how an object operates internally; we only need to know how to use it. To unlock a door, you turn a key; to flush a toilet, you press a handle. Because the object sits right in front of us and behaves predictably every time we touch it, our brains confuse familiarity with genuine understanding. Interestingly, Rozenblit and Keil found that people were far more accurate at judging their knowledge of simple facts — such as capital cities — or personal skills like cooking an egg, because it is obvious right away whether you know the answer or not."
+     },
+     {
+      "label": "",
+      "text": "Cognitive scientists Steven Sloman and Philip Fernbach take this observation a step further in their book The Knowledge Illusion. Rather than seeing the illusion as a flaw, they argue it is an inevitable result of living in a cooperative species. No single human needs to understand how a smartphone, a bicycle or an electricity grid works from start to finish, because knowledge is shared across a community of specialists. We rely on mechanics, engineers and plumbers to hold the missing details, freeing our own minds for other tasks."
+     },
+     {
+      "label": "",
+      "text": "The trouble begins when the same overconfidence spills over from harmless household objects into public debates. In a follow-up study, Fernbach and his colleagues asked volunteers for their views on controversial policies, such as carbon taxes or healthcare reform. First, participants rated both how strongly they supported or opposed a policy and how well they understood it. Next, half the group were asked to write a detailed explanation of how the policy worked in practice, while the other half merely listed reasons why they liked or disliked it. Those forced to explain the mechanics became noticeably less extreme in their opinions, whereas listing reasons left attitudes unchanged."
+     },
+     {
+      "label": "",
+      "text": "These findings carry a practical lesson for both education and public life. In classrooms, asking students to teach a concept to a classmate or sketch a diagram from memory quickly exposes hidden gaps that passive reading disguises. Outside school, simply pausing to ask 'Could I explain how this works step by step?' is a useful antidote to overconfidence. We may never become experts in everything — nor do we need to — but recognising where our knowledge stops is the first step towards thinking more clearly."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "People who ride bicycles regularly usually have an accurate mental picture of how they are built.",
+        "answer": "NO",
+        "explain": "Paragraph 1 shows that even regular cyclists made basic mechanical errors when asked to draw a bicycle from memory."
+       },
+       {
+        "n": 28,
+        "q": "Asking someone to explain a device step by step quickly shows them the limits of their knowledge.",
+        "answer": "YES",
+        "explain": "Paragraph 2 states: 'Simply trying to explain reveals how thin their mental picture really is.'"
+       },
+       {
+        "n": 29,
+        "q": "Men are more likely than women to overestimate how well they understand machines.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage never mentions or compares gender differences."
+       },
+       {
+        "n": 30,
+        "q": "Sharing knowledge across a community allows individuals to focus on other things.",
+        "answer": "YES",
+        "explain": "Paragraph 4 notes that relying on specialists frees 'our own minds for other tasks'."
+       },
+       {
+        "n": 31,
+        "q": "Everyone should try to become an expert in how everyday technologies work.",
+        "answer": "NO",
+        "explain": "Paragraph 6 explicitly states: 'We may never become experts in everything — nor do we need to'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each finding or claim with the correct researcher(s), A–D. You may use any letter more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Rebecca Lawson"
+       },
+       {
+        "key": "B",
+        "text": "Leonid Rozenblit and Frank Keil"
+       },
+       {
+        "key": "C",
+        "text": "Steven Sloman and Philip Fernbach"
+       },
+       {
+        "key": "D",
+        "text": "Philip Fernbach and his colleagues"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "found that people judge their knowledge of simple facts more accurately than their knowledge of machines",
+        "answer": "B",
+        "explain": "Paragraph 3: Rozenblit and Keil found people were far more accurate at judging knowledge of simple facts like capital cities."
+       },
+       {
+        "n": 33,
+        "q": "asked volunteers to produce a sketch of a familiar vehicle from memory",
+        "answer": "A",
+        "explain": "Paragraph 1: Rebecca Lawson asked students and regular cyclists to draw a bicycle from memory."
+       },
+       {
+        "n": 34,
+        "q": "showed that explaining how a policy works makes people's views less extreme",
+        "answer": "D",
+        "explain": "Paragraph 5: Fernbach and his colleagues found that participants forced to explain policy mechanics became less extreme."
+       },
+       {
+        "n": 35,
+        "q": "argued that relying on other people's knowledge is natural for human societies",
+        "answer": "C",
+        "explain": "Paragraph 4: Sloman and Fernbach argue it is an inevitable result of living in a cooperative species."
+       },
+       {
+        "n": 36,
+        "q": "tested people's confidence before and after they explained devices such as locks and toilets",
+        "answer": "B",
+        "explain": "Paragraph 2: Rozenblit and Keil tested cylinder locks, flush toilets and sewing machines."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "According to paragraph 3, why do we overestimate how well we understand everyday objects?",
+        "options": [
+         "School science lessons rarely cover household items.",
+         "Manufacturers hide mechanical parts inside plastic cases.",
+         "We mistake regular, successful use for real knowledge.",
+         "Modern devices are much simpler than older ones."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 3 states: 'Because the object sits right in front of us and behaves predictably every time we touch it, our brains confuse familiarity with genuine understanding.'"
+       },
+       {
+        "n": 38,
+        "q": "In the policy experiment described in paragraph 5, what happened to people who only listed reasons for their opinions?",
+        "options": [
+         "Their attitudes stayed the same.",
+         "They changed their minds completely.",
+         "They admitted they knew very little.",
+         "They became angry with the researchers."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5: 'whereas listing reasons left attitudes unchanged'."
+       },
+       {
+        "n": 39,
+        "q": "What classroom activity does the writer recommend in paragraph 6?",
+        "options": [
+         "rereading textbooks several times",
+         "memorising lists of technical terms",
+         "watching videos of mechanics at work",
+         "explaining an idea to another student"
+        ],
+        "answer": "D",
+        "explain": "Paragraph 6 recommends 'asking students to teach a concept to a classmate or sketch a diagram from memory'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main purpose in the passage?",
+        "options": [
+         "To criticise people who do not repair their own bicycles",
+         "To explain why people overestimate their understanding and what it means",
+         "To argue that schools should stop teaching complex systems",
+         "To describe how modern smartphones were invented"
+        ],
+        "answer": "B",
+        "explain": "The passage introduces the illusion of explanatory depth, explains its causes and social role, and shows its consequences for public debate and learning."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below compares the average number of hours per week spent by adults on four leisure activities in two cities (City X and City Y) in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Average weekly leisure time by activity (hours), 2023",
+     "unit": "hours",
+     "labels": [
+      "Screen entertainment",
+      "Socialising",
+      "Sport and exercise",
+      "Reading"
+     ],
+     "series": [
+      {
+       "name": "City X",
+       "values": [
+        14,
+        7,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "City Y",
+       "values": [
+        9,
+        8,
+        6,
+        5
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart title and mention the two cities and four activities.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề biểu đồ, nêu rõ hai thành phố và bốn hoạt động giải trí."
+     },
+     {
+      "en": "Overview: screen entertainment took the most time in both cities; City Y spent more time on active and social pursuits, while City X spent much more time on screens.",
+      "vi": "Tổng quan: giải trí qua màn hình chiếm nhiều thời gian nhất ở cả hai thành phố; thành phố Y dành nhiều thời gian hơn cho hoạt động thể chất và giao lưu, còn thành phố X xem màn hình nhiều hơn hẳn."
+     },
+     {
+      "en": "Body 1: compare screen entertainment and socialising with exact figures.",
+      "vi": "Thân bài 1: so sánh giải trí qua màn hình và giao lưu xã hội kèm số liệu cụ thể."
+     },
+     {
+      "en": "Body 2: compare sport/exercise and reading, highlighting the gap in exercise.",
+      "vi": "Thân bài 2: so sánh thể thao/tập luyện và đọc sách, nhấn mạnh sự chênh lệch về thời gian vận động."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart illustrates the average weekly hours that adults in City X and City Y spent on four different leisure activities in 2023.\n\nOverall, screen entertainment was the most time-consuming pastime in both cities, far ahead of the other three categories. However, while residents of City X devoted considerably more time to screens, adults in City Y spent more hours on socialising, exercise and reading.\n\nIn City X, adults spent an average of 14 hours per week on screen entertainment, which was five hours more than the figure for City Y (9 hours). By contrast, socialising showed a much smaller gap between the two locations, taking up 7 hours a week in City X compared with 8 hours in City Y.\n\nRegarding the remaining activities, residents of City Y were noticeably more active, spending 6 hours per week on sport and exercise — double the 3 hours recorded in City X. Finally, reading was the least popular activity in City Y at 5 hours per week, though this was still slightly higher than the 4 hours spent by adults in City X.",
+    "notes": {
+     "en": "Clear overview with no figures; accurate comparisons (*five hours more, double the 3 hours*); logical grouping across two body paragraphs; varied linking and comparison language; around 185 words.",
+     "vi": "Có đoạn tổng quan rõ ràng không nhồi số liệu; so sánh chính xác (*five hours more, double the 3 hours*); phân nhóm hợp lý thành hai đoạn thân bài; từ nối và cấu trúc so sánh đa dạng; khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many cities, older historic buildings are being knocked down to make room for modern apartments and offices. Do the advantages of replacing old buildings with new ones outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: introduce urban redevelopment and state your view clearly (disadvantages generally outweigh advantages unless demolition is unavoidable).",
+      "vi": "Mở bài: giới thiệu thực trạng tái phát triển đô thị và nêu rõ quan điểm (nhìn chung bất lợi lớn hơn lợi ích, trừ khi không thể giữ lại)."
+     },
+     {
+      "en": "Body 1: advantages of new buildings — more housing and office capacity, better energy efficiency and safety.",
+      "vi": "Thân bài 1: lợi ích của công trình mới — tăng nguồn cung nhà ở và văn phòng, tiết kiệm năng lượng và an toàn hơn."
+     },
+     {
+      "en": "Body 2: disadvantages of demolition — loss of cultural identity and history, harm to tourism, high environmental waste.",
+      "vi": "Thân bài 2: bất lợi của việc phá bỏ — mất bản sắc văn hóa và lịch sử, ảnh hưởng du lịch, tạo nhiều rác thải xây dựng."
+     },
+     {
+      "en": "Conclusion: summarise both sides and recommend renovating historic buildings instead of demolishing them.",
+      "vi": "Kết bài: tóm tắt hai mặt và đề xuất cải tạo công trình cũ thay vì phá bỏ hoàn toàn."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Rapid population growth in major cities has placed enormous pressure on urban land, leading many authorities and developers to demolish historic buildings in order to construct modern apartments and offices. While replacing old structures offers clear practical benefits, I believe that the disadvantages of losing architectural heritage generally outweigh the advantages.\n\nOn the one hand, modern buildings can solve pressing urban needs more effectively than older ones. Multi-storey apartment blocks provide housing for far more families on the same plot of land, which helps to ease housing shortages near city centres. In addition, newly constructed offices and homes usually meet strict safety standards and include better insulation, modern wiring and energy-saving heating or cooling systems. For example, replacing a poorly maintained nineteenth-century warehouse with a well-insulated residential tower can significantly reduce electricity use per resident.\n\nOn the other hand, knocking down historic buildings inflicts permanent damage on a city's character and environment. Once traditional architecture disappears, neighbourhoods begin to look identical, and residents lose visible links to their local history and culture. This loss also weakens a city's appeal to tourists, who often visit historic districts precisely because they cannot be found elsewhere. Furthermore, demolition itself is environmentally wasteful: breaking down brick and stone generates huge quantities of rubble, while manufacturing steel and concrete for new towers produces heavy carbon emissions.\n\nIn conclusion, although new developments increase housing capacity and energy efficiency, destroying irreplaceable historic buildings comes at too high a cultural and environmental cost. Whenever possible, cities should renovate and adapt older structures for modern use rather than replacing them entirely.",
+    "notes": {
+     "en": "Clear position stated in the introduction and reinforced in the conclusion; balanced evaluation of both sides with concrete examples; cohesive paragraphing and precise vocabulary (*architectural heritage, ease housing shortages, rubble, adapt*); around 280 words.",
+     "vi": "Lập trường rõ ràng ngay từ mở bài và được khẳng định lại ở kết bài; phân tích cân đối hai mặt với ví dụ cụ thể; bố cục mạch lạc và từ vựng chính xác (*architectural heritage, ease housing shortages, rubble, adapt*); khoảng 280 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you live in a house or an apartment?",
+      "model": "I live in a two-bedroom apartment with my parents on the edge of the city. It's not huge, but it has a small balcony with lots of plants, which makes it feel very peaceful."
+     },
+     {
+      "q": "Do you know your neighbours well?",
+      "model": "Fairly well, especially the family next door. We often chat in the corridor and sometimes share home-cooked food during holidays, though everyone is quite busy during the week."
+     },
+     {
+      "q": "What is your morning routine like?",
+      "model": "I'm not naturally a morning person, so I try to keep things simple. I usually wake up around seven, make a quick cup of coffee, check my messages and head out by quarter to eight."
+     },
+     {
+      "q": "Has your morning routine changed since you were younger?",
+      "model": "Yes, quite a lot. When I was at school, my mother used to wake me up and prepare breakfast for me, whereas now I'm responsible for managing my own time and getting ready on my own."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a practical skill you learned from a family member or friend.",
+     "points": [
+      "what the skill was",
+      "who taught you this skill",
+      "how you learned it"
+     ],
+     "final": "and explain why this skill is useful to you.",
+     "model": "I'd like to talk about learning how to repair a bicycle puncture, which my older uncle taught me when I was about fourteen.\n\nAt the time, I used to cycle to school every morning, and one day my back tyre went completely flat just before I left home. Instead of taking it to a repair shop, my uncle told me to bring the bike into the yard and watch how he fixed it. First, he showed me how to take off the wheel and use two small plastic levers to lift the rubber tyre off the rim. Then we pumped a little air into the inner tube and dipped it into a bucket of water so we could spot the tiny stream of bubbles coming from the hole. After drying the rubber, we roughened the spot with sandpaper, applied a thin layer of glue and pressed a patch firmly on top.\n\nIt took me two or three tries before I could do it smoothly without pinching the tube, because getting the tyre back onto the rim takes a bit of strength and patience. Even so, it was a really satisfying thing to learn.\n\nThis skill has been genuinely useful to me ever since. Not only has it saved me money on minor repairs, it has also given me confidence when something breaks at home — instead of panicking, I'm much more willing to inspect the problem and try fixing it myself."
+    },
+    "questions": [
+     {
+      "q": "Have you taught this skill to anyone else?",
+      "model": "Yes, I showed my younger cousin how to patch a tyre last summer when his mountain bike got a flat on a park trail."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "What practical skills should all young people learn before they leave school?",
+      "model": "I think basic cooking and managing a personal budget are essential, because everyone needs to eat healthily and handle money as soon as they live independently. Simple first aid is also hugely valuable — knowing what to do in an emergency can genuinely save a life, yet many adults never receive proper training."
+     },
+     {
+      "q": "Why do some people prefer learning practical skills from videos rather than from another person?",
+      "model": "Online videos are convenient because you can pause, rewind and watch a difficult step five times without feeling embarrassed. On the other hand, a video can't correct your posture or tell you when you're pressing too hard, so having an experienced person beside you is still much better when you're learning something complicated or dangerous."
+     },
+     {
+      "q": "Do you think traditional manual skills are becoming less important in modern society?",
+      "model": "In everyday life, perhaps yes, because many products are cheap to replace and people have less free time to mend clothes or furniture. However, interest in hands-on crafts like woodworking and sewing seems to be growing again as a hobby, partly because people spend all day looking at screens and enjoy making something tangible with their hands."
+     }
+    ]
+   }
+  ]
+ }
+}

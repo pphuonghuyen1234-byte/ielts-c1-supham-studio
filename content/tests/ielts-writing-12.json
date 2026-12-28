@@ -1,0 +1,110 @@
+{
+ "id": "ielts-writing-12",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 12",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of households with high-speed internet connections in urban, suburban, and rural areas of one country in four different years between 2008 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Percentage of households with high-speed internet by area type (2008–2020)",
+     "unit": "%",
+     "labels": [
+      "2008",
+      "2012",
+      "2016",
+      "2020"
+     ],
+     "series": [
+      {
+       "name": "Urban",
+       "values": [
+        52,
+        68,
+        81,
+        93
+       ]
+      },
+      {
+       "name": "Suburban",
+       "values": [
+        38,
+        54,
+        70,
+        85
+       ]
+      },
+      {
+       "name": "Rural",
+       "values": [
+        16,
+        27,
+        44,
+        62
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt by stating the percentage of households with high-speed internet in three types of areas over a twelve-year period.",
+      "vi": "Mở bài: diễn đạt lại đề bài bằng cách nêu tỉ lệ phần trăm hộ gia đình có kết nối internet tốc độ cao tại ba khu vực trong giai đoạn 12 năm."
+     },
+     {
+      "en": "Overview: highlight that internet coverage rose in all areas; urban areas consistently held the highest share, while rural areas recorded the lowest but showed the fastest relative growth.",
+      "vi": "Tổng quan: nêu bật độ phủ internet tăng ở cả ba khu vực; khu vực thành thị luôn dẫn đầu, trong khi khu vực nông thôn có tỉ lệ thấp nhất nhưng đạt mức tăng trưởng tương đối nhanh nhất."
+     },
+     {
+      "en": "Body 1: describe the figures and growth for urban and suburban areas from 2008 to 2020.",
+      "vi": "Thân bài 1: mô tả số liệu và xu hướng tăng của khu vực thành thị và ngoại ô từ năm 2008 đến 2020."
+     },
+     {
+      "en": "Body 2: detail the trend for rural areas, noting the initial low base, substantial growth, and comparison with urban levels.",
+      "vi": "Thân bài 2: trình bày chi tiết xu hướng ở khu vực nông thôn, nhấn mạnh điểm xuất phát thấp, mức tăng mạnh mẽ và so sánh với khu vực thành thị."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The bar chart compares the proportion of households that had access to high-speed internet in three types of areas—urban, suburban, and rural—in a particular country over a twelve-year period from 2008 to 2020.\n\nOverall, high-speed internet access increased significantly across all three area types during the period. In addition, urban households had the highest connectivity rates in every recorded year, whereas rural areas consistently recorded the lowest percentages, despite experiencing the most rapid growth.\n\nIn 2008, just over half of urban households (52%) were connected to high-speed internet. This figure rose steadily to 68% in 2012 and reached 81% in 2016, before finishing at 93% by 2020. Suburban areas followed a very similar upward trajectory, beginning at 38% in 2008, climbing to 54% in 2012, and eventually reaching 85% in the final year.\n\nBy contrast, rural households started with a comparatively low connectivity rate of only 16% in 2008. However, this proportion grew substantially over the next twelve years, nearly doubling to 27% in 2012, advancing to 44% in 2016, and ending at 62% in 2020. Although the gap between rural and urban areas narrowed over time, rural access in 2020 remained roughly thirty percentage points below urban levels.",
+    "notes": {
+     "en": "Clear overview highlighting overall upward trends and relative positions; logical grouping (urban/suburban in one paragraph, rural in another); precise comparative language (*followed a very similar upward trajectory, nearly doubling, roughly thirty percentage points below*); appropriate Band 6.5 vocabulary and cohesive devices; approximately 200 words.",
+     "vi": "Đoạn tổng quan rõ ràng nêu bật xu hướng tăng chung và vị trí tương đối giữa các nhóm; bố cục mạch lạc (nhóm thành thị và ngoại ô vào một đoạn, nông thôn vào đoạn riêng); sử dụng từ ngữ so sánh chính xác (*followed a very similar upward trajectory, nearly doubling, roughly thirty percentage points below*); từ vựng và liên kết câu chuẩn mực cho Band 6.5; khoảng 200 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that extreme sports, such as skydiving and rock climbing, should be banned because they are too dangerous. Others think that people should have the freedom to choose any sports activity they like.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: introduce the controversy surrounding dangerous extreme sports versus personal freedom; give your thesis (extreme sports involve risks, but strict safety rules and freedom of choice are better than an outright ban).",
+      "vi": "Mở bài: dẫn dắt cuộc tranh luận giữa việc cấm thể thao mạo hiểm vì rủi ro và quyền tự do lựa chọn cá nhân; nêu rõ quan điểm (thể thao mạo hiểm có nguy hiểm nhưng quản lý an toàn và tự do lựa chọn tốt hơn là cấm hoàn toàn)."
+     },
+     {
+      "en": "Body 1: reasons supporting a ban — high risk of fatal accidents and severe injuries, as well as the heavy financial and human cost imposed on public rescue services.",
+      "vi": "Thân bài 1: lý do ủng hộ lệnh cấm — nguy cơ tai nạn chết người và chấn thương nặng cao, cùng với chi phí tài chính và nhân lực lớn đè nặng lên lực lượng cứu hộ công."
+     },
+     {
+      "en": "Body 2: arguments for personal freedom — personal autonomy in spending leisure time, psychological benefits such as courage and stress relief, and modern safety equipment that keeps danger manageable.",
+      "vi": "Thân bài 2: lý do bảo vệ quyền tự do lựa chọn — quyền tự quyết của cá nhân trong giải trí, lợi ích tâm lý như rèn luyện lòng can đảm và giải tỏa áp lực, cùng các thiết bị an toàn hiện đại giúp kiểm soát rủi ro."
+     },
+     {
+      "en": "Conclusion: restate the main points and conclude that government regulation, proper training, and mandatory insurance are preferable to a total ban.",
+      "vi": "Kết bài: khẳng định lại các luận điểm chính và kết luận rằng quản lý chặt chẽ, huấn luyện bài bản và bảo hiểm bắt buộc hợp lý hơn lệnh cấm tuyệt đối."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "In recent years, extreme sports such as skydiving, rock climbing, and white-water rafting have gained immense popularity. While some people argue that these activities are too hazardous and should be prohibited by law, others believe that individuals should be free to choose their own recreation. In this essay, I will explore both perspectives and explain why I believe such sports should remain legal with appropriate safety controls.\n\nOn the one hand, those who support a ban point to the severe physical dangers involved. Unlike traditional sports like football or swimming, extreme sports carry a high risk of fatal accidents or permanent disability when equipment malfunctions or unexpected weather strikes. In addition, critics argue that rescue operations and hospital care for injured participants place an unfair burden on public resources. For instance, when climbers get stranded on remote mountain peaks, emergency services must deploy helicopters and specialist teams at substantial public expense. For these reasons, some argue that outlawing these activities would protect participants and save public money.\n\nOn the other hand, proponents of personal choice argue that adults have the right to decide how they spend their free time. People engage in extreme sports to push their personal limits, build confidence, and relieve stress from modern urban life. Banning these pursuits would limit individual freedom unreasonably. Furthermore, advancements in safety technology and rigorous training standards have made extreme sports considerably safer than many assume. In most professional skydiving or diving clubs, participants use certified gear, practice with experienced instructors, and follow strict protocols. Therefore, the actual danger can be managed effectively without the need for an outright ban.\n\nIn conclusion, although extreme sports undoubtedly involve genuine risks and can create costs for emergency services, I believe that completely prohibiting them is unnecessary. Instead, governments should enforce strict safety regulations, require proper certification, and ensure that participants hold appropriate insurance to cover potential rescue operations.",
+    "notes": {
+     "en": "Balanced discussion covering both perspectives with clear paragraph topic sentences; clear and consistent personal stance maintained throughout; concrete examples supporting the argument in both body paragraphs; appropriate linking phrases (*on the one hand, on the other hand, furthermore, for instance*); accessible and accurate Band 6.5 vocabulary and grammar; approximately 320 words.",
+     "vi": "Bài viết thảo luận cân bằng cả hai góc nhìn với câu chủ đề rõ ràng ở từng đoạn; quan điểm cá nhân được thể hiện nhất quán xuyên suốt bài; có dẫn chứng cụ thể hỗ trợ lập luận ở cả hai thân bài; các cụm từ nối được sử dụng tự nhiên (*on the one hand, on the other hand, furthermore, for instance*); từ vựng và ngữ pháp chính xác, đạt chuẩn Band 6.5; khoảng 320 từ."
+    }
+   }
+  ]
+ }
+}

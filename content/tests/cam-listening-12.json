@@ -1,0 +1,628 @@
+{
+ "id": "cam-listening-12",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 12",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · An urban foraging workshop (Questions 1–2)",
+    "context": "You hear two friends talking about an urban foraging workshop they attended.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "So, what did you make of the foraging walk on Saturday? Was it what you expected?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Not at all, actually. To be honest, I went along assuming we'd spend three hours picking blackberries in a suburban park. I hadn't realised just how much edible stuff grows right out of cracks in paving slabs or on railway embankments. Finding wild rocket and garlic mustard beside a supermarket car park completely changed how I look at the streetscape."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I know what you mean! Though I felt our guide rushed through the safety warnings a bit. Some of those wild umbellifers look dangerously similar to hemlock, and when you're a novice, that's genuinely alarming. A printout with clear comparison photos would have been much more reassuring than just holding up a wilted leaf for three seconds."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Fair enough, though he did insist we shouldn't consume anything unless we were completely certain. I'm definitely going to sign up for his autumn mushroom session."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man about the workshop?",
+        "options": [
+         "how knowledgeable the other participants were",
+         "the variety of dishes that could be prepared with wild food",
+         "the abundance of plants found in built-up environments"
+        ],
+        "answer": "C",
+        "explain": "The man explains: 'I hadn't realised just how much edible stuff grows right out of cracks in paving slabs or on railway embankments. Finding wild rocket and garlic mustard beside a supermarket car park completely changed how I look at the streetscape.'"
+       },
+       {
+        "n": 2,
+        "q": "What is the woman's criticism of the workshop?",
+        "options": [
+         "The instructor moved between locations too quickly.",
+         "Insufficient guidance was provided on toxic lookalikes.",
+         "The group size was too large to inspect plants properly."
+        ],
+        "answer": "B",
+        "explain": "The woman notes: 'our guide rushed through the safety warnings a bit. Some of those wild umbellifers look dangerously similar to hemlock... A printout with clear comparison photos would have been much more reassuring'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Meeting-free mornings at work (Questions 3–4)",
+    "context": "You hear two colleagues discussing a trial of meeting-free mornings at their company.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Have you noticed any difference since management introduced focus mornings without scheduled meetings?"
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Tremendously. Previously, my morning was chopped up into half-hour calls, which left me constantly switching gears and feeling exhausted by lunchtime without having written a single line of code. Having three clear hours before midday has allowed me to really sink my teeth into complicated debugging tasks. I thought clients might push back against delayed responses, but they haven't even mentioned it."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "I'm broadly in favour too, though it's highlighted an underlying flaw in how our team coordinates. Because people can't just jump on a quick spontaneous call to clarify project specifications, we've had an explosion of vague email threads that end up taking twice as long to decipher. Until we streamline our written documentation, we're simply swapping one kind of distraction for another."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That's true. Clear guidelines on briefing notes would make the whole system much more sustainable."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What does the man appreciate most about the meeting-free mornings?",
+        "options": [
+         "He receives fewer queries from demanding clients.",
+         "He can finish his working day earlier than before.",
+         "He can concentrate uninterrupted on demanding tasks."
+        ],
+        "answer": "C",
+        "explain": "The man says: 'Having three clear hours before midday has allowed me to really sink my teeth into complicated debugging tasks.' He mentions that clients haven't complained, but uninterrupted focus is what he values."
+       },
+       {
+        "n": 4,
+        "q": "What concern does the woman raise about the new policy?",
+        "options": [
+         "It has generated inefficient written communication.",
+         "It has reduced informal bonding among colleagues.",
+         "It prevents urgent technical issues from being resolved promptly."
+        ],
+        "answer": "A",
+        "explain": "The woman highlights: 'Because people can't just jump on a quick spontaneous call... we've had an explosion of vague email threads that end up taking twice as long to decipher... swapping one kind of distraction for another.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Designing book covers (Questions 5–6)",
+    "context": "You hear a radio interview with a book cover designer called Marcus Finch.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Marcus, with so many readers purchasing books on small smartphone screens or e-readers, has the approach to cover design fundamentally shifted?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m1",
+      "text": "It really has. A decade ago, you could rely on delicate embossed lettering, subtle textures, or intricate illustrations that rewarded close inspection in a physical bookshop. Nowadays, if a thumbnail image measuring barely an inch across doesn't catch someone's eye as they scroll through an online store, that book effectively doesn't exist. That's led to a surge in bold, high-contrast typography and stark colour palettes, which some purists decry as blunt, but I see it as a fascinating aesthetic challenge."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Do authors typically give you free rein when you're designing?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m1",
+      "text": "Rarely! First-time authors, in particular, often arrive with a literal scene from chapter four in mind, wanting every character and prop depicted. My role is to convince them that a cover isn't an executive summary; it's an evocative mood piece meant to intrigue a browser. When an author trusts you to distill the essence of their narrative into a single striking metaphor, that's when the magic happens."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "Marcus believes that the shift toward online browsing has",
+        "options": [
+         "lowered the overall artistic standards of cover illustration.",
+         "prompted designers to embrace bolder visual elements.",
+         "made physical book jackets redundant in marketing."
+        ],
+        "answer": "B",
+        "explain": "Marcus explains: 'That's led to a surge in bold, high-contrast typography and stark colour palettes, which some purists decry as blunt, but I see it as a fascinating aesthetic challenge.'"
+       },
+       {
+        "n": 6,
+        "q": "What does Marcus see as his primary role when dealing with authors?",
+        "options": [
+         "persuading them to focus on overall atmosphere rather than literal plot details",
+         "guiding them to identify the key selling point of their book",
+         "reassuring them about the commercial appeal of unconventional artwork"
+        ],
+        "answer": "A",
+        "explain": "Marcus says: 'My role is to convince them that a cover isn't an executive summary; it's an evocative mood piece meant to intrigue a browser. When an author trusts you to distill the essence of their narrative into a single striking metaphor...'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Conserving historic parchment manuscripts (Questions 7–14)",
+    "context": "You hear a conservator called Dr Alicia Gomez giving a talk on preserving historic parchment manuscripts.",
+    "script": [
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "Hello everyone. My name is Alicia Gomez and I'm a senior conservator specialising in historic parchment manuscripts. People often confuse parchment with paper, but parchment is actually prepared from untanned animal skins—mostly sheep, calf, or goat. Because of its protein structure, parchment is extraordinarily responsive to the surrounding environment. Our biggest headache in the archives is fluctuating humidity, which causes the skins to buckle and warp in a process we call cockling."
+     },
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "Before we undertake any physical treatment on a damaged manuscript, we have to conduct thorough testing. We examine the pigments and binders under a stereo microscope, and we always perform a micro-chemical test to verify ink stability. Iron gall ink was widely used for centuries, but when it breaks down, it releases sulphuric acid that literally eats through the page. In severe cases, this chemical deterioration leads to what conservators describe as ink corrosion, where entire letters drop out of the text."
+     },
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "When pages are brittle and curled tightly, we cannot simply flatten them by force—that would snap the collagen fibres. Instead, we use a controlled humidification chamber. In the past, conservators introduced water vapour directly, but that risked saturating the pigments. Today, we place the manuscript on a specialised membrane made of Gore-Tex, which allows individual moisture molecules to penetrate gently while blocking liquid droplets."
+     },
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "Once a sheet has relaxed, it must be dried under light, even pressure. We sandwich the page between sheets of woollen felt and blotter paper, holding the edges with small weights called clips or rare-earth magnets. The choice of adhesive for repairing tears is critical. Synthetic glues become yellow and irreversible over time, so we almost exclusively rely on gelatin, which is chemically compatible with the animal proteins in the parchment itself."
+     },
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "For patching large holes or missing margins, we often turn to Japanese paper, specifically a handmade tissue called kozo. It is lightweight, acid-free, and remarkably strong. However, for transparent repairs over areas containing script, we use goldbeater's skin, an extremely fine membrane prepared from the intestines of cattle. It is nearly invisible once applied, allowing scholars to read right through the patch."
+     },
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "Modern technology has also revolutionised how we inspect fragile books without opening them fully. We now use multispectral imaging, which illuminates pages with wavelengths ranging from ultraviolet to infrared. This technique recently allowed our team to reveal an erased erasure—a hidden palimpsest containing an unknown thirteenth-century poem that had been scrubbed away so a scribe could write a grocery inventory over it."
+     },
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "Storage is another vital safeguard. Historically, libraries bound manuscripts into heavy wooden boards covered in leather, but tight bindings can exert uneven tension. For long-term preservation, we now house unbacked manuscripts in custom-made phase boxes fashioned from archival cardboard, which shield the folios from dust, light, and sudden climatic shifts."
+     },
+     {
+      "sp": "Alicia",
+      "v": "f2",
+      "text": "For anyone hoping to enter the field of manuscript conservation, having a degree in fine art or history is helpful, but what archives look for above all is manual dexterity. You spend hours under magnification handling needles, scalpels, and delicate tweezers. If you don't possess steady hands and immense patience, the technical theory won't carry you very far."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Alicia notes that fluctuating ________ causes parchment sheets to warp and buckle.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "'Our biggest headache in the archives is fluctuating humidity, which causes the skins to buckle and warp in a process we call cockling.'"
+       },
+       {
+        "n": 8,
+        "q": "When iron gall ink breaks down, a condition known as ________ can cause sections of writing to fall out.",
+        "answer": [
+         "ink corrosion"
+        ],
+        "explain": "'In severe cases, this chemical deterioration leads to what conservators describe as ink corrosion, where entire letters drop out of the text.'"
+       },
+       {
+        "n": 9,
+        "q": "To soften brittle parchment safely, conservators place it on a membrane made of ________.",
+        "answer": [
+         "Gore-Tex",
+         "Gore Tex"
+        ],
+        "explain": "'Today, we place the manuscript on a specialised membrane made of Gore-Tex, which allows individual moisture molecules to penetrate gently'."
+       },
+       {
+        "n": 10,
+        "q": "When mending tears in parchment, Alicia prefers to use ________ because it resembles the natural proteins of the skin.",
+        "answer": [
+         "gelatin"
+        ],
+        "explain": "'so we almost exclusively rely on gelatin, which is chemically compatible with the animal proteins in the parchment itself.'"
+       },
+       {
+        "n": 11,
+        "q": "Repairs over written sections are carried out using ________ so that the text remains legible.",
+        "answer": [
+         "goldbeater's skin",
+         "goldbeaters skin"
+        ],
+        "explain": "'However, for transparent repairs over areas containing script, we use goldbeater's skin... It is nearly invisible once applied, allowing scholars to read right through the patch.'"
+       },
+       {
+        "n": 12,
+        "q": "Multispectral imaging recently helped Alicia's team discover an unrecorded ________ beneath an everyday inventory.",
+        "answer": [
+         "poem",
+         "thirteenth-century poem"
+        ],
+        "explain": "'This technique recently allowed our team to reveal an erased erasure—a hidden palimpsest containing an unknown thirteenth-century poem that had been scrubbed away so a scribe could write a grocery inventory over it.'"
+       },
+       {
+        "n": 13,
+        "q": "Unbound manuscripts are kept in protective containers known as ________ to shield them from environmental shifts.",
+        "answer": [
+         "phase boxes",
+         "custom-made phase boxes"
+        ],
+        "explain": "'For long-term preservation, we now house unbacked manuscripts in custom-made phase boxes fashioned from archival cardboard'."
+       },
+       {
+        "n": 14,
+        "q": "Alicia emphasises that prospective conservators need to demonstrate exceptional ________ in addition to academic training.",
+        "answer": [
+         "manual dexterity"
+        ],
+        "explain": "'what archives look for above all is manual dexterity. You spend hours under magnification handling needles, scalpels, and delicate tweezers.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Daylighting buried urban rivers (Questions 15–20)",
+    "context": "You hear an interview with an environmental geographer called Dr Evelyn Croft, who is discussing urban river daylighting—the practice of bringing buried waterways back to the surface.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "My guest today is Dr Evelyn Croft, an environmental geographer who consults on urban river daylighting schemes. Evelyn, why were so many city rivers bricked over in the first place?"
+     },
+     {
+      "sp": "Evelyn",
+      "v": "f2",
+      "text": "It's easy for us today to view Victorian civil engineers as short-sighted or callous, but at the time, covering urban rivers was a matter of life and death. During the rapid Industrial Revolution, streams like London's Fleet or Sheffield's Porter Brook were treated as open cesspools for industrial effluent and human sewage. They were breeding grounds for catastrophic cholera outbreaks. Enclosing them in brick tunnels—what we call culverting—was regarded as an absolute triumph of public health engineering. Freeing up space for railway depots and tenements was certainly a welcome side-benefit, but the driving motivation was curbing rampant disease."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Now cities worldwide are spending millions uncovering these lost streams. Why the sudden shift?"
+     },
+     {
+      "sp": "Evelyn",
+      "v": "f2",
+      "text": "The primary catalyst is stormwater management in an era of extreme weather. Nineteenth-century culverts were sized for the rainfall patterns of their era, but today's sudden, violent downpours simply overwhelm subterranean pipes, blowing manhole covers off and inundating basements. By unearthing the river and replacing concrete embankments with terraced, vegetated floodplains, we give high water somewhere safe to spread out naturally. That absorption capacity significantly softens peak flood surges. Of course, the cooling effect on surrounding streets is lovely, and biodiversity rebounds immediately, but it's that sheer flood resilience that convinces skeptical city treasurers to sign off on budgets."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "It sounds like an enormous engineering headache, though. What tends to be the trickiest obstacle?"
+     },
+     {
+      "sp": "Evelyn",
+      "v": "f2",
+      "text": "People assume it's decontaminating the toxic silt that's accumulated over decades, but environmental remediation protocols are fairly standard now. No, the real nightmare lies in what else shares the underground space. Over the past century, telecom cables, gas mains, high-voltage power lines, and optic fibre conduits have been routed right over, under, or even through old culverts without any coordinated master plan. Rerouting that spider's web without cutting off internet or electricity to thousands of residents requires surgical precision and accounts for a massive chunk of the project timeframe."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "And how do local communities feel when bulldozers show up to tear up roads?"
+     },
+     {
+      "sp": "Evelyn",
+      "v": "f2",
+      "text": "There's nearly always initial resistance, though not for the reasons people expect. You might think residents would worry about rats or stagnant water smells. In reality, the loudest outcry is almost invariably about the sacrifice of kerbside parking spaces or access lanes. People are so accustomed to car-centric street layouts that the prospect of giving up thirty parking bays outside their flats to make room for reeds and kingfishers genuinely frightens them. It requires extensive town hall meetings to demonstrate that property values and everyday quality of life actually increase once the water is flowing."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Once a river sees sunlight again, how quickly does wildlife return?"
+     },
+     {
+      "sp": "Evelyn",
+      "v": "f2",
+      "text": "It is nothing short of miraculous. You would think that after being entombed in darkness for a century and a half, an ecosystem would take decades to reboot. Yet within months of removing concrete covers, mayflies, caddisflies, and freshwater invertebrates appear from upstream tributaries, and their arrival triggers an almost instantaneous return of native fish like trout and sticklebacks. You don't even have to reintroduce them artificially; as soon as oxygen levels rise and gravel beds are exposed, fish migrate back into urban corridors that were completely sterile for generations."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "For listeners inspired to discover whether there's a forgotten river under their own town, what's your advice?"
+     },
+     {
+      "sp": "Evelyn",
+      "v": "f2",
+      "text": "Don't bite off more than you can chew by demanding the daylighting of an entire five-kilometre river corridor right away. That will terrify the local council with prohibitive cost estimates. Instead, seek out a modest, unbuilt site—like a neglected corner of a public park or an underutilised municipal car park—where a sixty-metre stretch can be brought to light. A pocket project like that acts as a visible proof of concept. When citizens and councillors actually stroll beside running water and hear it bubbling, the momentum for broader restorative schemes becomes unstoppable."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "Why were many urban rivers originally channelled into underground culverts during the nineteenth century?",
+        "options": [
+         "to free up land for rapid residential expansion",
+         "to address severe sanitation and epidemic hazards",
+         "to supply factories with a reliable source of power",
+         "to prevent natural riverbanks from eroding"
+        ],
+        "answer": "B",
+        "explain": "Evelyn explains that rivers were open cesspools causing cholera outbreaks, concluding that 'the driving motivation was curbing rampant disease' while freeing up land was only a 'welcome side-benefit'."
+       },
+       {
+        "n": 16,
+        "q": "According to Evelyn, what is the primary factor persuading city authorities to fund daylighting projects?",
+        "options": [
+         "lowering air temperatures across surrounding neighbourhoods",
+         "purifying urban runoff before it reaches the sea",
+         "creating permeable areas that reduce flash flooding",
+         "providing emergency water reserves during droughts"
+        ],
+        "answer": "C",
+        "explain": "Evelyn states that replacing concrete embankments with vegetated floodplains gives high water room to spread out, noting that 'it's that sheer flood resilience that convinces skeptical city treasurers to sign off on budgets'."
+       },
+       {
+        "n": 17,
+        "q": "What does Evelyn identify as the biggest technical challenge during a daylighting project?",
+        "options": [
+         "removing toxic sediment that has settled in culverts",
+         "negotiating rights of way with private landowners",
+         "redirecting traffic along heavily congested streets",
+         "preserving existing subterranean utility infrastructure"
+        ],
+        "answer": "D",
+        "explain": "Evelyn notes that 'the real nightmare lies in what else shares the underground space', including cables, gas mains, and power lines, and that rerouting this 'spider's web without cutting off internet or electricity... accounts for a massive chunk of the project timeframe'."
+       },
+       {
+        "n": 18,
+        "q": "How do local residents usually react when a daylighting project is first proposed?",
+        "options": [
+         "They fear that exposed water will attract pests and vermin.",
+         "They worry about the loss of available parking spaces.",
+         "They are indifferent until construction actually begins.",
+         "They doubt whether the historic river can ever be clean again."
+        ],
+        "answer": "B",
+        "explain": "Evelyn states that 'the loudest outcry is almost invariably about the sacrifice of kerbside parking spaces or access lanes. People are so accustomed to car-centric street layouts that the prospect of giving up thirty parking bays... genuinely frightens them.'"
+       },
+       {
+        "n": 19,
+        "q": "What does Evelyn say about the ecological recovery of daylighted rivers?",
+        "options": [
+         "Native fish species recolonise the waterways surprisingly fast.",
+         "Invasive aquatic plants tend to outcompete indigenous flora.",
+         "Insect populations take several years to establish viable colonies.",
+         "Water quality remains poor unless artificial filtration is installed."
+        ],
+        "answer": "A",
+        "explain": "Evelyn describes wildlife return as 'nothing short of miraculous', adding that insects arrive within months and 'triggers an almost instantaneous return of native fish like trout and sticklebacks. You don't even have to reintroduce them artificially'."
+       },
+       {
+        "n": 20,
+        "q": "What advice does Evelyn offer to community groups campaigning for daylighting in their area?",
+        "options": [
+         "focus on uncovering short, highly visible sections first",
+         "lobby national government ministers directly for funding",
+         "partner with heritage historians rather than ecologists",
+         "avoid getting bogged down in cost-benefit analyses"
+        ],
+        "answer": "A",
+        "explain": "Evelyn advises campaigners: 'Instead, seek out a modest, unbuilt site... where a sixty-metre stretch can be brought to light. A pocket project like that acts as a visible proof of concept.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Volunteering on trail maintenance projects (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about volunteering on trail maintenance projects in mountainous and rural areas.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I'd spent eight years working as a financial analyst in the city, but I'd reached a point where I couldn't bear staring at spreadsheets anymore. I wanted to transition into countryside management, but every entry-level role required proven outdoor track records. Committing two weekends a month to rebuilding eroded hiking paths seemed the most direct way to get hands-on conservation experience on my CV. We spent hours lugging granite blocks up scree slopes to construct pitched stone steps. At first I thought it was just brute force, but our team leader showed us how dry-stone paths rely on subtle angles and gravitational locking that have been refined since medieval times. Looking at an ancient stairway in the hills now, I marvel at the sheer engineering genius behind every single slab."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "I was completing an advanced mountain leader certificate, and although I had logged plenty of high-altitude treks, candidates were expected to demonstrate community contribution by undertaking trail preservation work. It felt like a box-ticking exercise initially, just another compulsory hoop to jump through before my final assessment. But what completely blew me away was the camaraderie. I was paired with Arthur, an eighty-two-year-old retired shipwright who had been repairing cairns and drainage ditches on the fells for over four decades. Despite the fifty-year gap between us, we bonded instantly over bad trail jokes and thermos flasks of tea. We still meet up every fortnight for walks, and he's taught me more about life than anyone I know."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "My family had spent every summer holiday hiking through the Lake District since I was a toddler. The fells gave me my fondest childhood memories and a lifelong passion for the outdoors. Seeing how millions of boots were tearing fragile peat bogs apart along popular ridgelines felt like a personal blow. I didn't join to build my CV or anything like that; I just felt a moral obligation to return the favour to a landscape that had given me so much solace. The work was exhausting—clearing culverts and swinging mattocks in torrential downpours. But working alongside seasoned carpenters on timber footbridges did wonders for my practical competence. Before that summer, I wouldn't have dared pick up a drill or replace a broken garden gate. Now, I tackle home repairs with complete self-assurance that I can figure out any structural problem."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "After moving to a remote rural valley for freelance translation, I found myself going days on end without speaking to another living soul. The solitude, which I'd romanticised at first, became suffocating. When I spotted a flyer on a village noticeboard asking for volunteers to clear fallen timber and dig out drainage run-offs along the national trail, I jumped at the opportunity purely to break out of that bubble and interact with other human beings. I've always been a self-effacing, behind-the-scenes person who avoids the spotlight. But when our project supervisor was called away on an emergency on our second weekend, the group was dithering over how to stabilise a crumbling slope. Without really thinking, I stepped in, divided the tasks based on everyone's strengths, and kept morale high despite freezing rain. Realising that I could coordinate people effectively and earn their trust was an incredible revelation."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "As an emergency department doctor, my weekly shifts are an endless barrage of sirens, monitors, and life-and-death decisions under neon strip lights. By Sunday evening, my nervous system was constantly in overdrive. I signed up for a week-long volunteer camp on the coastal footpath not because I had any grand aspirations, but simply as a desperate bid to shut my brain off from work pressures and do something raw, elemental, and outdoors. Spending eight solid hours exposed on headlands completely retuned my senses. I used to rely solely on smartphone weather apps, but working out there taught me to read atmospheric shifts in real time—the way cloud shadows darken over the water before a squall, or how wind shifts predict rain hours before it arrives. It's transformed how I plan any outdoor venture."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for volunteering.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to escape the stress of an intense job"
+       },
+       {
+        "key": "B",
+        "text": "to fulfil a requirement for a qualification"
+       },
+       {
+        "key": "C",
+        "text": "to give something back to an area they loved"
+       },
+       {
+        "key": "D",
+        "text": "to spend productive time with a friend"
+       },
+       {
+        "key": "E",
+        "text": "to gain practical conservation experience for a career switch"
+       },
+       {
+        "key": "F",
+        "text": "to overcome a period of personal isolation"
+       },
+       {
+        "key": "G",
+        "text": "to test their physical stamina after an injury"
+       },
+       {
+        "key": "H",
+        "text": "to challenge themselves in an unfamiliar environment"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "E",
+        "explain": "Speaker 1 explains: 'I wanted to transition into countryside management, but every entry-level role required proven outdoor track records... the most direct way to get hands-on conservation experience on my CV.'"
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "B",
+        "explain": "Speaker 2 mentions completing an advanced mountain leader certificate where 'candidates were expected to demonstrate community contribution by undertaking trail preservation work. It felt like a box-ticking exercise initially'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "C",
+        "explain": "Speaker 3 says: 'The fells gave me my fondest childhood memories... I just felt a moral obligation to return the favour to a landscape that had given me so much solace.'"
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "F",
+        "explain": "Speaker 4 recalls that living in a remote valley meant 'The solitude, which I'd romanticised at first, became suffocating... I jumped at the opportunity purely to break out of that bubble and interact with other human beings.'"
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "Speaker 5, an emergency doctor whose 'nervous system was constantly in overdrive', signed up 'simply as a desperate bid to shut my brain off from work pressures and do something raw, elemental, and outdoors'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what unexpected benefit or outcome each speaker experienced. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "gaining an appreciation for traditional stonework techniques"
+       },
+       {
+        "key": "B",
+        "text": "building a lasting connection with the local community"
+       },
+       {
+        "key": "C",
+        "text": "feeling motivated to campaign for environmental causes"
+       },
+       {
+        "key": "D",
+        "text": "discovering an aptitude for team leadership"
+       },
+       {
+        "key": "E",
+        "text": "developing a deeper awareness of mountain weather patterns"
+       },
+       {
+        "key": "F",
+        "text": "finding relief from chronic sleeping difficulties"
+       },
+       {
+        "key": "G",
+        "text": "gaining greater confidence when tackling practical DIY tasks at home"
+       },
+       {
+        "key": "H",
+        "text": "forming an enduring friendship with someone of a different generation"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "A",
+        "explain": "Speaker 1 notes: 'our team leader showed us how dry-stone paths rely on subtle angles and gravitational locking... Looking at an ancient stairway in the hills now, I marvel at the sheer engineering genius behind every single slab.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "H",
+        "explain": "Speaker 2 speaks of pairing with an eighty-two-year-old retired shipwright: 'Despite the fifty-year gap between us, we bonded instantly... We still meet up every fortnight for walks, and he's taught me more about life than anyone I know.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "G",
+        "explain": "Speaker 3 states: 'working alongside seasoned carpenters on timber footbridges did wonders for my practical competence... Now, I tackle home repairs with complete self-assurance that I can figure out any structural problem.'"
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "Speaker 4 recalls taking charge when the supervisor was absent: 'Without really thinking, I stepped in, divided the tasks based on everyone's strengths... Realising that I could coordinate people effectively and earn their trust was an incredible revelation.'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "E",
+        "explain": "Speaker 5 describes how being outdoors 'taught me to read atmospheric shifts in real time—the way cloud shadows darken over the water before a squall, or how wind shifts predict rain hours before it arrives.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
