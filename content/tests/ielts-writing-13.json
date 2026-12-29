@@ -1,0 +1,108 @@
+{
+ "id": "ielts-writing-13",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 13",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of newly qualified graduates in five academic disciplines who secured full-time employment within six months of graduation in 2015 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Full-time employment rate of graduates within six months by discipline (%), 2015 and 2023",
+     "unit": "%",
+     "labels": [
+      "Nursing & Healthcare",
+      "Computer Science",
+      "Civil Engineering",
+      "Business & Finance",
+      "Humanities & Arts"
+     ],
+     "series": [
+      {
+       "name": "2015",
+       "values": [
+        78,
+        82,
+        71,
+        68,
+        49
+       ]
+      },
+      {
+       "name": "2023",
+       "values": [
+        89,
+        76,
+        81,
+        64,
+        44
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt, specifying the five disciplines, the six-month post-graduation timeframe, and the two survey years.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ năm ngành học, mốc thời gian sáu tháng sau khi tốt nghiệp và hai năm khảo sát."
+     },
+     {
+      "en": "Overview: highlight the contrasting trajectories—growth in Nursing & Healthcare and Civil Engineering versus declines in the other three fields—and note the leadership shift and the persistently lowest position of Humanities & Arts.",
+      "vi": "Tổng quan: làm nổi bật hai xu hướng trái ngược — tăng trưởng ở Điều dưỡng & Y tế và Kỹ thuật Xây dựng so với sự suy giảm ở ba ngành còn lại — đồng thời nêu sự thay đổi vị trí dẫn đầu và mức thấp nhất kéo dài của Nhân văn & Nghệ thuật."
+     },
+     {
+      "en": "Body 1: compare the top three fields in 2023, detailing the surges in Nursing & Healthcare and Civil Engineering alongside the rank reversal of Computer Science.",
+      "vi": "Thân bài 1: so sánh ba ngành đứng đầu năm 2023, phân tích mức tăng mạnh của Điều dưỡng & Y tế và Kỹ thuật Xây dựng cùng sự tụt hạng của Khoa học Máy tính."
+     },
+     {
+      "en": "Body 2: report the downward trends in Business & Finance and Humanities & Arts, emphasising the widening gap between the lowest- and highest-performing disciplines.",
+      "vi": "Thân bài 2: trình bày xu hướng giảm ở Kinh doanh & Tài chính và Nhân văn & Nghệ thuật, nhấn mạnh khoảng cách ngày càng nới rộng giữa ngành có tỷ lệ việc làm thấp nhất và cao nhất."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The bar chart compares the proportions of recent graduates across five subject areas who entered full-time employment within half a year of completing their degrees in 2015 and 2023.\n\nOverall, graduate employment prospects improved considerably in Nursing & Healthcare and Civil Engineering, whereas the remaining three disciplines experienced modest declines. Over the period, Nursing & Healthcare replaced Computer Science as the leading field, while Humanities & Arts consistently recorded the lowest employment rate.\n\nLooking first at the three strongest disciplines in 2023, Nursing & Healthcare saw the sharpest expansion, climbing by 11 percentage points from 78% in 2015 to 89% eight years later. Civil Engineering followed a comparable upward path, rising by 10 percentage points from 71% to 81%. In contrast, Computer Science moved in the opposite direction: having held first place at 82% in 2015, its rate fell to 76% in 2023, causing it to slip behind both healthcare and engineering into third position.\n\nA downward pattern was also evident in the two remaining fields. Business & Finance edged down from 68% to 64% over the eight-year span. Meanwhile, Humanities & Arts remained well below all other subjects, decreasing from 49% to 44%. Consequently, the gap between the highest and lowest employment rates widened from 33 percentage points in 2015 to 45 percentage points in 2023, leaving humanities graduates at just under half the rate achieved in Nursing & Healthcare.",
+    "notes": {
+     "en": "Well-synthesised overview capturing both divergent trends and rank changes without citing figures; precise distinction between percentages and percentage-point changes (*climbing by 11 percentage points*); cohesive grouping by performance tier; natural Band 7.5–8.0 lexical range (*trajectories, modest declines, edged down, widened*); around 230 words.",
+     "vi": "Đoạn tổng quan khái quát tốt cả hai xu hướng trái ngược và sự thay đổi thứ hạng mà không đưa số liệu; phân biệt chính xác giữa phần trăm và điểm phần trăm (*climbing by 11 percentage points*); nhóm số liệu mạch lạc theo nhóm ngành; vốn từ tự nhiên ở mức Band 7.5–8.0 (*modest declines, edged down, widened*); khoảng 230 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Nowadays, an increasing number of people obtain news primarily from social media platforms that tailor content to users' existing interests, rather than from traditional newspapers or broadcast journalism.\n\nDo the advantages of this trend outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the shift from legacy journalism to algorithmically curated social media feeds and state a clear thesis (the disadvantages outweigh the advantages).",
+      "vi": "Mở bài: diễn đạt lại sự chuyển dịch từ báo chí truyền thống sang bảng tin mạng xã hội được cá nhân hóa bằng thuật toán và nêu rõ luận điểm (bất lợi vượt trội hơn lợi ích)."
+     },
+     {
+      "en": "Body 1: acknowledge the merits—effortless, real-time access to updates and visibility for niche issues or local voices often overlooked by mainstream editors.",
+      "vi": "Thân bài 1: ghi nhận các ưu điểm — tiếp cận tin tức tức thời, thuận tiện và tạo không gian cho các chủ đề chuyên biệt hoặc tiếng nói địa phương vốn dễ bị báo chí chính thống bỏ qua."
+     },
+     {
+      "en": "Body 2: first major drawback—algorithmic echo chambers intensify confirmation bias, fragment public debate, and erode a shared factual foundation.",
+      "vi": "Thân bài 2: bất lợi lớn thứ nhất — buồng vang thuật toán khuếch đại thiên kiến xác nhận, chia rẽ tranh luận xã hội và làm xói mòn nền tảng thông tin chung."
+     },
+     {
+      "en": "Body 3: second major drawback—weak editorial oversight enables sensationalised misinformation to outpace verified reporting, undermining institutional trust.",
+      "vi": "Thân bài 3: bất lợi lớn thứ hai — thiếu kiểm duyệt biên tập khiến thông tin sai lệch mang tính giật gân lan truyền nhanh hơn tin đã kiểm chứng, làm suy giảm niềm tin vào các thiết chế."
+     },
+     {
+      "en": "Conclusion: weigh both sides and reaffirm that the civic and informational costs of personalised feeds outweigh their convenience.",
+      "vi": "Kết bài: cân nhắc hai mặt và tái khẳng định rằng cái giá phải trả về mặt công dân và độ tin cậy thông tin lớn hơn sự tiện lợi của bảng tin cá nhân hóa."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The way citizens stay informed has changed profoundly over the past decade, with algorithmically curated social media feeds increasingly displacing print newspapers and television bulletins. Although personalised platforms deliver undeniable convenience and amplify underrepresented perspectives, I believe their detrimental effects on public discourse and informational reliability far outweigh these benefits.\n\nOn the positive side, tailored news feeds make keeping up with current affairs remarkably efficient. Rather than sifting through lengthy broadcasts or broadsheets, users receive instantaneous updates aligned with their professional or personal priorities. Moreover, social platforms have democratised news distribution by allowing independent journalists and local communities to reach wide audiences without passing through traditional editorial gatekeepers. For instance, regional environmental crises or niche scientific breakthroughs can now gain rapid visibility among engaged readers within hours of emerging.\n\nNevertheless, these advantages come at a steep civic cost, chief among which is the creation of ideological echo chambers. Because social media algorithms are designed to maximise user engagement rather than editorial balance, they consistently promote content that validates a reader's existing assumptions. Over time, individuals become insulated from opposing viewpoints and challenging facts, reinforcing confirmation bias and deepening social polarisation. A healthy democracy relies on citizens sharing a common baseline of factual reality, yet personalised feeds systematically fragment that shared understanding.\n\nEqually troubling is the erosion of verification standards. Established newsrooms operate under legal accountability and editorial protocols that require corroborating sources before publication. By contrast, viral posts on social networks face minimal pre-publication scrutiny, enabling emotionally charged falsehoods to spread far more rapidly than measured corrections. During recent public health emergencies, for example, misleading claims shared within closed online communities frequently undermined evidence-based medical guidance, demonstrating how easily unverified content can cause real-world harm.\n\nIn conclusion, while personalised social media feeds offer speed and wider participation in news sharing, these conveniences do not compensate for the spread of misinformation and the fragmentation of public debate. Unless users deliberately supplement such feeds with independent, rigorously edited journalism, the shift away from traditional news sources remains largely harmful to society.",
+    "notes": {
+     "en": "Clear, nuanced thesis established in the introduction and sustained throughout; sophisticated evaluation that weighs convenience against structural civic harm; well-developed topic sentences and relevant real-world illustrations; natural Band 7.5–8.0 academic vocabulary (*algorithmically curated, editorial gatekeepers, echo chambers, corroborating sources, confirmation bias*); about 345 words.",
+     "vi": "Luận điểm rõ ràng, sắc sảo ngay từ mở bài và xuyên suốt toàn bài; đánh giá có chiều sâu khi đặt sự tiện lợi bên cạnh tổn hại mang tính cấu trúc đối với xã hội; câu chủ đề mạch lạc cùng ví dụ thực tế thuyết phục; từ vựng học thuật tự nhiên ở mức Band 7.5–8.0 (*algorithmically curated, editorial gatekeepers, echo chambers, corroborating sources, confirmation bias*); khoảng 345 từ."
+    }
+   }
+  ]
+ }
+}

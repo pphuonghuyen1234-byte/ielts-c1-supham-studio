@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-13",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 13",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What do you usually do first thing in the morning?",
+      "model": "After I turn off my alarm, I usually drink a large glass of water and wash my face to wake myself up. Then I check my phone quickly for any urgent messages before getting dressed and having a simple breakfast."
+     },
+     {
+      "q": "Do you prefer waking up early or staying in bed late?",
+      "model": "I definitely prefer waking up early during the week because the house is quiet and I can get ready without rushing. On Sundays, though, I like to sleep in for an extra hour or two to catch up on rest."
+     },
+     {
+      "q": "Has your morning routine changed compared with a few years ago?",
+      "model": "Yes, quite a lot. When I was in high school, I used to skip breakfast and leave home at the last minute. Now I wake up thirty minutes earlier so I can eat properly and plan my tasks for the day."
+     },
+     {
+      "q": "Do you enjoy taking photos with your phone or a camera?",
+      "model": "I enjoy taking photos on my phone because it is always in my pocket and very easy to use. I'm not a serious photographer, so I mostly take casual pictures of places I visit or meals I share with friends."
+     },
+     {
+      "q": "What kind of things do you like to photograph most?",
+      "model": "Usually nice scenery, like colourful sunsets or quiet streets after it rains. I also like taking candid photos of my family during birthdays or holidays because those moments feel much more natural than posed pictures."
+     },
+     {
+      "q": "Do you prefer keeping photos on your phone or printing them out?",
+      "model": "Most of my photos stay on my phone or in cloud storage because it's convenient and doesn't cost anything. However, I still print out a few special family photos once a year to put in frames around the house."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a practical skill that you learned from a family member.",
+     "points": [
+      "what the skill is",
+      "who taught you how to do it",
+      "how long it took you to learn"
+     ],
+     "final": "and explain why this skill is useful to you today.",
+     "model": "I'd like to talk about learning how to mend torn clothes and sew on buttons by hand, which is a simple skill I picked up from my grandmother when I was about twelve years old.\n\nAt that time, I used to play football after school almost every day, so my shirts and shorts were constantly getting small tears or losing buttons. Instead of throwing them away or buying new ones, my grandmother offered to show me how to fix them myself. She sat me down at the dining table with a small sewing kit and explained how to thread a needle, tie a neat knot, and make even stitches along the edge of the fabric.\n\nIt didn't take very long to learn the basics. In the first afternoon, my stitches looked messy and crooked, and I accidentally poked my finger once or twice. However, after practising on a few old pillowcases over the following two weekends, I became much more confident and steady with my hands.\n\nEven though I don't sew every week, this skill is still very useful to me today. Whenever a button falls off a jacket before an important class or a seam opens in a favourite bag, I can repair it in ten minutes instead of paying a tailor or wasting money on a replacement. More importantly, it reminds me to take care of the things I own rather than treating clothes as disposable."
+    },
+    "questions": [
+     {
+      "q": "Have you ever taught this skill to anyone else?",
+      "model": "Yes, I actually showed my younger cousin how to sew a button onto his school shirt last year. He thought it looked complicated at first, so he was quite proud when he managed to do it neatly on his own."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "What practical skills do you think every young person should learn before leaving school?",
+      "model": "In my opinion, teenagers should definitely learn basic cooking, simple home repairs, and how to manage a personal budget. While academic subjects are important for exams and future careers, these everyday skills help young adults live independently once they move away from home. Without them, people often spend too much money on takeaway food or minor services they could easily handle themselves."
+     },
+     {
+      "q": "Is it better to learn practical skills from family members or from online tutorials?",
+      "model": "Both have clear advantages, depending on the situation. Learning from a family member is great because they can watch what you are doing and correct small mistakes straight away, plus it creates nice memories together. On the other hand, online videos are very helpful when nobody around you knows a specific skill, since you can pause and replay each step as many times as you need."
+     },
+     {
+      "q": "Why do you think fewer people repair broken items at home nowadays?",
+      "model": "I think there are two main reasons. First, many modern products, especially cheap electronics and fast-fashion clothes, are made in a way that makes them hard to fix, so buying a new one is often quicker and almost as cheap. Second, people have very busy schedules now, so they prefer replacing something immediately rather than spending an evening trying to repair it."
+     },
+     {
+      "q": "Do you think schools should spend more time teaching practical life skills instead of traditional subjects?",
+      "model": "I wouldn't say practical skills should replace traditional subjects like maths, science, or literature, because students still need strong academic foundations for university and skilled jobs. However, adding a short weekly workshop on cooking, financial literacy, or first aid would be very sensible. That way, students gain useful life experience without falling behind in their main studies."
+     }
+    ]
+   }
+  ]
+ }
+}

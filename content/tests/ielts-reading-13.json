@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-13",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 13",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Sealed in tin: the invention of canned food",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Early sea voyages and military campaigns depended on food that would not spoil. Sailors and soldiers relied on salted meat, dried biscuits and pickled vegetables, which were heavy, unpleasant to eat and often lacked essential vitamins. As a result, illness caused by poor diet killed more troops and sailors in many eighteenth-century wars than enemy weapons did. Governments therefore had a strong practical motive to find a better way of keeping food fresh for months at a time."
+     },
+     {
+      "label": "",
+      "text": "In 1795, the French government offered a prize of 12,000 francs to anyone who could invent a reliable method of preserving food for the army and navy. The prize was won fourteen years later by Nicolas Appert, a chef and confectioner who had spent years experimenting in a workshop near Paris. Appert placed meat, vegetables and fruit inside thick glass bottles, sealed them tightly with cork and wax, and boiled them in hot water for several hours. Although he did not know about bacteria, which were only properly understood decades later, his method killed the microorganisms that cause food to rot."
+     },
+     {
+      "label": "",
+      "text": "Appert's glass bottles worked remarkably well, but they had a serious drawback: they were heavy and easily broken during transport. In 1810, a British merchant named Peter Durand patented a similar process using vessels made of thin iron sheets coated with tin instead of glass. Durand himself never opened a factory to produce the new containers; instead, he sold his patent to two engineers, Bryan Donkin and John Hall, who established the world's first commercial canning factory in south London in 1813."
+     },
+     {
+      "label": "",
+      "text": "Early cans were slow and difficult to manufacture. A skilled worker using hand tools could seal only about five or six cans an hour, compared with the hundreds or thousands produced per minute by modern machines. Because the iron walls were thick and the lids were soldered firmly in place, the containers were also extremely hard to open. For more than forty years, tins of food were sold without a dedicated opener. Instructions printed on the labels advised buyers to use a chisel and hammer, and soldiers frequently opened them with knives or bayonets."
+     },
+     {
+      "label": "",
+      "text": "Despite these inconveniences, demand for canned food grew steadily. The British Royal Navy bought large quantities for long expeditions, including voyages to the Arctic, where cans proved far more reliable than wooden barrels of salt pork. When some nineteenth-century Arctic explorers became ill, later historians suspected lead poisoning from the solder used to seal the tins, although modern researchers now argue that other factors, such as extreme cold and poor nutrition, played a larger role."
+     },
+     {
+      "label": "",
+      "text": "What finally brought canned food into ordinary kitchens was a combination of cheaper steel, faster machinery and, perhaps most importantly, a practical tool for getting into the tin. In the late 1850s, inventors in the United States and Britain began patenting simple lever-style can openers, followed in 1870 by the first design with a sharp cutting wheel. Around the same time, the American Civil War introduced millions of soldiers to tinned rations such as condensed milk, beans and beef. When the war ended, many of them continued to buy the same products at home."
+     },
+     {
+      "label": "",
+      "text": "By the end of the nineteenth century, canned food had transformed not only military supplies but everyday shopping. Fruit grown in California or salmon caught in Alaska could be eaten safely in Europe a year later, regardless of the season. Today, packaging has diversified to include plastic pouches, frozen meals and refrigerated lorries, yet the basic principle discovered by Nicolas Appert—sealing food inside an airtight container and heating it—remains largely unchanged."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "In many eighteenth-century wars, poor diet caused more deaths among soldiers and sailors than fighting did.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'illness caused by poor diet killed more troops and sailors in many eighteenth-century wars than enemy weapons did.' (Bệnh tật do ăn uống kém gây tử vong nhiều hơn vũ khí của kẻ thù.)"
+       },
+       {
+        "n": 2,
+        "q": "Nicolas Appert used knowledge of bacteria to develop his food-preserving method.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'Although he did not know about bacteria, which were only properly understood decades later'. Appert succeeded without knowing about bacteria."
+       },
+       {
+        "n": 3,
+        "q": "Appert used the prize money to build a large factory outside Paris.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 says he worked in a workshop near Paris and won the prize, but does not say how he spent the prize money."
+       },
+       {
+        "n": 4,
+        "q": "Peter Durand sold the rights to his tin-can patent rather than running a factory himself.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: 'Durand himself never opened a factory to produce the new containers; instead, he sold his patent to two engineers'."
+       },
+       {
+        "n": 5,
+        "q": "Early tin cans were sold together with specially designed opening tools.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: 'For more than forty years, tins of food were sold without a dedicated opener.'"
+       },
+       {
+        "n": 6,
+        "q": "The Royal Navy paid less for tin cans than it had previously paid for wooden barrels.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 states that cans 'proved far more reliable than wooden barrels', but does not compare their prices."
+       },
+       {
+        "n": 7,
+        "q": "Exposure to canned rations during the American Civil War helped increase sales to ordinary households afterwards.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6: the war 'introduced millions of soldiers to tinned rations... When the war ended, many of them continued to buy the same products at home.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Appert's method: glass bottles were sealed tightly with ________ and wax before being boiled.",
+        "answer": [
+         "cork"
+        ],
+        "explain": "Paragraph 2: 'sealed them tightly with cork and wax, and boiled them in hot water for several hours'."
+       },
+       {
+        "n": 9,
+        "q": "Early tin cans: containers were made from thin iron sheets covered with ________.",
+        "answer": [
+         "tin"
+        ],
+        "explain": "Paragraph 3: 'vessels made of thin iron sheets coated with tin instead of glass'."
+       },
+       {
+        "n": 10,
+        "q": "Opening early cans: labels advised customers to use a ________ and hammer.",
+        "answer": [
+         "chisel"
+        ],
+        "explain": "Paragraph 4: 'Instructions printed on the labels advised buyers to use a chisel and hammer'."
+       },
+       {
+        "n": 11,
+        "q": "Arctic expeditions: some historians suspected that solder caused ________ poisoning.",
+        "answer": [
+         "lead"
+        ],
+        "explain": "Paragraph 5: 'later historians suspected lead poisoning from the solder used to seal the tins'."
+       },
+       {
+        "n": 12,
+        "q": "New openers: an 1870 design featured a sharp cutting ________.",
+        "answer": [
+         "wheel"
+        ],
+        "explain": "Paragraph 6: 'followed in 1870 by the first design with a sharp cutting wheel'."
+       },
+       {
+        "n": 13,
+        "q": "Everyday shopping: people in Europe could safely eat Californian fruit or Alaskan ________ out of season.",
+        "answer": [
+         "salmon"
+        ],
+        "explain": "Paragraph 7: 'Fruit grown in California or salmon caught in Alaska could be eaten safely in Europe a year later'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Voices through the ground: how elephants communicate across long distances",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Anyone who has stood near a group of elephants knows they are rarely silent. They trumpet loudly when alarmed, rumble softly when greeting a calf, and roar during moments of conflict. Yet for decades, researchers noticed something puzzling: separate elephant herds living several kilometres apart would often change direction, freeze in alarm, or head towards the same waterhole at almost exactly the same moment, even when they were completely out of sight of one another. How the animals coordinated these movements remained a mystery until scientists began listening beyond the range of the human ear."
+     },
+     {
+      "label": "B",
+      "text": "In the mid-1980s, acoustic biologist Katy Payne was standing near the Asian elephant enclosure at a zoo in Portland when she felt a faint throbbing sensation in the air around her. She recognised the feeling immediately from her experience singing near large church pipe organs, which produce notes so low that they are felt rather than heard. Using specialised recording equipment, Payne and her colleagues discovered that elephants regularly produce powerful low-frequency rumbles known as infrasound. Because human ears cannot normally detect sounds below about 20 hertz, much of an elephant's everyday conversation had been completely invisible to observers."
+     },
+     {
+      "label": "C",
+      "text": "Infrasound has a remarkable physical advantage in open landscapes such as savannas and grasslands. Unlike high-pitched calls, which scatter quickly when they hit trees, bushes and uneven ground, low-frequency sound waves have very long wavelengths that bend easily around obstacles and lose energy slowly. In ideal atmospheric conditions, especially around sunset and early evening when cool air settles near the ground, an elephant's infrasonic rumble can travel as far as ten kilometres. This allows family members separated while foraging to stay in contact and helps solitary males locate females ready to mate."
+     },
+     {
+      "label": "D",
+      "text": "More surprising still is the discovery that elephants do not rely only on the air to carry their messages. When an elephant rumbles or stomps heavily on the ground, part of the energy travels directly through the soil as seismic vibrations. Depending on the type of earth and rock beneath them, these ground-borne waves can travel faster and further than airborne sound in some environments, occasionally reaching distances of several kilometres. Researchers who played recorded warning calls through the ground observed elephant herds immediately freezing, pressing their feet firmly into the soil and moving cautiously away from the source."
+     },
+     {
+      "label": "E",
+      "text": "To read these subtle ground signals, elephants possess specialised anatomy in their feet and trunks. Their broad, cushioned footpads contain dense clusters of pressure-sensitive nerve endings called Pacinian corpuscles, which detect tiny vibrations arriving from the earth. Scientists have also found evidence that vibrations may travel up through the massive bones of the legs to the inner ear—a pathway known as bone conduction. Many elephants even lean slightly forward when alert, placing more weight on their sensitive front feet to amplify faint incoming tremors, while holding their trunks still above the ground to test the air simultaneously."
+     },
+     {
+      "label": "F",
+      "text": "Long-distance communication brings clear benefits for survival, but it is increasingly disrupted by human activity. Heavy lorries moving along unpaved roads, mining explosions, railway lines and growing towns all generate constant low-frequency noise and ground vibrations that overlap with the frequencies elephants use. In parts of East and Southern Africa, researchers have noticed that elephants living close to busy roads call less frequently, alter the pitch of their rumbles, or abandon traditional feeding corridors altogether. When noisy infrastructure cuts across a habitat, it can weaken the social links holding extended elephant families together."
+     },
+     {
+      "label": "G",
+      "text": "Understanding this hidden acoustic world is helping conservationists design smarter protection strategies. Instead of focusing only on the physical space an animal needs, some wildlife managers now measure 'soundscapes' when planning national parks and migration corridors. Placing speed limits on vehicles near sensitive reserves, rerouting heavy machinery away from breeding areas, and using acoustic sensors to track elephant movements without disturbing them are all becoming practical tools. Protecting elephants, researchers increasingly argue, means protecting the quiet they need to hear one another."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "An unexpected feeling that led to a discovery"
+       },
+       {
+        "key": "ii",
+        "text": "How messages travel beneath the surface"
+       },
+       {
+        "key": "iii",
+        "text": "Protecting the quiet animals depend on"
+       },
+       {
+        "key": "iv",
+        "text": "A puzzling pattern of coordinated behaviour"
+       },
+       {
+        "key": "v",
+        "text": "Physical structures that pick up ground signals"
+       },
+       {
+        "key": "vi",
+        "text": "Why low notes travel so far through the air"
+       },
+       {
+        "key": "vii",
+        "text": "Modern noise that interferes with communication"
+       },
+       {
+        "key": "viii",
+        "text": "Differences between Asian and African elephant calls"
+       },
+       {
+        "key": "ix",
+        "text": "Teaching young elephants how to recognise danger"
+       },
+       {
+        "key": "x",
+        "text": "Using elephants to predict natural earthquakes"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "Paragraph A describes 'something puzzling: separate elephant herds living several kilometres apart would often change direction, freeze in alarm, or head towards the same waterhole at almost exactly the same moment'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Katy Payne 'felt a faint throbbing sensation in the air around her', which led to the discovery of elephant infrasound."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vi",
+        "explain": "Paragraph C explains why low-frequency sound waves travel long distances (up to 10 km) in open habitats."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "explain": "Paragraph D discusses how energy from rumbles and stomps 'travels directly through the soil as seismic vibrations'."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E covers the 'specialised anatomy in their feet and trunks', including cushioned footpads, nerve endings and bone conduction."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vii",
+        "explain": "Paragraph F describes human-made noise (lorries, mining, railways, towns) that overlaps with elephant communication frequencies."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "iii",
+        "explain": "Paragraph G describes practical conservation strategies, concluding that protecting elephants 'means protecting the quiet they need to hear one another'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What helped Katy Payne realise that elephants might be making sounds humans cannot hear?",
+        "options": [
+         "Watching herds change direction at the same time in the wild.",
+         "Reading earlier studies of church architecture.",
+         "Feeling a slight vibration similar to one produced by large pipe organs.",
+         "Noticing that zoo elephants stayed silent near visitors."
+        ],
+        "answer": "C",
+        "explain": "Paragraph B: she 'felt a faint throbbing sensation in the air around her' and recognised it from 'singing near large church pipe organs'."
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph C, why are infrasonic rumbles particularly effective in open habitats?",
+        "options": [
+         "Their long wavelengths pass around obstacles without losing energy quickly.",
+         "They move faster during hot afternoon hours than in the evening.",
+         "They bounce off trees and bushes to make the sound louder.",
+         "Only males are able to produce them across long distances."
+        ],
+        "answer": "A",
+        "explain": "Paragraph C: 'low-frequency sound waves have very long wavelengths that bend easily around obstacles and lose energy slowly'."
+       },
+       {
+        "n": 23,
+        "q": "What do elephants often do when they lean forward to detect incoming ground tremors?",
+        "options": [
+         "Stomp their back feet repeatedly on the soil.",
+         "Press their ears flat against the side of their head.",
+         "Trumpet loudly to warn distant herds.",
+         "Put extra weight on their front feet to strengthen faint vibrations."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: elephants 'lean slightly forward when alert, placing more weight on their sensitive front feet to amplify faint incoming tremors'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "When elephants rumble or stomp, energy can pass through the soil as seismic **(24)**. Special nerve endings in their cushioned **(25)** help them sense these faint signals, alongside bone conduction up their legs. In conservation work, scientists now use acoustic **(26)** to monitor where elephants go without causing disturbance.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "vibrations"
+        ],
+        "explain": "Paragraph D: 'part of the energy travels directly through the soil as seismic vibrations'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "footpads"
+        ],
+        "explain": "Paragraph E: 'Their broad, cushioned footpads contain dense clusters of pressure-sensitive nerve endings'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "sensors"
+        ],
+        "explain": "Paragraph G: 'using acoustic sensors to track elephant movements without disturbing them'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Reading emotion: do facial expressions speak a universal language?",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Smile at a stranger almost anywhere in the world, and the gesture is likely to be returned. For more than half a century, a hugely influential theory in psychology has argued that smiling, frowning and widening our eyes in surprise are not cultural habits learnt in childhood, but biological signals shared by all human beings. According to this view, first championed by Charles Darwin and later developed in the 1960s by the American psychologist Paul Ekman, a small set of 'basic emotions'—commonly listed as happiness, sadness, anger, fear, disgust and surprise—produce fixed, recognisable facial expressions across every culture on Earth."
+     },
+     {
+      "label": "",
+      "text": "Ekman tested his hypothesis by travelling to remote communities in Papua New Guinea that had experienced very little contact with outsiders, television or Western magazines. He read short, simple stories—such as losing a child or meeting a friendly visitor—and asked participants to choose the photograph of an American actor's face that best matched the feeling described. Because the villagers selected the expected photographs far more often than chance would predict, Ekman concluded that the link between specific emotions and facial movements must be built into human nature rather than taught by society."
+     },
+     {
+      "label": "",
+      "text": "Yet in recent decades, a growing number of researchers have challenged this neat picture. Critics point out that Ekman's methods often gave participants a limited menu of labels or stories to choose from, which nudges people towards agreement. When scientists ask people to name an emotion freely without giving them a list of choices, cultural differences appear much more clearly. Moreover, photographs taken in laboratories usually show exaggerated, posed expressions that rarely resemble the subtle, fleeting movements of real life. In everyday conversation, people do not simply 'display' anger or joy like actors on a stage; they raise an eyebrow, tighten their lips slightly, or smile awkwardly when feeling embarrassed."
+     },
+     {
+      "label": "",
+      "text": "Perhaps the strongest challenge comes from the role of context. Imagine seeing a photograph of a person with a wide-open mouth, raised brows and bulging eyes. Alone, many viewers will guess fear or shock. Place that same face onto the body of a tennis player who has just won a championship match, however, and onlookers instantly read the expression as overwhelming joy. In experiments where researchers digitally swapped faces onto different bodies or scenes, participants often relied more heavily on posture, tone of voice and the surrounding situation than on the face itself. A face, these critics argue, does not carry a single fixed meaning on its own; it acts as a clue that the brain interprets using everything else happening nearby."
+     },
+     {
+      "label": "",
+      "text": "This debate is far from purely academic, because modern technology increasingly tries to read human faces automatically. Schools, airports, car manufacturers and marketing agencies have invested heavily in 'emotion recognition' software designed to scan faces on camera and label people as frustrated, bored, confident or suspicious. In my view, treating such software as a reliable window into a person's inner thoughts is deeply risky. If even human observers disagree about what a face means when context is missing, a computer trained mainly on posed photographs is even more likely to misread quiet faces, cultural habits or neurodivergent expressions—with potentially unfair consequences in hiring interviews or security checks."
+     },
+     {
+      "label": "",
+      "text": "None of this means that facial expressions are meaningless or that Ekman's work contributed nothing. Humans clearly share certain physical tendencies—laughing when delighted or pulling back from an unpleasant smell—and paying attention to someone's face remains an important part of empathy. What recent research urges us to abandon is the idea that the face is a simple dictionary in which every movement translates cleanly into a single universal feeling. Real emotion is messier, more varied and more social than that. To understand how another person truly feels, we usually need more than a quick glance at a smile or a frown: we need to listen, observe the situation and remain willing to be surprised."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Ekman carried out his fieldwork only in large European cities.",
+        "answer": "NO",
+        "explain": "Paragraph 2: Ekman travelled 'to remote communities in Papua New Guinea that had experienced very little contact with outsiders'."
+       },
+       {
+        "n": 28,
+        "q": "Critics argue that giving participants a fixed set of options makes agreement more likely.",
+        "answer": "YES",
+        "explain": "Paragraph 3: 'Ekman's methods often gave participants a limited menu of labels or stories to choose from, which nudges people towards agreement.'"
+       },
+       {
+        "n": 29,
+        "q": "Ekman later revised his original list to include embarrassment as a basic emotion.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions smiling awkwardly when feeling embarrassed, but never states that Ekman changed his list of basic emotions."
+       },
+       {
+        "n": 30,
+        "q": "People often rely more on body posture and surroundings than on a face alone when judging emotion.",
+        "answer": "YES",
+        "explain": "Paragraph 4: 'participants often relied more heavily on posture, tone of voice and the surrounding situation than on the face itself.'"
+       },
+       {
+        "n": 31,
+        "q": "The writer believes that automatic emotion recognition software provides a reliable way to assess job applicants.",
+        "answer": "NO",
+        "explain": "Paragraph 5: 'treating such software as a reliable window into a person's inner thoughts is deeply risky... with potentially unfair consequences in hiring interviews'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "choose the actor's photograph matching a brief story."
+       },
+       {
+        "key": "B",
+        "text": "differ sharply from subtle expressions seen in daily life."
+       },
+       {
+        "key": "C",
+        "text": "act as an exact record of a person's private thoughts."
+       },
+       {
+        "key": "D",
+        "text": "be read as extreme happiness rather than shock."
+       },
+       {
+        "key": "E",
+        "text": "make more mistakes when cultural habits are unfamiliar."
+       },
+       {
+        "key": "F",
+        "text": "stay hidden from observers in laboratory studies."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "In Ekman's Papua New Guinea research, villagers were asked to",
+        "answer": "A",
+        "explain": "Paragraph 2: 'He read short, simple stories... and asked participants to choose the photograph of an American actor's face that best matched the feeling described.'"
+       },
+       {
+        "n": 33,
+        "q": "Critics claim that posed laboratory photographs tend to",
+        "answer": "B",
+        "explain": "Paragraph 3: lab photographs 'usually show exaggerated, posed expressions that rarely resemble the subtle, fleeting movements of real life'."
+       },
+       {
+        "n": 34,
+        "q": "Placed on the body of a victorious athlete, a wide-eyed face can",
+        "answer": "D",
+        "explain": "Paragraph 4: on a championship tennis player, 'onlookers instantly read the expression as overwhelming joy'."
+       },
+       {
+        "n": 35,
+        "q": "Software trained mainly on posed photos is likely to",
+        "answer": "E",
+        "explain": "Paragraph 5: such software is 'even more likely to misread quiet faces, cultural habits or neurodivergent expressions'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "What is the main idea of paragraph 1?",
+        "options": [
+         "Smiling is taught differently in every country.",
+         "An influential theory claims certain facial expressions are universal across humans.",
+         "Paul Ekman disagreed strongly with Charles Darwin's ideas.",
+         "Surprise is the easiest emotion for children to learn."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1 introduces the influential view developed by Darwin and Ekman that a small set of basic emotions 'produce fixed, recognisable facial expressions across every culture on Earth'."
+       },
+       {
+        "n": 37,
+        "q": "What happens when scientists let people describe facial expressions freely without a list of choices?",
+        "options": [
+         "Participants choose basic emotions faster than before.",
+         "Everyone agrees that anger and fear look identical.",
+         "People refuse to describe photographs of strangers.",
+         "Differences between cultures become much clearer."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 3: 'When scientists ask people to name an emotion freely without giving them a list of choices, cultural differences appear much more clearly.'"
+       },
+       {
+        "n": 38,
+        "q": "Why does the writer mention a tennis player in paragraph 4?",
+        "options": [
+         "To illustrate how context changes the way a face is interpreted.",
+         "To show that athletes express fear more openly than other people.",
+         "To prove that digital photo editing improves emotion research.",
+         "To explain why sports audiences dislike posed photographs."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4 uses the tennis player example to demonstrate how the same wide-eyed face looks like fear alone, but joy in a championship victory context."
+       },
+       {
+        "n": 39,
+        "q": "In paragraph 5, why does the writer express concern about emotion recognition software?",
+        "options": [
+         "It is far too expensive for schools and airports to install.",
+         "It replaces the need for human security staff altogether.",
+         "It can misinterpret genuine expressions and lead to unfair decisions.",
+         "It refuses to operate unless the person is smiling directly at the camera."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 5 warns that software can 'misread quiet faces, cultural habits or neurodivergent expressions—with potentially unfair consequences in hiring interviews or security checks'."
+       },
+       {
+        "n": 40,
+        "q": "Which statement best summarises the writer's overall conclusion?",
+        "options": [
+         "Facial expressions tell us nothing useful about how others feel.",
+         "Understanding real emotions usually requires context beyond the face alone.",
+         "Paul Ekman's experiments remain the only reliable research on emotion.",
+         "Computer programmes will soon outperform humans at reading faces."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6: 'To understand how another person truly feels, we usually need more than a quick glance at a smile or a frown: we need to listen, observe the situation and remain willing to be surprised.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
