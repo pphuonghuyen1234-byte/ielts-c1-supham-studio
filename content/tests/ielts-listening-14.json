@@ -1,0 +1,840 @@
+{
+ "id": "ielts-listening-14",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 14",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Brookside Storage Unit Booking",
+    "context": "A woman phones a self-storage company to enquire about renting a unit.",
+    "script": [
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Good afternoon, Brookside Self-Storage, Mark speaking. How can I help you?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hi there. I'd like to enquire about renting one of your storage units for a few months."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Of course. Let me take down a few details first so I can check availability. Could I have your full name, please?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes, it's Hannah Calkins. That's C, A, L, K, I, N, S."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Calkins — got it. And what is your current home address?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's 18 Hawthorn Avenue. That's H, A, W, T, H, O, R, N."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Lovely. May I ask what you'll be using the storage unit for? Just so we can recommend the right size."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Sure. We used storage a few years ago when we were moving abroad, but actually this time it's just for a house renovation. The builders are redoing our kitchen and downstairs floors, so we need somewhere dry for the furniture."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "That's very common. For furniture from a couple of rooms, we usually offer three sizes: four square metres, six square metres, or nine square metres. The four is fine for boxes and small chairs, while the nine is really for a full three-bedroom house."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "We've got a large sofa, a dining table, and about twenty boxes, so four won't be enough. Nine sounds bigger than we need, so I think I'd better go for six square metres."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Right, let me check which units of that size are free. I have one on the first floor and one on the ground floor."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Is there much difference between them?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "There's a large lift to the first floor, and the price is the same, actually. Most people with heavy furniture prefer the ground floor because you can wheel the trolley straight from your van into the unit."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh, that sounds much easier. I'll definitely take a unit on the ground floor."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Good choice. Now, the standard monthly rate for that unit is £95. However, as you're planning to keep it for at least three months, we give a ten-pound monthly discount. That brings the monthly price down from £95 to £85."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh, great! £85 a month is very reasonable. Are there any restrictions on what I can put inside?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Yes, a few safety rules. We advise against storing anything perishable like food, though sealed tins are fine. More importantly, we strictly forbid anything flammable — so definitely no paint or petrol inside the unit."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "No problem, I'll leave those in the garden shed. What should I bring with me when I come to sign the paperwork and move our things in?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Please bring some photo ID, such as a passport or driving licence. You'll also need to bring your own padlock to secure the door. We do sell them at reception if you forget, though."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "I already have a strong padlock at home, so I'll bring that. And what are your opening hours? We might need to drop a few extra boxes off at the weekend."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "On weekdays the gates stay open until 8 p.m. On Saturdays we close at 7 p.m., and on Sundays we close earlier, at 6.30."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "6.30 on Sunday — fine, I'll remember that. When I arrive on Tuesday morning, who should I ask for?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "I'm off on Tuesday, so please ask for the site manager, Mr Bramwell. That's B, R, A, M, W, E, double L. He'll show you straight to your unit."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Wonderful. Thank you very much for your help, Mark."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "You're welcome. See you soon."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Brookside Self-Storage — Unit Booking",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Hannah ________",
+        "answer": [
+         "Calkins"
+        ],
+        "explain": "The surname is spelled out: C, A, L, K, I, N, S."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Avenue",
+        "answer": [
+         "Hawthorn"
+        ],
+        "explain": "The street name is spelled out: H, A, W, T, H, O, R, N."
+       },
+       {
+        "n": 3,
+        "q": "Reason for storage: house ________",
+        "answer": [
+         "renovation"
+        ],
+        "explain": "Hannah says 'this time it's just for a house renovation'. Moving abroad was a few years ago."
+       },
+       {
+        "n": 4,
+        "q": "Unit size chosen: ________ square metres",
+        "answer": [
+         "6",
+         "six"
+        ],
+        "explain": "She says 'I think I'd better go for six square metres'. Four is too small and nine is bigger than needed."
+       },
+       {
+        "n": 5,
+        "q": "Location: ________ floor",
+        "answer": [
+         "ground"
+        ],
+        "explain": "Hannah says 'I'll definitely take a unit on the ground floor' because it is easier for heavy furniture."
+       },
+       {
+        "n": 6,
+        "q": "Discounted monthly cost: £________",
+        "answer": [
+         "85"
+        ],
+        "explain": "'That brings the monthly price down from £95 to £85.' £95 is the standard rate without the discount."
+       },
+       {
+        "n": 7,
+        "q": "Strictly forbidden items: paint and ________",
+        "answer": [
+         "petrol"
+        ],
+        "explain": "'we strictly forbid anything flammable — so definitely no paint or petrol inside the unit.'"
+       },
+       {
+        "n": 8,
+        "q": "Must bring on arrival: photo ID and a ________",
+        "answer": [
+         "padlock"
+        ],
+        "explain": "'You'll also need to bring your own padlock to secure the door.' Hannah confirms she will bring one from home."
+       },
+       {
+        "n": 9,
+        "q": "Sunday closing time: ________ p.m.",
+        "answer": [
+         "6.30"
+        ],
+        "explain": "'on Sundays we close earlier, at 6.30'. 8 p.m. is weekdays and 7 p.m. is Saturdays."
+       },
+       {
+        "n": 10,
+        "q": "On Tuesday, ask for Mr ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "Mark spells the site manager's name: 'B, R, A, M, W, E, double L'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Northgate Sports Centre Open Day",
+    "context": "The manager of a newly renovated sports centre welcomes visitors on its open day.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Good morning, everyone, and a very warm welcome to the reopening of Northgate Sports Centre. I'm Claire, the centre manager. It's wonderful to see so many familiar faces and plenty of new ones too."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "As you probably know, we had to close our doors for six months while the building work took place. Some people wrote in asking if we were building a new car park or expanding the main café — I'm afraid neither of those was possible this time, though the café has had a fresh coat of paint. The real reason for the closure was essential structural work: we needed to replace the entire heating system and repair the roof above the main hall."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "While the builders were here, we also took the opportunity to improve the swimming pool. It's still the same twenty-five-metre length, so it's unchanged for club swimmers, and our opening hours remain the same — we won't be staying open late on Fridays, despite a few rumours online. What IS new is that we've put in a separate shallow area at the far end, specifically designed for young children and adult learners."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Now, because today is our open day, all taster classes are completely free. And if you decide you'd like to become a member today, we have a special offer. We aren't able to discount the monthly membership fee, I'm afraid, and our sports bags ran out earlier this week, but anyone who signs up at the desk before five o'clock will pay no joining fee at all — which normally costs forty pounds."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "A quick note about parking, for those of you who drove here. The car park is open to both members and visitors, and there's no need to book a space online before you arrive. Just remember to take a ticket from the barrier. The first two hours are completely free, and after that there's a small hourly charge."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "If you're planning to look around the new gym upstairs, you'll notice we've replaced most of the machines. We haven't got the instruction screens working yet, I'm sorry to say, and our evening group demonstration at seven has been postponed until next week. So if you'd like help setting up any of the equipment, please pop over to the desk and book a short induction with one of our trainers. They're happy to take you through it one-to-one."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Finally, let me tell you what's happening around the centre today, as we've organised a few extras for the open day. First, in the reception lobby right behind me, volunteers from the local swimming club are running a charity raffle, with prizes donated by shops on the high street, so do grab a ticket on your way past."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "If you head down the corridor to Studio 2, you won't find any fitness classes today because nurses from the local health clinic are there offering free blood pressure checks until four o'clock. It only takes five minutes and you don't need an appointment."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Outside in the courtyard, we had hoped to have live music from a local band, but sadly a problem with the power cable means we've had to put that off until next month. Instead, there are several local food stalls serving hot lunches, pastries, and fresh juice."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "For those of you who've brought little ones, the family lounge next to the café has been set up for the day with children's craft activities — painting, badge-making, and colouring — supervised by our youth team."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "And lastly, if you walk round to the old squash court, you'll find a second-hand sports gear sale organised by local parents. It's a brilliant place to pick up tennis rackets, football boots, or swimming goggles for a fraction of the shop price. Right, please enjoy exploring the centre, and come and find me if you have any questions!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was the centre closed for six months?",
+        "options": [
+         "to build a new car park",
+         "to replace the heating and roof",
+         "to expand the main café"
+        ],
+        "answer": "B",
+        "explain": "Claire says: 'we needed to replace the entire heating system and repair the roof above the main hall.' Neither a new car park nor expanding the café was possible."
+       },
+       {
+        "n": 12,
+        "q": "What is new about the swimming pool?",
+        "options": [
+         "It now has a separate shallow area for learners.",
+         "It is now open late on Fridays.",
+         "It has been made longer for competitions."
+        ],
+        "answer": "A",
+        "explain": "'What IS new is that we've put in a separate shallow area at the far end, specifically designed for young children and adult learners.' The length and Friday hours have not changed."
+       },
+       {
+        "n": 13,
+        "q": "Visitors who join the centre today will receive",
+        "options": [
+         "a free sports bag.",
+         "a reduced monthly fee.",
+         "no joining fee."
+        ],
+        "answer": "C",
+        "explain": "'anyone who signs up at the desk before five o'clock will pay no joining fee at all'. There is no discount on the monthly fee and sports bags ran out."
+       },
+       {
+        "n": 14,
+        "q": "What does Claire say about the car park?",
+        "options": [
+         "Spaces must be booked online in advance.",
+         "Parking is free for the first two hours.",
+         "Only members are allowed to use it."
+        ],
+        "answer": "B",
+        "explain": "'The first two hours are completely free.' It is open to both members and visitors, with no need to book online."
+       },
+       {
+        "n": 15,
+        "q": "How can visitors get help using the gym equipment?",
+        "options": [
+         "book a short induction with a trainer",
+         "watch the screens beside each machine",
+         "attend the evening demonstration at seven"
+        ],
+        "answer": "A",
+        "explain": "'book a short induction with one of our trainers'. The screens are not working yet and the seven o'clock demonstration is postponed."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What special activity or feature is available in each area of the centre today? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "free blood pressure checks"
+       },
+       {
+        "key": "B",
+        "text": "equipment demonstrations"
+       },
+       {
+        "key": "C",
+        "text": "live music"
+       },
+       {
+        "key": "D",
+        "text": "local food stalls"
+       },
+       {
+        "key": "E",
+        "text": "children's craft activities"
+       },
+       {
+        "key": "F",
+        "text": "a charity raffle"
+       },
+       {
+        "key": "G",
+        "text": "second-hand sports gear sale"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Reception lobby",
+        "answer": "F",
+        "explain": "'in the reception lobby right behind me, volunteers from the local swimming club are running a charity raffle'."
+       },
+       {
+        "n": 17,
+        "q": "Studio 2",
+        "answer": "A",
+        "explain": "'in Studio 2… nurses from the local health clinic are there offering free blood pressure checks'."
+       },
+       {
+        "n": 18,
+        "q": "Outdoor courtyard",
+        "answer": "D",
+        "explain": "'there are several local food stalls serving hot lunches, pastries, and fresh juice.' The live music was postponed."
+       },
+       {
+        "n": 19,
+        "q": "Family lounge",
+        "answer": "E",
+        "explain": "'the family lounge next to the café has been set up for the day with children's craft activities'."
+       },
+       {
+        "n": 20,
+        "q": "Old squash court",
+        "answer": "G",
+        "explain": "'in the old squash court, you'll find a second-hand sports gear sale organised by local parents.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Noise in City Parks",
+    "context": "Two students, Ben and Nadia, discuss a university project measuring noise levels in three local parks.",
+    "script": [
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Well, Nadia, we've finally finished collecting all the sound measurements from the three parks. That was a tiring week, wasn't it?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "It really was, Ben, especially with the weather. Remember on Tuesday when we were standing under the trees at Westgate Park? My clip-on microphone stopped working completely after that sudden downpour."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Yeah, thank goodness we'd brought a spare one in my rucksack. At least our phone batteries held up all day — I thought the recording app would drain them, but we had plenty of power left."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "True. And getting people to fill out the survey was easier than I expected — almost everyone was happy to stop for a minute."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Definitely. The only other annoying thing was on Wednesday morning when the council worker drove a huge lawnmower right past our bench just as we started recording. That ruined twenty minutes of data."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Oh yes, we had to throw that whole file out. Still, we made it out before the gates locked at six, so we weren't trapped inside!"
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Haha, true. Looking over the results now, what did you think of Oak Park? That was the biggest one."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I was really surprised by it. I'd assumed the thick row of trees along the edge would block out the main road, and that the café would be the loudest spot. Actually, when you looked at the decibel levels, traffic noise carried right into the middle of the park across that open grassy field. And you couldn't even hear the birds until you went down near the pond."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Right — the fountain there helped mask the cars a bit, though I expected that. Now, what about the extra readings we took at the bus stop just outside Oak Park? Should we put those in our main table?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I don't think we should. We used the same meter and the results are actually quite different from the main road, so that's interesting, but we took them at five in the afternoon instead of midday like all the other readings."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Good point — mixing rush-hour traffic with midday park data wouldn't be fair. Let's leave the bus stop out and just mention it briefly as an idea for future research."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Agreed. Now, what do you think about our visitor questionnaire? Do you see any weaknesses we need to mention in the evaluation section?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Well, keeping it to just five short questions was smart — nobody complained about the length, and everyone seemed to understand the wording. What bothered me was the sample itself. Almost all our respondents were students or young parents. We barely spoke to anyone over sixty, even though older people use the parks a lot in the morning."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That's a really fair criticism. Let's note that down. Before we see Dr Evans on Thursday, how should we prepare? I don't think we're ready to write the full conclusion together yet."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "No, let's wait until he's looked at our graphs. I'll format the reference list after the meeting too, once we know if he wants extra sources."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Okay. So what we definitely should do before Thursday is upload all the raw recordings into a shared folder so both of us — and Dr Evans — can listen to them if needed."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Yes, I'll do that tonight. Now let's plan the poster presentation we have to give next month. We've got four main sections."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "First, park locations. We need to show exactly where we stood in each park and how loud each spot was."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "How about a colour-coded map? Red for loud spots, green for quiet ones — people can understand it in two seconds."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Brilliant. Next, the sound measurements themselves — comparing average levels across the three parks. A bar chart will make the differences really clear."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Agreed. We could also add a photo of our sound meter, though honestly everyone knows what a recording device looks like, so let's skip that."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Yeah, save the space. For the third section, visitor opinions, I thought about adding a QR code linked to a short audio clip of a noisy park, but the Wi-Fi in that lecture hall is terrible."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Don't risk it. Instead, let's pick three or four memorable quotes from park users and print them in large text."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Love that idea. And for our final section, recommendations to the council — like adding hedges or wooden barriers — let's present them in a comparison table, showing estimated cost versus how much noise each one might reduce."
+     },
+     {
+      "sp": "Ben",
+      "v": "m2",
+      "text": "Perfect. That looks super professional. Let's get started on the layout tomorrow."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did the students have when collecting their data?",
+        "options": [
+         "Their phone battery kept running out.",
+         "One microphone was damaged by rain.",
+         "Park visitors refused to answer their survey.",
+         "A lawnmower interrupted their recordings.",
+         "They arrived after the park gates had closed."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Nadia says her microphone 'stopped working completely after that sudden downpour' (B), and Ben says a lawnmower 'drove… right past our bench just as we started recording' (D). Their phone batteries held up, visitors were happy to help, and they left before the gates locked."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Nadia about Oak Park?",
+        "options": [
+         "The quietest spot was near the café.",
+         "The fountain made it seem quieter.",
+         "Traffic noise reached the centre of the park."
+        ],
+        "answer": "C",
+        "explain": "Nadia says she was surprised that 'traffic noise carried right into the middle of the park across that open grassy field'. Ben says he expected the fountain to help."
+       },
+       {
+        "n": 24,
+        "q": "Why do the students decide NOT to include the bus stop readings?",
+        "options": [
+         "They were taken at a different time of day.",
+         "They were recorded on the wrong device.",
+         "They are too similar to the main road results."
+        ],
+        "answer": "A",
+        "explain": "Nadia notes 'we took them at five in the afternoon instead of midday like all the other readings'. They used the same meter and the results were quite different."
+       },
+       {
+        "n": 25,
+        "q": "Ben thinks the main weakness of their visitor questionnaire is that",
+        "options": [
+         "the questions were too complicated.",
+         "too few older people took part.",
+         "it was too long for people in a hurry."
+        ],
+        "answer": "B",
+        "explain": "Ben says 'We barely spoke to anyone over sixty'. He notes the survey was short and easy to understand."
+       },
+       {
+        "n": 26,
+        "q": "What do they agree to do before meeting their tutor on Thursday?",
+        "options": [
+         "write the full conclusion together",
+         "check the reference list format",
+         "put the recordings into a shared folder"
+        ],
+        "answer": "C",
+        "explain": "Nadia says they should 'upload all the raw recordings into a shared folder'. The conclusion and reference list will be done later."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. Which feature will the students highlight in each part of their poster presentation? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a comparison table"
+       },
+       {
+        "key": "B",
+        "text": "a colour-coded map"
+       },
+       {
+        "key": "C",
+        "text": "photographs of equipment"
+       },
+       {
+        "key": "D",
+        "text": "quotes from park users"
+       },
+       {
+        "key": "E",
+        "text": "a short audio clip"
+       },
+       {
+        "key": "F",
+        "text": "a bar chart"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Park locations",
+        "answer": "B",
+        "explain": "'How about a colour-coded map? Red for loud spots, green for quiet ones'."
+       },
+       {
+        "n": 28,
+        "q": "Sound measurements",
+        "answer": "F",
+        "explain": "'A bar chart will make the differences really clear.' Photos of equipment are rejected."
+       },
+       {
+        "n": 29,
+        "q": "Visitor opinions",
+        "answer": "D",
+        "explain": "'let's pick three or four memorable quotes from park users'. The audio clip via QR code is rejected due to poor Wi-Fi."
+       },
+       {
+        "n": 30,
+        "q": "Recommendations",
+        "answer": "A",
+        "explain": "'let's present them in a comparison table, showing estimated cost versus how much noise each one might reduce.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The History of Street Lighting",
+    "context": "A history lecturer gives a talk on how urban street lighting developed from the seventeenth century to the present day.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Good morning, everyone. Today I want to trace the surprisingly long history of urban street lighting — from the dark streets of the seventeenth century to the glowing smart lamps of modern cities. It's easy to take lit pavements for granted, yet organised street lighting completely changed social life, safety, and the way cities operated after sunset."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Before public lamps existed, walking through a European city at night was dangerous and often discouraged. In seventeenth-century London, for example, there were no municipal lights at all. Instead, local rules required ordinary residents to take responsibility: householders were ordered to hang a lantern outside their front door after sunset on moonless nights, usually until around ten or eleven o'clock."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "During the eighteenth century, cities gradually began paying for fixed public lamps that burned oil. They were a huge improvement over individual door lights, though they were still dim and required constant cleaning by lamplighters. At that time, most of the oil came from whales, which meant it was expensive and often had a rather unpleasant smell as it burned."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "The first real breakthrough arrived in the early nineteenth century with the introduction of gas lighting. After successful demonstrations in London in 1807, gas lamps spread rapidly across major cities. People loved them because the flame was much brighter and produced far less smoke than oil lamps had. Suddenly, shops could stay open later and people felt safer walking to theatres and evening lectures."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "However, gas lighting was not without its dangers. Gas had to be supplied through networks of underground pipes, and the early iron pipes frequently cracked or rusted. A leaking gas pipe could easily cause a serious fire or even an explosion, so cities began looking for a cleaner and safer alternative."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "That alternative arrived in the late nineteenth century with electricity. The earliest electric street lights were called arc lamps, which produced a harsh, bluish-white spark between two rods. Although these lamps worked well in wide squares and train stations, they were far too bright for narrow residential streets, where they glared directly into upstairs bedroom windows."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "A gentler solution came with the incandescent filament bulb, which produced light by heating a glowing wire inside a glass bulb, which was originally made of carbon. This gave off a warm, steady glow that suited ordinary streets and homes far better."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Later, in the 1930s, engineers developed sodium-vapour lamps for roads and motorways. These were far more efficient than standard bulbs, and they produced that familiar orange glow that many of us still remember. Drivers liked them particularly in winter because the light cut well through thick fog."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Today, most cities around the world are replacing those older lights with LED technology. Compared with older lamps, LEDs have two huge advantages: they last many times longer and consume far less electricity, which saves local governments a great deal of money."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m1",
+      "text": "Yet even modern lighting has unexpected downsides. Bright lights pointing upward into the sky create light pollution, making it hard to see the stars at night and disturbing the natural sleep cycles of birds and insects. To solve this, astronomers now recommend shielded street lamps that direct light downwards towards the pavement and road, keeping our streets safe without wasting light on the night sky. Next week, we'll examine how cities are using sensors to dim street lights automatically when no one is around."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The History of Street Lighting",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "17th century: London residents had to hang a ________ outside their doors after sunset.",
+        "answer": [
+         "lantern"
+        ],
+        "explain": "'householders were ordered to hang a lantern outside their front door after sunset'."
+       },
+       {
+        "n": 32,
+        "q": "18th century: early street lamps usually burned oil made from ________.",
+        "answer": [
+         "whales"
+        ],
+        "explain": "'most of the oil came from whales, which meant it was expensive'."
+       },
+       {
+        "n": 33,
+        "q": "Early 19th century: gas lamps were brighter and produced less ________ than oil lamps.",
+        "answer": [
+         "smoke"
+        ],
+        "explain": "'the flame was much brighter and produced far less smoke than oil lamps had'."
+       },
+       {
+        "n": 34,
+        "q": "A danger of early gas pipes was fire or an ________.",
+        "answer": [
+         "explosion"
+        ],
+        "explain": "'A leaking gas pipe could easily cause a serious fire or even an explosion'."
+       },
+       {
+        "n": 35,
+        "q": "Late 19th century: electric arc lamps were too bright for ________ streets.",
+        "answer": [
+         "narrow"
+        ],
+        "explain": "'they were far too bright for narrow residential streets'."
+       },
+       {
+        "n": 36,
+        "q": "Filament bulbs used a thin wire originally made of ________.",
+        "answer": [
+         "carbon"
+        ],
+        "explain": "'a glowing wire inside a glass bulb, which was originally made of carbon'."
+       },
+       {
+        "n": 37,
+        "q": "1930s: sodium lamps gave roads a familiar ________ glow.",
+        "answer": [
+         "orange"
+        ],
+        "explain": "'they produced that familiar orange glow that many of us still remember'."
+       },
+       {
+        "n": 38,
+        "q": "Today: LED lamps last longer and use far less ________.",
+        "answer": [
+         "electricity"
+        ],
+        "explain": "'they last many times longer and consume far less electricity'."
+       },
+       {
+        "n": 39,
+        "q": "Upward-facing lights contribute to light ________, hiding the stars.",
+        "answer": [
+         "pollution"
+        ],
+        "explain": "'Bright lights pointing upward into the sky create light pollution, making it hard to see the stars'."
+       },
+       {
+        "n": 40,
+        "q": "Astronomers recommend shielded lamps that point light ________.",
+        "answer": [
+         "downwards"
+        ],
+        "explain": "'shielded street lamps that direct light downwards towards the pavement and road'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

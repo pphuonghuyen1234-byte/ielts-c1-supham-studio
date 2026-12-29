@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-14",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 14",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Counting with knots: the khipu records of the Inca Empire",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "At its height in the early sixteenth century, the Inca Empire spanned thousands of kilometres across the Andes without a conventional writing system, relying instead on the khipu—a portable assembly of knotted cords spun from cotton or from camelid fibres such as alpaca and llama wool. Each khipu consisted of a thick main cord from which dozens, or occasionally hundreds, of thinner pendant cords hung downwards, sometimes bearing smaller subsidiary cords tied to them. Maintained by trained record-keepers known as khipukamayuq, these flexible bundles served as the empire's administrative backbone, tracking population censuses, labour taxes, warehouse inventories and, according to early observers, much more besides."
+     },
+     {
+      "label": "",
+      "text": "For centuries, outsiders struggled to understand how bundles of string could hold complex data. The first decisive breakthrough came from the American researcher Leland Locke, who examined surviving museum specimens and published his findings in 1912. Locke demonstrated that most surviving cords functioned as a base-ten decimal accounting system. Three kinds of knots encoded numerical values along each cord: single knots arranged in clusters indicated tens, hundreds and higher powers of ten; long knots with multiple turns represented digits from two to nine in the ones position; and figure-eight knots stood for the number one. A blank space on a cord indicated zero. Crucially, pendant cords were frequently gathered into neat groups, with a separate top cord looped upwards to record the combined sum of the cords hanging beneath it."
+     },
+     {
+      "label": "",
+      "text": "Yet Locke's purely mathematical interpretation could not account for every specimen. A substantial minority of surviving khipu resist neat decimal summation and display intricate variations in colour, ply and twist direction that appear far too deliberate to be decorative. Cotton and wool strands, for instance, can be spun clockwise or anticlockwise, and paired threads can be twisted together in opposing orientations. In the late twentieth and early twenty-first centuries, anthropologist Gary Urton argued that such physical features encoded non-numerical categories—such as taxpayer status, calendar periods or lineage—operating rather like binary switches in an information code. Although Urton's work opened rich avenues of inquiry, scholars remain cautious about claiming that a single universal system governed every khipu across the empire."
+     },
+     {
+      "label": "",
+      "text": "Early Spanish chroniclers certainly believed the cords held more than arithmetic. Several sixteenth-century accounts describe khipukamayuq consulting their strings to recite dynastic histories, poems and legal rulings with remarkable consistency. At first, colonial administrators were impressed by the reliability of these recitals, even using khipu testimony in court disputes over tribute obligations. Attitudes soon hardened, however, as Church officials grew anxious that the cords preserved indigenous religious practices outside Spanish oversight. Following the Third Council of Lima in 1583, many khipu were ordered destroyed, and colonial taxation gradually shifted to alphabetic registers written on paper."
+     },
+     {
+      "label": "",
+      "text": "Despite centuries of suppression, khipu did not vanish entirely from Andean life. In several remote Peruvian villages, elders preserved ancestral cords into the twentieth century, and in communities such as San Andrés de Tupicocha, men elected to civic office still wore khipu across their shoulders as emblems of authority. In the 2010s, anthropologist Sabine Hyland gained rare access to two eighteenth-century khipu kept in the village of San Juan de Collata. Local residents described the pair as epistles composed during a rebellion against Spanish rule, rather than as tax ledgers."
+     },
+     {
+      "label": "",
+      "text": "Hyland's close inspection revealed striking departures from classical Inca accounting cords. Rather than relying chiefly on undyed cotton, the Collata khipu were crafted from dyed fibres taken from six different animals, including llama, alpaca and deer. Across the two bundles, Hyland identified ninety-five distinct combinations of colour, fibre and ply—a range far broader than an ordinary ledger would require. Because this repertoire approached the size of known phonetic syllabaries, she proposed that the Collata cords functioned as a logosyllabic system, combining symbols for whole words with syllable-like cues, instead of serving simply as loose memory prompts for oral recitation."
+     },
+     {
+      "label": "",
+      "text": "Today, specialists employ digital databases, X-ray microtomography and machine learning to compare the more than a thousand khipu known to survive worldwide—a tiny fraction of what once existed. A persistent obstacle is that museum records rarely preserve provenance: knowing which valley, household or ritual setting a particular cord came from is frequently impossible. Without that context, subtle colour codes and knot orientations remain stubbornly opaque. Even if further elements of the structure are deciphered, researchers acknowledge that a khipu may never read quite like a printed page, because its meaning depended not only on knots and dyes but also on the practised hands and spoken voice of its maker."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The Inca Empire relied on khipu rather than a conventional writing system for administrative records.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: the empire operated 'without a conventional writing system, relying instead on the khipu' which 'served as the empire's administrative backbone'."
+       },
+       {
+        "n": 2,
+        "q": "Top cords on a khipu were used to record the combined total of the pendant cords beneath them.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'a separate top cord looped upwards to record the combined sum of the cords hanging beneath it'."
+       },
+       {
+        "n": 3,
+        "q": "Leland Locke spent more than ten years inspecting museum collections before publishing his 1912 findings.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 states that Locke 'examined surviving museum specimens and published his findings in 1912', but gives no information about how long his research took."
+       },
+       {
+        "n": 4,
+        "q": "All scholars now agree with Gary Urton's claim that khipu used a single universal binary code.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'scholars remain cautious about claiming that a single universal system governed every khipu across the empire' (các học giả vẫn thận trọng, không phải ai cũng đồng ý)."
+       },
+       {
+        "n": 5,
+        "q": "Some colonial Spanish courts accepted information read from khipu as evidence in disputes.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: colonial administrators were initially impressed, 'even using khipu testimony in court disputes over tribute obligations'."
+       },
+       {
+        "n": 6,
+        "q": "Following the Third Council of Lima in 1583, every khipu in Peru was immediately confiscated and destroyed.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4 says only that 'many khipu were ordered destroyed', and Paragraph 5 states explicitly that 'khipu did not vanish entirely from Andean life'."
+       },
+       {
+        "n": 7,
+        "q": "The rebellion described in the Collata khipu succeeded in removing local Spanish officials.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 mentions only that the pair were described as 'epistles composed during a rebellion against Spanish rule'; the outcome of the rebellion is never stated."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Structure and materials: cords were spun from cotton or ________ fibres such as alpaca and llama wool.",
+        "answer": [
+         "camelid"
+        ],
+        "explain": "Paragraph 1: 'spun from cotton or from camelid fibres such as alpaca and llama wool'."
+       },
+       {
+        "n": 9,
+        "q": "Decimal accounting: a blank ________ on a cord represented the value zero.",
+        "answer": [
+         "space"
+        ],
+        "explain": "Paragraph 2: 'A blank space on a cord indicated zero.'"
+       },
+       {
+        "n": 10,
+        "q": "Non-numerical patterns: Urton suggested physical features encoded details like taxpayer status, calendar periods or ________.",
+        "answer": [
+         "lineage"
+        ],
+        "explain": "Paragraph 3: 'non-numerical categories—such as taxpayer status, calendar periods or lineage'."
+       },
+       {
+        "n": 11,
+        "q": "Continued Andean use: elected officials in San Andrés de Tupicocha wore khipu across their shoulders as ________ of authority.",
+        "answer": [
+         "emblems"
+        ],
+        "explain": "Paragraph 5: 'wore khipu across their shoulders as emblems of authority'."
+       },
+       {
+        "n": 12,
+        "q": "The Collata khipu: Hyland suggested these dyed cords operated as a ________ system rather than simple memory aids.",
+        "answer": [
+         "logosyllabic"
+        ],
+        "explain": "Paragraph 6: 'she proposed that the Collata cords functioned as a logosyllabic system'."
+       },
+       {
+        "n": 13,
+        "q": "Modern research obstacle: museum collections seldom retain ________, obscuring where and how a cord was originally used.",
+        "answer": [
+         "provenance"
+        ],
+        "explain": "Paragraph 7: 'museum records rarely preserve provenance: knowing which valley, household or ritual setting a particular cord came from is frequently impossible'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Glacial flour: how finely ground rock may revive dying soils",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "As massive ice sheets creep across mountain ranges, they act like slow-moving industrial mills, scraping and pulverising solid bedrock into a powder finer than wheat flour. Known as glacial rock flour, this mineral silt is washed downstream by summer meltwater, turning glacial rivers and lakes a luminous, milky turquoise before settling in vast deposits along coastal floodplains. Unlike ancient tropical soils, which have been stripped of nutrients by aeons of heavy rainfall, glacial flour is geologically fresh. Its fractured mineral grains retain high concentrations of phosphorus, potassium, calcium and trace micronutrients that plants readily absorb once the dust is mixed into soil."
+     },
+     {
+      "label": "B",
+      "text": "Agronomists have begun testing whether applying this naturally milled silt to depleted farmland can rebuild fertility while reducing dependence on synthetic fertilisers. In Greenland—where melting ice annually flushes millions of tonnes of fresh flour into fjords—field trials on barley and grassland plots have produced marked gains in crop yield, with benefits lingering across several growing seasons after a single application. Parallel experiments using finely crushed silicate rock on acidic farms in Brazil have similarly raised soil pH and boosted harvests of maize and soybean, suggesting that mineral amendments can perform effectively in sharply contrasting climates."
+     },
+     {
+      "label": "C",
+      "text": "What has drawn climate scientists into the discussion is a secondary geochemical process called enhanced rock weathering. When rainwater absorbs atmospheric carbon dioxide, it forms a mild form of carbonic acid. As this slightly acidic water percolates past freshly exposed silicate minerals in rock flour, carbon is converted into dissolved bicarbonate ions, which gradually drain into rivers and oceans where they can remain locked away for thousands of years. Because glacial flour has already been ground to microscopic dimensions by ice, it presents an enormous surface area for this chemical reaction without incurring the heavy energy penalty of mechanical rock crushing."
+     },
+     {
+      "label": "D",
+      "text": "Despite this theoretical elegance, the geography of supply creates formidable practical obstacles. The richest reserves of glacial rock flour sit in sparsely populated, high-latitude regions such as Greenland, Alaska and Patagonia, whereas many of the world's most exhausted agricultural soils lie across tropical Africa, South Asia and South America. Shipping millions of tonnes of dense mineral dust across open oceans would consume substantial fossil fuel, potentially eroding the very net carbon savings the strategy aims to achieve. Consequently, economists warn that transport costs, rather than excavation expenses, are likely to dictate where rock flour proves commercially viable."
+     },
+     {
+      "label": "E",
+      "text": "Environmental specialists also counsel caution regarding what else glacial silt may carry and how it behaves once spread. Depending on the composition of the parent bedrock, mineral dust can contain trace concentrations of heavy metals such as nickel or chromium, raising concerns that repeated applications might allow toxins to build up in edible crops or groundwater. Dry spreading operations can generate fine airborne particles posing a respiratory hazard for farmworkers. Meanwhile, heavy rainfall washing excess silt into nearby ditches and streams risks smothering aquatic invertebrates or altering downstream water chemistry in unexpected ways."
+     },
+     {
+      "label": "F",
+      "text": "Perhaps the most stubborn scientific hurdle lies in verifying precisely how much carbon is removed from the atmosphere. Unlike emissions from an industrial smokestack, which can be tracked with fixed sensors, weathering unfolds gradually across open fields shaped by shifting rainfall, soil microbes, temperature and root activity. Current field measurements carry wide margins of error: some dissolved bicarbonate is absorbed by riverine organisms or re-precipitated in soils rather than reaching long-term marine storage. Critics argue that until standardised monitoring protocols are established, selling carbon credits tied to enhanced rock weathering risks substantially overstating its climate benefits."
+     },
+     {
+      "label": "G",
+      "text": "Even so, few researchers recommend discarding the technique altogether. Instead, a pragmatic consensus frames glacial flour not as a universal remedy for global hunger or climate change, but as a regionally targeted soil amendment. Where exhausted farms lie within feasible rail or coastal-shipping distance of glacial deposits—such as parts of southern Chile, Scandinavia or eastern Canada—applying rock flour can simultaneously buffer soil acidity, lower fertiliser outlays and sequester modest volumes of carbon. As one geochemist notes, the approach delivers genuine value only when guided by rigorous soil testing and paired with conventional emissions reductions, rather than treated as a substitute for either."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "The gap between where deposits lie and where they are needed"
+       },
+       {
+        "key": "ii",
+        "text": "How industrial crushing programmes are financed"
+       },
+       {
+        "key": "iii",
+        "text": "A targeted role rather than a universal solution"
+       },
+       {
+        "key": "iv",
+        "text": "The geological origins and mineral richness of glacial silt"
+       },
+       {
+        "key": "v",
+        "text": "Why synthetic fertilisers are being banned in the tropics"
+       },
+       {
+        "key": "vi",
+        "text": "Potential hazards to workers, crops and waterways"
+       },
+       {
+        "key": "vii",
+        "text": "A chemical process that locks carbon away"
+       },
+       {
+        "key": "viii",
+        "text": "The threat of melting glaciers to coastal settlements"
+       },
+       {
+        "key": "ix",
+        "text": "Evidence of higher harvests in contrasting climates"
+       },
+       {
+        "key": "x",
+        "text": "The challenge of proving how much carbon is captured"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "Paragraph A explains how ice sheets grind bedrock into glacial rock flour and highlights that its 'fractured mineral grains retain high concentrations of phosphorus, potassium, calcium and trace micronutrients'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ix",
+        "explain": "Paragraph B reports yield gains in Greenland and Brazil, concluding that mineral amendments 'perform effectively in sharply contrasting climates'."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "explain": "Paragraph C outlines enhanced rock weathering, turning atmospheric carbon into 'dissolved bicarbonate ions' that 'remain locked away for thousands of years'."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "i",
+        "explain": "Paragraph D highlights the geographical mismatch between 'high-latitude regions' with rich deposits and 'tropical Africa, South Asia and South America' where exhausted soils sit."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vi",
+        "explain": "Paragraph E details risks of heavy metals in 'edible crops or groundwater', 'respiratory hazard for farmworkers' and silt harming 'aquatic invertebrates'."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "x",
+        "explain": "Paragraph F focuses on 'verifying precisely how much carbon is removed' and the 'wide margins of error' in field measurements."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "iii",
+        "explain": "Paragraph G frames glacial flour 'not as a universal remedy… but as a regionally targeted soil amendment'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why does glacial rock flour have an advantage over industrially crushed rock for enhanced weathering?",
+        "options": [
+         "It is already found directly beneath tropical farmlands.",
+         "It dissolves completely in seawater before reaching rivers.",
+         "It contains no trace metals of any kind.",
+         "It already has a huge surface area without requiring energy to grind it."
+        ],
+        "answer": "D",
+        "explain": "Paragraph C: 'Because glacial flour has already been ground to microscopic dimensions by ice, it presents an enormous surface area for this chemical reaction without incurring the heavy energy penalty of mechanical rock crushing.'"
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph D, what is likely to determine whether rock flour is economically feasible in a given region?",
+        "options": [
+         "The cost of transporting the material to where it is used",
+         "The price of labour in sparsely populated northern regions",
+         "The amount of rainfall received by northern glaciers",
+         "The cost of extracting the flour from coastal floodplains"
+        ],
+        "answer": "A",
+        "explain": "Paragraph D: 'economists warn that transport costs, rather than excavation expenses, are likely to dictate where rock flour proves commercially viable'. Option D directly reverses this."
+       },
+       {
+        "n": 23,
+        "q": "Why are critics cautious about issuing carbon credits for enhanced rock weathering?",
+        "options": [
+         "Field trials in Brazil showed no measurable impact on soil pH.",
+         "It is difficult to verify precisely how much carbon ends up stored long term.",
+         "Farmers refuse to spread rock dust during dry weather.",
+         "Ocean bicarbonate immediately turns back into carbon dioxide."
+        ],
+        "answer": "B",
+        "explain": "Paragraph F: field measurements show 'wide margins of error', and 'selling carbon credits tied to enhanced rock weathering risks substantially overstating its climate benefits'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "When rainwater absorbs carbon dioxide, it creates a mild form of **(24)** acid that reacts with silicate minerals to produce dissolved **(25)** ions. However, depending on the parent bedrock, repeated spreading may introduce unwanted **(26)** metals into crops or groundwater.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "carbonic"
+        ],
+        "explain": "Paragraph C: 'When rainwater absorbs atmospheric carbon dioxide, it forms a mild form of carbonic acid.'"
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "bicarbonate"
+        ],
+        "explain": "Paragraph C: 'carbon is converted into dissolved bicarbonate ions'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "heavy"
+        ],
+        "explain": "Paragraph E: 'trace concentrations of heavy metals such as nickel or chromium'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Borrowed authority: how peer review evolved and why it strains today",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When laypeople imagine how science separates reliable knowledge from speculation, they often picture a timeless ritual: a manuscript arrives at a journal, independent experts scrutinise its methods anonymously, and only sound work earns publication. Yet this vision of peer review as an ancient cornerstone of science is largely retrospective. When the earliest scholarly periodicals appeared in the seventeenth century—such as the Philosophical Transactions of the Royal Society—editors themselves largely decided what merited printing, occasionally consulting friends or committee members in an informal capacity. Routine, external refereeing of submitted papers did not become standard practice across most major scientific journals until well after the Second World War."
+     },
+     {
+      "label": "",
+      "text": "The mid-twentieth-century shift owed less to philosophical idealism than to practical pressure. As government funding poured into universities after 1945, the sheer volume of research papers surged beyond the ability of any single editor to evaluate across increasingly specialised fields. External reviewers offered a convenient filter—and, crucially, a shield of legitimacy. By showing taxpayers and university administrators that funding and publication rested on collective expert scrutiny rather than editorial whim, journals fortified public trust. At the same time, the arrangement relied on an unspoken bargain: academics donated their refereeing labour for free, trusting that colleagues would reciprocate when their own manuscripts were submitted."
+     },
+     {
+      "label": "",
+      "text": "That bargain is now showing unmistakable signs of strain. Global publishing output has continued to expand steeply, yet the pool of willing, qualified reviewers has not grown at the same pace. Editors routinely report having to invite ten or twenty specialists just to secure two completed reports. Because refereeing rarely carries formal weight in hiring, promotion or grant evaluations, many overstretched scholars rationally decline requests or complete them hastily. In my view, treating this bottleneck merely as a shortage of goodwill misses the deeper structural mismatch: modern journals often operate on highly profitable commercial models while depending entirely on uncompensated academic labour to perform their quality control."
+     },
+     {
+      "label": "",
+      "text": "Defenders of the traditional system rightly point out that no alternative is frictionless. Even imperfect peer review catches glaring statistical errors, forces authors to clarify ambiguous claims and discourages careless haste. Nor are criticisms of reviewer bias easily solved by simple fixes. Double-anonymous review—hiding both authors' and reviewers' identities—was meant to curb favouritism toward prestigious institutions or famous names, yet in narrow subfields referees frequently deduce who wrote a paper from its citations, data sets or phrasing. Conversely, open peer review, which publishes signed reports alongside articles, promotes accountability but can deter junior scholars from candidly criticising powerful senior figures on whom their future careers may depend."
+     },
+     {
+      "label": "",
+      "text": "Meanwhile, rapid technological and cultural shifts have begun to bypass traditional gatekeeping altogether. Preprint servers allow researchers to share findings publicly months or years before formal journal acceptance—a practice that accelerated life-saving collaboration during the COVID-19 pandemic, even as it occasionally amplified flawed claims before specialists could critique them. Some publishers have experimented with paying referees or hiring professional statistical editors, while others are testing automated tools to flag duplicated images, missing ethics disclosures or implausible data patterns. Yet algorithms can only detect patterns already understood; they cannot judge whether a study asks a genuinely worthwhile question or whether its theoretical leap holds together."
+     },
+     {
+      "label": "",
+      "text": "It would be a mistake to respond to these pressures either by venerating peer review as infallible or by discarding it as broken beyond repair. What peer review actually offers has always been modest: not a guarantee of truth, but a structured conversation that weeds out certain mistakes and makes assumptions visible to outsiders. Preserving that value demands rethinking how scholarly work is rewarded. If universities truly consider careful evaluation as vital as producing new papers, they must recognise and credit rigorous refereeing alongside publication counts. Until the incentives governing academic life catch up with the rhetoric, peer review will remain a fragile institution—admired in theory, yet quietly carried by whoever still finds the time to read carefully."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Early seventeenth-century journals relied routinely on formal, anonymous external referees before publishing papers.",
+        "answer": "NO",
+        "explain": "Paragraph 1: in the seventeenth century, 'editors themselves largely decided what merited printing', and routine external refereeing 'did not become standard practice… until well after the Second World War'."
+       },
+       {
+        "n": 28,
+        "q": "Post-war expansion in university funding helped drive journals to adopt external peer review.",
+        "answer": "YES",
+        "explain": "Paragraph 2: 'As government funding poured into universities after 1945, the sheer volume of research papers surged beyond the ability of any single editor to evaluate', pushing journals toward external reviewers."
+       },
+       {
+        "n": 29,
+        "q": "Scientific journals in the seventeenth century charged higher subscription fees than modern commercial publishers.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions profitable modern commercial models, but nothing in the passage compares seventeenth-century and modern subscription fees."
+       },
+       {
+        "n": 30,
+        "q": "Treating the shortage of referees solely as a lack of academic generosity overlooks the underlying economic structure.",
+        "answer": "YES",
+        "explain": "Paragraph 3: 'In my view, treating this bottleneck merely as a shortage of goodwill misses the deeper structural mismatch' between profitable commercial models and unpaid academic labour."
+       },
+       {
+        "n": 31,
+        "q": "Double-anonymous review completely prevents referees from guessing the identity of a paper's authors.",
+        "answer": "NO",
+        "explain": "Paragraph 4: 'in narrow subfields referees frequently deduce who wrote a paper from its citations, data sets or phrasing'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "allow senior scholars to publish without any editorial screening."
+       },
+       {
+        "key": "B",
+        "text": "expose flawed findings more slowly than traditional journals do."
+       },
+       {
+        "key": "C",
+        "text": "make junior researchers reluctant to voice honest criticism of influential colleagues."
+       },
+       {
+        "key": "D",
+        "text": "help journals justify publication decisions to the public and funders."
+       },
+       {
+        "key": "E",
+        "text": "replace the need for human judgement in assessing theoretical merit."
+       },
+       {
+        "key": "F",
+        "text": "accelerate scholarly sharing while risking the spread of unverified claims."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Adopting external reviewers after 1945 enabled journals to",
+        "answer": "D",
+        "explain": "Paragraph 2: 'By showing taxpayers and university administrators that funding and publication rested on collective expert scrutiny rather than editorial whim, journals fortified public trust.'"
+       },
+       {
+        "n": 33,
+        "q": "Publishing signed review reports alongside articles can",
+        "answer": "C",
+        "explain": "Paragraph 4: open peer review 'can deter junior scholars from candidly criticising powerful senior figures on whom their future careers may depend'."
+       },
+       {
+        "n": 34,
+        "q": "Releasing research on preprint servers tends to",
+        "answer": "F",
+        "explain": "Paragraph 5: preprints 'accelerated life-saving collaboration… even as it occasionally amplified flawed claims before specialists could critique them'. Ending B says the opposite."
+       },
+       {
+        "n": 35,
+        "q": "Current automated screening tools cannot",
+        "answer": "E",
+        "explain": "Paragraph 5: algorithms 'cannot judge whether a study asks a genuinely worthwhile question or whether its theoretical leap holds together'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "What point does the writer make in the first paragraph about the history of peer review?",
+        "options": [
+         "It was first invented by committee members of the Royal Society in the 1600s.",
+         "Editors in the seventeenth century refused to consult anyone outside their offices.",
+         "Its reputation as an ancient, standard practice was largely projected backwards from modern times.",
+         "Most major journals abandoned informal editing before the Second World War."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 1: 'this vision of peer review as an ancient cornerstone of science is largely retrospective' (chủ yếu là nhìn lại từ hiện tại chứ không phải thực tế cổ xưa)."
+       },
+       {
+        "n": 37,
+        "q": "Why does the writer mention that refereeing carries little weight in promotion or hiring decisions?",
+        "options": [
+         "To explain why busy academics often refuse or rush review invitations.",
+         "To argue that commercial publishers should stop inviting junior academics.",
+         "To show that referees are paid directly by university grant committees.",
+         "To demonstrate that fewer papers are being submitted to journals today."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: 'Because refereeing rarely carries formal weight in hiring, promotion or grant evaluations, many overstretched scholars rationally decline requests or complete them hastily.'"
+       },
+       {
+        "n": 38,
+        "q": "Why does the writer include a defence of traditional peer review in paragraph 4?",
+        "options": [
+         "To concede that paid refereeing is unnecessary in most scientific fields.",
+         "To acknowledge its practical benefits before discussing the limits of proposed reforms.",
+         "To prove that open review is less vulnerable to bias than double-anonymous review.",
+         "To argue that statistical errors can only be caught by automated software."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 4 opens by recognising that 'Even imperfect peer review catches glaring statistical errors…' before showing why neither double-anonymous nor open review offers a simple fix."
+       },
+       {
+        "n": 39,
+        "q": "According to paragraph 5, what limitation do automated checking tools share?",
+        "options": [
+         "They are too expensive for preprint servers to adopt.",
+         "They fail to identify duplicated images in biomedical articles.",
+         "They routinely reveal the identities of anonymous reviewers.",
+         "They cannot evaluate the originality of a research question or the soundness of a theory."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5: 'they cannot judge whether a study asks a genuinely worthwhile question or whether its theoretical leap holds together'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main argument in the final paragraph?",
+        "options": [
+         "Journals should stop relying on peer review and move exclusively to preprints.",
+         "Peer review guarantees scientific truth whenever referees are properly paid.",
+         "Universities must formally reward reviewing if peer review is to remain effective.",
+         "Only retired academics have sufficient time to conduct thorough peer reviews."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6: 'Preserving that value demands rethinking how scholarly work is rewarded… they must recognise and credit rigorous refereeing alongside publication counts.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

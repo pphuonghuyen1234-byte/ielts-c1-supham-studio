@@ -1,0 +1,649 @@
+{
+ "id": "cam-listening-14",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 14",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A community pizza oven (Questions 1–2)",
+    "context": "You hear two neighbours talking about a wood-fired pizza oven that was recently built in their local park.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I finally got round to trying out that new pizza oven by the bowling green on Friday. Have you booked a slot yet?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Not yet, though I suppose I've run out of excuses now. A few people on the street were grumbling that the online booking system favours whoever wakes up earliest, which didn't really bother me. And I'd seen the instructions, so lighting a wood fire didn't put me off either. Honestly, I just had this picture of thick smoke drifting over the playground and neighbours arguing over whose turn it was. I worried it would ruin the quiet feel of the place."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Well, I can put your mind at rest on that score. It's tucked right behind the hedge, so you barely notice the smoke. I expected the ninety-second cooking time — everyone raves about that — and clearing up afterwards was fairly hit and miss, actually; a couple of metal trays got left out on the bench."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Oh dear, hope that doesn't put the council off keeping it going."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I shouldn't think so. What genuinely threw me, though, was how quickly everyone mingled. Half our street turned up, and people who've walked past each other for years without so much as a nod were swapping dough recipes and sharing toppings."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Why was the woman initially reluctant to use the oven?",
+        "options": [
+         "She assumed it would be too complicated to light.",
+         "She thought the booking system seemed unfair.",
+         "She worried it would spoil the atmosphere of the park."
+        ],
+        "answer": "C",
+        "explain": "The woman says 'I just had this picture of thick smoke drifting over the playground and neighbours arguing... I worried it would ruin the quiet feel of the place.' She explicitly notes that the booking system 'didn't really bother me' and lighting the fire 'didn't put me off'."
+       },
+       {
+        "n": 2,
+        "q": "What surprised the man about the first evening he spent at the oven?",
+        "options": [
+         "How readily people started talking to strangers.",
+         "How quickly the pizzas cooked inside it.",
+         "How little mess was left behind afterwards."
+        ],
+        "answer": "A",
+        "explain": "'What genuinely threw me, though, was how quickly everyone mingled... people who've walked past each other for years without so much as a nod were swapping dough recipes.' He 'expected' the fast cooking time, and clearing up was 'fairly hit and miss'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Hiring a professional home organiser (Questions 3–4)",
+    "context": "You hear two friends talking about the woman's experience of hiring a professional home organiser.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "So you actually went through with it and hired a home organiser. What finally tipped you over the edge?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Well, my sister downsizing to a tiny studio got me thinking, and I did take on my late aunt's dining table last year, though that fits fine where it is. The last straw was coming home from the hardware shop with a third tape measure and a second tin of the exact same grey paint simply because I couldn't see what was at the back of the cupboard."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "I can see how that'd drive you mad. At least you can probably sell a lot of the surplus online and claw back the fee."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Most of it went straight to charity, actually — I couldn't be bothered photographing everything and waiting for buyers. And it wasn't even particularly quick; it stretched over four weekends."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Really? I thought the whole point was speeding things up."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "No, the real work is deciding what stays. She wouldn't let me shove things in a box labelled 'maybe' — she made me explain why I was clinging onto a chipped mug from university."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Ah, right, that's the bit you can't dodge when you're on your own, isn't it? Having someone impartial make you face up to the sentimental stuff."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Spot on. Worth every penny just for that."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What made the woman realise she needed professional help?",
+        "options": [
+         "She had inherited a large amount of furniture.",
+         "She kept buying items she already owned.",
+         "She was preparing to move to a smaller flat."
+        ],
+        "answer": "B",
+        "explain": "'The last straw was coming home from the hardware shop with a third tape measure and a second tin of the exact same grey paint because I couldn't see what was at the back of the cupboard.' It was her sister who downsized, and her aunt's table 'fits fine'."
+       },
+       {
+        "n": 4,
+        "q": "Both speakers agree that the main advantage of using an organiser is that",
+        "options": [
+         "it forces people to confront emotional attachments to objects.",
+         "it saves time compared with doing the job alone.",
+         "it generates extra cash from selling unwanted items."
+        ],
+        "answer": "A",
+        "explain": "The man says 'Having someone impartial make you face up to the sentimental stuff' and the woman replies 'Spot on.' She explicitly notes the process 'wasn't even particularly quick' and that items 'went straight to charity'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Working as a commercial drone operator (Questions 5–6)",
+    "context": "You hear part of an interview with a commercial drone operator called Tariq.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Tariq, you run surveys for architects and farmers using industrial drones. What do people most often get wrong about what your week looks like?"
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Everyone pictures me standing in a windswept field all day wearing sunglasses, steering a gadget with a joystick. Honestly, the flying itself isn't that demanding once you're certified — the onboard software handles most of the stability. And clients usually arrive with a pretty clear brief nowadays. The reality is that for every hour in the air, I'm easily spending four or five filing flight permissions, checking airspace maps, and processing thermal data at my desk."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "You've also done quite a few roof inspections on historic buildings. Has that changed how you work?"
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Massively. We've always had to cordon off streets where the public can wander underneath, so managing access wasn't new. And modern warehouses are straightforward — you plot a grid and keep a quick pace. With a listed cathedral, though, you're inches from fragile stonework that's survived six centuries. Even when I programme the route beforehand, you can't rush a single turn. Those jobs taught me to slow right down and double-check every angle before lifting off — a mindset I now bring to every site."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "When asked about the biggest misconception surrounding his job, Tariq points out that",
+        "options": [
+         "flying the drone is much harder than people realise.",
+         "most of his time is spent away from the aircraft.",
+         "clients rarely understand what the footage can show."
+        ],
+        "answer": "B",
+        "explain": "'for every hour in the air, I'm easily spending four or five filing flight permissions, checking airspace maps, and processing thermal data at my desk.' He says the flying 'isn't that demanding' and clients 'usually arrive with a pretty clear brief'."
+       },
+       {
+        "n": 6,
+        "q": "Tariq feels that working on historic buildings has taught him to",
+        "options": [
+         "negotiate more effectively with local councils.",
+         "avoid using drones on sites with public access.",
+         "take a slower and more methodical approach."
+        ],
+        "answer": "C",
+        "explain": "'Those jobs taught me to slow right down and double-check every angle before lifting off — a mindset I now bring to every site.' Cordoning off public access 'wasn't new', and negotiating with councils is not mentioned."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Farming oysters in tidal estuaries (Questions 7–14)",
+    "context": "You hear a marine farmer called Claire Sutton talking about growing oysters in a tidal estuary.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Good evening, everyone. I'm Claire Sutton, and for the past nine years I've been farming Pacific and native oysters down on the Alder Estuary. People usually guess I studied marine biology at university, and I do work alongside plenty of biologists now, but my degree was actually in landscape architecture. It sounds unrelated on paper, yet thinking carefully about water flow and coastal shapes turned out to be surprisingly handy when I laid out my first farm."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "We don't hatch the oysters ourselves — we buy them in from a hatchery on the south coast when they're barely the size of a fingernail. At that stage these tiny young oysters are known in the trade as spat, and because their shells are paper-thin, they're terribly vulnerable to crabs and starfish. So we tuck them into fine mesh trays raised off the seabed on steel frames, letting the tide wash nutrients over them safely."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Once they grow a little bigger, we transfer them into heavier mesh bags strapped to long metal trestles. People think shellfish just sit there looking after themselves, which couldn't be further from the truth. One of the most physical chores of our week is trudging out at low water to shake the bags vigorously. If you leave oysters undisturbed for too long, their shells fuse together into awkward lumps that no chef wants to wrestle open."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "What I love explaining to sceptical locals is that an oyster farm is nothing like conventional fish farming with feed pellets and waste drifting downstream. Oysters are natural filter feeders — a single adult can pump dozens of litres of seawater a day, trapping algae and suspended silt. In other words, rather than polluting the bay, they end up actively improving the water quality of the whole estuary."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Of course, the job leaves you completely at the mercy of the weather. For years, what kept us awake at night was winter storms ripping steel trestles clean out of the sandbank. Nowadays, though, the biggest headache by far is sudden spikes in water temperature during July and August. A couple of unusually hot weeks in a row can trigger disease outbreaks and wipe out half a season's stock almost overnight."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "To give ourselves as much warning as possible, we installed a solar-powered sensor out near the main bed last autumn. Every fifteen minutes it beams live readings straight to my phone, including crucial data on salinity. Heavy rainfall inland can send a surge of fresh water racing down the river, diluting the estuary and stressing the oysters long before you'd notice anything on the surface."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "The business side took just as much trial and error as the farming. Early on, we chased big supermarket contracts because we assumed guaranteed volume was the safest route, but the price margins were brutal and our crop lost its identity. Now roughly eighty per cent of what we harvest goes straight to independent restaurants in the nearest city, where chefs appreciate being able to put the exact cove on the menu."
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "If you fancy seeing how it all works for yourself, we run small-group walking tours from November right through to March, when the water is crisp and the oysters are at their sweetest. My one essential piece of advice is to pack sturdy boots. I've lost count of the number of ruined trainers I've had to fish out of the thick estuary mud."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Claire initially trained in ________ before moving into oyster farming.",
+        "answer": [
+         "landscape architecture"
+        ],
+        "explain": "'my degree was actually in landscape architecture'. Marine biology is what people wrongly guess she studied."
+       },
+       {
+        "n": 8,
+        "q": "Tiny young oysters, known as ________, are placed in fine mesh trays.",
+        "answer": [
+         "spat"
+        ],
+        "explain": "'these tiny young oysters are known in the trade as spat... we tuck them into fine mesh trays'."
+       },
+       {
+        "n": 9,
+        "q": "As the oysters grow, workers must regularly ________ the bags to stop them clumping together.",
+        "answer": [
+         "shake"
+        ],
+        "explain": "'trudging out at low water to shake the bags vigorously. If you leave oysters undisturbed for too long, their shells fuse together'."
+       },
+       {
+        "n": 10,
+        "q": "Claire points out that because oysters are filter feeders, they actually improve the ________ of the estuary.",
+        "answer": [
+         "water quality"
+        ],
+        "explain": "'they end up actively improving the water quality of the whole estuary'."
+       },
+       {
+        "n": 11,
+        "q": "The biggest threat to Claire's crop in recent summers has been unusually high ________.",
+        "answer": [
+         "water temperature"
+        ],
+        "explain": "'Nowadays, though, the biggest headache by far is sudden spikes in water temperature during July and August.' Winter storms were the earlier worry."
+       },
+       {
+        "n": 12,
+        "q": "A device placed near the bed checks the level of ________ every fifteen minutes.",
+        "answer": [
+         "salinity"
+        ],
+        "explain": "'Every fifteen minutes it beams live readings straight to my phone, including crucial data on salinity.'"
+       },
+       {
+        "n": 13,
+        "q": "Rather than selling straight to supermarkets, Claire now supplies most of her oysters to ________.",
+        "answer": [
+         "independent restaurants"
+        ],
+        "explain": "'roughly eighty per cent of what we harvest goes straight to independent restaurants in the nearest city'."
+       },
+       {
+        "n": 14,
+        "q": "During the winter months, Claire advises visitors to wear ________ when joining a farm tour.",
+        "answer": [
+         "sturdy boots"
+        ],
+        "explain": "'My one essential piece of advice is to pack sturdy boots.' Trainers end up stuck in the mud."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a professional mediator (Questions 15–20)",
+    "context": "You hear a radio interview with David Okafor, who works as a professional mediator resolving workplace and community disputes.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "My guest this evening is David Okafor, a professional mediator who spends his days stepping into rows between colleagues, business partners and neighbours. David, when people hear the word 'mediator', do they generally picture the right thing?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Rarely. People hear 'mediator' and picture a judge in a slightly friendlier suit who hears both arguments and hands down a sensible compromise. Nothing could be further from the truth. We deal with everyday community rows just as much as formal contracts, and solicitors don't need to be in the room at all. If I impose terms, nobody feels they own the outcome, and they're back at square one within a month. My job is simply to steer the conversation so the parties themselves fashion an agreement they can genuinely live with."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "How did you end up in the field? I gather you used to be a lawyer."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "I did, ten years in commercial law, and leaving that behind was definitely a relief — though quitting law came much later. What actually sparked my curiosity was watching a friend of my parents, a retired mediator, talk my two uncles down during a furious row over my grandmother's cottage. Within two hours they were making tea together. I'd never seen the temperature of a room turn round like that, and I booked an introductory course the very next week."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Take us into a typical session. What happens during that first hour?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Oh, the opening stretch is nearly always rocky. Usually people turn up desperate to talk — the trouble isn't silence, it's the opposite. They've rehearsed a ten-minute speech cataloguing every slight going back three years, and they want me to award them points for being right. The hardest bit early on is gently shifting them away from rehearsing history and getting them to ask, 'Okay, what do you actually need to happen next Tuesday?'"
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Things must get pretty heated at times. Do you step in straight away when people lose their temper?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "I used to! Most newcomers try to keep a lid on raised voices immediately because they fear it'll derail the entire meeting. Over time, though, I've learnt that once the volume goes up, you're often finally hearing what's really at stake. When a manager snaps about a late report, it's rarely about the spreadsheet — it's about feeling undermined or ignored. Whether it's a workplace or a boundary dispute, catching what sits underneath the anger gives you something real to work with."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Is there anything about the job you still find personally difficult?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Staying neutral sounds effortless in the textbook, doesn't it? People imagine the real test is coping with personal insults or staying sharp past ten at night, and admittedly those take stamina. For me, though, the trickiest bit is sitting quietly when one person is clearly being pig-headed and keeping any hint of irritation off my face. The second either side suspects I've taken a shine to the other, my credibility evaporates."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "And looking ahead, where do you see mediation going?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "In lots of ways I'm optimistic — younger lawyers are flocking to this kind of collaborative work, and accreditation standards are far tighter than they were a decade ago. What does give me pause is how much of our work has drifted onto video calls since the pandemic. It's cheaper and much easier to schedule, so I understand why organisations push for it. Still, there's something irreplaceable about sharing a physical room and noticing someone nervously tapping their foot under the table — on a screen, people just mute themselves and retreat."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "When David explains what a mediator does, he stresses that",
+        "options": [
+         "mediators recommend the fairest compromise after hearing both sides.",
+         "mediation is only effective when legal advisors are present.",
+         "the process works best for formal business contracts.",
+         "the people in dispute must come up with their own solution."
+        ],
+        "answer": "D",
+        "explain": "'My job is simply to steer the conversation so the parties themselves fashion an agreement they can genuinely live with.' He rejects acting like a judge handing down a compromise, and says solicitors don't need to attend."
+       },
+       {
+        "n": 16,
+        "q": "What initially attracted David to becoming a mediator?",
+        "options": [
+         "He wanted to leave his stressful corporate career behind.",
+         "He was impressed by how a mediator defused a family row.",
+         "He noticed there was a shortage of trained mediators locally.",
+         "He read a book about alternative ways of settling lawsuits."
+        ],
+        "answer": "B",
+        "explain": "'What actually sparked my curiosity was watching a friend of my parents, a retired mediator, talk my two uncles down during a furious row over my grandmother's cottage.' Quitting corporate law 'came much later'."
+       },
+       {
+        "n": 17,
+        "q": "According to David, what makes the early stage of a mediation session difficult?",
+        "options": [
+         "Participants tend to repeat past grievances rather than look ahead.",
+         "One side usually refuses to speak directly to the other.",
+         "Participants are reluctant to explain what actually happened.",
+         "The sessions often run out of time before key points emerge."
+        ],
+        "answer": "A",
+        "explain": "'They've rehearsed a ten-minute speech cataloguing every slight going back three years... The hardest bit early on is gently shifting them away from rehearsing history' towards what needs to happen next."
+       },
+       {
+        "n": 18,
+        "q": "What does David say about anger during a mediation?",
+        "options": [
+         "It should be stopped immediately before it escalates.",
+         "It generally indicates that the mediation will fail.",
+         "It can reveal what a person genuinely cares about.",
+         "It is easier to handle in community disputes than at work."
+        ],
+        "answer": "C",
+        "explain": "'once the volume goes up, you're often finally hearing what's really at stake... catching what sits underneath the anger gives you something real to work with.' Stopping raised voices immediately is only what 'newcomers' try to do."
+       },
+       {
+        "n": 19,
+        "q": "David admits that he sometimes finds it hard to",
+        "options": [
+         "stay alert during very long evening meetings.",
+         "keep track of complicated financial figures.",
+         "remain polite to participants who insult him.",
+         "hide his own view of who is behaving unreasonably."
+        ],
+        "answer": "D",
+        "explain": "'the trickiest bit is sitting quietly when one person is clearly being pig-headed and keeping any hint of irritation off my face.' Staying sharp late at night and handling insults are mentioned as secondary challenges."
+       },
+       {
+        "n": 20,
+        "q": "Looking ahead, what concern does David express about the mediation profession?",
+        "options": [
+         "Online sessions may weaken the personal trust needed to succeed.",
+         "Government funding for community centres is being cut.",
+         "Too many untrained people are offering mediation services.",
+         "Young lawyers are losing interest in non-adversarial work."
+        ],
+        "answer": "A",
+        "explain": "'What does give me pause is how much of our work has drifted onto video calls... on a screen, people just mute themselves and retreat.' He notes accreditation standards are tighter and young lawyers are 'flocking to' it."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Giving up a long-standing hobby (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about giving up a hobby they had practised for many years.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "m1",
+      "text": "I played competitive squash three evenings a week for nearly fifteen years. People heard I'd quit and assumed the steep hike in court fees had finally driven me out, though I'd have gladly paid it if my right shoulder hadn't torn for the third time in two seasons. The physio basically told me to pick between the racket and lifting my arm comfortably at fifty. These days, looking back, I actually laugh at how worked up I used to get over losing a Tuesday-night ladder match — I wouldn't speak properly until breakfast. Seeing it from the outside now makes me chuckle."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "f1",
+      "text": "Ballroom dancing was my entire social calendar throughout my thirties. After a tense disagreement with my partner at a regional contest, gossip went round that we'd stopped speaking and that was why I walked away. In reality we'd patched things up over coffee the next morning. What actually killed it was getting promoted to regional buyer — suddenly I was flying out every Thursday night, which happened to be our sole practice evening. Even though I haven't stepped on a floor in two years, I still catch up with four of the couples from class every couple of months. That bond outlasted the routines, and I really treasure it."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "m2",
+      "text": "I kept two large tropical marine aquariums for a decade, and I even squeezed both tanks into the hallway when I moved into a smaller flat, so space was never the problem. What finally finished it was simple arithmetic. Between the electricity bills for the heaters and the price of replacement coral fragments quadrupling in three years, I just couldn't justify pouring that kind of money into glass boxes any more. What caught me off guard afterwards was the sheer calm of a weekend with no water changes, no salinity checks and no emergency pump runs. For the first time in years, a Sunday actually belongs to me."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "f2",
+      "text": "I'd painted landscapes in oils since leaving college, and friends assumed I'd packed it in while I was helping my dad recover after surgery. He's been back on his feet for ages now, though. Truth be told, painting had quietly turned into a chore I was forcing myself to finish just to post updates online — the spark had completely vanished. I don't expect I'll take it up again, honestly. The one thing that does still gnaw at me, though, is selling off my grandfather's linen canvases and handmade sable brushes on an auction site within a week. I should've shoved them in the attic and sat with the decision for a year."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "m1",
+      "text": "I spent twelve winters playing duplicate bridge twice a week at our town club. The irony is that the puzzles themselves never get old, so it wasn't boredom that drove me out. It was the club politics I couldn't stomach any longer. A couple of long-standing members publicly accused our team of slow play during an inter-county match, the atmosphere turned completely toxic, and I decided life was too short. What frustrates me now is the gap it's left behind. I keep trying to get hooked on crosswords or jogging, and nothing comes close to that mental buzz — it really irritates me that I haven't found anything to fill the slot."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the main reason each speaker gives for giving up the hobby.",
+      "options": [
+       {
+        "key": "A",
+        "text": "the rising cost of equipment and fees"
+       },
+       {
+        "key": "B",
+        "text": "a change in their work schedule"
+       },
+       {
+        "key": "C",
+        "text": "a recurring physical injury"
+       },
+       {
+        "key": "D",
+        "text": "feeling bored with the lack of challenge"
+       },
+       {
+        "key": "E",
+        "text": "falling out with other participants"
+       },
+       {
+        "key": "F",
+        "text": "a lack of space after moving home"
+       },
+       {
+        "key": "G",
+        "text": "realising they had lost genuine enjoyment for it"
+       },
+       {
+        "key": "H",
+        "text": "needing to care for a family member"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'if my right shoulder hadn't torn for the third time in two seasons. The physio basically told me to pick between the racket and lifting my arm comfortably'. The higher court fees are rejected as the reason."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "B",
+        "explain": "'What actually killed it was getting promoted to regional buyer — suddenly I was flying out every Thursday night, which happened to be our sole practice evening.' The row with her partner had already been resolved."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'Between the electricity bills for the heaters and the price of replacement coral fragments quadrupling... I just couldn't justify pouring that kind of money into glass boxes any more.' He notes 'space was never the problem'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "G",
+        "explain": "'painting had quietly turned into a chore I was forcing myself to finish... the spark had completely vanished.' Helping her father recover is rejected as the real reason."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "E",
+        "explain": "'It was the club politics I couldn't stomach any longer. A couple of long-standing members publicly accused our team of slow play... the atmosphere turned completely toxic'. He states 'it wasn't boredom'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) how each speaker feels about having stopped. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "relieved to have more unstructured free time"
+       },
+       {
+        "key": "B",
+        "text": "surprised by how little they miss it"
+       },
+       {
+        "key": "C",
+        "text": "regretful that they sold their things too soon"
+       },
+       {
+        "key": "D",
+        "text": "proud of what they achieved before stopping"
+       },
+       {
+        "key": "E",
+        "text": "frustrated at having nothing to replace it"
+       },
+       {
+        "key": "F",
+        "text": "grateful for the friendships that remain"
+       },
+       {
+        "key": "G",
+        "text": "determined to return to it eventually"
+       },
+       {
+        "key": "H",
+        "text": "amused by how seriously they used to take it"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "H",
+        "explain": "'I actually laugh at how worked up I used to get over losing a Tuesday-night ladder match... Seeing it from the outside now makes me chuckle.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "F",
+        "explain": "'I still catch up with four of the couples from class every couple of months. That bond outlasted the routines, and I really treasure it.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'the sheer calm of a weekend with no water changes, no salinity checks... For the first time in years, a Sunday actually belongs to me.'"
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "'The one thing that does still gnaw at me, though, is selling off my grandfather's linen canvases and handmade sable brushes on an auction site within a week.'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "E",
+        "explain": "'What frustrates me now is the gap it's left behind... it really irritates me that I haven't found anything to fill the slot.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
