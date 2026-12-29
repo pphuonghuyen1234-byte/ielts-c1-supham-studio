@@ -1,0 +1,1476 @@
+{
+ "id": "ielts-full-13",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 13",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Oakfield Cat Boarding Enquiry",
+    "context": "A man phones a boarding cattery to book a stay for his cat.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good afternoon, Oakfield Cat Boarding. How can I help you today?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Hello. I'm going away for a week next month and I'd like to book a place for my cat."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Of course, I'd be happy to take your details. Could I start with your full name?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Yes, it's David Pritchard."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Sure. P, R, I, T, C, H, A, R, D. Pritchard."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thank you, Mr Pritchard. What's your home address?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "It's 18 Bramwell Lane. That's B, R, A, M, W, E, double L."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "And a contact phone number?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "It's 07412 885309."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Got that: 07412 885309. Now, tell me a little about your cat. What's his or her name?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "He's a three-year-old tabby and his name is Milo. M, I, L, O."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Lovely name. We have two types of accommodation: a standard indoor chalet or a larger garden chalet with a covered outdoor run."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Milo loves looking at birds, so I'd prefer a garden chalet if you have one free."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Let me check our bookings. When would you like to drop him off? We're fairly busy at the end of September."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "That's fine, we aren't leaving until October. Could we bring him in on the twelfth of October, and collect him on the nineteenth?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Yes, a garden chalet is available for those dates. Just to confirm the price: our standard chalet is £18 per day, and the garden chalet is £22 per day. That includes bedding and regular meals."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "£22 a day sounds very fair. Is there anything I need to bring with him?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "You can bring a favourite blanket if you like, though that's optional. What you must bring is his current vaccination certificate from the vet. Without that, we can't accept him."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "No problem, I'll make sure it's up to date. Oh, I should also mention his diet. Does he get special food?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "We serve chicken, turkey and salmon. Any allergies I should note?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Yes, please don't give him salmon. He's actually allergic to fish, so chicken is always best for him."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "I'll write that down in capital letters. Finally, we ask for an emergency contact in case we can't reach you while you're away. Should we put down a relative?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "My sister lives abroad, so it's easier to use my neighbour, Claire. She often feeds him anyway and has a spare key. I'll text her number later today."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "That's great. We'll look forward to welcoming Milo on the twelfth."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Oakfield Cat Boarding — Booking Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Owner's name: David ________",
+        "answer": [
+         "Pritchard"
+        ],
+        "explain": "The caller spells his surname out clearly: P-R-I-T-C-H-A-R-D."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Lane",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "The street name is spelled B-R-A-M-W-E-double L."
+       },
+       {
+        "n": 3,
+        "q": "Phone number: ________",
+        "answer": [
+         "07412 885309",
+         "07412885309"
+        ],
+        "explain": "The receptionist repeats the number '07412 885309' to confirm it."
+       },
+       {
+        "n": 4,
+        "q": "Cat's name: ________",
+        "answer": [
+         "Milo"
+        ],
+        "explain": "David gives the name and spells it: M-I-L-O."
+       },
+       {
+        "n": 5,
+        "q": "Accommodation chosen: ________ chalet",
+        "answer": [
+         "garden"
+        ],
+        "explain": "He chooses the garden chalet rather than the standard indoor chalet because Milo likes watching birds."
+       },
+       {
+        "n": 6,
+        "q": "Drop-off date: 12th ________",
+        "answer": [
+         "October"
+        ],
+        "explain": "September is mentioned as a busy period (distractor), while he books for 'the twelfth of October'."
+       },
+       {
+        "n": 7,
+        "q": "Daily rate: £________",
+        "answer": [
+         "22"
+        ],
+        "explain": "£18 is for the standard chalet; the garden chalet costs £22 per day."
+       },
+       {
+        "n": 8,
+        "q": "Must bring: vaccination ________",
+        "answer": [
+         "certificate"
+        ],
+        "explain": "A blanket is optional, but the 'current vaccination certificate from the vet' is required."
+       },
+       {
+        "n": 9,
+        "q": "Allergies: cannot eat ________",
+        "answer": [
+         "fish"
+        ],
+        "explain": "David says Milo is 'allergic to fish' and should be given chicken instead."
+       },
+       {
+        "n": 10,
+        "q": "Emergency contact: his ________",
+        "answer": [
+         "neighbour"
+        ],
+        "explain": "His sister lives abroad, so he asks them to contact his neighbour, Claire."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Millbridge Canal Park",
+    "context": "A park ranger welcomes visitors to Millbridge Canal Park and explains its history and layout.",
+    "script": [
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "Good morning, everyone, and welcome to Millbridge Canal Park. I'm Tom, one of the rangers here. Before you set off along the towpath, I'll give you a quick introduction to the site and point out a few highlights."
+     },
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "This stretch of canal dates back to the early nineteenth century. People often think the big brick building across the water was used for spinning cotton, or perhaps storing coal. In fact, it was a paper mill that ran using water power until 1962. When the factory closed, the land fell quiet, and the local council turned it into a public park thirty years later."
+     },
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "If you're thinking of taking a ride on our narrowboat, tickets are sold at the jetty just behind me. The boats leave every hour on the hour between ten and four, and each trip lasts about forty minutes. We do advise visitors to book online if they're coming on a Sunday, as those afternoon trips fill up quickly. Today is quiet, though, so you can simply buy a ticket on the spot."
+     },
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "Please remember a few simple safety points while you walk. The towpath is shared with cyclists, so do keep an eye out for bikes, especially near the bends. The canal itself is deeper than it looks, and swimming is strictly forbidden. Fishing is permitted, provided you have a valid licence and stay clear of the mooring areas."
+     },
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "One question we get asked a lot is about the best spot for birdwatching. You might spot swans near the café, but if you want to see herons and kingfishers, you'll have the best luck early in the morning near the reed beds at the far north end of the park. It's much quieter up there."
+     },
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "Now, let me guide you through the main features on your map. Starting here at Wharf House, this is our main welcome point, where you'll find a small gift shop selling local honey, postcards and walking maps. Just north of that is the Old Lock. The wooden gates are no longer working, but we have put up a permanent photo display there showing how cargo boats used to move through the canal."
+     },
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "Continuing west, you'll pass beneath Stone Arch. There's a quiet sheltered seating area there, which is popular for picnics, though please remember to place your rubbish in the bins provided. Beyond the arch, the canal curves gently at Willow Bend. That's where our weekend canoe hire is based, so you'll often see kayaks and canoes being launched there."
+     },
+     {
+      "sp": "Ranger",
+      "v": "m2",
+      "text": "Across the footbridge is the Timber Yard. Until recently it held maintenance sheds, but it has just been opened as a nature trail for children with wooden climbing frames and carved animals. Finally, right beside Basin Bridge, you'll find the tearoom, which serves hot lunches, cakes and drinks all day. Enjoy your visit, and feel free to ask any of the staff if you get lost!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The large brick building across the canal used to be",
+        "options": [
+         "a cotton factory.",
+         "a paper mill.",
+         "a coal store."
+        ],
+        "answer": "B",
+        "explain": "The ranger explains that visitors wrongly guess cotton or coal, when in fact 'it was a paper mill'."
+       },
+       {
+        "n": 12,
+        "q": "What does the ranger say about the narrowboat trips?",
+        "options": [
+         "Each journey takes around forty minutes.",
+         "Boats depart every thirty minutes.",
+         "Visitors must always book online."
+        ],
+        "answer": "A",
+        "explain": "Boats leave 'every hour on the hour' and 'each trip lasts about forty minutes'. Online booking is only advised for Sundays."
+       },
+       {
+        "n": 13,
+        "q": "Which activity is completely banned at the park?",
+        "options": [
+         "cycling on the towpath",
+         "fishing in the canal",
+         "swimming in the canal"
+        ],
+        "answer": "C",
+        "explain": "The ranger states that 'swimming is strictly forbidden', whereas cycling and licensed fishing are allowed."
+       },
+       {
+        "n": 14,
+        "q": "Where is the best place to see kingfishers?",
+        "options": [
+         "close to the tearoom",
+         "near the reed beds in the north",
+         "next to the narrowboat jetty"
+        ],
+        "answer": "B",
+        "explain": "Swans are near the café, but herons and kingfishers are best seen 'near the reed beds at the far north end of the park'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature is found at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a children's play and nature trail"
+       },
+       {
+        "key": "B",
+        "text": "a canoe hire point"
+       },
+       {
+        "key": "C",
+        "text": "a picnic seating area"
+       },
+       {
+        "key": "D",
+        "text": "a bicycle repair stand"
+       },
+       {
+        "key": "E",
+        "text": "a gift shop"
+       },
+       {
+        "key": "F",
+        "text": "a tearoom"
+       },
+       {
+        "key": "G",
+        "text": "a photo display about the canal's past"
+       },
+       {
+        "key": "H",
+        "text": "a bike rental station"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Wharf House",
+        "answer": "E",
+        "explain": "At Wharf House 'you'll find a small gift shop selling local honey, postcards and walking maps'."
+       },
+       {
+        "n": 16,
+        "q": "Old Lock",
+        "answer": "G",
+        "explain": "There is 'a permanent photo display there showing how cargo boats used to move through the canal'."
+       },
+       {
+        "n": 17,
+        "q": "Stone Arch",
+        "answer": "C",
+        "explain": "The ranger mentions 'a quiet sheltered seating area there, which is popular for picnics'."
+       },
+       {
+        "n": 18,
+        "q": "Willow Bend",
+        "answer": "B",
+        "explain": "'That's where our weekend canoe hire is based'."
+       },
+       {
+        "n": 19,
+        "q": "Timber Yard",
+        "answer": "A",
+        "explain": "It 'has just been opened as a nature trail for children with wooden climbing frames'."
+       },
+       {
+        "n": 20,
+        "q": "Basin Bridge",
+        "answer": "F",
+        "explain": "'right beside Basin Bridge, you'll find the tearoom'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Urban Street Markets Presentation",
+    "context": "Two business students, Hannah and Sam, discuss their upcoming presentation on street markets with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Come in, Hannah, Sam. How are you getting on with your presentation about Rivergate Street Market?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Pretty well, Dr Patel. We visited the market last Saturday morning and spent three hours speaking to traders and shoppers."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Great. Before we look at your slides, remind me why you picked Rivergate rather than the indoor shopping hall?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Well, first, it's open every day except Monday, and it's only a ten-minute walk from campus, so we could visit it easily without missing lectures. The council didn't actually suggest it, and it's not the oldest market in town."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "And the other big factor was that it has a really wide mix of independent stalls — everything from fresh vegetables to handmade ceramics — which made the comparisons much richer than looking at a single food hall."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Good reasoning. Did you manage to gather all the data you needed?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Most of it. We wanted to compare stall fees with online selling costs, and some traders were open about their profits. What surprised us most, though, was how many traders actually ran an online shop alongside their stall. We thought they'd see the internet as a rival."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "That's right. The older shoppers were quite loyal, which we expected, and low rents didn't shock us either. It was the link between street trading and social media orders that stood out."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "That's a strong angle for your talk. How did the interviews go?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Well, morning shoppers were usually in a hurry, so it was hard to stop them for long. We tried handing out paper questionnaires, which didn't work well in the wind. Eventually we got much better answers by standing near the coffee stalls where people were already pausing for a few minutes."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Smart thinking. Now, you have fifteen minutes for the talk next week. What's your biggest concern at the moment?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Timing, mostly. We've got ten minutes of trader quotes alone, plus all the figures about shopper ages. I'm worried we won't have time for our conclusions."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Then be ruthless. Keep only the two or three quotes that illustrate your main point, and practise speaking with a timer before Thursday."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Should we also hand out a summary sheet to the class?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Actually, I'd skip the handout — people end up reading it instead of listening to you. Put your key links on the final slide instead."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Let's quickly run through your draft slides. Your first slide, the market map, has too much small text on it; simplify it so people at the back can actually read it. The pie chart of shopper ages is clear and accurate — leave it just as it is. Your slide showing stall rent prices needs a source listed underneath, because you're citing council data. Finally, the photo gallery at the end would work much better if you added short captions explaining what each stall sells."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO reasons do the students give for choosing Rivergate Street Market?",
+        "options": [
+         "It is the oldest market in the city.",
+         "It is close to their university.",
+         "It was recommended by the local council.",
+         "It has a wide variety of independent stalls.",
+         "It only opens at weekends."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Sam notes it is 'a ten-minute walk from campus' (B), and Hannah highlights the 'really wide mix of independent stalls' (D). The other statements are rejected."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised the students most during their visit?",
+        "options": [
+         "how low the stall rents were",
+         "how loyal older shoppers were",
+         "how many traders also sold online"
+        ],
+        "answer": "C",
+        "explain": "Sam says what surprised them most was 'how many traders actually ran an online shop alongside their stall'."
+       },
+       {
+        "n": 24,
+        "q": "Where did Hannah and Sam get the best responses from shoppers?",
+        "options": [
+         "near the coffee stalls",
+         "at the main entrance",
+         "by asking people with paper forms"
+        ],
+        "answer": "A",
+        "explain": "They 'got much better answers by standing near the coffee stalls where people were already pausing'."
+       },
+       {
+        "n": 25,
+        "q": "What is Sam's main worry about next week's presentation?",
+        "options": [
+         "answering difficult questions",
+         "finding enough trader quotes",
+         "running out of time before the conclusion"
+        ],
+        "answer": "C",
+        "explain": "Sam worries about 'Timing, mostly... I'm worried we won't have time for our conclusions'."
+       },
+       {
+        "n": 26,
+        "q": "What does Dr Patel say about providing a printed handout?",
+        "options": [
+         "It should include extra charts.",
+         "It is better not to use one.",
+         "It should be handed out at the start."
+        ],
+        "answer": "B",
+        "explain": "Dr Patel says 'I'd skip the handout — people end up reading it instead of listening to you'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What change does Dr Patel suggest for each slide? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "add short captions"
+       },
+       {
+        "key": "B",
+        "text": "remove it completely"
+       },
+       {
+        "key": "C",
+        "text": "include the data source"
+       },
+       {
+        "key": "D",
+        "text": "make it simpler to read"
+       },
+       {
+        "key": "E",
+        "text": "replace the colour scheme"
+       },
+       {
+        "key": "F",
+        "text": "keep it unchanged"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Market map",
+        "answer": "D",
+        "explain": "'has too much small text on it; simplify it so people at the back can actually read it'."
+       },
+       {
+        "n": 28,
+        "q": "Pie chart of shopper ages",
+        "answer": "F",
+        "explain": "'clear and accurate — leave it just as it is'."
+       },
+       {
+        "n": 29,
+        "q": "Stall rent prices",
+        "answer": "C",
+        "explain": "'needs a source listed underneath, because you're citing council data'."
+       },
+       {
+        "n": 30,
+        "q": "Photo gallery",
+        "answer": "A",
+        "explain": "'would work much better if you added short captions explaining what each stall sells'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The History and Science of Soap",
+    "context": "A lecturer explains the history of soap-making and how soap cleans.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Today we're going to look at one of the most ordinary substances in modern life, yet one that transformed public health: soap. We'll briefly trace its history before looking at the simple chemistry that makes it work."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Archaeologists have found evidence of soap-like materials in ancient Babylon dating back almost five thousand years. The earliest recipes combined wood ashes with animal fat and water, boiled together to produce a greasy paste. Interestingly, ancient peoples rarely used this mixture for washing their bodies; instead, its main purpose was washing wool before weaving it into cloth."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "During the Middle Ages, soap-making moved into centres around the Mediterranean. In Spain, soap makers began using olive oil instead of animal tallow, creating a mild, pale bar that was gentler on human skin and had a much pleasanter smell. Over time, soap became a valuable trade item across Europe."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "However, for centuries soap remained a luxury item for many families. One major reason in Britain was that the government placed a heavy tax on soap to raise money for wars, making it too expensive for ordinary workers. It wasn't until this duty was abolished in 1853, alongside industrial production methods, that soap became affordable for everyone."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "So, how does soap actually clean? Water by itself is poor at removing grease, because oil and water do not mix. The secret lies in the structure of soap molecules. Each one looks a bit like a tiny pin with two very different ends. One end is attracted to oil and grease, so it dives into tiny droplets of dirt. The other end bonds with water."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "When you rub your hands with soap and rinse them, the soap surrounds each speck of grease in a little ball, allowing it to be lifted off the skin and washed safely down the drain. Even better, this same process breaks apart the outer fatty layer of many viruses, as well as physically removing bacteria from the surface of your hands."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "In the twentieth century, shortages of natural oils during wartime encouraged chemists to develop synthetic detergents, which work in a similar way but also perform better in hard water containing minerals. Yet despite all these modern alternatives, traditional soap bars remain popular today, largely because they require very little packaging and are biodegradable."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The History and Science of Soap",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Early Babylon: soap was made from wood ashes, water and animal ________.",
+        "answer": [
+         "fat"
+        ],
+        "explain": "'combined wood ashes with animal fat and water'."
+       },
+       {
+        "n": 32,
+        "q": "Main early use: washing ________ before making cloth.",
+        "answer": [
+         "wool"
+        ],
+        "explain": "'its main purpose was washing wool before weaving it into cloth'."
+       },
+       {
+        "n": 33,
+        "q": "Middle Ages: soap makers in ________ replaced animal fat with olive oil.",
+        "answer": [
+         "Spain"
+        ],
+        "explain": "'In Spain, soap makers began using olive oil'."
+       },
+       {
+        "n": 34,
+        "q": "Britain: soap was expensive because of a heavy ________ until 1853.",
+        "answer": [
+         "tax"
+        ],
+        "explain": "'the government placed a heavy tax on soap'."
+       },
+       {
+        "n": 35,
+        "q": "Chemistry: cleaning power comes from the structure of soap ________.",
+        "answer": [
+         "molecules"
+        ],
+        "explain": "'The secret lies in the structure of soap molecules'."
+       },
+       {
+        "n": 36,
+        "q": "One end is attracted to grease and ________.",
+        "answer": [
+         "oil"
+        ],
+        "explain": "'One end is attracted to oil and grease'."
+       },
+       {
+        "n": 37,
+        "q": "The opposite end connects with ________.",
+        "answer": [
+         "water"
+        ],
+        "explain": "'The other end bonds with water'."
+       },
+       {
+        "n": 38,
+        "q": "Dirt is surrounded and lifted off the ________ when rinsing.",
+        "answer": [
+         "skin"
+        ],
+        "explain": "'allowing it to be lifted off the skin and washed safely down the drain'."
+       },
+       {
+        "n": 39,
+        "q": "Health benefit: soap breaks apart some viruses while removing ________.",
+        "answer": [
+         "bacteria"
+        ],
+        "explain": "'physically removing bacteria from the surface of your hands'."
+       },
+       {
+        "n": 40,
+        "q": "20th century: chemists created synthetic ________ that work well in hard water.",
+        "answer": [
+         "detergents"
+        ],
+        "explain": "'encouraged chemists to develop synthetic detergents'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Harvested Without Harm: The Story of Cork",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When you open a bottle of wine and hear the familiar pop of the stopper, you are holding a piece of tree bark that may be older than you are. Cork comes from the cork oak, Quercus suber, an evergreen tree native to the western Mediterranean. Portugal alone produces roughly half of the world's supply, while Spain, Algeria, Morocco and Italy provide most of the rest. What makes cork unusual among forest products is that harvesting it does not require cutting the tree down; in fact, a single cork oak can live for more than 200 years and be stripped repeatedly throughout its lifetime."
+     },
+     {
+      "label": "",
+      "text": "A young cork oak must grow for about twenty-five years before its bark is thick enough for the very first harvest. That first layer, known as 'virgin cork', is rough and uneven, so it is usually ground up for flooring or insulation rather than cut into bottle stoppers. Workers must then wait another nine years before returning to the same tree. It is only from the third harvest onwards, when the tree is over forty years old, that the bark reaches the smooth, dense quality needed for high-grade wine stoppers."
+     },
+     {
+      "label": "",
+      "text": "Stripping cork is still a skilled manual job that machines have never successfully replaced. Between May and August, when warm weather allows the outer bark to separate easily from the living layer underneath, experienced harvesters use light axes to make careful cuts and lever the large curved sheets free. If a cut goes too deep and damages the inner trunk, the tree can be harmed or even killed. After stripping, workers often paint a single digit on the bare orange-red trunk — the last number of the harvest year — so everyone knows when the tree will next be ready."
+     },
+     {
+      "label": "",
+      "text": "The remarkable properties of cork come from its microscopic structure. A single cubic centimetre contains tens of millions of closed, air-filled cells packed tightly together like a honeycomb. Because more than half its volume is simply air, cork is extraordinarily light and floats easily. At the same time, the walls of those cells contain a waxy substance that keeps liquids and gases out, making natural cork both waterproof and elastic: squeeze it into the neck of a glass bottle and it pushes gently outwards to form a tight seal."
+     },
+     {
+      "label": "",
+      "text": "For centuries, wine stoppers were cork's main market, but during the late twentieth century the industry faced a serious challenge. A tiny proportion of bottles developed a musty smell caused by a chemical compound known as TCA, leading many winemakers to switch to plastic stoppers or metal screw caps. Cork producers responded by investing heavily in cleaner boiling and testing processes, dramatically lowering contamination rates. Meanwhile, engineers and designers found fresh uses for cork beyond the drinks industry, from lightweight sound insulation in buildings to heat shields used on space rockets."
+     },
+     {
+      "label": "",
+      "text": "Today, conservationists point out that choosing natural cork helps protect one of Europe's richest habitats. Traditional cork oak landscapes — known in Portugal as montado — support hundreds of plant species and rare wildlife, including the Iberian lynx and the imperial eagle. Because the trees are valuable alive, landowners have a strong economic reason to preserve them rather than clear the land. Moreover, a harvested cork oak absorbs significantly more carbon dioxide than an unharvested one as it works to regrow its protective coat."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Spain produces more cork than any other country in the world.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states that 'Portugal alone produces roughly half of the world's supply', with Spain providing part of the rest."
+       },
+       {
+        "n": 2,
+        "q": "Cork oaks are cut down each time their bark is collected.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 explicitly says 'harvesting it does not require cutting the tree down'."
+       },
+       {
+        "n": 3,
+        "q": "The first harvest of cork is normally used to make products other than wine stoppers.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 says virgin cork is rough and 'usually ground up for flooring or insulation rather than cut into bottle stoppers'."
+       },
+       {
+        "n": 4,
+        "q": "Cork harvesters earn higher wages than other agricultural workers in Portugal.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage describes the skill involved in harvesting cork, but never mentions workers' wages."
+       },
+       {
+        "n": 5,
+        "q": "Most cork harvesting takes place during the warmer months of the year.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3 notes harvesting happens 'Between May and August, when warm weather allows the outer bark to separate easily'."
+       },
+       {
+        "n": 6,
+        "q": "TCA contamination now affects more wine bottles than it did in the late twentieth century.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5 states that cleaner boiling and testing processes have 'dramatically lowering contamination rates'."
+       },
+       {
+        "n": 7,
+        "q": "The Iberian lynx feeds mainly on birds found in cork oak forests.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 6 mentions that the Iberian lynx lives in montado landscapes, but says nothing about its diet."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "After the first harvest, workers must wait ________ before stripping the tree again.",
+        "answer": [
+         "nine years"
+        ],
+        "explain": "Paragraph 2: 'Workers must then wait another nine years before returning to the same tree.'"
+       },
+       {
+        "n": 9,
+        "q": "Harvesters use ________ to cut and remove large curved sheets of bark.",
+        "answer": [
+         "light axes"
+        ],
+        "explain": "Paragraph 3: 'experienced harvesters use light axes to make careful cuts'."
+       },
+       {
+        "n": 10,
+        "q": "A ________ is painted on the trunk to record the year of the harvest.",
+        "answer": [
+         "single digit"
+        ],
+        "explain": "Paragraph 3: 'workers often paint a single digit on the bare orange-red trunk'."
+       },
+       {
+        "n": 11,
+        "q": "Cork cells are filled with air and contain a ________ that prevents liquids from passing through.",
+        "answer": [
+         "waxy substance"
+        ],
+        "explain": "Paragraph 4: 'the walls of those cells contain a waxy substance that keeps liquids and gases out'."
+       },
+       {
+        "n": 12,
+        "q": "In the space industry, cork has been used to make ________ for rockets.",
+        "answer": [
+         "heat shields"
+        ],
+        "explain": "Paragraph 5: 'to heat shields used on space rockets'."
+       },
+       {
+        "n": 13,
+        "q": "While regrowing its bark, a harvested cork oak absorbs extra ________.",
+        "answer": [
+         "carbon dioxide"
+        ],
+        "explain": "Paragraph 6: 'absorbs significantly more carbon dioxide than an unharvested one'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Sound Maps and Wildlife: Listening to the Forest",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For decades, ecologists who wanted to count animals in a rainforest or wetland had to rely on their own eyes and ears. They walked narrow trails at dawn, noted every bird call they recognised, or set up motion-sensitive camera traps along paths. While valuable, these methods have clear limits. A researcher can only be in one place at a time, and many shy creatures — such as nocturnal frogs, bats and insects — are far easier to hear than to see through dense leaves."
+     },
+     {
+      "label": "B",
+      "text": "Today, a fast-growing field known as bioacoustics is changing how habitats are monitored. Scientists fasten small, weatherproof digital recorders to tree trunks and leave them running for weeks or even months. Because the devices are inexpensive and silent, they capture the entire 'soundscape' of a place without disturbing the animals living there. One tiny unit powered by ordinary batteries can record thousands of hours of birdsong, insect hums, wind and rain."
+     },
+     {
+      "label": "C",
+      "text": "The benefits extend well beyond counting endangered species. Sound recordings act like a permanent archive: if a researcher later wants to check whether a rare owl visited a valley three summers ago, the audio file is still there to inspect. Even more practically, conservation groups use solar-powered microphones attached to mobile networks to listen for illegal activity. The sharp whine of a chainsaw or the sudden roar of a truck can trigger an instant alert sent straight to park rangers' phones."
+     },
+     {
+      "label": "D",
+      "text": "Yet collecting sound has proved much easier than interpreting it. A single forest study using fifty recorders can generate years of audio in a matter of weeks — far more than any team of human experts could ever listen to by hand. To deal with this flood of data, researchers increasingly train machine-learning programs to scan spectrograms, which are visual pictures of sound frequencies over time. Once trained on known examples, software can flag a specific monkey call or frog croak inside hundreds of hours of background noise within minutes."
+     },
+     {
+      "label": "E",
+      "text": "However, automated listening is not yet foolproof. Heavy rainfall, loud wind and overlapping choruses of insects can easily confuse computer programs, producing both missed calls and false alarms. Moreover, algorithms work best for familiar species with large libraries of sample recordings. In remote tropical regions where many sounds still have no scientific name, software cannot identify what it has never been taught to recognise."
+     },
+     {
+      "label": "F",
+      "text": "For this reason, most bioacousticians view technology as a partner rather than a replacement for fieldwork. Machines excel at sorting huge archives and keeping watch around the clock, freeing biologists to focus on investigating unusual patterns, checking doubtful detections and recording local knowledge with communities living nearby. As recorders grow smaller and cheaper, the world's disappearing habitats may finally have a voice that scientists can hear continuously — if enough people are trained to listen closely to what the data reveals."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A new tool for capturing whole soundscapes"
+       },
+       {
+        "key": "ii",
+        "text": "Why older monitoring methods fall short"
+       },
+       {
+        "key": "iii",
+        "text": "The limits of automated sound analysis"
+       },
+       {
+        "key": "iv",
+        "text": "How machines and people can work together"
+       },
+       {
+        "key": "v",
+        "text": "The cost of building recording equipment"
+       },
+       {
+        "key": "vi",
+        "text": "Using sound data for history and protection"
+       },
+       {
+        "key": "vii",
+        "text": "Turning massive audio files into usable data"
+       },
+       {
+        "key": "viii",
+        "text": "Teaching local wildlife to ignore microphones"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "ii",
+        "explain": "Describes traditional surveys and camera traps and explains their limitations for tracking shy or hidden animals."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Introduces bioacoustics and small digital recorders that silently capture an entire soundscape."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vi",
+        "explain": "Explains two extra uses: serving as a permanent archive and detecting illegal logging for park rangers."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "vii",
+        "explain": "Addresses the flood of audio data and how machine learning scans spectrograms to locate specific calls."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "iii",
+        "explain": "Covers errors caused by rain, wind, overlapping sounds and unfamiliar species."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "iv",
+        "explain": "Concludes that technology is a partner for human biologists rather than a replacement."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "Why are some forest animals difficult to track with camera traps?",
+        "options": [
+         "They are often hidden and easier to hear than see.",
+         "They are frightened by the flash of the camera.",
+         "They only live high up in mountain regions.",
+         "They move faster than modern camera sensors."
+        ],
+        "answer": "A",
+        "explain": "Paragraph A: 'many shy creatures... are far easier to hear than to see through dense leaves'."
+       },
+       {
+        "n": 21,
+        "q": "How do solar-powered microphones help protect forests from illegal activity?",
+        "options": [
+         "They frighten away logging trucks using loud alarms.",
+         "They take high-resolution photographs of trespassers.",
+         "They send immediate alerts when machines are heard.",
+         "They store evidence safely for up to five years."
+        ],
+        "answer": "C",
+        "explain": "Paragraph C: sounds of a chainsaw or truck 'can trigger an instant alert sent straight to park rangers' phones'."
+       },
+       {
+        "n": 22,
+        "q": "What is a spectrogram?",
+        "options": [
+         "a device that records sounds underground",
+         "a visual display of sound frequencies over time",
+         "a global database of endangered bird songs",
+         "a battery that powers remote field recorders"
+        ],
+        "answer": "B",
+        "explain": "Paragraph D defines spectrograms as 'visual pictures of sound frequencies over time'."
+       },
+       {
+        "n": 23,
+        "q": "Why do algorithms struggle in some remote tropical regions?",
+        "options": [
+         "Tropical forests are too quiet to record accurately.",
+         "Batteries run out faster in humid weather.",
+         "Park rangers refuse to share local recordings.",
+         "Many local sounds have not yet been recorded or named."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: 'many sounds still have no scientific name, software cannot identify what it has never been taught to recognise'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Although digital recorders can gather huge quantities of **(24)** without disturbing wildlife, sorting through it manually is impossible. Computer programs can help spot familiar calls rapidly, though bad **(25)** and unfamiliar species still cause mistakes. As a result, bioacoustics works best as a **(26)** alongside human researchers.",
+      "options": [
+       {
+        "key": "A",
+        "text": "weather"
+       },
+       {
+        "key": "B",
+        "text": "partner"
+       },
+       {
+        "key": "C",
+        "text": "cameras"
+       },
+       {
+        "key": "D",
+        "text": "audio"
+       },
+       {
+        "key": "E",
+        "text": "funding"
+       },
+       {
+        "key": "F",
+        "text": "distance"
+       },
+       {
+        "key": "G",
+        "text": "replacement"
+       },
+       {
+        "key": "H",
+        "text": "insects"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "D",
+        "explain": "Paragraph D discusses the vast amounts of 'audio' generated by field recorders."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "A",
+        "explain": "Paragraph E mentions 'Heavy rainfall, loud wind' — i.e., bad weather — confusing software."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "B",
+        "explain": "Paragraph F calls technology 'a partner rather than a replacement for fieldwork'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The Paradox of Praise: How Feedback Shapes Effort",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Most parents and teachers assume that generous praise is automatically good for children. Tell a pupil who solves a maths problem that she is 'brilliant', the thinking goes, and her confidence will soar. Yet several decades of psychological research suggest that praise is a far more delicate tool than we imagine. Used thoughtfully, it can sustain curiosity; used carelessly, it can quietly persuade young learners to play it safe and stop taking intellectual risks."
+     },
+     {
+      "label": "",
+      "text": "The turning point in this debate came from the work of psychologist Carol Dweck and her colleagues. In a series of widely reported studies, primary-school children were given a set of puzzles to complete and then offered one of two brief comments. Some were praised for their ability ('You must be smart at these'), while others were praised for their effort ('You must have worked hard'). When invited to pick their next task, most children in the effort group chose a harder puzzle that would teach them something new. In contrast, the majority of those praised for being smart opted for an easier puzzle that guaranteed another good result. To protect their label as 'clever', they avoided the possibility of failure."
+     },
+     {
+      "label": "",
+      "text": "In my view, this finding explains why high-achieving students sometimes freeze when schoolwork finally becomes demanding. If success has always been treated as proof of natural talent, a sudden mistake feels like evidence that the talent has disappeared. By contrast, when learners view difficulty as a normal step in developing a skill, setbacks become information rather than threats. Focusing feedback on strategies, persistence and revision — what a child actually did — gives them something they can control next time."
+     },
+     {
+      "label": "",
+      "text": "Subsequent studies have revealed another trap: exaggeration. Researcher Eddie Brummelman found that adults frequently give 'inflated praise' such as 'You made an incredibly beautiful drawing' — especially to children who seem to have low self-esteem. Unfortunately, the effect is often the opposite of what adults intend. Children with low self-esteem who receive exaggerated praise feel pressured to keep meeting an impossibly high standard, so they become less willing to attempt challenging tasks. Honest, modest praise is far more reassuring than extravagant compliments."
+     },
+     {
+      "label": "",
+      "text": "How praise interacts with grades and rewards also matters greatly. In classroom research conducted by Ruth Butler, pupils who received descriptive written comments without numerical grades showed greater interest and made stronger progress than classmates who received grades alone — or even grades combined with comments. It seems that as soon as a score appears at the top of a page, students stop reading the advice beneath it. Similarly, Mark Lepper demonstrated that promising external rewards for an activity children already enjoy, such as drawing, can gradually reduce their natural motivation to do it when the rewards disappear."
+     },
+     {
+      "label": "",
+      "text": "Bringing these threads together, education researcher John Hattie has argued that the most powerful feedback answers three clear questions for the learner: where am I going, how am I getting on, and what should I do next? Empty encouragement such as 'good job' tells a student almost nothing about how to improve. What genuinely helps is specific guidance directed at the work itself, rather than judgements about the person's character or intelligence."
+     },
+     {
+      "label": "",
+      "text": "None of this means that adults should become cold or withhold warmth from children. Celebrating genuine progress and recognising effort remain vital parts of supportive teaching and parenting. The lesson is simply that praise should point outward towards what a learner tried, discovered or improved, instead of placing a heavy crown of 'talent' on their head. When students are freed from having to look brilliant all the time, they gain the freedom to keep learning."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Generous praise always encourages children to try more difficult work.",
+        "answer": "NO",
+        "explain": "Paragraph 1 says careless praise 'can quietly persuade young learners to play it safe and stop taking intellectual risks'."
+       },
+       {
+        "n": 28,
+        "q": "Focusing feedback on what a student did gives them greater control over future progress.",
+        "answer": "YES",
+        "explain": "Paragraph 3 states that focusing on 'what a child actually did — gives them something they can control next time'."
+       },
+       {
+        "n": 29,
+        "q": "Boys respond more positively to inflated praise than girls do.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses differences in self-esteem, never gender differences."
+       },
+       {
+        "n": 30,
+        "q": "Simple comments like 'good job' provide little practical help for improvement.",
+        "answer": "YES",
+        "explain": "Paragraph 6 notes that 'Empty encouragement such as \"good job\" tells a student almost nothing about how to improve'."
+       },
+       {
+        "n": 31,
+        "q": "Parents and teachers should stop expressing warmth when responding to children's achievements.",
+        "answer": "NO",
+        "explain": "Paragraph 7 clarifies: 'None of this means that adults should become cold or withhold warmth from children'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each finding with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Carol Dweck"
+       },
+       {
+        "key": "B",
+        "text": "Eddie Brummelman"
+       },
+       {
+        "key": "C",
+        "text": "Ruth Butler"
+       },
+       {
+        "key": "D",
+        "text": "Mark Lepper"
+       },
+       {
+        "key": "E",
+        "text": "John Hattie"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "found that written comments without scores worked better than grades alone",
+        "answer": "C",
+        "explain": "Paragraph 5: Ruth Butler found pupils receiving 'descriptive written comments without numerical grades showed greater interest and made stronger progress'."
+       },
+       {
+        "n": 33,
+        "q": "showed that calling children smart made them choose easier puzzles",
+        "answer": "A",
+        "explain": "Paragraph 2: Carol Dweck's study found most children praised for being smart 'opted for an easier puzzle'."
+       },
+       {
+        "n": 34,
+        "q": "argued that effective feedback tells learners what step to take next",
+        "answer": "E",
+        "explain": "Paragraph 6: John Hattie argued powerful feedback answers 'where am I going, how am I getting on, and what should I do next?'."
+       },
+       {
+        "n": 35,
+        "q": "warned that exaggerated compliments can discourage children with low self-esteem",
+        "answer": "B",
+        "explain": "Paragraph 4: Eddie Brummelman found inflated praise makes children with low self-esteem 'less willing to attempt challenging tasks'."
+       },
+       {
+        "n": 36,
+        "q": "found that external rewards can reduce enjoyment of an existing interest",
+        "answer": "D",
+        "explain": "Paragraph 5: Mark Lepper showed promising external rewards 'can gradually reduce their natural motivation'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "In Carol Dweck's puzzle studies, why did the smart-praised group avoid harder tasks?",
+        "options": [
+         "They were tired after completing the first puzzles.",
+         "They wanted to protect their reputation for being clever.",
+         "They had been promised a reward for choosing easy puzzles.",
+         "They did not understand the instructions for the harder set."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 2: 'To protect their label as \"clever\", they avoided the possibility of failure.'"
+       },
+       {
+        "n": 38,
+        "q": "What does the writer suggest happens when students see a numerical grade alongside written advice?",
+        "options": [
+         "They compare their advice closely with classmates.",
+         "They ask the teacher to explain the grade in detail.",
+         "They immediately feel more motivated to revise.",
+         "They tend to ignore the written comments."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5: 'as soon as a score appears at the top of a page, students stop reading the advice beneath it'."
+       },
+       {
+        "n": 39,
+        "q": "What type of praise does Eddie Brummelman recommend instead of extravagant compliments?",
+        "options": [
+         "honest and modest praise",
+         "praise given only in private",
+         "praise comparing one child to another",
+         "praise focused on finishing tasks quickly"
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'Honest, modest praise is far more reassuring than extravagant compliments.'"
+       },
+       {
+        "n": 40,
+        "q": "What is the main message of the final paragraph?",
+        "options": [
+         "Teachers should stop giving positive feedback altogether.",
+         "Children learn best when competition between pupils is high.",
+         "Praise should highlight actions and growth rather than innate talent.",
+         "Only older students benefit from specific feedback."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 7 says praise should point 'towards what a learner tried, discovered or improved, instead of placing a heavy crown of \"talent\" on their head'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of full-time employees in four industries who completed at least one job-related training course in 2014 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Employees completing a training course (%), 2014 vs 2024",
+     "unit": "%",
+     "labels": [
+      "Manufacturing",
+      "Healthcare",
+      "Retail",
+      "Hospitality"
+     ],
+     "series": [
+      {
+       "name": "2014",
+       "values": [
+        28,
+        52,
+        22,
+        18
+       ]
+      },
+      {
+       "name": "2024",
+       "values": [
+        44,
+        68,
+        30,
+        36
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart prompt (four industries, two years: 2014 and 2024).",
+      "vi": "Mở bài: diễn đạt lại đề bài biểu đồ (bốn ngành nghề, hai năm: 2014 và 2024)."
+     },
+     {
+      "en": "Overview: training participation increased in every industry; healthcare remained highest in both years, while hospitality doubled.",
+      "vi": "Tổng quan: tỷ lệ tham gia đào tạo tăng ở cả bốn ngành; y tế luôn cao nhất trong cả hai năm, còn nhà hàng–khách sạn tăng gấp đôi."
+     },
+     {
+      "en": "Body 1: highest sectors — healthcare and manufacturing with exact figures and increases.",
+      "vi": "Thân bài 1: hai ngành cao nhất — y tế và sản xuất kèm số liệu và mức tăng chính xác."
+     },
+     {
+      "en": "Body 2: lower sectors — retail and hospitality, noting hospitality overtook retail by 2024.",
+      "vi": "Thân bài 2: hai ngành thấp hơn — bán lẻ và nhà hàng–khách sạn, nêu rõ khách sạn vượt bán lẻ vào năm 2024."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of full-time workers across four sectors who finished at least one work-related training course in 2014 and 2024.\n\nOverall, training participation rose in all four industries over the decade. Healthcare consistently recorded the highest percentage in both years, while hospitality experienced the sharpest relative growth, doubling its figure and overtaking retail by the end of the period.\n\nIn 2014, just over half of healthcare employees (52%) completed a training course, which was by far the highest rate. By 2024, this figure had climbed by 16 percentage points to reach 68%. Manufacturing saw an identical rise in percentage points, increasing from 28% in 2014 to 44% ten years later, maintaining its position as the second-highest sector.\n\nThe remaining two industries started at much lower levels. Retail grew modestly from 22% to 30%, an increase of 8 percentage points, which left it with the lowest rate in 2024. In contrast, hospitality began at the bottom in 2014 at 18%, but surged to 36% in 2024, surpassing retail by 6 percentage points.",
+    "notes": {
+     "en": "Strong overview without unnecessary figures; accurate comparisons using percentage points; clear grouping of higher vs lower sectors; varied verbs (*climbed, surged, surpassing*); around 180 words.",
+     "vi": "Tổng quan rõ ràng không nhồi số liệu; so sánh chính xác theo điểm phần trăm; nhóm hai ngành cao và hai ngành thấp mạch lạc; động từ xu hướng đa dạng (*climbed, surged, surpassing*); khoảng 180 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many supermarkets today, food imported from distant countries is widely available throughout the year. Do the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: introduce the trend of year-round imported food + state a clear thesis (the disadvantages outweigh the advantages overall).",
+      "vi": "Mở bài: giới thiệu xu hướng thực phẩm nhập khẩu quanh năm + nêu luận điểm rõ ràng (nhìn chung bất lợi lớn hơn lợi ích)."
+     },
+     {
+      "en": "Body 1: advantages — wider consumer choice, nutrition throughout the year, economic income for exporting nations.",
+      "vi": "Thân bài 1: lợi ích — người tiêu dùng có nhiều lựa chọn hơn, đảm bảo dinh dưỡng quanh năm, tạo thu nhập xuất khẩu cho các nước sản xuất."
+     },
+     {
+      "en": "Body 2: disadvantages — carbon emissions from long-distance transport, pressure on local farmers, heavy packaging/preservatives.",
+      "vi": "Thân bài 2: bất lợi — khí thải carbon từ vận chuyển xa, sức ép lên nông dân địa phương, bao bì và chất bảo quản nhiều hơn."
+     },
+     {
+      "en": "Conclusion: restate view — imported items have a place, but environmental and local economic costs make heavy reliance unwise.",
+      "vi": "Kết bài: khẳng định lại quan điểm — hàng nhập khẩu có vai trò nhất định nhưng chi phí môi trường và kinh tế địa phương khiến việc phụ thuộc quá mức không hợp lý."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Walk into a modern supermarket in almost any major city and you will find fresh berries, avocados and coffee flown or shipped from thousands of kilometres away, regardless of the season. Although this global food trade brings clear benefits in terms of variety and economic opportunity, I believe that its disadvantages outweigh its advantages.\n\nOn the positive side, year-round imports greatly expand consumer choice and nutrition. People living in cold climates no longer have to rely solely on root vegetables during winter; instead, they can buy fresh fruit and vegetables every month of the year. In addition, international food trade provides vital income for farmers in developing countries. When shoppers in wealthier nations buy tropical produce such as mangoes or cocoa, those sales support rural jobs and local communities far away.\n\nHowever, the drawbacks are substantial. First, transporting perishable goods over long distances generates considerable greenhouse gas emissions, especially when delicate items are carried by air rather than by sea. These foods also require extra plastic packaging and chemical treatments to stay fresh during transit. Second, constant access to cheap imports can weaken local agriculture. Small domestic farms often struggle to compete on price with huge international suppliers, leading to job losses in the countryside and greater dependence on unstable global supply chains.\n\nIn conclusion, while importing selected goods that cannot be grown locally makes sense, relying on distant farms for everyday foods carries too high a cost. In my view, the environmental damage and harm to local farming outweigh the convenience of having every product available in every season, so governments and supermarkets should encourage shoppers to buy seasonal, locally grown produce whenever possible.",
+    "notes": {
+     "en": "Directly answers 'outweigh' with a clear position maintained from introduction to conclusion; balanced consideration of both sides; concrete examples (*berries, avocados, air vs sea*); accurate collocations (*perishable goods, supply chains, greenhouse gas emissions*); about 290 words.",
+     "vi": "Trả lời trực tiếp câu hỏi 'lợi ích hay bất lợi lớn hơn' với lập trường nhất quán từ mở bài đến kết bài; phân tích cân bằng hai mặt; ví dụ cụ thể (*berries, avocados, air vs sea*); kết hợp từ tự nhiên, chính xác (*perishable goods, supply chains, greenhouse gas emissions*); khoảng 290 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Where do you live at the moment?",
+      "model": "I live in a lively neighbourhood near the city centre, about fifteen minutes from my university by bus. There are plenty of small cafés and a local morning market just around the corner, which makes daily life very convenient."
+     },
+     {
+      "q": "What do you like most about your neighbourhood?",
+      "model": "Definitely the sense of community. Even though it's in a big city, most neighbours know each other by name and often stop to chat in the evenings, so it feels safe and friendly."
+     },
+     {
+      "q": "What kind of weather do you prefer?",
+      "model": "I prefer cool, breezy days, like we get in autumn. When it's too hot and humid in summer, it's hard to concentrate or enjoy walking outdoors, so milder weather suits me much better."
+     },
+     {
+      "q": "Does the weather affect what you do in your free time?",
+      "model": "Yes, quite a lot. On sunny weekends I like meeting friends at the park or riding a bike by the river, whereas if it pours with rain I usually stay inside and watch a film or catch up on reading."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful skill you learned from a family member or friend.",
+     "points": [
+      "what the skill was",
+      "who taught it to you",
+      "how you learned it"
+     ],
+     "final": "and explain why this skill has been useful to you.",
+     "model": "I'd like to talk about learning how to cook a few proper everyday meals, which my older sister taught me just before I moved away for university.\n\nBefore that, I could barely boil instant noodles without making a mess. My sister is a really confident cook, so during the summer before my first term we spent about three evenings a week in the kitchen together. She started with simple basics — chopping vegetables safely, seasoning a soup, and cooking rice without burning it. Rather than giving me written recipes, she let me do most of the work while she stood nearby and explained why each step mattered, like waiting for the pan to get hot before adding garlic.\n\nAt first I was slow and made plenty of mistakes, like putting in far too much salt, but she kept laughing it off and encouraged me to taste as I went along. By the end of the month, I could confidently prepare five or six balanced dishes.\n\nThis skill has been hugely useful ever since. Not only has it saved me a lot of money compared to ordering takeaway food every night, but it has also helped me eat much more healthily during busy exam periods. On top of that, cooking for my flatmates has become a great way to relax and spend time together."
+    },
+    "questions": [
+     {
+      "q": "Would you like to teach this skill to someone else in the future?",
+      "model": "Yes, definitely. I'd be happy to show my younger cousin the basics when he leaves home, because knowing how to cook makes you much more independent."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "What practical skills should young people learn before leaving home?",
+      "model": "Cooking and basic budgeting are probably the two most essential. If young adults know how to prepare simple meals and track what they spend each month, they avoid a lot of unnecessary stress. Simple household repairs, like sewing on a button or fixing a loose plug, are also very handy."
+     },
+     {
+      "q": "Do you think young people today learn fewer skills from their grandparents than in the past?",
+      "model": "In many cases, yes. Families are more likely to live in separate cities nowadays, so children don't spend as much everyday time with older relatives. Also, when young people want to learn something quickly, they tend to watch a short video online instead of asking a family member. That's convenient, though it does mean losing some personal connection and traditional knowledge."
+     },
+     {
+      "q": "Is it better to learn a practical skill from a professional instructor or by watching videos online?",
+      "model": "I think it depends on how complex or risky the skill is. For something like knitting or baking bread, online videos are wonderful because you can pause and replay steps whenever you like. However, for skills where mistakes are costly or safety matters — such as driving or carpentry — having an instructor right beside you to correct your technique immediately is far more effective."
+     }
+    ]
+   }
+  ]
+ }
+}

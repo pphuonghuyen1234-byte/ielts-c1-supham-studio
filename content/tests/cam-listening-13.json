@@ -1,0 +1,649 @@
+{
+ "id": "cam-listening-13",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 13",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · An outdoor opera performance (Questions 1–2)",
+    "context": "You hear two friends talking about an outdoor opera performance they went to.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "So, what did you make of the opera last night? You didn't say much on the train home."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Sorry, I was mostly freezing! Putting it on in a castle courtyard looks great on the poster, but by nine o'clock I couldn't feel my fingers. Still, once the orchestra started up, I actually stopped noticing the cold. The acoustics were far better than I'd expected for an open-air venue."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Oh, I brought two blankets and a thermos, so I was fine. What I struggled with was following the story. I know they projected subtitles onto the stone wall, but from where we were sitting a pillar blocked half of every line."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Yes, that was poor planning on the organisers' part. They shouldn't sell seats with a restricted view without warning people first. Next time, I'd definitely pay a bit more for the central block."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Wait — so you'd actually go again, even after complaining all the way to the station?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Definitely. The cast were brilliant, and hearing live singing under the night sky has a magic you just don't get in a theatre. I'll just dress like I'm going skiing next time."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man about the performance?",
+        "options": [
+         "how crowded the castle courtyard was",
+         "how good the sound quality was",
+         "how quickly the audience warmed up"
+        ],
+        "answer": "B",
+        "explain": "The man says: 'The acoustics were far better than I'd expected for an open-air venue.' He does not mention crowding, and he stayed cold until the music distracted him."
+       },
+       {
+        "n": 2,
+        "q": "What do both speakers agree about?",
+        "options": [
+         "The ticket prices were too high for the central seats.",
+         "The performers should have sung more loudly outdoors.",
+         "The organisers failed to ensure everyone could read the subtitles."
+        ],
+        "answer": "C",
+        "explain": "The woman says a pillar blocked half of every subtitle line, and the man agrees: 'Yes, that was poor planning on the organisers' part. They shouldn't sell seats with a restricted view without warning people first.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Hiring a family photographer (Questions 3–4)",
+    "context": "You hear two siblings talking about a photographer they hired for their parents' wedding anniversary party.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Have you had a chance to look through the link the photographer sent? I opened it on my lunch break and I'm honestly blown away."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Me too! I have to admit I had my doubts on the day of the party. When she turned up with just one small camera instead of a huge bag of lighting gear, I wondered if we'd made a mistake. And she barely seemed to tell anyone where to stand."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That's actually why I booked her. Mum and Dad hate posing for stiff group portraits, so I wanted someone who'd just blend into the background and catch natural moments. Looking at the shots of Dad laughing during the speeches, it really paid off."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Definitely. The only snag is that she's asking us to choose forty photos for the printed album by Friday. I barely have an hour free this week, and there are over three hundred to get through."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Don't worry about it. I'll go through them tonight and pull out a shortlist of about sixty. Then you can drop by on Thursday evening and we'll make the final cut together."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "Why did the woman have doubts about the photographer on the day of the party?",
+        "options": [
+         "She brought surprisingly little equipment with her.",
+         "She refused to take photographs during the speeches.",
+         "She seemed nervous about talking to the guests."
+        ],
+        "answer": "A",
+        "explain": "The woman says: 'When she turned up with just one small camera instead of a huge bag of lighting gear, I wondered if we'd made a mistake.' She did take photos during the speeches, and nervousness is not mentioned."
+       },
+       {
+        "n": 4,
+        "q": "What do the siblings decide to do about the photo album?",
+        "options": [
+         "ask the photographer to extend the Friday deadline",
+         "narrow down the selection in two stages",
+         "pay extra to have more than forty pictures printed"
+        ],
+        "answer": "B",
+        "explain": "The man suggests pulling out 'a shortlist of about sixty' tonight, after which they will meet on Thursday evening to 'make the final cut together'. Neither an extension nor extra payment is mentioned."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Learning sign language at a hotel (Questions 5–6)",
+    "context": "You hear part of a radio interview with David, a hotel receptionist who encouraged his colleagues to learn basic sign language.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "David, you're a receptionist at a busy city hotel, and last year you persuaded the manager to fund sign language lessons for the front-desk team. What sparked the idea?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "It started with a very awkward check-in. A deaf couple arrived late after a delayed flight, and I tried writing notes back and forth on scraps of paper. They were completely patient about it, of course, but I felt terrible. Everyone else gets greeted with a warm welcome, and I could only give them a notepad and a pen. I realised how isolating that must feel after a long journey."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Was it easy to get your colleagues on board?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "At first, a couple of them worried it would take years to become fluent, which is a fair point — we only have time for an hour a week. I had to keep reminding everyone that nobody expected us to hold long conversations about politics. Even mastering twenty polite phrases — greetings, breakfast times, asking if someone needs help — makes a guest relax immediately."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And have you noticed a difference?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Huge. Interestingly, it hasn't only helped deaf guests. It's brought our team much closer together too, because we practise in the staffroom during breaks and laugh at our own mistakes."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What motivated David to propose the sign language lessons?",
+        "options": [
+         "A deaf guest made a formal complaint to the hotel manager.",
+         "He hoped the skill would help him apply for a promotion.",
+         "He felt dissatisfied with how he had welcomed some guests."
+        ],
+        "answer": "C",
+        "explain": "David describes feeling 'terrible' when he could only give a deaf couple 'a notepad and a pen' instead of a warm welcome. The guests were patient and made no complaint, and promotion is not mentioned."
+       },
+       {
+        "n": 6,
+        "q": "How did David reassure colleagues who hesitated to join the lessons?",
+        "options": [
+         "by explaining that only a limited set of phrases was needed",
+         "by offering to run extra classes outside working hours",
+         "by promising the course would lead to fluency quickly"
+        ],
+        "answer": "A",
+        "explain": "David says 'nobody expected us to hold long conversations' and that 'even mastering twenty polite phrases… makes a guest relax immediately'. He accepts they only have an hour a week and does not promise rapid fluency."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Making traditional wooden puppets (Questions 7–14)",
+    "context": "You hear a craftsperson called Clara Brennan talking about her work making traditional wooden marionettes for a travelling theatre.",
+    "script": [
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Hello everyone. My name's Clara Brennan, and for the past nine years I've been making traditional wooden marionettes — the kind operated from above with strings — for a small travelling theatre. People often guess that I studied sculpture at art college, and I can see why, but my background is actually quite different. I trained as a carpenter, making tables and bookshelves, until a friend in the theatre asked if I could fix a broken puppet's leg. I was hooked straight away."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "The first step in creating any new character is choosing the right timber. We don't use oak or pine because they're either far too heavy or prone to splitting when you carve fine details. Instead, I almost always work with lime wood. It has a very even texture, so the blade moves through it smoothly in any direction without tearing the surface."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Once I have the rough shape of the head, torso and limbs, the carving takes around two weeks. You might think painting the face is the trickiest moment, since it gives the puppet its personality. For me, though, the hardest part is actually balancing the weight of each piece. If one shoulder is slightly heavier than the other, the puppet leans sideways every time it crosses the stage."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Then comes the assembly. Real human movement depends on loose, flexible connections, so I spend hours drilling and pinning tiny wooden joints at the elbows, knees and wrists. They have to move freely without clattering together loudly, because in a quiet village hall the audience can hear even the smallest knock."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "When it's time to paint, I try to keep the expression fairly simple. A puppet that has a huge permanent grin looks ridiculous in a sad scene! Instead, I shape the cheekbones and eyebrows slightly so that when the performer tilts the head under the stage lights, the face seems to change from cheerful to worried in an instant."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "After fitting the costume — usually scraps of old linen or wool so the fabric folds naturally at a small scale — I attach the strings to a wooden control bar. Before handing a puppet over to the actors, I always spend an afternoon practising with it in front of a mirror. That way, I can spot any stiff string or awkward twist before rehearsals even begin."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "One of the joys of working for a travelling company is watching how different audiences react. In big cities, children sit quietly and wait to see the clever tricks. In small coastal towns, they shout advice at the characters from the first minute! And for me, the moment a puppet truly feels alive is when the music starts. Somehow, movement alone isn't enough; a simple drumbeat or fiddle tune brings the whole wooden figure to life."
+     },
+     {
+      "sp": "Clara",
+      "v": "f2",
+      "text": "Because so many people ask how to get started, we're finally planning something new for next spring. We don't have the space to run full-time courses, and I'm not keen on video tutorials — you need to feel the wood in your hands. So once a month, I'll be leading a weekend workshop at the back of our studio, open to complete beginners. If you don't mind getting sawdust on your shoes, I'd love to see you there."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before becoming a puppet maker, Clara trained as a ________.",
+        "answer": [
+         "carpenter"
+        ],
+        "explain": "Clara says: 'I trained as a carpenter, making tables and bookshelves'. Art college sculpture is only what people wrongly guess."
+       },
+       {
+        "n": 8,
+        "q": "Clara usually carves puppets out of ________ because of its even texture.",
+        "answer": [
+         "lime wood"
+        ],
+        "explain": "She explains: 'I almost always work with lime wood. It has a very even texture'. Oak and pine are avoided."
+       },
+       {
+        "n": 9,
+        "q": "Clara says the most difficult stage is ________ the weight of the different parts.",
+        "answer": [
+         "balancing"
+        ],
+        "explain": "'For me, though, the hardest part is actually balancing the weight of each piece.' Painting the face is only what listeners might assume."
+       },
+       {
+        "n": 10,
+        "q": "She carefully constructs small wooden ________ so the puppet moves smoothly and quietly.",
+        "answer": [
+         "joints"
+        ],
+        "explain": "Clara says: 'I spend hours drilling and pinning tiny wooden joints at the elbows, knees and wrists.'"
+       },
+       {
+        "n": 11,
+        "q": "Shaping the cheekbones and ________ lets the puppet's expression shift under the stage lights.",
+        "answer": [
+         "eyebrows"
+        ],
+        "explain": "'I shape the cheekbones and eyebrows slightly so that when the performer tilts the head under the stage lights, the face seems to change'."
+       },
+       {
+        "n": 12,
+        "q": "Before giving a finished puppet to the actors, Clara tests it in front of a ________.",
+        "answer": [
+         "mirror"
+        ],
+        "explain": "'I always spend an afternoon practising with it in front of a mirror' so she can spot any stiff string or awkward twist."
+       },
+       {
+        "n": 13,
+        "q": "Clara feels that a puppet really comes alive when the ________ begins.",
+        "answer": [
+         "music"
+        ],
+        "explain": "'the moment a puppet truly feels alive is when the music starts. Somehow, movement alone isn't enough'."
+       },
+       {
+        "n": 14,
+        "q": "Next spring, Clara plans to run a monthly weekend ________ for beginners.",
+        "answer": [
+         "workshop"
+        ],
+        "explain": "'once a month, I'll be leading a weekend workshop at the back of our studio, open to complete beginners.' She rules out full-time courses and video tutorials."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a specialty coffee roaster (Questions 15–20)",
+    "context": "You hear an interview with Martin Hayes, who works as head roaster at a small independent coffee roastery.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "My guest today is Martin Hayes, head roaster at a small independent coffee roastery. Martin, people tend to picture your job as sitting around tasting delicious espresso all day. How accurate is that?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Ha! I wish. Tasting — what we call cupping — is maybe ten percent of the week. Honestly, anyone visiting on a Tuesday morning would think I work in a warehouse. I spend hours hauling sixty-kilo sacks of green beans, sweeping up chaff, and cleaning the cooling trays. People romanticise craft jobs, and sure, I love what I do, but there's a surprising amount of plain physical labour behind every cup."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "How did you get started in roasting?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "By accident, really. I was studying chemistry at university and working part-time in a café to pay the rent. One afternoon the café's tiny sample roaster broke down, and the owner couldn't afford an engineer, so I stayed late reading the manual and replaced a damaged sensor. That got me curious about the chemical changes happening inside the drum — sugars caramelising, acids breaking down. Suddenly my lectures felt useful in the real world."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "When you're roasting a new batch of beans, what's the trickiest decision you have to make?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Knowing when to stop the roast and drop the beans into the cooling tray. If you're thirty seconds too early, the coffee tastes grassy and thin; thirty seconds too late, and all the delicate fruit notes get burned away, leaving just bitter smoke. You have sensors tracking the temperature on a screen, of course, and beginners stare at those graphs. But the real clue is smell and sound — listening for the exact moment the beans start to crack."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Specialty roasters talk a lot about direct trade — buying straight from farmers. What's your take on that?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "In principle it's fantastic, because farmers get a fairer price and we learn more about how the crop was grown. My worry is that the phrase has become a bit of a marketing badge. A big company might visit one farm for a weekend photo shoot and still buy ninety percent of its beans through anonymous brokers. For me, building real trust means sticking with the same growers even in a bad harvest year, when quality dips slightly."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Have customers' tastes changed much in the ten years you've been doing this?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Massively. When I began, if a bag didn't say 'dark roast' in bold letters, people handed it straight back — they assumed lighter beans were undercooked or weak. Now, younger shoppers especially look for bright, floral coffees roasted much more lightly. Mind you, we still keep one classic chocolatey blend on the shelf, because plenty of regulars just want a comforting mug with milk in the morning and don't want a lecture on tasting notes!"
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Finally, what are your plans for the roastery over the next year?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "A few local restaurants have invited us to supply them, which is flattering, though honestly I'm reluctant to double our output — quality tends to slide when you rush. What I'm actually excited about is upgrading our afterburner so we cut our gas use and eliminate the smoke drifting over the neighbouring flats. The residents have been remarkably patient, and being a good neighbour matters to me more than growing fast."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What does Martin say people often misunderstand about his job?",
+        "options": [
+         "how long it takes to learn to taste coffee properly",
+         "how expensive the roasting machines are to maintain",
+         "how much heavy physical work is involved",
+         "how many cups of coffee he has to drink each day"
+        ],
+        "answer": "C",
+        "explain": "Martin notes that tasting is 'maybe ten percent of the week' and describes 'hauling sixty-kilo sacks', sweeping and cleaning: 'there's a surprising amount of plain physical labour behind every cup.'"
+       },
+       {
+        "n": 16,
+        "q": "Martin first became interested in coffee roasting because",
+        "options": [
+         "he repaired a machine at a café where he worked.",
+         "his university course included a project on food science.",
+         "a café owner offered to train him as a full-time roaster.",
+         "he wanted to open a small café of his own."
+        ],
+        "answer": "A",
+        "explain": "'the café's tiny sample roaster broke down… I stayed late reading the manual and replaced a damaged sensor. That got me curious about the chemical changes happening inside the drum.'"
+       },
+       {
+        "n": 17,
+        "q": "According to Martin, experienced roasters decide when a batch is ready mainly by",
+        "options": [
+         "following the exact time recommended by the supplier.",
+         "checking the temperature graphs on their computer screen.",
+         "tasting a few beans taken from the drum early.",
+         "paying attention to the aroma and noise of the beans."
+        ],
+        "answer": "D",
+        "explain": "He says beginners 'stare at those graphs', whereas 'the real clue is smell and sound — listening for the exact moment the beans start to crack.'"
+       },
+       {
+        "n": 18,
+        "q": "What concern does Martin express about the term 'direct trade'?",
+        "options": [
+         "It forces small roasteries to pay unaffordable prices.",
+         "Some companies use it to promote themselves without full commitment.",
+         "It lowers the overall quality of beans reaching the market.",
+         "Most coffee drinkers have no idea what the phrase means."
+        ],
+        "answer": "B",
+        "explain": "'the phrase has become a bit of a marketing badge. A big company might visit one farm for a weekend photo shoot and still buy ninety percent of its beans through anonymous brokers.'"
+       },
+       {
+        "n": 19,
+        "q": "What change has Martin noticed among his customers?",
+        "options": [
+         "Many are now more willing to try lighter-roasted coffees.",
+         "Fewer people are adding milk to their morning coffee.",
+         "Most customers now prefer strong dark blends again.",
+         "Regular shoppers ask more technical questions about beans."
+        ],
+        "answer": "A",
+        "explain": "Previously customers handed back anything not labelled 'dark roast', whereas now 'younger shoppers especially look for bright, floral coffees roasted much more lightly.'"
+       },
+       {
+        "n": 20,
+        "q": "What is Martin's main priority for the roastery next year?",
+        "options": [
+         "supplying coffee to a wider range of local restaurants",
+         "opening a larger tasting room beside the warehouse",
+         "launching a monthly subscription service for home brewers",
+         "reducing the roastery's fuel consumption and smoke"
+        ],
+        "answer": "D",
+        "explain": "He is reluctant to double output for restaurants and instead is excited about 'upgrading our afterburner so we cut our gas use and eliminate the smoke drifting over the neighbouring flats.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Living in a shared flat (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about moving into a shared flat for the first time.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "When my company transferred me to Bristol, my relocation allowance would actually have covered a small studio flat on my own. My dad pushed me to take one, saying I'd regret sharing at twenty-seven. But I didn't know a single soul there, and I couldn't bear the thought of coming home to silence every evening. In the end I moved in with two graphic designers. I'd hoped we'd cook elaborate meals together, though we're all far too busy for that. What I love most is how much they've widened my tastes — every Friday night someone puts on a documentary or an indie album I'd never have discovered by myself."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "To be honest, moving into a flatshare wasn't even on my radar. I had a perfectly decent place twenty minutes from work, and I liked my own space. Then my best mate Tom rang in a panic — his flatmate had taken a job in Canada with barely two weeks' notice, and Tom couldn't cover the whole rent on his own. I stepped in to bail him out until the lease ran out, fully expecting to leave after six months. Two years later, I'm still here! The biggest bonus? Not being stuck with every single chore. With a quick rota for vacuuming and taking out the bins, the flat stays tidy with half the effort."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "I stayed at my parents' house until I was twenty-four, partly because the rent round here is ridiculous. Everyone warned me I'd miss free laundry and cooked dinners, and they weren't wrong! Still, I reached a point where I needed to stand on my own two feet — pay my own utility bills, make my own mess, learn how to run a home. Sharing with two strangers felt like a sensible first step. The unexpected highlight has been the kitchen. Living at home, I'd never bothered learning more than toast and pasta, but one of my flatmates is a brilliant cook and happily shows me how to make proper soups and curries from scratch. I can finally invite friends over for dinner!"
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "For a year after graduating, I commuted ninety minutes each way to the hospital where I work. I was exhausted before my shift even began, and spending a fortune on train tickets. When a room opened up in a shared flat ten minutes' walk from the ward, I jumped at the chance — I honestly would have shared with anyone just to ditch the train. Thankfully, I landed on my feet with two really kind flatmates. I sometimes wish they'd keep the bathroom a bit tidier, sure, and we definitely don't agree on music. What matters most to me is simply having someone to unwind with over a cup of tea after a tough shift, instead of staring at four blank walls."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "When I left my office job to start a master's degree, my income dropped overnight. Living alone simply wasn't an option on a student budget, so I found a spare room above a bakery with two other postgraduates. We're not noisy at all — thankfully it's nothing like first-year halls, which I used to dread — and we mostly keep to our own schedules. I'd heard horror stories about arguments over bills, so I was pleasantly surprised how smoothly ours work. Because we split the heating, electricity and broadband three ways, I've managed to put enough aside each month to book a couple of proper trips abroad during the university holidays. That wouldn't have been possible living solo."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for moving into a shared flat.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to cut their living costs while studying"
+       },
+       {
+        "key": "B",
+        "text": "to avoid feeling lonely in a new city"
+       },
+       {
+        "key": "C",
+        "text": "to live closer to their workplace"
+       },
+       {
+        "key": "D",
+        "text": "to gain independence from their parents"
+       },
+       {
+        "key": "E",
+        "text": "to practise speaking another language"
+       },
+       {
+        "key": "F",
+        "text": "to help a friend afford the rent"
+       },
+       {
+        "key": "G",
+        "text": "to avoid living in a noisy student hall"
+       },
+       {
+        "key": "H",
+        "text": "to have a garden for keeping a pet"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "'I didn't know a single soul there, and I couldn't bear the thought of coming home to silence every evening.' She says her allowance would have covered a studio flat, so cost was not the reason."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "F",
+        "explain": "'Tom couldn't cover the whole rent on his own. I stepped in to bail him out until the lease ran out.'"
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "'I reached a point where I needed to stand on my own two feet — pay my own utility bills, make my own mess, learn how to run a home.'"
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "After commuting ninety minutes each way to the hospital, he 'jumped at the chance' to live 'ten minutes' walk from the ward'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "A",
+        "explain": "'When I left my office job to start a master's degree, my income dropped overnight. Living alone simply wasn't an option on a student budget.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker appreciates most about living in the shared flat. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "trying food from different cultures"
+       },
+       {
+        "key": "B",
+        "text": "having someone to share household chores"
+       },
+       {
+        "key": "C",
+        "text": "learning to be more patient with others"
+       },
+       {
+        "key": "D",
+        "text": "always having help in an emergency"
+       },
+       {
+        "key": "E",
+        "text": "discovering new music and films"
+       },
+       {
+        "key": "F",
+        "text": "improving their own cooking skills"
+       },
+       {
+        "key": "G",
+        "text": "having company at the end of the day"
+       },
+       {
+        "key": "H",
+        "text": "being able to save extra money for travel"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "E",
+        "explain": "'What I love most is how much they've widened my tastes — every Friday night someone puts on a documentary or an indie album I'd never have discovered by myself.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "B",
+        "explain": "'The biggest bonus? Not being stuck with every single chore. With a quick rota for vacuuming and taking out the bins, the flat stays tidy with half the effort.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "Previously she only made toast and pasta, whereas now a flatmate 'shows me how to make proper soups and curries from scratch. I can finally invite friends over for dinner!'"
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "G",
+        "explain": "'What matters most to me is simply having someone to unwind with over a cup of tea after a tough shift, instead of staring at four blank walls.'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "H",
+        "explain": "Splitting bills three ways means 'I've managed to put enough aside each month to book a couple of proper trips abroad during the university holidays.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,829 @@
+{
+ "id": "ielts-listening-13",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 13",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Aldergate Community Allotment Application",
+    "context": "A woman phones a parish council officer to enquire about renting an allotment plot.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Good morning, Aldergate Parish Council, Allotment Office. Martin speaking."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Oh, hello. I'm calling to enquire about renting an allotment plot. I moved to the area recently and I'd like to grow some of my own vegetables."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "You're calling at a good time — we've just had a cancellation. Let me take a few details to start an application. Could I have your full name, please?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Yes, it's Claire Pritchard. That's P, R, I, T, C, H, A, R, D."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Thank you, Pritchard with a T. And your home address?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "47 Hawthorn Road. That's H, A, W, T, H, O, R, N. Just to clarify, it's Hawthorn Road, not Hawthorn Close."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Got it, 47 Hawthorn Road. Now, we manage three allotment sites in the parish. Meadowbrook is completely full, with a long waiting list. Quarry Bank has a vacant plot, though it's on a steep slope with no water access. The one that's just become available is at Bramwell Lane."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Bramwell Lane sounds much better. Could you spell Bramwell for me so I can look it up on the map?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Of course — B, R, A, M, W, E, L, L."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Thanks. How big is the plot there?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "A full plot is 250 square metres, which is a serious commitment if you're just starting out. The one available right now is a half plot, so that's 125 square metres. It's easier to keep on top of in your first season."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Yes, 125 sounds much more manageable. What's the annual rent for that?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "For people living outside the parish, a half plot is £72 a year. However, because Hawthorn Road is inside the parish boundary, you qualify for the resident rate of £48."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Oh, that's very reasonable. Are there any extra charges upfront?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "There's a £10 one-off administration fee, and we also ask for a £25 deposit for the gate key. You get that £25 back in full if you ever give up the plot and return the key."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Fair enough. What documents should I bring when I come in to sign the tenancy agreement?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "A driving licence is helpful for photo ID, of course, but what we really require is proof of residency — something like a recent electricity bill or council tax statement showing your current address."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Right, I'll bring my council tax statement. Are there any rules about what I can put on the plot?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Small wooden sheds up to two metres wide are permitted, and a compact plastic greenhouse is fine as well. What we strictly prohibit, though, are bonfires. There are houses bordering the south fence, so green waste has to go into the communal compost bays instead."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Good to know — composting makes more sense anyway. What about water during the summer?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "There are standpipes spaced along the main track, though we don't allow hosepipes or sprinklers. Also, because of the risk of frost, we turn the water off in early November and switch the standpipes back on at the start of March."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Okay, November to March. And could I arrange to look around the plot before confirming?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Certainly. The parish office opens at 9.00 on Saturdays, and our committee meeting starts at 11.30, so the site warden meets prospective tenants at the main gate at 10.30. Does that work for you?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "10.30 on Saturday is ideal. I'll see him then — thank you very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Aldergate Parish Council — Allotment Application Notes",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Applicant's name: Claire ________",
+        "answer": [
+         "Pritchard"
+        ],
+        "explain": "The surname is spelled out: 'P, R, I, T, C, H, A, R, D' and confirmed as 'Pritchard with a T'."
+       },
+       {
+        "n": 2,
+        "q": "Address: 47 ________ Road",
+        "answer": [
+         "Hawthorn"
+        ],
+        "explain": "Claire gives '47 Hawthorn Road' and spells it 'H, A, W, T, H, O, R, N', noting it is Road, not Close."
+       },
+       {
+        "n": 3,
+        "q": "Preferred site: ________ Lane",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "Meadowbrook is full and Quarry Bank is steep with no water; the available plot is at 'Bramwell Lane', spelled 'B, R, A, M, W, E, L, L'."
+       },
+       {
+        "n": 4,
+        "q": "Size of available plot: ________ square metres",
+        "answer": [
+         "125"
+        ],
+        "explain": "A full plot is 250 square metres, whereas the available half plot is '125 square metres'."
+       },
+       {
+        "n": 5,
+        "q": "Annual rent for parish residents: £________",
+        "answer": [
+         "48"
+        ],
+        "explain": "£72 is for non-residents; Claire qualifies for 'the resident rate of £48'."
+       },
+       {
+        "n": 6,
+        "q": "Refundable deposit for gate key: £________",
+        "answer": [
+         "25"
+        ],
+        "explain": "Martin says 'a £25 deposit for the gate key. You get that £25 back in full'. £10 is the non-refundable administration fee."
+       },
+       {
+        "n": 7,
+        "q": "Required document: proof of ________",
+        "answer": [
+         "residency"
+        ],
+        "explain": "Martin specifies 'what we really require is proof of residency', such as a utility bill or council tax statement. A driving licence is only 'helpful for photo ID'."
+       },
+       {
+        "n": 8,
+        "q": "Site restriction: no ________ allowed",
+        "answer": [
+         "bonfires"
+        ],
+        "explain": "Small sheds and compact plastic greenhouses are permitted, but 'what we strictly prohibit, though, are bonfires'."
+       },
+       {
+        "n": 9,
+        "q": "Water standpipes are switched back on in ________",
+        "answer": [
+         "March"
+        ],
+        "explain": "Martin states they 'turn the water off in early November and switch the standpipes back on at the start of March'."
+       },
+       {
+        "n": 10,
+        "q": "Viewing appointment: Saturday at ________ a.m.",
+        "answer": [
+         "10.30"
+        ],
+        "explain": "The warden meets prospective tenants 'at 10.30'. 9.00 is when the office opens and 11.30 is the committee meeting."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Larkspur Coastal Wetland Reserve",
+    "context": "A reserve warden gives an orientation briefing to new volunteers at Larkspur Coastal Wetland Reserve.",
+    "script": [
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Good morning, everyone, and thank you for joining the volunteer team here at Larkspur Coastal Wetland Reserve. My name's Gareth, and I'm the head warden. Before we hand out tools and split into working parties, I'd like to share some background on the reserve and outline your tasks for the day."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Visitors who notice the old chimney stacks along the estuary often assume this marshland was drained in the nineteenth century to extract clay for brickmaking. Others read about the coastal railway and guess the tracks went straight across here — though in fact the line skirted well around the northern ridge. The truth is much simpler: back in the 1840s, local landowners dug miles of straight ditches to turn the wetland into dry farmland for sheep and cattle grazing. When sea defences weakened a century later, nature reclaimed most of it, and the reserve was founded in 1978."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Our most prized habitat is the central reedbed. You'll sometimes hear claims that reeds stop saltwater from ever reaching the meadows behind them, which isn't strictly true — exceptionally high winter tides still push salty water inland occasionally. And although grey seals do haul out on the outer sandbanks, they don't form a large colony inside the reeds themselves. What makes the reedbed so vital ecologically is that its dense stems slow down rainwater runoff from neighbouring fields, allowing excess nutrients and silt to settle out before the water flows into the estuary. In effect, it acts as a giant natural filter."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "A quick word on safety, particularly as we move into autumn. We keep spare waterproof steel-toe boots in the equipment shed if anyone forgot theirs, though you won't need them on dry upper paths today. The northern car park will stay open on weekdays until January, when resurfacing begins. What really catches new volunteers out in autumn, though, is the speed of incoming tides. Our spring tides can flood and cut off the lower access tracks in under twenty minutes, so always check the tide timetable pinned inside the visitor hut before venturing below the embankment."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Many of you asked during induction why ground-nesting birds such as lapwings and avocets have declined here over the past decade. Several dry summers certainly created pressure early on, though since we installed solar water-control pumps, droughts have had only a minor impact. Likewise, our 2022 acoustic survey found that low-flying aircraft noise caused virtually no disruption to breeding pairs. By far the steepest drop has resulted from predation by mammals — mainly foxes and badgers — sneaking across onto the nesting islands from adjacent land whenever boundary ditches grow shallow."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Before we look at today's map, one brief notice about next year's schedule. Our practical weekend workdays will keep running twice a month as normal, and for insurance and safety reasons everyone will still be paired up rather than working solo. However, several volunteers with full-time jobs told us they couldn't attend daytime classroom sessions. Consequently, from January onwards, our training workshops on species identification and tool maintenance will move to weekday evenings — specifically Thursdays at seven o'clock."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Right, let's assign this morning's areas. First, the East Observation Hide. It looks straight across the main lagoon, so newcomers often expect to be counting overwintering wildfowl there, but our specialist survey team handles counts from the northern spit. Inside the East Hide, salt air has faded and peeled the laminated panels along the viewing windows, so the team assigned there will be repainting the information signboards with weatherproof lettering."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Next is the Alder Brook Trail. The perimeter fencing along that section is sturdy galvanised metal, so it needs no repair. However, Tuesday's gale brought down several large willow boughs right across the walkway, so we need a crew with bow saws to clear the fallen branches and make the path passable for wheelchair users."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "At Old Boathouse Meadow, we're holding off on installing any new nesting boxes until late winter so we don't disturb wintering roosts. Instead, the urgent task there is pulling up young sea buckthorn and Himalayan balsam — invasive non-native plants that crowd out our rare coastal orchids if allowed to set seed."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Then there's the Sluice Gate Channel. Any mechanical work on the timber valves themselves is carried out by Environment Agency engineers, not volunteers. What we need your group to do there is dip handheld conductivity meters every half hour to monitor water salinity levels after this morning's high tide and record the readings on the clipboard."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "Finally, Pinetree Edge. Storm winds knocked over a long stretch of post-and-rail timber fencing bordering the grazing paddock. Cattle are scheduled to return on Friday, so our carpentry team will be mending those broken rails with fresh posts and wire."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What was the main reason Larkspur Marsh was drained in the nineteenth century?",
+        "options": [
+         "To extract clay for brickmaking",
+         "To build a coastal railway line",
+         "To create farmland for grazing"
+        ],
+        "answer": "C",
+        "explain": "Gareth explains that landowners dug ditches in the 1840s 'to turn the wetland into dry farmland for sheep and cattle grazing'. Brickmaking clay is a false assumption, and the railway skirted around the northern ridge."
+       },
+       {
+        "n": 12,
+        "q": "Why is the reserve's reedbed habitat considered especially valuable?",
+        "options": [
+         "It acts as a natural filter for rainwater runoff.",
+         "It prevents saltwater from ever reaching the meadows.",
+         "It hosts the largest colony of seals in the region."
+        ],
+        "answer": "A",
+        "explain": "The reedbed 'slow[s] down rainwater runoff… allowing excess nutrients and silt to settle out… it acts as a giant natural filter.' Winter tides still push saltwater inland, and seals use the outer sandbanks rather than forming a colony inside the reeds."
+       },
+       {
+        "n": 13,
+        "q": "What does Gareth advise volunteers to pay particular attention to during autumn tasks?",
+        "options": [
+         "Wearing waterproof steel-toe boots at all times",
+         "Checking the tide timetable before entering lower tracks",
+         "Avoiding the northern car park on weekdays"
+        ],
+        "answer": "B",
+        "explain": "Autumn spring tides can flood lower tracks rapidly, so volunteers must 'always check the tide timetable… before venturing below the embankment'. Boots are not required on dry upper paths, and the car park remains open until January."
+       },
+       {
+        "n": 14,
+        "q": "According to Gareth, what has caused the sharpest drop in ground-nesting bird numbers over the past decade?",
+        "options": [
+         "Severe summer droughts drying out the pools",
+         "Rising disturbance from low-flying aircraft",
+         "Predation by mammals entering from adjacent land"
+        ],
+        "answer": "C",
+        "explain": "'By far the steepest drop has resulted from predation by mammals — mainly foxes and badgers — sneaking across onto the nesting islands from adjacent land.' Solar pumps reduced drought impact, and aircraft noise caused virtually no disruption."
+       },
+       {
+        "n": 15,
+        "q": "What change is planned for the reserve's volunteer schedule next year?",
+        "options": [
+         "Weekend sessions will be discontinued.",
+         "Training workshops will move to weekday evenings.",
+         "Volunteers will be asked to work solo rather than in pairs."
+        ],
+        "answer": "B",
+        "explain": "From January, 'our training workshops… will move to weekday evenings — specifically Thursdays at seven o'clock.' Weekend sessions continue twice a month, and volunteers will still work in pairs."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What task will volunteers carry out at each of the following areas of the reserve? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "repair damaged timber fencing"
+       },
+       {
+        "key": "B",
+        "text": "clear invasive non-native plants"
+       },
+       {
+        "key": "C",
+        "text": "install new nesting boxes"
+       },
+       {
+        "key": "D",
+        "text": "count overwintering wildfowl"
+       },
+       {
+        "key": "E",
+        "text": "repaint information signboards"
+       },
+       {
+        "key": "F",
+        "text": "clear fallen branches from the path"
+       },
+       {
+        "key": "G",
+        "text": "monitor water salinity levels"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "East Observation Hide",
+        "answer": "E",
+        "explain": "The team will be 'repainting the information signboards with weatherproof lettering'. Wildfowl counts are handled by specialists from the northern spit."
+       },
+       {
+        "n": 17,
+        "q": "Alder Brook Trail",
+        "answer": "F",
+        "explain": "Volunteers will use bow saws 'to clear the fallen branches and make the path passable'. The metal fencing requires no repair."
+       },
+       {
+        "n": 18,
+        "q": "Old Boathouse Meadow",
+        "answer": "B",
+        "explain": "Volunteers will remove 'invasive non-native plants' (sea buckthorn and Himalayan balsam). Nesting boxes are delayed until late winter."
+       },
+       {
+        "n": 19,
+        "q": "Sluice Gate Channel",
+        "answer": "G",
+        "explain": "Volunteers will 'monitor water salinity levels' with handheld conductivity meters. Valve repairs are done by Environment Agency engineers."
+       },
+       {
+        "n": 20,
+        "q": "Pinetree Edge",
+        "answer": "A",
+        "explain": "Storm winds broke 'a long stretch of post-and-rail timber fencing', which the carpentry team will mend."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Research Project: Thermal Imaging in Historic Buildings",
+    "context": "Two postgraduate students, Hannah and Tom, discuss their research project on using thermal imaging cameras to assess heat loss in historic buildings.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Tom, before we send our draft dissertation to Dr Patel on Friday, let's double-check the methodology and how we present our guildhall findings."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Good idea. I'm still relieved we selected the town's historic guildhall as our main case study instead of the old library. Mind you, some people in our seminar assumed we picked it because its roof had recently been insulated, which isn't true — that upgrade isn't scheduled until next summer."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Right, having no modern insulation yet actually gave us clean baseline data. And unlike the parish church — which is easily two centuries older, so clearly we didn't choose the guildhall for being the oldest public building — the council facilities manager let us come in after closing time with unrestricted evening access. Without that, we couldn't have achieved the indoor-outdoor temperature gap we needed."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Definitely. And having all the comparable historical blueprints already digitised in the university archive saved us weeks. Being able to overlay original timber-frame locations onto our thermal scans made the analysis ten times sharper — certainly better than the library, where half the utility bills from 2021 were missing anyway."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Speaking of the actual scans, what do you think we should highlight about the problems we ran into on the first evening?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Well, I'd worried the camera battery would die quickly in the freezing air, but it held up for well over three hours and we had spares anyway. And because the square is pedestrianised after six o'clock, passing traffic wasn't an issue for keeping the tripod steady."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "So the real headache was solar loading on the south wall."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Exactly. Even though it was November, we'd had a bright sunny afternoon, and the residual warmth trapped in the limestone distorted our exterior readings until nearly ten at night. It looked like heat was pouring out of the building when it was really just daytime sunlight radiating back out."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "That links nicely to the unexpected cold spots we noticed around the main staircase. Initially I wondered whether the camera lens needed recalibrating, and you suggested there might be cracked stonework hiding behind the lime plaster."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Yes, I jumped straight to structural damage. You were much more methodical!"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Well, I figured we shouldn't guess from an infrared image alone, so I went back the next afternoon with a separate handheld airflow detector and a smoke pen. Sure enough, there was a strong cold draught leaking through an old bricked-up doorway behind the panelling."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "That really strengthened our argument against quick-fix retrofits — especially adding internal wall insulation to solid-brick historic buildings."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Absolutely. Modern breathable boards can easily satisfy fire-safety regulations if specified properly, and losing a few centimetres of wall thickness rarely breaches commercial space rules in a large hall. What people underestimate is how internal insulation alters the dew point inside traditional solid masonry. It can trap moisture inside the brickwork, preventing walls from drying out and accelerating frost decay and timber rot."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "If we write up suggestions for a follow-up study, what's the single biggest improvement we should recommend?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "I wouldn't bring in a large group of untrained volunteers — reflections off shiny brass and window glass are far too easy to misread without practice. And some papers suggest relying solely on indoor measurements, which misses external thermal bridges altogether."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Agreed. What would give far stronger validity is repeating the exact same survey routes across multiple seasonal conditions — windy damp autumn nights, dry freezing winter mornings, and milder spring evenings — so we're not generalising from a single cold snap."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Right. Now let's review each section of our draft critically before we submit it. First, the literature review. Honestly, I think it reads smoothly, but almost two-thirds of the studies we cited on camera emissivity date from the early 2000s, before newer high-resolution sensors and updated post-2020 conservation guidance were published."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Fair point — we've leaned too heavily on outdated sources there. I'll pull in at least six recent journal articles tonight. What about the thermal image plates in the appendix?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "All the temperature scales are consistently in degrees Celsius, which is great. The trouble is, if an external examiner opens those pages, they can't tell which window bay or compass direction they're looking at without flipping back to the text. We haven't added directional arrows, room codes, or clear legends."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "True, the visual labelling definitely needs work. And then there's our policy recommendations chapter. I feel we've made a persuasive case for reversible draught-proofing and routine gutter maintenance over invasive insulation."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "We have — perhaps too one-sidedly. What we completely left out is the counter-argument that building owners facing surging energy bills are under enormous financial pressure to make faster, deeper cuts in heating demand. If we don't acknowledge that viewpoint and respond to it, the chapter feels naive."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Good catch. Finally, the conclusion. You edited the wording yesterday, so it's clear and free of unnecessary jargon, which I liked."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Thanks, though reading it fresh this morning, I noticed a structural flaw. It summarises what we observed at the guildhall neatly enough, and then drifts into vague remarks about heritage tourism. Nowhere does it explicitly circle back to our original research aim — testing how reliably low-cost thermal imaging diagnoses heat loss."
+     },
+     {
+      "sp": "Tom",
+      "v": "m1",
+      "text": "Let's tighten the final two paragraphs so they answer that question directly. We'll be in great shape by Friday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO factors led the students to choose the town's historic guildhall as their main case study?",
+        "options": [
+         "Its roof had recently been insulated.",
+         "The local council provided unrestricted evening access.",
+         "Comparable historical blueprints were already digitised.",
+         "It was the oldest public building in the county.",
+         "Previous students had measured its winter energy bills."
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "They note that the council manager granted 'unrestricted evening access' (B) and that 'all the comparable historical blueprints [were] already digitised in the university archive' (C). Roof insulation was scheduled for next summer (A), the church was older (D), and energy bills were missing at the library rather than studied at the guildhall (E)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What limitation did Tom encounter during the first evening of thermal scanning?",
+        "options": [
+         "Residual warmth from afternoon sunlight distorted exterior readings.",
+         "The camera battery drained too rapidly in freezing air.",
+         "Passing traffic prevented steady tripod placement."
+        ],
+        "answer": "A",
+        "explain": "'residual warmth trapped in the limestone distorted our exterior readings until nearly ten at night.' The battery lasted over three hours, and traffic was absent because the square is pedestrianised after six."
+       },
+       {
+        "n": 24,
+        "q": "How did Hannah respond when the thermal camera revealed unexpected cold spots around the main staircase?",
+        "options": [
+         "She assumed the camera lens required recalibration.",
+         "She concluded the original stonework had cracked behind the plaster.",
+         "She cross-checked the area using a separate airflow detector."
+        ],
+        "answer": "C",
+        "explain": "Although she briefly wondered about recalibration and Tom suggested cracked stonework, Hannah actually 'went back the next afternoon with a separate handheld airflow detector and a smoke pen' to verify the cause."
+       },
+       {
+        "n": 25,
+        "q": "Why do the students caution against adding internal wall insulation to solid-brick historic buildings?",
+        "options": [
+         "It inevitably violates fire-safety regulations for heritage sites.",
+         "It can trap moisture within the masonry and accelerate decay.",
+         "It reduces room sizes beyond legal commercial standards."
+        ],
+        "answer": "B",
+        "explain": "'It can trap moisture inside the brickwork, preventing walls from drying out and accelerating frost decay and timber rot.' Modern boards can meet fire standards, and minor thickness loss rarely breaches commercial space rules."
+       },
+       {
+        "n": 26,
+        "q": "What do Hannah and Tom agree would improve the methodology of a follow-up study?",
+        "options": [
+         "Taking repeated readings across multiple seasonal conditions.",
+         "Employing a larger team of untrained volunteers.",
+         "Relying solely on indoor measurements rather than exterior ones."
+        ],
+        "answer": "A",
+        "explain": "Tom proposes 'repeating the exact same survey routes across multiple seasonal conditions', and Hannah agrees. Untrained volunteers easily misread reflections, and indoor-only measurements miss external thermal bridges."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What concern do the students identify regarding each section of their draft dissertation? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "relies too heavily on outdated sources"
+       },
+       {
+        "key": "B",
+        "text": "lacks clear visual labelling"
+       },
+       {
+        "key": "C",
+        "text": "uses overly technical terminology"
+       },
+       {
+        "key": "D",
+        "text": "omits a key counter-argument"
+       },
+       {
+        "key": "E",
+        "text": "fails to link findings back to the research aim"
+       },
+       {
+        "key": "F",
+        "text": "contains inconsistent measurement units"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Literature review",
+        "answer": "A",
+        "explain": "Almost two-thirds of the cited studies date from the early 2000s, so Tom admits 'we've leaned too heavily on outdated sources there'."
+       },
+       {
+        "n": 28,
+        "q": "Thermal image plates",
+        "answer": "B",
+        "explain": "Although temperature scales are consistently in Celsius, 'we haven't added directional arrows, room codes, or clear legends' — so 'the visual labelling definitely needs work'."
+       },
+       {
+        "n": 29,
+        "q": "Policy recommendations",
+        "answer": "D",
+        "explain": "'What we completely left out is the counter-argument that building owners facing surging energy bills are under enormous financial pressure' to cut heating demand rapidly."
+       },
+       {
+        "n": 30,
+        "q": "Conclusion",
+        "answer": "E",
+        "explain": "It is free of unnecessary jargon, but 'nowhere does it explicitly circle back to our original research aim'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The Ecology and Uses of Lichens",
+    "context": "A university environmental science lecture about the biology, ecological role, and human uses of lichens.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Good afternoon, everyone. Today we're turning our attention to organisms that most of us walk straight past on pavements, stone walls, and tree bark without giving them a second thought: lichens. Although they often resemble flattened mosses or splashes of dried paint, lichens are not single plants at all. Instead, each lichen is a remarkable partnership — a composite organism formed through symbiosis between a fungus and a photosynthetic partner, typically green algae or cyanobacteria."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Each partner plays a distinct role. The microscopic algae use sunlight to manufacture sugars, supplying energy for the whole colony. Meanwhile, the fungal partner builds the outer physical structure. It shields the fragile inner cells from harsh ultraviolet light and drying winds, and it provides both water and minerals drawn from rain and airborne dust."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Because lichens lack true roots and have no waxy outer layer to seal their surfaces, they cannot filter or control what enters their tissues. As a result, they absorb water vapor, nutrients, and trace pollutants directly from the atmosphere. That unusual physiology explains both their extraordinary toughness in barren environments and their acute sensitivity to toxic air."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Ecologically, lichens are classic pioneers. Many species grow excruciatingly slowly — some alpine and polar crusts expand by less than a millimetre a year — yet they are often the first living things to colonise bare cliffs or fresh volcanic lava. Over centuries, weak organic acids secreted by the fungus gradually etch and dissolve the surface stone. That chemical weathering breaks down rock crystals and traps wind-blown debris, initiating the slow process of soil formation so that larger plants can eventually take root."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Lichens also anchor food webs in extreme northern ecosystems. Across the frozen tundra of northern Europe, Siberia, and Canada, pale branching species often nicknamed 'reindeer moss' form thick springy carpets beneath the snowpack. When grasses and shrubs vanish for half the year, these hardy lichens serve as a vital winter food source for reindeer, which dig down through the snow using their hooves to reach them."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "To environmental scientists, however, lichens are perhaps best known as biological indicators of air pollution. Not all species respond identically: tough, crusty varieties tolerate moderate grime and persist even on brick walls in busy residential streets, whereas delicate leafy and shrubby lichens are highly vulnerable to sulfur dioxide released by coal-fired power stations and heavy manufacturing. Consequently, those sensitive species are always the first to disappear from industrial areas — a pattern documented across Europe since the nineteenth century."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Automated air-quality stations give precise, minute-by-minute measurements, of course, but their hardware is expensive to buy, calibrate, and run. Surveying which lichen species grow on trees and stone walls across a region takes far less equipment and therefore provides a relatively inexpensive way to monitor long-term shifts in air cleanliness over wide areas."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Geologists have put lichens' slow, steady expansion to another ingenious use through a dating technique called lichenometry. By first calibrating growth rates on surfaces whose construction date is already known — such as stone bridges or historic gravestones — researchers can measure the diameter of the largest circular lichen on a bare boulder to estimate the age of exposed rock surfaces, including glacial moraines left behind by retreating ice. That said, results must be interpreted cautiously. Growth slows markedly on heavily shaded slopes, and accuracy drops sharply whenever neighbouring colonies merge together into a single irregular patch."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Finally, let's touch briefly on human uses. For centuries before synthetic chemicals appeared, weavers in Scotland and Scandinavia gathered rock-dwelling lichens and boiled them in rainwater to extract rich, lightfast dyes for wool, producing distinctive browns, oranges, and deep purples still prized in traditional tweed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f1",
+      "text": "Today, interest has shifted from textiles to biochemistry. Lichens manufacture over a thousand unique chemical compounds rarely found elsewhere in nature, many of which protect the organism against herbivores or intense sunlight. Current pharmacological research is closely examining several of these compounds for their ability to kill drug-resistant bacteria, raising hopes that lichens may help scientists create new antibiotics. Next Tuesday, we'll examine how climate change is altering lichen distributions in mountain regions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The Ecology and Uses of Lichens",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "The fungal partner protects the inner cells and provides both water and ________.",
+        "answer": [
+         "minerals"
+        ],
+        "explain": "'it provides both water and minerals drawn from rain and airborne dust'."
+       },
+       {
+        "n": 32,
+        "q": "Without roots or a waxy layer, lichens absorb substances directly from the ________.",
+        "answer": [
+         "atmosphere"
+        ],
+        "explain": "'they absorb water vapor, nutrients, and trace pollutants directly from the atmosphere'."
+       },
+       {
+        "n": 33,
+        "q": "Weak organic acids break down bare rock, starting the process of ________ formation.",
+        "answer": [
+         "soil"
+        ],
+        "explain": "'chemical weathering breaks down rock crystals and traps wind-blown debris, initiating the slow process of soil formation'."
+       },
+       {
+        "n": 34,
+        "q": "Across northern tundra, lichens act as an essential winter food source for ________.",
+        "answer": [
+         "reindeer"
+        ],
+        "explain": "'these hardy lichens serve as a vital winter food source for reindeer'."
+       },
+       {
+        "n": 35,
+        "q": "Species sensitive to sulfur dioxide disappear first from ________ areas.",
+        "answer": [
+         "industrial"
+        ],
+        "explain": "'those sensitive species are always the first to disappear from industrial areas', whereas tough crusty varieties persist on residential brick walls."
+       },
+       {
+        "n": 36,
+        "q": "Mapping lichen diversity offers a relatively ________ method for long-term air monitoring.",
+        "answer": [
+         "inexpensive"
+        ],
+        "explain": "Unlike costly automated stations, surveying lichens 'provides a relatively inexpensive way to monitor long-term shifts in air cleanliness'."
+       },
+       {
+        "n": 37,
+        "q": "Lichenometry measures colony diameters to estimate the ________ of exposed rock surfaces.",
+        "answer": [
+         "age"
+        ],
+        "explain": "Researchers measure the largest circular lichen 'to estimate the age of exposed rock surfaces, including glacial moraines'."
+       },
+       {
+        "n": 38,
+        "q": "Lichenometry becomes less accurate when neighbouring colonies ________ together.",
+        "answer": [
+         "merge"
+        ],
+        "explain": "'accuracy drops sharply whenever neighbouring colonies merge together into a single irregular patch'."
+       },
+       {
+        "n": 39,
+        "q": "Historically, weavers boiled lichens to extract lightfast ________ for wool.",
+        "answer": [
+         "dyes"
+        ],
+        "explain": "'weavers… gathered rock-dwelling lichens and boiled them in rainwater to extract rich, lightfast dyes for wool'."
+       },
+       {
+        "n": 40,
+        "q": "Current research examines compounds that kill resistant bacteria to create new ________.",
+        "answer": [
+         "antibiotics"
+        ],
+        "explain": "'Current pharmacological research is closely examining several of these compounds for their ability to kill drug-resistant bacteria, raising hopes that lichens may help scientists create new antibiotics.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
