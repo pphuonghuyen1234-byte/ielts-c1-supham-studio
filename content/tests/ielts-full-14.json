@@ -1,0 +1,1500 @@
+{
+ "id": "ielts-full-14",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 14",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Falconridge Gliding Club Membership",
+    "context": "A man telephones a gliding club to enquire about a trial flight and introductory course.",
+    "script": [
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Good morning, Falconridge Gliding Club. Rachel speaking. How can I help you?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Hello. I saw your notice about introductory flights, and I'd like to book one and possibly join a beginner course."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Lovely. Let me take a few details down on our enquiry form first. What is your full name?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "It's David Hargreaves."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Certainly. It's H, A, R, G, R, E, A, V, E, S. Hargreaves."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Got that. And your home address?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "18 Cedar Lane. That's C, E, D, A, R."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "And the postcode?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "It's GL5 8TR."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Thanks. Now, we offer two options for a trial flight. Our shorter introductory flight lasts 20 minutes, which is mainly a circuit above the ridge, while the extended ridge-soaring trial lasts 40 minutes and lets you handle the controls under supervision."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "If I'm making the trip out there, I'd definitely prefer the 40 minutes option."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Good choice—most people who want to learn properly go for that one. If you decide to enrol in the introductory course afterwards, we run weekday evening sessions during the summer and a structured weekend course in spring and autumn."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "My job makes weekday evenings unreliable, so the weekend course would suit me much better."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Great. The next available intake begins on the 16th of March. There's also one starting in April, though that one is almost full."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "I can make the 16th of March easily."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Let me give you the costs. The standard full price for the introductory trial and first day of instruction is £160, but because you're booking online as a prospective club member, the fee is reduced to £125."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "That's quite reasonable. Is there any paperwork I need to bring along on the day?"
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Yes. Because gliding involves flying with an instructor up to several thousand feet, we require a signed medical certificate from your doctor before you fly solo, though for the trial itself we just need you to confirm you're in good health. Still, it's best to bring the certificate with you if you intend to join the course."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "I'll get that sorted next week. What about clothing?"
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "The airfield can be muddy and breezy even when the sun is out. Please avoid ordinary trainers and wear sturdy boots instead, along with layers you can easily add or remove."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "No problem. And where should I report when I arrive? Is it the clubhouse?"
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Actually, our briefing room inside the clubhouse is being repainted next month, so please wait directly outside the main hangar. An instructor will meet you there fifteen minutes before your slot."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Outside the main hangar. Thank you very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Falconridge Gliding Club — Enquiry Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: David ________",
+        "answer": [
+         "Hargreaves"
+        ],
+        "explain": "The surname is spelled out verbatim: H-A-R-G-R-E-A-V-E-S."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Lane",
+        "answer": [
+         "Cedar"
+        ],
+        "explain": "David gives his street name and spells it: C-E-D-A-R."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "GL5 8TR"
+        ],
+        "explain": "David states his postcode directly as GL5 8TR."
+       },
+       {
+        "n": 4,
+        "q": "Trial flight length: ________ minutes",
+        "answer": [
+         "40"
+        ],
+        "explain": "20 minutes is the shorter option; David chooses the 40 minutes trial."
+       },
+       {
+        "n": 5,
+        "q": "Preferred course format: ________ course",
+        "answer": [
+         "weekend"
+        ],
+        "explain": "David says weekday evenings are unreliable and chooses the weekend course."
+       },
+       {
+        "n": 6,
+        "q": "Course start date: 16th ________",
+        "answer": [
+         "March"
+        ],
+        "explain": "The next available intake starts on the 16th of March; April is nearly full (distractor)."
+       },
+       {
+        "n": 7,
+        "q": "Reduced prospective member fee: £________",
+        "answer": [
+         "125"
+        ],
+        "explain": "The standard price is £160, but the reduced fee is £125."
+       },
+       {
+        "n": 8,
+        "q": "Document to bring for full course: medical ________",
+        "answer": [
+         "certificate"
+        ],
+        "explain": "The secretary recommends bringing a signed medical certificate."
+       },
+       {
+        "n": 9,
+        "q": "Recommended footwear: sturdy ________",
+        "answer": [
+         "boots"
+        ],
+        "explain": "Trainers should be avoided; sturdy boots are recommended."
+       },
+       {
+        "n": 10,
+        "q": "Meeting point on arrival: outside the main ________",
+        "answer": [
+         "hangar"
+        ],
+        "explain": "The clubhouse briefing room is being repainted, so visitors wait outside the main hangar."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Brambleton Tidal Mill",
+    "context": "A guide welcomes a group of visitors to a restored historic tidal mill.",
+    "script": [
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Good morning, everyone, and welcome to Brambleton Tidal Mill. Unlike ordinary river mills that rely on a steady downstream current, this building harnessed the rising and falling tide of the estuary right outside."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "The mill operated commercially for over two centuries before closing in 1938. People often assume the silting up of the estuary forced it to shut, or that the building suffered fire damage. In fact, neither was true: local farmers simply shifted their grain to large steam-powered mills in the port city, which could grind flour around the clock regardless of the tides."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "One feature engineers always admire here is our wooden waterwheel. Most traditional wheels can only rotate forward in one direction, which wastes half the tidal cycle. Here, an ingenious system of wooden sluice gates channels incoming water onto one side and outgoing water onto the other, allowing the wheel to turn effectively in either direction depending on the tide."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "We usually run a flour-milling demonstration at two o'clock in the afternoon. I should warn you, though, that it's not guaranteed every day. We don't cancel for light rain, and our volunteers are here seven days a week, but the wheel can only move once the water in the millpond reaches a sufficient height against the estuary level."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Before you explore, one safety reminder. You're welcome to take photographs from the embankment path, and dogs on short leads are fine outdoors. What we strictly ask is that no one walks beyond the painted markers along the sea wall, as the stonework beneath them becomes extraordinarily slippery once the tide retreats."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Now let me briefly point out where everything is. Right behind us is the courtyard gatehouse, which serves as the ticket and audio-guide desk—do pick up a headset if you'd like commentary in other languages. Just inside the mill itself, the ground-floor wheelhouse holds a display of historic milling tools, including stone-dressing chisels and brass scales."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Climb the stairs to the first-floor loft and you'll find an interactive scale model showing how the gearing connects the wheel to the millstones; children usually love turning the crank handle. Cross the lane to the old drying kiln, which has been converted into a café serving local bread baked with flour ground right here."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Outside, head along the reedbank terrace if you want the best panorama—there is a raised viewing deck over the estuary where herons often feed. Finally, walk out to the north stone jetty, where we've mounted a gallery of local photographs documenting the mill workers and estuary barges from the 1920s. Have a wonderful visit!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why did Brambleton Tidal Mill close in 1938?",
+        "options": [
+         "It lost business to steam-powered mills.",
+         "The estuary silted up beyond repair.",
+         "A fire destroyed its main machinery."
+        ],
+        "answer": "A",
+        "explain": "Farmers moved grain to large steam-powered mills in the port city; silting and fire are explicitly ruled out."
+       },
+       {
+        "n": 12,
+        "q": "What is unusual about the mill's waterwheel?",
+        "options": [
+         "It is made entirely of cast iron.",
+         "It rotates continuously at the same speed.",
+         "It can turn in either direction according to the tide."
+        ],
+        "answer": "C",
+        "explain": "Sluice gates channel water so the wheel turns effectively in either direction depending on the tide."
+       },
+       {
+        "n": 13,
+        "q": "What does the guide say about the afternoon demonstration?",
+        "options": [
+         "It depends on the height of the water.",
+         "It is cancelled whenever it rains.",
+         "It takes place only at weekends."
+        ],
+        "answer": "A",
+        "explain": "The wheel only turns once the millpond water reaches a sufficient height relative to the estuary."
+       },
+       {
+        "n": 14,
+        "q": "What safety instruction does the guide give for the embankment?",
+        "options": [
+         "Keep all dogs inside the courtyard.",
+         "Do not walk past the painted markers.",
+         "Avoid taking photographs from the wall."
+        ],
+        "answer": "B",
+        "explain": "Visitors must not walk beyond the painted markers because the stonework becomes slippery."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature is located at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a gallery of local photographs"
+       },
+       {
+        "key": "B",
+        "text": "an interactive scale model"
+       },
+       {
+        "key": "C",
+        "text": "sheltered picnic benches"
+       },
+       {
+        "key": "D",
+        "text": "the ticket and audio-guide desk"
+       },
+       {
+        "key": "E",
+        "text": "historic milling tools"
+       },
+       {
+        "key": "F",
+        "text": "a viewing deck over the estuary"
+       },
+       {
+        "key": "G",
+        "text": "a café serving local bread"
+       },
+       {
+        "key": "H",
+        "text": "a restored wooden footbridge"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Courtyard gatehouse",
+        "answer": "D",
+        "explain": "The courtyard gatehouse serves as the ticket and audio-guide desk."
+       },
+       {
+        "n": 16,
+        "q": "Ground-floor wheelhouse",
+        "answer": "E",
+        "explain": "The wheelhouse holds historic milling tools, including chisels and scales."
+       },
+       {
+        "n": 17,
+        "q": "First-floor loft",
+        "answer": "B",
+        "explain": "The loft houses an interactive scale model of the gearing system."
+       },
+       {
+        "n": 18,
+        "q": "Old drying kiln",
+        "answer": "G",
+        "explain": "The kiln has been converted into a café serving local bread."
+       },
+       {
+        "n": 19,
+        "q": "Reedbank terrace",
+        "answer": "F",
+        "explain": "It features a raised viewing deck over the estuary."
+       },
+       {
+        "n": 20,
+        "q": "North stone jetty",
+        "answer": "A",
+        "explain": "The jetty displays a gallery of local photographs from the 1920s."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Seminar Planning: Urban Night-Shift Economies",
+    "context": "Two postgraduate students, Nadia and Kieran, discuss their research project on night-shift workers with their supervisor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "So, Nadia, Kieran, how did the fieldwork go for your study of urban night-shift workers?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Honestly, recruiting participants was much tougher than we anticipated. Ethics clearance actually came through within a week, so that wasn't the issue. The real headache was that hospital and warehouse managers wouldn't let us leave flyers in break rooms because they worried about disrupting shift handovers."
+     },
+     {
+      "sp": "Kieran",
+      "v": "m1",
+      "text": "And even when workers wanted to speak to us, their shifts rotated so unpredictably that scheduling a single thirty-minute interview took endless text messages."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "What about language barriers? I remember you considered translating your consent form."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "We did translate it into three languages, and everyone we interviewed spoke comfortable English anyway, so translation wasn't a barrier in the end. Low pay wasn't the reason people declined either—most were actually eager to talk about their routines once they found a free slot."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Good to know. Now, before you analyse the transcripts, remind me why you focused specifically on public transport access at night?"
+     },
+     {
+      "sp": "Kieran",
+      "v": "m1",
+      "text": "Well, existing studies tend to focus heavily on sleep disruption and health. We realised there was far less qualitative data on how night workers actually get to and from their jobs once regular bus services stop."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "And did anything in the preliminary interviews overturn your assumptions?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Yes—we assumed workers would spend a fortune on taxis. A few did, of course, but what struck us was how many relied on informal car-pooling arranged through messaging groups with colleagues living on the same estate."
+     },
+     {
+      "sp": "Kieran",
+      "v": "m1",
+      "text": "Wait times at empty stops turned out to be annoying rather than the main financial shock we'd expected."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "That's a strong finding. When you present this at next month's seminar, I'd like you to highlight that informal network aspect rather than spending half your time summarising council transport budgets. Actually, focus your presentation on three contrasting worker profiles—a cleaner, a bakery driver, and a nurse—so the audience sees the diversity of constraints."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That sounds much more engaging than showing endless bar charts."
+     },
+     {
+      "sp": "Kieran",
+      "v": "m1",
+      "text": "How are we splitting the remaining sections of the written draft? I thought Nadia should handle the policy recommendations since she interned at the transport authority."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Happy to do that, and Kieran already volunteered to draft the transcript coding notes. What about the conclusion?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Write the conclusion jointly so it ties both your analytical threads together cleanly. Let me also give you quick feedback on the draft sections you sent last night. In the literature review, you spend nearly four pages tracing nineteenth-century factory laws—it's fascinating, but far too long; please cut the historical background down to a couple of paragraphs. In the methodology, explain clearly how you distinguished between 'voluntary' and 'involuntary' shift preferences; at the moment your coding criteria are a bit vague. Your findings section has some excellent data, though putting five dense raw tables in the main text interrupts the flow—move them to an appendix and summarise the patterns instead. Finally, your discussion makes strong claims about isolation, so it would feel much more balanced if you added some counter-evidence from daytime staff working split shifts."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO difficulties did Nadia and Kieran face when recruiting participants?",
+        "options": [
+         "Low pay discouraged workers from taking part.",
+         "Employers restricted access to staff break rooms.",
+         "Unpredictable shift rotations made scheduling hard.",
+         "The ethics committee delayed approving the study.",
+         "Language barriers prevented reliable interviews."
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "Managers barred flyers from break rooms (B) and shifting schedules made arranging interviews difficult (C). Ethics approval, language and pay were explicitly ruled out."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students focus on night-time public transport?",
+        "options": [
+         "The city council commissioned the research.",
+         "Health and sleep data were unavailable.",
+         "Qualitative research on commuting at night was scarce."
+        ],
+        "answer": "C",
+        "explain": "Kieran notes that existing work concentrates on sleep and health, leaving far less qualitative data on night commuting."
+       },
+       {
+        "n": 24,
+        "q": "What surprised the students most in the early interviews?",
+        "options": [
+         "the widespread use of informal car-pooling among colleagues",
+         "the high weekly amount spent on private taxis",
+         "the shortage of night-time bus stops in industrial zones"
+        ],
+        "answer": "A",
+        "explain": "They expected heavy taxi spending, but were surprised by how many workers arranged car-pooling via messaging groups."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel suggest for the seminar presentation?",
+        "options": [
+         "devote more time to municipal transport budgets",
+         "illustrate the findings through three contrasting worker profiles",
+         "replace qualitative quotes with statistical bar charts"
+        ],
+        "answer": "B",
+        "explain": "She advises focusing on three contrasting worker profiles—a cleaner, a bakery driver and a nurse."
+       },
+       {
+        "n": 26,
+        "q": "How will the students write the remaining parts of the paper?",
+        "options": [
+         "Kieran will draft the policy recommendations.",
+         "Nadia will prepare the coding notes alone.",
+         "Both students will collaborate on the conclusion."
+        ],
+        "answer": "C",
+        "explain": "Dr Patel instructs them to write the conclusion jointly; Nadia does policy recommendations and Kieran does coding notes."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What revision does Dr Patel suggest for each section of the draft? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "narrow the geographic focus"
+       },
+       {
+        "key": "B",
+        "text": "clarify the coding criteria"
+       },
+       {
+        "key": "C",
+        "text": "shorten the historical background"
+       },
+       {
+        "key": "D",
+        "text": "keep the section unchanged"
+       },
+       {
+        "key": "E",
+        "text": "add counter-evidence from daytime staff"
+       },
+       {
+        "key": "F",
+        "text": "move raw tables to an appendix"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Literature review",
+        "answer": "C",
+        "explain": "Dr Patel says the historical background on nineteenth-century laws is far too long and should be cut down."
+       },
+       {
+        "n": 28,
+        "q": "Methodology",
+        "answer": "B",
+        "explain": "She notes the coding criteria distinguishing voluntary and involuntary preferences are vague and need clarification."
+       },
+       {
+        "n": 29,
+        "q": "Findings",
+        "answer": "F",
+        "explain": "She recommends moving five dense raw tables to an appendix to improve readability."
+       },
+       {
+        "n": 30,
+        "q": "Discussion",
+        "answer": "E",
+        "explain": "She advises adding counter-evidence from daytime staff working split shifts for balance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The Acoustics of Concert Halls",
+    "context": "A lecturer explains the principles and design elements that shape sound quality in concert halls.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good afternoon. Today we are examining architectural acoustics—specifically, why certain concert halls sound extraordinary while others leave audiences strangely detached from the orchestra."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The single most widely measured indicator of a hall's acoustic character is reverberation—the persistence of sound in an enclosed space after the instrument stops playing. Symphonic repertoire typically sounds richest when the reverberation time is around two seconds. If it is much longer, individual fast notes blur into a muddy wash; if it is too short, the music sounds dry and lifeless."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Achieving the right reverberation is therefore a balancing act between warmth and clarity. Musicians and critics want notes to blend seamlessly without obscuring intricate rhythmic detail."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Historically, many of the world's most celebrated venues—such as Vienna's Musikverein and Amsterdam's Concertgebouw—share a classical rectangular proportion known informally as the shoebox shape. Although architects occasionally experiment with circular or fan-shaped auditoriums to increase seating capacity, narrow rectangular halls consistently outperform them acoustically."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Materials matter enormously too. Heavy, rigid wall finishes such as thick lime plaster reflect high-frequency sound waves efficiently instead of soaking them up. Thin wood panelling, by contrast, can flex slightly and absorb too much bass energy if poorly backed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Equally crucial is how those surfaces are broken up. Ornamental statues, coffers and shallow side balconies scatter sound waves in multiple directions, preventing harsh echoing between parallel walls. This scattering delivers what acousticians call early lateral reflections—sound arriving at the listener's ears from the sides within milliseconds of the direct sound from the stage. Lateral reflections create an intense physical sense of being enveloped inside the music."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "One practical problem during rehearsals is that an empty room behaves very differently from a full one, because human bodies and clothing absorb substantial sound energy. Designers address this by installing upholstered seating covered in heavy wool or velvet, engineered so that empty chairs mimic the acoustic absorption of a seated audience."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Acoustic design does not only serve the audience; performers need to hear one another accurately across a wide stage. Many modern halls suspend an overhead canopy above the orchestra to bounce a portion of the sound straight back down to the players, keeping ensemble timing sharp."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Whereas nineteenth-century builders relied heavily on intuition and lucky imitation, contemporary acoustic engineers test virtual rooms using detailed computer models before a single foundation stone is poured. Even small adjustments to ceiling angles can be predicted digitally."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, because modern civic venues rarely host only classical orchestras, designers increasingly favour adjustable acoustic features—such as retractable heavy curtains and movable wall panels—allowing the same hall to accommodate both a loud symphony and amplified speech without compromise."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Architectural acoustics of concert halls",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Key acoustic indicator: ________ (sound lingering after a note stops).",
+        "answer": [
+         "reverberation"
+        ],
+        "explain": "'The single most widely measured indicator… is reverberation.'"
+       },
+       {
+        "n": 32,
+        "q": "Ideal acoustics balance warmth with ________ so rhythms stay clear.",
+        "answer": [
+         "clarity"
+        ],
+        "explain": "'a balancing act between warmth and clarity'."
+       },
+       {
+        "n": 33,
+        "q": "Celebrated older venues often use the rectangular ________ layout.",
+        "answer": [
+         "shoebox"
+        ],
+        "explain": "'a classical rectangular proportion known informally as the shoebox shape'."
+       },
+       {
+        "n": 34,
+        "q": "Rigid surfaces like thick lime ________ reflect high frequencies effectively.",
+        "answer": [
+         "plaster"
+        ],
+        "explain": "'Heavy, rigid wall finishes such as thick lime plaster reflect high-frequency sound waves.'"
+       },
+       {
+        "n": 35,
+        "q": "Features like shallow side ________ scatter sound and prevent harsh echoes.",
+        "answer": [
+         "balconies"
+        ],
+        "explain": "'Ornamental statues, coffers and shallow side balconies scatter sound waves.'"
+       },
+       {
+        "n": 36,
+        "q": "Early ________ reflections help listeners feel surrounded by the music.",
+        "answer": [
+         "lateral"
+        ],
+        "explain": "'what acousticians call early lateral reflections… create an intense physical sense of being enveloped.'"
+       },
+       {
+        "n": 37,
+        "q": "Seats upholstered in heavy wool or ________ imitate the absorption of an audience.",
+        "answer": [
+         "velvet"
+        ],
+        "explain": "'upholstered seating covered in heavy wool or velvet'."
+       },
+       {
+        "n": 38,
+        "q": "A suspended ________ reflects sound down so musicians can hear each other.",
+        "answer": [
+         "canopy"
+        ],
+        "explain": "'suspend an overhead canopy above the orchestra to bounce a portion of the sound straight back down'."
+       },
+       {
+        "n": 39,
+        "q": "Before building begins, engineers run detailed ________ simulations.",
+        "answer": [
+         "computer"
+        ],
+        "explain": "'contemporary acoustic engineers test virtual rooms using detailed computer models'."
+       },
+       {
+        "n": 40,
+        "q": "Multipurpose halls rely on ________ curtains and movable panels.",
+        "answer": [
+         "adjustable"
+        ],
+        "explain": "'designers increasingly favour adjustable acoustic features—such as retractable heavy curtains'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Weaving with Lotus Silk: The Textile from the Mud",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Rising cleanly out of shallow freshwater lakes across Myanmar, Cambodia and Vietnam, the sacred lotus has long held deep spiritual and culinary significance. What remains far less familiar outside a handful of lakeside communities is that its hollow stems yield one of the world's rarest natural textiles. Known as lotus silk, the finished fabric resembles a cross between raw silk and fine linen: soft against the skin, cool in tropical humidity, and subtly lustrous with a natural sheen."
+     },
+     {
+      "label": "",
+      "text": "Harvesting the fibres is a race against time. Workers paddle narrow wooden boats through dense reed beds early in the morning, cutting mature stems before midday heat toughens the stalks. Back in the workshop, each stem is snapped carefully between the fingers and gently pulled apart, revealing delicate milky threads held together by a sticky sap inside the stalk's microscopic canals. Several stems are pressed together immediately on a wooden board, and the artisan rolls their fibres between the palms to fuse them into a single continuous strand. Because the exposed filaments dry out and become brittle almost immediately, every harvested stem must be processed within a single day."
+     },
+     {
+      "label": "",
+      "text": "The labour required is astonishing. Unlike silkworms, which spin hundreds of metres of uninterrupted filament in a cocoon, each lotus stem produces only a few centimetres of usable yarn. To weave a single lightweight scarf can demand roughly 4,000 stems and several weeks of uninterrupted manual work; a tailored jacket may require tens of thousands of stalks and several months of effort. Unsurprisingly, finished lotus garments frequently sell for hundreds or even thousands of dollars, positioning them squarely within the niche luxury market."
+     },
+     {
+      "label": "",
+      "text": "Yet advocates argue that lotus silk carries remarkable environmental credentials. The lotus thrives naturally without synthetic pesticides, artificial fertilisers or mechanical irrigation; indeed, its expansive floating leaves help shade shallow lakes and shelter aquatic wildlife. Extracting the fibre requires neither toxic chemical baths nor fossil-fuel-powered spinning mills, relying instead on rainwater washing and hand-operated wooden looms. When discarded at the end of its lifespan, undyed lotus cloth biodegrades completely without releasing synthetic microfibres into waterways."
+     },
+     {
+      "label": "",
+      "text": "Even so, expanding production is neither simple nor necessarily desirable. Seasonal water levels govern how much harvestable growth a lake produces each year, and severe droughts or unusually heavy monsoon flooding can shrink yields dramatically. Furthermore, because the extraction process cannot easily be mechanised without shredding the fragile threads, higher output inevitably depends on recruiting more skilled hand-workers—a challenge in rural areas where younger generations increasingly migrate to cities for factory or service employment. As conservation-minded designers now recognise, the future of lotus silk lies less in mass production than in fair pricing that keeps lakeside craft traditions economically viable."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Lotus silk is widely produced in most countries across Southeast Asia.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 says it remains unfamiliar outside 'a handful of lakeside communities'."
+       },
+       {
+        "n": 2,
+        "q": "Workers harvest lotus stems early in the day to avoid midday heat toughening them.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'cutting mature stems before midday heat toughens the stalks'."
+       },
+       {
+        "n": 3,
+        "q": "Artisans use small metal knives to slice each lotus stem open.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'each stem is snapped carefully between the fingers and gently pulled apart'."
+       },
+       {
+        "n": 4,
+        "q": "A lotus scarf lasts twice as long as a scarf woven from mulberry silk.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage compares texture and appearance to silk and linen, never durability or lifespan."
+       },
+       {
+        "n": 5,
+        "q": "Each lotus stem yields far less continuous fibre than a silkworm cocoon.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3 contrasts hundreds of metres from silkworms with 'only a few centimetres of usable yarn' from each lotus stem."
+       },
+       {
+        "n": 6,
+        "q": "Growing lotus for textile fibre depends on regular use of artificial fertilisers.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4 states the lotus 'thrives naturally without synthetic pesticides, artificial fertilisers or mechanical irrigation'."
+       },
+       {
+        "n": 7,
+        "q": "Young people in lotus-growing regions are increasingly moving away to urban jobs.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5 notes 'younger generations increasingly migrate to cities for factory or service employment'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "The lotus fabric stays comfortable to wear even in tropical ________.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "Paragraph 1: 'cool in tropical humidity'."
+       },
+       {
+        "n": 9,
+        "q": "Finished lotus silk has an understated lustre described as a ________.",
+        "answer": [
+         "natural sheen"
+        ],
+        "explain": "Paragraph 1: 'subtly lustrous with a natural sheen'."
+       },
+       {
+        "n": 10,
+        "q": "Delicate threads inside the stem are bound together by a ________.",
+        "answer": [
+         "sticky sap"
+        ],
+        "explain": "Paragraph 2: 'held together by a sticky sap inside the stalk's microscopic canals'."
+       },
+       {
+        "n": 11,
+        "q": "Because exposed fibres turn brittle quickly, stems must be worked within a ________.",
+        "answer": [
+         "single day"
+        ],
+        "explain": "Paragraph 2: 'every harvested stem must be processed within a single day'."
+       },
+       {
+        "n": 12,
+        "q": "Undyed lotus fabric breaks down fully without releasing ________ into water.",
+        "answer": [
+         "synthetic microfibres"
+        ],
+        "explain": "Paragraph 4: 'without releasing synthetic microfibres into waterways'."
+       },
+       {
+        "n": 13,
+        "q": "Annual harvests are heavily influenced by seasonal ________ in the lakes.",
+        "answer": [
+         "water levels"
+        ],
+        "explain": "Paragraph 5: 'Seasonal water levels govern how much harvestable growth a lake produces each year'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Quiet Skies: How Electric Aircraft Are Redefining Regional Travel",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Commercial aviation accounts for roughly two to three per cent of global carbon emissions, yet it remains one of the hardest sectors to decarbonise. While rail can absorb many intercity journeys under 400 kilometres, thousands of short regional hops—connecting islands, mountain valleys and mid-sized towns—still rely on ageing turboprops and small jets. Over the past decade, engineers have turned their attention to battery-electric aircraft as a plausible alternative for precisely these shorter routes."
+     },
+     {
+      "label": "B",
+      "text": "The primary obstacle is simple physics: batteries are far heavier than kerosene for the same amount of stored energy. Modern aviation fuel carries roughly forty times more energy per kilogram than current lithium-ion packs. Worse still, whereas a conventional aircraft grows progressively lighter as it burns fuel across a flight, a battery-powered plane lands weighing exactly the same as when it took off. Consequently, most realistic electric prototypes today target trips of 200 to 500 kilometres carrying between nine and thirty passengers."
+     },
+     {
+      "label": "C",
+      "text": "Yet electricity brings unexpected design freedoms. Internal combustion and jet engines lose efficiency rapidly when scaled down, forcing conventional airliners to rely on two or four large wing-mounted powerplants. Electric motors, by contrast, remain efficient even at miniature sizes and require far less maintenance. This allows 'distributed electric propulsion'—placing ten or twelve small propellers along the leading edge of a wing. Blowing accelerated air smoothly across the entire wing generates extra lift at low speeds, enabling shorter take-off runs from modest rural airstrips."
+     },
+     {
+      "label": "D",
+      "text": "Perhaps the most immediate benefit felt on the ground will be acoustic. Residents living beneath regional flight paths regularly complain about low-frequency engine roar during early-morning departures and late-evening arrivals. Electric motors eliminate combustion noise entirely, leaving only the gentler hum of air moving past the propeller blades. Some manufacturers estimate that electric commuter aircraft could operate up to 70 per cent more quietly than comparable turboprops, potentially allowing small municipal airports to expand schedules without reigniting community opposition."
+     },
+     {
+      "label": "E",
+      "text": "Even when the engineering works, regulatory approval moves cautiously. Aviation safety authorities must write entirely new rulebooks covering high-voltage cabling, thermal runaway prevention in densely packed battery bays, and emergency diversion reserves when charge levels drop unexpectedly. Equally, rural airports face steep upfront bills to upgrade local electrical substations capable of rapid turnaround charging between flights; without coordinated public investment, small operators may struggle to finance the infrastructure required."
+     },
+     {
+      "label": "F",
+      "text": "For these reasons, many analysts view hybrid-electric designs as the realistic stepping stone for the next twenty years. Pairing a modest battery pack with a compact generator running on sustainable aviation fuel extends range well beyond 800 kilometres while still slashing peak emissions and engine noise during climb and descent. Rather than replacing long-haul wide-body jets overnight, electric propulsion is poised to quietly remake the edges of the aviation map first—reviving regional links that fuel costs and noise restrictions previously rendered uneconomical."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A promising niche within a hard-to-decarbonise industry"
+       },
+       {
+        "key": "ii",
+        "text": "The physical disadvantage of storing energy in batteries"
+       },
+       {
+        "key": "iii",
+        "text": "How electric motors unlock new wing configurations"
+       },
+       {
+        "key": "iv",
+        "text": "The promise of quieter operations near local communities"
+       },
+       {
+        "key": "v",
+        "text": "Safety certification and ground-infrastructure hurdles"
+       },
+       {
+        "key": "vi",
+        "text": "Why hybrid systems may lead the near-term transition"
+       },
+       {
+        "key": "vii",
+        "text": "Passenger fears about flying without jet engines"
+       },
+       {
+        "key": "viii",
+        "text": "The decline of international tourism after 2030"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Frames aviation's decarbonisation challenge and identifies short regional routes as electric aviation's target niche."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Explains kerosene vs. lithium-ion energy density and the unchanging landing weight of batteries."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Describes distributed electric propulsion using multiple small motors along the wing."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Focuses on dramatic noise reduction for communities near regional airports."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Details new safety certification rules and airport substation upgrade costs."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Explains why hybrid-electric aircraft offer a practical bridge over the next two decades."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph B, why does battery weight remain problematic throughout a flight?",
+        "options": [
+         "Batteries must be jettisoned before landing.",
+         "A battery-powered plane does not become lighter as energy is consumed.",
+         "Lithium-ion packs expand sharply at high altitudes.",
+         "Kerosene engines require heavier cooling systems."
+        ],
+        "answer": "B",
+        "explain": "Unlike burning fuel, discharging a battery leaves aircraft mass unchanged at landing."
+       },
+       {
+        "n": 21,
+        "q": "What advantage does distributed electric propulsion offer regional airlines?",
+        "options": [
+         "It allows planes to cross oceans without stopping.",
+         "It removes the need for aircraft wings entirely.",
+         "It increases maximum passenger capacity above 200 seats.",
+         "It generates extra lift at low speeds for shorter runways."
+        ],
+        "answer": "D",
+        "explain": "Paragraph C explains that small propellers along the wing edge increase low-speed lift, enabling shorter take-offs from rural airstrips."
+       },
+       {
+        "n": 22,
+        "q": "What challenge faces small airports preparing for electric fleets?",
+        "options": [
+         "High upfront costs to upgrade electrical substations",
+         "A ban on charging batteries indoors",
+         "Unwillingness of passengers to board quieter planes",
+         "Lack of available runway asphalt"
+        ],
+        "answer": "A",
+        "explain": "Paragraph E mentions steep upfront bills to upgrade local substations for rapid turnaround charging."
+       },
+       {
+        "n": 23,
+        "q": "What does the writer predict in paragraph F?",
+        "options": [
+         "Long-haul wide-body jets will disappear within ten years.",
+         "Electric flight will depend exclusively on solar panels.",
+         "Electric propulsion will transform short regional connections before long-haul routes.",
+         "Hybrid aircraft will be louder than conventional jets."
+        ],
+        "answer": "C",
+        "explain": "The passage concludes that electric propulsion will remake 'the edges of the aviation map first' rather than replacing wide-body jets overnight."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Unlike conventional fuel, electric motors stay efficient when made smaller, allowing designers to mount numerous propellers across a wing and operate from modest rural **(24)**. On the ground, dramatically reduced engine noise could ease local **(25)** around municipal airports. In the medium term, combining batteries with compact fuel generators offers greater **(26)** than battery-only prototypes.",
+      "options": [
+       {
+        "key": "A",
+        "text": "airstrips"
+       },
+       {
+        "key": "B",
+        "text": "resistance"
+       },
+       {
+        "key": "C",
+        "text": "range"
+       },
+       {
+        "key": "D",
+        "text": "weight"
+       },
+       {
+        "key": "E",
+        "text": "tickets"
+       },
+       {
+        "key": "F",
+        "text": "regulation"
+       },
+       {
+        "key": "G",
+        "text": "gliders"
+       },
+       {
+        "key": "H",
+        "text": "runaways"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph C: 'shorter take-off runs from modest rural airstrips'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph D: 'without reigniting community opposition' (paraphrased as resistance)."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph F: hybrid-electric designs 'extends range well beyond 800 kilometres'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The Burden of Proof: Scientific Uncertainty and Public Policy",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In everyday speech, the word 'uncertainty' carries a tone of weakness, almost an admission of failure. In empirical science, by contrast, quantifying uncertainty is the hallmark of intellectual honesty. Every measurement has a margin of error; every model rests on simplifying assumptions. Yet when scientific findings cross from academic journals into parliamentary committees, courtrooms and television studios, that healthy provisional quality is routinely misread as paralysis—or worse, deliberately weaponised to stall difficult public decisions."
+     },
+     {
+      "label": "",
+      "text": "Much of the confusion stems from competing expectations of what science can deliver. Building on the philosopher Karl Popper's classic account of falsifiability, researchers understand scientific knowledge as inherently open to revision: no finite number of confirming observations proves a hypothesis beyond all conceivable doubt, even when the accumulated evidence becomes overwhelmingly persuasive. Citizens and legislators, however, frequently demand binary verdicts—safe or dangerous, proven or unproven—before authorising costly regulation. That mismatch leaves policymakers vulnerable to an unrealistic standard of absolute proof."
+     },
+     {
+      "label": "",
+      "text": "In high-stakes domains such as climate adaptation, pandemic response or chemical regulation, Silvio Funtowicz and Jerome Ravetz famously characterised the predicament as 'post-normal science'. Traditional textbook problem-solving works best when facts are settled and values broadly shared. Post-normal situations reverse every one of those parameters: empirical uncertainties remain substantial, social values are fiercely contested, stakes are enormous, and decisions are urgent. Under such conditions, insisting that governments wait until every residual uncertainty vanishes is itself a consequential policy choice—typically one that preserves the status quo."
+     },
+     {
+      "label": "",
+      "text": "Complicating matters further is the fact that uncertainty is not always merely incidental; at times it has been systematically cultivated. In her historical analyses of twentieth-century public health controversies, the historian of science Naomi Oreskes demonstrated how vested industrial interests rarely tried to win debates by establishing a superior alternative theory. Instead, they funded selective critiques, amplified fringe dissent and emphasised minor data gaps to keep the public convinced that 'the jury is still out'. Once doubt looks respectable, delaying regulation requires almost no scientific proof at all."
+     },
+     {
+      "label": "",
+      "text": "Yet acknowledging manufactured doubt should not tempt experts into disguising legitimate gaps in knowledge. As science-and-technology scholar Sheila Jasanoff has argued, scientific authority and political institutions are 'co-produced': public trust erodes rapidly when advisers present contested judgements as purely technical necessities, leaving no transparent room for democratic debate about risk tolerance. Overstating certainty to protect a policy recommendation can backfire catastrophically if new evidence later forces a reversal, feeding cynicism toward expertise altogether."
+     },
+     {
+      "label": "",
+      "text": "Where, then, lies a constructive path forward? Decision theorist Baruch Fischhoff stresses that effective science communication starts not with listing everything specialists know, but with systematically identifying what non-experts actually need in order to make informed choices. Clearly distinguishing between what is solidly established, what remains disputed, and what simply cannot yet be measured allows governments to act proportionately—treating scientific evidence as an indispensable guide rather than an infallible oracle. In my view, democracies function best not when citizens demand certainty from science, but when they learn to judge how wisely leaders act in its absence."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "In scientific research, openly stating uncertainty indicates professional rigour rather than failure.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'quantifying uncertainty is the hallmark of intellectual honesty'."
+       },
+       {
+        "n": 28,
+        "q": "Refusing to act until all scientific uncertainty disappears is effectively a neutral decision.",
+        "answer": "NO",
+        "explain": "Paragraph 3 says waiting for residual uncertainty to vanish 'is itself a consequential policy choice—typically one that preserves the status quo'."
+       },
+       {
+        "n": 29,
+        "q": "Most governments now train civil servants specifically in post-normal science.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage defines post-normal science but makes no claim about government training programmes."
+       },
+       {
+        "n": 30,
+        "q": "Experts who exaggerate certainty risk damaging long-term public trust if findings later change.",
+        "answer": "YES",
+        "explain": "Paragraph 5: 'Overstating certainty… can backfire catastrophically if new evidence later forces a reversal, feeding cynicism'."
+       },
+       {
+        "n": 31,
+        "q": "Scientific advisers should replace democratic debate whenever policies involve technical risks.",
+        "answer": "NO",
+        "explain": "Paragraphs 5–6 warn against leaving no room for democratic debate and argue evidence is a guide, not an infallible oracle."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct scholar(s), A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Karl Popper"
+       },
+       {
+        "key": "B",
+        "text": "Silvio Funtowicz and Jerome Ravetz"
+       },
+       {
+        "key": "C",
+        "text": "Naomi Oreskes"
+       },
+       {
+        "key": "D",
+        "text": "Sheila Jasanoff"
+       },
+       {
+        "key": "E",
+        "text": "Baruch Fischhoff"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "described policy problems marked by high stakes, disputed values and urgent timelines",
+        "answer": "B",
+        "explain": "Funtowicz and Ravetz coined 'post-normal science' for precisely these conditions."
+       },
+       {
+        "n": 33,
+        "q": "documented how interested groups deliberately prolonged public doubt to stall regulation",
+        "answer": "C",
+        "explain": "Oreskes analysed how industrial interests amplified minor gaps and fringe dissent."
+       },
+       {
+        "n": 34,
+        "q": "emphasised that scientific claims remain permanently open to revision through testing",
+        "answer": "A",
+        "explain": "Popper's classic account of falsifiability underlies the provisional status of scientific knowledge."
+       },
+       {
+        "n": 35,
+        "q": "argued that effective communication begins by pinpointing what decision-makers actually need to know",
+        "answer": "E",
+        "explain": "Fischhoff advises identifying what non-experts need in order to make informed choices."
+       },
+       {
+        "n": 36,
+        "q": "highlighted how scientific authority and social or political institutions shape one another",
+        "answer": "D",
+        "explain": "Jasanoff proposed that scientific authority and political institutions are 'co-produced'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "According to paragraph 2, why do policymakers often clash with scientific evidence?",
+        "options": [
+         "Scientific journals refuse to publish executive summaries.",
+         "Legislators lack legal authority to consult university researchers.",
+         "They frequently expect absolute yes-or-no verdicts that science cannot provide.",
+         "Statistical models are outlawed inside modern courtrooms."
+        ],
+        "answer": "C",
+        "explain": "Citizens and legislators 'frequently demand binary verdicts—safe or dangerous, proven or unproven'."
+       },
+       {
+        "n": 38,
+        "q": "What strategy did vested interests typically use in the controversies studied by Oreskes?",
+        "options": [
+         "Magnifying minor uncertainties and funding selective critiques",
+         "Publishing superior replacement theories backed by larger datasets",
+         "Banning journalists from attending parliamentary inquiries",
+         "Endorsing strict temporary bans while gathering new evidence"
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'they funded selective critiques, amplified fringe dissent and emphasised minor data gaps'."
+       },
+       {
+        "n": 39,
+        "q": "Why does the writer cite the phrase 'not an infallible oracle' in the final paragraph?",
+        "options": [
+         "To argue that scientific evidence is unreliable compared to opinion polls",
+         "To suggest scientists should stop speaking to the media",
+         "To claim ancient societies managed risk better than modern states",
+         "To show science informs policy without dictating value judgements alone"
+        ],
+        "answer": "D",
+        "explain": "It reinforces the view that science serves as an indispensable guide alongside transparent democratic judgement."
+       },
+       {
+        "n": 40,
+        "q": "Which is the best title for the passage?",
+        "options": [
+         "Why scientific funding is declining in modern democracies",
+         "Navigating doubt: science, uncertainty and public decisions",
+         "The complete history of twentieth-century industry",
+         "How mathematics eliminated error from laboratory experiments"
+        ],
+        "answer": "B",
+        "explain": "The passage thoroughly explores scientific uncertainty, manufactured doubt, public trust and policy decision-making."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of agricultural land equipped with precision irrigation systems in four regions between 2010 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Agricultural land using precision irrigation (%), 2010–2025",
+     "unit": "%",
+     "labels": [
+      "2010",
+      "2013",
+      "2016",
+      "2019",
+      "2022",
+      "2025"
+     ],
+     "series": [
+      {
+       "name": "Region North",
+       "values": [
+        18,
+        22,
+        29,
+        36,
+        44,
+        52
+       ]
+      },
+      {
+       "name": "Region South",
+       "values": [
+        10,
+        14,
+        21,
+        31,
+        45,
+        58
+       ]
+      },
+      {
+       "name": "Region East",
+       "values": [
+        14,
+        16,
+        17,
+        19,
+        21,
+        23
+       ]
+      },
+      {
+       "name": "Region West",
+       "values": [
+        24,
+        25,
+        26,
+        27,
+        26,
+        25
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the title, specifying the four regions and time span (2010–2025).",
+      "vi": "Mở bài: diễn đạt lại tiêu đề, nêu rõ bốn khu vực và giai đoạn 2010–2025."
+     },
+     {
+      "en": "Overview: North and South grew dramatically, with South overtaking North to lead by 2025; East rose modestly while West stagnated.",
+      "vi": "Tổng quan: North và South tăng mạnh, South vượt North để dẫn đầu vào năm 2025; East tăng nhẹ trong khi West gần như đi ngang."
+     },
+     {
+      "en": "Body 1: detail the rapid expansion in Region South and Region North, highlighting the crossover between 2019 and 2022.",
+      "vi": "Thân bài 1: phân tích chi tiết đà tăng mạnh của Region South và Region North, nhấn mạnh thời điểm giao nhau giữa năm 2019 và 2022."
+     },
+     {
+      "en": "Body 2: contrast with Region East and Region West, noting West fell from first place to near the bottom.",
+      "vi": "Thân bài 2: đối chiếu với Region East và Region West, lưu ý West tụt từ vị trí dẫn đầu xuống nhóm cuối."
+     }
+    ],
+    "modelBand": "Band 7.5–8.0",
+    "model": "The line graph illustrates the proportion of farmland equipped with precision irrigation systems across four regions over a fifteen-year period from 2010 to 2025.\n\nOverall, adoption rose substantially in Regions North and South, with the latter accelerating fastest to overtake the former and lead by the end of the period. In contrast, Region East experienced only modest growth, while Region West remained largely stagnant, falling from the highest to the second-lowest figure.\n\nRegion South recorded the most dramatic transformation. Starting lowest at just 10% in 2010, its share climbed steadily to 31% in 2019 before surging to overtake Region North and finish at 58% in 2025—nearly a sixfold increase. Region North followed a similarly consistent upward trajectory, rising from 18% at the outset to 52% by 2025, narrowing the gap with South only slightly during the final three years.\n\nBy comparison, change was far more restrained elsewhere. Region East grew gradually from 14% in 2010 to 23% in 2025, gaining roughly one percentage point every few years. Region West began the period as the clear leader at 24%, peaked marginally at 27% in 2019, and then edged back down to 25% by 2025, finishing barely ahead of East.",
+    "notes": {
+     "en": "Sharp overview free of data clutter; logical grouping separating surging adopters (South, North) from slow-moving regions (East, West); accurate comparisons (*nearly a sixfold increase, narrowing the gap, peaking marginally*); cohesive academic style; about 215 words.",
+     "vi": "Đoạn tổng quan sắc nét, không nhồi số liệu; cách nhóm dữ liệu hợp lý khi tách nhóm tăng nhanh (South, North) khỏi nhóm chuyển động chậm (East, West); so sánh chính xác (*nearly a sixfold increase, narrowing the gap, peaking marginally*); văn phong học thuật mạch lạc; khoảng 215 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, governments are investing heavily in high-speed rail networks to connect major cities. Some people argue that this money would be better spent improving local public transport within cities and rural areas.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: frame the infrastructure funding debate and state a balanced yet clear position prioritising local networks while retaining selective intercity rail.",
+      "vi": "Mở bài: đặt vấn đề tranh luận phân bổ ngân sách hạ tầng và nêu lập trường cân bằng nhưng rõ ràng: ưu tiên giao thông địa phương đồng thời duy trì đường sắt liên tỉnh có chọn lọc."
+     },
+     {
+      "en": "Body 1: case for high-speed rail — replaces short-haul flights, boosts regional economic integration, lowers per-passenger emissions.",
+      "vi": "Thân bài 1: lý lẽ ủng hộ đường sắt cao tốc — thay thế chuyến bay chặng ngắn, thúc đẩy liên kết kinh tế vùng, giảm phát thải trên mỗi hành khách."
+     },
+     {
+      "en": "Body 2: case for local public transport — serves daily commuters far more equitably, reduces urban congestion, combats rural isolation.",
+      "vi": "Thân bài 2: lý lẽ ủng hộ giao thông địa phương — phục vụ số đông người đi làm hằng ngày công bằng hơn, giảm ùn tắc đô thị, khắc phục sự cô lập nông thôn."
+     },
+     {
+      "en": "Conclusion: synthesise both views — high-speed rail delivers strategic national benefits, yet everyday local mobility must come first in funding priority.",
+      "vi": "Kết bài: tổng hợp hai quan điểm — đường sắt cao tốc mang lại lợi ích chiến lược quốc gia, nhưng nhu cầu đi lại hằng ngày tại địa phương cần được ưu tiên ngân sách hàng đầu."
+     }
+    ],
+    "modelBand": "Band 7.5–8.0",
+    "model": "As governments seek to modernise infrastructure and lower transport emissions, the allocation of public budgets between flagship high-speed rail corridors and everyday local transit has sparked vigorous debate. While high-speed trains undeniably offer strategic national benefits, I believe that improving urban and rural public transport deserves greater priority because it serves far more citizens on a daily basis.\n\nAdvocates of high-speed rail point to its impressive environmental and economic efficiency between major hubs. For journeys under roughly 600 kilometres, fast intercity trains provide a low-carbon alternative to short-haul domestic flights while delivering city-centre convenience without lengthy airport security queues. Moreover, shrinking travel times between metropolitan areas encourages businesses to share talent and stimulates investment in secondary cities located along the line.\n\nNevertheless, critics reasonably contend that colossal spending on intercity lines can neglect the mundane journeys that sustain ordinary livelihoods. Most commuters never board a bullet train during an average week; instead, they rely on crowded buses, ageing metro lines and infrequent regional trains to reach workplaces, schools and hospitals. Underinvesting in these networks exacerbates urban traffic congestion and forces car dependency upon lower-income households and rural residents, deepening social inequality. Even more fundamentally, a gleaming high-speed station loses much of its practical appeal if passengers struggle to reach it via reliable local feeders.\n\nIn conclusion, high-speed rail and local transit should not be viewed as mutually exclusive ambitions, since both contribute to sustainable mobility. However, where public funds are necessarily finite, governments ought to prioritise reliable, affordable local networks first. Only once everyday commuting functions equitably across cities and countryside does massive investment in flagship intercity rail become truly justifiable.",
+    "notes": {
+     "en": "Fully addresses both views with a nuanced, consistent thesis; well-developed topic sentences linking directly to the prompt; sophisticated yet natural lexis (*flagship corridors, mundane journeys, local feeders, mutually exclusive*); seamless cohesion and controlled complex grammar; about 285 words.",
+     "vi": "Giải quyết trọn vẹn cả hai quan điểm với luận điểm tinh tế và nhất quán; câu chủ đề phát triển rõ ràng, bám sát đề bài; từ vựng học thuật nhưng tự nhiên (*flagship corridors, mundane journeys, local feeders, mutually exclusive*); liên kết mượt mà và cấu trúc câu phức chắc chắn; khoảng 285 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 natural sentences.",
+    "questions": [
+     {
+      "q": "Which season of the year do you enjoy most where you live?",
+      "model": "Definitely autumn. The summer heat here can be quite draining, so when the humidity finally drops around October and there's a cool breeze in the evenings, everyone seems noticeably happier to spend time outdoors."
+     },
+     {
+      "q": "Does the weather affect what you choose to do at weekends?",
+      "model": "Quite a lot, yes. On clear weekends I'll happily walk through a park or meet friends at a rooftop café, whereas during heavy monsoon downpours I usually stay indoors catching up on reading or films."
+     },
+     {
+      "q": "Are there many quiet public parks near your home?",
+      "model": "There's one decent lakeside park within fifteen minutes on foot. Early in the morning it's full of people exercising, though by mid-afternoon it usually settles down enough to sit on a bench and unwind."
+     },
+     {
+      "q": "Do you think cities need more green spaces?",
+      "model": "Without a doubt. Beyond looking pleasant, trees genuinely cool down concrete neighbourhoods and give people an accessible place to step away from constant traffic noise."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a practical skill you learned from a family member or friend that took a lot of patience.",
+     "points": [
+      "what the skill was",
+      "who taught you how to do it",
+      "why it required so much patience"
+     ],
+     "final": "and explain how you felt once you finally mastered it.",
+     "model": "I'd like to talk about learning to repair small household appliances and basic bicycle mechanics from my uncle, who used to run a neighbourhood repair shop.\n\nThe specific skill I remember struggling with most was truing a buckled bicycle wheel—basically adjusting the tiny metal spokes one by one until the rim spins perfectly straight again. When I was about fifteen, I bent my back wheel hitting a pothole and assumed it was ready for the scrap heap. My uncle refused to let me replace it and handed me a tiny spoke wrench instead.\n\nIt demanded enormous patience because turning a single spoke even half a turn too far pulls the opposite side out of alignment. For the first hour, I honestly made the wobble much worse, and I kept wanting to rush through it. My uncle just sat beside me drinking tea, reminding me to make quarter-turn adjustments, spin the wheel, watch closely where it brushed the brake pad, and pause before touching anything else.\n\nWhen the wheel finally spun smoothly without catching once, I felt an unexpected rush of pride. More than fixing a bike, it taught me not to panic when a problem looks messy at first. Even today, whenever something breaks at home, my first instinct is to inspect it patiently rather than immediately ordering a replacement."
+    },
+    "questions": [
+     {
+      "q": "Have you ever tried teaching that skill to someone else?",
+      "model": "I actually helped my younger cousin adjust her brakes last summer. It quickly made me appreciate how remarkably calm my uncle was when I kept getting it wrong."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do people today sometimes seem less patient when learning difficult skills?",
+      "model": "I think modern convenience quietly resets our expectations. We're used to instant downloads, rapid deliveries and step-by-step video tutorials that make complicated tasks look effortless because the editor cut out three hours of mistakes. When real-world practice inevitably feels slow and repetitive, people often assume they lack talent rather than recognising that frustration is just part of the curve."
+     },
+     {
+      "q": "Should schools spend more time teaching practical repair and crafting skills?",
+      "model": "Yes, within reason. Academic subjects are obviously vital, yet hands-on lessons like sewing, woodworking or simple electronics build problem-solving habits that textbooks rarely touch. They also challenge the throwaway mindset by helping teenagers understand how everyday objects actually work instead of treating them as sealed black boxes."
+     },
+     {
+      "q": "Is learning directly from a mentor better than learning from online tutorials?",
+      "model": "Online resources are unbeatable for breadth and accessibility—you can learn almost anything at midnight for free. Still, for nuanced physical skills, a live mentor saves you from reinforcing bad habits early on. They notice tiny details in your posture or timing that a pre-recorded screen simply can't catch."
+     }
+    ]
+   }
+  ]
+ }
+}
