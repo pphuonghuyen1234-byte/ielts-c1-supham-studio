@@ -1,0 +1,845 @@
+{
+ "id": "ielts-listening-15",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 15",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Westford Bookbinding Workshop Enquiry",
+    "context": "A woman phones an artisan bookbinding studio to enrol in a weekend restoration workshop.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Good afternoon, Westford Bindery and Conservation Studio, Martin speaking. How can I help you?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Hello. I saw the listing for your weekend book-repair workshops and wanted to check if there's still a place available."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Yes, we've got a couple of openings coming up. Before I check the dates, could I take your name for our booking sheet?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Of course. It's Claire Pemberton. That's P, E, M, B, E, R, T, O, N."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Lovely, thank you. And your home address, just so we can post out the pre-course reading leaflet?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Right — I've actually just moved house, so don't use my old flat on Elm Street. It's 18 Alder Lane now. Alder like the tree — A, L, D, E, R."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Got that, 18 Alder Lane. Now, have you done any bookbinding before? We grade our groups as beginner, intermediate, or advanced."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I wouldn't say I'm a complete beginner — I attended a six-week evening course on stitched pamphlets about two years ago. I'm definitely not advanced, though, since I've never repaired a hardback spine."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "That sounds like a solid fit for the middle level, so I'll register you as intermediate. You'll pick up case repairs very quickly."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Great. When are the next sessions running?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "We have one on the 17th and 18th of October, though that's unfortunately full now. The following weekend workshop is on the 14th and 15th of November, and I still have two benches free there. There's also one in early December if November doesn't suit."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Actually, mid-November works brilliantly — let's go with those two days."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Fine, I'll pencil you in for November. Now, regarding the fee: tuition itself is £160, and then there's a compulsory £25 pack covering linen thread, archival paste, and Japanese repair paper, which brings the total to £185."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "That's very reasonable. How big is the group likely to be?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Our workshop room can technically fit twelve benches, which we use for evening talks, but for hands-on restoration we cap enrolment at eight so everyone gets proper one-to-one supervision."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "That's reassuring. The website mentioned we can bring a personal volume to examine on Sunday afternoon. I have a fragile nineteenth-century diary, a photo album with loose leaves, and my grandfather's atlas. Which would be best?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Leave the diary for a later specialist class — acidic paper tears far too easily when you're learning. The album adhesive can be tricky too. Bring your grandfather's atlas; folded maps and cloth hinges are ideal for practising spine reinforcement."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Perfect, I'll wrap that up carefully. Do I need to buy any hand tools beforehand?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Almost everything is supplied at your bench — bone folders, brass awls, and shears are all provided. The only item we ask participants to bring from home is a small metal ruler for trimming endpapers accurately."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "No problem, I have one in my desk drawer. What time should I arrive on Saturday morning?"
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "We unlock the studio doors at 9.00 for tea and coffee, and teaching kicks off at 9.30 sharp. We break for lunch around 1.00."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "And where's the easiest place to park? I'll be driving in from out of town."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Avoid parking right outside the studio — that entire stretch is residents-only permits. You could use the station car park, though it charges a hefty daily rate. Your best bet is the municipal car park behind the library, which is free all weekend and only a three-minute walk away."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Wonderful. Thanks so much for your help, Martin."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Westford Bindery — Workshop Enrolment",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Caller's surname: Claire ________",
+        "answer": [
+         "Pemberton"
+        ],
+        "explain": "Claire spells out her surname: 'P, E, M, B, E, R, T, O, N'."
+       },
+       {
+        "n": 2,
+        "q": "Address for leaflet: 18 ________ Lane",
+        "answer": [
+         "Alder"
+        ],
+        "explain": "She moved from Elm Street and now lives at '18 Alder Lane', spelled 'A, L, D, E, R'."
+       },
+       {
+        "n": 3,
+        "q": "Registered skill level: ________",
+        "answer": [
+         "intermediate"
+        ],
+        "explain": "She has attended an evening course before, so Martin says: 'I'll register you as intermediate'. Beginner and advanced are rejected."
+       },
+       {
+        "n": 4,
+        "q": "Workshop dates booked: 14–15 ________",
+        "answer": [
+         "November"
+        ],
+        "explain": "October is already full, and December is only an alternative; Claire chooses 'the 14th and 15th of November'."
+       },
+       {
+        "n": 5,
+        "q": "Total fee (including materials): £________",
+        "answer": [
+         "185"
+        ],
+        "explain": "Tuition is £160 plus a compulsory £25 materials pack, 'which brings the total to £185'."
+       },
+       {
+        "n": 6,
+        "q": "Maximum group size: ________ participants",
+        "answer": [
+         "8",
+         "eight"
+        ],
+        "explain": "Although the room can fit twelve for talks, 'for hands-on restoration we cap enrolment at eight'."
+       },
+       {
+        "n": 7,
+        "q": "Personal item to bring on Sunday: an old ________",
+        "answer": [
+         "atlas"
+        ],
+        "explain": "Martin advises leaving the fragile diary and tricky photo album, telling her: 'Bring your grandfather's atlas'."
+       },
+       {
+        "n": 8,
+        "q": "Tool to bring from home: a small metal ________",
+        "answer": [
+         "ruler"
+        ],
+        "explain": "Bone folders, awls and shears are supplied; participants are asked to bring 'a small metal ruler'."
+       },
+       {
+        "n": 9,
+        "q": "Saturday teaching starts at: ________ a.m.",
+        "answer": [
+         "9.30"
+        ],
+        "explain": "Doors open at 9.00 for refreshments, and 'teaching kicks off at 9.30 sharp'. 1.00 is the lunch break."
+       },
+       {
+        "n": 10,
+        "q": "Free weekend parking: behind the ________",
+        "answer": [
+         "library"
+        ],
+        "explain": "The street outside is residents-only and the station car park is expensive; the free option is 'behind the library'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Brampton Historic Lido Redevelopment",
+    "context": "A project manager updates local residents on the restoration and reopening of a 1930s outdoor swimming pool.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Good evening, everyone, and thank you for coming to this final residents' briefing before Brampton Lido reopens next month. I'm Hannah Cole, the project manager overseeing the restoration."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Before walking you through the renovated site, I'd like to clear up a common rumour about why the pool shut back in 2018. Some local papers claimed attendance had dropped below council targets, while others blamed severe cracking in the pool walls. Neither was true: visitor numbers stayed remarkably healthy during warm summers, and structural surveys found the reinforced concrete basin in sound condition. What finally forced the closure was the rocketing bill for gas heating and routine upkeep, which had become financially unsustainable."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Because heritage listing protects the original 1936 layout, we've kept the full fifty-metre length of the main basin rather than shortening it to carve out a toddler splash zone — that sits separately to the south. We did investigate installing an underwater movable floor to vary depth for classes, but the cost and risk to the original brickwork ruled it out. The headline change is hidden beneath the surrounding grass: an array of ground-source heat pumps now warms the water cleanly and cheaply."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "I know several residents were frustrated by the five-month slippage in our schedule. Ironically, the specialist turquoise glazed tiles from Spain arrived weeks ahead of time, and the planning consultation sailed through with very few objections. The real hold-up occurred during excavation for the new car park, when contractors hit unexpected archaeological remains — specifically, Roman pottery kilns beneath the gravel — which required a full rescue dig before groundwork could resume."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Next, a quick note on our off-peak ticket structure, since the leaflet contained a misprint. Discounted entry won't cover every weekday daytime slot; it applies strictly between ten and two, Tuesday to Thursday. You don't have to book online either — tickets can still be purchased at the reception kiosk on the day. Crucially, though, proof of a borough address secures a forty-per-cent reduction for local residents, compared with fifteen per cent for visitors travelling in from outside."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Looking ahead to our opening weekend, most operational boxes are already ticked. Every lifeguard position has been filled and water-safety drills are complete, and the new subterranean changing block is finished, heated, and painted. The one headache keeping me awake is traffic congestion in neighbouring residential streets. Our temporary overflow car park won't be surfaced in time, so we're putting up temporary signage and strongly encouraging visitors to walk or cycle if they can."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Now let me describe how each restored building around the basin is going to be used. First, the South Pavilion — formerly the narrow ticket office and sweet kiosk. We've knocked through the internal partition to create a welcoming community café and artisan bakery, which will serve breakfast and light lunches even to people who aren't swimming."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Walking clockwise, you come to the Old Boiler House. Since the old gas furnaces were dismantled to make way for the underground heat pumps, we stripped the brick shell out completely and fitted secure bicycle storage for sixty bikes, alongside a basic self-service repair station with pumps and tools."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Directly above that sits the Upper Sun Terrace. Early proposals floated turning it into a simple viewing deck for spectators, but we've glazed the frontage to keep out the wind and transformed it into a seasonal exhibition gallery displaying rotating shows of archival photography and local swimming heritage."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Opposite the gallery is the East Annexe. Some of you may remember a consultation drawing showing it as an outdoor yoga deck; in fact, fitness and yoga classes will take place out on the North Lawn instead. The East Annexe has been dedicated exclusively as a training and meeting room for the Brampton Seals swimming club, complete with lockers for their timing kit."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f2",
+      "text": "Finally, the West Wing Balcony runs along the deep end of the pool. This timber deck remains open to the air and serves as a dedicated viewing terrace for non-swimmers — ideal for parents or grandparents who want to watch lane sessions or galas without paying for pool entry. Right, let's take some questions before we head outside."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "According to Hannah, why did Brampton Lido close in 2018?",
+        "options": [
+         "Serious cracks were discovered in the pool structure.",
+         "Running and heating expenses became unaffordable.",
+         "Visitor numbers dropped below official targets."
+        ],
+        "answer": "B",
+        "explain": "Hannah explains that attendance stayed healthy and the basin was structurally sound; closure was forced by 'the rocketing bill for gas heating and routine upkeep, which had become financially unsustainable'."
+       },
+       {
+        "n": 12,
+        "q": "What major alteration was made to the main pool during restoration?",
+        "options": [
+         "It was shortened to create space for a children's pool.",
+         "A movable floor was installed to adjust water depth.",
+         "Ground-source heat pumps were added to warm the water."
+        ],
+        "answer": "C",
+        "explain": "The original 50-metre length was preserved and the movable floor was rejected due to cost and heritage risk. Instead, 'an array of ground-source heat pumps now warms the water'."
+       },
+       {
+        "n": 13,
+        "q": "What was responsible for the five-month delay to the project?",
+        "options": [
+         "Historical remains uncovered beneath the car park site.",
+         "Late delivery of specialist ceramic tiles from abroad.",
+         "Widespread resistance during public planning consultation."
+        ],
+        "answer": "A",
+        "explain": "Tiles arrived early and consultation had few objections. The hold-up happened when 'contractors hit unexpected archaeological remains — specifically, Roman pottery kilns beneath the gravel'."
+       },
+       {
+        "n": 14,
+        "q": "What does Hannah clarify about off-peak admission?",
+        "options": [
+         "It is valid during every daytime session from Monday to Friday.",
+         "Residents of the borough receive a bigger discount than outsiders.",
+         "Tickets must be reserved in advance through the website."
+        ],
+        "answer": "B",
+        "explain": "Off-peak only runs 10–2 Tuesday to Thursday, and tickets can be bought at the kiosk. Residents get 'a forty-per-cent reduction... compared with fifteen per cent for visitors travelling in from outside'."
+       },
+       {
+        "n": 15,
+        "q": "What worries Hannah most about the reopening weekend?",
+        "options": [
+         "Whether enough qualified lifeguards will be available.",
+         "Whether the temporary changing block will be finished.",
+         "Whether local roads will become overcrowded with cars."
+        ],
+        "answer": "C",
+        "explain": "Lifeguards are hired and the heated subterranean changing block is complete. Her concern is 'traffic congestion in neighbouring residential streets' because the overflow car park isn't surfaced."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What is each restored building or area at Brampton Lido now used for? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a seasonal exhibition gallery"
+       },
+       {
+        "key": "B",
+        "text": "a community café and bakery"
+       },
+       {
+        "key": "C",
+        "text": "bicycle storage and a repair station"
+       },
+       {
+        "key": "D",
+        "text": "a heated indoor changing block"
+       },
+       {
+        "key": "E",
+        "text": "a viewing terrace for non-swimmers"
+       },
+       {
+        "key": "F",
+        "text": "a swim-club training and meeting room"
+       },
+       {
+        "key": "G",
+        "text": "an outdoor fitness and yoga deck"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "South Pavilion",
+        "answer": "B",
+        "explain": "Formerly the ticket office and kiosk, it has been opened up into 'a welcoming community café and artisan bakery'."
+       },
+       {
+        "n": 17,
+        "q": "Old Boiler House",
+        "answer": "C",
+        "explain": "With the old furnaces removed, it now holds 'secure bicycle storage for sixty bikes, alongside a basic self-service repair station'."
+       },
+       {
+        "n": 18,
+        "q": "Upper Sun Terrace",
+        "answer": "A",
+        "explain": "Rather than remaining a simple viewing deck, it was glazed and turned into 'a seasonal exhibition gallery'."
+       },
+       {
+        "n": 19,
+        "q": "East Annexe",
+        "answer": "F",
+        "explain": "Fitness and yoga classes moved to the North Lawn; the East Annexe is 'dedicated exclusively as a training and meeting room for the Brampton Seals swimming club'."
+       },
+       {
+        "n": 20,
+        "q": "West Wing Balcony",
+        "answer": "E",
+        "explain": "The open-air timber deck 'serves as a dedicated viewing terrace for non-swimmers'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Seminar Planning: Digital Preservation of Oral Histories",
+    "context": "Two university students, Tariq and Elena, discuss an archive of retired dockworkers' interviews for their seminar presentation.",
+    "script": [
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Thanks for meeting up, Elena. If we're presenting our findings on the Docklands Oral History Archive next Thursday, we'd better tighten up our analysis of the source recordings first."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "Definitely. When we first sampled the digitised files, I expected background hum from fridges or televisions to ruin half of them, since they were recorded in people's kitchens."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Same here, but actually the field volunteers were surprisingly thorough about switching household appliances off beforehand, so domestic noise wasn't really an issue."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "And I worried that older dockworkers might refuse to talk about contentious episodes, like the seventies pay disputes. In reality, they were remarkably candid — much franker than we anticipated."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "The genuine headaches were archival rather than interpersonal. Take the boxes of 1970s cassettes donated by the union branch — quite a few had missing or blank labels, leaving huge metadata gaps where nobody could confirm the exact date or even which speaker was on the tape."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "Yes, and the physical condition of the older reel-to-reel magnetic tapes was equally alarming. Several suffered oxide flaking and print-through, causing noticeable dropouts right in the middle of key anecdotes. At least the audio technicians had already balanced the speaker volume levels before uploading — unlike our own messy tutorial recording last week."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Good point. We should also explain why we didn't just feed the entire archive through automated transcription software."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "Right — people always assume it was because of licensing fees, whereas the university already pays for an institutional account that covers us at no extra cost."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "And because nearly every interview is one-on-one, overlapping voices hardly ever occur. What broke the software completely was the combination of dense local dockland accents and specialised cargo-handling vocabulary — it turned winch names and mooring terms into total nonsense."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "That's a strong practical point. Speaking of transcripts, did you notice the analytics report from the archive's website? That really caught me off guard."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "The bit about under-twenty-fives? I'd assumed younger visitors would mainly click through short edited highlights pinned to interactive street maps, or grab raw audio files for school history assignments."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "Exactly — yet the server logs showed the vast majority went straight to the searchable written transcripts and scanned them without ever hitting play on the audio itself. Kind of defeats the purpose of an oral archive."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "It raises a bigger theoretical question we ought to address: the limits of relying solely on oral testimony. Obviously memories slip over exact years and tonnage figures, though you can usually verify those quickly against port ledgers."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "And to the archive's credit, the coordinators actively sought out quieter clerical staff and cleaners, not just the loudest union reps. For me, the deeper methodological flaw is how present-day attitudes inevitably reshape how people narrate the past. When a retired foreman describes safety rules from fifty years ago, he's filtering them through modern standards — consciously or not."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "I completely agree — hindsight bias is far harder to correct for than a faulty date. That brings us to the ethical dilemma in recording number forty-two, where a former crane driver names a living supervisor in an unflattering light."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "The curator mentioned three proposals. Deleting that section permanently strikes me as irresponsible — once it's cut from the master file, you erase legitimate historical evidence."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "And posting a bland written summary instead of the audio strips out tone and nuance. What about the embargo option — locking that recording so only vetted academic researchers can access it for the next decade?"
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "Yes, a ten-year restriction balances things fairly. It shields the family from immediate distress while keeping the complete primary record intact for future historians."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Agreed. Now, let's quickly evaluate the four features suggested for the accompanying library exhibition. First, the touchscreen listening booths."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "Honestly, I'd skip them. The museum team told us the exact same booth hardware breaks down constantly under heavy public use, and sourcing replacement parts takes weeks. Simple wall-mounted headphones or QR links would be far less hassle."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Good call. What about the wall-sized chronological timeline charting the decline of the docks?"
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "That's essential, and I think it belongs right by the doorway as visitors step in. If they grasp the sequence of closures immediately, every photograph and clip afterwards makes far more sense."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "And the animated map tracing global shipping routes from the port?"
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "It looks impressive, though people won't linger long enough in a busy hallway to explore all the layers. Putting it on the companion website as an optional feature for anyone who wants to zoom in from home makes much more sense."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Finally, the display board of family-donated photographs."
+     },
+     {
+      "sp": "Elena",
+      "v": "f1",
+      "text": "We have to pause on that one. Half the prints turn out to be uncredited newspaper clippings, and several picture identifiable living relatives whose written consent hasn't been logged yet — so we'd be walking straight into copyright and privacy trouble."
+     },
+     {
+      "sp": "Tariq",
+      "v": "m2",
+      "text": "Right, I'll flag those permissions immediately in our slides. Let's draft the outline tonight."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO genuine problems do Tariq and Elena identify in the archive recordings?",
+        "options": [
+         "Incomplete identifying information on cassette labels.",
+         "Constant interference from household electrical appliances.",
+         "Unwillingness of former workers to discuss controversial events.",
+         "Uneven sound volume between different interviewees.",
+         "Physical breakdown affecting older magnetic tapes."
+        ],
+        "answer": [
+         "A",
+         "E"
+        ],
+        "explain": "Cassettes 'had missing or blank labels, leaving huge metadata gaps' (A), and older magnetic tapes 'suffered oxide flaking and print-through, causing noticeable dropouts' (E). Household noise wasn't an issue (B), workers were 'remarkably candid' (C), and technicians had already balanced volume levels (D)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students reject automated transcription for the full archive?",
+        "options": [
+         "The licence fee was too high for the department.",
+         "It could not separate speakers talking over one another.",
+         "It misread local accents and technical port terminology."
+        ],
+        "answer": "C",
+        "explain": "The university already pays for an institutional licence and interviews are mostly one-on-one. The software failed because of 'dense local dockland accents and specialised cargo-handling vocabulary'."
+       },
+       {
+        "n": 24,
+        "q": "What surprised Elena about younger visitors' use of the website?",
+        "options": [
+         "They mostly relied on text transcripts rather than listening.",
+         "They downloaded raw audio files for school projects.",
+         "They mainly explored brief clips linked to street maps."
+        ],
+        "answer": "A",
+        "explain": "Although map-linked clips and raw downloads were expected, server logs showed 'the vast majority went straight to the searchable written transcripts and scanned them without ever hitting play'."
+       },
+       {
+        "n": 25,
+        "q": "What do the students agree is the most serious limitation of oral history?",
+        "options": [
+         "Current perspectives alter how people interpret past experiences.",
+         "Narrators frequently misremember dates and statistical figures.",
+         "Only unusually confident individuals agree to be interviewed."
+        ],
+        "answer": "A",
+        "explain": "Dates can be checked against port ledgers, and quieter workers were recruited too. Both agree the deeper flaw is hindsight bias: 'how present-day attitudes inevitably reshape how people narrate the past'."
+       },
+       {
+        "n": 26,
+        "q": "How does Elena recommend handling the sensitive recording (file 42)?",
+        "options": [
+         "Removing the controversial section permanently from the file.",
+         "Limiting access to approved researchers for a decade.",
+         "Replacing the audio clip with a concise written summary."
+        ],
+        "answer": "B",
+        "explain": "Deleting erases evidence and a summary loses tone and nuance. Elena supports 'a ten-year restriction' where 'only vetted academic researchers can access it'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What opinion do the students express about each proposed exhibition feature? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "It is too expensive for the current grant."
+       },
+       {
+        "key": "B",
+        "text": "It would confuse visitors unfamiliar with the area."
+       },
+       {
+        "key": "C",
+        "text": "It raises copyright and privacy problems."
+       },
+       {
+        "key": "D",
+        "text": "It works better as a supplementary web feature."
+       },
+       {
+        "key": "E",
+        "text": "It should be positioned at the gallery entrance."
+       },
+       {
+        "key": "F",
+        "text": "It involves hardware that is prone to breaking down."
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Touchscreen listening booths",
+        "answer": "F",
+        "explain": "Elena warns that 'the exact same booth hardware breaks down constantly under heavy public use, and sourcing replacement parts takes weeks'."
+       },
+       {
+        "n": 28,
+        "q": "Wall-sized chronological timeline",
+        "answer": "E",
+        "explain": "Elena says it 'belongs right by the doorway as visitors step in' so visitors grasp the sequence of closures immediately."
+       },
+       {
+        "n": 29,
+        "q": "Animated shipping-route map",
+        "answer": "D",
+        "explain": "Putting it 'on the companion website as an optional feature for anyone who wants to zoom in from home makes much more sense'."
+       },
+       {
+        "n": 30,
+        "q": "Family-donated photographs",
+        "answer": "C",
+        "explain": "Uncredited newspaper clippings and identifiable relatives without consent lead 'straight into copyright and privacy trouble'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · From Portolan Charts to Digital Grids: The Science of Map Projections",
+    "context": "A university cartography lecture explaining the geometric challenges and modern uses of map projections.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning, everyone. Today we're examining one of the oldest mathematical dilemmas in geography: how to represent a three-dimensional curved planet on a flat rectangle of paper or glass. As the mathematician Carl Friedrich Gauss formally proved in the nineteenth century, it is geometrically impossible to flatten a sphere without stretching, tearing, or compressing part of its surface. In cartographic terms, every flat world map inevitably introduces some degree of distortion — sacrificing true area, shape, distance, or direction in order to keep another property accurate."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "To manage these trade-offs systematically, mapmakers imagine placing a translucent globe around a light source and projecting its outlines onto a developable surface — meaning a shape that can be unrolled smoothly without creasing. The three classical families use planes, cylinders, and cones. In a cylindrical projection, the imaginary sheet wraps sideways around the globe, touching it along one circle. Because the paper sits right against the surface there, scale and shape remain most faithful near the equator, while stretching increases steeply as you approach the poles."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "By contrast, a conic projection sets a paper cone over one hemisphere like a lampshade, touching the globe along a chosen standard parallel. Because errors stay tightly bounded along that narrow band, conic designs remain the preferred tool for mapping individual countries or continents spread across the middle latitudes — such as the United States, Europe, or Japan."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Perhaps the most famous — and most hotly debated — cylindrical design appeared in 1569, drawn by the Flemish cartographer Gerardus Mercator. Unlike modern classroom atlases, Mercator created his chart strictly as a navigational aid for deep-sea mariners. Its mathematical breakthrough was turning lines of constant compass bearings, known technically as rhumb lines, into straight segments. A captain could draw a ruler line between two harbours, read off a single angle, and steer smoothly across an ocean without constantly recalculating."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "However, preserving angles accurately came with a dramatic visual penalty at high latitudes. Because meridians stay parallel instead of converging at the poles, polar regions are magnified enormously. On a classic Mercator wall map, Greenland appears roughly equal in size to the entire continent of Africa, even though in reality Africa is nearly fourteen times larger."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "During the twentieth century, critics argued that this inflation distorted public perceptions of global importance, prompting renewed interest in equal-area alternatives. The Gall-Peters projection, popularised in the 1970s, reverses Mercator's priorities: it keeps relative area accurate across every latitude, so continents appear in their true proportional size — though the trade-off is an elongated, visibly stretched silhouette near the tropics."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Rather than choosing exclusively between accurate shape or accurate size, Arthur Robinson took a pragmatic middle route in 1963. Instead of relying on strict geometric formulae, he fine-tuned curved meridians and spaced parallels by eye so the world looked balanced and readable. Because it deliberately accepts minor errors in every property to minimise jarring extremes, Robinson's design is known as a compromise projection — and it became the world-map standard for National Geographic for a decade."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "It is also worth noting that distortion isn't purely mathematical; orientation carries psychological weight as well. There is no physical law in astronomy dictating that north must sit at the top of a sheet, or that Europe belongs at the horizontal centre. Placing north upward became standard mainly through European print dominance — it is purely a cultural convention, which is why south-up maps frequently feel disorienting on first sight."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Interestingly, the digital revolution temporarily revived Mercator's mathematics. Major online mapping platforms adopted a modified variant called Web Mercator for street-level navigation. The reason is computational convenience: keeping streets meeting at genuine right angles simplifies the geometry of stitching millions of square tiles together seamlessly as a user pans or zooms across a screen."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Still, when you zoom all the way out, those apps now transition automatically into a three-dimensional virtual globe to prevent misleading polar scale. In our final seminar next week, we'll examine how high-resolution satellite imagery is combined with ground surveys to update those digital globes in near real time. Thank you."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The Science of Map Projections",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Basic problem: flattening a sphere inevitably produces some ________.",
+        "answer": [
+         "distortion"
+        ],
+        "explain": "The lecturer states that 'every flat world map inevitably introduces some degree of distortion'."
+       },
+       {
+        "n": 32,
+        "q": "Cylindrical projections are most accurate close to the ________.",
+        "answer": [
+         "equator"
+        ],
+        "explain": "In cylindrical projections, 'scale and shape remain most faithful near the equator'."
+       },
+       {
+        "n": 33,
+        "q": "Conic projections suit countries located at middle ________.",
+        "answer": [
+         "latitudes"
+        ],
+        "explain": "They are preferred for mapping regions 'spread across the middle latitudes — such as the United States, Europe, or Japan'."
+       },
+       {
+        "n": 34,
+        "q": "Mercator (1569): converted constant compass ________ into straight lines for sailors.",
+        "answer": [
+         "bearings"
+        ],
+        "explain": "Mercator's breakthrough was 'turning lines of constant compass bearings, known technically as rhumb lines, into straight segments'."
+       },
+       {
+        "n": 35,
+        "q": "Polar magnification made ________ look comparable in size to Africa.",
+        "answer": [
+         "Greenland"
+        ],
+        "explain": "'On a classic Mercator wall map, Greenland appears roughly equal in size to the entire continent of Africa'."
+       },
+       {
+        "n": 36,
+        "q": "Gall-Peters projection preserves relative ________ across the globe.",
+        "answer": [
+         "area"
+        ],
+        "explain": "Gall-Peters 'keeps relative area accurate across every latitude', though shapes look stretched near the tropics."
+       },
+       {
+        "n": 37,
+        "q": "Robinson's 1963 map is classed as a ________ projection, balancing minor errors.",
+        "answer": [
+         "compromise"
+        ],
+        "explain": "Accepting minor errors to avoid extremes, 'Robinson's design is known as a compromise projection'."
+       },
+       {
+        "n": 38,
+        "q": "Putting north at the top of a map is simply a cultural ________.",
+        "answer": [
+         "convention"
+        ],
+        "explain": "There is no astronomical rule; 'it is purely a cultural convention'."
+       },
+       {
+        "n": 39,
+        "q": "Online maps keep right angles to simplify combining square ________.",
+        "answer": [
+         "tiles"
+        ],
+        "explain": "Right angles simplify 'the geometry of stitching millions of square tiles together seamlessly'."
+       },
+       {
+        "n": 40,
+        "q": "Next seminar topic: combining ground surveys with ________ imagery.",
+        "answer": [
+         "satellite"
+        ],
+        "explain": "The lecturer concludes: 'we'll examine how high-resolution satellite imagery is combined with ground surveys'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

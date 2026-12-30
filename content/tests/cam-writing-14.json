@@ -1,0 +1,52 @@
+{
+ "id": "cam-writing-14",
+ "exam": "cambridge",
+ "title": "C1 Advanced Writing Test 14",
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a seminar on ways in which governments could improve access to healthcare in rural areas. You have made the notes below.\n\n**Ways governments could improve rural healthcare:**\n- investing in telemedicine and online consultations\n- offering financial incentives to medical staff\n- expanding mobile clinics and outreach services\n\n*Some opinions expressed in the seminar:* 'Video appointments save long journeys, but unreliable internet excludes elderly patients.' 'Higher pay brings doctors in, yet many leave once their contracts finish.' 'Mobile vans handle routine check-ups well, though they cannot deal with serious emergencies.'\n\nWrite an essay discussing **two** of the approaches in your notes. You should **explain which approach you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: outline why rural communities struggle to access healthcare and name the two government approaches you will examine.",
+      "vi": "Mở bài: nêu khái quát lý do các cộng đồng nông thôn gặp khó khăn khi tiếp cận dịch vụ y tế và chỉ ra hai giải pháp của chính phủ mà bạn sẽ phân tích."
+     },
+     {
+      "en": "Approach 1 (telemedicine): convenience for routine care and chronic illnesses + the drawback of poor broadband and the need for in-person exams.",
+      "vi": "Giải pháp 1 (y tế từ xa): sự tiện lợi cho khám định kỳ và bệnh mạn tính + hạn chế về đường truyền internet kém ổn định và nhu cầu thăm khám trực tiếp."
+     },
+     {
+      "en": "Approach 2 (financial incentives): draws qualified staff to underserved areas + the challenge of retaining them after contracts expire.",
+      "vi": "Giải pháp 2 (ưu đãi tài chính): thu hút nhân lực có chuyên môn về vùng thiếu bác sĩ + thách thức giữ chân họ sau khi hết hợp đồng."
+     },
+     {
+      "en": "Conclusion: select financial incentives as the more effective long-term option and explain how pay must be paired with better working conditions.",
+      "vi": "Kết luận: chọn ưu đãi tài chính là giải pháp dài hạn hiệu quả hơn và giải thích vì sao thu nhập cần đi kèm với điều kiện làm việc tốt hơn."
+     }
+    ],
+    "modelBand": "C1 — clear pass (Content 5, CA 5, Organisation 5, Language 4–5)",
+    "model": "Residents of rural communities frequently face far longer journeys to reach hospitals and specialists than people living in cities. While there is no single remedy for this disparity, governments commonly debate two options: expanding telemedicine and offering financial incentives to attract medical staff.\n\nDigital consultations undoubtedly offer significant convenience. For patients managing chronic illnesses or seeking routine advice, speaking to a doctor online eliminates costly travel and reduces waiting times. Nevertheless, technology cannot serve every resident equally. Elderly people or low-income households without dependable broadband may struggle to use video platforms, meaning that an over-reliance on virtual care risks widening existing inequalities. Moreover, many conditions still require hands-on physical examinations.\n\nBy contrast, financial incentives aim to place qualified professionals directly within underserved regions. Bonuses, housing allowances and student-loan forgiveness can persuade newly trained doctors and nurses to relocate to country towns. Critics argue, however, that money alone rarely secures permanent commitment; once temporary contracts expire, practitioners frequently return to urban centres where career prospects and facilities appear stronger. Recruiting staff is therefore only half the battle, since retaining them depends heavily on daily working conditions.\n\nOn balance, I believe that financial incentives represent the more effective long-term strategy. Although online consultations provide valuable support for minor issues, they cannot substitute for accessible in-person treatment during emergencies or complex diagnoses. To ensure lasting impact, governments should combine competitive pay with improved local infrastructure and ongoing professional development, turning rural placements into genuinely appealing careers.",
+    "notes": {
+     "en": "Discusses exactly two approaches and states a clear preference; paraphrases two seminar opinions naturally; strong cohesion (*nevertheless, moreover, by contrast, on balance*); precise healthcare and policy vocabulary (*chronic illnesses, underserved regions, student-loan forgiveness, complex diagnoses*); about 243 words.",
+     "vi": "Bàn đúng hai giải pháp và nêu rõ lựa chọn; diễn đạt lại tự nhiên hai ý kiến từ buổi hội thảo; liên kết mạch lạc (*nevertheless, moreover, by contrast, on balance*); từ vựng y tế và chính sách chính xác (*chronic illnesses, underserved regions, student-loan forgiveness, complex diagnoses*); khoảng 243 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Letter (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "A national radio station has invited listeners to nominate an individual from their area for its annual **Community Contribution Award**, which recognises people who improve local life without seeking publicity. Write a **letter** to the programme producer nominating someone you know about, explaining what they have done for the neighbourhood, describing the personal qualities that make them deserve recognition, and suggesting how the prize money could help support their work. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — clear pass (Content 5, CA 5, Organisation 5, Language 5)",
+    "model": "Dear Sir or Madam,\n\nI am writing to nominate Nora Halstead for this year’s Community Contribution Award in recognition of the quiet, indispensable support she has provided to residents in Westbridge over the past five years.\n\nEvery Thursday afternoon, Nora, a former local-government administrator, sets up a free advice table in our neighbourhood hall. She helps elderly pensioners, newly arrived families and anyone overwhelmed by paperwork make sense of tenancy agreements, utility bills, benefit claims and official letters. When an issue proves complicated, she drafts polite follow-up emails or supports anxious residents during phone calls with service providers. Word spreads mainly through a handwritten notice, yet dozens rely on her each month.\n\nWhat makes Nora truly deserving is not simply her administrative expertise, but the patience and dignity with which she treats everyone. She listens without judgement, explains unfamiliar rules in plain language and remembers small personal details that put nervous visitors at ease. Despite spending countless hours preparing notes at home, she firmly refuses any payment or public praise.\n\nShould Nora receive the award, the prize money would make an immediate practical difference. Funding could cover a reliable laptop, a portable printer and locked filing cabinets, allowing her to work more efficiently and store confidential copies securely. It would also enable her to print clear, multilingual information leaflets so that even more residents know help is available.\n\nI sincerely hope you will consider Nora Halstead for this honour. Few people contribute so consistently without asking for anything in return.\n\nYours faithfully,\n\nClaire Morgan",
+    "notes": {
+     "en": "Appropriate formal letter conventions (*Dear Sir or Madam … Yours faithfully*); addresses all three required points clearly (community impact, personal qualities, use of prize money); showcases C1 structures including a cleft sentence (*What makes Nora truly deserving is…*) and an inverted conditional (*Should Nora receive the award…*); natural collocations (*indispensable support, make sense of, put nervous visitors at ease*); about 254 words.",
+     "vi": "Tuân thủ đúng quy ước thư trang trọng (*Dear Sir or Madam … Yours faithfully*); đáp ứng đầy đủ ba yêu cầu nội dung (đóng góp cho cộng đồng, phẩm chất cá nhân, cách sử dụng tiền thưởng); thể hiện cấu trúc ngữ pháp C1 như câu chẻ (*What makes Nora truly deserving is…*) và câu điều kiện đảo ngữ (*Should Nora receive the award…*); cụm từ tự nhiên (*indispensable support, make sense of, put nervous visitors at ease*); khoảng 254 từ."
+    }
+   }
+  ]
+ }
+}
