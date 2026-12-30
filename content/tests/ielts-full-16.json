@@ -1,0 +1,1454 @@
+{
+ "id": "ielts-full-16",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 16",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Meadowbank Sailing School Enquiry",
+    "context": "A man phones a sailing school to book a beginner course.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good morning, Meadowbank Sailing School. How can I help you?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Hello. I'm interested in booking one of your beginner courses this spring. Could I ask a few questions and put my name down?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Of course. Let me open a booking form. Could I take your full name first?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Yes, it's Daniel Hargrave."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Sure. H, A, R, G, R, A, V, E. Hargrave."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thank you, Mr Hargrave. And what's your home address?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "It's 18 Bramley Avenue. That's B, R, A, M, L, E, Y. Bramley."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Lovely. And the best mobile number to reach you on in case of weather changes?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "It's 07748 219360."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Got that: 07748 219360. Now, which beginner course did you have in mind?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Well, my friend recommended your kayak taster weekend, though I've heard it's popular."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "It is — I'm afraid the kayak sessions are all booked up until July. Our dinghy sailing course still has spaces, though."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Actually, dinghy sailing sounds even better. I'd love to learn the basics of handling a sail."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Great. The beginner dinghy course runs on either Saturday or Sunday. Sunday is full at the moment, so would Saturday work for you?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Saturday is ideal, thanks."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Let's check the dates. We have a block starting on the sixteenth of May and another in June."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "May suits me well. I'm moving house in April, so I'll be completely settled by the sixteenth of May."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Perfect. Now, regarding the fee: the standard charge for the two-day course is £165, but because you're booking more than two weeks in advance, you qualify for the early-bird price of £145."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Oh, £145 is very fair. Do I need to bring any special gear?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "We lend you a wetsuit, buoyancy aid and helmet, so don't worry about those. The one thing we ask every student to bring is a waterproof jacket, because the wind off the lake can get chilly."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "No problem, I have a good one. What about lunch?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Normally people use the main lakeside restaurant, but it's closed for repainting this month. You can bring a packed lunch, or buy sandwiches and hot drinks from the kiosk by the boathouse."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Good to know. And where should I go when I arrive on Saturday morning?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Don't wait at the main car park gate — the instructors gather everyone on the grass beside the west jetty at nine o'clock sharp."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "The west jetty at nine. Thanks very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Meadowbank Sailing School — Course Booking Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Daniel ________",
+        "answer": [
+         "Hargrave"
+        ],
+        "explain": "The caller spells his surname letter by letter: H-A-R-G-R-A-V-E."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Avenue",
+        "answer": [
+         "Bramley"
+        ],
+        "explain": "The street name is spelled out: B-R-A-M-L-E-Y."
+       },
+       {
+        "n": 3,
+        "q": "Mobile number: ________",
+        "answer": [
+         "07748 219360"
+        ],
+        "explain": "Daniel gives his mobile number as 07748 219360 and the receptionist repeats it."
+       },
+       {
+        "n": 4,
+        "q": "Course chosen: ________ sailing (beginners)",
+        "answer": [
+         "dinghy"
+        ],
+        "explain": "The kayak taster weekend is fully booked until July, so Daniel chooses dinghy sailing."
+       },
+       {
+        "n": 5,
+        "q": "Preferred day: ________",
+        "answer": [
+         "Saturday"
+        ],
+        "explain": "Sunday is full, so he books Saturday."
+       },
+       {
+        "n": 6,
+        "q": "Start date: 16th ________",
+        "answer": [
+         "May"
+        ],
+        "explain": "The block starts on the sixteenth of May. April is when he is moving house (distractor)."
+       },
+       {
+        "n": 7,
+        "q": "Fee (early-bird rate): £________",
+        "answer": [
+         "145"
+        ],
+        "explain": "The standard fee is £165, but booking early brings it down to £145."
+       },
+       {
+        "n": 8,
+        "q": "Must bring: a ________",
+        "answer": [
+         "waterproof jacket"
+        ],
+        "explain": "Wetsuit, buoyancy aid and helmet are lent by the school; students must bring a waterproof jacket."
+       },
+       {
+        "n": 9,
+        "q": "Food available at: the ________",
+        "answer": [
+         "kiosk"
+        ],
+        "explain": "The main restaurant is closed for repainting, so food can be bought from the kiosk."
+       },
+       {
+        "n": 10,
+        "q": "Meeting point (9.00 am): beside the ________",
+        "answer": [
+         "west jetty"
+        ],
+        "explain": "Instructors meet students beside the west jetty, not at the main car park gate."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Cedarville Botanical Garden Open Day",
+    "context": "A garden coordinator welcomes visitors to the annual open day at Cedarville Botanical Garden.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good morning everyone, and welcome to the annual open day at Cedarville Botanical Garden. Before you start exploring, let me share a few facts about the site and explain what is happening today."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Visitors are often surprised to learn about our history. People guess this sloping valley used to be a deer park, or perhaps a commercial plant nursery. In fact, throughout the 1920s it was a thriving apple orchard, and you can still spot several of the original fruit trees along the eastern boundary."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Now, a word about entry. Normally our tickets must be booked online in advance, and only children under twelve enter free. Today, however, we want as many local families as possible to enjoy the grounds, so there is no fixed entry fee — instead, we simply ask for a voluntary donation in the wooden boxes at the gate."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "If you have brought a picnic, please head to the open lawn beside the lily pond. There are no rubbish bins out there, so do take your litter home with you rather than leaving it beside the benches. And feel free to stroll along the woodland trails — they are open all day for quiet walks."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "One quick update on the schedule. A few people arrived at half past ten asking for the guided herb walk, but ten-thirty is actually the children's seed-planting workshop. The guided herb walk begins at eleven-fifteen, and our beekeeping talk follows at two o'clock in the afternoon."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Let me also point out where the special open-day attractions are located on your map. Inside the Glasshouse Pavilion, you'll find a temporary photo exhibition showing how the garden has changed over the past fifty years. Just outside in the South Courtyard, a mobile van is serving locally roasted coffee and pastries all morning."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "If your roses or vegetables are being eaten by slugs or aphids, stop by the Old Tool Shed, where our senior gardener is offering free advice on garden pests. We had hoped to host pottery demonstrations near the shed as well, but the potter unfortunately had to cancel this year. Down on the Willow Lawn, a local trio will be playing live acoustic music from midday."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "By the Clock Tower Gate, our volunteers are running a second-hand book stall — all proceeds go towards restoring our heritage greenhouses. Finally, head up to the Kitchen Terrace if you'd like to pick up free herb cuttings to grow on your own windowsill. Oh, and if you were looking for children's face painting, that has been moved indoors to the town hall across the road due to the breeze. Enjoy your day!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "In the 1920s, the garden site was",
+        "options": [
+         "a deer park.",
+         "an apple orchard.",
+         "a plant nursery."
+        ],
+        "answer": "B",
+        "explain": "The speaker says 'throughout the 1920s it was a thriving apple orchard'. A deer park and plant nursery are common wrong guesses."
+       },
+       {
+        "n": 12,
+        "q": "What does the speaker say about entrance today?",
+        "options": [
+         "Tickets must be booked online.",
+         "Only children under twelve enter free.",
+         "Visitors are asked for a donation instead of a fee."
+        ],
+        "answer": "C",
+        "explain": "'there is no fixed entry fee — instead, we simply ask for a voluntary donation'. The other two options describe normal days."
+       },
+       {
+        "n": 13,
+        "q": "Visitors who have brought a picnic should",
+        "options": [
+         "use the open lawn beside the pond.",
+         "leave their litter next to the benches.",
+         "avoid walking into the woodland area."
+        ],
+        "answer": "A",
+        "explain": "Picnics should be eaten on 'the open lawn beside the lily pond', and visitors are asked to take litter home."
+       },
+       {
+        "n": 14,
+        "q": "The guided herb walk starts at",
+        "options": [
+         "10.30 am.",
+         "11.15 am.",
+         "2.00 pm."
+        ],
+        "answer": "B",
+        "explain": "'The guided herb walk begins at eleven-fifteen.' 10.30 is the seed-planting workshop and 2.00 pm is the beekeeping talk."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What special attraction is located at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "live acoustic music"
+       },
+       {
+        "key": "B",
+        "text": "pottery demonstrations"
+       },
+       {
+        "key": "C",
+        "text": "a temporary photo exhibition"
+       },
+       {
+        "key": "D",
+        "text": "free herb cuttings"
+       },
+       {
+        "key": "E",
+        "text": "children's face painting"
+       },
+       {
+        "key": "F",
+        "text": "locally roasted coffee"
+       },
+       {
+        "key": "G",
+        "text": "a second-hand book stall"
+       },
+       {
+        "key": "H",
+        "text": "advice on garden pests"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Glasshouse Pavilion",
+        "answer": "C",
+        "explain": "The speaker says 'Inside the Glasshouse Pavilion, you'll find a temporary photo exhibition'."
+       },
+       {
+        "n": 16,
+        "q": "South Courtyard",
+        "answer": "F",
+        "explain": "'In the South Courtyard, a mobile van is serving locally roasted coffee'."
+       },
+       {
+        "n": 17,
+        "q": "Old Tool Shed",
+        "answer": "H",
+        "explain": "The senior gardener is at the Old Tool Shed 'offering free advice on garden pests'. Pottery was cancelled."
+       },
+       {
+        "n": 18,
+        "q": "Willow Lawn",
+        "answer": "A",
+        "explain": "'Down on the Willow Lawn, a local trio will be playing live acoustic music'."
+       },
+       {
+        "n": 19,
+        "q": "Clock Tower Gate",
+        "answer": "G",
+        "explain": "'By the Clock Tower Gate, our volunteers are running a second-hand book stall'."
+       },
+       {
+        "n": 20,
+        "q": "Kitchen Terrace",
+        "answer": "D",
+        "explain": "'head up to the Kitchen Terrace if you'd like to pick up free herb cuttings'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Commuter Cycling Survey",
+    "context": "Two urban studies students, Hannah and Ben, discuss their commuter cycling survey with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Hannah, Ben. I've read your draft findings on morning commuter cycling. What stood out to you most in the data?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Well, a lot of things confirmed what we expected. Rain put off most occasional riders, very few offices had showers, and bike thefts clustered around the main train stations — no shocks there."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "What genuinely surprised us, though, was motivation. We assumed people cycled mainly to save money on bus fares, but nearly two-thirds said they did it because it was faster than sitting in traffic."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "And the age breakdown was a real eye-opener too. Everyone pictures commuters as twenty-somethings, yet riders over fifty turned out to be the most consistent daily cyclists in our sample."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Interesting. Remind me why you counted cyclists on those three particular streets."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "The city council didn't pick them, and we couldn't use an older study because the road layout changed. We chose them deliberately to compare streets with protected cycle lanes against one without any lane at all."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good rationale. How did the roadside interviews go?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Harder than I thought! My recording app worked fine and nobody seemed annoyed by the questions themselves, but cyclists were almost always rushing to work and rarely wanted to stop in the morning."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Yes, intercept surveys during rush hour are tricky. Before you submit the final report, I'd suggest strengthening the context by requesting official traffic volume figures from the council. Counting evening riders or interviewing bus drivers would be interesting for a dissertation, but you don't have time before Friday's deadline."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "That makes sense. So Ben's going to write the executive summary and tidy up the reference list, and I've agreed to redesign the bar charts so the differences between streets jump out clearly."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good division of labour. Let's quickly run through the slides for next week's seminar. On your background slide, people who don't live on the north side won't know those streets, so include a map."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Easy to add. What about the methodology slide?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "You skipped over how you selected which mornings to stand out there. Be sure to explain the sampling method briefly. As for the results slide, there's far too much writing — use fewer bullet points so the audience listens to you instead of reading."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "And the conclusion slide?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "At the moment it just repeats the averages. Finish with a clear recommendation that the council could actually act on. Your short video clip works well, by the way, and your speaking pace in rehearsal was fine — keep that up."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO findings about morning commuters surprised the students?",
+        "options": [
+         "Many cycled to save time rather than money.",
+         "Rain stopped most occasional cyclists.",
+         "Few workplaces provided shower facilities.",
+         "Riders over fifty were the most frequent daily cyclists.",
+         "Most bike thefts happened near train stations."
+        ],
+        "answer": [
+         "A",
+         "D"
+        ],
+        "explain": "Ben says he was surprised riders did it 'because it was faster than sitting in traffic' (A), and Hannah calls it an 'eye-opener' that 'riders over fifty turned out to be the most consistent daily cyclists' (D)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students choose those three streets?",
+        "options": [
+         "The city council asked them to study them.",
+         "An earlier survey had used the same streets.",
+         "They wanted to compare roads with and without cycle lanes."
+        ],
+        "answer": "C",
+        "explain": "Ben states they chose them 'to compare streets with protected cycle lanes against one without any lane at all'."
+       },
+       {
+        "n": 24,
+        "q": "What difficulty did Ben face during the roadside interviews?",
+        "options": [
+         "Cyclists rarely wanted to stop in the morning.",
+         "His recording app kept shutting down.",
+         "Riders felt the questions were too personal."
+        ],
+        "answer": "A",
+        "explain": "The app worked fine and the questions did not annoy people, 'but cyclists were almost always rushing to work and rarely wanted to stop'."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel suggest adding before Friday's deadline?",
+        "options": [
+         "traffic counts during the evening rush hour",
+         "official traffic volume figures from the council",
+         "short interviews with local bus drivers"
+        ],
+        "answer": "B",
+        "explain": "Dr Patel recommends 'requesting official traffic volume figures from the council' and says the other two ideas would take too long."
+       },
+       {
+        "n": 26,
+        "q": "What task has Hannah agreed to handle next?",
+        "options": [
+         "redesigning the bar charts",
+         "writing the executive summary",
+         "checking the reference list"
+        ],
+        "answer": "A",
+        "explain": "Ben will write the executive summary and tidy the reference list; Hannah says 'I've agreed to redesign the bar charts'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Patel advise the students to do for each slide? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "use fewer bullet points"
+       },
+       {
+        "key": "B",
+        "text": "include a map"
+       },
+       {
+        "key": "C",
+        "text": "remove the video clip"
+       },
+       {
+        "key": "D",
+        "text": "speak more slowly"
+       },
+       {
+        "key": "E",
+        "text": "explain the sampling method"
+       },
+       {
+        "key": "F",
+        "text": "finish with a clear recommendation"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Background slide",
+        "answer": "B",
+        "explain": "Dr Patel advises them to 'include a map' so listeners can locate the streets."
+       },
+       {
+        "n": 28,
+        "q": "Methodology slide",
+        "answer": "E",
+        "explain": "She tells them to 'explain the sampling method briefly'."
+       },
+       {
+        "n": 29,
+        "q": "Results slide",
+        "answer": "A",
+        "explain": "There is too much text, so she says 'use fewer bullet points'."
+       },
+       {
+        "n": 30,
+        "q": "Conclusion slide",
+        "answer": "F",
+        "explain": "She says 'Finish with a clear recommendation that the council could actually act on'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The History and Uses of Activated Charcoal",
+    "context": "A lecturer gives an overview of how activated charcoal is produced and where it is used.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Today we're going to look at a remarkably versatile material that most of us have encountered without even noticing: activated charcoal. People have used ordinary charred wood to clean water and treat stomach complaints for thousands of years, from ancient Egyptian physicians to sailors storing drinking water in burnt barrels."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Let's start with what makes activated charcoal different from normal barbecue charcoal. Ordinary charcoal is made by heating wood or plant matter to very high temperatures in the absence of oxygen, so it chars instead of turning to ash. To activate it, manufacturers process it a second time, which blasts open millions of tiny pores inside the carbon structure."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Those microscopic openings give the material an astonishingly large internal surface area. Just one single gram of activated charcoal can have a surface area equal to several tennis courts. Because of that vast area, molecules of gases and dissolved chemicals stick firmly to the outside of the carbon. Scientists call this mechanism adsorption — with a 'd' — rather than absorption, because the trapped substances cling to the exterior rather than soaking inside."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "This property explains its wide range of uses. In medicine, emergency doctors still give liquid suspensions of activated charcoal to patients who have swallowed certain poisons or accidental overdoses, preventing the toxins from entering the bloodstream. In industry and the home, air purifiers rely on charcoal filters to capture unpleasant odours from cooking, paint fumes and pets."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Perhaps the most familiar application is in drinking water jugs and kitchen taps. Household filters routinely use granular activated charcoal to strip out chlorine and improve both taste and smell."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Finally, let's look briefly at modern manufacturing and sustainability. Wood is still used, but today producers often turn agricultural waste such as coconut shells into high-grade charcoal. The raw material is usually activated physically using high-temperature steam, which avoids harsh chemical residues. One practical limit to keep in mind is that activated charcoal eventually fills up and stops trapping molecules. Because it then holds concentrated pollutants, careful disposal is required once it is spent, rather than simply pouring it into a garden or waterway."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Activated charcoal",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Ordinary charcoal: made by heating plant matter without ________.",
+        "answer": [
+         "oxygen"
+        ],
+        "explain": "'heated... in the absence of oxygen, so it chars instead of turning to ash'."
+       },
+       {
+        "n": 32,
+        "q": "Activation opens millions of microscopic ________.",
+        "answer": [
+         "pores"
+        ],
+        "explain": "'blasts open millions of tiny pores inside the carbon structure'."
+       },
+       {
+        "n": 33,
+        "q": "This creates a huge internal ________ area.",
+        "answer": [
+         "surface"
+        ],
+        "explain": "'an astonishingly large internal surface area'."
+       },
+       {
+        "n": 34,
+        "q": "Chemicals stick to the outside via a process called ________.",
+        "answer": [
+         "adsorption"
+        ],
+        "explain": "'Scientists call this mechanism adsorption — with a d'."
+       },
+       {
+        "n": 35,
+        "q": "Used in ________ to treat certain types of poisoning.",
+        "answer": [
+         "medicine"
+        ],
+        "explain": "'In medicine, emergency doctors still give liquid suspensions of activated charcoal'."
+       },
+       {
+        "n": 36,
+        "q": "Air filters capture unpleasant ________.",
+        "answer": [
+         "odours"
+        ],
+        "explain": "'to capture unpleasant odours from cooking, paint fumes and pets'."
+       },
+       {
+        "n": 37,
+        "q": "Household water filters remove ________ to improve taste.",
+        "answer": [
+         "chlorine"
+        ],
+        "explain": "'strip out chlorine and improve both taste and smell'."
+       },
+       {
+        "n": 38,
+        "q": "Raw material: modern factories often use ________ shells.",
+        "answer": [
+         "coconut"
+        ],
+        "explain": "'producers often turn agricultural waste such as coconut shells into high-grade charcoal'."
+       },
+       {
+        "n": 39,
+        "q": "Physical activation commonly relies on hot ________.",
+        "answer": [
+         "steam"
+        ],
+        "explain": "'activated physically using high-temperature steam'."
+       },
+       {
+        "n": 40,
+        "q": "Because used charcoal holds pollutants, careful ________ is necessary.",
+        "answer": [
+         "disposal"
+        ],
+        "explain": "'careful disposal is required once it is spent'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Birkenhead Park: The World's First Public Park",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Today almost every large town has a public park where residents can walk, exercise or sit on the grass without paying a penny. It is easy to assume that such spaces have always existed. In reality, before the mid-nineteenth century, landscaped parks in Britain were almost exclusively private estates belonging to wealthy landowners or the royal family. Ordinary industrial workers, crowded into smoky streets with no gardens, had very few green places to spend their limited free time."
+     },
+     {
+      "label": "",
+      "text": "That changed in 1847 with the opening of Birkenhead Park, just across the River Mersey from Liverpool. Built at a cost of around £120,000, it is widely recognised as the first publicly funded park designed specifically for the use of every citizen. Local authorities bought 226 acres of marshy, flat land and commissioned Joseph Paxton, a celebrated gardener and greenhouse designer, to transform it. Paxton and his colleague Edward Kemp set aside roughly half the land for elegant housing plots around the edges. The sale of these plots helped recover the cost of constructing the park itself — an innovative financial idea copied in later urban projects."
+     },
+     {
+      "label": "",
+      "text": "Paxton's design aimed to bring the feeling of the English countryside into an industrial town. Rather than laying out straight, formal avenues, he excavated two curving lakes and used the dug-out earth to shape gentle rolling hills. Winding footpaths separated pedestrians from the outer carriage road, while bridges, lodges and ornamental gateways gave visitors a sense of surprise around every corner. The park even offered dedicated spaces for football and cricket, making it an early centre for organised public sport as well as quiet walking."
+     },
+     {
+      "label": "",
+      "text": "Just three years after it opened, Birkenhead Park caught the attention of an American visitor named Frederick Law Olmsted. Olmsted was astonished that factory workers and shopkeepers could share the same scenic landscape as the town's wealthiest families. He later praised the park in his travel writing as a triumph of democratic planning. When Olmsted and Calvert Vaux went on to design New York's Central Park in the late 1850s, they borrowed heavily from Birkenhead's curving paths, sunken roads and open meadows."
+     },
+     {
+      "label": "",
+      "text": "Over the twentieth century, tight municipal budgets meant that parts of Birkenhead Park gradually fell into disrepair. Paths cracked, Victorian boathouses decayed and the lakes silted up. In the early 2000s, however, a major restoration project funded by heritage grants and the local council repaired the historic bridges, replanted thousands of shrubs and cleared the waterways. Today the park welcomes roughly two million visits a year, standing as a living reminder of the radical idea that fresh air and beauty belong to everyone."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Before 1850, most landscaped parks in Britain were open to the general public.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 says they 'were almost exclusively private estates belonging to wealthy landowners or the royal family'."
+       },
+       {
+        "n": 2,
+        "q": "Birkenhead Park is located on the opposite side of the River Mersey from Liverpool.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'just across the River Mersey from Liverpool'."
+       },
+       {
+        "n": 3,
+        "q": "Joseph Paxton had previously designed parks in France and Germany.",
+        "answer": "NOT GIVEN",
+        "explain": "He is called 'a celebrated gardener and greenhouse designer', with no mention of working abroad."
+       },
+       {
+        "n": 4,
+        "q": "Money from selling edge plots for houses helped pay for Birkenhead Park.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'The sale of these plots helped recover the cost of constructing the park itself'."
+       },
+       {
+        "n": 5,
+        "q": "Paxton designed the park around straight, formal avenues.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'Rather than laying out straight, formal avenues, he excavated two curving lakes'."
+       },
+       {
+        "n": 6,
+        "q": "Visitors could play team sports inside the park from its early days.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: 'offered dedicated spaces for football and cricket, making it an early centre for organised public sport'."
+       },
+       {
+        "n": 7,
+        "q": "Central Park in New York cost more to construct than Birkenhead Park.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage gives the cost of Birkenhead Park (£120,000), never the cost of Central Park."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "The land purchased for the park was originally flat and ________.",
+        "answer": [
+         "marshy"
+        ],
+        "explain": "Paragraph 2: '226 acres of marshy, flat land'."
+       },
+       {
+        "n": 9,
+        "q": "Earth removed to create the lakes was piled up to form ________.",
+        "answer": [
+         "rolling hills"
+        ],
+        "explain": "Paragraph 3: 'used the dug-out earth to shape gentle rolling hills'."
+       },
+       {
+        "n": 10,
+        "q": "Walkers were kept separate from the outer ________ by curving paths.",
+        "answer": [
+         "carriage road"
+        ],
+        "explain": "Paragraph 3: 'separated pedestrians from the outer carriage road'."
+       },
+       {
+        "n": 11,
+        "q": "Olmsted admired the park as a triumph of ________.",
+        "answer": [
+         "democratic planning"
+        ],
+        "explain": "Paragraph 4: 'praised the park in his travel writing as a triumph of democratic planning'."
+       },
+       {
+        "n": 12,
+        "q": "During the twentieth century, tight ________ caused the park to deteriorate.",
+        "answer": [
+         "municipal budgets"
+        ],
+        "explain": "Paragraph 5: 'tight municipal budgets meant that parts of Birkenhead Park gradually fell into disrepair'."
+       },
+       {
+        "n": 13,
+        "q": "Funding for the recent restoration came from the council and ________.",
+        "answer": [
+         "heritage grants"
+        ],
+        "explain": "Paragraph 5: 'funded by heritage grants and the local council'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Timber Towers: Building High-Rises with Wood",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For more than a century, the recipe for a tall building has stayed remarkably constant: pour reinforced concrete, raise a skeleton of steel beams, and hang glass around the outside. This formula enabled cities to soar skyward, yet it carries a heavy environmental bill. Producing cement and steel requires extreme heat and releases vast amounts of carbon dioxide — together, the two materials account for a substantial share of global industrial emissions."
+     },
+     {
+      "label": "B",
+      "text": "Now, a growing number of architects and engineers are turning back to one of humanity's oldest building materials: wood. Obviously, ordinary planks cannot hold up an eighteen-storey apartment block. The breakthrough lies in 'engineered' or 'mass' timber, especially cross-laminated timber (CLT). To make CLT, thin boards of softwood are stacked in alternating perpendicular layers and glued together under pressure. The resulting panels are remarkably stiff, stable and lightweight, able to rival concrete in structural strength."
+     },
+     {
+      "label": "C",
+      "text": "The climate argument for mass timber is compelling. As trees grow, they absorb carbon dioxide from the atmosphere and lock it inside their wood. When that timber is harvested from certified, replanted forests and used in a building, the carbon stays stored for decades — turning tall structures into what some designers call 'carbon banks'. Replacing a concrete frame with wood both prevents manufacturing emissions and keeps existing carbon out of the sky."
+     },
+     {
+      "label": "D",
+      "text": "Timber also changes what happens on the construction site. CLT panels and beams are cut precisely in factories according to digital models and delivered numbered like pieces of giant furniture. Instead of waiting weeks for wet concrete to cure, small crews can bolt prefabricated sections together with cranes. Recent projects in Norway and Canada have gone up markedly faster and with far less noise and dust than comparable concrete towers — a welcome relief for nearby residents."
+     },
+     {
+      "label": "E",
+      "text": "Whenever tall wooden buildings are proposed, the first objection is fire. Critics understandably picture dry logs burning rapidly. Fire engineers point out, however, that thick mass timber behaves very differently from thin boards. Under intense heat, the outer surface chars slowly, forming a dark protective layer that insulates the solid core beneath and delays collapse. Laboratory tests have confirmed that heavy CLT walls can meet strict multi-hour fire-resistance standards, often more predictably than unprotected steel."
+     },
+     {
+      "label": "F",
+      "text": "Challenges still stand in the way of a timber skyline. Building codes in many countries cap the height of wooden structures, updating only slowly as new test data arrive. Moisture is another practical headache: if panels get repeatedly soaked during rainy construction months, they can swell or develop mould, so careful weatherproofing is vital. Finally, foresters warn that a sudden global boom in timber towers must be matched by responsible replanting; otherwise, a green ambition could end up damaging the very forests it relies on."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "The environmental cost of conventional high-rises"
+       },
+       {
+        "key": "ii",
+        "text": "How wood is engineered for strength"
+       },
+       {
+        "key": "iii",
+        "text": "Keeping carbon locked inside cities"
+       },
+       {
+        "key": "iv",
+        "text": "Quieter, quicker assembly on site"
+       },
+       {
+        "key": "v",
+        "text": "Why heavy timber resists burning"
+       },
+       {
+        "key": "vi",
+        "text": "Obstacles still facing wooden skyscrapers"
+       },
+       {
+        "key": "vii",
+        "text": "Comparing timber prices in Europe and Asia"
+       },
+       {
+        "key": "viii",
+        "text": "Why glass facades are losing popularity"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A outlines the steel-and-concrete formula and its 'heavy environmental bill'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B explains cross-laminated timber (CLT) and why gluing alternating layers makes it strong."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C describes trees absorbing CO2 and timber towers acting as 'carbon banks'."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D covers factory prefabrication, faster assembly, and less noise and dust."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E explains how charring insulates the core and helps mass timber meet fire standards."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F lists remaining hurdles: building codes, moisture risks and sustainable forestry."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What makes cross-laminated timber stronger than ordinary planks?",
+        "options": [
+         "It is coated in liquid steel.",
+         "It is baked in industrial ovens.",
+         "Alternating layers of boards are glued under pressure.",
+         "Only tropical hardwoods are used."
+        ],
+        "answer": "C",
+        "explain": "Paragraph B: 'thin boards of softwood are stacked in alternating perpendicular layers and glued together under pressure'."
+       },
+       {
+        "n": 21,
+        "q": "According to paragraph D, why do CLT buildings cause less disruption to neighbours?",
+        "options": [
+         "Parts are cut off-site and bolted together quickly.",
+         "They require no cranes during construction.",
+         "They are built strictly at night.",
+         "They are smaller than normal apartments."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D explains panels are pre-cut in factories and bolted together rapidly, causing 'far less noise and dust'."
+       },
+       {
+        "n": 22,
+        "q": "How does thick mass timber react during a fire?",
+        "options": [
+         "It melts like unprotected steel.",
+         "It explodes when exposed to heat.",
+         "It burns straight through within minutes.",
+         "Its surface chars, protecting the inner core."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: 'the outer surface chars slowly, forming a dark protective layer that insulates the solid core beneath'."
+       },
+       {
+        "n": 23,
+        "q": "What concern do foresters raise in paragraph F?",
+        "options": [
+         "Timber panels are too heavy to transport.",
+         "High demand could harm forests without responsible replanting.",
+         "Architects lack software to design with wood.",
+         "Local councils ban wooden buildings completely."
+        ],
+        "answer": "B",
+        "explain": "Paragraph F: 'a sudden global boom in timber towers must be matched by responsible replanting'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Mass timber offers environmental benefits because wood stores **(24)** absorbed as trees grow. Although building with wood avoids much site **(25)**, builders must still protect panels carefully from **(26)** during wet weather.",
+      "options": [
+       {
+        "key": "A",
+        "text": "carbon"
+       },
+       {
+        "key": "B",
+        "text": "steel"
+       },
+       {
+        "key": "C",
+        "text": "noise"
+       },
+       {
+        "key": "D",
+        "text": "moisture"
+       },
+       {
+        "key": "E",
+        "text": "height"
+       },
+       {
+        "key": "F",
+        "text": "heat"
+       },
+       {
+        "key": "G",
+        "text": "glue"
+       },
+       {
+        "key": "H",
+        "text": "glass"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph C: trees absorb carbon dioxide and 'the carbon stays stored for decades'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "C",
+        "explain": "Paragraph D: 'far less noise and dust than comparable concrete towers'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "D",
+        "explain": "Paragraph F: 'Moisture is another practical headache... careful weatherproofing is vital'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The Placebo Effect: How Expectations Shape Recovery",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "For centuries, physicians noticed that patients sometimes improved after receiving a sugar pill or an inactive tonic, provided they genuinely believed it would help. In 1955 the American anaesthetist Henry Beecher brought this phenomenon to wide scientific attention with a famous review arguing that around a third of patients in clinical trials seemed to benefit from dummy treatments. Although later researchers questioned Beecher's exact percentage, his central point holds firm: human expectations can produce measurable changes in how people feel."
+     },
+     {
+      "label": "",
+      "text": "For decades, many doctors dismissed the 'placebo effect' as mere imagination or polite exaggeration — patients claiming to feel better simply to please the clinician. Brain imaging and pharmacology have overturned that view. Neuroscientist Fabrizio Benedetti at the University of Turin demonstrated that when patients with pain receive an inactive injection they expect to work, their brains release natural pain-killing chemicals called endorphins. Crucially, when Benedetti administered a drug called naloxone, which blocks endorphin receptors, the placebo pain relief vanished. In other experiments involving Parkinson's disease, placebo treatments triggered measurable surges of dopamine. Clearly, the effect is grounded in real biology, not wishful thinking."
+     },
+     {
+      "label": "",
+      "text": "Even more startling is recent work on 'open-label' placebos, in which patients are explicitly told that the capsules contain no active medicine. In studies led by Ted Kaptchuk at Harvard Medical School, volunteers with irritable bowel syndrome who knowingly took inert pills — alongside an explanation of how the mind-body response works — still reported greater symptom relief than patients receiving no treatment at all. This challenges the old ethical assumption that placebos can function only through deception, although scientists agree that much larger trials are needed before open-label pills enter routine care."
+     },
+     {
+      "label": "",
+      "text": "Expectations do not work only in a positive direction. The 'nocebo effect' is the placebo's darker twin: when patients expect an unpleasant side effect, they are more likely to experience it, even from an inert substance. Stanford psychologist Alia Crum has explored how the wording clinicians use can steer outcomes. Framing mild side effects as a sign that the body is actively responding to treatment, for instance, may make patients less distressed than reciting a stark list of risks. I believe medical training should pay far more attention to these subtle communication skills."
+     },
+     {
+      "label": "",
+      "text": "None of this means that belief can replace real medicine. A placebo will not shrink a tumour, mend a broken bone or cure a bacterial infection, and offering inert pills in place of proven therapy would be dangerous and irresponsible. Rather, placebo research highlights an aspect of healthcare that modern technology sometimes overlooks: the ritual of care itself. Listening attentively, explaining a diagnosis clearly and showing empathy do not merely make patients happier — they actively amplify the benefit of genuine drugs."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Beecher's exact figure of one-third of patients benefiting from placebos is still accepted without question.",
+        "answer": "NO",
+        "explain": "Paragraph 1 says 'later researchers questioned Beecher's exact percentage'."
+       },
+       {
+        "n": 28,
+        "q": "Modern neuroscience shows that placebo responses involve genuine chemical changes in the brain.",
+        "answer": "YES",
+        "explain": "Paragraph 2 concludes 'the effect is grounded in real biology, not wishful thinking', citing endorphins and dopamine."
+       },
+       {
+        "n": 29,
+        "q": "Open-label placebos are already prescribed routinely in most European hospitals.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 states larger trials are needed before they enter routine care, without stating current European prescribing rates."
+       },
+       {
+        "n": 30,
+        "q": "Doctors should receive stronger training in how their wording affects patients' expectations.",
+        "answer": "YES",
+        "explain": "Paragraph 4: 'I believe medical training should pay far more attention to these subtle communication skills.'"
+       },
+       {
+        "n": 31,
+        "q": "Strong positive expectations can cure serious bacterial infections without antibiotics.",
+        "answer": "NO",
+        "explain": "Paragraph 5: 'A placebo will not shrink a tumour, mend a broken bone or cure a bacterial infection'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Henry Beecher"
+       },
+       {
+        "key": "B",
+        "text": "Fabrizio Benedetti"
+       },
+       {
+        "key": "C",
+        "text": "Ted Kaptchuk"
+       },
+       {
+        "key": "D",
+        "text": "Alia Crum"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "showed that blocking endorphins cancels placebo pain relief",
+        "answer": "B",
+        "explain": "Benedetti used naloxone to block endorphin receptors and the pain relief vanished."
+       },
+       {
+        "n": 33,
+        "q": "studied how the way side effects are described affects patient comfort",
+        "answer": "D",
+        "explain": "Alia Crum explored how clinicians' wording and framing steer outcomes."
+       },
+       {
+        "n": 34,
+        "q": "published an influential 1955 review of inactive treatments in trials",
+        "answer": "A",
+        "explain": "Henry Beecher published the famous 1955 review on dummy treatments."
+       },
+       {
+        "n": 35,
+        "q": "tested inert pills on patients who knew they contained no medicine",
+        "answer": "C",
+        "explain": "Ted Kaptchuk led open-label placebo studies with irritable bowel syndrome patients."
+       },
+       {
+        "n": 36,
+        "q": "observed dopamine increases during placebo experiments",
+        "answer": "B",
+        "explain": "Paragraph 2 mentions Benedetti's experiments where placebos 'triggered measurable surges of dopamine' in Parkinson's disease."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "In the past, why did many doctors dismiss the placebo effect?",
+        "options": [
+         "They feared patients would stop visiting hospitals.",
+         "They thought patients were only imagining or exaggerating relief.",
+         "They believed endorphins were too expensive to study.",
+         "They had proved sugar pills caused side effects."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 2: 'dismissed the placebo effect as mere imagination or polite exaggeration — patients claiming to feel better simply to please the clinician'."
+       },
+       {
+        "n": 38,
+        "q": "What ethical idea is challenged by open-label placebo studies?",
+        "options": [
+         "Clinical trials should never use control groups.",
+         "Doctors should hide diagnoses from worried patients.",
+         "Irritable bowel syndrome cannot be studied scientifically.",
+         "Placebos only work when patients are deceived."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 3: 'challenges the old ethical assumption that placebos can function only through deception'."
+       },
+       {
+        "n": 39,
+        "q": "What is meant by the 'nocebo effect'?",
+        "options": [
+         "Expecting negative outcomes makes symptoms more likely to appear.",
+         "Taking two active medicines together cancels both out.",
+         "Patients forget to take pills once they start feeling better.",
+         "Doctors accidentally give the wrong dose during a trial."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'when patients expect an unpleasant side effect, they are more likely to experience it, even from an inert substance'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion about placebo research?",
+        "options": [
+         "Dummy pills should replace most prescription drugs.",
+         "Patients should avoid reading information about medicines.",
+         "Supportive communication strengthens the effect of real medical treatment.",
+         "Empathy matters only when no cure exists."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 5: listening, explaining clearly and showing empathy 'actively amplify the benefit of genuine drugs'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of residents who took part in four cultural activities in a European city in 2005 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Residents participating in four cultural activities (%), 2005 vs 2020",
+     "unit": "%",
+     "labels": [
+      "Cinema",
+      "Concerts",
+      "Museums",
+      "Theatre"
+     ],
+     "series": [
+      {
+       "name": "2005",
+       "values": [
+        64,
+        28,
+        36,
+        22
+       ]
+      },
+      {
+       "name": "2020",
+       "values": [
+        51,
+        39,
+        48,
+        25
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart prompt (four cultural activities, 2005 and 2020).",
+      "vi": "Mở bài: diễn đạt lại đề bài (bốn hoạt động văn hóa, năm 2005 và 2020)."
+     },
+     {
+      "en": "Overview: cinema remained most popular despite a clear drop; all other three activities grew, especially museums and concerts.",
+      "vi": "Tổng quan: rạp chiếu phim vẫn phổ biến nhất dù giảm rõ rệt; cả ba hoạt động còn lại đều tăng, nhất là bảo tàng và hòa nhạc."
+     },
+     {
+      "en": "Body 1: cinema (64% down to 51%) vs. theatre (lowest both years, slight rise 22% to 25%).",
+      "vi": "Thân bài 1: rạp chiếu phim (giảm từ 64% xuống 51%) so với sân khấu (thấp nhất cả hai năm, tăng nhẹ từ 22% lên 25%)."
+     },
+     {
+      "en": "Body 2: museums (36% to 48%) and concerts (28% to 39%) — notable upward shifts narrowing the gap with cinema.",
+      "vi": "Thân bài 2: bảo tàng (36% lên 48%) và hòa nhạc (28% lên 39%) — tăng đáng kể, thu hẹp khoảng cách với rạp chiếu phim."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of residents in a European city who participated in four cultural activities — going to the cinema, attending concerts, visiting museums and going to the theatre — in 2005 and 2020.\n\nOverall, cinema was the most popular activity in both years, although its share declined noticeably. By contrast, participation rose in the other three categories, with museums and concerts recording the strongest growth.\n\nIn 2005, nearly two-thirds of residents (64%) went to the cinema, making it far ahead of every other option. By 2020, however, this figure had fallen by 13 percentage points to 51%, leaving it only slightly above museums. At the opposite end of the scale, theatre attracted the smallest proportion of residents in both years, rising modestly from 22% to 25%.\n\nAttendance at both museums and concerts increased substantially over the fifteen-year period. Museum visits climbed from 36% in 2005 to 48% in 2020, representing a jump of 12 percentage points and moving closely behind cinema. Concert attendance showed a similar upward trend, increasing from 28% to 39% over the same span.",
+    "notes": {
+     "en": "Accurate paraphrasing; clear overview without listing raw numbers; logical grouping comparing extremes (cinema vs theatre) and growth categories (museums and concerts); precise use of percentage points; about 185 words.",
+     "vi": "Diễn đạt lại đề chính xác; đoạn tổng quan rõ ràng không nhồi số liệu; nhóm thông tin hợp lý giữa hai thái cực (rạp chiếu phim và sân khấu) và nhóm tăng trưởng (bảo tàng và hòa nhạc); dùng đúng thuật ngữ percentage points; khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people think that companies should introduce a four-day working week without reducing employees' pay. Others believe this would harm businesses and the economy.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: introduce the debate around a four-day week on full pay + clear opinion (beneficial in some sectors, but cannot be applied rigidly everywhere).",
+      "vi": "Mở bài: giới thiệu tranh luận về tuần làm việc bốn ngày giữ nguyên lương + nêu rõ lập trường (có lợi ở một số ngành, nhưng khó áp dụng cứng nhắc cho mọi nơi)."
+     },
+     {
+      "en": "Body 1: arguments for — less burnout, better concentration, higher retention and easier childcare/wellbeing.",
+      "vi": "Thân bài 1: lý lẽ ủng hộ — giảm kiệt sức, tăng tập trung, giữ chân nhân sự và cân bằng cuộc sống/chăm sóc gia đình tốt hơn."
+     },
+     {
+      "en": "Body 2: arguments against — higher labour costs in customer-facing sectors, harder to compress shifts in healthcare, retail or manufacturing.",
+      "vi": "Thân bài 2: lý lẽ phản đối — tăng chi phí nhân công ở ngành dịch vụ trực tiếp, khó nén ca làm trong y tế, bán lẻ hay sản xuất."
+     },
+     {
+      "en": "Conclusion: summary + balanced recommendation (voluntary trials tailored by industry rather than a universal rule).",
+      "vi": "Kết bài: tóm tắt + khuyến nghị cân bằng (thử nghiệm linh hoạt theo từng ngành thay vì bắt buộc đồng loạt)."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "As modern workplaces seek better productivity and employee wellbeing, the idea of shortening the working week to four days without cutting pay has attracted growing attention. While supporters argue that rested staff work just as effectively, critics warn that the change could damage businesses and wider economic output. In my view, a four-day week can succeed in certain knowledge-based industries, but imposing it universally would be unrealistic.\n\nThose in favour of a shorter week point primarily to human limits. Most office workers cannot maintain deep concentration for forty hours, so extra rest often improves focus and reduces costly mistakes. Moreover, an extra day off allows employees to handle family responsibilities, exercise and recover from stress, which lowers absenteeism and staff turnover. Trials in several European technology and marketing firms have reported steady or even improved output alongside far happier teams.\n\nOn the other hand, opponents raise valid concerns about operational costs. Not every job can simply be compressed into fewer hours. Hospitals, restaurants, supermarkets and public transport systems require continuous staffing to serve the public. If employees worked 20 per cent fewer hours for the same salary, employers in these sectors would have to hire extra staff or pay more overtime, pushing up prices for consumers and squeezing small businesses with narrow profit margins.\n\nIn conclusion, both sides highlight important realities. A four-day week without reduced pay makes good sense where results depend on creativity and focus rather than constant presence, yet it risks harming essential services and small firms if applied blindly. Governments and employers should therefore encourage flexible trials adapted to each sector rather than introducing a single rule for everyone.",
+    "notes": {
+     "en": "Clearly evaluates both perspectives with well-developed reasoning; takes a nuanced, consistent position throughout; strong topic-specific vocabulary (*absenteeism, staff turnover, profit margins, continuous staffing*); smooth paragraph progression; about 290 words.",
+     "vi": "Phân tích cân bằng hai quan điểm với lập luận thuyết phục; giữ vững lập trường linh hoạt và nhất quán; từ vựng đúng chủ đề (*absenteeism, staff turnover, profit margins, continuous staffing*); chuyển đoạn mạch lạc; khoảng 290 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Where do you live, and what do you like most about your neighbourhood?",
+      "model": "I live in a quiet apartment about fifteen minutes by motorbike from the city centre. What I like most is how convenient everything is — there's a small morning market, a pharmacy and several good coffee shops right at the end of my street."
+     },
+     {
+      "q": "Would you like to live in the same area in the future?",
+      "model": "Probably for a few more years, yes, because it's affordable and close to my friends. Long term, though, I'd love to move somewhere with more trees and a bit less traffic noise."
+     },
+     {
+      "q": "Do you enjoy cooking?",
+      "model": "I do when I have enough time at weekends. During the week I'm usually tired after work, so I stick to simple things like stir-fried vegetables and eggs, but on Sundays I enjoy trying new recipes."
+     },
+     {
+      "q": "Did you learn to cook when you were young?",
+      "model": "Yes, a little. My mother insisted that both my brother and I help chop vegetables and wash rice before dinner, so by the time I left home for university I could at least make basic meals."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a place in your hometown where you like to relax.",
+     "points": [
+      "where this place is",
+      "what it looks like",
+      "what you usually do there"
+     ],
+     "final": "and explain why you find it relaxing.",
+     "model": "I'd like to talk about a small lakeside park on the western edge of my hometown. It's only about twenty minutes from my flat, tucked behind a row of old schools and quiet residential streets, so tourists rarely go there.\n\nIt isn't huge, but it's lovely. There's a wide stone path running right around the water, shaded by tall tamarind trees, and wooden benches facing the lake. In the late afternoon, older people practise slow exercise on the grass while a few fishermen sit quietly along the bank.\n\nWhenever I feel stressed after a busy week, I go there around five o'clock with a flask of iced tea and my headphones, or sometimes just a paperback book. I usually walk two slow laps around the water first, then sit on a bench to watch the light fade across the surface.\n\nI find it so relaxing mainly because the pace of life completely changes the moment you walk through the gate. There are no motorbikes allowed inside, the air feels cooler under the trees, and seeing neighbours just chatting calmly reminds me to slow down instead of checking my phone every five minutes."
+    },
+    "questions": [
+     {
+      "q": "Do many young people visit that park as well?",
+      "model": "Yes, especially on weekend evenings. You'll see groups of students sitting on the steps with snacks, or joggers doing laps before dinner."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do people in big cities often find it hard to relax?",
+      "model": "I think it's a combination of fast routines and constant noise. Commuting takes a lot of energy, and even at home people stay connected to work messages on their phones. Because everything feels urgent, many workers feel slightly guilty whenever they sit down and do nothing."
+     },
+     {
+      "q": "Should city governments protect green spaces even when land is expensive for housing?",
+      "model": "Yes, definitely, though it's obviously a tough balance. Cities need affordable homes, of course, but removing parks just lowers everyone's quality of life and makes neighbourhoods hotter in summer. A better solution is to build taller housing carefully around shared parks rather than concreting over every open plot."
+     },
+     {
+      "q": "Do you think people's ideas of relaxing have changed compared with their grandparents' generation?",
+      "model": "Quite a lot. My grandparents relaxed mainly by visiting neighbours, gardening or listening to the radio together on the porch. Younger people today tend to relax alone indoors, watching streaming series or scrolling on screens — which is convenient, though I'm not sure it leaves us feeling as refreshed."
+     }
+    ]
+   }
+  ]
+ }
+}

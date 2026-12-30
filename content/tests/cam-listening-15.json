@@ -1,0 +1,639 @@
+{
+ "id": "cam-listening-15",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 15",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A community darkroom (Questions 1–2)",
+    "context": "You hear two friends talking about a community darkroom where they develop film photographs.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I finally worked up the nerve to book an evening slot at that community darkroom you recommended."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Oh, brilliant! How did it go? I remember warning you it's a bit cramped when all four enlargers are in use."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I'd braced myself for that, and the membership fee is reasonable enough because everyone shares the cost of the chemicals. What caught me completely off guard was the attitude of the regulars. I'd pictured a bunch of territorial experts sighing whenever a beginner made a mess. Instead, a retired press photographer noticed me fumbling with the timer and quietly talked me through my very first print."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "That sounds like Dave. He loves watching someone see a picture appear in the tray for the first time."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I get it now. With my digital camera, I rattle off a hundred shots on a Sunday walk and barely glance at half of them before posting a few online. Standing there under the amber light, waiting for the shadows to come through on paper, forces you to pause and actually study your own frame."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Exactly. Digital will always be sharper and far quicker, of course, but that deliberate slowdown is half the reason I keep going back every week."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the woman when she first used the darkroom?",
+        "options": [
+         "How expensive the chemicals turned out to be.",
+         "How supportive the more experienced members were.",
+         "How little space there was to work in."
+        ],
+        "answer": "B",
+        "explain": "She says 'What caught me completely off guard was the attitude of the regulars' and describes a retired photographer who 'quietly talked me through my very first print'. She had 'braced myself' for the tight space and describes the shared chemical fee as 'reasonable enough'."
+       },
+       {
+        "n": 2,
+        "q": "What do the speakers agree is the main appeal of developing prints on paper?",
+        "options": [
+         "It slows down the way they look at their own photos.",
+         "It guarantees sharper results than digital editing.",
+         "It allows them to share work online more quickly."
+        ],
+        "answer": "A",
+        "explain": "The woman says waiting for the image on paper 'forces you to pause and actually study your own frame', and the man agrees: 'that deliberate slowdown is half the reason I keep going back'. He explicitly states digital is 'sharper and far quicker'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Borrowing a bicycle cargo trailer (Questions 3–4)",
+    "context": "You hear two neighbours talking about a council scheme that lends out bicycle cargo trailers.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Did you manage to try out one of those council bike trailers yet? I borrowed one on Tuesday to shift four sacks of compost."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Not yet — I keep meaning to reserve one. Was it hard work dragging all that weight up our hill?"
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Surprisingly not! I'd expected my legs to give out halfway up, but dropping into my lowest gear made it fairly painless, and the online booking form took less than two minutes. The snag was picking the thing up. The maintenance depot closes at half past four on weekdays, so I had to leave work early just to catch them before they locked the gates."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "That's exactly what's put me off. I don't mind paying the refundable deposit — that seems fair enough — and I figure most people get the hang of towing one after ten minutes on a quiet road. What the council really ought to do is install key-coded lockers outside the branch libraries and the station. Then you could fetch a trailer at seven in the evening without rearranging your whole day."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Good point. I might drop them an email suggesting that before I book it again."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What problem did the man experience when borrowing the trailer?",
+        "options": [
+         "The booking system frequently crashed.",
+         "The trailer was too heavy to pull up hills.",
+         "Collecting it at the allocated time proved awkward."
+        ],
+        "answer": "C",
+        "explain": "He says 'The snag was picking the thing up. The maintenance depot closes at half past four on weekdays, so I had to leave work early'. Pulling it uphill was 'fairly painless' and booking 'took less than two minutes'."
+       },
+       {
+        "n": 4,
+        "q": "The woman suggests that the council should",
+        "options": [
+         "place collection lockers at several local sites.",
+         "reduce the deposit required from borrowers.",
+         "offer free cycling lessons for new users."
+        ],
+        "answer": "A",
+        "explain": "She says 'What the council really ought to do is install key-coded lockers outside the branch libraries and the station.' She describes the deposit as 'fair enough' and assumes users quickly learn to tow the trailer."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Working as a newspaper sub-editor (Questions 5–6)",
+    "context": "You hear part of a radio interview with a newspaper sub-editor called Gareth Owen.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Gareth, you've spent fifteen years as a sub-editor on regional papers, yet many readers have only a vague idea of what you actually do. What do people tend to get wrong?"
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "They usually picture someone sitting quietly in a corner circling stray commas and catching spelling mistakes. Don't get me wrong, clean copy matters — and reporters are the ones out chasing quotes at press conferences while senior editors decide what leads the front page. Our real job is shaping a muddled draft into something fair, legally safe, and crisp, then writing a headline that captures the truth without flattening the tone."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "That must get frantic when a major story breaks twenty minutes before you go to press."
+     },
+     {
+      "sp": "Gareth",
+      "v": "m2",
+      "text": "It can feel like chaos if you let it. You can never afford to rush past the small details, and you certainly don't have time to hand a paragraph back down the desk for someone else to rewrite. What keeps me steady is running through the same four checks in order — names, figures, dates, tone — every single time, no matter how loud the newsroom gets. Having that fixed sequence stops panic from creeping in."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "Gareth says that one misconception about sub-editors is that they",
+        "options": [
+         "spend most of their time attending press conferences.",
+         "simply correct spelling and punctuation errors.",
+         "are responsible for deciding which stories lead the paper."
+        ],
+        "answer": "B",
+        "explain": "Asked what people get wrong, Gareth says 'They usually picture someone sitting quietly in a corner circling stray commas and catching spelling mistakes.' Reporters attend press conferences and senior editors pick front-page leads."
+       },
+       {
+        "n": 6,
+        "q": "Why does Gareth say he stays calm when a breaking story arrives near deadline?",
+        "options": [
+         "He prefers working without checking minor details.",
+         "He relies on colleagues to rewrite the opening paragraphs.",
+         "He follows a strict mental checklist under pressure."
+        ],
+        "answer": "C",
+        "explain": "He explains: 'What keeps me steady is running through the same four checks in order — names, figures, dates, tone — every single time'. He explicitly rejects skipping details or handing paragraphs to colleagues."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Restoring historic ceramic tiles (Questions 7–14)",
+    "context": "You hear a ceramic conservator called Martin Hale talking about restoring historic architectural tiles.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Good evening, everyone. My name is Martin Hale, and for the past fourteen years I've specialised in conserving historic architectural tiles — the glazed walls you see in old railway stations, civic halls, and Victorian shopping arcades. People often assume I started out as a potter, or perhaps trained as an architect. In fact, my first career was far less artistic: I worked as a surveyor for a commercial building firm for nearly a decade before realising I cared far more about rescuing old buildings than knocking them down."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "The biggest enemy of historic tilework isn't usually vandalism or general wear and tear; it's well-meaning past repairs. In the 1970s and 80s, builders frequently patched damaged walls using modern Portland cement. Unlike traditional lime mortar, which lets a building breathe, modern cement is far too dense and traps moisture behind the tiles. When temperatures drop below freezing, that water expands and pops the delicate glaze straight off the surface."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "So whenever my team arrives on a site, patience is everything. Before we lift a single loose fragment, we measure the entire panel and draw up a numbered grid on waterproof paper. That way, even if we end up storing two hundred tiles in crates for six months while the brickwork dries out, every single piece returns to its exact original position."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Getting stubborn old tiles off a wall safely is an art in itself. Strong chemical solvents can strip subtle colours right out of the glaze, and banging away with a hammer and chisel almost always causes hairline cracks. Over the years, we've found that gentle warm steam works wonders. Applied carefully along the edges, it slowly softens old animal glues and lime-based adhesives so tiles can be eased free intact."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Of course, some tiles are missing altogether or smashed beyond repair, so we occasionally have to commission faithful replicas. Visitors always imagine that hand-painting the intricate floral border must be the hardest part of making a match. Actually, painters can copy a motif fairly reliably. What catches even experienced potters out is predicting the shrinkage inside the kiln. Because different clays contract by slightly different percentages during firing, a replacement tile can easily end up three millimetres too narrow."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "People often ask which type of building I enjoy working on most. We've restored everything from tiled butcher's shops to underground walkways, and each has its charm. Yet the projects I find genuinely exhilarating are Victorian swimming baths. Even after a century of chlorine and condensation, those deep turquoise borders and bold geometric waves still stop you in your tracks."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "One reason I never tire of this trade is that old buildings still hold surprises. Last autumn, while working in a disused railway waiting room in the Midlands, we unbolted a heavy cast-iron radiator that had sat against the far wall since the 1930s. Behind it, totally untouched by soot or modern paint, we uncovered an ornate painted crest belonging to the original regional rail company. Nobody on the council had any idea it had survived."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "If you're tempted to explore architectural conservation yourself, don't rush into buying expensive kilns or signing up for a three-year degree straight away. Reading textbooks only gets you so far. Reaching out to a local heritage trust and volunteering on a weekend clean-up or survey project is usually the quickest way to handle real material and find out whether you have the patience this work demands."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before training in conservation, Martin worked as a ________ for a construction company.",
+        "answer": [
+         "surveyor"
+        ],
+        "explain": "'I worked as a surveyor for a commercial building firm for nearly a decade'. Potter and architect are mentioned as things people wrongly assume."
+       },
+       {
+        "n": 8,
+        "q": "Martin explains that modern cement traps ________ behind historic tiles.",
+        "answer": [
+         "moisture"
+        ],
+        "explain": "'modern cement is far too dense and traps moisture behind the tiles', which then freezes and cracks the glaze."
+       },
+       {
+        "n": 9,
+        "q": "The first step before removing loose tiles is creating a ________ of the wall.",
+        "answer": [
+         "numbered grid"
+        ],
+        "explain": "'Before we lift a single loose fragment, we measure the entire panel and draw up a numbered grid on waterproof paper.'"
+       },
+       {
+        "n": 10,
+        "q": "To soften old adhesives safely, Martin applies ________ around the edges of the tiles.",
+        "answer": [
+         "warm steam"
+        ],
+        "explain": "'we've found that gentle warm steam works wonders… it slowly softens old animal glues and lime-based adhesives'. Solvents and chisels cause damage."
+       },
+       {
+        "n": 11,
+        "q": "When making replica tiles, Martin says predicting the ________ during firing is the trickiest part.",
+        "answer": [
+         "shrinkage"
+        ],
+        "explain": "'What catches even experienced potters out is predicting the shrinkage inside the kiln.' Painting the floral border is described as easier to copy."
+       },
+       {
+        "n": 12,
+        "q": "Martin finds Victorian ________ especially satisfying to restore because of their bold colours and patterns.",
+        "answer": [
+         "swimming baths"
+        ],
+        "explain": "'the projects I find genuinely exhilarating are Victorian swimming baths. Even after a century… those deep turquoise borders and bold geometric waves still stop you in your tracks.'"
+       },
+       {
+        "n": 13,
+        "q": "In a former railway waiting room, Martin found an original ________ hidden behind a radiator.",
+        "answer": [
+         "painted crest"
+        ],
+        "explain": "'Behind it, totally untouched by soot or modern paint, we uncovered an ornate painted crest belonging to the original regional rail company.'"
+       },
+       {
+        "n": 14,
+        "q": "Martin recommends getting hands-on experience by volunteering with a local ________.",
+        "answer": [
+         "heritage trust"
+        ],
+        "explain": "'Reaching out to a local heritage trust and volunteering on a weekend clean-up or survey project is usually the quickest way to handle real material'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a professional genealogist (Questions 15–20)",
+    "context": "You hear a radio interview with Claire Sutton, who works as a professional genealogist.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "My guest today is Claire Sutton, a professional genealogist who spends her days tracking down forgotten ancestors for clients around the world. Claire, how did you first get hooked on family history?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Everyone expects some grand story — like inheriting a dusty trunk of Victorian letters or trying to prove my great-grandfather really was an exiled duke, as my aunt always claimed. That duke rumour fell apart inside half an hour! No, what actually hooked me was something tiny. I stumbled across two branches of my own surname living three hundred miles apart in the 1840s, and I simply became obsessed with finding out whether they were connected. It felt like a detective puzzle I couldn't walk away from."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Commercial DNA websites have exploded in popularity over the last decade. Have they made people like you redundant?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Far from it, though they've completely reshaped the job. On the positive side, a good DNA match can let you leap straight past a brick wall that would have taken months of guesswork in the old days. The downside is that clever advertising has convinced some clients that you can press a single button and produce a tidy five-generation biography before lunch. You still need old-fashioned paper trails — birth certificates, wills, census returns — to verify who actually belonged to whom."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "And a lot of those paper records are old parish registers. Are they getting easier to work with?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Digitisation helps hugely, of course, and the vast majority are still accessible to the public at county record offices if you want to inspect the originals. Volunteers have done wonderful work transcribing them online, though you do have to double-check everything because a misread name can throw you off course for years. Honestly, the real craft is squinting at cramped seventeenth-century handwriting while knowing the archaic spellings of local hamlets and forgotten trades. You can't hurry through it."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "I imagine you occasionally dig up something painful — a secret adoption, a prison sentence, a bitter family feud. How do you handle that?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "Very carefully, and I never leave it to guesswork. I wouldn't dream of censoring the past unilaterally, nor do I limit myself only to ancient history. Instead, before we even sign a contract, I sit down with the client and have a candid conversation about what might surface — bankruptcies, criminal courts, unknown half-siblings — and get clear agreement on whether they want the completely unvarnished story included in the report."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "What do you think drives so many people — even busy younger professionals — to commission a family tree right now?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "A handful are hoping to qualify for a second passport or uncover a lost estate, though most are genuinely thrilled to discover ordinary weavers, bakers, or farmhands. Actually, I think it's tied to how mobile modern life has become. People change cities and countries three or four times before they're forty, and they start craving an anchor — a tangible sense of belonging to a place and a story that existed long before them."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m1",
+      "text": "Finally, for listeners starting their own research at home, what's the one mistake you beg them to avoid?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f2",
+      "text": "By all means record your grandparents' memories before they're gone, and don't be shy about following both maternal and paternal lines. Just steer well clear of blindly copying someone else's public online tree. It's the single biggest trap in genealogy. One careless click turns a guess into a copied 'fact' across fifty different profiles, and before you know it, you've spent six months tracing somebody else's great-aunt."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What first attracted Claire to genealogy as a career?",
+        "options": [
+         "She wanted to prove a famous family legend was true.",
+         "She inherited a box of rare historical documents.",
+         "She became absorbed in solving a puzzle about her own surname.",
+         "She was asked to help a colleague trace a missing relative."
+        ],
+        "answer": "C",
+        "explain": "She says 'what actually hooked me was something tiny. I stumbled across two branches of my own surname… It felt like a detective puzzle I couldn't walk away from.' The duke rumour and dusty trunk are dismissed as misconceptions."
+       },
+       {
+        "n": 16,
+        "q": "Claire believes that commercial DNA testing websites have",
+        "options": [
+         "made certain stages of her job faster while creating new expectations.",
+         "largely replaced the need for traditional archival research.",
+         "reduced the accuracy of modern family trees.",
+         "made clients less interested in meeting distant relatives."
+        ],
+        "answer": "A",
+        "explain": "She explains that a DNA match 'can let you leap straight past a brick wall', yet advertising has 'convinced some clients that you can press a single button and produce a tidy five-generation biography before lunch.' Traditional paper trails are still essential."
+       },
+       {
+        "n": 17,
+        "q": "What does Claire say about working with parish records from previous centuries?",
+        "options": [
+         "Most of them have now been lost or destroyed.",
+         "Volunteers have already transcribed them without errors.",
+         "Only specialist historians are allowed to view the originals.",
+         "Reading the handwriting requires patience and local knowledge."
+        ],
+        "answer": "D",
+        "explain": "'the real craft is squinting at cramped seventeenth-century handwriting while knowing the archaic spellings of local hamlets and forgotten trades. You can't hurry through it.' She warns volunteer transcriptions can contain misreadings and notes originals remain accessible to the public."
+       },
+       {
+        "n": 18,
+        "q": "How does Claire handle situations where she uncovers distressing family secrets?",
+        "options": [
+         "She immediately omits them from the final written report.",
+         "She checks in advance how much honesty the client actually wants.",
+         "She shares the findings only with older members of the family.",
+         "She refuses to investigate records from the last century."
+        ],
+        "answer": "B",
+        "explain": "'before we even sign a contract, I sit down with the client and have a candid conversation about what might surface… and get clear agreement on whether they want the completely unvarnished story included'. She rejects censoring findings unilaterally."
+       },
+       {
+        "n": 19,
+        "q": "What point does Claire make about people's motivation for hiring a genealogist?",
+        "options": [
+         "Most are hoping to claim an overseas passport or inheritance.",
+         "Younger clients rarely show much curiosity about their ancestors.",
+         "Many are looking for a sense of belonging in a mobile society.",
+         "Clients generally expect to find wealthy ancestors in their past."
+        ],
+        "answer": "C",
+        "explain": "She links the trend to 'how mobile modern life has become' — people 'start craving an anchor — a tangible sense of belonging'. Only a handful seek passports or estates, and most are happy finding ordinary working ancestors."
+       },
+       {
+        "n": 20,
+        "q": "When giving advice to amateur researchers, Claire warns them against",
+        "options": [
+         "copying unverified trees created by other users online.",
+         "paying fees to access government census records.",
+         "interviewing elderly relatives about childhood memories.",
+         "focusing exclusively on one side of the family."
+        ],
+        "answer": "A",
+        "explain": "'Just steer well clear of blindly copying someone else's public online tree. It's the single biggest trap in genealogy.' She actively encourages recording grandparents' memories and exploring both sides of the family."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Spending a year as a house-sitter (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about spending a year working as house-sitters.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I'd been itching to leave my noisy flat in the city, but I had no idea whether I'd prefer a coastal town or a sleepy market village. So I signed up for house-sitting for a year to sample six very different postcodes before buying anywhere — honestly, train fares between assignments ate up most of what I saved on rent! I'd fully assumed I'd drift through each village practically invisible, nodding politely at strangers. Instead, neighbours invited me round for Sunday roast, lent me spare bicycles, and kept leaving courgettes from their allotments on the doorstep."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "Half my monthly salary had been disappearing straight into my landlord's pocket, and saving enough for a mortgage deposit felt impossible. Going rent-free for twelve months via house-sitting was the only realistic way to finally pull that sum together. Looking back, I laugh at how naive I was about what the role involved. I pictured peaceful weeks watering houseplants with a paperback. In reality, my very first month alone threw up a leaking pipe under the sink, a blown fuse box during a storm, and a jammed back door right before a taxi arrived."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "I've been crazy about dogs since childhood, yet with my unpredictable hours and tiny studio flat, adopting one permanently would have been unfair. House-sitting turned out to be the ideal compromise — I could spend three weeks walking energetic spaniels or spoiling rescue cats, then hand them back guilt-free. What completely threw me was my own emotional reaction at the end of each stay. I'd told myself it would be effortless to say goodbye, yet I ended up wiping away tears on the front path every single time I passed a lead back to the owner."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "My landlord announced he was selling my flat just as my employer hinted I might be relocated to our Zurich office within a few months. Taking on a fresh twelve-month tenancy agreement made zero sense when my plans were up in the air, so bouncing between house-sits plugged the gap neatly. When I started, I dragged three bulging suitcases around and forgot phone chargers every week. Within two months, though, I'd turned packing into a fine art — everything lived in one cabin bag, and I could clear out a bedroom completely in fifteen minutes flat."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "I'd spent five years researching a historical biography and couldn't seem to finish the final draft with flatmates constantly coming and going. I needed total peace at unfamiliar kitchen tables where nobody knew where to find me, so I booked back-to-back rural house-sits for a solid year. It worked brilliantly for my chapter count, even if some evenings felt eerie. Still, the biggest shock was discovering how fiercely I craved trivial home comforts — my own chipped teapot, a sharp vegetable knife I trusted, and the firm mattress that didn't leave my back aching."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for spending a year house-sitting.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to save up for a deposit on a property"
+       },
+       {
+        "key": "B",
+        "text": "to test out different neighbourhoods before relocating"
+       },
+       {
+        "key": "C",
+        "text": "to care for elderly relatives living abroad"
+       },
+       {
+        "key": "D",
+        "text": "to avoid signing a long-term rental contract"
+       },
+       {
+        "key": "E",
+        "text": "to take a break after completing a demanding degree"
+       },
+       {
+        "key": "F",
+        "text": "to accompany a partner who travelled for work"
+       },
+       {
+        "key": "G",
+        "text": "to enjoy living with pets without permanent responsibility"
+       },
+       {
+        "key": "H",
+        "text": "to write a book requiring quiet surroundings"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "'I signed up for house-sitting for a year to sample six very different postcodes before buying anywhere'. Train fares offset any rent savings."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'saving enough for a mortgage deposit felt impossible. Going rent-free for twelve months… was the only realistic way to finally pull that sum together.'"
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "G",
+        "explain": "Because adopting a pet permanently would be unfair, 'I could spend three weeks walking energetic spaniels or spoiling rescue cats, then hand them back guilt-free.'"
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "D",
+        "explain": "'Taking on a fresh twelve-month tenancy agreement made zero sense when my plans were up in the air, so bouncing between house-sits plugged the gap neatly.'"
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "H",
+        "explain": "'couldn't seem to finish the final draft [of a historical biography]… I needed total peace at unfamiliar kitchen tables'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised or stood out most for each speaker about the experience. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how quickly they felt attached to the homeowners' animals"
+       },
+       {
+        "key": "B",
+        "text": "how organised their packing routine became"
+       },
+       {
+        "key": "C",
+        "text": "how lonely long evenings in empty houses felt"
+       },
+       {
+        "key": "D",
+        "text": "how generous the homeowners were with local recommendations"
+       },
+       {
+        "key": "E",
+        "text": "how much they missed their own bed and kitchen tools"
+       },
+       {
+        "key": "F",
+        "text": "how often household emergencies cropped up unexpectedly"
+       },
+       {
+        "key": "G",
+        "text": "how friendly the surrounding neighbours turned out to be"
+       },
+       {
+        "key": "H",
+        "text": "how strict the cleaning standards expected by owners were"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "G",
+        "explain": "She assumed she'd be 'practically invisible', yet 'neighbours invited me round for Sunday roast, lent me spare bicycles, and kept leaving courgettes… on the doorstep.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "F",
+        "explain": "Instead of peaceful weeks watering plants, his first month brought 'a leaking pipe under the sink, a blown fuse box during a storm, and a jammed back door'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'What completely threw me was my own emotional reaction… I ended up wiping away tears on the front path every single time I passed a lead back to the owner.'"
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "'Within two months, though, I'd turned packing into a fine art — everything lived in one cabin bag, and I could clear out a bedroom completely in fifteen minutes flat.'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "E",
+        "explain": "'the biggest shock was discovering how fiercely I craved trivial home comforts — my own chipped teapot, a sharp vegetable knife I trusted, and the firm mattress'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "ielts-writing-15",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 15",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of guests at a city hotel who booked their rooms using four different methods between 2012 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Hotel booking methods used by guests (%), 2012–2024",
+     "unit": "%",
+     "labels": [
+      "2012",
+      "2016",
+      "2020",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Travel agency",
+       "values": [
+        38,
+        28,
+        16,
+        12
+       ]
+      },
+      {
+       "name": "Telephone",
+       "values": [
+        32,
+        22,
+        14,
+        8
+       ]
+      },
+      {
+       "name": "Hotel website",
+       "values": [
+        22,
+        30,
+        32,
+        30
+       ]
+      },
+      {
+       "name": "Booking app",
+       "values": [
+        8,
+        20,
+        38,
+        50
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the title, mentioning the four booking methods and the period from 2012 to 2024.",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ bốn phương thức đặt phòng và giai đoạn từ năm 2012 đến năm 2024."
+     },
+     {
+      "en": "Overview: digital methods (booking apps and hotel websites) became much more popular, while traditional options (travel agencies and telephone) declined steadily; booking apps became the leading method by 2020.",
+      "vi": "Tổng quan: các phương thức kỹ thuật số (ứng dụng đặt phòng và trang web của khách sạn) ngày càng phổ biến hơn nhiều, trong khi các cách truyền thống (công ty du lịch và điện thoại) giảm đều; ứng dụng đặt phòng trở thành phương thức dẫn đầu vào năm 2020."
+     },
+     {
+      "en": "Body 1: rising trends — booking apps grew rapidly from 8% to 50%, while the hotel website rose modestly before peaking at 32% and edging down slightly.",
+      "vi": "Thân bài 1: các xu hướng tăng — ứng dụng đặt phòng tăng mạnh từ 8% lên 50%, trong khi trang web của khách sạn tăng vừa phải trước khi đạt đỉnh 32% rồi giảm nhẹ."
+     },
+     {
+      "en": "Body 2: falling trends — travel agencies and telephone bookings both dropped continuously, reaching 12% and 8% respectively by 2024.",
+      "vi": "Thân bài 2: các xu hướng giảm — đặt phòng qua công ty du lịch và qua điện thoại đều giảm liên tục, lần lượt còn 12% và 8% vào năm 2024."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The line graph illustrates the proportion of guests at a city hotel who reserved their rooms through four different methods between 2012 and 2024.\n\nOverall, digital booking methods became far more popular over the twelve-year period, while traditional options experienced a steady decline. Most notably, booking apps rose dramatically to overtake all other options as the most widely used method by 2020, and they remained clearly in the lead in 2024.\n\nIn 2012, booking apps were the least common choice, used by just 8% of hotel guests. However, this figure increased sharply to 20% in 2016 and 38% in 2020, before reaching exactly half of all bookings (50%) in 2024. Similarly, the hotel website grew in popularity at first, rising from 22% in 2012 to 30% in 2016 and peaking slightly at 32% in 2020, after which it edged down to 30% in 2024.\n\nBy contrast, both traditional methods lost a large share of customers. In 2012, travel agencies accounted for the highest percentage of bookings at 38%, followed closely by telephone reservations at 32%. Both figures then fell steadily, dropping to 16% and 14% respectively in 2020. By 2024, only 12% of guests booked through a travel agency, and just 8% used the telephone, which made it the least popular option.",
+    "notes": {
+     "en": "Clear overview without numbers highlighting the shift from traditional to digital methods; logical grouping of rising vs falling trends; accurate data and useful comparison language (*overtake, peaking slightly, edged down, respectively*); clear Band 6–6.5 vocabulary; about 210 words.",
+     "vi": "Có đoạn tổng quan rõ ràng, không đưa số liệu, làm nổi bật sự dịch chuyển từ phương thức truyền thống sang kỹ thuật số; nhóm thông tin hợp lý theo xu hướng tăng và giảm; số liệu chính xác và sử dụng tốt từ ngữ so sánh (*overtake, peaking slightly, edged down, respectively*); từ vựng rõ ràng ở mức Band 6–6.5; khoảng 210 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that advertisements aimed at children should be banned, while others think that they are harmless and can even be useful.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both views on advertising aimed at children and state your opinion clearly (strict regulation is better than a complete ban).",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm về quảng cáo hướng tới trẻ em và nêu rõ ý kiến cá nhân (quy định nghiêm ngặt tốt hơn là cấm hoàn toàn)."
+     },
+     {
+      "en": "Body 1: reasons for banning adverts — children struggle to tell marketing from entertainment, junk food adverts harm health, and toy commercials pressure parents (with an example).",
+      "vi": "Thân bài 1: lý do nên cấm quảng cáo — trẻ em khó phân biệt tiếp thị với giải trí, quảng cáo đồ ăn nhanh gây hại sức khỏe và quảng cáo đồ chơi gây áp lực cho cha mẹ (kèm ví dụ)."
+     },
+     {
+      "en": "Body 2: reasons adverts can be harmless or useful — inform families about helpful products and events, fund free children's media, and teach early consumer awareness with parental guidance.",
+      "vi": "Thân bài 2: lý do quảng cáo có thể vô hại hoặc hữu ích — cung cấp thông tin về sản phẩm và sự kiện bổ ích cho gia đình, tài trợ cho nội dung truyền thông miễn phí dành cho trẻ em và giúp trẻ rèn ý thức chi tiêu sớm dưới sự hướng dẫn của cha mẹ."
+     },
+     {
+      "en": "Conclusion: summarise both sides and recommend banning harmful adverts while allowing honest, age-appropriate ones.",
+      "vi": "Kết bài: tóm tắt cả hai phía và đề xuất cấm các quảng cáo có hại trong khi vẫn cho phép những quảng cáo trung thực và phù hợp với lứa tuổi."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "Today, children see advertisements almost everywhere, from television and YouTube videos to mobile games and street billboards. While some people argue that adverts aimed at young viewers should be completely banned, others believe that they cause no real harm and can even offer benefits. In my view, rather than banning all such advertising, governments should place strict rules on it.\n\nOn the one hand, there are strong reasons to worry about advertising directed at children. Unlike adults, young people often lack the experience to separate entertainment from marketing messages, so they tend to believe every promise they see on screen. As a result, adverts for fast food, sweets, and sugary drinks can encourage unhealthy eating habits from an early age. In addition, toy advertisements frequently create unrealistic expectations and put pressure on parents to buy products they cannot afford. For example, many children ask for the latest plastic toy after watching a bright commercial, even though they may lose interest in it within a week.\n\nOn the other hand, supporters of advertising point out that not all adverts are harmful. Some commercials actually inform families about useful products, such as educational books, sports equipment, or community events for kids. Moreover, advertising revenue helps pay for free children's television shows and online learning channels, which might otherwise become too expensive to produce. With guidance from parents, seeing adverts can also teach young people basic lessons about money and help them think more carefully before making choices.\n\nIn conclusion, advertising can certainly influence children in negative ways, particularly when it promotes unhealthy food or unnecessary spending. However, a total ban would remove useful information and reduce funding for quality children's media. Therefore, I believe the best approach is to ban harmful advertisements, such as those for junk food, while still allowing honest and age-appropriate ones.",
+    "notes": {
+     "en": "Both views are discussed evenly with a clear, consistent opinion from introduction to conclusion; well-structured paragraphs with logical topic sentences and linking phrases (*on the one hand, as a result, on the other hand, moreover, therefore*); concrete example in Body 1; natural Band 6–6.5 grammar and vocabulary; about 300 words.",
+     "vi": "Cả hai quan điểm được thảo luận cân đối cùng ý kiến cá nhân rõ ràng, nhất quán từ mở bài đến kết bài; bố cục đoạn mạch lạc với câu chủ đề và cụm từ nối hợp lý (*on the one hand, as a result, on the other hand, moreover, therefore*); có ví dụ cụ thể ở thân bài 1; ngữ pháp và từ vựng tự nhiên ở mức Band 6–6.5; khoảng 300 từ."
+    }
+   }
+  ]
+ }
+}
