@@ -1,0 +1,124 @@
+{
+ "id": "ielts-writing-14",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 14",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of newly built homes using four different primary heating systems in a northern European country between 2005 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Primary heating systems in newly built homes (% of total), 2005–2025",
+     "unit": "%",
+     "labels": [
+      "2005",
+      "2010",
+      "2015",
+      "2020",
+      "2025"
+     ],
+     "series": [
+      {
+       "name": "Gas boilers",
+       "values": [
+        58,
+        49,
+        34,
+        19,
+        7
+       ]
+      },
+      {
+       "name": "Electric heat pumps",
+       "values": [
+        8,
+        15,
+        28,
+        42,
+        54
+       ]
+      },
+      {
+       "name": "District heating",
+       "values": [
+        24,
+        27,
+        30,
+        33,
+        35
+       ]
+      },
+      {
+       "name": "Wood or biomass stoves",
+       "values": [
+        10,
+        9,
+        8,
+        6,
+        4
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt, specifying the four primary heating systems in newly constructed homes and the twenty-year period (2005–2025).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ bốn hệ thống sưởi chính trong nhà ở xây mới và khoảng thời gian hai mươi năm (2005–2025)."
+     },
+     {
+      "en": "Overview: highlight the overarching transition from gas and solid-fuel heating to electric heat pumps and district networks, noting the crossover in dominance.",
+      "vi": "Tổng quan: làm nổi bật sự chuyển dịch tổng thể từ sưởi khí đốt và nhiên liệu rắn sang bơm nhiệt điện và mạng lưới sưởi khu vực, đồng thời chỉ ra sự hoán đổi vị trí dẫn đầu."
+     },
+     {
+      "en": "Body 1: report the two expanding systems — the rapid, nearly sevenfold rise of electric heat pumps and the steady, incremental growth of district heating.",
+      "vi": "Thân bài 1: trình bày hai hệ thống tăng trưởng — mức tăng nhanh gần gấp bảy lần của bơm nhiệt điện và đà tăng đều đặn, từng bước của hệ thống sưởi khu vực."
+     },
+     {
+      "en": "Body 2: contrast the two declining options — the steep collapse in gas boiler installations alongside the gradual downward drift of wood or biomass stoves.",
+      "vi": "Thân bài 2: đối chiếu hai lựa chọn suy giảm — sự sụt giảm mạnh của lò hơi khí đốt cùng với xu hướng giảm dần của bếp củi hoặc sinh khối."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The line graph illustrates changes in the proportion of newly constructed homes equipped with four different primary heating systems in a northern European country between 2005 and 2025.\n\nOverall, the twenty-year period witnessed a fundamental shift away from fossil-fuel and solid-fuel heating toward electric heat pumps and district networks. Whereas gas boilers were by far the most common choice in 2005, electric heat pumps overtook all other options to dominate new residential construction by 2025.\n\nIn 2005, electric heat pumps accounted for only 8% of newly built dwellings, placing them last among the four systems. However, their share climbed rapidly, nearly doubling to 15% in 2010 and reaching 28% in 2015. Growth accelerated thereafter, with heat pumps surpassing both district heating and gas boilers to reach 42% in 2020 and 54% in 2025—a nearly sevenfold increase over the period. District heating followed a much steadier upward trajectory, rising incrementally by two to three percentage points every five years from 24% in 2005 to 35% in 2025, making it the second most prevalent option at the end of the timeframe.\n\nBy contrast, gas boilers experienced a steep and uninterrupted decline. Initially installed in almost three-fifths (58%) of new homes in 2005, their share fell to 49% in 2010 before dropping sharply to 34% in 2015 and 19% in 2020. By 2025, gas boilers represented just 7% of installations. Wood or biomass stoves also lost ground, though from a far lower base, edging down consistently from 10% in 2005 to 4% twenty years later.",
+    "notes": {
+     "en": "High-scoring Task 1 response (~250 words) featuring a concise, figure-free overview that captures both the macro trend and the crossover in leadership. Logical paragraphing groups expanding systems separately from declining ones. Uses precise comparative and trend vocabulary (*overtook, upward trajectory, uninterrupted decline, almost three-fifths, nearly sevenfold increase*) while accurately reporting key milestones.",
+     "vi": "Bài viết Task 1 đạt điểm cao (khoảng 250 từ) với đoạn tổng quan súc tích, không chứa số liệu, nắm bắt được cả xu hướng chung lẫn điểm giao cắt vị trí dẫn đầu. Bố cục đoạn mạch lạc khi nhóm các hệ thống tăng trưởng tách biệt với các hệ thống suy giảm. Sử dụng vốn từ vựng mô tả xu hướng và so sánh chính xác (*overtook, upward trajectory, uninterrupted decline, almost three-fifths, nearly sevenfold increase*) đồng thời tường thuật đúng các mốc số liệu trọng tâm."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "As global communication becomes increasingly dominated by a few major languages, many minority languages are disappearing. Some people believe that governments should invest public money in preserving these endangered languages, while others argue that resources would be better spent on more practical priorities.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the tension between global linguistic convergence and public spending priorities, then state a clear position (essential services come first, yet targeted low-cost preservation is worthwhile).",
+      "vi": "Mở bài: diễn đạt lại mâu thuẫn giữa sự hội tụ ngôn ngữ toàn cầu và các ưu tiên chi tiêu công, sau đó nêu lập trường rõ ràng (dịch vụ thiết yếu là ưu tiên hàng đầu, nhưng đầu tư bảo tồn có trọng tâm với chi phí hợp lý vẫn rất đáng giá)."
+     },
+     {
+      "en": "Body 1: present the pragmatic objection — opportunity costs in public budgets (healthcare, transport, training) and the greater economic mobility offered by major global languages.",
+      "vi": "Thân bài 1: trình bày quan điểm phản đối dựa trên tính thực dụng — chi phí cơ hội trong ngân sách công (y tế, giao thông, đào tạo) và cơ hội thăng tiến kinh tế lớn hơn từ các ngôn ngữ toàn cầu."
+     },
+     {
+      "en": "Body 2: develop the case for preservation — safeguarding cultural heritage and irreplaceable local ecological knowledge, and achieving this affordably via digital archives and community media.",
+      "vi": "Thân bài 2: phát triển lập luận ủng hộ bảo tồn — gìn giữ di sản văn hóa cùng tri thức sinh thái bản địa không thể thay thế, và thực hiện điều này với chi phí phải chăng thông qua kho lưu trữ số và truyền thông cộng đồng."
+     },
+     {
+      "en": "Conclusion: synthesise both perspectives and conclude that modest, community-led funding protects linguistic heritage without undermining practical development.",
+      "vi": "Kết bài: tổng hợp cả hai góc nhìn và khẳng định rằng nguồn tài trợ vừa phải do cộng đồng dẫn dắt giúp bảo vệ di sản ngôn ngữ mà không làm ảnh hưởng đến sự phát triển thiết thực."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Globalisation and digital media have accelerated the spread of a handful of international languages, placing thousands of smaller regional tongues at risk of extinction. Whether governments should allocate taxpayers' money to safeguard these endangered languages or prioritise more immediate economic and social needs is a matter of ongoing debate. In my view, while core public services must remain the primary focus of state budgets, modest and well-targeted investment in linguistic preservation is both justified and culturally vital.\n\nThose who oppose state funding for minority languages often point to fiscal realities and economic pragmatism. Every government operates with finite resources, and funds directed toward bilingual signage, minority-language broadcasting, or specialist schooling could arguably yield greater measurable returns if invested in healthcare, public transport, or vocational training. Moreover, from an individual perspective, fluency in widely spoken languages opens doors to higher education and international employment. Critics therefore contend that encouraging young people to concentrate on major national or global languages equips them far better for a competitive labour market than subsidising tongues spoken by dwindling communities.\n\nOn the other hand, proponents of preservation argue that language is far more than a utilitarian tool for commerce. When a language vanishes, communities often lose oral histories, literary traditions, and distinctive ways of conceptualising the world. Indigenous and regional languages frequently encode detailed local knowledge—such as botanical classifications, sustainable farming practices, or coastal weather patterns—that cannot always be translated cleanly into dominant languages. Furthermore, preserving linguistic diversity does not necessarily require vast expenditure. Publicly funded digital archives, community-led radio programmes, and optional school clubs can keep a language alive at a fraction of the cost of major infrastructure projects, while strengthening social cohesion among minority groups.\n\nIn conclusion, although public budgets must understandably prioritise essential services and economic opportunity, dismissing endangered languages as a luxury overlooks their irreplaceable cultural and intellectual value. By supporting low-cost, community-driven preservation initiatives, governments can protect linguistic heritage without compromising practical development.",
+    "notes": {
+     "en": "Band 7.5–8.0 essay (~330 words) that addresses both sides thoroughly while maintaining a nuanced, consistent personal stance from introduction to conclusion. Body paragraphs are anchored by clear topic sentences and avoid oversimplification—most notably by showing how digital and community initiatives resolve the cost objection raised in Body 1. Features sophisticated lexis (*fiscal realities, measurable returns, utilitarian tool, conceptualising, social cohesion*) and varied complex structures.",
+     "vi": "Bài luận đạt Band 7.5–8.0 (khoảng 330 từ) phân tích thấu đáo cả hai quan điểm đồng thời duy trì lập trường cá nhân tinh tế, nhất quán từ mở bài đến kết bài. Các đoạn thân bài có câu chủ đề rõ ràng và tránh cách nhìn đơn giản hóa — đặc biệt là chỉ ra cách các sáng kiến số và cộng đồng giải quyết bài toán chi phí nêu ở thân bài 1. Sử dụng vốn từ vựng học thuật tinh tế (*fiscal realities, measurable returns, utilitarian tool, conceptualising, social cohesion*) và cấu trúc câu phức đa dạng."
+    }
+   }
+  ]
+ }
+}

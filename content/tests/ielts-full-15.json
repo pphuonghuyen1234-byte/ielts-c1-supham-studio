@@ -1,0 +1,1515 @@
+{
+ "id": "ielts-full-15",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 15",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Crestview Music School Enquiry",
+    "context": "A man phones a local music school to enrol in an evening class.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Good afternoon, Crestview Music School. How can I help you today?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Hello. I saw your notice about adult evening classes, and I'd like to sign up for one."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Certainly. Let me open a registration form for you. Could I take your full name first?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Yes, it's David Hargreaves."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Sure. H, A, R, G, R, E, A, V, E, S. Hargreaves."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Thank you. And what is your home address?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "It's 19 Bramley Street. That's B, R, A, M, L, E, Y."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Got that. Now, which instrument are you hoping to learn? We have piano, violin and guitar starting this term."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Well, I tried the violin years ago as a child, but now I'd really like to learn the guitar."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Lovely. And which level do you need? We run an intermediate group and a beginners group."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Definitely beginners — I can't read music at all yet."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "No problem at all, that's what the beginners class is for. We have two evening slots. Tuesday is already full, I'm afraid, but there are still spaces on Thursday."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Thursday works well for me."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Great. Last term the class ran at seven o'clock, but we've moved it slightly later, so it now starts at 7.30 in the evening and lasts for one hour."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "That's actually easier for me after work. How much does the ten-week term cost?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "The standard fee is £130, though because you're booking before the end of the month, you qualify for our early-booking rate of £115."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Oh, that's great news. When does the term begin?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "The school reopens in late September for individual lessons, and your group's first lesson is on the eighth of October."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "The eighth of October. Do I need to buy my own instrument before then?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "No, you can borrow one from us during the lessons, and we provide all the sheet music. We just ask students to bring a notebook so they can write down practice tips."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Easy enough. And do I just come through the main front door?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "f1",
+      "text": "Actually, the front steps are being repaired this month, so please use the side entrance next to the car park instead. Someone will be there to welcome you."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Next to the car park. Thanks very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Crestview Music School — Adult Class Enrolment",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: David ________",
+        "answer": [
+         "Hargreaves"
+        ],
+        "explain": "The surname is spelled out: H-A-R-G-R-E-A-V-E-S."
+       },
+       {
+        "n": 2,
+        "q": "Address: 19 ________ Street",
+        "answer": [
+         "Bramley"
+        ],
+        "explain": "The street name is spelled out: B-R-A-M-L-E-Y."
+       },
+       {
+        "n": 3,
+        "q": "Instrument chosen: ________",
+        "answer": [
+         "guitar"
+        ],
+        "explain": "David tried the violin as a child (distractor), but now wants to learn the guitar."
+       },
+       {
+        "n": 4,
+        "q": "Level: ________",
+        "answer": [
+         "beginners"
+        ],
+        "explain": "Intermediate is also offered, but David needs the beginners group."
+       },
+       {
+        "n": 5,
+        "q": "Day: ________",
+        "answer": [
+         "Thursday"
+        ],
+        "explain": "Tuesday is already full; spaces are available on Thursday."
+       },
+       {
+        "n": 6,
+        "q": "Time: ________ p.m.",
+        "answer": [
+         "7.30"
+        ],
+        "explain": "Seven o'clock was last term's time; the class now starts at 7.30."
+       },
+       {
+        "n": 7,
+        "q": "Fee to pay: £________",
+        "answer": [
+         "115"
+        ],
+        "explain": "The standard fee is £130, but David gets the early-booking rate of £115."
+       },
+       {
+        "n": 8,
+        "q": "Start date: 8th ________",
+        "answer": [
+         "October"
+        ],
+        "explain": "September is for individual lessons; the group starts on the eighth of October."
+       },
+       {
+        "n": 9,
+        "q": "Student must bring: a ________",
+        "answer": [
+         "notebook"
+        ],
+        "explain": "Instruments can be borrowed and sheet music is provided; students just bring a notebook."
+       },
+       {
+        "n": 10,
+        "q": "Entrance to use: next to the ________",
+        "answer": [
+         "car park"
+        ],
+        "explain": "The front entrance is being repaired, so he should use the side entrance next to the car park."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Sunnyside Apple Orchard Open Day",
+    "context": "An orchard manager welcomes visitors to an annual apple orchard open day.",
+    "script": [
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Good morning everyone, and welcome to Sunnyside Apple Orchard. Before you start exploring, I'd like to share a bit of background and explain what's happening across the site today."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Our orchard was originally planted forty years ago as a purely commercial fruit farm, growing just a few standard varieties for supermarkets. Fifteen years later, in 2001, we decided to open our gates to the public, so we have now been welcoming visitors for twenty-five years. Today we grow over thirty heritage apple types, including ten new varieties added recently."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "You may notice that some of our trees look a little lighter on fruit than usual. Some local people thought last autumn's heavy rain or strong winds were to blame for the smaller harvest, but in fact the real problem was a late frost in spring, which damaged the blossoms before the fruit could form."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Many of you have come to pick your own apples. You don't need to pay for a basket at the gate — baskets are free to borrow, and you can pick whenever you like rather than waiting for a group tour. The one thing we ask is that you pick only from trees with green ribbons tied around the trunk. Trees with red ribbons are part of a university study and must be left untouched."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "We also have three special events today. At 11.30 there's a talk on beekeeping in orchards. At 2.30 p.m. we're running a juice-pressing demonstration, where you can watch fresh apple juice being made. And at four o'clock the judges will announce the winners of our apple-cake baking competition."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Now let me point out where everything is on your site map. Just behind us is the Old Stone Barn. It used to house our cider press years ago, though we don't make cider anymore; today it contains a display of old farming tools donated by local families."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Next, walk through the Courtyard, where you'll find our plant and tree stall. If you want to grow an apple tree in your own garden, our staff there can advise you on the best one to buy."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Beyond the courtyard lies South Meadow. With its shady trees and open grass, that's our main picnic lawn, so feel free to spread out a blanket there."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "Further down the path is the Packing Shed. Today it's been turned into a tasting table for rare apples, so you can sample varieties you'd never see in a supermarket."
+     },
+     {
+      "sp": "Manager",
+      "v": "m2",
+      "text": "For families with younger children, look out for the Wooden Bridge over the stream; right beside it is the children's craft tent, where they can make autumn leaf crowns. Finally, if you're hungry, head towards the East Gate, where we've set up a café selling hot lunches. Please note that the bike parking area is over at the West Gate, not East Gate. Enjoy your day!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "How long has Sunnyside Orchard been open to the public?",
+        "options": [
+         "10 years",
+         "25 years",
+         "40 years"
+        ],
+        "answer": "B",
+        "explain": "The orchard was planted 40 years ago as a commercial farm, and has been welcoming visitors for 25 years (10 refers to new varieties)."
+       },
+       {
+        "n": 12,
+        "q": "Why was the apple harvest smaller than usual?",
+        "options": [
+         "A late frost damaged the blossoms.",
+         "Heavy rain flooded the orchard.",
+         "Strong winds blew fruit off the trees."
+        ],
+        "answer": "A",
+        "explain": "Rain and winds were what local people wrongly blamed; the real cause was a late spring frost."
+       },
+       {
+        "n": 13,
+        "q": "Visitors who want to pick apples today must",
+        "options": [
+         "pay for a basket at the entrance.",
+         "wait to join a guided group.",
+         "choose trees marked with green ribbons."
+        ],
+        "answer": "C",
+        "explain": "Baskets are free and visitors can pick any time, but only from trees with green ribbons (red ribbons are for a university study)."
+       },
+       {
+        "n": 14,
+        "q": "What takes place at 2.30 p.m.?",
+        "options": [
+         "a talk on beekeeping",
+         "a juice-pressing demonstration",
+         "a baking competition"
+        ],
+        "answer": "B",
+        "explain": "Beekeeping is at 11.30, the juice-pressing demonstration is at 2.30 p.m., and the baking competition results are at 4.00."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What can visitors find at each of the following places? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a café selling hot lunches"
+       },
+       {
+        "key": "B",
+        "text": "a display of old farming tools"
+       },
+       {
+        "key": "C",
+        "text": "a tasting table for rare apples"
+       },
+       {
+        "key": "D",
+        "text": "a children's craft tent"
+       },
+       {
+        "key": "E",
+        "text": "a plant and tree stall"
+       },
+       {
+        "key": "F",
+        "text": "the main picnic lawn"
+       },
+       {
+        "key": "G",
+        "text": "a cider-making press"
+       },
+       {
+        "key": "H",
+        "text": "a bike parking area"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Old Stone Barn",
+        "answer": "B",
+        "explain": "The barn used to hold a cider press, but now contains a display of old farming tools."
+       },
+       {
+        "n": 16,
+        "q": "The Courtyard",
+        "answer": "E",
+        "explain": "The plant and tree stall is in the Courtyard."
+       },
+       {
+        "n": 17,
+        "q": "South Meadow",
+        "answer": "F",
+        "explain": "South Meadow is the main picnic lawn."
+       },
+       {
+        "n": 18,
+        "q": "The Packing Shed",
+        "answer": "C",
+        "explain": "The Packing Shed has been turned into a tasting table for rare apples."
+       },
+       {
+        "n": 19,
+        "q": "Wooden Bridge",
+        "answer": "D",
+        "explain": "The children's craft tent is right beside the Wooden Bridge."
+       },
+       {
+        "n": 20,
+        "q": "East Gate",
+        "answer": "A",
+        "explain": "The café selling hot lunches is at the East Gate (bike parking is at the West Gate)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Weekend Farmers' Market Survey",
+    "context": "Two business students, Hannah and Ben, discuss their market survey with their lecturer, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Come in, Hannah and Ben. So, how is your study of the weekend farmers' market progressing?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Pretty well, Dr Patel. When we started, we thought maybe a local councillor had commissioned a report or something, because there were so many new stalls. In fact, we picked it ourselves simply because we noticed it had grown so rapidly over the past year."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, nobody asked us to study it, and contrary to rumours, none of the stalls were closing down — it's actually doubled in size."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Interesting. And how did the data collection go?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "All the stallholders were very friendly and gave us permission to stand near their tables, and language wasn't an issue at all. The real challenge was the weather. It was freezing on both Saturdays, so shoppers just hurried past and were reluctant to stop and fill in a questionnaire."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "I can imagine. Did anything in the results surprise you?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Two things really stood out. First, we assumed almost everyone lived within walking distance, yet nearly half the shoppers had travelled over forty minutes to get there. That really surprised us."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And the other shock was how early the regulars turned up. By seven in the morning, the vegetable stalls already had queues. We'd expected mainly older customers, which turned out to be true, and lots of people bought flowers or came with friends, just as we'd predicted."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Good observations. Now, looking at your draft report, the section on parking prices makes a strong point, and your photographs of individual stalls really bring the market to life. However, I'd suggest cutting the table comparing the market with two nearby towns — you don't have enough data for those other towns, so it weakens your argument."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Fair point, we'll take that out. What should we focus on before Friday's deadline?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Well, I've already double-checked all the maths in our charts, and we wanted to interview the market manager, but she's away at a conference until next Monday."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "So we agreed that the best thing we can do before Friday is rewrite the summary paragraph so it matches our final figures."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "That sounds sensible. Now let's look quickly at the slides for your presentation next week. First, on the market background slide, people who don't know the area well might get confused, so please include a map showing where it sits in the town."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Will do. What about the customer profiles slide?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "The order of your slides is logical, and the figures are up to date, but there's too much text on customer profiles — try to shorten the explanation so you can speak instead of reading. On stallholder feedback, the points are a bit abstract, so add a clear example, perhaps quoting one baker or vegetable grower. Finally, on future recommendations, the bullet points are tiny at the bottom — please use larger font so people at the back can read them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO things surprised Hannah and Ben most about the market shoppers?",
+        "options": [
+         "how far people travelled to attend",
+         "how young many of the customers were",
+         "how much people spent on flowers",
+         "how early regular shoppers arrived",
+         "how often visitors came with friends"
+        ],
+        "answer": [
+         "A",
+         "D"
+        ],
+        "explain": "They were shocked that nearly half travelled over 40 minutes (A) and that regulars queued by 7 a.m. (D). Age, flowers and coming with friends matched expectations."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students decide to study the farmers' market?",
+        "options": [
+         "A local councillor asked for a report.",
+         "They wanted to find out why stalls were closing.",
+         "They noticed it had grown quickly recently."
+        ],
+        "answer": "C",
+        "explain": "Hannah says they picked it because it had grown rapidly; nobody commissioned it and no stalls were closing."
+       },
+       {
+        "n": 24,
+        "q": "What difficulty did they face when collecting questionnaires?",
+        "options": [
+         "Shoppers were unwilling to stop in cold weather.",
+         "Stallholders refused permission to stand nearby.",
+         "Many visitors could not read the questions."
+        ],
+        "answer": "A",
+        "explain": "Stallholders gave permission and language was fine; the freezing weather made shoppers hurry past."
+       },
+       {
+        "n": 25,
+        "q": "Dr Patel suggests they should remove",
+        "options": [
+         "the section on parking prices.",
+         "the table comparing nearby towns.",
+         "the photographs of individual stalls."
+        ],
+        "answer": "B",
+        "explain": "Parking prices and photographs are useful; the comparison table lacks enough data and weakens the argument."
+       },
+       {
+        "n": 26,
+        "q": "What do Hannah and Ben agree to do before Friday?",
+        "options": [
+         "Check the maths in their charts.",
+         "Interview the market manager.",
+         "Rewrite the summary paragraph."
+        ],
+        "answer": "C",
+        "explain": "Maths is already checked and the manager is away until Monday; they agree to rewrite the summary paragraph."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What improvement does Dr Patel suggest for each part of the presentation? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "use larger font"
+       },
+       {
+        "key": "B",
+        "text": "shorten the explanation"
+       },
+       {
+        "key": "C",
+        "text": "add a clear example"
+       },
+       {
+        "key": "D",
+        "text": "update the figures"
+       },
+       {
+        "key": "E",
+        "text": "change the order of slides"
+       },
+       {
+        "key": "F",
+        "text": "include a map"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Market background",
+        "answer": "F",
+        "explain": "Dr Patel asks them to include a map showing where the market sits in the town."
+       },
+       {
+        "n": 28,
+        "q": "Customer profiles",
+        "answer": "B",
+        "explain": "There is too much text, so she tells them to shorten the explanation."
+       },
+       {
+        "n": 29,
+        "q": "Stallholder feedback",
+        "answer": "C",
+        "explain": "She suggests adding a clear example, such as quoting one baker or grower."
+       },
+       {
+        "n": 30,
+        "q": "Future recommendations",
+        "answer": "A",
+        "explain": "The bullet points are tiny, so they should use larger font."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The History of Weather Forecasting",
+    "context": "A lecture on how weather forecasting developed from observation to modern technology.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Today we're going to trace the history of weather forecasting — from simple folk observation to the global computer systems we rely on every morning."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "For thousands of years, people had no instruments at all, yet predicting the weather was vital for survival. Ancient farmers watched the sky, of course, but they also paid close attention to the behaviour of insects and birds to predict rain — noticing, for example, when ants moved their nests higher or when swallows flew low over fields."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Real scientific measurement began in the seventeenth century. The crucial breakthrough was the invention of the barometer in 1643, which made it possible for the first time to measure air pressure. People soon noticed that a sudden drop in pressure usually meant bad weather was on the way."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "However, measuring pressure in one place only tells you what is happening right above you. Modern forecasting really began in 1854, when a violent storm sank a French warship in the Black Sea. Astronomers realised afterwards that they could have tracked the weather system across Europe and sent a warning ahead of it."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "What made that kind of warning possible was the spread of the electric telegraph. For the first time in history, weather stations hundreds of kilometres apart could share readings quickly, faster than the wind itself was travelling."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "In Britain, a naval captain named Robert FitzRoy set up a coastal warning network in the 1860s and began publishing daily predictions in newspapers. Because he wanted to separate scientific prediction from guesswork, FitzRoy coined the word forecast for a weather prediction — a term we still use today."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Still, forecasters were only measuring conditions near the ground. From the 1920s onwards, weather balloons carried instruments high into the atmosphere, sending back data on temperature, humidity and wind speed at different altitudes."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "At around the same time, a British mathematician, Lewis Fry Richardson, realised that weather follows mathematical laws. In 1922 he imagined a huge hall filled with sixty-four thousand people calculating equations by hand, each person responsible for one small square of the globe. It was impossible in practice, of course — his own test calculation for a six-hour prediction took him six weeks."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Richardson's vision had to wait for electronic machines. The first computer weather prediction was produced in 1950 in the United States, using a room-sized machine called ENIAC. It took twenty-four hours to calculate a twenty-four-hour forecast, so it was barely keeping up with reality, yet it proved the method worked."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Since then, speed has grown millions of times over, and data collection has been transformed. Today, satellites orbiting the Earth provide continuous images of cloud systems and ocean temperatures, filling in the vast gaps over oceans and deserts where there are no ground stations."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Even so, our atmosphere remains extraordinarily complex. A five-day forecast today is as accurate as a one-day forecast was forty years ago, yet modern forecasts are still less reliable for sudden local events such as thunderstorms, which can form and disappear within an hour."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The History of Weather Forecasting",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Ancient farmers watched the behaviour of ________ and birds to predict rain.",
+        "answer": [
+         "insects"
+        ],
+        "explain": "'paid close attention to the behaviour of insects and birds'."
+       },
+       {
+        "n": 32,
+        "q": "17th century: invention of the ________ allowed air pressure to be measured.",
+        "answer": [
+         "barometer"
+        ],
+        "explain": "'the invention of the barometer in 1643'."
+       },
+       {
+        "n": 33,
+        "q": "1854: a violent ________ sank a French warship, prompting warning networks.",
+        "answer": [
+         "storm"
+        ],
+        "explain": "'a violent storm sank a French warship'."
+       },
+       {
+        "n": 34,
+        "q": "The electric ________ allowed distant stations to share readings rapidly.",
+        "answer": [
+         "telegraph"
+        ],
+        "explain": "'the spread of the electric telegraph'."
+       },
+       {
+        "n": 35,
+        "q": "Robert FitzRoy introduced the word ________ for weather predictions.",
+        "answer": [
+         "forecast"
+        ],
+        "explain": "'FitzRoy coined the word forecast'."
+       },
+       {
+        "n": 36,
+        "q": "From the 1920s: weather ________ carried instruments into the upper atmosphere.",
+        "answer": [
+         "balloons"
+        ],
+        "explain": "'weather balloons carried instruments high into the atmosphere'."
+       },
+       {
+        "n": 37,
+        "q": "Richardson imagined thousands of people calculating equations by ________.",
+        "answer": [
+         "hand"
+        ],
+        "explain": "'calculating equations by hand'."
+       },
+       {
+        "n": 38,
+        "q": "1950: the first ________ weather prediction was made in the United States.",
+        "answer": [
+         "computer"
+        ],
+        "explain": "'The first computer weather prediction was produced in 1950'."
+       },
+       {
+        "n": 39,
+        "q": "Today: ________ orbiting the Earth supply images of clouds and ocean temperatures.",
+        "answer": [
+         "satellites"
+        ],
+        "explain": "'satellites orbiting the Earth provide continuous images'."
+       },
+       {
+        "n": 40,
+        "q": "Forecasts are still less reliable for sudden local events like ________.",
+        "answer": [
+         "thunderstorms"
+        ],
+        "explain": "'sudden local events such as thunderstorms'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Growing Mushrooms in Underground Tunnels",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Beneath the busy streets of several major cities, away from traffic and sunlight, an unusual kind of farming is taking place. In disused railway tunnels, old wine cellars and wartime shelters, urban growers are cultivating gourmet mushrooms by the tonne. While the idea of farming underground sounds futuristic, it actually has roots going back more than a century. In the nineteenth century, Parisian growers discovered that the vast network of disused limestone quarries beneath the French capital offered ideal conditions for white button mushrooms, and for decades Paris supplied much of the country from beneath its own pavements."
+     },
+     {
+      "label": "",
+      "text": "Mushrooms are suited to underground life for a simple biological reason: unlike green plants, they do not obtain energy from sunlight. Instead, they grow in darkness or very low light and absorb nutrients from decaying organic matter. What matters most to them is steady humidity and a cool, stable temperature — conditions that are expensive to maintain in an above-ground greenhouse during hot summers or freezing winters, but which occur naturally several metres below the street. Even so, modern underground farms do not leave the climate entirely to nature. Growers use fans and misting systems to keep the air moist and prevent carbon dioxide from building up."
+     },
+     {
+      "label": "",
+      "text": "Another attraction of city mushroom farming is its use of local waste. In traditional countryside farms, mushrooms are grown on mixtures of straw and animal manure. Urban growers often replace part of this material with waste collected from nearby businesses — especially used coffee grounds from cafés and offices, which are clean, rich in nitrogen and already pasteurised by hot water during coffee making. Brewers' spent grain from local breweries and sawdust from furniture workshops are also mixed into the growing bags. Once the mushrooms have been harvested, the spent growing material is not thrown away; many farms give it to local gardeners as compost to enrich urban soil."
+     },
+     {
+      "label": "",
+      "text": "In recent years, entrepreneurs in cities such as London, Berlin and Tokyo have adapted this model to neglected spaces. One farm in south London operates inside old wartime shelters built more than thirty metres below the street during the 1940s. Visitors descending in the lift are often surprised by the bright rows of pink, grey and yellow oyster mushrooms growing out of stacked plastic tubes. Because space is limited, shelves are stacked from floor to ceiling, allowing a relatively small tunnel to produce hundreds of kilograms of food each week."
+     },
+     {
+      "label": "",
+      "text": "Speed to market is perhaps the greatest commercial advantage of these underground operations. Fresh mushrooms are delicate and lose their flavour quickly during long-distance transport in refrigerated lorries. When a crop is grown inside the city itself, it can be picked early in the morning and delivered by bicycle or electric van to local restaurants and shops within hours. Although underground farms are unlikely to replace large rural agriculture, supporters argue they show how forgotten urban spaces can contribute fresh food and reduce transport emissions at the same time."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "People in Paris have been growing mushrooms underground for more than a century.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'going back more than a century. In the nineteenth century, Parisian growers discovered...'"
+       },
+       {
+        "n": 2,
+        "q": "Underground tunnels are suitable for mushrooms because temperatures change rapidly there.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: mushrooms need 'a cool, stable temperature', which occurs naturally underground."
+       },
+       {
+        "n": 3,
+        "q": "Mushrooms require bright artificial light to grow properly.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'they grow in darkness or very low light'."
+       },
+       {
+        "n": 4,
+        "q": "Underground mushroom farms use less water than open-field vegetable farms.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage mentions misting systems, but never compares water use with open-field vegetable farming."
+       },
+       {
+        "n": 5,
+        "q": "Used coffee grounds from cafés can form part of the growing material.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3: 'especially used coffee grounds from cafés and offices'."
+       },
+       {
+        "n": 6,
+        "q": "Oyster mushrooms are more expensive to buy than white button mushrooms.",
+        "answer": "NOT GIVEN",
+        "explain": "Both types are mentioned, but their retail prices are never compared."
+       },
+       {
+        "n": 7,
+        "q": "City mushroom farms can deliver their harvest to restaurants very quickly.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5: 'picked early in the morning and delivered... to local restaurants and shops within hours'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "In the 1800s, growers in Paris cultivated mushrooms in old limestone ________.",
+        "answer": [
+         "quarries"
+        ],
+        "explain": "Paragraph 1: 'disused limestone quarries beneath the French capital'."
+       },
+       {
+        "n": 9,
+        "q": "Modern farms use fans and ________ systems to keep the air damp.",
+        "answer": [
+         "misting"
+        ],
+        "explain": "Paragraph 2: 'fans and misting systems to keep the air moist'."
+       },
+       {
+        "n": 10,
+        "q": "Unlike green plants, mushrooms do not get their energy from ________.",
+        "answer": [
+         "sunlight"
+        ],
+        "explain": "Paragraph 2: 'they do not obtain energy from sunlight'."
+       },
+       {
+        "n": 11,
+        "q": "After harvest, leftover growing material is often given to local gardeners as ________.",
+        "answer": [
+         "compost"
+        ],
+        "explain": "Paragraph 3: 'give it to local gardeners as compost'."
+       },
+       {
+        "n": 12,
+        "q": "One farm in London is located inside deep wartime ________.",
+        "answer": [
+         "shelters"
+        ],
+        "explain": "Paragraph 4: 'operates inside old wartime shelters'."
+       },
+       {
+        "n": 13,
+        "q": "Fresh mushrooms lose their ________ quickly if transported over long distances.",
+        "answer": [
+         "flavour"
+        ],
+        "explain": "Paragraph 5: 'lose their flavour quickly during long-distance transport'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Why Bridges Sway: Lessons from Engineering Mistakes",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "In June 2000, thousands of Londoners gathered to walk across the newly opened Millennium Bridge, the city's first pedestrian crossing over the River Thames for more than a century. Within minutes, however, walkers noticed something alarming. The sleek steel deck was swaying noticeably from side to side. Within two days, officials closed the bridge for safety checks, and newspapers quickly nicknamed it the 'Wobbly Bridge'. How could experienced modern engineers overlook such a basic problem?"
+     },
+     {
+      "label": "B",
+      "text": "The answer lay in how human beings walk. When a person takes a step, their weight shifts slightly to the left and right as well as forward. Normally, in a crowd, thousands of pedestrians step at different times, so these tiny sideways forces cancel one another out. On the Millennium Bridge, however, the long, flexible span began to move slightly under the weight of the crowd. To keep their balance, walkers instinctively adjusted their pace to match the movement of the deck beneath their feet. Soon, hundreds of people were unintentionally stepping in time, pushing the bridge further sideways with every stride."
+     },
+     {
+      "label": "C",
+      "text": "It was not the first time a bridge had surprised its designers. Sixty years earlier, in November 1940, the newly built Tacoma Narrows Bridge in the United States suffered a far more dramatic fate. In a steady moderate wind — not even a storm — the long suspension bridge began to twist violently like a ribbon. Within a few hours, the concrete roadway broke apart and plunged into the water below. Fortunately, nobody was killed, and a local camera-shop owner captured the entire collapse on film, turning the disaster into one of the most famous lessons in engineering history."
+     },
+     {
+      "label": "D",
+      "text": "At Tacoma Narrows, the culprit was not footsteps but resonance and aerodynamic flutter. Every structure has a natural frequency at which it tends to vibrate. Think of pushing a child on a swing: a series of gentle pushes delivered at just the right rhythm sends the swing higher and higher. In the same way, steady winds passing over the solid, flat sides of the Tacoma Narrows deck created regular swirling forces that matched the bridge's natural twisting rhythm. Before 1940, designers focused mainly on making bridges strong enough to carry heavy loads and resist straight-on wind pressure; few realised how dangerous rhythmic motion could be."
+     },
+     {
+      "label": "E",
+      "text": "Engineers solved the Millennium Bridge problem without tearing the structure down. After eighteen months of study, they fitted dozens of dampers beneath the deck. Some were viscous dampers — essentially large shock absorbers filled with thick fluid — while others were tuned mass dampers, heavy steel weights mounted on springs that move slightly out of step with the bridge to cancel out its sway. When the bridge reopened in 2002, it remained completely steady even under dense crowds."
+     },
+     {
+      "label": "F",
+      "text": "Today, engineers no longer wait until opening day to discover how a bridge behaves in motion. Long before construction begins, design teams build detailed scale models and place them inside wind tunnels to measure how air flows around the deck. They also run powerful computer simulations that test thousands of combinations of wind speed, vehicle weight and pedestrian crowds. Mistakes such as Tacoma Narrows and the Millennium Bridge were costly and embarrassing, yet each one forced the profession to look more closely at the invisible forces acting on the structures we rely on."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A famous collapse caught on film"
+       },
+       {
+        "key": "ii",
+        "text": "How walking in step creates sideways force"
+       },
+       {
+        "key": "iii",
+        "text": "How steady wind builds up rhythmic motion"
+       },
+       {
+        "key": "iv",
+        "text": "An unexpected problem on opening day"
+       },
+       {
+        "key": "v",
+        "text": "Devices used to absorb unwanted movement"
+       },
+       {
+        "key": "vi",
+        "text": "Testing designs before building begins"
+       },
+       {
+        "key": "vii",
+        "text": "Why stone bridges are stronger than steel ones"
+       },
+       {
+        "key": "viii",
+        "text": "The rising cost of bridge repairs"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "Paragraph A describes the Millennium Bridge swaying unexpectedly right after opening in June 2000."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B explains how walkers adjusted their pace and stepped in time, creating sideways force."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "i",
+        "explain": "Paragraph C describes the 1940 collapse of the Tacoma Narrows Bridge, which was caught on film."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iii",
+        "explain": "Paragraph D explains resonance and how steady winds built up twisting motion like pushing a swing."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E describes fitting viscous and tuned mass dampers to absorb the sway."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F describes wind-tunnel scale models and computer simulations used before construction."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What happened when the Millennium Bridge opened in June 2000?",
+        "options": [
+         "Strong winds damaged one of its cables.",
+         "Walkers caused the deck to move from side to side.",
+         "Parts of the steel roadway fell into the river.",
+         "It remained closed because of safety fears."
+        ],
+        "answer": "B",
+        "explain": "Paragraph A states that 'The sleek steel deck was swaying noticeably from side to side' when thousands walked across."
+       },
+       {
+        "n": 21,
+        "q": "According to paragraph B, why did the movement of the Millennium Bridge increase?",
+        "options": [
+         "People were running across to escape bad weather.",
+         "Crowds stood still on one side of the bridge.",
+         "Walkers naturally adjusted their steps to match the sway.",
+         "The steel deck was too heavy for its supports."
+        ],
+        "answer": "C",
+        "explain": "Walkers 'instinctively adjusted their pace to match the movement of the deck', stepping in time."
+       },
+       {
+        "n": 22,
+        "q": "The writer uses the example of pushing a child on a swing in paragraph D to illustrate",
+        "options": [
+         "why modern bridges are lighter than older ones.",
+         "how small repeated forces can create large movements.",
+         "why engineers test bridges with heavy weights.",
+         "how strong winds can bend steel supports."
+        ],
+        "answer": "B",
+        "explain": "Gentle pushes at the right rhythm send the swing higher and higher, just as regular wind forces amplified twisting."
+       },
+       {
+        "n": 23,
+        "q": "How was the Millennium Bridge made steady before reopening in 2002?",
+        "options": [
+         "The number of pedestrians allowed on it was strictly limited.",
+         "Its steel deck was replaced with concrete.",
+         "New supporting towers were built in the river.",
+         "Special dampers were installed beneath the deck."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: 'they fitted dozens of dampers beneath the deck'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Before 1940, bridge designers concentrated mainly on carrying heavy **(24)** and resisting direct wind pressure. The collapse of the Tacoma Narrows Bridge showed that even moderate wind could trigger dangerous **(25)** if its rhythm matched the structure's natural motion. Today, engineers rely on **(26)** and wind-tunnel tests before construction begins.",
+      "options": [
+       {
+        "key": "A",
+        "text": "loads"
+       },
+       {
+        "key": "B",
+        "text": "vibrations"
+       },
+       {
+        "key": "C",
+        "text": "computers"
+       },
+       {
+        "key": "D",
+        "text": "storms"
+       },
+       {
+        "key": "E",
+        "text": "repairs"
+       },
+       {
+        "key": "F",
+        "text": "accidents"
+       },
+       {
+        "key": "G",
+        "text": "rivers"
+       },
+       {
+        "key": "H",
+        "text": "budgets"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph D: 'making bridges strong enough to carry heavy loads'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph D explains resonance, natural frequency to vibrate, and rhythmic motion."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph F: 'run powerful computer simulations' alongside wind tunnels."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The Myth of Multitasking: How Human Attention Works",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In a modern office or study room, doing several things at once feels almost unavoidable. A student reads an online article while answering text messages and checking email notifications; an office worker joins a video call while typing a report. Many people take pride in this ability, believing that multitasking saves time and proves mental agility. Yet decades of research in cognitive psychology suggest the opposite: what we call multitasking is usually an illusion, and most people overestimate how well they handle competing demands."
+     },
+     {
+      "label": "",
+      "text": "According to neuroscientist Earl Miller, the human brain is not built to process two complex thoughts at the exact same moment. Simple automatic actions — such as walking while chewing gum — can run smoothly together because they require little conscious control. When tasks demand real thought, however, the prefrontal cortex switches rapidly back and forth between them rather than handling them simultaneously. Because these shifts happen in fractions of a second, we feel as though we are doing two things at once, even though our attention is actually jumping from one track to the other."
+     },
+     {
+      "label": "",
+      "text": "This rapid switching is not free. In a widely cited series of experiments, psychologists David Meyer and Joshua Rubinstein measured how people performed when alternating between different kinds of tasks, such as solving maths problems and identifying geometric shapes. Even when the rules were simple, participants lost measurable amounts of time each time they changed tasks. The researchers called this penalty a 'task-switching cost': the brain must briefly turn off the rules for the previous activity and load the rules for the new one. Over a full day of constant interruptions, these tiny delays add up to a substantial loss of productive time."
+     },
+     {
+      "label": "",
+      "text": "One might expect that people who practise media multitasking every day would become experts at it. In 2009, Stanford University researcher Clifford Nass and his colleagues tested this assumption by comparing students who regularly used many media streams at once with peers who preferred to focus on one thing at a time. Surprisingly, the heavy multitaskers performed worse on every measure — including filtering out irrelevant distractions, remembering items in order, and even switching between tasks. Rather than sharpening attention, constant juggling seemed to make people more vulnerable to anything shiny or new in their environment."
+     },
+     {
+      "label": "",
+      "text": "The consequences can be far more serious than a slow essay when attention is divided on the road. Psychologist David Strayer has spent years studying driver distraction using driving simulators and real-road tests. His research shows that talking on a mobile phone — even a hands-free device that leaves both hands on the steering wheel — impairs a driver's reaction times roughly as much as driving with a blood-alcohol level at the legal limit. The danger comes not from holding the phone, Strayer argues, but from 'inattention blindness': the driver's eyes look straight ahead, yet the mental effort of holding a conversation prevents the brain from registering hazards in time."
+     },
+     {
+      "label": "",
+      "text": "In everyday workplaces, interruptions do not only come from outside. Researcher Gloria Mark observed office employees over several days and found that they switched tasks on average every three minutes — and roughly half of those switches were self-interrupted, such as stopping work to check an inbox without any alert sounding. After an interruption, it often took more than twenty minutes to return fully to the original task. Fortunately, the solution does not require abandoning technology altogether. Setting aside fixed blocks of time to focus on a single demanding task, silencing non-urgent alerts and keeping phones out of sight during study sessions are simple ways to protect deep concentration. Attention, after all, works best when it is given one clear job at a time."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in the passage? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Most people have an overly optimistic view of their ability to multitask.",
+        "answer": "YES",
+        "explain": "Paragraph 1: 'most people overestimate how well they handle competing demands'."
+       },
+       {
+        "n": 28,
+        "q": "Switching quickly between two thinking tasks takes no extra time.",
+        "answer": "NO",
+        "explain": "Paragraph 3: 'participants lost measurable amounts of time each time they changed tasks'."
+       },
+       {
+        "n": 29,
+        "q": "People who regularly use several media streams at once are better at ignoring distractions.",
+        "answer": "NO",
+        "explain": "Paragraph 4: heavy multitaskers performed worse at 'filtering out irrelevant distractions'."
+       },
+       {
+        "n": 30,
+        "q": "Listening to instrumental music while studying harms concentration for most students.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses text messages, notifications and phone calls, never instrumental music."
+       },
+       {
+        "n": 31,
+        "q": "Reserving set periods for a single task is a practical way to protect concentration.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'Setting aside fixed blocks of time to focus on a single demanding task... are simple ways to protect deep concentration'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "David Meyer and Joshua Rubinstein"
+       },
+       {
+        "key": "B",
+        "text": "Clifford Nass"
+       },
+       {
+        "key": "C",
+        "text": "David Strayer"
+       },
+       {
+        "key": "D",
+        "text": "Gloria Mark"
+       },
+       {
+        "key": "E",
+        "text": "Earl Miller"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "found that heavy media users performed poorly on attention and memory tests",
+        "answer": "B",
+        "explain": "Paragraph 4: Clifford Nass compared heavy media multitaskers with single-taskers."
+       },
+       {
+        "n": 33,
+        "q": "observed that workers frequently interrupt themselves even without alerts",
+        "answer": "D",
+        "explain": "Paragraph 6: Gloria Mark found roughly half of switches were self-interrupted."
+       },
+       {
+        "n": 34,
+        "q": "demonstrated that hands-free phone calls slow drivers' reactions as much as alcohol",
+        "answer": "C",
+        "explain": "Paragraph 5: David Strayer's driving simulator and road tests."
+       },
+       {
+        "n": 35,
+        "q": "measured the time penalty when people switch between maths and shape tasks",
+        "answer": "A",
+        "explain": "Paragraph 3: Meyer and Rubinstein's task-switching cost experiments."
+       },
+       {
+        "n": 36,
+        "q": "explained that the brain jumps rapidly between complex thoughts rather than processing them together",
+        "answer": "E",
+        "explain": "Paragraph 2: Earl Miller describes the prefrontal cortex switching rapidly back and forth."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "What does 'task-switching cost' refer to in paragraph 3?",
+        "options": [
+         "The money companies lose when employees chat online",
+         "The extra time the brain takes to shift from one set of rules to another",
+         "The cost of buying software to block notifications",
+         "The physical tiredness caused by long hours at a desk"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 3 explains it as the time lost while the brain turns off rules for the old task and loads rules for the new one."
+       },
+       {
+        "n": 38,
+        "q": "What surprised Clifford Nass and his colleagues in their 2009 study?",
+        "options": [
+         "Frequent multitaskers were worse even at switching between tasks.",
+         "Students who focused on one task refused to finish the test.",
+         "Older participants could ignore distractions easily.",
+         "Heavy media users had stronger short-term memory."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4: 'Surprisingly, the heavy multitaskers performed worse on every measure — including... switching between tasks.'"
+       },
+       {
+        "n": 39,
+        "q": "According to David Strayer, why are hands-free phone conversations dangerous while driving?",
+        "options": [
+         "Drivers frequently take their eyes off the road to check the screen.",
+         "Hands-free microphones often fail in noisy traffic.",
+         "Mental attention is pulled away from spotting hazards ahead.",
+         "Drivers feel overconfident when both hands are on the wheel."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 5: 'the mental effort of holding a conversation prevents the brain from registering hazards in time'."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's main conclusion in the passage?",
+        "options": [
+         "People should stop using smartphones and computers at work.",
+         "Modern education should train children to multitask earlier.",
+         "Human concentration is most effective when focused on one demanding task at a time.",
+         "Only simple physical habits can be improved through practice."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6 concludes: 'Attention, after all, works best when it is given one clear job at a time.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the average number of books borrowed per person per year from public libraries in four towns between 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Average books borrowed per person per year, 2010–2020",
+     "unit": "books",
+     "labels": [
+      "2010",
+      "2012",
+      "2014",
+      "2016",
+      "2018",
+      "2020"
+     ],
+     "series": [
+      {
+       "name": "Town A",
+       "values": [
+        14,
+        13,
+        11,
+        9,
+        8,
+        6
+       ]
+      },
+      {
+       "name": "Town B",
+       "values": [
+        8,
+        10,
+        12,
+        15,
+        17,
+        19
+       ]
+      },
+      {
+       "name": "Town C",
+       "values": [
+        10,
+        10,
+        11,
+        10,
+        9,
+        10
+       ]
+      },
+      {
+       "name": "Town D",
+       "values": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart description (four towns, 2010–2020).",
+      "vi": "Mở bài: diễn đạt lại đề bài (bốn thị trấn, giai đoạn 2010–2020)."
+     },
+     {
+      "en": "Overview: Town B and Town D saw steady increases, Town A declined sharply, and Town C remained stable.",
+      "vi": "Tổng quan: thị trấn B và D tăng đều, thị trấn A giảm mạnh, thị trấn C giữ ổn định."
+     },
+     {
+      "en": "Body 1: Rising trends — Town B (overtaking Town A to finish highest) and Town D (tripling from lowest).",
+      "vi": "Thân bài 1: nhóm tăng — thị trấn B (vượt A để đứng đầu) và thị trấn D (tăng gấp ba từ mức thấp nhất)."
+     },
+     {
+      "en": "Body 2: Declining and stable trends — Town A (highest in 2010, lowest by 2020) and Town C.",
+      "vi": "Thân bài 2: nhóm giảm và ổn định — thị trấn A (cao nhất năm 2010, thấp nhất năm 2020) và thị trấn C."
+     }
+    ],
+    "modelBand": "Band 7",
+    "model": "The line graph compares the average number of books borrowed annually per resident from public libraries in four towns over a ten-year period from 2010 to 2020.\n\nOverall, library borrowing rose steadily in Towns B and D, whereas Town A experienced a marked decline. Meanwhile, the figure for Town C remained relatively stable throughout the decade.\n\nIn 2010, residents of Town B borrowed an average of 8 books per year, but this number grew consistently, overtaking Town A after 2012 and reaching a peak of 19 books in 2020 — the highest of all four towns. Town D started with the lowest borrowing rate, at just 4 books per person, yet it tripled over the period to finish at 12 books in 2020.\n\nBy contrast, Town A began the decade with the highest figure, at 14 books per resident, before falling steadily every two years to end at only 6 books, the lowest rate in 2020. Finally, borrowing in Town C showed very little change, fluctuating slightly between 9 and 11 books and ending the period at 10 books, the same level as in 2010.",
+    "notes": {
+     "en": "Clear overview summarising main trends without figures; logical grouping into rising vs falling/stable towns; accurate comparisons (*overtaking, tripled, highest/lowest*); about 185 words.",
+     "vi": "Đoạn tổng quan rõ ràng, không nêu số liệu chi tiết; chia nhóm hợp lý giữa thị trấn tăng và giảm/ổn định; so sánh chính xác (*overtaking, tripled, highest/lowest*); khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, young people are increasingly leaving rural areas to live and work in large cities.\n\nWhat are the reasons for this trend, and what problems can it cause for both rural areas and cities?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: introduce rural-to-urban migration among youth and state the essay will examine causes and problems for both regions.",
+      "vi": "Mở bài: giới thiệu xu hướng người trẻ rời nông thôn ra thành phố lớn và nêu mục đích bài viết phân tích nguyên nhân cùng hệ quả cho cả hai khu vực."
+     },
+     {
+      "en": "Body 1: Reasons — better jobs/salaries, access to universities, modern lifestyle and services.",
+      "vi": "Thân bài 1: Nguyên nhân — cơ hội việc làm/thu nhập tốt hơn, tiếp cận đại học, đời sống và dịch vụ hiện đại."
+     },
+     {
+      "en": "Body 2: Problems — rural areas face ageing population and labour shortages; cities face overcrowding, housing costs and pressure on infrastructure.",
+      "vi": "Thân bài 2: Hệ quả — nông thôn bị già hóa dân số và thiếu lao động; thành phố chịu quá tải, giá nhà cao và áp lực hạ tầng."
+     },
+     {
+      "en": "Conclusion: summarise causes and balanced impacts on both countryside and urban centres.",
+      "vi": "Kết bài: tóm tắt nguyên nhân và tác động hai chiều lên cả nông thôn lẫn đô thị."
+     }
+    ],
+    "modelBand": "Band 7",
+    "model": "In recent decades, a growing number of young adults have moved away from villages and small towns in order to settle in major cities. This trend is driven largely by economic and educational opportunities, and it creates significant challenges for both the countryside and urban centres.\n\nThere are two main reasons why young people are drawn to large cities. First, urban areas offer far wider career prospects and higher wages than rural regions, where employment is often limited to agriculture or small local businesses. Graduates in fields such as technology, finance or design usually have little choice but to relocate to metropolitan centres to find suitable work. Second, big cities provide better access to universities, training courses and modern facilities such as hospitals, public transport and entertainment, which makes urban life especially appealing to ambitious young people.\n\nHowever, this migration brings serious problems for both sides. In rural areas, the departure of working-age residents leaves behind an ageing population and a shortage of labour. Local farms struggle to find workers, while rural schools, clinics and shops may close because there are no longer enough customers or young families to support them. At the same time, rapid population growth puts severe pressure on large cities. Housing becomes increasingly expensive, forcing many newcomers into cramped apartments far from the centre, while roads, buses and hospitals become overcrowded.\n\nIn conclusion, young people leave the countryside mainly in search of better jobs, education and services. Although their move is understandable on an individual level, it can weaken rural communities while placing heavy strain on urban housing and infrastructure.",
+    "notes": {
+     "en": "Fully addresses both parts of the prompt (reasons + problems for both rural areas and cities); clear paragraphing with topic sentences; natural linkers (*However, At the same time, In conclusion*); accurate vocabulary (*metropolitan centres, working-age residents, ageing population*); about 280 words.",
+     "vi": "Trả lời đầy đủ hai vế đề bài (nguyên nhân + vấn đề cho cả nông thôn và thành phố); bố cục đoạn rõ ràng với câu chủ đề; liên từ tự nhiên (*However, At the same time, In conclusion*); từ vựng chính xác (*metropolitan centres, working-age residents, ageing population*); khoảng 280 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Where is your hometown, and what is it like?",
+      "model": "I'm from Hue, a coastal city in central Vietnam. It's famous for its historic citadel, quiet river and traditional food, and although it's growing, the pace of life is still much calmer than in big commercial cities."
+     },
+     {
+      "q": "What do you like most about your neighbourhood?",
+      "model": "What I enjoy most is how convenient it is on foot. There's a small fresh market, a park and several cafés within five minutes of my house, so I rarely need to use a motorbike for daily errands."
+     },
+     {
+      "q": "Do you enjoy cooking at home?",
+      "model": "Yes, I do, especially at weekends when I'm not in a rush. On weekdays I usually stick to quick dishes like stir-fried vegetables and eggs, but on Sundays I like trying longer recipes with my family."
+     },
+     {
+      "q": "Who taught you how to cook?",
+      "model": "Mostly my mother. When I was in secondary school, she used to ask me to help wash rice and chop vegetables, and gradually I picked up how to balance flavours just by watching her."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful website or app that you often use.",
+     "points": [
+      "what the website or app is",
+      "how often you use it",
+      "what you use it for"
+     ],
+     "final": "and explain why you find it useful.",
+     "model": "I'd like to talk about a digital map and public-transport app that I use almost every day. It's a free navigation app on my phone, and I first installed it when I moved to a larger city for university.\n\nAt first I only opened it when I was completely lost, but now I check it several times a week. Mostly I use it to plan bus routes across town, check how long a journey will take during rush hour, and find small local places like bookshops or quiet cafés near campus.\n\nThe main reason I find it so useful is that it saves both time and stress. Before I started using it, I often got off at the wrong bus stop or waited ages because I didn't know a route had changed. Now the app shows real-time arrival times and even warns me if a street is flooded or blocked by roadworks. It also lets me save my favourite places and check opening hours before I leave home, which stops me from making wasted trips. Even though I know my neighbourhood much better now, I still rely on it whenever I visit a new part of the city."
+    },
+    "questions": [
+     {
+      "q": "Have you ever recommended this app to other people?",
+      "model": "Yes, quite often. Whenever first-year students arrive from other provinces, I tell them to download it right away because it makes getting around by bus so much easier."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Do people today rely too much on smartphone apps in daily life?",
+      "model": "In some ways, yes. For example, many of us no longer memorise phone numbers or learn how to read a paper map because our phones do those jobs for us. At the same time, apps make everyday tasks like banking or checking train times much faster, so the key is using them as tools rather than letting them replace basic life skills."
+     },
+     {
+      "q": "What problems can happen when people spend too much time online?",
+      "model": "One obvious problem is poor concentration. When people constantly check messages or short videos, they can find it harder to read a long book or focus on studying. Another issue is that spending evenings on a screen can reduce face-to-face time with family and affect sleep quality."
+     },
+     {
+      "q": "How can schools help young people use digital information more wisely?",
+      "model": "Schools can teach students how to check whether a website is reliable rather than accepting the first result they see. For instance, teachers can show pupils how to compare sources, spot exaggerated headlines and check who paid for an article. Giving students practical exercises like that is much more effective than simply telling them to stay off the internet."
+     }
+    ]
+   }
+  ]
+ }
+}
