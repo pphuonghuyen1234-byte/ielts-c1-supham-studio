@@ -1,0 +1,799 @@
+{
+ "id": "ielts-listening-16",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 16",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a community printmaking studio to enquire about membership and a beginner's workshop.",
+    "script": [
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Good morning, Halcyon Print Studio, Mark speaking. How can I help?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Hi Mark. I'd like to enquire about joining the studio and booking one of your introductory workshops."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Certainly. Let me open a new enquiry form and take a few details first. What's your full name?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "It's Clara Berridge. That's B, E, double R, I, D, G, E."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Got it, thank you. And your current address? Just the street name and number is fine."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "I've just moved from Bridge Street, actually, so my new address is 34 Tanners Street. That's T, A, double N, E, R, S."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "34 Tanners Street. Great. Now, we offer three types of membership once you've completed an induction. There's full-time access for £65 a month, weekend-only at £40, or an evening membership at £35 for weekdays after five."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "I'd love full-time, really, though with my job I'd barely get here before six, and I often work Saturdays. Let's put me down for the evening option."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "No problem—you can always upgrade later if your hours change. Which beginner's workshop were you hoping to take?"
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Well, I originally wanted to try screenprinting, because I've seen some lovely posters made that way."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Ah, our screenprinting classes are completely full until July, I'm afraid. Etching needs prior experience, so for complete beginners right now we've got places on our linocut workshop."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Linocut sounds fun too—I'll go for that."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Lovely. Let me check the June dates. We had a session on 7 June, wait—no, the last seat on that one was taken this morning. The next available date is 14 June, from ten till four."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "14 June works well for me."
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Let's talk fees. Normally the one-day workshop is £55 and the safety induction is £20, which would come to £75. However, because you're signing up for membership at the same time, there's a discount, bringing the combined total to £68."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Oh, that's reasonable. Do I need to buy any carving tools or inks beforehand?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Not at all. We provide all the blades, rollers, inks and paper, and we keep disposable gloves by the sinks. The only thing we ask you to bring is an apron, because block-printing ink can stain clothes."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Right, I'll remember that. Also, I'll probably drive over for the workshop—is there somewhere to park nearby?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Don't try to park on the street outside, as it's residents-only, and the railway station car park charges quite a lot. Your best bet is the council car park behind the library—it's free on Saturdays and after five on weekdays, and just a two-minute walk."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Behind the library, got it. And one last question: once I'm a member, can I leave damp prints on site to dry?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "Yes, everyone can use the drying racks, and if you want a lockable storage drawer of your own, there's no rent—just a refundable deposit of £15. We used to charge £20 last year before we installed the smaller drawers."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "That's really helpful. Who will be teaching the workshop on the 14th?"
+     },
+     {
+      "sp": "Mark",
+      "v": "m1",
+      "text": "You'll be with Ms Pritchard—that's P, R, I, T, C, H, A, R, D. She's fantastic with beginners. I'll email you the booking confirmation now."
+     },
+     {
+      "sp": "Clara",
+      "v": "f1",
+      "text": "Thanks very much, Mark. Bye!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Halcyon Print Studio — Membership & Workshop Booking",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Clara ________",
+        "answer": [
+         "Berridge"
+        ],
+        "explain": "Clara spells out her surname: 'B, E, double R, I, D, G, E'."
+       },
+       {
+        "n": 2,
+        "q": "Address: 34 ________ Street",
+        "answer": [
+         "Tanners"
+        ],
+        "explain": "She has moved from Bridge Street to '34 Tanners Street', spelled 'T, A, double N, E, R, S'."
+       },
+       {
+        "n": 3,
+        "q": "Membership option chosen: ________",
+        "answer": [
+         "evening"
+        ],
+        "explain": "Because of her work hours and Saturday shifts, she chooses 'the evening option'."
+       },
+       {
+        "n": 4,
+        "q": "Workshop booked: Introduction to ________",
+        "answer": [
+         "linocut"
+        ],
+        "explain": "Screenprinting is full until July and etching requires experience, so she books 'our linocut workshop'."
+       },
+       {
+        "n": 5,
+        "q": "Date of workshop: ________ June",
+        "answer": [
+         "14"
+        ],
+        "explain": "7 June is already full; 'The next available date is 14 June'."
+       },
+       {
+        "n": 6,
+        "q": "Combined fee (induction and workshop): £________",
+        "answer": [
+         "68"
+        ],
+        "explain": "With the membership discount, the combined total drops from £75 to '£68'."
+       },
+       {
+        "n": 7,
+        "q": "Must bring to the session: an ________",
+        "answer": [
+         "apron"
+        ],
+        "explain": "Tools, inks, paper and gloves are supplied; 'the only thing we ask you to bring is an apron'."
+       },
+       {
+        "n": 8,
+        "q": "Free parking available behind the ________",
+        "answer": [
+         "library"
+        ],
+        "explain": "Street parking is residents-only and the station is expensive; free parking is 'behind the library'."
+       },
+       {
+        "n": 9,
+        "q": "Refundable deposit for a storage drawer: £________",
+        "answer": [
+         "15"
+        ],
+        "explain": "The deposit is now '£15' (down from £20 last year)."
+       },
+       {
+        "n": 10,
+        "q": "Workshop tutor: Ms ________",
+        "answer": [
+         "Pritchard"
+        ],
+        "explain": "Mark spells the tutor's surname: 'P, R, I, T, C, H, A, R, D'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A station manager gives an induction talk to new volunteers at Calder Valley Community Radio.",
+    "script": [
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Welcome, everyone, to Calder Valley Community Radio. My name's Helen, and as station manager I'd like to give you a quick overview of how we work before we tour the building."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "People often assume the station began as an arts project to publicise local music festivals, or as a media training scheme linked to the college. Both of those things came much later. The real reason we launched back in 2012 was far more practical: severe river flooding had cut off three nearby villages the winter before, leaving residents without reliable updates, so a group of locals set up a community transmitter to broadcast emergency flood warnings and road closures."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Of course, running a station costs money. For our first few years we depended on a council grant, and although that grant was actually renewed last year, it now covers less than a quarter of our bills. Listener donations help at fundraising events, too, yet about sixty per cent of our income today comes from sponsorship and short advertisements bought by independent shops and tradespeople across the valley."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Once you've finished training, you'll find our on-air guidelines refreshingly flexible. Unlike commercial stations, we don't require presenters to submit playlists two days ahead, and once you feel confident, you're welcome to take live phone calls without a producer screening them first. However, under the terms of our broadcasting licence, there is one strict rule: presenters must never express personal political opinions on air, even in casual conversation."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Who listens to us? Retired residents have always formed a loyal base, and their numbers remain steady. What's grown fastest over the past twelve months is daytime listening among people working from home, who tell us they appreciate friendly local voices while they're at their desks. By contrast, commuter figures during the morning drive have actually dipped slightly."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Before we look round, a quick note on next month's outside broadcast at the Agricultural Show. Plenty of volunteers have already signed up to staff the publicity tent, and our portable transmitter came back from servicing yesterday in perfect working order. The only snag is that the show committee still hasn't issued our vehicle pass for the main arena, so I'm chasing them for permission to park the broadcast van."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Right, let me talk you through the five main rooms you'll be using on the ground floor."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "First is Studio One, our main live room. Volunteers sometimes assume it's reserved exclusively for senior producers because the breakfast show goes out from there, but that's not the case—you'll all train on it. In fact, last Friday engineers finished fitting it with new microphones, so the sound quality is crisper than ever."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Next door is Studio Two, normally used for pre-recording interviews. If you look at the door today, you'll see a hazard notice: electricians are replacing some faulty wall sockets, so it's temporarily closed for rewiring until Tuesday morning."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Further along the corridor is our Vinyl Archive, holding over eight thousand records. You don't need to reserve a slot to browse in there—just drop in whenever the station is open. Bear in mind, though, that the stacked crates along the back wall contain hundreds of records donated by a retired DJ last month that haven't been entered into the catalogue yet, so they won't show up on the computer."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Opposite that is the Editing Suite, which has three audio workstations. Because demand gets very heavy in the evenings, you can't simply walk in and hope a computer is free; you have to reserve a two-hour slot online beforehand through the volunteer portal."
+     },
+     {
+      "sp": "Helen",
+      "v": "f2",
+      "text": "Finally, at the end of the hall is the Meeting Room. Don't move the stacks of boxes in the corner—on Tuesday and Thursday afternoons we share the room with a local charity that runs adult literacy classes, so please leave the tables clear whenever you've finished using it. Now, let's head down the corridor and take a look."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was Calder Valley Community Radio originally set up in 2012?",
+        "options": [
+         "to promote local music festivals",
+         "to broadcast emergency flood warnings",
+         "to give college students media experience"
+        ],
+        "answer": "B",
+        "explain": "Helen explains that music festivals and college training 'came much later'; the station launched in 2012 after severe flooding 'to broadcast emergency flood warnings and road closures'."
+       },
+       {
+        "n": 12,
+        "q": "What does Helen say about the station's current funding?",
+        "options": [
+         "Most of its income comes from local businesses.",
+         "It recently lost an important council grant.",
+         "Listener donations now cover all operating costs."
+        ],
+        "answer": "A",
+        "explain": "'about sixty per cent of our income today comes from sponsorship and short advertisements bought by independent shops and tradespeople'. The council grant was renewed, and donations only help at events."
+       },
+       {
+        "n": 13,
+        "q": "What rule must all presenters follow during live broadcasts?",
+        "options": [
+         "They must submit playlists two days in advance.",
+         "They must not state personal political opinions.",
+         "They must only take calls screened by a producer."
+        ],
+        "answer": "B",
+        "explain": "'presenters must never express personal political opinions on air'. Playlists do not need advance submission, and unscreened calls are allowed."
+       },
+       {
+        "n": 14,
+        "q": "According to Helen, which group of listeners has grown fastest over the past year?",
+        "options": [
+         "retired residents",
+         "morning commuters",
+         "people working from home"
+        ],
+        "answer": "C",
+        "explain": "'What's grown fastest over the past twelve months is daytime listening among people working from home'. Retired numbers are steady, and commuter figures dipped slightly."
+       },
+       {
+        "n": 15,
+        "q": "What problem does Helen mention regarding next month's outside broadcast?",
+        "options": [
+         "There are too few volunteers for the publicity tent.",
+         "The portable transmitter still needs servicing.",
+         "Permission to park the van has been delayed."
+        ],
+        "answer": "C",
+        "explain": "'the show committee still hasn't issued our vehicle pass… so I'm chasing them for permission to park the broadcast van'. Volunteers are plentiful and the transmitter is serviced."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What does Helen say about each of the following areas of the station? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "is shared with a local charity"
+       },
+       {
+        "key": "B",
+        "text": "is temporarily closed for rewiring"
+       },
+       {
+        "key": "C",
+        "text": "must be reserved online beforehand"
+       },
+       {
+        "key": "D",
+        "text": "has just been fitted with new microphones"
+       },
+       {
+        "key": "E",
+        "text": "is reserved exclusively for senior producers"
+       },
+       {
+        "key": "F",
+        "text": "holds donated material awaiting sorting"
+       },
+       {
+        "key": "G",
+        "text": "has strict limits on the number of people inside"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Studio One",
+        "answer": "D",
+        "explain": "'last Friday engineers finished fitting it with new microphones'. Helen explicitly notes it is NOT reserved for senior producers."
+       },
+       {
+        "n": 17,
+        "q": "Studio Two",
+        "answer": "B",
+        "explain": "'electricians are replacing some faulty wall sockets, so it's temporarily closed for rewiring until Tuesday morning'."
+       },
+       {
+        "n": 18,
+        "q": "The Vinyl Archive",
+        "answer": "F",
+        "explain": "It contains 'hundreds of records donated by a retired DJ last month that haven't been entered into the catalogue yet'."
+       },
+       {
+        "n": 19,
+        "q": "The Editing Suite",
+        "answer": "C",
+        "explain": "'you have to reserve a two-hour slot online beforehand through the volunteer portal'."
+       },
+       {
+        "n": 20,
+        "q": "The Meeting Room",
+        "answer": "A",
+        "explain": "'on Tuesday and Thursday afternoons we share the room with a local charity that runs adult literacy classes'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two ecology students, Nadia and Callum, discuss their field project comparing invertebrate diversity in old and newly planted hedgerows.",
+    "script": [
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Nadia, we've got until Friday to polish the hedgerow report. Looking back over the whole project, it's amazing how smooth parts of it were—I expected getting permission from farmers to walk onto their land would take weeks, yet every landowner said yes within a day."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That was a relief, and identifying the rarer ground beetles turned out fine too once Dr Patel lent us that illustrated key. What really threw our schedule off was the heavy rain in April—having to postpone three whole field days pushed our spring sampling back by nearly two weeks."
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Yeah, and then at the older hedgerow sites, sheep wandered through and knocked over half our pitfall traps twice, so we lost those samples completely. At least we managed to keep our sweep-netting strictly between nine and eleven each morning, so our timing stayed consistent."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "True. Now, looking at the actual numbers, we assumed the mature hedges would outperform the newly planted ones across every group, and for beetles and spiders they did—even earthworm density matched the textbook figures. What genuinely surprised me was that the young hedges attracted noticeably more bees and hoverflies than the old ones, probably because the young hawthorn and dog-rose were flowering so heavily in open sunlight."
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "I wouldn't have predicted that either. Speaking of numbers, how do you feel about the multivariate analysis we ran in R? Dr Patel asked why we didn't use a simpler test, though honestly a basic test wouldn't have shown the seasonal shift at all. What still bothers me is that with only twelve hedge sections overall, our sample size might be too small for that model—it could be exaggerating minor differences."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Hmm, good point to flag in our limitations. Personally, I just wish I'd learnt how to code in R last term instead of scrambling this week! Anyway, did you see Dr Patel's email about our draft presentation?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Yes—I braced myself for criticism of the six-minute background section on hedgerow policy, yet she said that gave helpful context, and she liked our site photographs. Where she told us to make major changes was the soil moisture and pH section—putting raw percentages in dense tables made the comparison almost unreadable."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Right, we'll turn those into clear visuals for the talk. As for the written report, what should we tackle before Friday? Do we need one more autumn sweep to boost the data?"
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "No time, and mixing another season in now would distort the comparison. What about dropping site four, the roadside hedge, since vehicle fumes might have skewed the counts?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I'd keep it in—it reflects real farmland conditions, as long as we note the road in our discussion. What we really must do tomorrow afternoon is recheck those jars of preserved flies under the microscope. A couple of our labels looked dubious."
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Agreed, let's book a lab bench for two o'clock. Now let's run through the four sections of the written draft to see what still needs editing."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Starting with the Introduction. The length is fine, and we don't need extra maps there, but reading the first two paragraphs again, they sound like a generic essay on agricultural subsidies before we even mention insects. I think we should rewrite the opening so it focuses straight on hedgerow ecology."
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Definitely. Then in the Methods section, I tried describing all twelve hedge locations in prose—north of the stream, east of the barn—and it's impossible to picture. Instead of tweaking the wording, let's add a map showing exactly where each hedge sits."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Much clearer. Next, the Results. Right now we've got that massive forty-two-row species checklist sitting in the middle of the main text, which breaks up the argument. If we move that complete checklist to an appendix at the back and leave the summary trends in the body, it'll read far better. We've already got plenty of line graphs, so we don't need a bar chart."
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Good call. And finally the Discussion—it's nearly two thousand words on its own, pushing us well over the word limit."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That's partly my fault for drifting onto nesting birds in the second half. Our citations are already up to date from the last five years, so we just need to shorten the text sharply to bring it under the limit."
+     },
+     {
+      "sp": "Callum",
+      "v": "m2",
+      "text": "Great—I'll tackle the Methods map tonight while you trim the Discussion."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO difficulties did the students experience when collecting their field data?",
+        "options": [
+         "getting permission from landowners",
+         "identifying rare beetle species",
+         "damage to traps caused by farm animals",
+         "working at inconsistent times of day",
+         "heavy rain delaying their fieldwork"
+        ],
+        "answer": [
+         "C",
+         "E"
+        ],
+        "explain": "Nadia mentions 'heavy rain in April' postponing three field days (E), and Callum notes that 'sheep wandered through and knocked over half our pitfall traps twice' (C). Landowners agreed quickly, beetles were easy with Dr Patel's key, and sampling times stayed consistent."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised the students most about the newly planted hedgerows?",
+        "options": [
+         "They supported more pollinators than the older hedges.",
+         "They held more beetles and spiders than expected.",
+         "They contained fewer earthworms than the literature suggested."
+        ],
+        "answer": "A",
+        "explain": "Nadia says: 'What genuinely surprised me was that the young hedges attracted noticeably more bees and hoverflies than the old ones'. Mature hedges won on beetles and spiders, and earthworms matched textbook figures."
+       },
+       {
+        "n": 24,
+        "q": "How does Callum feel about the statistical test they used?",
+        "options": [
+         "He doubts whether their sample size was large enough for it.",
+         "He regrets not learning the software earlier.",
+         "He thinks a simpler test would have been just as effective."
+        ],
+        "answer": "A",
+        "explain": "Callum says: 'with only twelve hedge sections overall, our sample size might be too small for that model'. It is Nadia who regrets not learning R earlier, and Callum rejects a basic test."
+       },
+       {
+        "n": 25,
+        "q": "What did Dr Patel criticise in their draft presentation?",
+        "options": [
+         "the length of the background section",
+         "the way the soil data was presented",
+         "the choice of site photographs"
+        ],
+        "answer": "B",
+        "explain": "Dr Patel wanted major changes to 'the soil moisture and pH section—putting raw percentages in dense tables made the comparison almost unreadable'. She approved of the background section and photos."
+       },
+       {
+        "n": 26,
+        "q": "What do Nadia and Callum agree to do before submitting the final report?",
+        "options": [
+         "collect an extra set of autumn samples",
+         "exclude the data from the roadside hedge",
+         "recheck the preserved specimens in the lab"
+        ],
+        "answer": "C",
+        "explain": "They agree to 'recheck those jars of preserved flies under the microscope' tomorrow afternoon. They rule out extra autumn sampling and decide to keep the roadside hedge data."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What change do the students decide to make to each of the following sections of their written report? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "add a map"
+       },
+       {
+        "key": "B",
+        "text": "shorten the text"
+       },
+       {
+        "key": "C",
+        "text": "update the references"
+       },
+       {
+        "key": "D",
+        "text": "include a bar chart"
+       },
+       {
+        "key": "E",
+        "text": "rewrite the opening"
+       },
+       {
+        "key": "F",
+        "text": "move part of it to an appendix"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Introduction",
+        "answer": "E",
+        "explain": "Nadia proposes: 'we should rewrite the opening so it focuses straight on hedgerow ecology' rather than sounding like a generic essay on subsidies."
+       },
+       {
+        "n": 28,
+        "q": "Methods",
+        "answer": "A",
+        "explain": "Callum says describing locations in prose is confusing: 'let's add a map showing exactly where each hedge sits'."
+       },
+       {
+        "n": 29,
+        "q": "Results",
+        "answer": "F",
+        "explain": "Nadia suggests: 'move that complete checklist to an appendix at the back and leave the summary trends in the body'. A bar chart is rejected."
+       },
+       {
+        "n": 30,
+        "q": "Discussion",
+        "answer": "B",
+        "explain": "The Discussion is nearly 2,000 words and pushes them over the limit, so Nadia says 'we just need to shorten the text sharply'. References are already up to date."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecturer gives a talk on the history, production and recycling of aluminium.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Today we're going to trace the remarkable story of aluminium—a metal we now take for granted in drinks cans and window frames, yet one that for much of the nineteenth century was rarer and far more expensive than gold."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "That scarcity seems paradoxical when you consider its chemistry. Aluminium is actually the most abundant metal in the Earth's crust, making up roughly eight per cent of it by weight. The catch is that it binds so tightly to oxygen and other elements that it never appears in pure metallic form in nature. Separating it defeated metallurgists for generations."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The first tiny grains were isolated in 1825 by the Danish physicist Hans Christian Ørsted. He achieved this by heating aluminium chloride with potassium, a reaction that was both hazardous and extraordinarily costly. Thirty years later, a French chemist refined the technique using sodium, allowing small bars of the metal to be cast for the first time."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "At the Paris Exposition of 1855, a gleaming bar of this unfamiliar silver metal was displayed in a glass case directly beside the French crown jewels, drawing astonished crowds who marvelled at how light it felt in the hand. Emperor Napoleon III was so fascinated that he commissioned a set of aluminium cutlery and dinner plates. According to contemporary accounts, only his most honoured guests were served on aluminium, while lesser dignitaries had to make do with ordinary gold."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Aluminium's transformation from luxury curiosity to industrial workhorse came in 1886, through a famous coincidence. Working independently on opposite sides of the Atlantic, a young American named Charles Martin Hall and a Frenchman, Paul Héroult, patented virtually the same electrolytic process within months of each other. Both men dissolved aluminium oxide in a molten mineral bath and passed a powerful electric current through it, causing pure liquid aluminium to sink to the bottom of the vat."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Because this smelting technique consumed vast quantities of electricity, the earliest commercial plants could not rely on coal-fired stations alone. Instead, companies built their smelters beside large waterfalls, where cheap hydroelectric power was abundant—at Niagara Falls in North America, for instance, and in the Scottish Highlands."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Once prices tumbled, engineers began exploiting aluminium's unusual combination of properties. Unlike iron, which rusts away when exposed to damp air, aluminium resists corrosion remarkably well. The reason is that the moment bare aluminium meets air, an invisible, microscopic layer of oxide forms over its surface, sealing the metal underneath from further attack."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Equally vital was its low density—about a third that of steel. When alloyed with small amounts of copper or magnesium, aluminium became strong enough for demanding structural work. Early in the twentieth century, that strength-to-weight ratio made it indispensable for building aircraft, from early rigid airships through to modern commercial passenger jets."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Yet aluminium production carries a heavy environmental footprint. Extracting the raw ore—bauxite—and refining it chemically leaves behind millions of tonnes of caustic red mud. Stored in vast open lagoons, this waste poses a severe threat to local water supplies if retaining dams fail or overflow during heavy storms."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Fortunately, aluminium has one decisive environmental advantage: it can be recycled indefinitely without losing strength. Remelting scrap cans or car parts requires only around five per cent of the energy needed to extract fresh metal from mined ore—a saving of ninety-five per cent. That is why roughly three-quarters of all the aluminium ever produced is estimated to still be in active use today."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The Rise of Aluminium",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Abundant in the Earth's ________, but never occurs in pure form",
+        "answer": [
+         "crust"
+        ],
+        "explain": "'Aluminium is actually the most abundant metal in the Earth's crust'."
+       },
+       {
+        "n": 32,
+        "q": "1825: Ørsted produced tiny grains by heating aluminium chloride with ________",
+        "answer": [
+         "potassium"
+        ],
+        "explain": "'heating aluminium chloride with potassium, a reaction that was both hazardous and extraordinarily costly'."
+       },
+       {
+        "n": 33,
+        "q": "1855: Displayed at the Paris Exposition beside the crown ________",
+        "answer": [
+         "jewels"
+        ],
+        "explain": "'displayed in a glass case directly beside the French crown jewels'."
+       },
+       {
+        "n": 34,
+        "q": "Napoleon III gave honoured guests aluminium plates while others used ________",
+        "answer": [
+         "gold"
+        ],
+        "explain": "'lesser dignitaries had to make do with ordinary gold'."
+       },
+       {
+        "n": 35,
+        "q": "1886: Hall and Héroult extracted aluminium using an electric ________",
+        "answer": [
+         "current"
+        ],
+        "explain": "'passed a powerful electric current through it, causing pure liquid aluminium to sink'."
+       },
+       {
+        "n": 36,
+        "q": "Early smelters were located near ________ to obtain cheap electricity",
+        "answer": [
+         "waterfalls"
+        ],
+        "explain": "'companies built their smelters beside large waterfalls, where cheap hydroelectric power was abundant'."
+       },
+       {
+        "n": 37,
+        "q": "Resists corrosion because a thin layer of ________ seals the surface",
+        "answer": [
+         "oxide"
+        ],
+        "explain": "'an invisible, microscopic layer of oxide forms over its surface, sealing the metal underneath'."
+       },
+       {
+        "n": 38,
+        "q": "20th century: low weight made alloys essential for building ________",
+        "answer": [
+         "aircraft"
+        ],
+        "explain": "'that strength-to-weight ratio made it indispensable for building aircraft'."
+       },
+       {
+        "n": 39,
+        "q": "Refining bauxite produces toxic red ________ that threatens water supplies",
+        "answer": [
+         "mud"
+        ],
+        "explain": "'refining it chemically leaves behind millions of tonnes of caustic red mud'."
+       },
+       {
+        "n": 40,
+        "q": "Recycling scrap saves 95% of the ________ needed to produce new metal",
+        "answer": [
+         "energy"
+        ],
+        "explain": "'requires only around five per cent of the energy needed to extract fresh metal… a saving of ninety-five per cent'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

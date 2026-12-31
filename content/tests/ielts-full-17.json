@@ -1,0 +1,1490 @@
+{
+ "id": "ielts-full-17",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 17",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Beechwood Archery Club Enquiry",
+    "context": "A man phones an archery club to ask about joining a beginners' course.",
+    "script": [
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Good afternoon, Beechwood Archery Club. How can I help you?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Hello. I saw that you run courses for complete beginners, and I'd like to book a place."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Lovely! I can take your details now and reserve a spot for you. First, could I have your full name?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Yes, it's Daniel Callahan."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Certainly. It's C, A, double L, A, H, A, N. Callahan."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Thanks, Mr Callahan. And what's your home address?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "I live at 27 Briarwood Lane. That's B, R, I, A, R, W, double O, D."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "And your postcode?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "LS9 3HP."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Got it. Now, we offer our beginners' course on two weekend mornings. The Sunday session is already full, I'm afraid, but there are still spaces on Saturday, from ten until twelve."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Saturday morning actually suits me much better."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Great. Our current course ends in late March, and the next beginners' course starts on the twelfth of April. It runs for six weeks."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "The twelfth of April — let me note that down. And how much does it cost?"
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "The normal fee is £90, but new members who register online get a discount and pay £75."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Oh, that's really good value. I'll fill in the online form this evening. Do I need to buy my own bow before I start?"
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Not at all. We lend every beginner a bow and arrows for the full six weeks, plus a protective arm guard. We actually advise people not to buy equipment until they know what size suits them."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "That's sensible. Is there anything special I should wear?"
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Avoid very loose sleeves or jumpers, as they can catch the string. And please wear comfortable trainers, because you'll be standing for most of the session, both indoors and on the grass."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Okay, no problem. I've got a good pair."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "One quick question for our club records: how did you hear about Beechwood? Was it from a friend or through social media?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Neither, actually. I noticed a poster in the town hall last week while I was picking up a form."
+     },
+     {
+      "sp": "Secretary",
+      "v": "f1",
+      "text": "Oh, brilliant — we only put those up recently, so it's nice to know they work. On your first day, please don't use the main building entrance, as it stays locked on Saturday mornings. Just come through the side gate next to the tennis courts, and our coach will meet you on the lawn."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "The side gate next to the tennis courts. Thanks so much for your help!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Beechwood Archery Club — Beginners' Course Booking",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Daniel ________",
+        "answer": [
+         "Callahan"
+        ],
+        "explain": "Daniel spells his surname: C-A-double L-A-H-A-N."
+       },
+       {
+        "n": 2,
+        "q": "Address: 27 ________ Lane",
+        "answer": [
+         "Briarwood"
+        ],
+        "explain": "He spells the street name: B-R-I-A-R-W-double O-D."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "LS9 3HP",
+         "LS93HP"
+        ],
+        "explain": "Daniel gives his postcode clearly as LS9 3HP."
+       },
+       {
+        "n": 4,
+        "q": "Session day: ________ morning",
+        "answer": [
+         "Saturday"
+        ],
+        "explain": "Sunday is already full (distractor), so he books Saturday."
+       },
+       {
+        "n": 5,
+        "q": "Start date: 12th ________",
+        "answer": [
+         "April"
+        ],
+        "explain": "The current course ends in March, and the next begins on the twelfth of April."
+       },
+       {
+        "n": 6,
+        "q": "Course fee (online registration): £________",
+        "answer": [
+         "75"
+        ],
+        "explain": "£90 is the normal fee; registering online reduces it to £75."
+       },
+       {
+        "n": 7,
+        "q": "Equipment provided: beginners can borrow a ________ and arrows",
+        "answer": [
+         "bow"
+        ],
+        "explain": "The secretary says: 'We lend every beginner a bow and arrows'."
+       },
+       {
+        "n": 8,
+        "q": "Footwear required: comfortable ________",
+        "answer": [
+         "trainers"
+        ],
+        "explain": "The secretary asks beginners to wear comfortable trainers."
+       },
+       {
+        "n": 9,
+        "q": "Heard about the club from: a ________ in the town hall",
+        "answer": [
+         "poster"
+        ],
+        "explain": "A friend and social media are suggested, but Daniel saw a poster in the town hall."
+       },
+       {
+        "n": 10,
+        "q": "Entry point on first day: side ________ next to the tennis courts",
+        "answer": [
+         "gate"
+        ],
+        "explain": "The main entrance is locked on Saturday mornings; use the side gate."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Millstone Heritage Bakery Museum",
+    "context": "A guide welcomes a group of visitors to a historic working bakery museum.",
+    "script": [
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Good morning, everyone, and welcome to the Millstone Heritage Bakery Museum. Before you explore on your own, I'd like to share a bit of background and point out where everything is."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "People often guess that this brick building was originally a flour mill because of the word 'Millstone' in our name, or perhaps a warehouse for storing grain. In fact, it opened in 1894 as a town laundry, and it wasn't converted into a bakery until the 1920s, when the local bakers' cooperative moved in."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "We still bake bread on site every day using our historic coal-fired ovens. If you're hoping to watch a demonstration, we light the ovens at six in the morning, which is well before we open. Visitors sometimes come late in the afternoon expecting to see loaves coming out, but our baking demonstrations actually take place at midday, right after the lunch rush begins."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "We've been running our weekend workshops for three years now, and they've grown really popular. A lot of families ask whether they're suitable for young children. You don't need any baking experience at all — our bakers guide you through every step. Just remember that because places are limited to twelve people, everyone has to book at least a week in advance."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Just a couple of quick reminders about safety. You're welcome to take photos anywhere in the museum, including in the oven room, as long as you turn your flash off. However, because we handle food on site, backpacks must be left in the free lockers by the entrance, and we ask visitors not to lean over the wooden barriers near the mixing machines."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Now, let me walk you through the museum floor plan. Just inside the main hall is the Grain Room. That's where you'll find our collection of vintage recipe books, displayed in glass cases alongside handwritten bakers' notebooks from the 1930s."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Walk straight through to the Courtyard. On sunny days it's a lovely place to sit, and you'll find our tea room there, serving fresh rolls, soup and cakes baked in the museum ovens. Right next to it is the Old Flour Store, which now holds a small cinema showing a ten-minute film about the museum's restoration."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Upstairs on the first floor, the Millers' Loft houses a hands-on area for children, where younger visitors can grind wheat by hand and shape pretend dough. Opposite that is the Delivery Yard Gallery — this used to display delivery vans, though those were moved to our annex last year. Today, the gallery contains a shop selling baking tools, tins and local flour."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Finally, at the far end of the ground floor you'll see the Weighing Hall. If you want to pick up a freshly baked loaf to take home, that's where the sales counter is, and they usually sell out before three o'clock. You'll also notice the only lift in the building is just behind the ticket desk. Enjoy your visit!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "When the building first opened in 1894, it was used as",
+        "options": [
+         "a flour mill.",
+         "a town laundry.",
+         "a grain warehouse."
+        ],
+        "answer": "B",
+        "explain": "The guide says: 'it opened in 1894 as a town laundry'. Flour mill and grain warehouse are wrong guesses visitors make."
+       },
+       {
+        "n": 12,
+        "q": "When do the daily baking demonstrations take place?",
+        "options": [
+         "at six in the morning",
+         "late in the afternoon",
+         "at midday"
+        ],
+        "answer": "C",
+        "explain": "'our baking demonstrations actually take place at midday'. Six a.m. is when ovens are lit."
+       },
+       {
+        "n": 13,
+        "q": "What does the guide say about the weekend workshops?",
+        "options": [
+         "Participants must book in advance.",
+         "They are only open to experienced bakers.",
+         "They are free for local families."
+        ],
+        "answer": "A",
+        "explain": "'everyone has to book at least a week in advance'. No experience is required, and free entry is not mentioned."
+       },
+       {
+        "n": 14,
+        "q": "Which rule applies inside the museum?",
+        "options": [
+         "Photography is forbidden in the oven room.",
+         "Large bags must be stored in lockers.",
+         "Visitors must buy a ticket to use the lift."
+        ],
+        "answer": "B",
+        "explain": "'backpacks must be left in the free lockers by the entrance'. Photos without flash are allowed."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature can visitors find in each of the following areas? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a children's hands-on area"
+       },
+       {
+        "key": "B",
+        "text": "a shop selling baking equipment"
+       },
+       {
+        "key": "C",
+        "text": "a collection of old recipe books"
+       },
+       {
+        "key": "D",
+        "text": "a display of vintage delivery vans"
+       },
+       {
+        "key": "E",
+        "text": "a tea room serving light meals"
+       },
+       {
+        "key": "F",
+        "text": "a counter selling fresh bread"
+       },
+       {
+        "key": "G",
+        "text": "a short film about the building"
+       },
+       {
+        "key": "H",
+        "text": "free lockers for bags"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Grain Room",
+        "answer": "C",
+        "explain": "'our collection of vintage recipe books, displayed in glass cases'."
+       },
+       {
+        "n": 16,
+        "q": "Courtyard",
+        "answer": "E",
+        "explain": "'you'll find our tea room there, serving fresh rolls, soup and cakes'."
+       },
+       {
+        "n": 17,
+        "q": "Old Flour Store",
+        "answer": "G",
+        "explain": "'a small cinema showing a ten-minute film about the museum's restoration'."
+       },
+       {
+        "n": 18,
+        "q": "Millers' Loft",
+        "answer": "A",
+        "explain": "'houses a hands-on area for children'."
+       },
+       {
+        "n": 19,
+        "q": "Delivery Yard Gallery",
+        "answer": "B",
+        "explain": "'contains a shop selling baking tools, tins and local flour'. The vans were moved away (D is a distractor)."
+       },
+       {
+        "n": 20,
+        "q": "Weighing Hall",
+        "answer": "F",
+        "explain": "'If you want to pick up a freshly baked loaf to take home, that's where the sales counter is'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Local River Litter Audit",
+    "context": "Two environmental science students, Chloe and Sam, discuss their fieldwork project with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Chloe and Sam. How are you getting on with your litter audit along the River Ouse?"
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Pretty well overall, Dr Patel. We finished all four survey stretches last Tuesday, though the fieldwork turned out to be trickier than we'd expected."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "What sort of problems did you run into?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "The biggest setback was the weather. It rained heavily for two days before our second visit, and the river rose so high that it washed away part of the bank — we had to reschedule because it wasn't safe to stand there."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "And we also struggled with counting tiny pieces of plastic. On our first morning we realised our recording sheets didn't have clear size categories, so we were guessing whether to include broken fragments or just whole items."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Did you have trouble getting enough volunteers to help?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "No, actually six classmates came along both weekends, which was plenty. The council gave us access permission straight away too, and our borrowed scales worked accurately."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good to hear. Remind me why you chose the section near the footbridge in particular."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Well, the local fishing club didn't suggest it, and it isn't the dirtiest spot on the map. We picked it mainly because there are picnic benches and a busy footpath right beside it, so it gets heavy public use all week."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Makes sense. What surprised you most about the items you collected?"
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "We knew drinks bottles and food wrappers would make up the bulk of it, and they did. What really shocked us was the number of abandoned metal barbecue trays — we found nineteen in a single 200-metre stretch. We expected to see more glass, too, though there were hardly any broken bottles."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Interesting finding. Now, looking ahead to your final report, you mentioned comparing your data with last year's national survey. Honestly, their method is too different for a fair comparison. What I'd really like you to do is return to just one stretch after a weekend festival later this month and record how much accumulates in forty-eight hours."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Oh, that would be really focused and manageable! We wouldn't need to interview shoppers in the town centre either, then?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "No, leave interviews out for this assignment. Keep your focus on the physical audit."
+     },
+     {
+      "sp": "Sam",
+      "v": "m1",
+      "text": "Okay. So how should we split the writing? I'm happy to map the collection sites using the campus software, since Chloe hates digital mapping."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Thanks! I'll draft the safety and equipment checklist for the appendix, and maybe we can write the main discussion together over the weekend."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good plan. I read your outline earlier, by the way. Here's my quick feedback on each section. Your abstract is clear and already summarises the key finding nicely, so I wouldn't change it. In the literature review, you've only cited two sources — you really need to add a few more recent studies on freshwater plastics. The methodology section lists all your equipment, which is great, but you forgot to mention the exact times of day you collected samples, so include that. Finally, your recommendations feel a bit unrealistic right now — proposing daily patrols is far too expensive for the council, so replace those with simpler measures like extra bins or clearer signs."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did Chloe and Sam experience during their fieldwork?",
+        "options": [
+         "Bad weather forced them to delay a visit.",
+         "Too few volunteers turned up to help.",
+         "Their recording sheet lacked clear categories for small items.",
+         "The local council refused permission to enter the site.",
+         "Their weighing equipment broke down."
+        ],
+        "answer": [
+         "A",
+         "C"
+        ],
+        "explain": "Heavy rain forced a reschedule (A), and their sheets lacked clear size categories for plastic fragments (C). Volunteers, permission and scales caused no issues."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students choose the river section near the footbridge?",
+        "options": [
+         "A fishing club recommended studying it.",
+         "It had the highest level of pollution on the map.",
+         "It is heavily used by the public throughout the week."
+        ],
+        "answer": "C",
+        "explain": "'because there are picnic benches and a busy footpath right beside it, so it gets heavy public use all week'."
+       },
+       {
+        "n": 24,
+        "q": "What surprised the students most in their results?",
+        "options": [
+         "the large number of metal barbecue trays",
+         "the amount of broken glass bottles",
+         "the percentage of food wrappers"
+        ],
+        "answer": "A",
+        "explain": "'What really shocked us was the number of abandoned metal barbecue trays'."
+       },
+       {
+        "n": 25,
+        "q": "What additional task does Dr Patel recommend?",
+        "options": [
+         "comparing their results with a national survey",
+         "repeating a short audit after a local festival",
+         "interviewing shoppers in the town centre"
+        ],
+        "answer": "B",
+        "explain": "Dr Patel advises returning to one stretch after a weekend festival. The other two options are ruled out."
+       },
+       {
+        "n": 26,
+        "q": "How do Chloe and Sam agree to divide the remaining work?",
+        "options": [
+         "Chloe will create the digital maps.",
+         "Sam will write the safety checklist.",
+         "They will write the discussion section together."
+        ],
+        "answer": "C",
+        "explain": "Sam will make the maps; Chloe will write the safety checklist; they will write the discussion together."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What comment does Dr Patel make about each section of the draft outline? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "needs more background references"
+       },
+       {
+        "key": "B",
+        "text": "is too long"
+       },
+       {
+        "key": "C",
+        "text": "does not need any changes"
+       },
+       {
+        "key": "D",
+        "text": "suggests solutions that cost too much"
+       },
+       {
+        "key": "E",
+        "text": "leaves out information about timing"
+       },
+       {
+        "key": "F",
+        "text": "needs clearer diagrams"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Abstract",
+        "answer": "C",
+        "explain": "'is clear and already summarises the key finding nicely, so I wouldn't change it'."
+       },
+       {
+        "n": 28,
+        "q": "Literature review",
+        "answer": "A",
+        "explain": "'you've only cited two sources — you really need to add a few more recent studies'."
+       },
+       {
+        "n": 29,
+        "q": "Methodology",
+        "answer": "E",
+        "explain": "'you forgot to mention the exact times of day you collected samples'."
+       },
+       {
+        "n": 30,
+        "q": "Recommendations",
+        "answer": "D",
+        "explain": "'proposing daily patrols is far too expensive for the council'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The Ecology and Restoration of Salt Marshes",
+    "context": "A lecturer gives a talk about coastal salt marshes, their value, and how they are being restored.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning, everyone. Today I want to talk about salt marshes — those flat, grassy areas along sheltered coastlines that are regularly flooded by salt water. People often overlook them or view them as wasteland, yet they are among the most valuable habitats on the planet."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Let's look first at how a salt marsh forms. When seawater flows over low-lying land, the vegetation slows the movement of the water. As it slows, it drops fine particles of mud brought in by the rising tide. Over decades, this sediment gradually builds up into thick layers of flat ground."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Only specialised salt-tolerant plants can survive in these salty, waterlogged conditions. Their deep, tangled roots hold the soft ground together, preventing the marsh from being washed away during storms. Because of this structure, salt marshes act as natural coastal defences: when storms strike, they absorb much of the force of incoming waves, reducing the risk of flooding further inland."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Another important benefit relates to climate. Salt marshes capture large amounts of carbon dioxide from the air and lock it away underground. Scientists call this stored material blue carbon, because the waterlogged soil slows down decay, keeping the carbon trapped for centuries rather than releasing it back into the atmosphere."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Unsurprisingly, these habitats are also vital for wildlife. At high tide, the shallow channels provide safe nurseries for young fish, hiding them from larger predators out in deeper water. And at low tide, millions of migrating birds rely on the insects and shellfish found there to refuel on their long journeys."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Sadly, around half of the world's salt marshes have been lost over the last century. Much of this happened when people drained coastal land for agriculture or started building hard walls to keep back the sea, cutting off the natural supply of sediment. In addition, chemical pollution from nearby farms and factories damaged the plant cover, leaving the soft soil exposed to erosion."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Today, conservation groups are working hard to reverse this trend. In some regions, engineers intentionally open gaps in old concrete defences to let tidal water flow back onto low-lying fields. To speed up recovery, volunteers collect and scatter native seeds by hand, helping vegetation establish itself more quickly. And to track whether these restored marshes are actually thriving, scientists increasingly use drones to map changes in vegetation and elevation without trampling the delicate ground."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Salt Marshes: Formation, Value and Restoration",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Formation: Slow-moving seawater leaves behind fine particles of ________.",
+        "answer": [
+         "mud"
+        ],
+        "explain": "'it drops fine particles of mud brought in by the rising tide'."
+       },
+       {
+        "n": 32,
+        "q": "Coastal plants: their deep ________ keep the soft soil in place.",
+        "answer": [
+         "roots"
+        ],
+        "explain": "'Their deep, tangled roots hold the soft ground together'."
+       },
+       {
+        "n": 33,
+        "q": "Flood protection: marshes absorb the energy of incoming ________.",
+        "answer": [
+         "waves"
+        ],
+        "explain": "'they absorb much of the force of incoming waves'."
+       },
+       {
+        "n": 34,
+        "q": "Climate benefit: wet soil stores what scientists call blue ________.",
+        "answer": [
+         "carbon"
+        ],
+        "explain": "'Scientists call this stored material blue carbon'."
+       },
+       {
+        "n": 35,
+        "q": "Wildlife at high tide: channels act as nurseries for young ________.",
+        "answer": [
+         "fish"
+        ],
+        "explain": "'the shallow channels provide safe nurseries for young fish'."
+       },
+       {
+        "n": 36,
+        "q": "Wildlife at low tide: migrating ________ feed on insects and shellfish.",
+        "answer": [
+         "birds"
+        ],
+        "explain": "'millions of migrating birds rely on the insects and shellfish found there'."
+       },
+       {
+        "n": 37,
+        "q": "Threats: hard walls built to block the ________ stop natural sediment arriving.",
+        "answer": [
+         "sea"
+        ],
+        "explain": "'building hard walls to keep back the sea, cutting off the natural supply of sediment'."
+       },
+       {
+        "n": 38,
+        "q": "Chemical ________ from farms and factories harms marsh plants.",
+        "answer": [
+         "pollution"
+        ],
+        "explain": "'chemical pollution from nearby farms and factories damaged the plant cover'."
+       },
+       {
+        "n": 39,
+        "q": "Restoration: volunteers scatter native ________ by hand.",
+        "answer": [
+         "seeds"
+        ],
+        "explain": "'volunteers collect and scatter native seeds by hand'."
+       },
+       {
+        "n": 40,
+        "q": "Monitoring: scientists use ________ to record plant growth safely.",
+        "answer": [
+         "drones"
+        ],
+        "explain": "'scientists increasingly use drones to map changes in vegetation and elevation'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Sourdough: The Science of Slow-Fermented Bread",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Walk into almost any supermarket today and you will find shelves of bread baked in less than two hours using commercial yeast. Yet in independent bakeries and home kitchens across the world, a much older method has returned to fashion: sourdough. Rather than relying on packets of factory-made yeast, sourdough is raised using a living paste of flour and water known as a starter. Archaeological evidence from Switzerland suggests that people were fermenting dough in this way over 5,000 years ago, and until the nineteenth century, almost all leavened bread was made using sourdough starters."
+     },
+     {
+      "label": "",
+      "text": "Inside every mature starter lives a miniature ecosystem made up of two main types of microorganisms: wild yeasts and lactic acid bacteria. These microbes arrive naturally from the flour itself, the baker's hands and the surrounding air. Working together, they feed on the starches in the flour. The wild yeasts produce bubbles of carbon dioxide gas, which cause the dough to rise, while the bacteria release mild organic acids. Because wild yeasts work more slowly than commercial yeast, a traditional sourdough loaf typically needs between twelve and twenty-four hours to ferment before it goes into the oven."
+     },
+     {
+      "label": "",
+      "text": "Bakers must manage several variables carefully during this long fermentation. One of the most important is temperature: a warm kitchen speeds up yeast activity, producing a milder loaf, whereas a cool rest in a refrigerator slows the yeasts down and lets the bacteria generate more acid, giving the bread a noticeably stronger sour flavour. The type of flour also matters. Wholegrain flours such as rye contain more minerals and nutrients than white flour, which encourages a lively, active starter. Bakers keep their starters alive indefinitely by 'feeding' them fresh flour and water every day or week."
+     },
+     {
+      "label": "",
+      "text": "Fans of sourdough often claim that slow fermentation makes the bread easier on the stomach, and modern food science has found some support for this idea. Flour naturally contains a compound called phytic acid, which can prevent the human body from absorbing useful minerals like iron and zinc. The acids produced during slow sourdough fermentation break down much of this phytic acid, improving mineral availability. In addition, the long resting period allows enzymes to partially break down gluten and complex carbohydrates, which may assist digestion in people who experience mild discomfort after eating fast-made bread."
+     },
+     {
+      "label": "",
+      "text": "Beyond nutrition, sourdough has practical advantages inside the bakery and at home. The mild acidity acts as a natural preservative, slowing the growth of mould and helping the loaf stay fresh for several days without chemical additives. Even after three or four days, a properly baked sourdough loaf resists turning stale far better than an ordinary supermarket loaf, especially when sliced thick and toasted. Furthermore, baking at high heat with plenty of steam during the first twenty minutes creates a crisp, dark crust that locks moisture inside the crumb."
+     },
+     {
+      "label": "",
+      "text": "Despite its popularity, genuine sourdough remains difficult to mass-produce. Large industrial bakeries are built around predictable schedules and rapid mixing lines, which do not easily accommodate dough that changes speed depending on the weather or the flour harvest. As a result, some supermarkets sell products labelled 'sourdough' that actually contain commercial yeast to make them rise quickly, along with powdered vinegar to imitate the taste. In several countries, artisan bakers have campaigned for clearer labelling laws so that shoppers can tell whether a loaf was genuinely slow-fermented or merely flavoured to resemble the real thing."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The earliest known sourdough bread was baked in Switzerland around 1,000 years ago.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 says archaeological evidence suggests people were fermenting dough this way 'over 5,000 years ago', not 1,000 years ago."
+       },
+       {
+        "n": 2,
+        "q": "The microbes in a sourdough starter can come from the flour and the air.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: 'These microbes arrive naturally from the flour itself, the baker's hands and the surrounding air.'"
+       },
+       {
+        "n": 3,
+        "q": "Sourdough loaves made with rye flour are more expensive to buy than white sourdough loaves.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 says rye contains more minerals and encourages a lively starter, but never mentions its retail price."
+       },
+       {
+        "n": 4,
+        "q": "Slow fermentation reduces the amount of phytic acid in flour.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: 'The acids produced during slow sourdough fermentation break down much of this phytic acid.'"
+       },
+       {
+        "n": 5,
+        "q": "Sourdough bread contains chemical preservatives to stop mould growing.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5 states that 'The mild acidity acts as a natural preservative... without chemical additives.'"
+       },
+       {
+        "n": 6,
+        "q": "Most large industrial bakeries have completely switched to traditional slow fermentation.",
+        "answer": "FALSE",
+        "explain": "Paragraph 6 explains that genuine sourdough 'remains difficult to mass-produce' because industrial lines require predictable rapid schedules."
+       },
+       {
+        "n": 7,
+        "q": "Some artisan bakers want stricter rules on how loaves labelled 'sourdough' are described.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6: 'artisan bakers have campaigned for clearer labelling laws'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "A key factor that bakers control during fermentation is ________.",
+        "answer": [
+         "temperature"
+        ],
+        "explain": "Paragraph 3: 'One of the most important is temperature'."
+       },
+       {
+        "n": 9,
+        "q": "Resting the dough in a fridge produces a stronger ________.",
+        "answer": [
+         "sour flavour"
+        ],
+        "explain": "Paragraph 3: 'giving the bread a noticeably stronger sour flavour'."
+       },
+       {
+        "n": 10,
+        "q": "Enzymes breaking down gluten and carbohydrates may help ________ in some people.",
+        "answer": [
+         "digestion"
+        ],
+        "explain": "Paragraph 4: 'which may assist digestion in people who experience mild discomfort'."
+       },
+       {
+        "n": 11,
+        "q": "A sourdough loaf takes longer to go ________ than a standard supermarket loaf.",
+        "answer": [
+         "stale"
+        ],
+        "explain": "Paragraph 5: 'resists turning stale far better than an ordinary supermarket loaf'."
+       },
+       {
+        "n": 12,
+        "q": "Some fake supermarket sourdough loaves add ________ to help the dough rise fast.",
+        "answer": [
+         "commercial yeast"
+        ],
+        "explain": "Paragraph 6: 'actually contain commercial yeast to make them rise quickly'."
+       },
+       {
+        "n": 13,
+        "q": "Baking with ________ at the start helps form a thick, crisp crust.",
+        "answer": [
+         "steam"
+        ],
+        "explain": "Paragraph 5: 'baking at high heat with plenty of steam during the first twenty minutes creates a crisp, dark crust'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Hidden Rivers: Why Cities Are Uncovering Buried Streams",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Beneath the busy roads, car parks and shopping streets of many major cities flow forgotten rivers. During the nineteenth and twentieth centuries, urban planners routinely diverted small streams into underground concrete pipes known as culverts, then paved over the top to create dry land for factories, railways and housing. At the time, burying water seemed sensible and hygienic: open urban rivers often carried sewage and industrial waste, smelled unpleasant, and periodically flooded neighbouring homes."
+     },
+     {
+      "label": "B",
+      "text": "Yet engineers eventually discovered that concrete pipes did not solve the flooding problem — they simply moved it. When heavy rain falls on tarmac and rooftops, it cannot soak into the soil and instead rushes directly into underground channels. Old culverts frequently become blocked with rubbish or overwhelmed during severe storms, causing sudden flash floods in low-lying districts. Moreover, because these rivers are sealed away from sunlight and plants, they lose almost all their wildlife and can no longer filter pollutants naturally."
+     },
+     {
+      "label": "C",
+      "text": "In response, a growing number of cities have begun a practice known as 'daylighting': digging up buried streams and restoring them to open channels lined with soil, rocks and native plants. One of the most famous examples is the Cheonggyecheon stream in Seoul, South Korea. Covered by a noisy elevated motorway for decades, it was reopened in 2005 as a landscaped six-kilometre park running through the city centre. Within a few years, researchers recorded a sharp rise in fish, insect and bird species, while summer air temperatures along the water corridor dropped noticeably compared with nearby paved streets."
+     },
+     {
+      "label": "D",
+      "text": "Smaller towns have seen meaningful gains too. In the English city of Sheffield, for example, uncovering a short stretch of the River Sheaf near the railway station replaced a barren concrete slab with planted banks and walking paths. City surveys suggest that restored riverfronts encourage people to walk, cycle and sit outdoors more often, giving residents free access to nature in crowded neighbourhoods. Local cafés and small shops situated near daylighted streams frequently report higher numbers of visitors, showing that green infrastructure can also bring economic benefits."
+     },
+     {
+      "label": "E",
+      "text": "However, daylighting is rarely straightforward or cheap. Underground spaces in older cities are densely packed with power cables, gas pipes and fibre-optic lines that must be carefully relocated before digging can begin. Traffic disruption during construction can anger commuters and local businesses, and purchasing land beside a buried stream can cost millions. In some densely built areas, the water lies so deep beneath multi-storey buildings that uncovering it completely is physically impossible; engineers must settle for widening nearby parks or planting rain gardens instead."
+     },
+     {
+      "label": "F",
+      "text": "Despite these obstacles, climate change is pushing planners to reconsider buried waterways. As extreme rainfall events become more frequent and urban summers grow hotter, open streams offer a flexible alternative to endlessly expanding concrete drains. They store excess storm water temporarily, cool surrounding streets and remind citizens where their city originally began. Rather than treating water as a nuisance to hide underground, more architects now view visible rivers as an essential feature of healthy, resilient cities."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Why streams were originally hidden underground"
+       },
+       {
+        "key": "ii",
+        "text": "Unexpected drawbacks of concrete pipes"
+       },
+       {
+        "key": "iii",
+        "text": "A famous urban river restoration project"
+       },
+       {
+        "key": "iv",
+        "text": "Social and local business benefits of smaller schemes"
+       },
+       {
+        "key": "v",
+        "text": "Practical and financial obstacles to uncovering rivers"
+       },
+       {
+        "key": "vi",
+        "text": "Why extreme weather is encouraging a new attitude"
+       },
+       {
+        "key": "vii",
+        "text": "How ancient civilisations built aqueducts"
+       },
+       {
+        "key": "viii",
+        "text": "The danger of fish species invading city parks"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A explains why nineteenth- and twentieth-century planners buried polluted, flooding rivers under cities."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B describes how culverts cause flash floods, lose wildlife and fail to filter pollutants."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C introduces 'daylighting' and details the famous Cheonggyecheon stream project in Seoul."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D covers Sheffield and notes how restored streams encourage outdoor leisure and boost local cafés and shops."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E outlines buried utilities, traffic disruption, land costs and physical limits."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F argues that climate change (heavy rain, hotter summers) pushes planners to see visible rivers positively."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph B, underground concrete culverts often fail during heavy storms because",
+        "options": [
+         "soil absorbs too much rainwater too quickly.",
+         "plant roots grow through the sides of the pipes.",
+         "water runs quickly off paved surfaces and blocks or overwhelms them.",
+         "engineers deliberately close them to protect wildlife."
+        ],
+        "answer": "C",
+        "explain": "Rain rushes off tarmac and rooftops into underground channels, which become blocked with rubbish or overwhelmed."
+       },
+       {
+        "n": 21,
+        "q": "What happened after the Cheonggyecheon stream in Seoul was reopened?",
+        "options": [
+         "More wildlife appeared and nearby summer temperatures fell.",
+         "The elevated motorway above it became busier than before.",
+         "All fish species disappeared due to warm air.",
+         "Local residents complained about increased traffic noise."
+        ],
+        "answer": "A",
+        "explain": "Paragraph C: 'a sharp rise in fish, insect and bird species, while summer air temperatures along the water corridor dropped noticeably'."
+       },
+       {
+        "n": 22,
+        "q": "Why is it sometimes impossible to uncover an entire buried river?",
+        "options": [
+         "Shopkeepers always vote against parks.",
+         "Freshwater plants cannot survive inside cities.",
+         "Modern laws forbid digging near railways.",
+         "The stream lies too deep underneath large buildings."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: 'the water lies so deep beneath multi-storey buildings that uncovering it completely is physically impossible'."
+       },
+       {
+        "n": 23,
+        "q": "What is the writer's main conclusion in paragraph F?",
+        "options": [
+         "Cities should stop building parks and widen underground pipes.",
+         "Visible urban streams can help cities cope with climate change.",
+         "Every city must remove all its underground cables immediately.",
+         "Small towns benefit more from rivers than capital cities."
+        ],
+        "answer": "B",
+        "explain": "Open streams store excess storm water, cool streets and help create 'healthy, resilient cities' as climate change intensifies."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Bringing buried rivers back to the surface is called **(24)**. Although the work is often complicated because underground **(25)** must be moved, reopened streams help reduce urban **(26)** during severe storms and create pleasant public spaces.",
+      "options": [
+       {
+        "key": "A",
+        "text": "daylighting"
+       },
+       {
+        "key": "B",
+        "text": "cables"
+       },
+       {
+        "key": "C",
+        "text": "flooding"
+       },
+       {
+        "key": "D",
+        "text": "sewage"
+       },
+       {
+        "key": "E",
+        "text": "bridges"
+       },
+       {
+        "key": "F",
+        "text": "farming"
+       },
+       {
+        "key": "G",
+        "text": "tourism"
+       },
+       {
+        "key": "H",
+        "text": "vehicles"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph C: 'a practice known as \"daylighting\": digging up buried streams and restoring them to open channels'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph E: 'power cables, gas pipes and fibre-optic lines that must be carefully relocated'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph B and F explain that daylighted streams reduce sudden flash flooding and store excess storm water."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Thinking with Our Hands: How Gesture Supports Learning",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Watch two people explain how to fold a paper plane or give directions to a train station, and you will almost certainly see their hands moving. For a long time, hand gestures were treated as little more than polite decoration — a theatrical habit that added energy to speech without carrying serious meaning. Over the past few decades, however, cognitive scientists and psychologists have overturned this view. Far from being empty movements, I believe gestures are a vital window into how the human mind organises ideas."
+     },
+     {
+      "label": "",
+      "text": "An early pioneer of this shift was the psychologist David McNeill, who argued in the 1990s that speech and gesture form a single integrated system. Rather than thinking of a sentence first and adding hand movements afterwards, McNeill suggested that our hands express images and spatial relationships at the exact moment our words express grammar and logic. Even when speakers talk on the telephone and know their listener cannot see them, they continue to gesture freely, suggesting the movements serve the speaker's own thought process as much as the audience."
+     },
+     {
+      "label": "",
+      "text": "Developmental psychologist Susan Goldin-Meadow took these insights into the classroom. Studying primary school pupils solving unfamiliar mathematics problems, she noticed that children sometimes said one thing while showing a completely different strategy with their hands. For example, a pupil might point accurately to the two numbers that needed to be added together while verbally describing the wrong rule. Goldin-Meadow discovered that children displaying these 'mismatches' between speech and gesture were actually on the verge of understanding the problem — and learned faster when given a lesson than pupils whose hands and words matched incorrectly."
+     },
+     {
+      "label": "",
+      "text": "More recent experiments suggest that gesture does not merely reveal learning; it actively strengthens it. In a study led by Susan Wagner Cook, schoolchildren who were encouraged to move their hands while explaining how they solved an equation remembered the method far better several weeks later than classmates who only spoke aloud. Meanwhile, Martha Alibali's research with teachers indicates that pupils follow explanations more accurately when their instructor links key words with clear, purposeful hand movements, especially when the topic involves abstract concepts such as fractions or forces."
+     },
+     {
+      "label": "",
+      "text": "Neuroscience offers further clues about how listeners process these visual signals. Work by Spencer Kelly has shown that the human brain integrates spoken language and meaningful hand gestures almost automatically, making it harder to understand a speaker whose hands contradict their words. What remains less certain is how widely schools apply these findings. Although teachers regularly ask young children to count on their fingers, older students are rarely encouraged to use gesture deliberately during lessons or revision."
+     },
+     {
+      "label": "",
+      "text": "Of course, hand movements are not a magical substitute for clear instruction or sustained practice; waving one's arms randomly will not turn a confusing lecture into a memorable one. Yet in my view, educators make a mistake when they ask restless students to 'sit on their hands' during discussions. Allowing learners — and teachers — to think with their hands is a simple, cost-free way to turn abstract ideas into something visible, memorable and easier to grasp."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Hand gestures are merely decorative additions with little connection to thinking.",
+        "answer": "NO",
+        "explain": "Paragraph 1: 'Far from being empty movements, I believe gestures are a vital window into how the human mind organises ideas.'"
+       },
+       {
+        "n": 28,
+        "q": "People still move their hands when speaking to someone who cannot see them.",
+        "answer": "YES",
+        "explain": "Paragraph 2: 'Even when speakers talk on the telephone and know their listener cannot see them, they continue to gesture freely.'"
+       },
+       {
+        "n": 29,
+        "q": "University students use gestures more often than primary school children.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage notes older students are rarely encouraged to use gesture deliberately, but never compares how often they gesture compared with young children."
+       },
+       {
+        "n": 30,
+        "q": "Using random hand movements is unlikely to make poor teaching effective.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'waving one's arms randomly will not turn a confusing lecture into a memorable one.'"
+       },
+       {
+        "n": 31,
+        "q": "Teachers should tell energetic pupils to keep their hands still during class discussions.",
+        "answer": "NO",
+        "explain": "Paragraph 6: 'educators make a mistake when they ask restless students to \"sit on their hands\" during discussions.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each research finding or idea with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "David McNeill"
+       },
+       {
+        "key": "B",
+        "text": "Susan Goldin-Meadow"
+       },
+       {
+        "key": "C",
+        "text": "Susan Wagner Cook"
+       },
+       {
+        "key": "D",
+        "text": "Martha Alibali"
+       },
+       {
+        "key": "E",
+        "text": "Spencer Kelly"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Pupils who gesture while explaining a maths method remember it longer.",
+        "answer": "C",
+        "explain": "Susan Wagner Cook found children who moved their hands while explaining remembered the method far better weeks later."
+       },
+       {
+        "n": 33,
+        "q": "Spoken words and hand gestures operate together as one single system.",
+        "answer": "A",
+        "explain": "David McNeill argued that 'speech and gesture form a single integrated system'."
+       },
+       {
+        "n": 34,
+        "q": "The brain struggles more when a speaker's gestures disagree with their words.",
+        "answer": "E",
+        "explain": "Spencer Kelly showed it is harder to understand a speaker 'whose hands contradict their words'."
+       },
+       {
+        "n": 35,
+        "q": "Children whose hands show a better method than their words are ready to learn.",
+        "answer": "B",
+        "explain": "Susan Goldin-Meadow noticed these 'mismatches' meant pupils 'were actually on the verge of understanding'."
+       },
+       {
+        "n": 36,
+        "q": "Students understand abstract topics better when teachers link words with clear gestures.",
+        "answer": "D",
+        "explain": "Martha Alibali's research shows pupils follow explanations more accurately when instructors use purposeful hand movements."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why does the writer mention people talking on the telephone in paragraph 2?",
+        "options": [
+         "To show that gestures are used only by nervous speakers.",
+         "To suggest that gestures help the speaker's own thinking.",
+         "To prove that modern phones limit body language.",
+         "To explain why listeners often misunderstand directions."
+        ],
+        "answer": "B",
+        "explain": "Gesturing even when unseen suggests 'the movements serve the speaker's own thought process as much as the audience'."
+       },
+       {
+        "n": 38,
+        "q": "In Susan Goldin-Meadow's study, what did a 'mismatch' between speech and gesture indicate?",
+        "options": [
+         "The pupil had forgotten how to count.",
+         "The teacher had explained the rule too slowly.",
+         "The pupil had no interest in mathematics.",
+         "The pupil was close to understanding the problem."
+        ],
+        "answer": "D",
+        "explain": "'children displaying these \"mismatches\"... were actually on the verge of understanding the problem'."
+       },
+       {
+        "n": 39,
+        "q": "According to paragraph 5, what is still uncommon in many schools?",
+        "options": [
+         "Encouraging older students to use gestures intentionally in class",
+         "Allowing young pupils to count using their fingers",
+         "Teaching foreign languages using spoken recordings",
+         "Measuring brain activity during maths lessons"
+        ],
+        "answer": "A",
+        "explain": "'older students are rarely encouraged to use gesture deliberately during lessons or revision'."
+       },
+       {
+        "n": 40,
+        "q": "Which of the following is the best title for the passage?",
+        "options": [
+         "Why public speakers should avoid moving their hands",
+         "A short history of mathematics teaching",
+         "More than just waving: the role of gesture in thinking and learning",
+         "How smartphones are changing non-verbal communication"
+        ],
+        "answer": "C",
+        "explain": "The passage traces how research proves gesture supports thought, memory and classroom learning."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of domestic holidaymakers in one country who stayed in three types of accommodation between 2005 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Domestic holiday accommodation choices (%), 2005–2025",
+     "unit": "%",
+     "labels": [
+      "2005",
+      "2010",
+      "2015",
+      "2020",
+      "2025"
+     ],
+     "series": [
+      {
+       "name": "Hotels",
+       "values": [
+        58,
+        54,
+        49,
+        44,
+        40
+       ]
+      },
+      {
+       "name": "Holiday apartments",
+       "values": [
+        22,
+        26,
+        31,
+        37,
+        42
+       ]
+      },
+      {
+       "name": "Campsites",
+       "values": [
+        20,
+        20,
+        20,
+        19,
+        18
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the title and mention the 20-year period.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề biểu đồ và nêu khoảng thời gian 20 năm."
+     },
+     {
+      "en": "Overview: hotels declined steadily while holiday apartments rose sharply and overtook hotels by 2025; campsites stayed nearly flat.",
+      "vi": "Tổng quan: khách sạn giảm đều trong khi căn hộ nghỉ dưỡng tăng mạnh và vượt qua khách sạn vào năm 2025; khu cắm trại gần như giữ nguyên."
+     },
+     {
+      "en": "Body 1: hotels and holiday apartments — start, steady shifts, and the crossover after 2020.",
+      "vi": "Thân bài 1: khách sạn và căn hộ nghỉ dưỡng — điểm xuất phát, sự thay đổi đều đặn và điểm giao nhau sau năm 2020."
+     },
+     {
+      "en": "Body 2: campsites — stable at 20% until 2015, then a slight decline to finish lowest.",
+      "vi": "Thân bài 2: khu cắm trại — ổn định ở mức 20% đến năm 2015, sau đó giảm nhẹ và kết thúc ở mức thấp nhất."
+     }
+    ],
+    "modelBand": "Band 6.5–7",
+    "model": "The line graph compares the proportions of domestic travellers in one country who chose three different types of holiday accommodation over a twenty-year period from 2005 to 2025.\n\nOverall, hotels became steadily less popular, whereas holiday apartments saw substantial growth and overtook hotels as the top choice by the end of the period. In contrast, the share of holidaymakers staying at campsites remained almost unchanged throughout.\n\nIn 2005, hotels were clearly the dominant option, accounting for 58% of all domestic stays, while holiday apartments stood at just 22%. Over the next fifteen years, these two categories moved steadily in opposite directions. By 2020, hotel stays had dropped to 44%, while apartments had climbed to 37%. Between 2020 and 2025, the lines crossed: hotels fell further to 40%, and holiday apartments rose to 42%, becoming the most popular option.\n\nCampsites attracted a much smaller share of visitors. The figure held steady at 20% from 2005 to 2015 before dipping slightly to 19% in 2020 and finishing at 18% in 2025. Thus, camping consistently remained the least common choice across the entire period.",
+    "notes": {
+     "en": "Clear structure with a concise overview without raw figures; highlights the crossover point clearly; accurate proportions and varied trend verbs (*dropped, climbed, dipping*); around 185 words.",
+     "vi": "Bố cục rõ ràng với đoạn tổng quan ngắn gọn không chèn số liệu chi tiết; nêu bật được điểm giao nhau giữa hai đường; dùng chính xác phần trăm và đa dạng động từ xu hướng (*dropped, climbed, dipping*); khoảng 185 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that subjects such as art and music should be compulsory for all secondary school students. Others argue that schools should focus mainly on academic and practical subjects such as science, mathematics and technology.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both sides + state your balanced opinion (keep arts as a core part of lower secondary, then make them optional).",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm + nêu lập trường cân bằng (giữ nghệ thuật là môn bắt buộc ở bậc THCS đầu cấp, sau đó cho tự chọn)."
+     },
+     {
+      "en": "Body 1: reasons for focusing on science, maths and technology — job market, economic needs, limited timetable hours.",
+      "vi": "Thân bài 1: lý do ưu tiên khoa học, toán và công nghệ — thị trường việc làm, nhu cầu kinh tế, thời lượng học có hạn."
+     },
+     {
+      "en": "Body 2: reasons for compulsory art and music — creativity, emotional wellbeing, teamwork, discovering talent.",
+      "vi": "Thân bài 2: lý do nên bắt buộc học mỹ thuật và âm nhạc — tư duy sáng tạo, sức khỏe tinh thần, kỹ năng làm việc nhóm và phát hiện tài năng."
+     },
+     {
+      "en": "Conclusion: summarise both arguments and restate a practical compromise.",
+      "vi": "Kết bài: tóm tắt hai lập luận và khẳng định lại giải pháp dung hòa thiết thực."
+     }
+    ],
+    "modelBand": "Band 6.5–7",
+    "model": "Decisions about which subjects belong in the secondary school curriculum often spark lively debate. While some people believe that schools should concentrate primarily on academic and technical disciplines like mathematics, science and technology, others argue that art and music should remain compulsory for every teenager. In my view, creative subjects deserve a protected place in early secondary education, although older students should eventually be allowed to choose.\n\nThose who favour a stronger focus on science and technology usually point to the demands of the modern job market. Careers in engineering, computing and healthcare require strong analytical skills, and schools have limited hours in the week. From this perspective, spending too much class time on painting or playing instruments may leave students less prepared for university entrance examinations or well-paid employment. Governments also tend to fund technical subjects more heavily because they are closely linked to national economic growth.\n\nOn the other hand, supporters of compulsory arts education argue that schooling is about more than simply preparing workers. Studying art and music encourages creativity, patience and self-expression — qualities that remain valuable even in scientific fields such as product design or software development. Moreover, creative classes can provide a welcome break from high-pressure exam preparation, helping teenagers reduce stress and work cooperatively in bands, choirs or group projects. Without compulsory lessons, pupils from lower-income families might never discover a hidden talent.\n\nIn conclusion, both sides raise reasonable points. While science and technology clearly prepare young people for practical careers, art and music develop essential personal and creative skills. A sensible approach is to make creative subjects mandatory during the first years of secondary school, before giving older teenagers greater freedom to specialise.",
+    "notes": {
+     "en": "Addresses both views evenly and offers a realistic, clear opinion; logical paragraphing with clear topic sentences; good lexical range (*protected place, analytical skills, self-expression, mandatory*); accurate grammar and natural cohesion; about 295 words.",
+     "vi": "Trình bày cân bằng cả hai quan điểm và đưa ra lập trường hợp lý, rõ ràng; chia đoạn mạch lạc với câu chủ đề nổi bật; từ vựng tốt (*protected place, analytical skills, self-expression, mandatory*); ngữ pháp chính xác và liên kết tự nhiên; khoảng 295 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Where is your hometown?",
+      "model": "I'm from Da Nang, a coastal city in central Vietnam. It's well known for its long beaches and relaxed pace of life, and it has grown quite quickly over the last ten years."
+     },
+     {
+      "q": "What do you like most about living there?",
+      "model": "Definitely the fact that the sea is only a ten-minute ride away. After a busy week of classes, going for a walk along the beach with friends is the easiest way to unwind."
+     },
+     {
+      "q": "Do you enjoy cooking?",
+      "model": "Yes, I quite enjoy it when I have enough time. I usually cook simple Vietnamese dishes like stir-fried vegetables or noodle soup, though during exam weeks I tend to keep things very quick."
+     },
+     {
+      "q": "Who taught you how to cook?",
+      "model": "Mostly my mum. When I was in secondary school, she used to let me help chop the ingredients and taste the sauces, so I picked up the basics naturally just by watching her."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a useful app or website that you often use.",
+     "points": [
+      "what the app or website is",
+      "how you first found out about it",
+      "how you use it in your daily life"
+     ],
+     "final": "and explain why you find it so useful.",
+     "model": "I'd like to talk about a digital flashcard app called Anki, which I use almost every day for my studies.\n\nI first heard about it from a senior student during my first semester at university. I was complaining that I kept forgetting academic vocabulary before exams, and she suggested trying spaced-repetition software instead of just reading my notebook over and over again.\n\nNow I use it on my phone whenever I have a spare ten minutes — usually on the bus in the morning or while waiting in a queue. I create simple cards with a new English phrase on the front and an example sentence plus a short note on the back. The app tracks which words I remember easily and shows me the tricky ones more often.\n\nThe reason I find it so useful is that it saves a lot of time and takes the guesswork out of revision. Instead of cramming the night before a test, I just follow the daily reminders, and the vocabulary stays in my memory much longer. It has also made reading academic articles far less stressful."
+    },
+    "questions": [
+     {
+      "q": "Have you recommended this app to any of your friends?",
+      "model": "Yes, quite a few times. Two of my classmates started using it last term, and they said it helped them feel much more confident before their speaking exam."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "How have smartphone apps changed the way people learn new skills?",
+      "model": "I think they've made learning much more flexible. In the past, if you wanted to learn a language or a musical instrument, you had to attend a fixed class every week. Nowadays you can practise for ten minutes whenever you're free, although I still believe self-discipline matters a lot because it's easy to stop using an app after a few weeks."
+     },
+     {
+      "q": "Do people rely too much on digital tools in their daily lives?",
+      "model": "In some ways, yes. Many of us can hardly navigate to a new street without a map app or remember a friend's phone number anymore. That said, these tools save time and reduce small daily stresses, so I don't think relying on them is entirely negative as long as we still keep our basic problem-solving skills."
+     },
+     {
+      "q": "What kind of skills are still best learned face to face?",
+      "model": "Anything practical or social, really. For example, learning to cook properly, play team sports or improve your public speaking is much easier with a real teacher watching you and giving instant feedback. Watching a video can show you the steps, but it can't easily correct small mistakes in real time."
+     }
+    ]
+   }
+  ]
+ }
+}

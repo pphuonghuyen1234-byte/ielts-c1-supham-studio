@@ -1,0 +1,644 @@
+{
+ "id": "cam-listening-16",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 16",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Planning a charity quiz night (Questions 1–2)",
+    "context": "You hear two colleagues talking about a charity quiz night they are organising.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I've just booked the upstairs room at the Oak Tree for our charity quiz next Thursday. Have you had a chance to write the music round yet?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Nearly done — I'm just checking a couple of dates. To be honest, though, I'm more worried about getting enough teams to sign up. Last year we had sixteen tables, and so far only six have registered."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Really? Wait — didn't we only put the posters up in the break room yesterday? People always leave it until the last couple of days to put their names down. Once the email goes out to the other departments tomorrow, you'll see the numbers jump."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I hope you're right. What about the prize for the winning team? Did the local bookshop get back to you?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Yes, they offered a voucher, which is generous, though I was hoping for something the whole team could share on the night. So I asked the bakery down the road instead, and they're making a giant hamper of pastries. That way everyone gets something straight away."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Nice! That'll go down much better than a single voucher people have to split."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What is the man mainly concerned about?",
+        "options": [
+         "finishing the questions in time",
+         "attracting enough participants",
+         "finding a suitable venue"
+        ],
+        "answer": "B",
+        "explain": "He says 'I'm more worried about getting enough teams to sign up. Last year we had sixteen tables, and so far only six have registered.' The questions are 'nearly done', and the room is already booked."
+       },
+       {
+        "n": 2,
+        "q": "Why did the woman choose a bakery hamper as the prize?",
+        "options": [
+         "The bookshop refused to donate anything.",
+         "It was cheaper than the other options.",
+         "It could be enjoyed by the whole team immediately."
+        ],
+        "answer": "C",
+        "explain": "She wanted 'something the whole team could share on the night' so 'everyone gets something straight away'. The bookshop did offer a voucher, and price is not mentioned."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Applying for a local arts grant (Questions 3–4)",
+    "context": "You hear two friends talking about applying for a local arts grant.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "How did you get on with that council grant application for your community photography project?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Well, I finally sent it off last night, after rewriting the budget section three times. The forms look intimidating at first, don't they? Actually, once I spoke to the grants officer on the phone, the whole structure made sense — she walked me through what they were really looking for."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That's lucky. When I applied two years ago, nobody answered the helpline, and I ended up submitting the wrong receipts."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Oh no! Did you still get the funding?"
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Half of it, eventually. One tip, though — if they invite you for the short interview next month, don't spend too much time showing off past work. They mainly want to hear how you'll get teenagers involved, since that's the age group they've struggled to reach."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Good to know. I'll adjust my notes before then."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What helped the woman most with her application?",
+        "options": [
+         "getting advice directly from a staff member",
+         "reading the example forms carefully",
+         "asking her friend to check her budget"
+        ],
+        "answer": "A",
+        "explain": "'once I spoke to the grants officer on the phone, the whole structure made sense — she walked me through what they were really looking for.' She rewrote the budget herself, and no example forms are mentioned."
+       },
+       {
+        "n": 4,
+        "q": "What does the man advise the woman to focus on if she is interviewed?",
+        "options": [
+         "examples of her previous projects",
+         "plans for attracting younger participants",
+         "details of how the money will be spent"
+        ],
+        "answer": "B",
+        "explain": "He advises: 'don't spend too much time showing off past work. They mainly want to hear how you'll get teenagers involved'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Interviewing an airport wildlife officer (Questions 5–6)",
+    "context": "You hear part of an interview with an airport wildlife officer.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Dan, most travellers never realise airports employ wildlife officers. What does a typical morning involve for you?"
+     },
+     {
+      "sp": "Dan",
+      "v": "m1",
+      "text": "People picture us chasing birds off the runway all day, and we do patrol the tarmac before peak flights. But most of my time is actually spent looking at the grass beside the runways. If we let it grow too short, flocks of starlings land to hunt for insects; if it's left to seed, pigeons move in. Keeping it at just the right height is our main defence, because it stops birds wanting to settle there in the first place."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And do you ever have to deal with animals other than birds?"
+     },
+     {
+      "sp": "Dan",
+      "v": "m1",
+      "text": "Occasionally foxes, or rabbits digging under the perimeter fence. What surprised me when I started, though, wasn't the variety of wildlife — it was how quickly the birds adapt to whatever deterrents we try. A recorded distress call works brilliantly for a fortnight, and then they simply ignore it. You can never rely on a single method for long."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "According to Dan, what is the most effective way to keep birds away from runways?",
+        "options": [
+         "patrolling the tarmac during busy periods",
+         "playing recordings of bird distress calls",
+         "managing the length of the surrounding grass"
+        ],
+        "answer": "C",
+        "explain": "'Keeping it [the grass] at just the right height is our main defence'. Distress calls stop working after two weeks, and tarmac patrols take place only before peak flights."
+       },
+       {
+        "n": 6,
+        "q": "What surprised Dan when he began the job?",
+        "options": [
+         "how fast birds get used to warning devices",
+         "how many different species live near airports",
+         "how easily large animals enter the airport grounds"
+        ],
+        "answer": "A",
+        "explain": "'What surprised me when I started, though, wasn't the variety of wildlife — it was how quickly the birds adapt to whatever deterrents we try.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Bean-to-bar chocolate making (Questions 7–14)",
+    "context": "You hear a chocolatier called Priya Patel talking about making bean-to-bar chocolate.",
+    "script": [
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Hello everyone. I'm Priya Patel, and for the past eight years I've been running a small workshop making what's known as bean-to-bar chocolate. Before I started, people often assume I must have trained as a pastry chef, or studied food science. Actually, my background is in architecture, and it was designing displays for a museum exhibition about trade routes that first got me fascinated by where cocoa comes from."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Bean-to-bar means we buy dried cocoa beans directly from farmers and handle every stage ourselves, rather than melting down blocks made by huge factories. When a sack of beans arrives at the workshop, the very first job isn't roasting them — it's sorting them by hand. Even a few twigs, stones, or damaged beans can ruin the flavour of an entire batch, or worse, damage our grinding machinery."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Once the beans are clean, we roast them in small rotating ovens. This is where the real character of the chocolate develops. Beans from Madagascar often taste naturally of red berries, while those from Peru can have notes of caramel. I keep a detailed logbook next to the oven, recording the exact temperature and timings for every harvest, because beans from the same farm can behave quite differently from one year to the next."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "After roasting, the beans are cracked open and a machine blows away the papery outer husks, leaving behind the pure cocoa nibs. We then grind these nibs with sugar for up to forty-eight hours. Customers are always amazed when they visit and see how simple the ingredients list is. Unlike mass-produced bars, we don't add vanilla to mask imperfections, nor do we put in artificial emulsifiers."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "The longest stage, and the one that requires the most patience, is tempering — carefully heating and cooling the liquid chocolate so it sets with a glossy shine and a crisp snap. If the room is even slightly humid, the chocolate turns dull and streaky. In the early days, I lost an entire week's production during a summer storm because I hadn't installed a dehumidifier in the packing room."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "For packaging, I wanted something that felt special without creating unnecessary waste. For a while I considered metal tins, which looked gorgeous, though they proved far too heavy and expensive to post. In the end, we settled on wrappers printed on paper made from cocoa shells left over from the roasting process, which gives the paper a lovely speckled texture."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Selling a bar of chocolate for six pounds instead of one pound means explaining to customers why the price is different. Supermarkets aren't really the right place for us, because shoppers there rarely stop to read the story on the back. What works far better is holding tastings at local farmers' markets, where people can compare two bars side by side and immediately notice the difference."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Looking ahead, I don't want to turn into a huge factory — keeping the workshop small is what keeps the quality high. My main goal for next year is to travel to Colombia to meet the cooperative of growers we've been buying from since day one. We've exchanged hundreds of emails, and I'd love to walk through their orchards in person."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before becoming a chocolatier, Priya worked in the field of ________.",
+        "answer": [
+         "architecture"
+        ],
+        "explain": "'Actually, my background is in architecture'. Pastry chef and food science are what people wrongly assume."
+       },
+       {
+        "n": 8,
+        "q": "The first step when cocoa beans arrive at the workshop is ________ them manually.",
+        "answer": [
+         "sorting"
+        ],
+        "explain": "'the very first job isn't roasting them — it's sorting them by hand'."
+       },
+       {
+        "n": 9,
+        "q": "Priya records roasting temperatures and times in a ________.",
+        "answer": [
+         "logbook"
+        ],
+        "explain": "'I keep a detailed logbook next to the oven, recording the exact temperature and timings for every harvest'."
+       },
+       {
+        "n": 10,
+        "q": "Priya avoids adding ________ to cover up flaws in the beans.",
+        "answer": [
+         "vanilla"
+        ],
+        "explain": "'we don't add vanilla to mask imperfections'. Sugar is added during grinding."
+       },
+       {
+        "n": 11,
+        "q": "Priya once lost a batch of chocolate because she lacked a ________.",
+        "answer": [
+         "dehumidifier"
+        ],
+        "explain": "'I lost an entire week's production during a summer storm because I hadn't installed a dehumidifier in the packing room'."
+       },
+       {
+        "n": 12,
+        "q": "The wrapping paper for the bars is produced using leftover cocoa ________.",
+        "answer": [
+         "shells"
+        ],
+        "explain": "'wrappers printed on paper made from cocoa shells left over from the roasting process'. Metal tins were rejected."
+       },
+       {
+        "n": 13,
+        "q": "Priya finds that organising ________ at markets is the best way to sell her chocolate.",
+        "answer": [
+         "tastings"
+        ],
+        "explain": "'What works far better is holding tastings at local farmers' markets'."
+       },
+       {
+        "n": 14,
+        "q": "Next year, Priya hopes to visit a growers' ________ in Colombia.",
+        "answer": [
+         "cooperative"
+        ],
+        "explain": "'My main goal for next year is to travel to Colombia to meet the cooperative of growers'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Running a summer science camp for teenagers (Questions 15–20)",
+    "context": "You hear an interview with Marcus Reid, who directs a summer science camp for teenagers.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "My guest today is Marcus Reid, director of the Northern Summer Science Camp, which brings fourteen-to-sixteen-year-olds together for two weeks of hands-on experiments. Marcus, how does the camp differ from normal school science lessons?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "Well, in school you usually know what the answer is supposed to be before you even pick up a test tube — you're following a recipe to prove something in the textbook. Here, we give groups a genuine problem without a tidy solution, like designing a water filter using only materials found on a beach. They might spend two days getting nowhere before something clicks. Having the freedom to fail without losing marks is what transforms how they think."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "How do you decide which teenagers get a place? Do you look at their school grades?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "We stopped asking for exam results in our second year. Some of the brightest problem-solvers we've had were bored rigid in class and had terrible marks. Instead, we ask applicants to send in a short note or two-minute video describing something in everyday life they've always wondered about — why toast lands butter-side down, or how ants find their way back to the nest. Curiosity tells us far more than a report card ever could."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "I imagine keeping forty teenagers focused for two weeks takes some organising. What has been the biggest challenge?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "Honestly, it isn't behaviour — they're so absorbed in what they're building that we barely have any trouble. What catches us off guard every single year is the gap in confidence when they arrive. A handful of students have attended coding clubs since they were eight, while others have never used a soldering iron or a spreadsheet. If you don't spot that straight away, the quieter ones just step back and let the experienced kids take over."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "You bring in university researchers to lead some of the sessions. How do they get on with the teenagers?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "Most of them are wonderful, though they do need a bit of coaching beforehand! Academics are used to lecturing rooms full of silent undergraduates, and at first they tend to pack far too much theory into an hour. Once we persuade them to bring along the actual messy objects from their labs — a broken weather sensor, say, or a piece of rock from a volcano — the teenagers won't stop asking questions, and the researchers end up enjoying it as much as the kids."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Parents sometimes worry that a two-week academic camp sounds rather intense for the summer holidays."
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "I completely understand why they think that, and in our very first summer I probably over-scheduled the evenings with extra talks. We soon learned our lesson. Now, after four o'clock, there's no science at all — they play volleyball, go swimming in the lake, or sit round the campfire. Ironically, that's often when they chat informally about their projects and come up with their best ideas."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Finally, when the camp ends, what do you hope the teenagers take home with them?"
+     },
+     {
+      "sp": "Marcus",
+      "v": "m2",
+      "text": "People expect me to say a career plan — that they'll all go off and study engineering. That's great if it happens, of course. What really matters to me, though, is that they go back to ordinary life feeling capable of taking something apart to see how it works, or questioning a headline in the news instead of taking it at face value. If they leave with that attitude, the two weeks have done their job."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What does Marcus see as the main difference between the camp and school science classes?",
+        "options": [
+         "The camp uses more advanced laboratory equipment.",
+         "The camp covers a wider range of scientific topics.",
+         "Students work in larger groups at the camp.",
+         "Students are allowed to make mistakes without penalty."
+        ],
+        "answer": "D",
+        "explain": "'Having the freedom to fail without losing marks is what transforms how they think.' At school, students follow a textbook recipe with a known answer."
+       },
+       {
+        "n": 16,
+        "q": "When selecting teenagers for the camp, Marcus looks mainly for",
+        "options": [
+         "strong academic performance in science.",
+         "an ability to ask interesting questions.",
+         "previous experience of outdoor activities.",
+         "a recommendation from a science teacher."
+        ],
+        "answer": "B",
+        "explain": "He stopped asking for exam results and asks for something they have 'always wondered about' because 'Curiosity tells us far more than a report card ever could.'"
+       },
+       {
+        "n": 17,
+        "q": "What problem does Marcus say occurs at the start of every camp?",
+        "options": [
+         "Some teenagers struggle to follow the safety rules.",
+         "Students are reluctant to work with people they do not know.",
+         "Differences in prior skills can discourage less experienced students.",
+         "The camp activities are too difficult for younger participants."
+        ],
+        "answer": "C",
+        "explain": "'What catches us off guard every single year is the gap in confidence... the quieter ones just step back and let the experienced kids take over.' Behaviour is explicitly ruled out."
+       },
+       {
+        "n": 18,
+        "q": "What does Marcus say about the visiting university researchers?",
+        "options": [
+         "They initially try to teach too much abstract information.",
+         "They find it hard to answer the teenagers' questions.",
+         "They are unwilling to bring valuable equipment to the camp.",
+         "They prefer teaching older undergraduates."
+        ],
+        "answer": "A",
+        "explain": "'at first they tend to pack far too much theory into an hour.' Once persuaded to bring real objects, they enjoy the experience."
+       },
+       {
+        "n": 19,
+        "q": "Why did Marcus change the camp's evening schedule?",
+        "options": [
+         "Parents complained that their children were too tired.",
+         "The visiting speakers were not available after four o'clock.",
+         "The students asked for more competitive sports.",
+         "He realised the teenagers needed time away from formal study."
+        ],
+        "answer": "D",
+        "explain": "'in our very first summer I probably over-scheduled the evenings with extra talks. We soon learned our lesson. Now, after four o'clock, there's no science at all'."
+       },
+       {
+        "n": 20,
+        "q": "What is Marcus's main hope for students after they leave the camp?",
+        "options": [
+         "that they will choose a career in science or engineering",
+         "that they will approach the world more critically and practically",
+         "that they will stay in touch with the friends they made",
+         "that they will return the following year as assistants"
+        ],
+        "answer": "B",
+        "explain": "'What really matters to me, though, is that they go back to ordinary life feeling capable of taking something apart to see how it works, or questioning a headline in the news'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Entering an amateur photography competition (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about entering an amateur photography competition.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I'd been taking photos of my neighbourhood for years just for myself, and I never imagined entering a contest. Then my colleague Sam saw some prints on my desk and kept insisting I submit three to the town festival competition — he practically filled out the form for me! People think you enter for the prize money, though I didn't even look at what the winner got. I didn't win anything, which didn't bother me. What really stayed with me was how the theme — 'Everyday Corners' — made me slow down on my walk to the station. Suddenly I was spotting reflections in puddles and patterns on brick walls I'd walked past a thousand times without seeing."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "I bought a decent camera two winters ago, and it mostly sat in a drawer because I was always too busy after work. Entering the regional competition, which required one photo every week for two months, seemed like the only way to stop making excuses and actually get out and shoot. I wasn't bothered about what the judges might write. Looking back, the technical side wasn't the best bit. When they held the awards evening at the library, I got chatting to half a dozen other entrants, and four of us now meet up every Sunday morning to go out with our cameras. That sense of company has kept me going."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "Our town's old canal path had become terribly neglected, with broken benches and overgrown weeds, and the council kept saying there wasn't any money to fix it. The local newspaper announced a photo contest on 'Our Changing Town', and I thought it was a golden opportunity to put those images right in front of the editors and readers. My shot of the rusted lock gate only got third place, so no big cheque for me. Still, seeing it blown up to poster size in the shopping centre exhibition — and watching shoppers actually stop and talk about the canal — felt like a real achievement."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "I'd spent months watching tutorials online and trying out a new wide-angle lens, yet I had no idea whether my pictures were genuinely good or if my family were just being polite. The national amateur contest promised written comments from two magazine picture editors on every shortlisted entry, and that honest opinion was exactly what I wanted. Funny enough, the judges' main note wasn't about my camera settings at all — they said I'd pushed the colours far too hard on my computer. Going back and toning down the contrast taught me so much about restraint, and my photos look twice as natural now."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "I'd always told myself I wasn't a 'real' photographer because I only used my phone and didn't understand all the technical jargon. Entering an open competition felt terrifying, and that's precisely why I clicked submit — I wanted to prove to myself that I shouldn't hold back just out of fear of looking foolish. For my entry I ended up photographing the night market workers setting up their stalls before dawn. I'd only meant to take one quick shot, yet talking to them and capturing their routines hooked me completely. I've been going back every Friday since to build a full series."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for entering the competition.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to win a cash prize"
+       },
+       {
+        "key": "B",
+        "text": "to get feedback from professional judges"
+       },
+       {
+        "key": "C",
+        "text": "to force themselves to practise more regularly"
+       },
+       {
+        "key": "D",
+        "text": "to follow a friend's encouragement"
+       },
+       {
+        "key": "E",
+        "text": "to celebrate a change in their daily routine"
+       },
+       {
+        "key": "F",
+        "text": "to raise awareness of a local issue"
+       },
+       {
+        "key": "G",
+        "text": "to test a newly purchased lens"
+       },
+       {
+        "key": "H",
+        "text": "to overcome a lack of self-confidence"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'my colleague Sam saw some prints on my desk and kept insisting I submit three'. Prize money is explicitly rejected."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "'seemed like the only way to stop making excuses and actually get out and shoot'. He says he wasn't bothered about judges' comments."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "The canal path was neglected and she saw the contest as 'a golden opportunity to put those images right in front of the editors and readers'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "'promised written comments from two magazine picture editors... and that honest opinion was exactly what I wanted'. He had already been using the new lens for months."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "H",
+        "explain": "'I wanted to prove to myself that I shouldn't hold back just out of fear of looking foolish.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker found most rewarding about taking part. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "having their picture displayed in public"
+       },
+       {
+        "key": "B",
+        "text": "meeting other photographers with similar interests"
+       },
+       {
+        "key": "C",
+        "text": "learning to edit their photos more carefully"
+       },
+       {
+        "key": "D",
+        "text": "noticing details in familiar surroundings"
+       },
+       {
+        "key": "E",
+        "text": "receiving an unexpected job offer"
+       },
+       {
+        "key": "F",
+        "text": "seeing their work through someone else's eyes"
+       },
+       {
+        "key": "G",
+        "text": "improving their patience while waiting for a shot"
+       },
+       {
+        "key": "H",
+        "text": "discovering a subject they want to explore further"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'spotting reflections in puddles and patterns on brick walls I'd walked past a thousand times without seeing'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "B",
+        "explain": "'I got chatting to half a dozen other entrants, and four of us now meet up every Sunday morning to go out with our cameras.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'seeing it blown up to poster size in the shopping centre exhibition — and watching shoppers actually stop and talk about the canal'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "'Going back and toning down the contrast taught me so much about restraint, and my photos look twice as natural now.'"
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "H",
+        "explain": "'capturing their routines hooked me completely. I've been going back every Friday since to build a full series.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
