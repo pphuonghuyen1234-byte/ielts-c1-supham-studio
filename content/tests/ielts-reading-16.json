@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-16",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 16",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The long road to the zip fastener",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Before the twentieth century, fastening clothes, bags and footwear required patience. People relied on rows of tiny buttons, metal hooks and long fabric laces, all of which took time to open and close. The inconvenience was especially noticeable on heavy winter boots, which often needed a special hooked tool just to pull each button through its loop. In cold weather, stiff fingers made the task slower still, and inventors began looking for a simpler mechanism that could join two edges together quickly."
+     },
+     {
+      "label": "",
+      "text": "One of the earliest attempts appeared at the 1893 World's Fair in Chicago, where a mechanical engineer named Whitcomb Judson displayed a device he called the 'clasp locker'. Judson designed it mainly to help people fasten high boots using only one hand. His invention consisted of a row of metal hooks and eyes linked together by a sliding guide. Although visitors found the idea intriguing, the device was bulky, expensive to produce and prone to jamming. Judson spent years trying to improve it, and even founded a business to sell it, yet commercial success remained out of reach."
+     },
+     {
+      "label": "",
+      "text": "The breakthrough came only after Judson's company hired Gideon Sundback, a Swedish-born electrical engineer, in 1906. Tasked with redesigning the troublesome fastener, Sundback discarded the hook-and-eye arrangement and created something far more reliable. By 1913, he had developed a version known as the Hookless No. 2, which used rows of small, interlocking metal teeth. A diamond-shaped slider moved smoothly between the rows, forcing the teeth together as it rose and separating them as it dropped. Because the teeth were pressed tightly into place on flexible cloth tape, the fastener bent comfortably and rarely jammed."
+     },
+     {
+      "label": "",
+      "text": "Even with this improved design, clothing manufacturers remained hesitant. Many worried that metal teeth would rust in the laundry, tear delicate fabrics or break off during everyday wear. Consequently, the fastener found its first major customers outside ordinary fashion. During the First World War, the United States military placed large orders for it to secure soldiers' money belts, which kept cash safely concealed beneath uniforms. Shortly afterwards, aviation suppliers began sewing the device into waterproof flying suits, allowing pilots to dress rapidly before take-off and stay warm at high altitude."
+     },
+     {
+      "label": "",
+      "text": "Its transition into mainstream consumer goods began in 1923, when the B. F. Goodrich Company fitted the fastener to a new line of rubber galoshes designed to slip over shoes in wet weather. According to company tradition, an executive noticed the sharp noise the metal teeth made when pulled shut and decided to call the boots 'Zippers'. The name proved so catchy that customers soon began using it for the fastening device itself, rather than just the footwear. Over time, the word entered everyday speech across much of the English-speaking world."
+     },
+     {
+      "label": "",
+      "text": "From boots, the zip gradually moved into luggage, tobacco pouches and children's clothing. Advertisers promoted zips on jackets and trousers for young boys and girls because they encouraged children to dress themselves without adult help. Adult fashion took longer to accept the invention, particularly for formal garments where buttons remained a sign of elegance. In the 1930s, however, prominent designers such as Elsa Schiaparelli began placing brightly coloured zips visibly along the backs and fronts of dresses, turning a practical tool into a decorative feature. Menswear manufacturers soon followed, introducing zipped trousers to a wider public."
+     },
+     {
+      "label": "",
+      "text": "Further changes arrived in the mid-twentieth century, when advances in plastics allowed engineers to replace metal teeth with lightweight nylon coils. Plastic zips were cheaper to produce, completely resistant to rust and far gentler on fine fabrics, making them ideal for sportswear, tents and everyday jackets. Today, billions of zips are manufactured worldwide each year in countless lengths and colours. Yet despite more than a century of industrial progress, the essential principle of interlocking teeth guided by a single slider remains almost identical to the one Sundback perfected in 1913."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Before the twentieth century, fastening winter boots often required a separate tool.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'heavy winter boots, which often needed a special hooked tool just to pull each button through its loop.' (Ủng mùa đông thường cần một dụng cụ có móc riêng để cài khuy.)"
+       },
+       {
+        "n": 2,
+        "q": "Whitcomb Judson's clasp locker became an immediate commercial success after the 1893 World's Fair.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'yet commercial success remained out of reach.' The passage states the opposite of immediate success."
+       },
+       {
+        "n": 3,
+        "q": "Whitcomb Judson was born in Chicago.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 states that he displayed his device at the 1893 World's Fair in Chicago, but does not mention his birthplace."
+       },
+       {
+        "n": 4,
+        "q": "Gideon Sundback kept the hook-and-eye arrangement when designing the Hookless No. 2.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'Sundback discarded the hook-and-eye arrangement and created something far more reliable.' (Ông đã loại bỏ thiết kế móc và lỗ cũ.)"
+       },
+       {
+        "n": 5,
+        "q": "The first major orders for the improved fastener came from the United States military.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: 'the fastener found its first major customers outside ordinary fashion. During the First World War, the United States military placed large orders for it to secure soldiers' money belts.'"
+       },
+       {
+        "n": 6,
+        "q": "Elsa Schiaparelli was the first designer to put zips on men's trousers.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 6 notes that Schiaparelli placed zips on dresses and that 'Menswear manufacturers soon followed', but does not say she designed zipped trousers for men."
+       },
+       {
+        "n": 7,
+        "q": "The basic operating principle of modern zips is very similar to Sundback's 1913 design.",
+        "answer": "TRUE",
+        "explain": "Paragraph 7: 'the essential principle of interlocking teeth guided by a single slider remains almost identical to the one Sundback perfected in 1913.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Sundback's Hookless No. 2 used small, interlocking metal ________ attached to cloth tape.",
+        "answer": [
+         "teeth"
+        ],
+        "explain": "Paragraph 3: 'which used rows of small, interlocking metal teeth.'"
+       },
+       {
+        "n": 9,
+        "q": "Clothing manufacturers feared the metal fastener might ________ when washed.",
+        "answer": [
+         "rust"
+        ],
+        "explain": "Paragraph 4: 'Many worried that metal teeth would rust in the laundry'."
+       },
+       {
+        "n": 10,
+        "q": "Pilots wore the fastener in waterproof ________ suits to help them dress quickly.",
+        "answer": [
+         "flying"
+        ],
+        "explain": "Paragraph 4: 'aviation suppliers began sewing the device into waterproof flying suits, allowing pilots to dress rapidly before take-off'."
+       },
+       {
+        "n": 11,
+        "q": "In 1923, the B. F. Goodrich Company put the fastener on rubber ________.",
+        "answer": [
+         "galoshes"
+        ],
+        "explain": "Paragraph 5: 'fitted the fastener to a new line of rubber galoshes'."
+       },
+       {
+        "n": 12,
+        "q": "Advertisers claimed zips on children's clothes helped them ________ themselves.",
+        "answer": [
+         "dress"
+        ],
+        "explain": "Paragraph 6: 'because they encouraged children to dress themselves without adult help'."
+       },
+       {
+        "n": 13,
+        "q": "Modern zips made from nylon coils are cheaper, lighter and gentler on fine ________.",
+        "answer": [
+         "fabrics"
+        ],
+        "explain": "Paragraph 7: 'far gentler on fine fabrics, making them ideal for sportswear, tents and everyday jackets'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Safe passage: how wildlife crossings reconnect fragmented habitats",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Across much of the world, expanding networks of motorways, railways and suburban streets have sliced natural landscapes into isolated patches. For wildlife, a busy four-lane road can act much like a solid wall. When habitats are cut into smaller fragments, animals lose easy access to seasonal feeding grounds, clean water sources and shelter. Even species capable of covering long distances find their territories shrinking, forcing them to compete for dwindling resources within confined areas."
+     },
+     {
+      "label": "B",
+      "text": "The most visible consequence of this division is the sharp rise in collisions between animals and vehicles. Millions of amphibians, small mammals and birds are killed on roads each year, and larger species are far from immune. For human motorists, striking a deer, elk or wild boar at highway speed carries serious risks, often causing severe vehicle damage, costly insurance claims and sometimes fatal injuries. Transport authorities therefore have both ecological and practical safety reasons to keep wildlife away from fast-moving traffic."
+     },
+     {
+      "label": "C",
+      "text": "To address the problem, engineers and ecologists have developed a variety of wildlife crossings designed to guide animals safely over or under roads. Overpasses, often called green bridges, are wide structures arched above motorways and covered with soil, grass, shrubs and small trees. They work particularly well for large mammals such as deer and bears, which prefer open views and wide spaces. Underpasses, by contrast, include tunnels and drainage culverts built beneath the road surface. These shaded, enclosed routes tend to suit amphibians, reptiles and secretive mammals such as badgers, which avoid exposed ground."
+     },
+     {
+      "label": "D",
+      "text": "Simply building a bridge or tunnel, however, does not guarantee that animals will use it. Careful design details often determine whether a crossing succeeds or sits empty. Long stretches of sturdy fencing are usually required along both sides of the road to stop animals wandering onto the asphalt and to funnel them towards the safe entrance. In addition, effective crossings include noise barriers to reduce traffic roar, lighting restrictions at night, and native plants that blend into the surrounding terrain so that wary creatures treat the path as a natural extension of their habitat."
+     },
+     {
+      "label": "E",
+      "text": "Where these principles have been applied consistently, the results have been striking. Banff National Park in Canada provides one of the best-known examples. Since the 1980s, park managers have built more than forty overpasses and underpasses along a major highway running through the valley, paired with extensive roadside fencing. Long-term monitoring indicates that collisions with large mammals dropped by more than eighty per cent after the structures were completed. Similarly, the Netherlands has invested in hundreds of 'ecoducts', helping fragmented populations of amphibians and deer reconnect across one of Europe's densest road networks."
+     },
+     {
+      "label": "F",
+      "text": "Preventing road deaths is only part of the long-term benefit. Ecologists emphasise that wildlife crossings also protect the genetic health of wild populations. When small groups of animals are permanently trapped on opposite sides of a motorway, individuals can only mate with close relatives. Over generations, this isolation reduces genetic diversity, leaving the population less able to resist new diseases or adapt to changing climates. By allowing even a few individuals to move between patches and breed each year, crossings restore vital links across the wider ecosystem."
+     },
+     {
+      "label": "G",
+      "text": "Despite their proven effectiveness, wildlife crossings are not a simple fix for every road. Green bridges are expensive to construct, often costing several million dollars each, which places them beyond the budgets of many local authorities. Moreover, crossings only work when positioned accurately along traditional migration routes, and studies show that cautious species such as wolves and grizzly bears may take several years to grow comfortable using a new structure. In regions where funding is limited, planners often find that lowering night-time speed limits, installing warning sensors or protecting existing unbroken corridors of land offers a more realistic way to reduce harm."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "The financial limits and practical challenges of crossings"
+       },
+       {
+        "key": "ii",
+        "text": "Protecting long-term health through animal movement"
+       },
+       {
+        "key": "iii",
+        "text": "How roads divide landscapes into isolated areas"
+       },
+       {
+        "key": "iv",
+        "text": "Designs tailored to different kinds of animals"
+       },
+       {
+        "key": "v",
+        "text": "The impact of traffic pollution on roadside plants"
+       },
+       {
+        "key": "vi",
+        "text": "The danger that collisions pose to animals and drivers"
+       },
+       {
+        "key": "vii",
+        "text": "Features that encourage creatures to use a crossing"
+       },
+       {
+        "key": "viii",
+        "text": "Why tunnels are always cheaper than green bridges"
+       },
+       {
+        "key": "ix",
+        "text": "Proven results from major crossing projects"
+       },
+       {
+        "key": "x",
+        "text": "How highway noise confuses migrating birds"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "Paragraph A explains how motorways, railways and streets 'have sliced natural landscapes into isolated patches' and cut habitats into smaller fragments."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "vi",
+        "explain": "Paragraph B focuses on 'the sharp rise in collisions between animals and vehicles' and notes the risks for both wildlife and human motorists."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iv",
+        "explain": "Paragraph C contrasts overpasses for large mammals with underpasses for amphibians, reptiles and secretive mammals. Heading viii is a trap: cost is not discussed here."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "vii",
+        "explain": "Paragraph D describes 'Careful design details' — fencing, noise barriers, lighting restrictions and native plants — that make animals use a crossing. Heading x is not supported."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "ix",
+        "explain": "Paragraph E presents successful examples from Banff National Park and the Netherlands, showing sharp drops in collisions and reconnected populations."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "ii",
+        "explain": "Paragraph F explains how crossings 'protect the genetic health of wild populations' by allowing animals from separated groups to move and breed."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "i",
+        "explain": "Paragraph G discusses high construction costs, the need for accurate placement, slow adoption by cautious species and cheaper alternatives. (Những hạn chế về chi phí và thách thức thực tế của cầu sinh thái.)"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "According to paragraph C, why are underpasses preferred by animals such as badgers?",
+        "options": [
+         "They provide wide, open views of the surrounding land.",
+         "They offer sheltered, shaded routes away from open ground.",
+         "They are built higher than the surrounding tree line.",
+         "They carry fast-flowing water throughout the year."
+        ],
+        "answer": "B",
+        "explain": "Paragraph C: underpasses are 'shaded, enclosed routes' that suit species such as badgers, 'which avoid exposed ground'. Option A describes overpasses."
+       },
+       {
+        "n": 22,
+        "q": "What is the main purpose of roadside fencing mentioned in paragraph D?",
+        "options": [
+         "To stop traffic noise from reaching the forest.",
+         "To support the weight of native plants along the bridge.",
+         "To protect drivers from falling rocks near mountain roads.",
+         "To prevent animals entering the road and direct them to crossings."
+        ],
+        "answer": "D",
+        "explain": "Paragraph D: fencing is required 'to stop animals wandering onto the asphalt and to funnel them towards the safe entrance'."
+       },
+       {
+        "n": 23,
+        "q": "What does the writer say about cautious species such as grizzly bears in paragraph G?",
+        "options": [
+         "They may need several years before they regularly use a new crossing.",
+         "They refuse to travel near any land protected by local planners.",
+         "They prefer to cross busy motorways rather than use green bridges.",
+         "They are usually the first animals to walk across a newly built overpass."
+        ],
+        "answer": "A",
+        "explain": "Paragraph G: 'cautious species such as wolves and grizzly bears may take several years to grow comfortable using a new structure'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "In Banff National Park, over forty crossings combined with **(24)** reduced collisions with large mammals by more than eighty per cent. Crossings are also vital for preserving genetic **(25)** by letting isolated groups breed. However, because green bridges are costly, areas with tight budgets sometimes reduce harm by lowering night-time **(26)** limits instead.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "fencing"
+        ],
+        "explain": "Paragraph E: 'more than forty overpasses and underpasses… paired with extensive roadside fencing'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "diversity"
+        ],
+        "explain": "Paragraph F: 'this isolation reduces genetic diversity'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "speed"
+        ],
+        "explain": "Paragraph G: 'lowering night-time speed limits… offers a more realistic way to reduce harm'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Giving well: why presents often disappoint both giver and receiver",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Giving presents is one of the oldest ways of expressing affection and strengthening social bonds. Across cultures, people spend remarkable amounts of time, money and emotional energy searching for the right gift for birthdays, weddings and seasonal holidays. Yet almost everyone has opened a neatly wrapped box only to feel a quiet wave of disappointment, wondering where to store an object they never wanted. I do not believe these mismatches happen because most givers are careless or stingy. Instead, they reflect a predictable gap between the way a person thinks when choosing a gift and the way the recipient experiences it afterwards."
+     },
+     {
+      "label": "",
+      "text": "One major source of this gap is what might be called the 'moment of exchange' bias. When shopping, givers naturally picture the dramatic instant when the wrapping paper is pulled off. Driven by a desire to trigger a delighted smile or gasp of surprise, they tend to choose unusual, bold or novelty items that look exciting at first glance. Receivers, however, spend far less time unwrapping the present than living with it. Once the celebration ends, their priorities shift towards usefulness, comfort and durability. A plain but reliable coffee maker or a well-fitting pair of walking socks often brings far more lasting pleasure than an eccentric gadget that ends up gathering dust at the back of a cupboard."
+     },
+     {
+      "label": "",
+      "text": "Another common mistake stems from our attitude towards wish lists. Many people hesitate to buy something a friend or relative has explicitly requested, worrying that it looks lazy, predictable or impersonal. Yet studies in consumer psychology repeatedly suggest that recipients appreciate requested items more than unrequested surprises, largely because the items match their actual needs. Givers also tend to overestimate the emotional impact of spending more money. Research shows that while shoppers assume an expensive watch or jacket will signal deeper affection, receivers generally pay far less attention to precise price differences than givers expect."
+     },
+     {
+      "label": "",
+      "text": "We may also undervalue gifts that cannot be held in the hands. Experience gifts—such as concert tickets, cooking workshops, museum memberships or a weekend away—are frequently overlooked because handing someone a paper envelope feels less impressive than presenting a large, heavy box. However, psychological research indicates that experiences often generate stronger feelings of connection between giver and receiver than physical possessions do. A shared meal or an afternoon learning a new skill creates lasting memories that do not lose their shine or take up shelf space, and recipients often report feeling closer to the person who arranged the occasion."
+     },
+     {
+      "label": "",
+      "text": "If these errors are so widespread, why do we rarely learn from them? The answer lies largely in everyday politeness. Social rules make it difficult for a friend or family member to tell a generous giver that a brightly patterned scarf clashes with everything in their wardrobe, or that a decorative statue does not suit their home. Instead, recipients smile warmly, offer sincere thanks for the thought and place the gift politely out of sight. Because givers receive only positive feedback at the moment of exchange, they assume their judgement was accurate and carry the same habits into the next holiday season."
+     },
+     {
+      "label": "",
+      "text": "None of this means that thoughtful surprises should disappear or that every celebration should be reduced to a list of practical errands. What I am arguing is that generous giving demands a shift in perspective. When choosing a present, we should spend less time trying to appear clever, original or lavish, and more time considering the ordinary routines of the person receiving it. Paying attention to small remarks dropped during conversation throughout the year, accepting that useful items can still feel deeply caring, and occasionally choosing shared memories over wrapped objects may not produce the loudest gasp of surprise—but they are far more likely to be genuinely treasured long after the paper is recycled."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The writer believes that most disappointing gifts are the result of carelessness or stinginess.",
+        "answer": "NO",
+        "explain": "Paragraph 1: 'I do not believe these mismatches happen because most givers are careless or stingy.' (Tác giả không cho rằng nguyên nhân là do bất cẩn hay keo kiệt.)"
+       },
+       {
+        "n": 28,
+        "q": "Receivers usually care more about how useful a gift is over time than how surprising it looks when unwrapped.",
+        "answer": "YES",
+        "explain": "Paragraph 2: receivers 'spend far less time unwrapping the present than living with it. Once the celebration ends, their priorities shift towards usefulness, comfort and durability.'"
+       },
+       {
+        "n": 29,
+        "q": "Men and women differ significantly in their preference for experience gifts over physical objects.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 4 compares experience gifts with physical possessions, but the writer never mentions differences between men and women."
+       },
+       {
+        "n": 30,
+        "q": "Giving an item from a person's wish list usually makes the recipient less satisfied than giving an unexpected surprise.",
+        "answer": "NO",
+        "explain": "Paragraph 3: 'recipients appreciate requested items more than unrequested surprises, largely because the items match their actual needs.'"
+       },
+       {
+        "n": 31,
+        "q": "Polite reactions from recipients prevent givers from realising when their choices have missed the mark.",
+        "answer": "YES",
+        "explain": "Paragraph 5: 'Because givers receive only positive feedback at the moment of exchange, they assume their judgement was accurate and carry the same habits into the next holiday season.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "assume their judgement was accurate."
+       },
+       {
+        "key": "B",
+        "text": "feel closer to the person who arranged it."
+       },
+       {
+        "key": "C",
+        "text": "avoid buying items with high price tags."
+       },
+       {
+        "key": "D",
+        "text": "focus on the moment when the gift is opened."
+       },
+       {
+        "key": "E",
+        "text": "make fewer mistakes during the following season."
+       },
+       {
+        "key": "F",
+        "text": "pay less attention to exact price differences than givers think."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Because of the 'moment of exchange' bias, shoppers often",
+        "answer": "D",
+        "explain": "Paragraph 2: 'When shopping, givers naturally picture the dramatic instant when the wrapping paper is pulled off.'"
+       },
+       {
+        "n": 33,
+        "q": "Compared with shoppers, recipients tend to",
+        "answer": "F",
+        "explain": "Paragraph 3: 'receivers generally pay far less attention to precise price differences than givers expect.'"
+       },
+       {
+        "n": 34,
+        "q": "When people receive an experience gift, they frequently",
+        "answer": "B",
+        "explain": "Paragraph 4: 'recipients often report feeling closer to the person who arranged the occasion.'"
+       },
+       {
+        "n": 35,
+        "q": "When givers receive only warm thanks and smiles, they usually",
+        "answer": "A",
+        "explain": "Paragraph 5: 'Because givers receive only positive feedback at the moment of exchange, they assume their judgement was accurate'. Option E contradicts the passage, which says they repeat the same habits."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "Why does the writer mention a coffee maker and walking socks in paragraph 2?",
+        "options": [
+         "To illustrate expensive presents that disappoint recipients.",
+         "To show the kind of items givers pick to cause surprise.",
+         "To give examples of practical gifts that bring lasting satisfaction.",
+         "To suggest that people dislike receiving household items."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 2: 'A plain but reliable coffee maker or a well-fitting pair of walking socks often brings far more lasting pleasure than an eccentric gadget'."
+       },
+       {
+        "n": 37,
+        "q": "According to paragraph 3, why do givers often avoid buying items from a wish list?",
+        "options": [
+         "They worry that doing so will seem impersonal or lacking in effort.",
+         "They assume requested items are usually out of stock.",
+         "They believe wish lists are only suitable for children.",
+         "They want to save money by choosing cheaper alternatives."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: 'Many people hesitate to buy something a friend or relative has explicitly requested, worrying that it looks lazy, predictable or impersonal.'"
+       },
+       {
+        "n": 38,
+        "q": "Why are experience gifts often overlooked by shoppers, according to paragraph 4?",
+        "options": [
+         "They are more expensive than most physical items.",
+         "They rarely last longer than a few hours.",
+         "They are difficult to buy without knowing someone's schedule.",
+         "Handing over an envelope feels less impressive than a large box."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4: 'Experience gifts… are frequently overlooked because handing someone a paper envelope feels less impressive than presenting a large, heavy box.'"
+       },
+       {
+        "n": 39,
+        "q": "What is the writer's purpose in paragraph 5?",
+        "options": [
+         "To criticise people for failing to thank friends politely.",
+         "To explain why givers keep repeating the same mistakes.",
+         "To encourage recipients to return unwanted clothing items.",
+         "To describe cultural rules about wrapping presents."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 5 opens with 'If these errors are so widespread, why do we rarely learn from them?' and explains how polite thanks keep the cycle going."
+       },
+       {
+        "n": 40,
+        "q": "Which statement best summarises the writer's main advice in paragraph 6?",
+        "options": [
+         "Givers should stop offering surprises and buy only requested items.",
+         "Wrapping gifts attractively is the best way to show affection.",
+         "Good gift-giving focuses on the recipient's everyday life rather than impressing them.",
+         "People should spend more time choosing expensive gifts that last forever."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6: 'we should spend less time trying to appear clever, original or lavish, and more time considering the ordinary routines of the person receiving it.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

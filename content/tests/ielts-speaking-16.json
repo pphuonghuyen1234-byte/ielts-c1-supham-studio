@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-16",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 16",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you prefer sending text messages or making phone calls?",
+      "model": "Most of the time, I prefer sending text messages because they're quick and convenient. I can reply whenever I have a spare minute, and I don't have to interrupt someone if they're busy in a class or meeting. However, if something is urgent, calling is definitely faster."
+     },
+     {
+      "q": "How often do you check messages on your phone during the day?",
+      "model": "Probably a bit too often, to be honest. I usually glance at my phone during breaks or while I'm waiting for the bus, so it might be ten or fifteen times a day. When I really need to concentrate on studying, though, I try to put it on silent in another room."
+     },
+     {
+      "q": "Are there times when you think a phone call is better than a message?",
+      "model": "Yes, definitely. If I need to explain something complicated or solve a problem quickly, it's much easier to just talk instead of typing long paragraphs back and forth. Phone calls also feel warmer when you're checking in on close friends or older relatives who don't like texting."
+     },
+     {
+      "q": "Do you enjoy taking photos?",
+      "model": "I do, although I'm definitely not a professional photographer. I just use my phone whenever I see something nice, like an interesting street, a good meal, or a funny moment with friends. It's a simple way to keep memories without carrying any heavy equipment."
+     },
+     {
+      "q": "What kinds of things do you usually take photos of?",
+      "model": "Mostly everyday scenes and people I care about. When I travel to a new town, I like taking pictures of old buildings, local food, and the view from my window. Sometimes I also photograph slides or notes during lectures so I can review them later."
+     },
+     {
+      "q": "Do you prefer to keep your photos on your phone or print them out?",
+      "model": "Almost all of my photos stay on my phone or in cloud storage because it's free and takes up no space in my room. That said, I do print a few favourites once or twice a year to put on my desk or give to my parents. Holding a real photo somehow feels more special than scrolling through a screen."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a traditional festival or celebration in your country that you enjoy.",
+     "points": [
+      "when and where it takes place",
+      "what people usually do during this festival",
+      "who you usually celebrate it with"
+     ],
+     "final": "and explain why this festival is special to you.",
+     "model": "I'd like to talk about the Mid-Autumn Festival, which is one of the most popular traditional celebrations in Vietnam. It takes place every year on the fifteenth day of the eighth lunar month, usually in September or early October, when the moon is at its brightest and roundest. It's celebrated all over the country, from quiet villages to busy city streets.\n\nIn the weeks leading up to the festival, colourful stalls appear along the pavements selling round cakes called mooncakes and bright paper lanterns in the shape of stars or animals. On the night of the festival itself, families often gather together to share fruit and mooncakes while drinking hot tea. Children walk around their neighbourhoods carrying lit lanterns, and in many towns there are lively lion dances with loud drums that draw big crowds.\n\nWhen I was younger, I always celebrated it with my parents, my younger brother, and our cousins at my grandparents' house. Now that I'm living away from home to study, I sometimes can't travel back, so I usually meet a few close friends in the evening instead. We buy a couple of mooncakes to share and walk around the lake to enjoy the atmosphere.\n\nThe main reason this festival is so special to me is that it brings back warm childhood memories. Unlike bigger holidays that can feel tiring because of all the cooking and cleaning, the Mid-Autumn Festival feels relaxed and cheerful. It's simply an evening to slow down, spend time with people you care about, and appreciate a nice tradition together."
+    },
+    "questions": [
+     {
+      "q": "Is this festival popular with visitors from other countries as well?",
+      "model": "Yes, I think tourists really enjoy it when they happen to be in Vietnam at that time of year. The bright lanterns and street performances are easy to enjoy even if you don't know the whole history behind them, and many visitors like trying different flavours of mooncakes as well."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why are traditional festivals important for a country or community?",
+      "model": "First of all, they help people stay connected to their history and culture. Many younger people grow up in modern cities where everyday life feels pretty similar around the world, so festivals are a chance to remember local customs and stories. Just as importantly, they give neighbours and families a shared reason to meet and spend time together, which helps keep a community feeling friendly and united."
+     },
+     {
+      "q": "How have the ways people celebrate traditional holidays changed over the past few decades?",
+      "model": "I'd say celebrations have become a bit simpler and more convenient than they used to be. Years ago, families often spent days preparing special food from scratch at home, whereas nowadays many people are busy with work and prefer buying ready-made dishes or eating out at a restaurant. Technology has changed things too, since people now share wishes and photos online instead of always visiting relatives in person, which saves time but can feel slightly less personal."
+     },
+     {
+      "q": "Do you think international celebrations from other countries are becoming more popular where you live?",
+      "model": "Yes, especially among teenagers and university students. Events like Halloween or Valentine's Day have become quite common in cafés, shops, and schools, mainly because of social media, films, and advertising. Some older people worry that these foreign holidays might replace local traditions, but personally I don't think that's happening yet. Most people still see traditional festivals as much more meaningful and only join international ones for a bit of fun."
+     },
+     {
+      "q": "Should governments spend public money on organising large cultural events and festivals?",
+      "model": "It depends on the budget, because obviously governments have more urgent priorities like healthcare, education, and public transport. That said, I think spending a reasonable amount on cultural events can actually be a good investment. Well-organised festivals attract visitors, help local shops and hotels earn money, and give residents free entertainment they might not normally be able to afford. So as long as the spending is kept sensible, I think it's worthwhile."
+     }
+    ]
+   }
+  ]
+ }
+}

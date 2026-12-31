@@ -1,0 +1,133 @@
+{
+ "id": "ielts-writing-16",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 16",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the proportion of adults who donated blood at least once a year across four age groups in a European country between 2004 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Proportion of adults donating blood at least once a year by age group, 2004–2024",
+     "unit": "%",
+     "labels": [
+      "2004",
+      "2008",
+      "2012",
+      "2016",
+      "2020",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "18–29",
+       "values": [
+        14,
+        13,
+        11,
+        9,
+        8,
+        7
+       ]
+      },
+      {
+       "name": "30–44",
+       "values": [
+        12,
+        12,
+        11,
+        10,
+        9,
+        9
+       ]
+      },
+      {
+       "name": "45–59",
+       "values": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "name": "60+",
+       "values": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        11
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt by naming the variable (annual blood donation rates), the four age groups, and the 20-year timeframe (2004–2024).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ chỉ số được đo (tỷ lệ hiến máu hằng năm), bốn nhóm tuổi và khung thời gian 20 năm (2004–2024)."
+     },
+     {
+      "en": "Overview: highlight the diverging generational trends (younger cohorts falling, older cohorts rising), the reversal in ranking, the narrowing overall gap, and the 2012 convergence of the three groups under 60 without listing raw percentages.",
+      "vi": "Tổng quan: làm nổi bật xu hướng phân hóa theo thế hệ (hai nhóm trẻ giảm, hai nhóm lớn tuổi tăng), sự đảo ngược thứ hạng, khoảng cách chung thu hẹp và điểm hội tụ năm 2012 của ba nhóm dưới 60 tuổi mà không đưa số liệu chi tiết."
+     },
+     {
+      "en": "Body 1: report the two declining cohorts (18–29 and 30–44), contrasting the steep halving of the youngest group with the steadier plateauing decline among 30–44-year-olds.",
+      "vi": "Thân bài 1: trình bày hai nhóm giảm (18–29 và 30–44), đối chiếu mức giảm mạnh còn một nửa của nhóm trẻ nhất với đà giảm nhẹ hơn và chững lại ở nhóm 30–44 tuổi."
+     },
+     {
+      "en": "Body 2: report the two rising cohorts (45–59 and 60+), noting the uniform linear increase of 45–59-year-olds to first place, the near-tripling of the 60+ group, and the key crossovers in 2012, 2020, and 2024.",
+      "vi": "Thân bài 2: trình bày hai nhóm tăng (45–59 và 60+), nêu rõ mức tăng đều đặn của nhóm 45–59 lên vị trí dẫn đầu, mức tăng gần gấp ba của nhóm 60+ và các mốc vượt mặt quan trọng vào năm 2012, 2020 và 2024."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The line graph illustrates the proportion of adults in four age groups who donated blood at least once a year in a European country between 2004 and 2024.\n\nOverall, donor participation followed sharply contrasting trajectories across generations: rates fell among the two younger cohorts but climbed markedly among the two older ones, reversing the overall ranking. Meanwhile, the gap between the highest and lowest groups narrowed, and all three groups under 60 converged briefly in 2012.\n\nAmong the declining cohorts, 18–29-year-olds started as the most active donors at 14%, yet experienced the steepest drop. Their participation halved over the period, falling steadily to 11% in 2012 and ending last at 7% in 2024. Adults aged 30–44 saw a milder decrease: after remaining flat at 12% until 2008, their rate dipped by 1 percentage point per interval to 9% in 2020 and held steady thereafter.\n\nConversely, older citizens accounted for an expanding share of donors. The 45–59 group rose uniformly by 1 percentage point every four years, climbing from 9% in 2004 to overtake both younger groups after 2012 and lead at 14% by 2024. Meanwhile, the 60+ cohort posted the sharpest proportional rise, nearly tripling from 4% to 11%. It surpassed 18–29-year-olds by 2020, tied with the 30–44 group at 9% that year, and claimed second place overall in 2024.",
+    "notes": {
+     "en": "Number-free overview capturing both direction and structural shift (convergence and ranking reversal); accurate distinction between percentage-point changes and proportional changes (*halved*, *nearly tripling*); exact crossover reporting; crisp Band 7.5 lexis (*contrasting trajectories, cohorts, dipped, uniform, proportional rise*); approximately 227 words.",
+     "vi": "Đoạn tổng quan không dùng số liệu, nắm bắt chính xác cả chiều hướng lẫn sự thay đổi cấu trúc (điểm hội tụ và đảo ngược thứ hạng); phân biệt chuẩn xác giữa thay đổi theo điểm phần trăm và theo tỷ lệ (*halved*, *nearly tripling*); mô tả đúng từng mốc giao cắt; từ vựng Band 7.5 sắc nét (*contrasting trajectories, cohorts, dipped, uniform, proportional rise*); khoảng 227 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In some countries, governments have begun using citizens’ assemblies — groups of ordinary people chosen at random — to advise on complex issues such as climate policy and urban planning. Some argue that this approach produces fairer decisions that better reflect the public interest, while others maintain that such matters should remain exclusively in the hands of elected officials and specialists.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the emergence of randomly selected citizens' assemblies, outline both competing viewpoints, and state a nuanced position (they should complement, not replace, elected institutions and experts).",
+      "vi": "Mở bài: diễn đạt lại xu hướng thành lập hội đồng công dân chọn ngẫu nhiên, khái quát hai quan điểm trái chiều và nêu rõ lập trường cân bằng (nên bổ trợ chứ không thay thế các thể chế dân cử và giới chuyên môn)."
+     },
+     {
+      "en": "Body 1 (case for citizens' assemblies): demographic representativeness via lottery, insulation from electoral cycles and wealthy interest groups, and constructive compromise with a concrete urban transport example.",
+      "vi": "Thân bài 1 (ủng hộ hội đồng công dân): tính đại diện đa dạng nhờ chọn ngẫu nhiên, tránh áp lực bầu cử ngắn hạn và các nhóm lợi ích giàu có, tạo đồng thuận thực chất kèm ví dụ cụ thể về giao thông đô thị."
+     },
+     {
+      "en": "Body 2 (case for elected officials and specialists): technical literacy required for complex policy, lack of electoral accountability when recommendations fail, and potential framing bias by briefing experts.",
+      "vi": "Thân bài 2 (ủng hộ quan chức dân cử và chuyên gia): đòi hỏi kiến thức chuyên môn sâu cho các chính sách phức tạp, thiếu trách nhiệm giải trình trước cử tri nếu khuyến nghị thất bại, và nguy cơ định hướng thảo luận từ chuyên gia cung cấp thông tin."
+     },
+     {
+      "en": "Body 3 (synthesis / writer's position): propose a practical division of labour combining citizen priorities, specialist design, and elected accountability.",
+      "vi": "Thân bài 3 (tổng hợp / lập trường người viết): đề xuất sự phân công hợp lý kết hợp ưu tiên giá trị từ công dân, thiết kế khả thi từ chuyên gia và trách nhiệm giải trình từ lãnh đạo dân cử."
+     },
+     {
+      "en": "Conclusion: reinforce why integrating deliberative input with expertise and accountability yields decisions that are both sound and widely trusted.",
+      "vi": "Kết bài: khẳng định lại lý do kết hợp đóng góp của công dân với chuyên môn và trách nhiệm giải trình sẽ tạo ra những quyết định vừa chuẩn xác vừa tạo được niềm tin rộng rãi."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Governments in several democracies have turned to randomly selected citizens’ assemblies to advise on contentious policy questions, from emissions targets to urban redevelopment. While proponents contend that these bodies yield fairer, more public-spirited outcomes, critics insist that complex governance should be left solely to elected representatives and qualified experts. In my view, citizens’ assemblies are most effective when they complement, rather than replace, established political institutions.\n\nSupporters of deliberative assemblies emphasise their capacity to overcome the shortcomings of conventional politics. Because participants are drawn by lottery rather than party nomination, they tend to mirror society’s actual mix of ages, incomes, and backgrounds more closely than national parliaments do. Free from the pressure to win the next election or appease wealthy interest groups, members can weigh long-term trade-offs calmly instead of retreating into partisan slogans. For example, when an assembly reviews plans to reduce city-centre car use, residents from outer suburbs and central districts can hear one another’s practical constraints directly and negotiate fairer compromises than politicians fearing a backlash at the ballot box.\n\nNevertheless, those who favour retaining decision-making solely among officials and specialists raise valid concerns about competence and accountability. Designing effective climate legislation or resilient infrastructure demands technical literacy in economics, engineering, and law that ordinary citizens cannot be expected to acquire over a few weekends. Worse still, critics point out that citizens’ assemblies are not answerable to the wider electorate: if a recommendation proves fiscally damaging, voters cannot remove an unelected panel from office. There is also a subtler risk that the experts chosen to brief participants may inadvertently frame the debate in ways that steer the final outcome.\n\nFor these reasons, neither extreme offers a satisfactory model on its own. A more sensible division of labour allows citizens’ assemblies to articulate shared priorities and ethical boundaries, while specialists translate those principles into feasible policies and elected leaders retain formal responsibility for passing and defending them.\n\nIn conclusion, although complex policymaking cannot function without expert knowledge and democratic accountability, randomly selected citizens bring perspective and impartiality that partisan politics frequently lacks. Integrating the two approaches promises decisions that are both technically sound and broadly trusted.",
+    "notes": {
+     "en": "Fully addresses both views and advances a well-developed hybrid opinion across a dedicated synthesis paragraph; high-level civic and analytical vocabulary (*deliberative assemblies, partisan slogans, technical literacy, fiscally damaging, division of labour, impartiality*); cohesive progression with subtle referencing rather than mechanical linkers; consistent British spelling; approximately 355 words.",
+     "vi": "Giải quyết trọn vẹn cả hai quan điểm và phát triển lập trường kết hợp rất mạch lạc trong một đoạn tổng hợp riêng; từ vựng học thuật chính trị – xã hội sắc bén (*deliberative assemblies, partisan slogans, technical literacy, fiscally damaging, division of labour, impartiality*); liên kết ý tinh tế thay vì lạm dụng từ nối máy móc; nhất quán chính tả Anh – Anh; khoảng 355 từ."
+    }
+   }
+  ]
+ }
+}
