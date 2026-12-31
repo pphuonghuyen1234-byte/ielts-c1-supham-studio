@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-15",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 15",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What kind of clothes do you usually wear on a typical day?",
+      "model": "Most days I lean towards simple, breathable outfits—usually loose cotton trousers and a plain shirt or T-shirt. Since I spend a lot of time commuting and sitting in lecture rooms, comfort always comes first, though I still try to look reasonably put-together."
+     },
+     {
+      "q": "Do you prefer buying clothes online or in physical shops?",
+      "model": "For anything that needs a precise fit, like trousers or shoes, I definitely prefer going into a shop so I can try them on and check the fabric properly. That said, I do order basics online occasionally if I already know my exact size from a particular brand, as it saves me a trip into the city centre."
+     },
+     {
+      "q": "Has your sense of style changed much since you were younger?",
+      "model": "Quite noticeably, yes. When I was a teenager, I used to follow whatever trends my friends were wearing and bought a lot of bright, patterned items that I ended up wearing only twice. Nowadays, I'd much rather invest in neutral colours and durable pieces that last for several years."
+     },
+     {
+      "q": "What do you usually do when it rains heavily where you live?",
+      "model": "To be honest, heavy downpours tend to slow the whole city down, so if I don't have anywhere urgent to be, I'll stay indoors with a hot drink and catch up on reading. If I do have to go out, I try to leave twenty minutes earlier than usual because traffic always backs up and public transport gets crowded."
+     },
+     {
+      "q": "Does rainy weather affect your mood at all?",
+      "model": "It depends on how long it lasts. A brief afternoon storm after a humid morning actually feels refreshing and clears the air, which lifts my spirits. However, if it stays grey and drizzly for four or five days in a row, I definitely start to feel a bit sluggish and cooped up."
+     },
+     {
+      "q": "Do you think people in your country talk about the weather very often?",
+      "model": "Not as a polite icebreaker the way people supposedly do in Britain, no. People mostly bring it up when it's extreme—for example, during an intense heatwave or right before a tropical storm—because it directly disrupts daily routines and travel plans."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a time when you had to adapt to a sudden change in plans.",
+     "points": [
+      "when and where this happened",
+      "what the original plan was",
+      "how you dealt with the change"
+     ],
+     "final": "and explain how you felt about the way things turned out.",
+     "model": "A couple of years ago, during the summer break after my second year at university, I had to completely rethink a short trip I'd been planning for weeks. Two close friends and I had booked train tickets to spend three days in a highland town known for its pine forests and cool weather, mainly to escape the city heat and do some hiking.\n\nEverything seemed sorted until the evening before we were due to leave. Heavy rain had triggered a minor landslide along the mountain road leading out of the station, so the local authorities advised visitors not to travel there until the route was cleared. At first, we were really disappointed because we'd been looking forward to getting away for ages, and refunding all our bookings at short notice felt like a hassle.\n\nInstead of cancelling the break altogether, we sat down that night with a map and looked for somewhere accessible in the opposite direction. Within an hour, we managed to reserve a small guesthouse in a quiet coastal village about three hours away by bus, and we packed light waterproof jackets just in case the weather followed us. Because nothing had been scheduled in advance for this second location, we basically played it by ear once we arrived—renting bicycles, exploring a nearby fishing harbour, and chatting with the guesthouse owners about where to eat.\n\nLooking back, I'm actually glad things didn't go to plan. The lack of a strict itinerary took all the pressure off, and we ended up having a far more relaxed, memorable weekend than we might have had on our original trip. More importantly, it taught me not to panic when carefully laid arrangements fall through, because a decent alternative is often just a bit of flexible thinking away."
+    },
+    "questions": [
+     {
+      "q": "Do you generally prefer having a detailed schedule when you travel, or being spontaneous?",
+      "model": "I'd say I'm somewhere in the middle. I like sorting out transport and accommodation ahead of time so I'm not stranded, especially in an unfamiliar place, but once I'm there I prefer leaving half my days unscheduled so I can follow local recommendations."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do some people find unexpected changes harder to cope with than others?",
+      "model": "A lot of it comes down to how much control people feel they need over their environment. Someone who relies heavily on predictable routines for peace of mind can feel genuinely unsettled when plans shift suddenly, because uncertainty forces them to make quick decisions without all the facts. At the same time, past experience plays a major role—people who have navigated disruptions before usually trust their ability to improvise, whereas those who haven't may assume the worst straight away."
+     },
+     {
+      "q": "In modern workplaces, is careful long-term planning still useful, or is flexibility more valuable?",
+      "model": "I don't think it's an either-or choice, because the two actually support each other. Long-term planning gives an organisation a clear sense of direction, ensures resources aren't wasted, and helps teams work towards shared milestones. However, because markets and technologies shift so rapidly today, a rigid five-year plan that can't be adjusted quickly becomes a liability—so the strongest organisations tend to set clear long-term goals while staying flexible about the exact path they take to get there."
+     },
+     {
+      "q": "How can schools and universities better prepare young people for an unpredictable job market?",
+      "model": "Rather than training students solely for narrow, technical roles that might look completely different in ten years, education systems should place much greater emphasis on transferable habits of mind. Encouraging students to tackle open-ended group projects, evaluate unfamiliar information critically, and learn new tools independently builds genuine resilience. Giving young people opportunities to work part-time, volunteer, or undertake internships before graduating also helps, since real-world settings rarely follow the neat structure of a textbook."
+     },
+     {
+      "q": "Do older and younger generations generally react differently to major social or technological changes?",
+      "model": "There is often a noticeable difference, though it's easy to exaggerate it. Younger people have usually grown up surrounded by rapid digital updates, so adopting a new platform or shifting how they communicate tends to feel second nature to them. Older adults, by contrast, may approach sweeping changes more cautiously—not necessarily out of stubbornness, but because they've invested decades in mastering existing systems and are more aware of what might be lost if tried-and-tested practices are abandoned too quickly."
+     }
+    ]
+   }
+  ]
+ }
+}

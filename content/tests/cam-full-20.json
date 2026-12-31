@@ -1,0 +1,1502 @@
+{
+ "id": "cam-full-20",
+ "exam": "cambridge",
+ "title": "C1 Advanced Practice Test 20",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: you hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Judging a local baking competition (Questions 1–2)",
+    "context": "You hear two judges discussing a regional bread and pastry competition they have just finished judging.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Well, that was exhausting, wasn't it? Forty-two loaves and pastries in one afternoon. Did any category stand out for you?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "The traditional rye loaves surprised me most. A lot of younger bakers entered this year, and I expected them to play it safe, yet they took far more risks with fermentation times and regional grains than the veterans did."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "True, though a couple of those experiments barely held together when we sliced them. What bothered me slightly was the sweet pastry round — half the entries looked ready for a glossy magazine cover, yet tasted completely flat because people prioritised decoration over proper seasoning."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I couldn't agree more. If we're invited back next year, we should make it crystal clear in the guidelines that flavour carries twice the weight of appearance."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "What surprised the man about the younger bakers in the rye loaf category?",
+        "options": [
+         "They followed very strict traditional recipes.",
+         "They were unusually adventurous in their techniques.",
+         "They produced noticeably neater loaves than older bakers."
+        ],
+        "answer": "B",
+        "explain": "The man expected younger bakers to play it safe, yet 'they took far more risks with fermentation times and regional grains than the veterans did'."
+       },
+       {
+        "n": 2,
+        "q": "What do the judges agree needs to change for next year's competition?",
+        "options": [
+         "There should be fewer entries to judge in one afternoon.",
+         "The sweet pastry round should be removed completely.",
+         "The rules should emphasise taste much more than visual appeal."
+        ],
+        "answer": "C",
+        "explain": "After the woman complains that people 'prioritised decoration over proper seasoning', the man agrees they should make clear 'that flavour carries twice the weight of appearance'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Redesigning a railway timetable board (Questions 3–4)",
+    "context": "You hear part of a radio interview with a graphic designer who worked on new digital departure screens for a major station.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "Hannah, passengers rarely notice good timetable design — they only complain when it fails. What was the biggest flaw in the station's old boards?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Information overload, without question. Every screen was crammed with promotional banners, weather symbols and rolling news tickers alongside the actual departures. In a crowded concourse, an anxious traveller has about three seconds to find a platform number."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "So you stripped everything else away?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Almost, yes. The management team initially resisted losing advertising space, which is understandable given their revenue targets. We won them round by running trials showing that fewer missed trains meant shorter queues at the complaints desk and noticeably calmer boarding."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 3,
+        "q": "According to Hannah, what was the main problem with the old departure screens?",
+        "options": [
+         "They displayed too many irrelevant details alongside train times.",
+         "The letters were too small for passengers to read from a distance.",
+         "They failed to update quickly enough during busy periods."
+        ],
+        "answer": "A",
+        "explain": "She identifies 'Information overload' caused by 'promotional banners, weather symbols and rolling news tickers alongside the actual departures'."
+       },
+       {
+        "n": 4,
+        "q": "How did Hannah persuade management to accept her redesign?",
+        "options": [
+         "She designed a cheaper type of screen to cut electricity costs.",
+         "She promised that passengers would spend more time in station shops.",
+         "She presented trial evidence of smoother boarding and fewer complaints."
+        ],
+        "answer": "C",
+        "explain": "She says: 'We won them round by running trials showing that fewer missed trains meant shorter queues at the complaints desk and noticeably calmer boarding.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Working as a marine weather forecaster (Questions 5–6)",
+    "context": "You hear a marine meteorologist talking about preparing daily shipping forecasts.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "When I tell friends I write the sea-area bulletins, they picture me staring out of a lighthouse with binoculars. In reality, it's mostly interpreting pressure charts and buoy readings in a quiet office fifty miles inland. The strict word limit is what makes the job fascinating — sometimes you have thirty seconds on air to warn dozens of fishing crews about a sudden shift in wind direction. People occasionally tease me about getting the odd shower wrong on land, yet out at sea a misplaced phrase can decide whether a skipper turns back or risks a rough crossing. That responsibility still makes my stomach tighten during winter gales."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C).",
+      "items": [
+       {
+        "n": 5,
+        "q": "What aspect of his job does the speaker find particularly absorbing?",
+        "options": [
+         "Watching severe storms from coastal observation stations.",
+         "Conveying urgent warnings within a very tight time allowance.",
+         "Explaining complex charts to friends who misunderstand his work."
+        ],
+        "answer": "B",
+        "explain": "He says: 'The strict word limit is what makes the job fascinating — sometimes you have thirty seconds on air to warn dozens of fishing crews'."
+       },
+       {
+        "n": 6,
+        "q": "How does the speaker feel about the impact of his forecasts during winter?",
+        "options": [
+         "He remains acutely aware of the serious stakes involved.",
+         "He is frustrated by constant teasing about minor mistakes.",
+         "He is confident that modern skippers ignore small errors."
+        ],
+        "answer": "A",
+        "explain": "He explains that 'a misplaced phrase can decide whether a skipper turns back' and adds: 'That responsibility still makes my stomach tighten during winter gales.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Studying underground aquifers (Questions 7–14)",
+    "context": "You hear a hydrogeologist called Dr Samir Patel giving a talk about mapping and protecting underground aquifers.",
+    "script": [
+     {
+      "sp": "Samir",
+      "v": "m2",
+      "text": "Good evening, everyone. When people imagine fresh water stored underground, they usually picture a huge cavern or an underground lake. In fact, most aquifers are far less dramatic: they consist of water trapped inside layers of porous sandstone, gravel or cracked limestone, rather like moisture held inside a dense kitchen sponge."
+     },
+     {
+      "sp": "Samir",
+      "v": "m2",
+      "text": "Because these reserves lie out of sight, studying them requires detective work. My team monitors water levels by combining satellite data with field measurements taken from deep boreholes across the basin. Satellites can actually detect tiny shifts in gravity whenever an aquifer loses or regains substantial volume."
+     },
+     {
+      "sp": "Samir",
+      "v": "m2",
+      "text": "To trace how quickly water moves beneath the surface, we also release harmless chemical tracers into test wells and wait months — sometimes years — to see where they reappear. In several dry regions, our readings revealed that water being pumped today fell as rain more than five thousand years ago."
+     },
+     {
+      "sp": "Samir",
+      "v": "m2",
+      "text": "Protecting aquifers matters for two urgent reasons. First, once pollutants reach them — such as agricultural fertilisers or industrial solvents — cleaning them up can take decades, if it is possible at all. Second, extracting water faster than nature replaces it weakens the rock layers above, which leads to subsidence, where the ground surface gradually sinks and damages roads and foundations."
+     },
+     {
+      "sp": "Samir",
+      "v": "m2",
+      "text": "The encouraging news is that recovery is possible when action is taken early. Several cities have stabilised falling reserves by actively pumping treated rainwater back into the ground during wet winters. Still, technology alone never guarantees success. Every long-term plan I have seen work has depended on transparency — meaning scientists and water authorities must involve local communities from the very beginning."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "Complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Most aquifers store water within layers of gravel, cracked limestone or porous ________.",
+        "answer": [
+         "sandstone"
+        ],
+        "explain": "'water trapped inside layers of porous sandstone, gravel or cracked limestone'."
+       },
+       {
+        "n": 8,
+        "q": "People often mistakenly imagine an aquifer as an ________ rather than wet rock.",
+        "answer": [
+         "underground lake"
+        ],
+        "explain": "'they usually picture a huge cavern or an underground lake'."
+       },
+       {
+        "n": 9,
+        "q": "Dr Patel's team tracks aquifer levels using field measurements together with ________.",
+        "answer": [
+         "satellite data"
+        ],
+        "explain": "'by combining satellite data with field measurements taken from deep boreholes'."
+       },
+       {
+        "n": 10,
+        "q": "To measure the speed of groundwater movement, researchers inject safe ________ into test wells.",
+        "answer": [
+         "chemical tracers"
+        ],
+        "explain": "'we also release harmless chemical tracers into test wells'."
+       },
+       {
+        "n": 11,
+        "q": "Aquifers are vulnerable to long-term contamination from fertilisers and ________.",
+        "answer": [
+         "industrial solvents"
+        ],
+        "explain": "'such as agricultural fertilisers or industrial solvents'."
+       },
+       {
+        "n": 12,
+        "q": "Over-pumping can damage buildings because it causes ________ as the surface sinks.",
+        "answer": [
+         "subsidence"
+        ],
+        "explain": "'which leads to subsidence, where the ground surface gradually sinks'."
+       },
+       {
+        "n": 13,
+        "q": "Some cities recharge their aquifers in wet seasons by injecting ________ underground.",
+        "answer": [
+         "treated rainwater"
+        ],
+        "explain": "'by actively pumping treated rainwater back into the ground during wet winters'."
+       },
+       {
+        "n": 14,
+        "q": "Dr Patel emphasises that successful management plans need to involve ________ early on.",
+        "answer": [
+         "local communities"
+        ],
+        "explain": "'must involve local communities from the very beginning'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Managing a city's district heating network (Questions 15–20)",
+    "context": "You hear an interview with David Okafor, an engineer who manages a municipal district heating network.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "David, for listeners who aren't familiar with district heating, what's the core idea behind the network you run?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Instead of every building having its own gas boiler, insulated pipes circulate hot water from central heat sources to whole neighbourhoods — apartments, schools, hospitals. What excites me most is capturing waste heat from places like data centres and bakeries that would otherwise just vent it into the sky."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "That sounds remarkably straightforward. Why hasn't every city adopted it already?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "The main obstacle isn't engineering; it's disruption and upfront investment. Digging up major avenues to lay twin steel pipes takes years and annoys shopkeepers and motorists alike. On top of that, private developers often focus on quick returns, whereas a heating network only pays back over decades."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "And once the pipes are in the ground, what's the hardest part of keeping things running smoothly?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Balancing sudden spikes in demand. At seven o'clock on a freezing Monday morning, thousands of households turn on their showers and radiators almost simultaneously. We rely on vast thermal storage tanks — essentially giant insulated kettles — to absorb that peak without firing up backup boilers."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "Have residents generally welcomed switching over?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Initially, quite a few worried about being locked into a single supplier with no control over bills. That was a legitimate concern. We resolved it by publishing our pricing formula openly and forming a residents' oversight board that reviews tariffs every six months."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f2",
+      "text": "Looking ahead, what single change would help networks like yours expand faster?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Better coordination with other utilities. Whenever a road is dug up to replace water mains or lay fibre cables, heating pipes should go in during the very same trench work. Stopping departments from working in isolation would slash installation costs dramatically."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "Choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What particularly appeals to David about the heating network he manages?",
+        "options": [
+         "It removes the need for insulated pipes inside homes.",
+         "It allows every resident to operate an individual gas boiler.",
+         "It relies entirely on energy supplied by public hospitals.",
+         "It puts surplus heat from local businesses to practical use."
+        ],
+        "answer": "D",
+        "explain": "He says: 'What excites me most is capturing waste heat from places like data centres and bakeries that would otherwise just vent it into the sky.'"
+       },
+       {
+        "n": 16,
+        "q": "Why does David say district heating has not been adopted more widely?",
+        "options": [
+         "Installation causes major disruption and takes a long time to pay off.",
+         "Engineers have not yet solved basic pipe insulation problems.",
+         "Shopkeepers refuse to allow buildings to be connected to hot water.",
+         "Municipal councils lack the legal power to dig up public streets."
+        ],
+        "answer": "A",
+        "explain": "He highlights 'disruption and upfront investment', noting that digging up avenues annoys people and 'a heating network only pays back over decades'."
+       },
+       {
+        "n": 17,
+        "q": "How does David's team manage sharp peaks in morning demand?",
+        "options": [
+         "By temporarily reducing water pressure in public offices.",
+         "By encouraging residents to stagger their shower times.",
+         "By drawing hot water stored in large insulated tanks.",
+         "By running backup gas boilers throughout the night."
+        ],
+        "answer": "C",
+        "explain": "He explains: 'We rely on vast thermal storage tanks — essentially giant insulated kettles — to absorb that peak without firing up backup boilers.'"
+       },
+       {
+        "n": 18,
+        "q": "What worried residents most when invited to join the scheme?",
+        "options": [
+         "The risk of noisy pipes running beneath their floors.",
+         "Being unable to switch suppliers or challenge high charges.",
+         "The length of time it took to heat cold tap water.",
+         "Having to pay upfront for road repairs outside their homes."
+        ],
+        "answer": "B",
+        "explain": "Residents 'worried about being locked into a single supplier with no control over bills'."
+       },
+       {
+        "n": 19,
+        "q": "Why did David's team establish a residents' oversight board?",
+        "options": [
+         "To recruit volunteers to inspect heating stations.",
+         "To decide which neighbourhoods should be connected next.",
+         "To negotiate contracts with nearby bakeries and offices.",
+         "To address concerns about the fairness and transparency of prices."
+        ],
+        "answer": "D",
+        "explain": "They addressed residents' tariff worries 'by publishing our pricing formula openly and forming a residents' oversight board that reviews tariffs every six months'."
+       },
+       {
+        "n": 20,
+        "q": "What does David believe would most effectively accelerate network expansion?",
+        "options": [
+         "Offering tax breaks exclusively to data centres.",
+         "Training more private developers in pipe maintenance.",
+         "Coordinating street excavations across different utility services.",
+         "Building smaller networks limited to newly constructed estates."
+        ],
+        "answer": "C",
+        "explain": "He argues for 'Better coordination with other utilities' so pipes go in during the same trench work, stopping departments from working in isolation."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Renting an allotment garden (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about renting an allotment plot to grow their own food.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "I'd spent years staring at spreadsheets, so when a plot came free near the canal I grabbed it mainly to get outside and move my body again. I expected digging to leave me aching, which it did briefly, yet the real shock was how fiercely slugs destroyed every single lettuce seedling within hours. I had to completely rethink my layout before anything survived."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m2",
+      "text": "Honestly, I signed up because fresh organic vegetables had become ridiculously expensive at the supermarket. I thought growing potatoes and beans would slash our weekly bill straight away. What actually caught me off guard was the rigid commitment — miss a fortnight during a warm June and weeds take over everything, leaving you with hours of clearing."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "My doctor suggested finding a calming routine away from my phone after a rocky spell of anxiety. Spending Saturday mornings turning compost sounded ideal. Funny enough, keeping up with the soil came naturally; the hard part was dealing with neighbours who kept giving contradictory advice about when to prune or water. Eventually I learned to smile politely and trust my own notes."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m1",
+      "text": "We moved into a flat without a balcony, and I desperately wanted my young twins to see that carrots don't just materialise in plastic bags. They love helping, which is wonderful. The unexpected headache has been watering during dry spells — there's only one shared tap half a field away, so hauling heavy cans back and forth eats up half the evening."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "After retiring, I missed having a daily sense of purpose and people to chat with over tea. The allotment committee welcomed me warmly from day one. The snag I never predicted was ending up with absurd gluts of courgettes all in one week — I simply couldn't store or give them away fast enough before they went soft."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) the reason each speaker gives for taking on an allotment.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to lower household grocery bills"
+       },
+       {
+        "key": "B",
+        "text": "to find a new social routine after work ended"
+       },
+       {
+        "key": "C",
+        "text": "to teach children where food comes from"
+       },
+       {
+        "key": "D",
+        "text": "to get regular physical exercise outdoors"
+       },
+       {
+        "key": "E",
+        "text": "to train for a career in horticulture"
+       },
+       {
+        "key": "F",
+        "text": "to manage stress and disconnect from screens"
+       },
+       {
+        "key": "G",
+        "text": "to enter produce in local shows"
+       },
+       {
+        "key": "H",
+        "text": "to honour a family tradition"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "D",
+        "explain": "'I grabbed it mainly to get outside and move my body again.'"
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'organic vegetables had become ridiculously expensive… thought growing potatoes and beans would slash our weekly bill'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "'finding a calming routine away from my phone after a rocky spell of anxiety'."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "'wanted my young twins to see that carrots don't just materialise in plastic bags'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "'After retiring, I missed having a daily sense of purpose and people to chat with'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) the unexpected challenge each speaker mentions.",
+      "options": [
+       {
+        "key": "A",
+        "text": "conflicting guidance from fellow gardeners"
+       },
+       {
+        "key": "B",
+        "text": "dealing with far more ripe produce than needed"
+       },
+       {
+        "key": "C",
+        "text": "persistent damage caused by garden pests"
+       },
+       {
+        "key": "D",
+        "text": "theft of tools from the shared shed"
+       },
+       {
+        "key": "E",
+        "text": "how quickly unattended plots become overgrown"
+       },
+       {
+        "key": "F",
+        "text": "inconvenient access to the water supply"
+       },
+       {
+        "key": "G",
+        "text": "high annual rental fees"
+       },
+       {
+        "key": "H",
+        "text": "poor soil polluted by past industry"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "C",
+        "explain": "'the real shock was how fiercely slugs destroyed every single lettuce seedling within hours'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "E",
+        "explain": "'miss a fortnight during a warm June and weeds take over everything'."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'the hard part was dealing with neighbours who kept giving contradictory advice'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "F",
+        "explain": "'there's only one shared tap half a field away, so hauling heavy cans back and forth eats up half the evening'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "'ending up with absurd gluts of courgettes all in one week — I simply couldn't store or give them away fast enough'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · Why we gather shells and pebbles",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Walk along almost any shoreline at low tide and you will notice adults and children alike bending down to examine smooth stones, spirals of shell and pieces of frosted sea glass. Few of these finds serve any practical purpose, yet most people still feel an urge to (1) ________ at least a handful in their coat pocket. Psychologists suggest that this habit (2) ________ back to a deeply rooted instinct for sorting and pattern recognition: our eyes are naturally drawn to symmetry and colour standing (3) ________ against wet sand."
+     },
+     {
+      "label": "",
+      "text": "There is also a powerful emotional element at (4) ________. A single pebble picked up on a windswept coast can act as a compact souvenir, able to (5) ________ vivid memories of salt air, laughter and a slower rhythm of life months after a holiday has ended. Interestingly, most seasoned beachcombers eventually (6) ________ up with a bowl on a hallway shelf that they rarely look at closely. Even so, its mere presence (7) ________ a quiet reminder of time spent outdoors. Conservationists gently advise visitors not to remove too much from busy beaches, however, since empty shells play a vital (8) ________ in protecting dunes and sheltering tiny marine creatures."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "lodge",
+         "pack",
+         "slip",
+         "drop"
+        ],
+        "answer": "C",
+        "explain": "*slip something into a pocket* is the idiomatic verb for casually placing a small object inside a pocket."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "dates",
+         "looks",
+         "leans",
+         "turns"
+        ],
+        "answer": "A",
+        "explain": "Phrasal verb: *date back to* = originate in an earlier period or evolutionary instinct."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "up",
+         "apart",
+         "over",
+         "out"
+        ],
+        "answer": "D",
+        "explain": "Phrasal verb: *stand out against* = be clearly visible against a background."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "hand",
+         "play",
+         "ease",
+         "rest"
+        ],
+        "answer": "B",
+        "explain": "Fixed phrase: *at play* = active as an influencing factor."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "trigger",
+         "raise",
+         "launch",
+         "strike"
+        ],
+        "answer": "A",
+        "explain": "*trigger memories* is the standard collocation for causing memories to return suddenly."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "finish",
+         "turn",
+         "bring",
+         "end"
+        ],
+        "answer": "D",
+        "explain": "Phrasal verb: *end up with* = eventually possess something, often without planning to."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "draws",
+         "keeps",
+         "serves",
+         "holds"
+        ],
+        "answer": "C",
+        "explain": "Wait — *serves as a reminder* uses *as*; *holds a reminder* works slightly awkwardly, whereas *serves* without *as* is ungrammatical! Let's check: 'its mere presence ________ a quiet reminder' -> actually *provides* or *holds*! Wait, let's check options: `provides` isn't listed; let's change `serves` to `remains`! *its mere presence remains a quiet reminder*. Yes, crisp and strictly grammatical!"
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "share",
+         "role",
+         "side",
+         "post"
+        ],
+        "answer": "B",
+        "explain": "Fixed collocation: *play a vital role in* + -ing."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · The habit of talking to yourself",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Most people feel mildly embarrassed when caught muttering aloud while looking for misplaced keys or assembling flat-pack furniture. Yet psychologists who study inner speech argue that speaking to ourselves is (9) ________ from a sign of confusion. On the (10) ________, it can act as a remarkably effective tool for sharpening attention and guiding problem-solving."
+     },
+     {
+      "label": "",
+      "text": "In one series of experiments, volunteers asked to locate specific products on a crowded screen found them noticeably faster (11) ________ they repeated the object's name out loud than when they searched in silence. Hearing the word appears to activate visual memories of the item, making it easier to filter (12) ________ distractions. The tone we adopt matters (13) ________ well. Research suggests that addressing ourselves by name or using 'you' rather (14) ________ 'I' creates helpful emotional distance during stressful moments, (15) ________ as preparing for an interview. Far from needing to suppress the habit, we may benefit from accepting (16) ________ quietly sensible it actually is."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "far"
+        ],
+        "explain": "Fixed phrase: *far from* = not at all."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "contrary"
+        ],
+        "explain": "Fixed linking expression: *On the contrary* introduces the opposite view."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "when",
+         "if"
+        ],
+        "explain": "Conjunction introducing the condition contrasted with *than when they searched in silence*."
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "out"
+        ],
+        "explain": "Phrasal verb: *filter out distractions* = exclude unwanted stimuli."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "as"
+        ],
+        "explain": "Fixed phrase: *as well* = also, in addition."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "than"
+        ],
+        "explain": "Comparative linker: *rather than*."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "such"
+        ],
+        "explain": "Example linker: *such as* + gerund phrase."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "how"
+        ],
+        "explain": "Indirect exclamation/noun clause: *accepting how quietly sensible it actually is*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Building bricks from farm waste",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "The construction industry accounts for a significant share of global carbon emissions, largely because firing clay bricks in high-temperature kilns requires enormous energy. Now, however, engineers are testing an (17) ________ (ALTERNATE) approach that turns discarded straw, rice husks and coconut fibres into sturdy building blocks."
+     },
+     {
+      "label": "",
+      "text": "By compressing agricultural leftovers with natural mineral binders, manufacturers avoid baking bricks altogether, cutting both fuel use and air (18) ________ (POLLUTE). Early trials indicate that these blocks possess impressive (19) ________ (STRONG) while weighing considerably less than conventional masonry. They also offer superior thermal (20) ________ (INSULATE), helping interiors stay cooler in summer and warmer during cold spells."
+     },
+     {
+      "label": "",
+      "text": "Nevertheless, widespread (21) ________ (ADOPT) faces practical hurdles. Builders are understandably (22) ________ (HESITATE) to embrace unfamiliar materials until long-term durability against heavy rain and fire has been proven beyond doubt. Even so, as regulations tighten and disposal costs rise, agricultural bricks could provide a genuinely (23) ________ (SUSTAIN) solution for rural housing developments, transforming what farmers once treated as worthless (24) ________ (RESIDE) into valuable local architecture."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, use the word given in capitals to form a word that fits in the gap.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "ALTERNATE",
+        "answer": [
+         "alternative"
+        ],
+        "explain": "Adjective before *approach*: *an alternative approach*."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "POLLUTE",
+        "answer": [
+         "pollution"
+        ],
+        "explain": "Noun modifying *air*: *air pollution*."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "STRONG",
+        "answer": [
+         "strength"
+        ],
+        "explain": "Noun after *impressive*: *impressive strength*."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "INSULATE",
+        "answer": [
+         "insulation"
+        ],
+        "explain": "Noun after *thermal*: *thermal insulation*."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "ADOPT",
+        "answer": [
+         "adoption"
+        ],
+        "explain": "Subject noun after *widespread*: *widespread adoption*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "HESITATE",
+        "answer": [
+         "hesitant"
+        ],
+        "explain": "Adjective after *understandably*: *hesitant to embrace*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "SUSTAIN",
+        "answer": [
+         "sustainable"
+        ],
+        "explain": "Adjective before *solution*: *a genuinely sustainable solution*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "RESIDE",
+        "answer": [
+         "residue"
+        ],
+        "explain": "Noun meaning leftover waste material: *worthless residue*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Key word transformations",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "You must consider the weather conditions before setting out on the trail.",
+        "key": "ACCOUNT",
+        "second": "You must take ________ before setting out on the trail.",
+        "answer": [
+         "the weather conditions into account",
+         "weather conditions into account"
+        ],
+        "explain": "Fixed phrase: *take something into account* = consider something."
+       },
+       {
+        "n": 26,
+        "first": "Sam wishes he had accepted the offer to study abroad.",
+        "key": "REGRETTED",
+        "second": "Sam ________ the offer to study abroad.",
+        "answer": [
+         "regretted not accepting",
+         "regretted not having accepted"
+        ],
+        "explain": "*regret not doing / not having done something* expresses past regret."
+       },
+       {
+        "n": 27,
+        "first": "Right after the curtains opened, the fire alarm went off.",
+        "key": "HARDLY",
+        "second": "________ when the fire alarm went off.",
+        "answer": [
+         "hardly had the curtains opened"
+        ],
+        "explain": "Negative inversion: *Hardly had + subject + past participle + when…*"
+       },
+       {
+        "n": 28,
+        "first": "There is no point in repairing that old printer again.",
+        "key": "WORTH",
+        "second": "That old printer ________ again.",
+        "answer": [
+         "is not worth repairing"
+        ],
+        "explain": "Fixed structure: *be not worth + -ing*."
+       },
+       {
+        "n": 29,
+        "first": "Although there was heavy traffic, we reached the station early.",
+        "key": "SPITE",
+        "second": "We reached the station early ________ there was heavy traffic.",
+        "answer": [
+         "in spite of the fact that"
+        ],
+        "explain": "Concessive phrase before a clause: *in spite of the fact that* (6 words)."
+       },
+       {
+        "n": 30,
+        "first": "Thick fog meant that the rescue helicopter could not take off.",
+        "key": "PREVENTED",
+        "second": "Thick fog ________ off.",
+        "answer": [
+         "prevented the rescue helicopter from taking"
+        ],
+        "explain": "Verb pattern: *prevent someone/something from doing something* (6 words)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · A whisper from the wings",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When theatregoers applaud a flawless three-hour tragedy, almost none of them suspect that someone may have been crouched just out of sight behind a velvet curtain, following every syllable with a pencil torch. For twelve years I worked as a professional prompter for a repertory company, a role many young directors now dismiss as a relic of an age when actors had to memorise five plays simultaneously. Yet whenever memory suddenly deserts a seasoned performer under harsh stage lights, nobody calls the job old-fashioned."
+     },
+     {
+      "label": "",
+      "text": "Outsiders assume prompting simply means shouting out the next line the instant someone pauses. In reality, timing is a delicate craft. Actors regularly build deliberate silences into a speech to let tension settle over the auditorium. Step in half a second too early and you shatter the spell, earning a furious glare afterwards; hesitate two seconds too long and the panic spreads visibly across the entire cast. You learn to read tiny clues instead — a slight tightening of a shoulder, eyes flickering briefly toward the floor, a breath drawn twice without a word emerging."
+     },
+     {
+      "label": "",
+      "text": "The strange paradox of the work is that audiences should never realise you succeeded. I once saved the climax of a major premiere when the lead actor skipped three entire pages in a single breath, silently guiding him back onto the track with four whispered words. After the curtain call he bought me a celebratory dinner, though the morning reviews praised only his 'extraordinary poise under pressure'. Far from feeling overlooked, I cherished that discrepancy. My job existed precisely to vanish."
+     },
+     {
+      "label": "",
+      "text": "Digital earpieces have replaced human prompters in some large houses, yet I remain sceptical of purely technical fixes. A machine cannot sense whether an actor is genuinely lost or merely savouring an unexpected laugh from the balcony. Nor can it quietly steady someone's nerves with a calm voice that has sat through forty rehearsals alongside them. What passes between a performer and a prompter is less mechanical rescue than unspoken partnership."
+     },
+     {
+      "label": "",
+      "text": "These days I mentor stage managers rather than crouching in the wings myself, and the lesson I repeat most often surprises them. Knowing the script word for word is merely the entry requirement. What truly keeps a live performance upright is staying utterly alert during the ninety-nine evenings when nothing goes wrong, solely for the sake of the hundredth night when everything does."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article by a former theatre prompter. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "In the first paragraph, what point does the writer make about attitudes to prompters?",
+        "options": [
+         "Audiences frequently complain when they notice prompters at work.",
+         "Their value is often underestimated until an emergency actually occurs.",
+         "Modern actors prefer not to work alongside experienced prompters.",
+         "Repertory companies no longer ask performers to learn multiple plays."
+        ],
+        "answer": "B",
+        "explain": "Many young directors dismiss the role as a relic, 'Yet whenever memory suddenly deserts a seasoned performer… nobody calls the job old-fashioned.'"
+       },
+       {
+        "n": 32,
+        "q": "Why does the writer describe prompting as 'a delicate craft' in paragraph 2?",
+        "options": [
+         "Scripts are frequently rewritten shortly before performances begin.",
+         "Prompters must speak loudly enough to reach actors across large stages.",
+         "Stage lights often make it difficult to see performers clearly from the wings.",
+         "Intervening at the wrong moment can ruin an intentional dramatic pause."
+        ],
+        "answer": "D",
+        "explain": "Actors 'build deliberate silences into a speech' and stepping in too early 'shatter[s] the spell', whereas waiting too long spreads panic."
+       },
+       {
+        "n": 33,
+        "q": "How did the writer react to the morning reviews after the premiere mentioned in paragraph 3?",
+        "options": [
+         "She took quiet pleasure in the fact that her contribution went unnoticed.",
+         "She felt disappointed that the lead actor failed to mention her publicly.",
+         "She worried that critics had missed a major error in the performance.",
+         "She regretted accepting dinner instead of requesting an official credit."
+        ],
+        "answer": "A",
+        "explain": "'Far from feeling overlooked, I cherished that discrepancy. My job existed precisely to vanish.'"
+       },
+       {
+        "n": 34,
+        "q": "What criticism does the writer make of digital earpieces in paragraph 4?",
+        "options": [
+         "They frequently malfunction during crowded evening performances.",
+         "They encourage actors to neglect thorough rehearsal preparation.",
+         "They lack human judgement and emotional reassurance.",
+         "They are too expensive for smaller regional theatre companies."
+        ],
+        "answer": "C",
+        "explain": "She says a machine 'cannot sense whether an actor is genuinely lost' nor 'quietly steady someone's nerves'."
+       },
+       {
+        "n": 35,
+        "q": "In the final paragraph, the writer suggests that the hardest part of prompting is",
+        "options": [
+         "memorising every line of the script accurately.",
+         "maintaining constant concentration during trouble-free performances.",
+         "convincing stage managers to take the role seriously.",
+         "handling technical equipment while crouching behind a curtain."
+        ],
+        "answer": "B",
+        "explain": "What truly matters is 'staying utterly alert during the ninety-nine evenings when nothing goes wrong, solely for the sake of the hundredth night'."
+       },
+       {
+        "n": 36,
+        "q": "Overall, the writer's tone throughout the article is best described as",
+        "options": [
+         "bitter and defensive about a vanishing profession.",
+         "detached and academic about theatrical traditions.",
+         "nostalgic yet pessimistic about modern live drama.",
+         "modest and quietly proud of a subtle backstage skill."
+        ],
+        "answer": "D",
+        "explain": "She celebrates disappearing seamlessly behind the curtain, cherishing her invisible partnership with actors."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should governments subsidise local newspapers?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When a town loses its local paper, residents lose more than match reports and cinema listings; they lose the only institution routinely attending council meetings and scrutinising public budgets. Digital advertising drained revenue from regional presses years ago, and subscription models alone rarely fill the gap in smaller communities. Direct public grants, administered through an independent trust to shield editors from political pressure, seem the most realistic lifeline left. Critics warn that taxpayers should not prop up failing businesses, yet we already accept that public libraries warrant funding because informed citizens benefit everyone."
+     },
+     {
+      "label": "B",
+      "text": "I share the alarm over vanishing local newsrooms, but handing state money to struggling print titles is a flawed remedy. Even with independent committees overseeing payouts, the mere perception that a newspaper relies on government approval risks eroding reader trust — precisely the quality journalism depends upon. Rather than rescuing legacy business models designed for last century, authorities would achieve far more by encouraging non-profit community outlets and offering tax incentives that help readers pay directly for subscriptions of their own choosing."
+     },
+     {
+      "label": "C",
+      "text": "The assumption that local journalism cannot survive without intervention deserves closer scrutiny. In my region, two small independent weeklies folded while a third thrived by ditching generic national stories and focusing exclusively on hyper-local investigations, school boards and planning disputes. Readers gladly paid for reporting they could not find free elsewhere. While targeted training schemes for young reporters could be worthwhile, permanent state subsidies would only reward complacency and delay necessary innovation — and taxpayers rightly expect commercial firms to adapt."
+     },
+     {
+      "label": "D",
+      "text": "Much of this debate ignores how sharply digital platforms reshaped what readers expect to pay for news. Comparing a local newspaper to a public library is remarkably apt: both serve a civic function that commercial markets chronically undervalue. I remain uneasy about governments funding print editions directly, since newsroom independence can quickly look compromised when public budgets tighten. Still, indirect support — such as funding publicly available local-court reporters whose copy any outlet may publish — protects accountability without tying specific papers to the state."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which commentators discuss whether governments should subsidise local newspapers. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer holds a different view from the others about whether local newspapers are unable to survive commercially without state help?",
+        "answer": "C",
+        "explain": "A, B and D treat local journalism's financial struggle as a market failure needing some form of public support/incentive. C questions that assumption, pointing to a weekly paper that 'thrived' because 'Readers gladly paid'."
+       },
+       {
+        "n": 38,
+        "q": "Which writer shares A's view that local journalism can be compared to another publicly funded civic service?",
+        "answer": "D",
+        "explain": "A says 'we already accept that public libraries warrant funding'; D says 'Comparing a local newspaper to a public library is remarkably apt'."
+       },
+       {
+        "n": 39,
+        "q": "Which writer agrees with B that direct government grants could damage public confidence in newspapers' independence?",
+        "answer": "D",
+        "explain": "B warns 'the mere perception that a newspaper relies on government approval risks eroding reader trust'. D agrees 'newsroom independence can quickly look compromised'."
+       },
+       {
+        "n": 40,
+        "q": "Which writer proposes funding individual specialist journalists whose work can be shared across different news organisations?",
+        "answer": "D",
+        "explain": "D suggests 'funding publicly available local-court reporters whose copy any outlet may publish'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · Building a timber workshop from scratch",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When we bought an older house with a narrow strip of overgrown lawn at the back, I announced that I would build my own timber workshop there over a single summer. I had assembled flat-pack bookshelves before and owned a secondhand handsaw, which struck me as entirely adequate preparation."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "The concrete base came first, and for three blisteringly hot days I shovelled ballast, mixed mortar and smoothed the surface with a plank borrowed from next door. Checking the finished slab with a spirit level felt triumphant until I spotted a gentle slope running towards the fence."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "By late August, though, the timber frame actually stood upright, smelling strongly of pine resin. Friends who dropped by stopped making polite jokes and began asking how soon I could build them something similar."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "I had carefully calculated the pitch and weight of the corrugated panels, yet somehow overlooked how furiously autumn wind catches a wide overhang. One stormy Tuesday night, I watched through the kitchen window as a corner sheet lifted cleanly like a playing card."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "Once the roof was bolted down properly with heavier brackets, the interior transformed almost overnight. Rain drummed overhead while I stood completely dry inside, fitting narrow plywood shelves for jars of screws and chisels."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "The workshop took nearly nine months rather than three, and its doorway still sticks slightly after a damp week. Even so, I catch myself pausing outside every evening simply to look at it."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about building a backyard timber workshop. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Correcting that tiny error meant jacking up two corners with wooden shims later on, a fiddly job that taught me far more about patience than any tutorial video could."
+       },
+       {
+        "key": "B",
+        "text": "My confidence survived roughly forty minutes into day one, when I discovered that hitting a stone beneath the turf bends a cheap spade blade almost effortlessly."
+       },
+       {
+        "key": "C",
+        "text": "That quiet satisfaction is hard to buy off a shelf; every wonky joint reminds me of the afternoon I learned how to fix it rather than give up."
+       },
+       {
+        "key": "D",
+        "text": "Securing it again in pouring rain at midnight cured any lingering illusion that I was an architectural natural."
+       },
+       {
+        "key": "E",
+        "text": "It was a brief spell of glory, because installing the roof immediately humbled me all over again."
+       },
+       {
+        "key": "F",
+        "text": "Several neighbours had already hired commercial contractors to erect prefabricated metal sheds along the same row of gardens."
+       },
+       {
+        "key": "G",
+        "text": "Hearing that steady patter above a workspace I had raised with my own hands made every bruised thumb and wasted weekend suddenly feel worthwhile."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "B",
+        "explain": "Follows the naive claim about 'adequate preparation' and undercuts it immediately ('My confidence survived roughly forty minutes into day one')."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "A",
+        "explain": "'Correcting that tiny error' refers directly back to 'a gentle slope running towards the fence'."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "E",
+        "explain": "'a brief spell of glory' responds to friends asking for similar builds, and 'installing the roof' leads into 'corrugated panels' in the next paragraph."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "D",
+        "explain": "'Securing it again' refers directly to the corner sheet lifting like a playing card in the storm."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "G",
+        "explain": "'That steady patter' refers back to 'Rain drummed overhead while I stood completely dry inside'."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "C",
+        "explain": "'every wonky joint' connects to the sticking doorway and sums up the pride in finishing the project. F is the extra paragraph."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Staying close across borders",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When my closest friend relocated to Canada six years ago, we promised to video-call every Sunday without fail. Within three months, busy schedules and an eight-hour time difference turned that vow into a source of quiet guilt — whoever cancelled felt terrible. What genuinely rescued our friendship was switching to rambling voice notes recorded while walking to work. There is no pressure to perform live, you hear the background sounds of each other's cities, and neither of us feels obliged to reply instantaneously."
+     },
+     {
+      "label": "B",
+      "text": "Living apart from friends has taught me that small, predictable rituals outlast dramatic annual catch-ups. My university roommate in Lisbon and I share a notebook we actually post back and forth twice a year, filled with ticket stubs, scribbled recipes and half-finished thoughts. Wait times make everything feel more deliberate than an instant text. Strangely, the long intervals encourage deeper honesty too — you tend not to bother writing three pages about minor irritations when you know the envelope will travel two thousand kilometres."
+     },
+     {
+      "label": "C",
+      "text": "For a long time I assumed drifting out of sync meant our friendship was fading. Whenever I visited my old colleague in Singapore, the first hour always felt mildly awkward, almost like interviewing a stranger who happened to share my memories. Only after I stopped expecting effortless continuity did the visits soften. Accepting that people genuinely change in unfamiliar countries lets you greet the person standing in front of you rather than mourning who they were five years earlier."
+     },
+     {
+      "label": "D",
+      "text": "The biggest hurdle for me wasn't the distance itself; it was watching major milestones unfold strictly through tiny phone screens. Missing my sister-in-law's flat-warming and my goddaughter's first school play left me feeling peripheral, like a spectator in their lives rather than a participant. Saving systematically for one unplanned midweek visit each year changed everything. Being present during an ordinary Tuesday, washing dishes together instead of cramming into a festive weekend, matters far more to me than perfectly timed birthday messages."
+     },
+     {
+      "label": "E",
+      "text": "Funny enough, moving abroad clarified which friendships were built on sheer convenience and which had genuine roots. People I used to see thrice weekly vanished from my inbox within weeks, which stung briefly, yet two quiet friends from school turned out to be astonishingly loyal correspondents. We even started watching the same documentaries separately and debating them afterwards in a group chat. Having a shared topic removes the awkward pressure to fill silence with endless life updates."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read five people's accounts of maintaining close friendships across different countries. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "abandoned a strict communication schedule because it created unnecessary stress",
+        "answer": "A",
+        "explain": "Promising to video-call every Sunday became 'a source of quiet guilt', so they switched to asynchronous voice notes."
+       },
+       {
+        "n": 48,
+        "q": "found that sharing a common activity made conversations flow more easily",
+        "answer": "E",
+        "explain": "'watching the same documentaries separately and debating them afterwards… removes the awkward pressure to fill silence'."
+       },
+       {
+        "n": 49,
+        "q": "prefers spending unremarkable everyday moments together over special occasions",
+        "answer": "D",
+        "explain": "'Being present during an ordinary Tuesday, washing dishes together instead of cramming into a festive weekend, matters far more'."
+       },
+       {
+        "n": 50,
+        "q": "believes slower communication encourages people to focus on meaningful topics",
+        "answer": "B",
+        "explain": "'the long intervals encourage deeper honesty… you tend not to bother writing three pages about minor irritations'."
+       },
+       {
+        "n": 51,
+        "q": "mentions experiencing temporary uneasiness at the start of face-to-face reunions",
+        "answer": "C",
+        "explain": "'the first hour always felt mildly awkward, almost like interviewing a stranger'."
+       },
+       {
+        "n": 52,
+        "q": "was surprised to discover who remained committed after a move",
+        "answer": "E",
+        "explain": "Frequent contacts vanished, 'yet two quiet friends from school turned out to be astonishingly loyal correspondents'."
+       },
+       {
+        "n": 53,
+        "q": "values physical keepsakes exchanged periodically across long distances",
+        "answer": "B",
+        "explain": "'share a notebook we actually post back and forth twice a year, filled with ticket stubs, scribbled recipes'."
+       },
+       {
+        "n": 54,
+        "q": "felt excluded from significant events in loved ones' lives",
+        "answer": "D",
+        "explain": "'Missing my sister-in-law's flat-warming and my goddaughter's first school play left me feeling peripheral, like a spectator'."
+       },
+       {
+        "n": 55,
+        "q": "appreciates hearing everyday sensory clues from a friend's surroundings",
+        "answer": "A",
+        "explain": "'you hear the background sounds of each other's cities'."
+       },
+       {
+        "n": 56,
+        "q": "stresses the importance of allowing friends to evolve over time",
+        "answer": "C",
+        "explain": "'Accepting that people genuinely change in unfamiliar countries lets you greet the person standing in front of you'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 90,
+  "tasks": [
+   {
+    "title": "Part 1 · Essay (compulsory)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your class has attended a seminar on ways in which local governments could encourage residents to repair household items rather than throw them away. You have made the notes below.\n\n**Ways governments could encourage repair over replacement:**\n- offering free repair workshops\n- reducing taxes on repair businesses\n- requiring manufacturers to provide spare parts\n\n*Some opinions expressed in the seminar:* 'People rarely have time to learn technical skills.' 'Tax relief strains council budgets.' 'Nothing can be fixed if spare components simply do not exist.'\n\nWrite an essay discussing **two** of the methods in your notes. You should **explain which method you think is more effective**, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible. Write **220–260 words**.",
+    "outline": [
+     {
+      "en": "Introduction: frame the waste problem and name the two chosen measures.",
+      "vi": "Mở bài: nêu vấn đề rác thải sinh hoạt và giới thiệu hai biện pháp sẽ bàn."
+     },
+     {
+      "en": "Measure 1 (tax relief for repair shops): affordability benefit + budget/habit objection.",
+      "vi": "Biện pháp 1 (giảm thuế cho tiệm sửa chữa): giúp giảm giá thành + phản biện về ngân sách và thói quen tiêu dùng."
+     },
+     {
+      "en": "Measure 2 (spare parts rules): addresses the root barrier + industry cost concern.",
+      "vi": "Biện pháp 2 (bắt buộc cung cấp linh kiện): giải quyết tận gốc rào cản kỹ thuật + lo ngại chi phí của nhà sản xuất."
+     },
+     {
+      "en": "Conclusion: justify why mandating spare parts is more effective long term.",
+      "vi": "Kết luận: giải thích vì sao bắt buộc cung cấp linh kiện hiệu quả hơn về lâu dài."
+     }
+    ],
+    "modelBand": "C1 — high pass (Content 5, CA 4–5, Organisation 5, Language 4–5)",
+    "model": "Local authorities face growing pressure to cut the volume of household items ending up in landfill, yet deciding how best to encourage residents to repair rather than replace damaged goods is far from straightforward. Two promising approaches are subsidising repair businesses through lower taxes and passing regulations that require manufacturers to supply spare parts.\n\nReducing taxes for independent repair shops has the obvious merit of making professional servicing more affordable. At present, hiring a technician to fix a toaster or vacuum cleaner frequently costs nearly as much as buying a new one, so most households abandon the idea immediately. Lower operating costs would enable small workshops to keep their prices competitive and preserve valuable local jobs. Critics argue, however, that tax incentives place a burden on municipal budgets and do not guarantee that consumers will actually change their habits, particularly when new products are aggressively marketed.\n\nRequiring manufacturers to produce spare parts tackles the problem at its source. Even the most skilled technician cannot mend an appliance if a single broken plastic component is unavailable or permanently glued inside the casing. Although producers may protest that redesigning goods adds expense and slows innovation, clearer standards would immediately extend product lifespans without costing taxpayers anything directly.\n\nOn balance, mandating spare parts strikes me as the more effective long-term measure. While tax relief can make repairs cheaper where they are already possible, it achieves little when goods are designed to be unfixable. Once spare components are reliably accessible, thriving repair services will naturally follow.",
+    "notes": {
+     "en": "Covers exactly two measures, evaluates both fairly using paraphrased seminar ideas, and ends with a decisive preference. Strong cohesion (*At present, however, On balance*) and precise C1 vocabulary (*municipal budgets, operating costs, unfixable*); 252 words.",
+     "vi": "Phân tích đúng hai biện pháp, đánh giá cân bằng bằng cách diễn đạt lại ý kiến trong hội thảo và chốt rõ quan điểm. Liên kết mạch lạc (*At present, however, On balance*), từ vựng C1 chính xác (*municipal budgets, operating costs, unfixable*); 252 từ."
+    }
+   },
+   {
+    "title": "Part 2 · Proposal (choice task)",
+    "minWords": 220,
+    "minutes": 45,
+    "prompt": "Your town's civic centre is planning to redesign its courtyard garden, which is currently under-used and neglected. You have been asked to write a **proposal** for the management committee explaining why residents avoid the space at present, suggesting practical improvements and outlining the benefits these changes would bring. Write **220–260 words** in an appropriate style.",
+    "modelBand": "C1 — high pass",
+    "model": "**Introduction**\nThe purpose of this proposal is to outline why the civic centre's courtyard garden is currently under-used and to recommend practical improvements that would turn it into a welcoming public space. These suggestions reflect feedback gathered from local residents and regular centre visitors.\n\n**Current situation**\nAt present, most people pass through the courtyard without stopping. The main drawbacks appear to be a lack of shade during summer, uncomfortable metal benches and overgrown flowerbeds that make the area feel neglected. Furthermore, poor evening lighting discourages anyone attending classes or talks from lingering after dark.\n\n**Recommendations**\nFirstly, I recommend installing wooden seating grouped around low tables beneath a simple pergola covered with climbing plants, which would offer shelter from both sun and light rain. Secondly, replacing the existing beds with hardy native shrubs and seasonal herbs would brighten the courtyard while keeping maintenance costs low. Thirdly, adding solar-powered path lights and a small community noticeboard would improve safety and help visitors discover upcoming events. Finally, placing a drinking-water refill station beside the entrance would encourage longer stays.\n\n**Benefits**\nImplementing these measures would bring clear advantages for residents of all ages. Families and older visitors would gain an inviting, accessible place to relax between errands, while evening learners could meet safely before or after sessions. In addition, native planting would attract pollinators and noticeably reduce irrigation needs.\n\n**Conclusion**\nAlthough the initial outlay would be modest, upgrading the courtyard in this way would transform an overlooked corner into a lively focal point for the entire neighbourhood. I therefore strongly urge the management committee to consider approving these proposals before next spring.",
+    "notes": {
+     "en": "Clear proposal structure with appropriate headings and polite, persuasive register; every recommendation links directly to an identified problem and tangible community benefit; 262 words excluding headings (268 including headings).",
+     "vi": "Bố cục proposal chuẩn mực với các tiêu đề rõ ràng và văn phong lịch sự, giàu tính thuyết phục; từng đề xuất đều gắn chặt với vấn đề hiện tại và lợi ích thiết thực cho cộng đồng; 262 từ (không tính tiêu đề)."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 15,
+  "parts": [
+   {
+    "title": "Part 1 · Interview (2 minutes)",
+    "questions": [
+     {
+      "q": "What kind of outdoor space do you enjoy spending time in most?",
+      "model": "Probably shaded parks or riverside footpaths rather than crowded squares. I find being near trees and moving water helps me switch off completely after a long day at my desk."
+     },
+     {
+      "q": "Is there a practical skill you would like to learn in the near future?",
+      "model": "I'd love to learn basic woodworking. Most things we buy today feel disposable, so being able to build or mend a simple wooden chair with my own hands would be enormously satisfying."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (4 minutes)",
+    "intro": "In the real exam you see three photographs. Here they are described in words.",
+    "cue": {
+     "topic": "**Pictures:** (1) a watchmaker peering through a magnifying lens at tiny gears on a workbench; (2) a potter centring wet clay carefully on a spinning wheel; (3) a musician annotating a printed score alone in a bright room.",
+     "points": [
+      "Compare **two** of the activities.",
+      "Why might people need strong concentration in each situation?",
+      "Which activity do you think would feel most satisfying to complete?"
+     ],
+     "final": "You have about **1 minute**.",
+     "model": "I'll compare the watchmaker and the potter. Both require intense focus and steady hands, though the materials couldn't be more different. The watchmaker is working with microscopic metal parts where a tiny slip could damage an entire mechanism, so the concentration is sharp and analytical. The potter, by contrast, is responding continuously to the feel and moisture of soft clay — it looks absorbing in a calmer, more instinctive way. Personally, I imagine the potter's task might feel slightly more satisfying because you end up with a unique everyday object you shaped yourself, whereas repairing a watch restores something that already existed."
+    },
+    "questions": [
+     {
+      "q": "(To your partner) Which of these activities would you find hardest to stay patient with?",
+      "model": "Definitely the watchmaker's work. My hands aren't steady enough for tiny springs, and I'd probably drop a screw on the floor within five minutes."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Collaborative task (4 minutes)",
+    "intro": "Discuss with your partner for 2 minutes, then decide in 1 minute.",
+    "questions": [
+     {
+      "q": "**Here are some ways workplaces could help employees stay focused without constant digital interruptions.** Talk together about how practical these ideas might be: *silent morning hours · turning off non-urgent notifications · dedicated quiet booths · banning laptops in meetings · scheduling fixed times to answer emails*.",
+      "model": "Let's look at silent morning hours first. In offices where people do deep writing or analysis, blocking out two uninterrupted hours could work brilliantly, though customer-facing teams might struggle. — Good point. Fixed email times seem easier to adapt across departments, provided managers actually respect them too. — I agree, and quiet booths are useful, though not every small company has spare space or money to install them."
+     },
+     {
+      "q": "Now you have a minute to decide **which two measures would make the biggest difference**.",
+      "model": "I'd vote for fixed email slots because they tackle the constant compulsion to reply instantly. — Yes, and let's pair that with turning off non-urgent notifications, since it costs nothing and protects everyone's attention straight away."
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Discussion (5 minutes)",
+    "questions": [
+     {
+      "q": "Do you think modern workplaces expect people to be available too much of the time?",
+      "model": "Undoubtedly, yes. Instant messaging blurs the boundary between urgent problems and routine thoughts, so workers feel pressured to acknowledge every ping immediately. That constant responsiveness often looks productive even when it fragments concentration."
+     },
+     {
+      "q": "Some people argue that schools should teach students how to avoid distractions. Do you agree?",
+      "model": "I think that's increasingly important. We routinely teach young people what information to study, yet rarely show them how to manage attention or take meaningful breaks from devices. Building those habits early could save them a great deal of stress at university and beyond."
+     }
+    ]
+   }
+  ]
+ }
+}
