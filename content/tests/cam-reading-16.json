@@ -1,0 +1,820 @@
+{
+ "id": "cam-reading-16",
+ "exam": "cambridge",
+ "title": "C1 Advanced Reading Test 16",
+ "reading": {
+  "minutes": 90,
+  "instructions": "Reading and Use of English: 8 parts, 56 questions, 1 hour 30 minutes. In Part 4 you need 3–6 words, including the word given.",
+  "passages": [
+   {
+    "title": "Part 1 · The quiet comeback of public bathhouses",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Across northern and central Europe, grand brick bathhouses that once served as the heart of urban hygiene are (1) ________ something of a renaissance. Built in the late nineteenth century, when private bathrooms were a rare luxury, many fell into disrepair once indoor plumbing became widespread. For decades they stood boarded up, seemingly (2) ________ to become car parks or blocks of flats. Yet a growing wave of civic projects has rescued these cavernous halls, restoring their tiled pools and arched ceilings to former (3) ________. Today they draw a remarkably diverse crowd, united less by necessity than by a craving for stillness amidst the relentless (4) ________ of city living."
+     },
+     {
+      "label": "",
+      "text": "Behind the architectural appeal lies a quieter social shift. Unlike conventional gyms, where members plug in headphones and focus rigidly on personal targets, a bathhouse actively (5) ________ unhurried conversation. Moving between hot steam rooms, cold plunge pools and reading lounges leaves little room for smartphones, providing welcome (6) ________ from the constant buzz of notifications. That said, running historic buildings is notoriously costly. Energy bills for heating thousands of litres of water can easily (7) ________ a municipal budget, and custodians must strike a delicate (8) ________ between charging enough to stay afloat and keeping the doors open to ordinary residents."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p1",
+      "instruction": "Part 1 · For questions 1–8, read the text and decide which answer (A, B, C or D) best fits each gap.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Gap 1",
+        "options": [
+         "performing",
+         "conducting",
+         "undergoing",
+         "delivering"
+        ],
+        "answer": "C",
+        "explain": "Collocation: *undergo a renaissance* (also *undergo a change/transformation*). *Perform, conduct* and *deliver* do not combine naturally with *a renaissance*."
+       },
+       {
+        "n": 2,
+        "q": "Gap 2",
+        "options": [
+         "destined",
+         "ordered",
+         "arranged",
+         "scheduled"
+        ],
+        "answer": "A",
+        "explain": "*Seemingly destined to become* means appearing certain or fated to end up as something. *Scheduled* refers to an official timetable, which clashes with *seemingly*; *ordered* and *arranged* require a human planner."
+       },
+       {
+        "n": 3,
+        "q": "Gap 3",
+        "options": [
+         "pride",
+         "fame",
+         "status",
+         "glory"
+        ],
+        "answer": "D",
+        "explain": "Fixed expression: *restore something to (its) former glory*. The other nouns do not form this idiom."
+       },
+       {
+        "n": 4,
+        "q": "Gap 4",
+        "options": [
+         "rate",
+         "pace",
+         "stride",
+         "momentum"
+        ],
+        "answer": "B",
+        "explain": "Collocation: *the (relentless) pace of city living / life*. *Rate* is statistical, *stride* refers to walking steps or progress, and *momentum* means forward driving force."
+       },
+       {
+        "n": 5,
+        "q": "Gap 5",
+        "options": [
+         "fosters",
+         "raises",
+         "breeds",
+         "grows"
+        ],
+        "answer": "A",
+        "explain": "*Foster* means encourage the development of something positive (*foster conversation / trust / creativity*). *Breed* usually takes negative objects (e.g. *breed resentment*), while *raises* and *grows* do not fit *conversation*."
+       },
+       {
+        "n": 6,
+        "q": "Gap 6",
+        "options": [
+         "pause",
+         "delay",
+         "interval",
+         "respite"
+        ],
+        "answer": "D",
+        "explain": "Fixed C1 collocation: *welcome respite from something* (= temporary relief from something stressful or unpleasant). *Pause, delay* and *interval* do not express relief."
+       },
+       {
+        "n": 7,
+        "q": "Gap 7",
+        "options": [
+         "pull",
+         "strain",
+         "bend",
+         "twist"
+        ],
+        "answer": "B",
+        "explain": "Collocation: *strain a budget* (= put severe financial pressure on it). *Pull, bend* and *twist* do not collocate with *budget* in this sense."
+       },
+       {
+        "n": 8,
+        "q": "Gap 8",
+        "options": [
+         "match",
+         "deal",
+         "balance",
+         "compromise"
+        ],
+        "answer": "C",
+        "explain": "Fixed expression: *strike a (delicate) balance between A and B*. We *make* or *reach* a compromise, not *strike* one."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · How honeybees measure distance",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When a foraging honeybee returns to the hive with news of a rich patch of flowers, it performs an intricate figure-of-eight routine known as the waggle dance. By noting the angle and duration of the dance, fellow workers can tell (9) ________ direction to fly and roughly how far away the food lies. For decades, scientists assumed that bees judged distance according (10) ________ how much energy they expended during the journey. That theory fell apart, however, when researchers tried fitting miniature weights to the insects. Although the loaded bees burned considerably more energy, they reported the distance accurately (11) ________ the same."
+     },
+     {
+      "label": "",
+      "text": "What actually matters, it turns out, is the visual information passing across the bee's compound eyes — a phenomenon known as optic flow. When a bee flies through a narrow tunnel painted with bold vertical stripes, objects rush past quickly, convincing the insect that it has travelled a far greater distance (12) ________ it really has. Conversely, a flight across open water, (13) ________ few visual landmarks exist, tricks bees into underestimating how far they have flown. Remarkably, (14) ________ possessing a brain smaller than a sesame seed, a honeybee calculates these estimates effortlessly. Researchers are now drawing (15) ________ this principle to design lightweight navigation software for flying drones — machines that often fail inside GPS-free tunnels, (16) ________ alone operate on a fraction of a watt of power."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p2",
+      "instruction": "Part 2 · For questions 9–16, read the text and think of the word which best fits each gap. Use only ONE word in each gap.",
+      "items": [
+       {
+        "n": 9,
+        "q": "Gap 9",
+        "answer": [
+         "which",
+         "what"
+        ],
+        "explain": "Interrogative determiner before the noun *direction*: *tell which/what direction to fly*."
+       },
+       {
+        "n": 10,
+        "q": "Gap 10",
+        "answer": [
+         "to"
+        ],
+        "explain": "Fixed prepositional phrase: *according to* (+ noun phrase / *how*-clause)."
+       },
+       {
+        "n": 11,
+        "q": "Gap 11",
+        "answer": [
+         "all"
+        ],
+        "explain": "Fixed expression: *all the same* (= nevertheless, even so)."
+       },
+       {
+        "n": 12,
+        "q": "Gap 12",
+        "answer": [
+         "than"
+        ],
+        "explain": "Comparative linker following *a far greater distance*: *greater … than it really has*."
+       },
+       {
+        "n": 13,
+        "q": "Gap 13",
+        "answer": [
+         "where"
+        ],
+        "explain": "Relative adverb introducing a non-defining clause referring to a place (*open water*): *where few visual landmarks exist*."
+       },
+       {
+        "n": 14,
+        "q": "Gap 14",
+        "answer": [
+         "despite"
+        ],
+        "explain": "Concessive preposition followed by an *-ing* clause (*possessing a brain…*): *despite possessing* = even though it possesses."
+       },
+       {
+        "n": 15,
+        "q": "Gap 15",
+        "answer": [
+         "on",
+         "upon"
+        ],
+        "explain": "Phrasal verb: *draw on/upon something* (= make use of a resource, idea or principle)."
+       },
+       {
+        "n": 16,
+        "q": "Gap 16",
+        "answer": [
+         "let"
+        ],
+        "explain": "Fixed expression: *let alone* (= and certainly not, used after a negative statement such as *often fail*)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Reclaiming former industrial quarries",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Across the industrialised world, thousands of disused stone and gravel quarries scar the landscape, abandoned once extraction ceased to be (17) ________ (PROFIT). Historically, these steep-sided pits were treated as unsightly hazards and either fenced off or filled in with domestic rubbish. In recent decades, however, planners and ecologists have adopted a far more (18) ________ (IMAGINE) approach. Rather than erasing a quarry's past, many regeneration schemes celebrate its dramatic rock faces and flooded hollows, transforming (19) ________ (HOSPITABLE) industrial craters into thriving botanical gardens, open-air concert venues and wetland reserves. The results can be (20) ________ (ASTONISH), drawing tourists to regions that were previously overlooked."
+     },
+     {
+      "label": "",
+      "text": "Such conversions are rarely straightforward, however. Before any planting begins, engineers must conduct thorough surveys to ensure the cliff walls are safe and assess the (21) ________ (STABLE) of the surrounding ground. Soil is often scarce or heavily contaminated, requiring patient remediation over several years to support healthy plant (22) ________ (GROW). Yet ecologists point out that quarries also offer unexpected advantages. Because their exposed limestone and sandy pools receive minimal disturbance, they can shelter rare wildflowers and amphibians whose habitats have suffered steady (23) ________ (ERODE) on intensively farmed land nearby. Far from being permanent eyesores, abandoned quarries are (24) ________ (INCREASE) viewed as vital assets for both wildlife and local communities."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p3",
+      "instruction": "Part 3 · For questions 17–24, read the text. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
+      "items": [
+       {
+        "n": 17,
+        "q": "Gap 17",
+        "root": "PROFIT",
+        "answer": [
+         "profitable"
+        ],
+        "explain": "Adjective after *ceased to be*: *profitable* (= generating financial profit)."
+       },
+       {
+        "n": 18,
+        "q": "Gap 18",
+        "root": "IMAGINE",
+        "answer": [
+         "imaginative"
+        ],
+        "explain": "Adjective modifying *approach*: *imaginative* (= creative, showing imagination). Avoid *imaginary* (= not real)."
+       },
+       {
+        "n": 19,
+        "q": "Gap 19",
+        "root": "HOSPITABLE",
+        "answer": [
+         "inhospitable"
+        ],
+        "explain": "Negative adjective contrasting with *thriving*: prefix *in-* forms *inhospitable* (= harsh, difficult to live or grow in)."
+       },
+       {
+        "n": 20,
+        "q": "Gap 20",
+        "root": "ASTONISH",
+        "answer": [
+         "astonishing"
+        ],
+        "explain": "Present participle adjective describing *the results*: *astonishing* (causing surprise), not *astonished* (feeling surprise)."
+       },
+       {
+        "n": 21,
+        "q": "Gap 21",
+        "root": "STABLE",
+        "answer": [
+         "stability"
+        ],
+        "explain": "Noun after the definite article *the*: *the stability of the surrounding ground*."
+       },
+       {
+        "n": 22,
+        "q": "Gap 22",
+        "root": "GROW",
+        "answer": [
+         "growth"
+        ],
+        "explain": "Noun forming the compound phrase *plant growth*."
+       },
+       {
+        "n": 23,
+        "q": "Gap 23",
+        "root": "ERODE",
+        "answer": [
+         "erosion"
+        ],
+        "explain": "Noun after the adjective *steady*: *steady erosion*."
+       },
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "root": "INCREASE",
+        "answer": [
+         "increasingly"
+        ],
+        "explain": "Adverb modifying the passive verb *are viewed*: *are increasingly viewed as*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Rewriting sentences using given key words",
+    "paragraphs": [],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-p4",
+      "instruction": "Part 4 · For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+      "items": [
+       {
+        "n": 25,
+        "first": "The moment the doors opened, the tickets sold out completely.",
+        "key": "SOONER",
+        "second": "No ________ the tickets sold out completely.",
+        "answer": [
+         "sooner had the doors opened than",
+         "sooner did the doors open than"
+        ],
+        "explain": "Negative adverbial inversion: *No sooner had + subject + past participle + than…* (or *did + bare infinitive + than…*)."
+       },
+       {
+        "n": 26,
+        "first": "I am completely sure that David forgot to lock the back door.",
+        "key": "MUST",
+        "second": "David ________ the back door.",
+        "answer": [
+         "must have forgotten to lock",
+         "must surely have forgotten to lock"
+        ],
+        "explain": "Modal verb of deduction in the past: *must have + past participle* expresses certainty about a past action."
+       },
+       {
+        "n": 27,
+        "first": "Trying to persuade Mark to change his mind is completely pointless.",
+        "key": "POINT",
+        "second": "There is ________ Mark to change his mind.",
+        "answer": [
+         "no point in trying to persuade",
+         "no point trying to persuade",
+         "no point in persuading",
+         "no point persuading"
+        ],
+        "explain": "Fixed pattern: *There is no point (in) + -ing* (= it is completely useless to do something)."
+       },
+       {
+        "n": 28,
+        "first": "Historians think that traders built the harbour in the tenth century.",
+        "key": "THOUGHT",
+        "second": "The harbour ________ by traders in the tenth century.",
+        "answer": [
+         "is thought to have been built"
+        ],
+        "explain": "Passive reporting structure referring to a completed past event: *is thought to have been + past participle*."
+       },
+       {
+        "n": 29,
+        "first": "Because Maya left her keys inside, she couldn't enter her flat.",
+        "key": "WOULD",
+        "second": "If Maya had remembered her keys, she ________ enter her flat.",
+        "answer": [
+         "would have been able to"
+        ],
+        "explain": "Third conditional expressing past ability: *would have been able to* replaces *could have* because *enter* is already in the bare infinitive."
+       },
+       {
+        "n": 30,
+        "first": "The committee failed to consider the rising cost of materials when planning the bridge.",
+        "key": "ACCOUNT",
+        "second": "The rising cost of materials ________ when the committee planned the bridge.",
+        "answer": [
+         "was not taken into account",
+         "wasn't taken into account"
+        ],
+        "explain": "Passive form of the idiom *take something into account* (= consider something)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 5 · The discipline of a concert piano mover",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When I answered an advert for a trainee piano mover fifteen years ago, I assumed the interview would consist of lifting something heavy while a foreman timed me. Instead, Arthur, who had been hauling instruments across the city since the 1970s, handed me a steel tape measure and refused to let me touch a single crate for my entire first week. My job was to sketch staircases, count steps and notice how wide each doorway opened when the hinges were fully back. 'Anyone with two working shoulders can push,' he told me dryly. 'What separates a mover from a wrecking crew is knowing beforehand where the piano is going to refuse to turn.'"
+     },
+     {
+      "label": "",
+      "text": "A full-sized concert grand weighs roughly half a tonne, yet behaves with the fragility of an antique violin. Outsiders almost always fixate on the glossy black lacquer, imagining that a chipped corner is the catastrophe we dread most. In truth, a scratch on the lid can be polished out in an afternoon. What really ruins an instrument is unseen shock to its interior: a cast-iron frame holding twenty tonnes of string tension, a wafer-thin spruce soundboard, and hundreds of tiny wooden levers balanced to tolerances smaller than a coin. One careless jolt down a kerb can knock the whole mechanism out of true."
+     },
+     {
+      "label": "",
+      "text": "Most people picture dramatic accidents involving snapped ropes and pianos plunging from third-floor windows, yet with experienced crews such disasters virtually never occur. Our genuine headaches happen inside narrow Victorian townhouses whose builders clearly never imagined anyone owning an instrument longer than a sideboard. Time after time, a homeowner insists the piano slipped effortlessly into the front room twenty years earlier, genuinely forgetting the cast-iron radiator installed beneath the window last winter or the floor-to-ceiling bookshelves built beside the landing. You end up playing slow-motion geometry with half a tonne of rosewood while the clock ticks."
+     },
+     {
+      "label": "",
+      "text": "Moving a domestic upright or baby grand bears surprisingly little resemblance to delivering a concert instrument backstage. In a private house, owners tend to hover nervously in the hallway, offering endless mugs of tea alongside well-meaning instructions about how to tilt the legs. Backstage at a symphony hall, by contrast, nobody watches us at all. Musicians are warming up behind closed doors, stagehands are rigging cables overhead, and our sole task is to appear unnoticed, roll the instrument onto the boards, and align its front casters within millimetres of a faint chalk mark taped onto the floor before vanishing again."
+     },
+     {
+      "label": "",
+      "text": "Fifteen years of dawn starts and awkward landings have left their mark on my knees, and friends regularly ask why I have never switched to a gentler trade. The wages are respectable rather than extravagant, and I seldom stay long enough to hear a single concert. What keeps me climbing back into the lorry each morning is the quiet choreography of working alongside two colleagues I trust completely. On a tight stairwell, there is no time for long explanations; a slight nod or shifted grip tells you immediately when someone is taking the weight. When the instrument glides around an impossible bend without touching a wall, the sensation is oddly like sailing a boat cleanly into the wind."
+     },
+     {
+      "label": "",
+      "text": "Inevitably, technology has arrived in our depot as well. Hydraulic stair-climbers and lighter carbon-fibre dollies now take much of the strain out of straight flights, and a few older hands predicted that the booming market in compact digital stage pianos would eventually leave us idle. Yet demand for true acoustic grands has barely softened; concert halls, conservatoires and serious amateurs still insist on the resonance of real strings and hammers. As for the gadgets, they are welcome companions up to a point, though I have yet to meet a machine that senses when a loose floorboard is about to dip or a mahogany banister gives a millimetre too far under pressure."
+     },
+     {
+      "label": "",
+      "text": "Last Thursday we carried a battered studio grand up three tight turns into a music student's rented flat overlooking a busy railway line. The walls shook every time an express train rattled past, and we finished drenched in sweat, wrapping the final blanket into the lorry straps. Before I closed the door, the young woman stepped cautiously towards the keyboard and pressed a single soft chord to test the acoustics. Watching her face brighten at the sound reminded me that what we haul up those unforgiving stairs is never really awkward furniture at all — it is somebody's voice, waiting patiently for the room to go quiet."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-p5",
+      "instruction": "Part 5 · You are going to read an article in which a professional piano mover writes about his job. For questions 31–36, choose the answer (A, B, C or D) which you think fits best according to the text.",
+      "items": [
+       {
+        "n": 31,
+        "q": "What does the writer say surprised him during his first week on the job?",
+        "options": [
+         "how little specialist equipment the company used",
+         "how much emphasis was placed on planning rather than lifting",
+         "how impatient his mentor became with inexperienced trainees",
+         "how quickly he learned to measure curved staircases accurately"
+        ],
+        "answer": "B",
+        "explain": "Paragraph 1: the writer expected to lift something heavy, but Arthur handed him a tape measure and refused to let him touch a crate, stressing 'knowing beforehand where the piano is going to refuse to turn'."
+       },
+       {
+        "n": 32,
+        "q": "What common misconception about grand pianos does the writer address in the second paragraph?",
+        "options": [
+         "that modern instruments weigh far more than older ones",
+         "that moving them in wet weather inevitably bends the wood",
+         "that they are sturdy enough to survive minor jolts without harm",
+         "that their outer finish is the part most at risk during a move"
+        ],
+        "answer": "D",
+        "explain": "Paragraph 2: 'Outsiders almost always fixate on the glossy black lacquer, imagining that a chipped corner is the catastrophe we dread most. In truth, a scratch on the lid can be polished out… What really ruins an instrument is unseen shock to its interior'."
+       },
+       {
+        "n": 33,
+        "q": "According to the third paragraph, why do moves in older private homes often prove unexpectedly tricky?",
+        "options": [
+         "Additions made inside the property reduce the space available.",
+         "Homeowners frequently underestimate the weight of their furniture.",
+         "Older staircases are rarely wide enough to fit modern packing crates.",
+         "Ropes and pulleys cannot easily be attached to Victorian windows."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: owners forget 'the cast-iron radiator installed beneath the window last winter or the floor-to-ceiling bookshelves built beside the landing'."
+       },
+       {
+        "n": 34,
+        "q": "How does the writer contrast backstage concert-hall deliveries with domestic moves?",
+        "options": [
+         "Concert-hall staff worry much more about minor surface scratches.",
+         "Domestic clients give movers more freedom to work without interruption.",
+         "Stage deliveries demand exact placement while attracting no attention.",
+         "Professional musicians regularly inspect the crew's positioning work."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 4: unlike hovering homeowners, 'nobody watches us at all' backstage, and the crew must 'align its front casters within millimetres of a faint chalk mark… before vanishing again'."
+       },
+       {
+        "n": 35,
+        "q": "What does the writer say keeps him working in the profession?",
+        "options": [
+         "the unspoken teamwork shared with colleagues he trusts",
+         "the chance to earn far higher wages than in other trades",
+         "the opportunity to attend classical concerts backstage",
+         "the satisfaction of mastering difficult routes entirely alone"
+        ],
+        "answer": "A",
+        "explain": "Paragraph 5: 'What keeps me climbing back into the lorry each morning is the quiet choreography of working alongside two colleagues I trust completely.' He notes wages are modest and he seldom stays for concerts."
+       },
+       {
+        "n": 36,
+        "q": "What is the writer's view of new lifting technology in his field?",
+        "options": [
+         "It has largely removed the need for experienced human movers.",
+         "It is more effective on narrow curves than on straight staircases.",
+         "It offers practical help but cannot replace human judgement.",
+         "It has encouraged concert venues to adopt digital pianos instead."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6: 'they are welcome companions up to a point, though I have yet to meet a machine that senses when a loose floorboard is about to dip or a mahogany banister gives a millimetre too far under pressure.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 6 · Should schools adopt year-round academic calendars?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "The traditional school calendar — ten months of relentless study followed by an unbroken summer shut-down — was built for an agricultural past that no longer exists. Switching to balanced terms separated by shorter, more frequent breaks makes obvious educational sense. Pupils retain far more material when they are away from the classroom for three weeks rather than two months, meaning teachers spend September moving forward instead of repeating last June's lessons. The rhythm benefits staff just as much: spreading recovery time evenly throughout the year prevents the severe exhaustion that currently plagues classrooms each July. Parents, too, stand to gain once the initial adjustment passes. Instead of paying inflated peak-season prices for holidays or scrambling to cover eight endless weeks of summer childcare, families can travel more affordably outside the August rush and manage shorter gaps with relative ease."
+     },
+     {
+      "label": "B",
+      "text": "Advocates of year-round schooling speak confidently of boosting exam scores, yet independent evaluations paint a far less convincing picture. Any academic advantage from reorganising term dates is patchy at best; what genuinely raises attainment is the quality of teaching and the support children receive at home, neither of which improves simply by shuffling dates on a wall planner. Worse still, replacing one long break with scattered two-week gaps creates acute headaches for working parents whose employers offer no matching leave, forcing families into costly, patchwork childcare arrangements several times a year. Educators themselves would also lose something irreplaceable. That extended summer pause is not idle time; it is the only uninterrupted stretch available for redesigning curricula, completing intensive professional development and reading deeply outside the daily timetable."
+     },
+     {
+      "label": "C",
+      "text": "There is a compelling equity argument for shortening the long summer holiday. Research consistently shows that pupils from lower-income households fall noticeably further behind over July and August than classmates with access to books, tutors and travel; replacing that chasm with briefer breaks genuinely narrows the gap and cuts down wasted revision time each autumn. Even so, I hesitate to endorse a blanket rollout until two practical flaws are addressed. First, teachers rely on the long summer hiatus to update courses and attend serious subject training; fragmenting their rest leaves them perpetually preparing for the next term. Second, the logistical strain on parents with rigid working hours cannot be dismissed lightly. Finding affordable supervision for three separate fortnightly breaks during the year often proves even harder and pricier than arranging a single summer block."
+     },
+     {
+      "label": "D",
+      "text": "Critics often talk as if year-round schooling meant adding extra days to the classroom, when in reality pupils attend for the exact same total hours — just distributed more sensibly. Breaking the year into shorter, steadier cycles curbs the memory loss that routinely undoes months of hard work every summer, letting classes maintain momentum from one term to the next. I have seen firsthand how much healthier the pace feels for teachers too; arriving back after a refreshing three-week interval beats dragging oneself across the finish line after a punishing fourteen-week stretch. That said, proponents should be honest about the inconvenience inflicted on households whose work patterns follow traditional seasons. Unless local councils invest in coordinated holiday clubs alongside calendar reform, working parents will rightly feel their practical realities have been ignored."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p6",
+      "instruction": "Part 6 · You are going to read four extracts from articles in which writers give their views on year-round school calendars. For questions 37–40, choose from the writers A–D. The writers may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Writer A"
+       },
+       {
+        "key": "B",
+        "text": "Writer B"
+       },
+       {
+        "key": "C",
+        "text": "Writer C"
+       },
+       {
+        "key": "D",
+        "text": "Writer D"
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Which writer has a different view from the others on whether year-round calendars improve pupils' academic progress?",
+        "answer": "B",
+        "explain": "A ('retain far more material'), C ('genuinely narrows the gap and cuts down wasted revision') and D ('curbs the memory loss') all agree academic progress improves. B argues that 'independent evaluations paint a far less convincing picture' and gains are 'patchy at best'."
+       },
+       {
+        "n": 38,
+        "q": "Which writer shares A's opinion that shorter, more frequent breaks benefit teachers?",
+        "answer": "D",
+        "explain": "A says 'spreading recovery time evenly… prevents the severe exhaustion that currently plagues classrooms each July'. D agrees: 'how much healthier the pace feels for teachers too; arriving back after a refreshing three-week interval'. B and C value the long summer break instead."
+       },
+       {
+        "n": 39,
+        "q": "Which writer shares B's view that teachers need a long summer break for planning or training?",
+        "answer": "C",
+        "explain": "B calls the summer pause 'the only uninterrupted stretch available for redesigning curricula, completing intensive professional development'. C agrees: 'teachers rely on the long summer hiatus to update courses and attend serious subject training'."
+       },
+       {
+        "n": 40,
+        "q": "Which writer takes a different view from the others about how year-round calendars affect families?",
+        "answer": "A",
+        "explain": "B ('acute headaches… costly, patchwork childcare'), C ('logistical strain… even harder and pricier') and D ('inconvenience inflicted on households') all see negative effects on working families. Only A argues parents 'stand to gain' through cheaper off-peak travel and managing shorter gaps 'with relative ease'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 7 · A week at a desert radio telescope",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Driving four hours inland from the coast, past rusted fences and glare-white salt flats, the first thing you notice about the high-altitude radio observatory is the silence. The second is a stark metal sign bolted to the security gate ordering every visitor to switch off mobile phones, Bluetooth watches and even petrol-driven engines before crossing the line."
+     },
+     {
+      "label": "",
+      "text": "(41) ________"
+     },
+     {
+      "label": "",
+      "text": "That extraordinary sensitivity explains the look of the site itself. Stretched across miles of pale gravel stand twenty-eight identical white dishes, each as tall as a four-storey building, all tilted simultaneously towards the exact same invisible patch of sky like metallic sunflowers tracking an unseen sun."
+     },
+     {
+      "label": "",
+      "text": "(42) ________"
+     },
+     {
+      "label": "",
+      "text": "What surprised me most about those screens was how unglamorous they appeared. There were no luminous spiral galaxies, no dramatic clouds of crimson dust — merely trembling grey graphs, drifting columns of digits and endless streams of timestamps scrolling silently across dark monitors."
+     },
+     {
+      "label": "",
+      "text": "(43) ________"
+     },
+     {
+      "label": "",
+      "text": "Yet the real drama of the week arrived not on the monitors, but outside on the fourth night. Shortly before dinner, a bitter desert wind began tearing across the plateau, driving fine grit against the aluminium shutters of the bunkhouse while the operations team tracked the gusts nervously on a wall chart."
+     },
+     {
+      "label": "",
+      "text": "(44) ________"
+     },
+     {
+      "label": "",
+      "text": "By dawn the gusts had faded, leaving the air astonishingly crisp and still. Walking out beside the engineers as they inspected foundations and wiped pale dust from junction boxes, I realised how much of cutting-edge astronomy consists of quiet mechanical maintenance rather than lofty cosmic theory."
+     },
+     {
+      "label": "",
+      "text": "(45) ________"
+     },
+     {
+      "label": "",
+      "text": "On my final evening, before driving back down towards the noise and neon of the nearest town, I climbed the low volcanic ridge behind the bunkhouse. As dusk deepened, the Milky Way rose so densely overhead that it seemed almost bright enough to cast faint shadows across the pale gravel."
+     },
+     {
+      "label": "",
+      "text": "(46) ________"
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p7",
+      "instruction": "Part 7 · You are going to read an article about spending a week at a desert radio telescope array. Six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
+      "options": [
+       {
+        "key": "A",
+        "text": "At just past midnight, the wind-speed alarm finally sounded. With calm efficiency, the duty operator typed a single command and sent all twenty-eight dishes pivoting straight upward into their locked survival position. Stepping briefly outside into the freezing dark to watch thousands of tonnes of steel turn in unison felt strangely solemn."
+       },
+       {
+        "key": "B",
+        "text": "My host for the week, Dr Nadia Okafor, led me inside a heavy copper-shielded control building where the real observing takes place. Instead of peering through glass eyepieces as people do in traditional observatories, the astronomers here sit before banks of glowing computer screens, monitoring data linked together from every dish in the desert."
+       },
+       {
+        "key": "C",
+        "text": "Sitting there with my phone still switched off inside my bag, I found myself unexpectedly reluctant to leave. Down in the cities, we live surrounded by our own constant chatter; up here, a handful of patient engineers simply keep the world quiet long enough to hear something far older."
+       },
+       {
+        "key": "D",
+        "text": "A hundred kilometres further south, a rival optical telescope sits perched above a separate range of peaks, where glass mirrors five metres wide require painstaking recoating every few years. Dust storms pose an even greater threat to those polished surfaces than they do to steel dishes, forcing crews to seal the dome doors tightly whenever visibility drops."
+       },
+       {
+        "key": "E",
+        "text": "The reason is disarmingly simple: radio telescopes listen for signals billions of times weaker than a single phone call, arriving across millions of light-years. Even the faint spark inside a petrol engine or an unshielded microwave oven in a kitchen kilometres away could drown out an entire night's research, which is why the staff canteen runs inside a metal cage and every site truck runs on diesel."
+       },
+       {
+        "key": "F",
+        "text": "Loose bolts, drifting grit and ageing cables account for far more lost observing hours than storms ever do. One veteran technician remarked with a grin that keeping thirty-year-old motors happy at high altitude felt less like astrophysics and more like coaxing an elderly tractor through a hard winter."
+       },
+       {
+        "key": "G",
+        "text": "When I admitted as much to Nadia, she laughed and pushed a steaming mug of tea across the desk. Those famous jewel-coloured space photographs, she explained, appear weeks or months later, after software patiently strips away stray interference and translates invisible radio wavelengths into shades the human eye can make sense of."
+       }
+      ],
+      "items": [
+       {
+        "n": 41,
+        "q": "Gap 41",
+        "answer": "E",
+        "explain": "'The reason is disarmingly simple…' explains why mobile phones and petrol engines are banned at the gate, and the following paragraph's 'That extraordinary sensitivity' refers directly back to E."
+       },
+       {
+        "n": 42,
+        "q": "Gap 42",
+        "answer": "B",
+        "explain": "B introduces Dr Nadia Okafor and takes the reader inside the control building to look at 'banks of glowing computer screens', setting up P3's 'What surprised me most about those screens'."
+       },
+       {
+        "n": 43,
+        "q": "Gap 43",
+        "answer": "G",
+        "explain": "'When I admitted as much to Nadia' responds directly to the writer's surprise at how unglamorous the screens look, explaining why colourful space photographs are produced only later."
+       },
+       {
+        "n": 44,
+        "q": "Gap 44",
+        "answer": "A",
+        "explain": "A describes the wind-speed alarm going off at midnight and locking the dishes vertically — seamlessly followed by P5's 'By dawn the gusts had faded'."
+       },
+       {
+        "n": 45,
+        "q": "Gap 45",
+        "answer": "F",
+        "explain": "F expands directly on P5's closing remark about 'quiet mechanical maintenance rather than lofty cosmic theory' with loose bolts, ageing cables and keeping old motors running."
+       },
+       {
+        "n": 46,
+        "q": "Gap 46",
+        "answer": "C",
+        "explain": "'Sitting there with my phone still switched off' connects to P6's climb up the volcanic ridge and echoes P1's phone ban to close the article. D is the extra paragraph: its discussion of a distant optical telescope's glass mirrors disrupts the chronological narrative and fits no gap."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 8 · Five people on joining a volunteer fire brigade",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When I applied at thirty-eight, everyone around the bakery teased me gently, and honestly I spent the weeks before selection terrified I would embarrass myself on the physical assessment. Hauling a ladder while wearing breathing apparatus nearly finished me during practice, though I somehow scraped through on the day. Since then, my pager has become an unpredictable third member of the household; if it chirps during a Saturday rush, my husband jumps behind the counter while regulars wait patiently for their loaves. The biggest surprise has been how ordinary most call-outs actually are. People picture roaring infernos every evening, yet nine times out of ten we are clearing a storm-blown tree off a lane, mopping up a flooded cellar or making a minor car bump safe."
+     },
+     {
+      "label": "B",
+      "text": "I write software from a spare bedroom, and after three years without speaking to a colleague face to face, the walls had started closing in. Joining the local retained brigade was as much about reconnecting with neighbours as anything heroic. I still cringe remembering my very first night shout — adrenaline buzzing so loudly that I pulled my boots on the wrong feet and forgot half the hose drills. Thankfully, the crew leader simply rested a steady hand on my shoulder and talked me through every step. Something unexpected carried over to my day job too: when a client's website collapses at midnight now, I notice my pulse barely rises, because weekly drills train you to break chaos down into calm, manageable moves."
+     },
+     {
+      "label": "C",
+      "text": "At fifty-seven, I never once pictured myself climbing through smoke, so I initially signed up simply to keep the station's accounts straight and organise the summer raffle. It was the chief who nudged me into attending Tuesday evening practices just to see how the pumps worked. Six months later I had qualified for the operational roster, mostly running the radio desk and managing water pressure outside the cordon — proof that technical judgement counts for as much as raw muscle. Just as rewarding has been the social mix. In my old engineering firm everyone looked and thought much like me; now I share mugs of tea at two in the morning with twenty-year-old apprentices and mechanics whose perspectives constantly keep me sharp."
+     },
+     {
+      "label": "D",
+      "text": "Two summers back, a dry-grass fire swept up the ridge behind our lane, and the local volunteers stopped it yards short of my neighbour's timber barn. Watching them work through blistering heat without a penny of overtime made me feel I owed the valley something concrete, so I handed in my form the following Monday. What I had not fully calculated, as a self-employed carpenter, is the true cost to my wallet. The hourly retaining fee is modest, nowhere near replacing a lost afternoon's invoice when a call drags on past dusk. Explaining politely to new kitchen clients that I might vanish mid-sentence if an alarm sounds took some getting used to, though thankfully most locals appreciate why."
+     },
+     {
+      "label": "E",
+      "text": "My grandfather commanded our town station for thirty years, and his brass helmet still sits on my parents' mantelpiece. For ages I held off applying myself, half afraid that if the shifts proved too demanding and I quit early, I would somehow tarnish his memory in the town. Once I finally crossed the threshold, it turned out the heat and heavy hoses were far less taxing than the quiet drive home after a bad road accident. That is why our brigade treats formal group debriefs so seriously; sitting round the table talking honestly through what went right and what hurt stops those images following you into the classroom the next morning."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-p8",
+      "instruction": "Part 8 · You are going to read an article in which five people describe joining a volunteer fire brigade. For questions 47–56, choose from the people (A–E). The people may be chosen more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Person A"
+       },
+       {
+        "key": "B",
+        "text": "Person B"
+       },
+       {
+        "key": "C",
+        "text": "Person C"
+       },
+       {
+        "key": "D",
+        "text": "Person D"
+       },
+       {
+        "key": "E",
+        "text": "Person E"
+       }
+      ],
+      "items": [
+       {
+        "n": 47,
+        "q": "signed up partly to counteract the isolation of their regular job",
+        "answer": "B",
+        "explain": "B works remotely in a spare bedroom and says 'after three years without speaking to a colleague face to face, the walls had started closing in. Joining… was as much about reconnecting with neighbours'."
+       },
+       {
+        "n": 48,
+        "q": "hesitated to apply for fear of failing to live up to a family connection",
+        "answer": "E",
+        "explain": "E waited because 'if the shifts proved too demanding and I quit early, I would somehow tarnish his [grandfather's] memory in the town'."
+       },
+       {
+        "n": 49,
+        "q": "was initially concerned about meeting the physical demands of training",
+        "answer": "A",
+        "explain": "A says 'I spent the weeks before selection terrified I would embarrass myself on the physical assessment'."
+       },
+       {
+        "n": 50,
+        "q": "started out helping with administrative tasks before taking on an operational role",
+        "answer": "C",
+        "explain": "C 'initially signed up simply to keep the station's accounts straight and organise the summer raffle' before qualifying for the operational roster running the radio desk and pumps."
+       },
+       {
+        "n": 51,
+        "q": "admits that responding to call-outs leaves them financially worse off",
+        "answer": "D",
+        "explain": "D says the hourly fee is 'nowhere near replacing a lost afternoon's invoice when a call drags on past dusk'."
+       },
+       {
+        "n": 52,
+        "q": "notes that most emergencies turn out to be less dramatic than people expect",
+        "answer": "A",
+        "explain": "A: 'People picture roaring infernos every evening, yet nine times out of ten we are clearing a storm-blown tree… mopping up a flooded cellar or making a minor car bump safe.'"
+       },
+       {
+        "n": 53,
+        "q": "highlights the value of formal discussions after upsetting incidents",
+        "answer": "E",
+        "explain": "E says 'our brigade treats formal group debriefs so seriously; sitting round the table talking honestly… stops those images following you'."
+       },
+       {
+        "n": 54,
+        "q": "appreciates forming friendships with people of very different ages",
+        "answer": "C",
+        "explain": "C values sharing tea 'with twenty-year-old apprentices and mechanics whose perspectives constantly keep me sharp'."
+       },
+       {
+        "n": 55,
+        "q": "was motivated to volunteer after seeing the brigade in action",
+        "answer": "D",
+        "explain": "D joined after watching volunteers stop a grass fire short of his neighbour's barn, feeling 'I owed the valley something concrete'."
+       },
+       {
+        "n": 56,
+        "q": "found that the experience improved how they cope with pressure in their day job",
+        "answer": "B",
+        "explain": "B notes that 'when a client's website collapses at midnight now, I notice my pulse barely rises, because weekly drills train you to break chaos down into calm, manageable moves'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

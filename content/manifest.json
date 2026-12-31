@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Danh mục nội dung. Thêm đề: tạo file trong tests/ rồi khai báo ở đây. status: new (mới, chờ duyệt) | reviewed (đã soát).",
  "tests": [
   {
@@ -2717,6 +2717,54 @@
    "stage": 1,
    "file": "tests/ielts-speaking-16.json",
    "added": "2026-12-31",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-full-18",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 18",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-full-18.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-reading-16",
+   "exam": "cambridge",
+   "kind": "reading",
+   "title": "C1 Advanced Reading Test 16",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-reading-16.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-writing-16",
+   "exam": "cambridge",
+   "kind": "writing",
+   "title": "C1 Advanced Writing Test 16",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-writing-16.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-speaking-16",
+   "exam": "cambridge",
+   "kind": "speaking",
+   "title": "C1 Advanced Speaking Test 16",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-speaking-16.json",
+   "added": "2027-01-01",
    "status": "new",
    "source": "gemini"
   }

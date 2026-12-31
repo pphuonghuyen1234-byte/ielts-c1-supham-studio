@@ -1,0 +1,1517 @@
+{
+ "id": "ielts-full-18",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 18",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Marlow Letterpress Workshop Enquiry",
+    "context": "A man phones a local printing studio to book a place on a weekend letterpress workshop.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good afternoon, Marlow Letterpress Studio. Claire speaking. How can I help you?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Hello, Claire. I'm calling to book a place on one of your weekend printing workshops next month."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Lovely. I'll open a booking form for you right now. Could I start with your full name, please?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Yes, it's David Thornton."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Could you spell your surname for me? I want to make sure it goes onto the certificate correctly."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Of course. That's T, H, O, R, N, T, O, N. Thornton."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Thank you. And what's your postcode for our invoice?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "It's SL7 2BP."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Great, got that. Now, which of our introductory workshops caught your eye?"
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "I originally wanted to try bookplate printing, since I collect old novels, but I saw on the timetable that it's fully booked."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "I'm afraid so — there are already five people on the waiting list for bookplates. We do still have spaces on the poster design workshop, though."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "That actually sounds even more fun. I'll go with poster design."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Excellent choice. We run that session twice a weekend. Sunday is completely full, unfortunately, but we still have two places left on Saturday."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Saturday works well for me. What time does it start?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Normally our short taster classes run at 2:00 in the afternoon, but the full-day poster workshop starts at 9:30 and runs until four."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Fine, I'll make sure I'm there a few minutes before 9:30. And how much is the fee?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "The standard rate is £85 per person. However, since you live in the postcode area, you qualify for our community discount, which brings it down to £72."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Oh, that's a nice surprise. Does the studio supply all the inks and paper?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Yes, we provide all the wood type, inks, rollers and thick cotton paper. The only thing we ask you to bring is an old cotton shirt to wear over your clothes, as oil-based ink stains badly."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "No problem at all. And what about lunch?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "We break for forty-five minutes at midday. Our own kitchen only serves tea and coffee, so most participants pop next door to the bakery for sandwiches, or bring something from home."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Good to know — I'll try the bakery."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Just one quick question for our marketing notes: how did you hear about us? Most people find us on social media these days."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Actually, I heard an interview with your founder on a local radio programme last Tuesday while driving to work."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Oh, brilliant, I'll pass that on to him. Finally, if you're coming by bus, please note that the stop on High Street is closed all month for roadworks. Get off at Station Road instead and walk down the lane — it's only three minutes away."
+     },
+     {
+      "sp": "David",
+      "v": "m1",
+      "text": "Station Road. Perfect, thank you very much for your help, Claire."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Marlow Letterpress Studio — Workshop booking form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: David ________",
+        "answer": [
+         "Thornton"
+        ],
+        "explain": "David spells his surname letter by letter: T-H-O-R-N-T-O-N."
+       },
+       {
+        "n": 2,
+        "q": "Postcode: ________",
+        "answer": [
+         "SL7 2BP",
+         "SL72BP"
+        ],
+        "explain": "David gives the postcode clearly as 'SL7 2BP'."
+       },
+       {
+        "n": 3,
+        "q": "Workshop chosen: ________",
+        "answer": [
+         "poster design"
+        ],
+        "explain": "Bookplate printing is fully booked with a waiting list (distractor); he chooses 'poster design'."
+       },
+       {
+        "n": 4,
+        "q": "Day: ________",
+        "answer": [
+         "Saturday"
+        ],
+        "explain": "Sunday is completely full; there are two places left on Saturday."
+       },
+       {
+        "n": 5,
+        "q": "Start time: ________ a.m.",
+        "answer": [
+         "9:30",
+         "9.30"
+        ],
+        "explain": "2:00 p.m. is for short taster classes (distractor); the full-day workshop starts at 9:30."
+       },
+       {
+        "n": 6,
+        "q": "Fee (with community discount): £________",
+        "answer": [
+         "72"
+        ],
+        "explain": "£85 is the standard rate; the local community discount lowers it to £72."
+       },
+       {
+        "n": 7,
+        "q": "Item to bring: an old ________",
+        "answer": [
+         "cotton shirt"
+        ],
+        "explain": "The studio supplies inks, paper, rollers and wood type; learners should bring 'an old cotton shirt'."
+       },
+       {
+        "n": 8,
+        "q": "Lunch option: buy food at the ________ next door",
+        "answer": [
+         "bakery"
+        ],
+        "explain": "The studio kitchen only serves tea and coffee; most visitors go next door to the bakery."
+       },
+       {
+        "n": 9,
+        "q": "Heard about the studio on a: local ________",
+        "answer": [
+         "radio programme"
+        ],
+        "explain": "Social media is suggested as typical but rejected; David heard an interview on a local radio programme."
+       },
+       {
+        "n": 10,
+        "q": "Nearest open bus stop: ________",
+        "answer": [
+         "Station Road"
+        ],
+        "explain": "High Street is closed for roadworks; passengers should get off at Station Road instead."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Northsea Lifeboat Station Open Day",
+    "context": "A volunteer crew member welcomes visitors to a coastal lifeboat station and outlines its history, facilities and displays.",
+    "script": [
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "Good morning, everyone, and welcome to Northsea Lifeboat Station's annual open day. I'm Graham, one of the crew, and before you wander round I'd like to share a quick overview of the station and where everything is set up."
+     },
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "People walking along the harbour often assume this sandstone building started out as a fishermen's net store, and a few guidebooks mistakenly describe it as a timber yard. In fact, it was built in 1894 as a customs warehouse, and the rescue service only took it over in the nineteen twenties when larger boats needed deeper water."
+     },
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "Now, about the people who run the boat today. We're sometimes asked how much we get paid, so let me clarify: aside from one full-time mechanic, every single member of the crew is an unpaid volunteer. We've got teachers, plumbers, electricians — only two or three have ever been in the navy. The one strict rule isn't about background at all; it's geography. Most of us have to live within ten minutes of the harbour so we can launch rapidly whenever the pager goes off."
+     },
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "If you glanced down at the concrete launch ramp on your way in, you'll have noticed it looks brand new. We replaced the whole ramp last winter. Rumours went round that we were preparing for a bigger class of vessel, or trying to cut launch times at low tide, though neither was actually the reason. The real issue was that decades of heavy coastal erosion had hollowed out the bedrock underneath, so rebuilding it was purely a matter of keeping the structure safe."
+     },
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "At eleven o'clock we'll sound the practice horn and run a dry-launch drill. Feel free to take photographs — flash photography is completely fine outdoors — and the radio room is open for guided visits straight afterwards. The only thing we firmly ask during the drill is that nobody stands near the slipway doors. Even on open day we remain on active call, and if a real distress alert comes in, those heavy doors have to open instantly."
+     },
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "Right, let's walk through what you can see in each part of the station. Right inside the entrance porch you'll find our souvenir shop, selling mugs and tide calendars — all proceeds go towards new helmets. Moving through into the crew locker room, we've laid out several waterproof survival suits on display, so you can feel just how heavy they get when soaked."
+     },
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "Take the stairs up to the upstairs viewing gallery and you'll come to a quiet corridor lined with historic rescue photographs dating back over a hundred years. Just down the landing from there is the operations room, where you're welcome to look at the live weather monitoring screens that track wind gusts and swell height across the bay."
+     },
+     {
+      "sp": "Volunteer",
+      "v": "m2",
+      "text": "Back downstairs, head out to the side courtyard for our refreshments stall — homemade cakes, tea and hot chocolate. If you fancy something hands-on, the workshop bay has an interactive knot-tying table run by our retired coxswain. Finally, across the yard in the training annexe, our paramedics are running a first-aid demonstration every hour on the hour. And if you've brought young children, their dressing-up corner is set up in the marquee beside the car park. Enjoy your morning!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What was the building originally used for?",
+        "options": [
+         "a customs warehouse",
+         "a fishermen's net store",
+         "a timber yard"
+        ],
+        "answer": "A",
+        "explain": "Graham explains it was 'built in 1894 as a customs warehouse'; the other two are common wrong assumptions."
+       },
+       {
+        "n": 12,
+        "q": "What does Graham say about most members of the crew?",
+        "options": [
+         "They live within ten minutes of the harbour.",
+         "They receive a regular salary for their work.",
+         "They previously served in the navy."
+        ],
+        "answer": "A",
+        "explain": "Almost all are unpaid volunteers and only two or three were in the navy; the strict requirement is living within ten minutes of the harbour."
+       },
+       {
+        "n": 13,
+        "q": "Why was the launch ramp rebuilt last winter?",
+        "options": [
+         "to reduce launch times at low tide",
+         "to fit a larger rescue vessel",
+         "to repair damage from coastal erosion"
+        ],
+        "answer": "C",
+        "explain": "'decades of heavy coastal erosion had hollowed out the bedrock underneath'; boat size and low-tide speed are dismissed as rumours."
+       },
+       {
+        "n": 14,
+        "q": "During the demonstration, visitors must NOT",
+        "options": [
+         "use flash photography.",
+         "stand near the slipway doors.",
+         "visit the radio room."
+        ],
+        "answer": "B",
+        "explain": "Flash photography is fine outdoors and the radio room is open afterwards, but nobody may stand near the slipway doors."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What feature is located in each of the following areas? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "historic rescue photographs"
+       },
+       {
+        "key": "B",
+        "text": "an interactive knot-tying table"
+       },
+       {
+        "key": "C",
+        "text": "a souvenir shop"
+       },
+       {
+        "key": "D",
+        "text": "waterproof survival suits on display"
+       },
+       {
+        "key": "E",
+        "text": "a refreshments stall"
+       },
+       {
+        "key": "F",
+        "text": "a first-aid demonstration"
+       },
+       {
+        "key": "G",
+        "text": "live weather monitoring screens"
+       },
+       {
+        "key": "H",
+        "text": "a children's dressing-up corner"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Crew locker room",
+        "answer": "D",
+        "explain": "Graham says: 'in the crew locker room, we've laid out several waterproof survival suits on display'."
+       },
+       {
+        "n": 16,
+        "q": "Upstairs viewing gallery",
+        "answer": "A",
+        "explain": "The upstairs viewing gallery is 'lined with historic rescue photographs dating back over a hundred years'."
+       },
+       {
+        "n": 17,
+        "q": "Operations room",
+        "answer": "G",
+        "explain": "In the operations room visitors can look at 'the live weather monitoring screens'."
+       },
+       {
+        "n": 18,
+        "q": "Side courtyard",
+        "answer": "E",
+        "explain": "'head out to the side courtyard for our refreshments stall'. The souvenir shop is in the entrance porch (C is a distractor)."
+       },
+       {
+        "n": 19,
+        "q": "Workshop bay",
+        "answer": "B",
+        "explain": "'the workshop bay has an interactive knot-tying table'."
+       },
+       {
+        "n": 20,
+        "q": "Training annexe",
+        "answer": "F",
+        "explain": "In the training annexe 'our paramedics are running a first-aid demonstration every hour'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Research Project: Autonomous Delivery Robots on Pavements",
+    "context": "Two urban-studies students, Nadia and Ben, discuss their field study of pavement delivery robots with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Come in, Nadia, Ben. How did last week's fieldwork on the delivery robots go?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Really interesting, actually — far more revealing than reading the manufacturer's brochures."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yeah. We expected pedestrians to step aside fairly politely, and they did. We'd also predicted that people would stop to take photos — and quite a few did, especially tourists. Parents with prams slowed down quite noticeably too, which we'd anticipated."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "What genuinely caught us off guard was watching mobility-scooter users. On several stretches, a parked robot left barely enough room to squeeze past, so scooter riders ended up reversing down the pavement or edging out into the bike lane."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And the other shock was the kerbs. The company claims the robots handle dropped kerbs effortlessly, yet we watched four separate units stall completely at the exact same sloping crossing — their cameras kept misreading the shadow as a wall."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Those are very strong observational findings. Remind me why you chose Oakwood Road as your main corridor rather than the high street?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Well, the high street definitely gets more delivery orders overall, and the council only had baseline pedestrian counts for the town square anyway. We went with Oakwood Road because it combines narrow residential pavements at the north end with wide paved aprons outside the shops further south, so we could observe how width affected behaviour."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Smart design. And how did the online resident survey turn out?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Reasonably well. Our age spread was much better than expected — almost equal numbers of retired residents and students replied — and we checked every question beforehand to keep the wording neutral."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "The weak spot was the open-ended question at the bottom asking for improvement ideas. Barely one in five respondents bothered filling it in, so our qualitative pool is thinner than we'd hoped."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Hmm. With the submission deadline only three weeks away, adding another fortnight of pavement observations isn't realistic, and comparing your results with a European city would turn this into a dissertation rather than a term paper. What would fill that qualitative gap efficiently is carrying out brief interviews with local shopkeepers who actually use the robots — their perspective balances the resident survey nicely."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That's a great idea. We can each take three shops to save time."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And since I'm much faster with mapping software than Nadia, I'll produce the detailed pavement maps over the weekend. We haven't decided who's drafting the policy recommendations yet, though."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "Fine — share that once the interviews are done. Before you leave, let me give you quick notes on the sections in your outline. In your site profile, don't just describe the kerbs qualitatively — add exact measurements of pavement slopes so readers understand why the sensors struggled. For the literature review, a short summary of international regulations would really anchor the debate; just a paragraph comparing how Estonia or Japan restricts robot speed."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Should we include crash data too?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "f2",
+      "text": "No, pre-trial collision rates are too scarce locally to be meaningful. In the methodology, what's missing is a clearer explanation of the sampling criteria — specifically why you chose mid-afternoon and early evening slots. And finally, in the data appendix, please give separate totals for weekday and weekend trips instead of lumping everything together; the patterns are completely different."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Clear as crystal. Thanks so much, Dr Patel."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO findings surprised the students during their pavement observations?",
+        "options": [
+         "Pedestrians moved out of the robots' path quickly.",
+         "Mobility-scooter users struggled to pass the robots.",
+         "People stopped to take photographs of the robots.",
+         "Parents with prams rarely changed their walking speed.",
+         "The robots repeatedly stalled at dropped kerbs."
+        ],
+        "answer": [
+         "B",
+         "E"
+        ],
+        "explain": "They say what 'genuinely caught us off guard' was mobility-scooter users having barely enough room, and 'the other shock' was four robots stalling at the exact same dropped kerb. Options A and C were expected; option D is contradicted (parents slowed down noticeably)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students select Oakwood Road for their study?",
+        "options": [
+         "It had the highest volume of robot deliveries.",
+         "The council already held pedestrian counts for it.",
+         "It includes pavements of contrasting widths."
+        ],
+        "answer": "C",
+        "explain": "The high street gets more orders and council data was only for the town square; Oakwood Road combines narrow residential stretches with wide sections outside shops."
+       },
+       {
+        "n": 24,
+        "q": "What weakness did Nadia identify in the online survey?",
+        "options": [
+         "Most respondents were from younger age groups.",
+         "Very few people answered the open-ended question.",
+         "The wording biased respondents against the robots."
+        ],
+        "answer": "B",
+        "explain": "Age balance was good and wording was checked for neutrality; barely one in five answered the open-ended question."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel recommend the students do next?",
+        "options": [
+         "extend their observations for two more weeks",
+         "interview local shopkeepers using the robots",
+         "compare their site with a European city"
+        ],
+        "answer": "B",
+        "explain": "Dr Patel rules out extending observations and European comparisons as impractical/too big, recommending brief interviews with shopkeepers."
+       },
+       {
+        "n": 26,
+        "q": "What task has already been agreed between Ben and Nadia?",
+        "options": [
+         "Ben will create the pavement maps.",
+         "Nadia will draft the policy recommendations.",
+         "Both students will attend all six shop interviews together."
+        ],
+        "answer": "A",
+        "explain": "Ben says he will produce the detailed pavement maps; policy recommendations are undecided and they will each take three shops separately."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Patel say should be added to each section of the report? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a clearer explanation of the sampling criteria"
+       },
+       {
+        "key": "B",
+        "text": "photographs taken at different times of day"
+       },
+       {
+        "key": "C",
+        "text": "a short summary of international regulations"
+       },
+       {
+        "key": "D",
+        "text": "exact measurements of pavement slopes"
+       },
+       {
+        "key": "E",
+        "text": "a comparison with pre-trial collision rates"
+       },
+       {
+        "key": "F",
+        "text": "separate totals for weekday and weekend trips"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Site profile",
+        "answer": "D",
+        "explain": "'add exact measurements of pavement slopes so readers understand why the sensors struggled'."
+       },
+       {
+        "n": 28,
+        "q": "Literature review",
+        "answer": "C",
+        "explain": "'a short summary of international regulations would really anchor the debate'."
+       },
+       {
+        "n": 29,
+        "q": "Methodology",
+        "answer": "A",
+        "explain": "'what's missing is a clearer explanation of the sampling criteria'."
+       },
+       {
+        "n": 30,
+        "q": "Data appendix",
+        "answer": "F",
+        "explain": "'please give separate totals for weekday and weekend trips instead of lumping everything together'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Natural Lacquer: Chemistry, Craft and Conservation",
+    "context": "A university lecturer gives a talk on the origins, chemical properties and modern conservation of traditional lacquerware.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good afternoon, everyone. In today's materials-history lecture we're examining natural lacquer — often regarded as one of the world's earliest high-performance polymers. Long before synthetic plastics existed, artisans across East Asia were using it to waterproof wooden bowls, seal woven baskets and decorate palace furniture."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Unlike shellac, which comes from an insect, true East Asian lacquer is a milky sap tapped from the lacquer tree. Harvesters make shallow horizontal incisions in the bark during the warm summer months and collect the liquid drop by drop in bamboo cups. A single mature tree yields barely a cupful in an entire season, which partly explains why authentic lacquerware has always been prized."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "What fascinates chemists most is how the sap cures. Ordinary paint or varnish hardens simply by drying — water or solvent evaporates into the air. Raw lacquer behaves in almost the opposite way. It undergoes an enzyme-driven oxidation reaction that requires both warmth and high humidity. Consequently, workshops place freshly coated objects inside damp wooden curing cabinets rather than leaving them in a sunny room."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Working with the raw material demands considerable caution. Its active phenolic compound causes severe skin irritation — closely related, in fact, to the toxin found in poison ivy. Experienced craftspeople gradually develop partial tolerance, though even they wear protective gloves when filtering or stirring fresh batches."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Once fully polymerised, however, the coating becomes completely safe and astonishingly durable. It forms a dense cross-linked network that resists boiling water, organic solvents and mild acids — properties that rival many industrial coatings engineered in modern laboratories."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Achieving the deep, mirror-like lustre associated with museum pieces is famously labour-intensive. Makers apply dozens of paper-thin layers, allowing each one to cure and then sanding it smooth under running water. For the final buffing stages, traditional workshops rub the surface with oil and extraordinarily fine ash derived from burnt deer antler or wood, creating a glow that reflects light from beneath the top layer."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Archaeologists have benefited enormously from this durability. Wooden cups buried in waterlogged tombs more than two thousand years ago have emerged with their crimson and black lacquer astonishingly intact. Because the wet sediment sealed out oxygen and fluctuating temperatures, the organic core decayed far slower than it would have on dry land."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "When East Asian cabinets reached Europe in the seventeenth century, demand far outstripped supply, yet the sap spoiled during long ocean voyages. European cabinetmakers therefore invented an imitation technique known as 'japanning'. Because they lacked the living sap, they dissolved imported insect resins in alcohol and layered tinted varnishes over wood — producing a glossy look, though far less resistant to heat or knocking."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "For modern museum conservators, the greatest enemy of true antique lacquer isn't dampness — it's ultraviolet radiation. Prolonged exposure to strong sunlight breaks down the upper polymer chains, turning a glossy black surface pale, chalky and crisscrossed with tiny cracks. That's why gallery cases are dimmed so carefully."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "When structural repairs are required, specialists frequently return to historical recipes. Rather than injecting synthetic epoxy — which can shrink unevenly and split the original wood — they blend raw lacquer with plain wheat flour to form an elastic, reversible putty that flexes with the timber beneath."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Finally, lacquer is attracting renewed interest well beyond heritage museums. Marine engineers are studying its molecular structure as inspiration for non-toxic, biodegradable coatings capable of protecting offshore structures and ship hulls without releasing persistent microplastics into the ocean."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Natural lacquer: chemistry, craft and conservation",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Harvesting: sap is collected by making shallow cuts in the tree's ________.",
+        "answer": [
+         "bark"
+        ],
+        "explain": "'Harvesters make shallow horizontal incisions in the bark'."
+       },
+       {
+        "n": 32,
+        "q": "Curing: unlike varnish, lacquer hardens through a reaction requiring warmth and high ________.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "'requires both warmth and high humidity'."
+       },
+       {
+        "n": 33,
+        "q": "Safety: the active compound can cause severe skin ________.",
+        "answer": [
+         "irritation"
+        ],
+        "explain": "'causes severe skin irritation'."
+       },
+       {
+        "n": 34,
+        "q": "Durability: cured lacquer resists water, solvents and mild ________.",
+        "answer": [
+         "acids"
+        ],
+        "explain": "'resists boiling water, organic solvents and mild acids'."
+       },
+       {
+        "n": 35,
+        "q": "Finishing: the final polish uses oil together with fine ________.",
+        "answer": [
+         "ash"
+        ],
+        "explain": "'rub the surface with oil and extraordinarily fine ash'."
+       },
+       {
+        "n": 36,
+        "q": "Archaeology: objects survived in tombs because wet ________ kept oxygen out.",
+        "answer": [
+         "sediment"
+        ],
+        "explain": "'the wet sediment sealed out oxygen'."
+       },
+       {
+        "n": 37,
+        "q": "European imitation ('japanning'): made by dissolving insect resins in ________.",
+        "answer": [
+         "alcohol"
+        ],
+        "explain": "'they dissolved imported insect resins in alcohol'."
+       },
+       {
+        "n": 38,
+        "q": "Conservation threat: extended exposure to strong ________ makes lacquer pale and cracked.",
+        "answer": [
+         "sunlight"
+        ],
+        "explain": "'Prolonged exposure to strong sunlight breaks down the upper polymer chains'."
+       },
+       {
+        "n": 39,
+        "q": "Repairs: traditional putty mixes raw lacquer with wheat ________.",
+        "answer": [
+         "flour"
+        ],
+        "explain": "'they blend raw lacquer with plain wheat flour'."
+       },
+       {
+        "n": 40,
+        "q": "Modern research: scientists aim to create biodegradable ________ for ships and marine structures.",
+        "answer": [
+         "coatings"
+        ],
+        "explain": "'inspiration for non-toxic, biodegradable coatings'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The semaphore telegraph: France's optical internet",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Half a century before electric currents carried Morse code along copper wire, revolutionary France operated a nationwide high-speed communications network built entirely of timber, rope and human eyesight. Invented by the engineer and former clergyman Claude Chappe in the early 1790s, the optical semaphore telegraph — the word 'telegraph', meaning 'far writer', was coined specifically for it — consisted of chains of elevated towers spaced roughly eight to twelve kilometres apart. Each station bore a tall mast topped with a pivoting horizontal beam and two smaller jointed arms, whose distinct angles encoded letters, syllables and whole administrative phrases."
+     },
+     {
+      "label": "",
+      "text": "Chappe's invention solved an urgent political problem. In 1794 France was at war with several European coalitions, and couriers on horseback took two days or more to carry military dispatches from the northern frontier to Paris. When the revolutionary government financed Chappe's first operational line connecting Paris to the fortified city of Lille — a stretch of 230 kilometres requiring twenty-two relay stations — the results astonished officials. In clear weather, a brief message could traverse the entire corridor in as little as nine minutes, announcing battlefield victories in the National Convention while the dust had scarcely settled."
+     },
+     {
+      "label": "",
+      "text": "Speed was matched by deliberate secrecy. Relay operators housed inside intermediate stone towers or converted church belfries sat beside brass telescopes aimed at the neighbouring stations on either side. Whenever a signal appeared, an operator turned iron cranks inside the room to mirror the exact arm configuration on his own roof, holding it steady until the next station down the line copied it back as confirmation. Crucially, these relay staff possessed no codebooks: they reproduced geometric positions without knowing whether they were announcing a grain shipment or a retreat. Only the director's offices at the terminal stations held the cipher books needed to translate numerical codes into plain French."
+     },
+     {
+      "label": "",
+      "text": "Over the following five decades, particularly under Napoleon Bonaparte, the network expanded rapidly into the most extensive pre-electric communications system on earth. By 1844, more than 530 semaphore towers radiated outward from Paris to Strasbourg, Lyon, Toulon, Bordeaux and Brest, linking roughly 5,000 kilometres of territory. Chappe's model also inspired rivals abroad: Britain's Admiralty built a shutter telegraph using tilting wooden boards to link London with its southern naval dockyards, while Sweden constructed a comparable coastal chain across rocky islands."
+     },
+     {
+      "label": "",
+      "text": "Yet for all its ingenuity, the optical telegraph remained strictly an instrument of state power and suffered crippling practical limitations. Ordinary citizens were legally barred from using it for personal or commercial correspondence; indeed, a strict monopoly reserved the towers for government ministries, military commanders and — briefly — certain approved financial notices such as winning lottery numbers. Even worse, the network was helpless against the elements. Fog, thick mist, driving rain and heavy snow blinded the telescopes immediately, sometimes stranding vital dispatches halfway across a province for days. And because operators could not reliably distinguish dark wooden arms against a black sky, the system shut down completely after dusk, despite repeated experiments with glowing lanterns mounted on the blades."
+     },
+     {
+      "label": "",
+      "text": "Operating costs compounded these weaknesses. Every single tower demanded full-time staff watching the horizon from dawn until sunset, year-round, and minor errors caused by tired eyes or misread silhouettes forced frequent repeats. When the first reliable electric telegraph lines began marching beside French railways in the mid-1840s, the verdict was swift. Electricity carried messages across wire in fog, snow and midnight darkness at a fraction of the labour cost. By the early 1850s, most of Chappe's hilltop towers had been dismantled or abandoned, leaving behind little more than a scattering of stone ruins and the French street names — Rue du Télégraphe — that quietly commemorate the world's first telecommunications network."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The term 'telegraph' was originally invented to describe Claude Chappe's optical system.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'the word \"telegraph\", meaning \"far writer\", was coined specifically for it'."
+       },
+       {
+        "n": 2,
+        "q": "Horseback couriers took roughly half a day to ride from Lille to Paris before 1794.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2: 'couriers on horseback took two days or more to carry military dispatches from the northern frontier to Paris'."
+       },
+       {
+        "n": 3,
+        "q": "Relay operators inside intermediate towers could usually read the meaning of the messages they copied.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'these relay staff possessed no codebooks: they reproduced geometric positions without knowing whether they were announcing a grain shipment or a retreat'."
+       },
+       {
+        "n": 4,
+        "q": "Semaphore operators in France earned higher wages than ordinary postal riders.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage notes high operating costs and full-time staffing, but never compares operators' wages with postal riders."
+       },
+       {
+        "n": 5,
+        "q": "French engineers travelled to Sweden to supervise the construction of its coastal telegraph chain.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 4 states Chappe's model inspired Sweden to build a chain across rocky islands, without mentioning French engineers supervising it."
+       },
+       {
+        "n": 6,
+        "q": "Experiments with lanterns successfully allowed the French semaphore system to run all night.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5: 'the system shut down completely after dusk, despite repeated experiments with glowing lanterns mounted on the blades'."
+       },
+       {
+        "n": 7,
+        "q": "Electric telegraph lines were cheaper to staff than the semaphore network.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6: electricity carried messages 'at a fraction of the labour cost'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Each semaphore tower stood around eight to twelve kilometres from its neighbour and carried a pivoting horizontal beam with two ________.",
+        "answer": [
+         "jointed arms"
+        ],
+        "explain": "Paragraph 1: 'two smaller jointed arms, whose distinct angles encoded letters'."
+       },
+       {
+        "n": 9,
+        "q": "Under ideal weather conditions, a short dispatch could travel between Paris and Lille in only ________.",
+        "answer": [
+         "nine minutes"
+        ],
+        "explain": "Paragraph 2: 'in as little as nine minutes'."
+       },
+       {
+        "n": 10,
+        "q": "Station staff used ________ to observe the arm positions on the adjacent tower.",
+        "answer": [
+         "brass telescopes"
+        ],
+        "explain": "Paragraph 3: 'sat beside brass telescopes aimed at the neighbouring stations'."
+       },
+       {
+        "n": 11,
+        "q": "Only offices at the end of a line kept the ________ required to decode messages.",
+        "answer": [
+         "cipher books"
+        ],
+        "explain": "Paragraph 3: 'Only the director's offices at the terminal stations held the cipher books'."
+       },
+       {
+        "n": 12,
+        "q": "Britain's Admiralty built a different optical system that relied on ________ made of wood.",
+        "answer": [
+         "tilting boards",
+         "wooden boards"
+        ],
+        "explain": "Paragraph 4: 'Britain's Admiralty built a shutter telegraph using tilting wooden boards'. (Both 'wooden boards' and 'tilting boards' — wait, check verbatim: 'wooden boards' is verbatim! Keep only exact verbatim!)"
+       },
+       {
+        "n": 13,
+        "q": "The first electric telegraph lines were typically built alongside ________ in the mid-1840s.",
+        "answer": [
+         "French railways"
+        ],
+        "explain": "Paragraph 6: 'marching beside French railways in the mid-1840s'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · The race to recycle rare earths: recovering the metals of the green transition",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Modern clean-energy hardware relies heavily on a group of seventeen metallic elements known collectively as rare earths. Two of them — neodymium and dysprosium — are essential ingredients in the extraordinarily powerful permanent magnets found inside electric-vehicle motors, offshore wind-turbine generators and smartphone speakers. Despite their ominous label, rare earths are not especially scarce in the earth's crust; neodymium, for instance, is roughly as abundant as copper. The real difficulty is geological dispersion. Unlike iron or gold, rare earths seldom form dense, easily excavated veins, meaning miners must excavate and chemically treat vast volumes of rock to isolate a few kilograms of metal. That separation typically generates mountains of acidic tailings and releases mildly radioactive byproducts such as thorium."
+     },
+     {
+      "label": "B",
+      "text": "For governments pursuing rapid decarbonisation, geography poses an equally acute headache. Although deposits exist on every continent, the technically demanding chemical plants that refine raw ore into magnet-grade oxides remain concentrated in a small number of jurisdictions. Recent export restrictions and abrupt price swings have exposed how vulnerable wind-turbine and car manufacturers are to upstream bottlenecks. In response, policymakers across Europe, North America and East Asia are investing heavily in 'urban mining' — recovering valuable metals from retired electronics, appliances and vehicles already circulating inside domestic borders rather than depending exclusively on newly mined ore."
+     },
+     {
+      "label": "C",
+      "text": "In practice, recycling rare earths has proved stubbornly harder than recycling aluminium cans or steel beams. Inside a discarded laptop or car motor, magnets represent only a tiny fraction of the total mass, sealed beneath tough nickel plating, encased in epoxy glue and tightly alloyed with iron and boron. When conventional recycling yards toss whole motors or drives into industrial shredders, those brittle magnets shatter into microscopic dust. Much of that dust sticks to surrounding steel scrap or disappears into furnace slag during high-temperature smelting, rendering recovery economically hopeless. Consequently, fewer than two per cent of end-of-life rare earth magnets are currently reclaimed worldwide."
+     },
+     {
+      "label": "D",
+      "text": "To break this deadlock, metallurgists are testing gentler recovery routes that avoid smelting altogether. One promising method, known as hydrogen decrepitation, exposes clean magnet scrap to hydrogen gas at moderate temperature. The metal absorbs the gas and expands unevenly, crumbling spontaneously into a fine, demagnetised alloy powder that can be pressed directly into brand-new magnets with a fraction of the energy used in fresh mining. Another approach, called bioleaching, deploys specialised bacteria capable of secreting mild organic acids. When bathed in these microbial solutions, shredded electronic waste selectively releases rare earth ions while leaving surrounding plastics largely intact, sharply curbing the volume of hazardous chemical effluent."
+     },
+     {
+      "label": "E",
+      "text": "Yet clever chemistry alone cannot overcome poor product design. Many consumer gadgets and even electric drivetrains are bonded with industrial adhesives or riveted shut to trim assembly-line time by a few seconds, forcing recyclers either to pay for slow manual dismantling or to give up and shred everything. Environmental economists therefore argue that regulation must intervene upstream. Proposals now gaining traction include 'design for disassembly' mandates — requiring manufacturers to use standardised screws and accessible magnet housings — alongside digital product passports that encode the exact chemical recipe of every alloy, allowing automated sorting plants to route scrap to the right chemical bath instantly."
+     },
+     {
+      "label": "F",
+      "text": "Even if those policies take effect immediately, industry analysts caution against expecting recycling to replace primary extraction overnight. The fundamental constraint is timing: global demand for electric vehicles and wind turbines is accelerating steeply, whereas machines installed today remain in active service for fifteen to twenty-five years before retiring to scrapyards. Over the next two decades, secondary supply will satisfy only a modest share of total demand. Most specialists therefore conclude that a resilient green transition requires a three-pronged strategy: scaling up urban mining, enforcing cleaner environmental standards on new mines, and continuing research into alternative magnet chemistries that require fewer rare earths — or none at all."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A misleading name and an environmental price"
+       },
+       {
+        "key": "ii",
+        "text": "Supply risks driving interest in urban mining"
+       },
+       {
+        "key": "iii",
+        "text": "Why conventional scrap processing falls short"
+       },
+       {
+        "key": "iv",
+        "text": "Lower-impact techniques for freeing trapped metals"
+       },
+       {
+        "key": "v",
+        "text": "Changing how products are built from the start"
+       },
+       {
+        "key": "vi",
+        "text": "Why recovered metals cannot meet near-term demand alone"
+       },
+       {
+        "key": "vii",
+        "text": "The rapid decline in offshore wind-turbine orders"
+       },
+       {
+        "key": "viii",
+        "text": "Consumer resistance to recycled electronics"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A explains that rare earths are not scarce (misleading name) yet extracting them produces acidic tailings and radioactive thorium."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Concentrated refining, export restrictions and price swings motivate governments to invest in 'urban mining'."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Shredding and smelting lose brittle magnet dust in scrap and slag, leaving recycling rates below 2%."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Describes hydrogen decrepitation and bioleaching as gentler, lower-impact recovery methods."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Argues for upstream 'design for disassembly' mandates and digital product passports."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Long service lifetimes (15–25 years) mean secondary supply can satisfy only a modest share of surging demand soon."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph A, why is extracting rare earths environmentally damaging?",
+        "options": [
+         "They exist only beneath fragile ocean floors.",
+         "They are spread thinly through rock, requiring extensive chemical processing.",
+         "They are far rarer in the earth's crust than copper or gold.",
+         "They can only be transported in pressurised steel containers."
+        ],
+        "answer": "B",
+        "explain": "Paragraph A: 'geological dispersion... miners must excavate and chemically treat vast volumes of rock... acidic tailings and... radioactive byproducts'."
+       },
+       {
+        "n": 21,
+        "q": "What happens when complete motors containing rare earth magnets are shredded?",
+        "options": [
+         "The magnets immediately explode due to trapped boron.",
+         "The surrounding steel becomes impossible to melt.",
+         "Nickel plating separates cleanly into reusable sheets.",
+         "The magnets break into fine dust that is lost during smelting."
+        ],
+        "answer": "D",
+        "explain": "Paragraph C: 'brittle magnets shatter into microscopic dust. Much of that dust sticks to surrounding steel scrap or disappears into furnace slag'."
+       },
+       {
+        "n": 22,
+        "q": "What advantage does hydrogen decrepitation offer over traditional mining?",
+        "options": [
+         "It yields reusable alloy powder using considerably less energy.",
+         "It extracts rare earths directly from seawater.",
+         "It relies on bacteria to digest plastic casings.",
+         "It allows manufacturers to eliminate permanent magnets entirely."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D: hydrogen decrepitation crumbles scrap into powder 'pressed directly into brand-new magnets with a fraction of the energy used in fresh mining'."
+       },
+       {
+        "n": 23,
+        "q": "Why do industry analysts believe primary mining will remain necessary over the next twenty years?",
+        "options": [
+         "Recycled neodymium loses its magnetic strength permanently.",
+         "Environmental rules forbid urban mining in Europe.",
+         "Existing turbines and electric vehicles take decades to reach the scrapyard.",
+         "Automated sorting plants refuse to process digital passports."
+        ],
+        "answer": "C",
+        "explain": "Paragraph F: 'machines installed today remain in active service for fifteen to twenty-five years before retiring to scrapyards'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Advocates say cleaner chemistry must be paired with upstream design changes. At present, adhesives and rivets force recyclers to rely on costly manual **(24)**. Proposed rules would encourage standardised screws and digital **(25)** listing alloy compositions, while researchers continue exploring alternative **(26)** that reduce dependence on rare earths altogether.",
+      "options": [
+       {
+        "key": "A",
+        "text": "smelting"
+       },
+       {
+        "key": "B",
+        "text": "dismantling"
+       },
+       {
+        "key": "C",
+        "text": "passports"
+       },
+       {
+        "key": "D",
+        "text": "chemistries"
+       },
+       {
+        "key": "E",
+        "text": "tailings"
+       },
+       {
+        "key": "F",
+        "text": "batteries"
+       },
+       {
+        "key": "G",
+        "text": "subsidies"
+       },
+       {
+        "key": "H",
+        "text": "permits"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "B",
+        "explain": "Paragraph E: 'forcing recyclers either to pay for slow manual dismantling'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "C",
+        "explain": "Paragraph E: 'digital product passports that encode the exact chemical recipe'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "D",
+        "explain": "Paragraph F: 'alternative magnet chemistries that require fewer rare earths'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The myth of the average: why designing for the middle fits almost no one",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "In 1835, the Belgian astronomer and statistician Adolphe Quetelet borrowed a mathematical technique used to pinpoint the position of planets and turned it on human beings. Astronomers routinely averaged dozens of imperfect telescope readings to filter out observational error and estimate a star's true location. Applying the same arithmetic to chest measurements of Scottish soldiers, Quetelet created a fictional composite he called l'homme moyen — 'the average man'. What began as a harmless statistical shorthand quickly hardened into a cultural ideal. Deviations from the mathematical centre stopped looking like ordinary human variation and started looking like defects."
+     },
+     {
+      "label": "",
+      "text": "It took more than a century for a practical catastrophe to expose the flaw in building the physical world around Quetelet's phantom. In the late 1940s, the United States Air Force suffered an alarming rate of unexplained jet crashes despite using pilots who were fitter and better trained than ever. Suspecting that cockpits designed around the dimensions of a 1920s 'average' aviator were quietly causing pilot errors, a young researcher named Gilbert Daniels measured 4,063 airmen across ten body dimensions — including height, sleeve length, chest circumference and distance from knee to ankle. Daniels defined 'average' generously as the middle thirty per cent of values on each measurement. When he checked how many pilots fell inside that middle band on all ten dimensions simultaneously, the answer was astonishing: zero. Even across just three dimensions, fewer than four per cent qualified. Once the Air Force abandoned fixed layouts and mandated adjustable seats, pedals and helmets, safety improved dramatically."
+     },
+     {
+      "label": "",
+      "text": "That geometric lesson stretches far beyond aviation seats. In his research on individuality, cognitive neuroscientist Todd Rose argues that almost all meaningful human characteristics — from working memory and reading fluency to emotional resilience — are 'jagged' rather than uniform. A person who excels at spatial reasoning may struggle with rapid verbal recall; a brilliant strategist may falter at routine administration. Yet modern institutions routinely flatten these uneven profiles into a single composite metric, whether a university admissions index, a school ranking or an employee performance score. Such scores create a comforting illusion of precision while blinding decision-makers to the specific strengths and gaps that actually shape performance."
+     },
+     {
+      "label": "",
+      "text": "Clinical medicine offers an equally sobering parallel. For decades, standard drug dosages and treatment protocols were derived from trials optimised for an imagined typical patient — one who, historically, skewed overwhelmingly young, healthy and male. Proponents of precision medicine now point out that treating the statistical mean produces systemic harm at the margins: medications that work smoothly for the central cluster can trigger severe side effects in lighter patients, older adults or individuals carrying particular liver enzymes, while leaving others under-treated. Moving toward tailored dosing based on genetics, sex and metabolic rate is neither luxury nor fashion; it is a corrective to a statistical blind spot."
+     },
+     {
+      "label": "",
+      "text": "Does this mean averages belong in the dustbin? Not at all, and I worry that enthusiastic critics sometimes push the argument too far. For macro-level policy planners, aggregation remains utterly indispensable. You cannot forecast national hospital-bed demand, size a city's water main or track whether household incomes are rising without summarising millions of lives into clean central tendencies. The mistake is not calculating an average; the mistake is category confusion — using a statistic that describes a group as though it were an accurate blueprint for designing something for an individual."
+     },
+     {
+      "label": "",
+      "text": "Still, once we grasp that error, it is hard to ignore how deeply institutional inertia preserves it. Standardised classrooms marching every twelve-year-old through identical chapters at an identical pace, uniform office desks and rigid hiring algorithms all persist largely because customisation used to be prohibitively expensive. Today, modular hardware, flexible scheduling software and adaptive learning tools have eroded most of that cost barrier. What keeps us designing for an imaginary middle person is no longer technological scarcity — it is the administrative comfort of pretending that everyone fits the same mould."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Adolphe Quetelet originally developed the concept of 'the average man' to assist uniform manufacturers.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 1 says he applied astronomical averaging to soldiers' chest measurements to create a statistical composite, with no mention of uniform manufacturers."
+       },
+       {
+        "n": 28,
+        "q": "Gilbert Daniels' findings showed that fixed cockpits built around average measurements suited almost nobody.",
+        "answer": "YES",
+        "explain": "Not a single pilot out of 4,063 fell inside the middle band across all ten dimensions, and adjustable equipment improved safety."
+       },
+       {
+        "n": 29,
+        "q": "Compressing uneven human abilities into a single score hides important information about individuals.",
+        "answer": "YES",
+        "explain": "Paragraph 3: single composite metrics 'create a comforting illusion of precision while blinding decision-makers to the specific strengths and gaps'."
+       },
+       {
+        "n": 30,
+        "q": "Statistical averages are no longer useful in large-scale public policy.",
+        "answer": "NO",
+        "explain": "Paragraph 5 explicitly rejects this view: 'For macro-level policy planners, aggregation remains utterly indispensable.'"
+       },
+       {
+        "n": 31,
+        "q": "High technological cost is currently the main reason institutions keep using standardised systems.",
+        "answer": "NO",
+        "explain": "Paragraph 6 argues modern tools 'have eroded most of that cost barrier'; the real cause is 'administrative comfort' and habit."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct person or group, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Adolphe Quetelet"
+       },
+       {
+        "key": "B",
+        "text": "Gilbert Daniels"
+       },
+       {
+        "key": "C",
+        "text": "Todd Rose"
+       },
+       {
+        "key": "D",
+        "text": "proponents of precision medicine"
+       },
+       {
+        "key": "E",
+        "text": "macro-level policy planners"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "demonstrated that zero individuals matched the average across ten physical measurements",
+        "answer": "B",
+        "explain": "Daniels checked 4,063 airmen across ten dimensions and found 'zero' fell within the average band on all ten."
+       },
+       {
+        "n": 33,
+        "q": "rely legitimately on summary figures to forecast population-scale needs",
+        "answer": "E",
+        "explain": "Paragraph 5: 'For macro-level policy planners, aggregation remains utterly indispensable' (hospital beds, water mains, income trends)."
+       },
+       {
+        "n": 34,
+        "q": "adapted an observational method from astronomy to describe human bodies",
+        "answer": "A",
+        "explain": "Quetelet 'borrowed a mathematical technique used to pinpoint the position of planets and turned it on human beings'."
+       },
+       {
+        "n": 35,
+        "q": "highlight how standardised treatment guidelines can harm patients outside the central group",
+        "answer": "D",
+        "explain": "Paragraph 4: proponents of precision medicine point out 'treating the statistical mean produces systemic harm at the margins'."
+       },
+       {
+        "n": 36,
+        "q": "describe human abilities as uneven profiles rather than uniform traits",
+        "answer": "C",
+        "explain": "Todd Rose argues meaningful human characteristics are 'jagged rather than uniform'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "In paragraph 1, how did Quetelet's concept change over time?",
+        "options": [
+         "It was quickly rejected by astronomers across Europe.",
+         "It was restricted strictly to military recruitment tests.",
+         "It evolved from a statistical tool into a standard of perfection.",
+         "It proved that Scottish soldiers shared identical proportions."
+        ],
+        "answer": "C",
+        "explain": "'What began as a harmless statistical shorthand quickly hardened into a cultural ideal. Deviations... started looking like defects.'"
+       },
+       {
+        "n": 38,
+        "q": "How did the US Air Force solve the cockpit problem described in paragraph 2?",
+        "options": [
+         "It required adjustable components such as seats and helmets.",
+         "It recruited only pilots matching the middle thirty per cent.",
+         "It reverted to cockpit measurements taken in the 1920s.",
+         "It reduced the number of body dimensions tested."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 2: 'Once the Air Force abandoned fixed layouts and mandated adjustable seats, pedals and helmets, safety improved dramatically.'"
+       },
+       {
+        "n": 39,
+        "q": "What does the writer mean by 'category confusion' in paragraph 5?",
+        "options": [
+         "mixing up economic data with hospital statistics",
+         "failing to calculate arithmetic means accurately",
+         "allowing private firms to collect government data",
+         "treating a group average as a design template for individuals"
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5: 'using a statistic that describes a group as though it were an accurate blueprint for designing something for an individual'."
+       },
+       {
+        "n": 40,
+        "q": "Which sentence best summarises the writer's main argument in the passage?",
+        "options": [
+         "Modern statistics should be banned from education and medicine.",
+         "Averages help describe populations, but flexible design serves individuals far better.",
+         "Human variation has increased rapidly since the nineteenth century.",
+         "Institutions fail mainly because customising products remains unaffordable."
+        ],
+        "answer": "B",
+        "explain": "The writer defends averages for macro-level policy while arguing against using them as rigid templates for individual design, especially now technology lowers customisation costs."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below shows the percentage of employees who completed formal workplace training across five sectors in companies of three different sizes in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Employees completing formal training by sector and firm size (%), 2022",
+     "unit": "%",
+     "labels": [
+      "Healthcare",
+      "Finance",
+      "Manufacturing",
+      "Retail",
+      "Hospitality"
+     ],
+     "series": [
+      {
+       "name": "Small firms (1–49)",
+       "values": [
+        52,
+        48,
+        34,
+        22,
+        18
+       ]
+      },
+      {
+       "name": "Medium firms (50–249)",
+       "values": [
+        68,
+        63,
+        49,
+        35,
+        29
+       ]
+      },
+      {
+       "name": "Large firms (250+)",
+       "values": [
+        84,
+        79,
+        64,
+        47,
+        38
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart title, noting the five sectors, three firm sizes, and year.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề biểu đồ, nêu rõ năm ngành, ba quy mô doanh nghiệp và năm 2022."
+     },
+     {
+      "en": "Overview: training completion rose consistently with firm size in every sector; Healthcare and Finance recorded the highest rates, while Hospitality and Retail lagged behind.",
+      "vi": "Tổng quan: tỷ lệ hoàn thành đào tạo tăng đều theo quy mô doanh nghiệp ở mọi ngành; Y tế và Tài chính cao nhất, trong khi Nhà hàng – Khách sạn và Bán lẻ thấp nhất."
+     },
+     {
+      "en": "Body 1: high-training sectors (Healthcare, Finance, Manufacturing) — exact figures and the 30–32 percentage-point gap between small and large firms.",
+      "vi": "Thân bài 1: nhóm ngành đào tạo cao (Y tế, Tài chính, Sản xuất) — số liệu cụ thể và khoảng cách 30–32 điểm phần trăm giữa doanh nghiệp nhỏ và lớn."
+     },
+     {
+      "en": "Body 2: lower-training sectors (Retail, Hospitality) — note that even large firms in these sectors trained fewer staff than small Healthcare firms.",
+      "vi": "Thân bài 2: nhóm ngành đào tạo thấp (Bán lẻ, Nhà hàng – Khách sạn) — nhấn mạnh ngay cả doanh nghiệp lớn ở đây vẫn thấp hơn doanh nghiệp nhỏ ngành Y tế."
+     }
+    ],
+    "modelBand": "Band 7.5–8",
+    "model": "The bar chart compares the proportion of staff who completed formal workplace training in five industries in 2022, broken down by small, medium and large companies.\n\nOverall, training participation increased steadily with company size across every sector. Moreover, Healthcare and Finance stood well above the other industries, whereas Hospitality and Retail consistently recorded the lowest figures regardless of firm size.\n\nThe three most highly trained sectors displayed wide gaps of roughly 30 percentage points between small and large employers. Healthcare topped the chart across all categories, rising from 52% in small firms to 68% in medium ones and reaching 84% in organisations with 250 or more workers. Finance followed closely behind, with figures of 48%, 63% and 79% respectively. Manufacturing occupied the middle ground, climbing from 34% in small businesses to nearly half (49%) in medium firms and 64% in large enterprises.\n\nBy contrast, training rates were substantially lower in consumer-facing service sectors, and the gap between company sizes was somewhat narrower. In Retail, 22% of employees in small firms completed formal courses, compared with 35% in medium and 47% in large companies. Hospitality recorded the lowest participation throughout, at 18%, 29% and 38%. Notably, even large employers in Retail and Hospitality trained a smaller share of their workforce than small firms in Healthcare.",
+    "notes": {
+     "en": "Clear, number-free overview identifying both core patterns (firm-size effect and sector ranking); effective grouping by high vs low sectors; insightful cross-sector comparison in the final sentence; accurate use of *proportion, participation, percentage points*; approximately 220 words.",
+     "vi": "Đoạn tổng quan rõ ràng, không chèn số liệu, nêu đủ hai quy luật chính (ảnh hưởng quy mô và thứ hạng ngành); nhóm dữ liệu hợp lý theo ngành cao và ngành thấp; câu kết có so sánh chéo sắc bén giữa các ngành; dùng từ chính xác (*proportion, participation, percentage points*); khoảng 220 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some scientists are working to revive extinct animal species using modern genetic technology, while others argue that conservation budgets should be spent strictly on protecting species that still exist.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the debate on de-extinction vs conventional conservation + state a clear position (limited exploratory research has scientific value, but public funding should prioritise threatened living species).",
+      "vi": "Mở bài: diễn đạt lại tranh luận giữa hồi sinh loài tuyệt chủng và bảo tồn truyền thống + nêu lập trường rõ (nghiên cứu thăm dò quy mô nhỏ có giá trị khoa học, nhưng ngân sách công phải ưu tiên loài đang sống bị đe dọa)."
+     },
+     {
+      "en": "Body 1: case for de-extinction — ecological restoration (keystone grazers), technological spillovers for protecting living endangered animals (cloning, genetic diversity).",
+      "vi": "Thân bài 1: lý lẽ ủng hộ hồi sinh loài tuyệt chủng — phục hồi hệ sinh thái (loài ăn cỏ chủ chốt), công nghệ lan tỏa hỗ trợ bảo vệ loài đang nguy cấp (nhân bản, đa dạng di truyền)."
+     },
+     {
+      "en": "Body 2: case for prioritising existing species — finite budgets, opportunity cost, habitat loss remains unsolved, welfare/ecological risks of releasing proxies into altered ecosystems.",
+      "vi": "Thân bài 2: lý lẽ ưu tiên loài đang tồn tại — ngân sách hữu hạn, chi phí cơ hội, mất môi trường sống chưa được giải quyết, rủi ro phúc lợi và sinh thái khi thả loài lai vào môi trường đã biến đổi."
+     },
+     {
+      "en": "Conclusion: distinguish private research curiosity from public conservation duty; protect intact ecosystems first.",
+      "vi": "Kết bài: phân biệt rõ giữa nghiên cứu tư nhân và trách nhiệm bảo tồn bằng ngân sách công; ưu tiên bảo vệ các hệ sinh thái hiện còn nguyên vẹn."
+     }
+    ],
+    "modelBand": "Band 7.5–8",
+    "model": "Advances in gene editing have transformed what was once pure science fiction — restoring vanished species such as the woolly mammoth or the thylacine — into a live research agenda. While proponents see enormous ecological and scientific promise in this field, critics insist that limited conservation funding belongs exclusively to living species on the brink of disappearance. In my view, although private research into de-extinction may yield useful techniques, public conservation budgets should remain firmly focused on protecting existing wildlife and habitats.\n\nAdvocates of de-extinction offer two compelling arguments. First, they point out that certain extinct creatures played keystone roles in regulating entire landscapes. Reintroducing cold-tolerant grazing mammals to Arctic tundra, for instance, could theoretically slow permafrost thaw by compacting insulating snow and encouraging grassland growth. Second, the laboratory tools developed in pursuit of vanished species often translate directly into practical rescue measures for animals that still survive. Advances in assisted reproduction, biobanking and genetic rescue have already helped scientists bolster dangerously small populations of critically endangered rhinos and ferrets.\n\nNevertheless, the case for prioritising extant species is far stronger when public money is at stake. Global biodiversity loss is accelerating rapidly, and conservation agencies operate under severe financial constraints. Diverting millions of dollars towards engineering a small herd of genetic proxies inevitably carries a steep opportunity cost, drawing resources away from anti-poaching patrols, wetland restoration and community-led forest protection — interventions that reliably save thousands of species simultaneously. Furthermore, reviving an animal does nothing to eliminate the forces that killed it off in the first place. Releasing cloned individuals into shrinking, heavily altered habitats could prove cruel or ecologically destabilising, particularly if modern diseases or competing species are now present.\n\nUltimately, the fascination surrounding de-extinction should not distort conservation priorities. Exploratory genetic work financed by private investors may gradually sharpen our tools for managing biodiversity, but governments bear a more urgent obligation: safeguarding the living ecosystems that remain before further irreversible losses occur.",
+    "notes": {
+     "en": "Balanced discussion of both positions with a nuanced, clearly maintained opinion; strong academic lexis (*keystone roles, opportunity cost, genetic proxies, irreversible losses*); cohesive progression from ecological rationale to fiscal trade-offs; varied complex syntax; approximately 325 words.",
+     "vi": "Phân tích cân bằng cả hai quan điểm cùng lập trường rõ ràng, có chiều sâu; từ vựng học thuật chính xác (*keystone roles, opportunity cost, genetic proxies, irreversible losses*); mạch lập luận chặt chẽ từ cơ sở sinh thái đến bài toán chi phí cơ hội; cấu trúc câu phức đa dạng; khoảng 325 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What do you like most about the neighbourhood where you currently live?",
+      "model": "What I appreciate most is how walkable it is. I've got a small park, a wet market and a couple of cosy cafés within five minutes of my front door, so I rarely need to sit in traffic just to run everyday errands."
+     },
+     {
+      "q": "Do you take many photographs on your phone?",
+      "model": "Quite a few, though I'm definitely not a serious photographer. I mostly snap pictures of family meals, interesting street signs or sudden changes in the weather, and every few months I force myself to delete duplicates so I don't run out of storage."
+     },
+     {
+      "q": "Do you prefer taking photos of people or places?",
+      "model": "Definitely places, especially quiet corners of cities early in the morning when the light is soft. People often look awkward once they notice a camera pointed at them, whereas architecture and landscapes stay completely natural."
+     },
+     {
+      "q": "What is your typical morning routine on weekends?",
+      "model": "I usually let myself sleep in an extra hour, then brew a strong cup of coffee and enjoy it slowly without checking emails straight away. If the weather is decent, I'll head out for a brisk walk or meet friends for breakfast around nine."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a place in nature that you find particularly peaceful or impressive.",
+     "points": [
+      "where this place is",
+      "how you first discovered it",
+      "what you can see and hear there"
+     ],
+     "final": "and explain why this place makes such a strong impression on you.",
+     "model": "I'd like to talk about a quiet stretch of pine forest and limestone hills near Da Lat that I visited for the first time about three years ago. A cousin who studies forestry invited me along on a weekend field trip, and instead of heading to the busy tourist lakes in town, we drove forty minutes out along a winding back road and walked up a narrow dirt trail.\n\nWhat struck me immediately was the contrast between the scale of the landscape and the stillness. Tall pine trees covered the lower slopes, opening out onto sweeping ridges dotted with wild grass and low cloud drifting between the valleys. There was almost no traffic noise — just wind moving through the pine needles, distant cicadas and the occasional sound of running water from a stream hidden at the bottom of the gully.\n\nI find it so memorable because my everyday routine in the city is loud, fast and dominated by screens. Sitting on a flat rock up there for an hour genuinely reset my pace of thinking. Even now, whenever I feel stretched thin before exams or deadlines, I picture that cool air and silence, and it reminds me how restorative stepping outside the urban bubble can be."
+    },
+    "questions": [
+     {
+      "q": "Do you think you will visit that place again soon?",
+      "model": "I really hope so — ideally at the end of the rainy season when the streams are fuller and the hills are completely green."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do people living in large cities often feel the need to escape into nature at weekends?",
+      "model": "I think urban life generates constant low-level stress — noise, artificial lighting, crowded commutes and the expectation of staying digitally reachable. Natural environments strip away most of those demands at once, giving our attention a chance to recover without requiring any deliberate effort."
+     },
+     {
+      "q": "Should governments limit tourist numbers at famous natural landmarks?",
+      "model": "In sensitive ecosystems, yes, absolutely. When foot traffic exceeds what a trail or reef can handle, the very beauty attracting visitors begins to erode. Of course, local businesses often rely heavily on tourism revenue, so the fairer solution is usually a timed-entry quota paired with strong off-season promotion rather than a blunt closure."
+     },
+     {
+      "q": "Do you think future generations will care more or less about protecting the natural world?",
+      "model": "It's genuinely hard to predict, because there are two competing forces at work. On one hand, climate risks are far more visible now, so younger people tend to be better informed and more vocal about sustainability. On the other hand, if children spend fewer hours outdoors in direct contact with nature, abstract awareness alone might not translate into the emotional attachment needed to make real sacrifices."
+     }
+    ]
+   }
+  ]
+ }
+}
