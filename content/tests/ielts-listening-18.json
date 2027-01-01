@@ -1,0 +1,825 @@
+{
+ "id": "ielts-listening-18",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 18",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Riverside Photography Course Enquiry",
+    "context": "A man phones an adult education centre to enrol on a weekend photography course.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Good afternoon, Riverside Adult Education Centre, Claire speaking. How can I help you?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Hi. I saw a leaflet about your weekend photography courses and I'd like to sign up for one."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Of course. Let me take your details first. Can I have your full name?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes, it's Ben Halstead. That's H, A, L, S, T, E, A, D."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Thank you, Ben. And what's your home address?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "28 Bramley Lane. That's B, R, A, M, L, E, Y."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Got it. We also ask for your occupation on the registration form, just to get a sense of who joins our classes."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Oh, sure. I used to teach biology at a secondary school, actually, but I retrained a couple of years ago and I work as a nurse now."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Lovely. Now, we run three weekend courses this term: portrait, street, and landscape photography. Do you know which one you'd like?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "I was tempted by portrait photography, because I'd like to take better pictures of my family."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I'm afraid the portrait course is completely full, though I can put you on the waiting list."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "No, I'd rather start this term. Street photography sounds fun, but I'm a bit shy taking photos of strangers in town, so I'll go for landscape photography."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Great choice — we still have two places left on that one. Our weekday evening version runs for four weeks, while the weekend course runs for six weeks."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Six weeks sounds ideal, especially since I'll have time to practise between sessions. How much is the fee?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "It's £95 if you're already a centre member, and for non-members like yourself it's £120. That includes all printed handouts and tea or coffee during breaks."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "That seems very reasonable. Do I need to buy any special equipment before we start?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "We lend out extra lenses if you want to try them, and we also provide spare batteries and memory cards for emergencies. All you need to bring yourself is a camera and a tripod."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "I've already got both of those, so that's fine. What about lunch?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Usually people use the little café across the road, but it's closed for repairs at the moment. You can bring your own sandwiches, or there's a lovely bakery just next door that sells hot pies and rolls."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Oh, great, I'll try that. And what time do we need to be there on Saturday?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "The building opens at 9.00, and the first session starts at 9.30. We finish at 3.30 each afternoon."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Perfect. And who is teaching the course?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Your tutor is Ms Garner. That's G, A, R, N, E, R. She's a local wildlife and countryside photographer — you'll really enjoy her sessions."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Sounds wonderful. Thanks so much for your help, Claire."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Riverside Adult Education Centre — Course registration",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Ben ________",
+        "answer": [
+         "Halstead"
+        ],
+        "explain": "Ben spells his surname out clearly: 'H, A, L, S, T, E, A, D'."
+       },
+       {
+        "n": 2,
+        "q": "Address: 28 ________ Lane",
+        "answer": [
+         "Bramley"
+        ],
+        "explain": "He spells the street name: '28 Bramley Lane. That's B, R, A, M, L, E, Y.'"
+       },
+       {
+        "n": 3,
+        "q": "Occupation: ________",
+        "answer": [
+         "nurse"
+        ],
+        "explain": "'I work as a nurse now.' Teaching biology was his previous job."
+       },
+       {
+        "n": 4,
+        "q": "Course chosen: ________ photography",
+        "answer": [
+         "landscape"
+        ],
+        "explain": "'so I'll go for landscape photography.' Portrait photography is full, and he decides against street photography."
+       },
+       {
+        "n": 5,
+        "q": "Course length: ________ weeks",
+        "answer": [
+         "6",
+         "six"
+        ],
+        "explain": "'the weekend course runs for six weeks.' Four weeks is the length of the weekday evening course."
+       },
+       {
+        "n": 6,
+        "q": "Course fee: £________",
+        "answer": [
+         "120"
+        ],
+        "explain": "'for non-members like yourself it's £120.' £95 is only for existing centre members."
+       },
+       {
+        "n": 7,
+        "q": "Must bring: a camera and a ________",
+        "answer": [
+         "tripod"
+        ],
+        "explain": "'All you need to bring yourself is a camera and a tripod.' Lenses, spare batteries and memory cards are provided by the centre."
+       },
+       {
+        "n": 8,
+        "q": "Lunch option nearby: a ________ next door",
+        "answer": [
+         "bakery"
+        ],
+        "explain": "'there's a lovely bakery just next door that sells hot pies and rolls.' The café across the road is closed for repairs."
+       },
+       {
+        "n": 9,
+        "q": "Session start time: ________ a.m.",
+        "answer": [
+         "9.30"
+        ],
+        "explain": "'the first session starts at 9.30.' 9.00 is when the building opens, and 3.30 is when the class finishes."
+       },
+       {
+        "n": 10,
+        "q": "Tutor: Ms ________",
+        "answer": [
+         "Garner"
+        ],
+        "explain": "Spelled out: 'G, A, R, N, E, R'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Maplewood Sculpture Park",
+    "context": "A park coordinator gives a welcome talk to visitors at Maplewood Sculpture Park.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Welcome, everyone, to Maplewood Sculpture Park. My name's Martin, and I coordinate our visitor programme. Before you wander off to explore, I'd like to share a bit of background and a few practical updates."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "When visitors see the tall oak trees and neat lawns, they often assume this place used to be a grand public garden. In fact, it was a working dairy farm until the late 1980s, and you can still see the outlines of the old fields. The park opened to the public in 1994 with just twelve sculptures on display, though today our collection has grown to over sixty."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "You'll notice a huge variety of styles as you walk round. We do have a few traditional pieces carved from polished marble, and there's a bright red painted plastic figure near the main gate that children love. However, most of the sculptures in the park are created from recycled materials — things like old farm machinery, scrap steel, and trees blown down in winter storms."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Now, a couple of quick reminders for today. Firstly, if you've brought a dog with you, please keep it on a lead at all times — we haven't relaxed that rule, as sheep still graze in the northern paddock. Also, ignore an old leaflet that mentions late closing on Fridays; we shut at six o'clock every single day. What has changed this summer is that visitors can now borrow our new audio guides completely free of charge. Just give your name at the welcome desk to pick one up."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "One word about footwear. The main car park is right next to the entrance, so it's only a short walk to reach the first sculptures. However, we had heavy rain overnight, and parts of the woodland trail are quite muddy this morning, especially down by the stream. So if you're wearing light trainers, stick to the gravel paths. And please remember not to climb on the sculptures — they may look strong, but many of them are delicate works of art."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "People sometimes ask how we keep admission free all year round. We do receive a small annual grant from the local council, which covers basic path repairs and toilet maintenance, and we never charge for tickets at the gate. In truth, almost all of our funding for new sculptures and community workshops comes from private donations and sponsorship from local businesses."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Let me quickly describe five key areas on your map so you can plan your afternoon. First, just north of the entrance is the Old Barn. It used to house our bookshop, which has now moved to the welcome desk. Today, the Old Barn serves as an indoor art gallery, displaying smaller ceramic and paper sculptures that can't be kept outdoors in wet weather."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Beyond the barn is the Meadow. Some families look for the children's play area here, but I'm afraid that's closed this month while new timber climbing frames are installed. The Meadow itself is a lovely open picnic lawn with shaded seating under the mature oaks, so it's ideal if you've brought your own lunch."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Closer to the central lawn is the Courtyard. This is the place to head if you're hungry, because it's home to our café serving hot meals, soups and toasted sandwiches until four o'clock."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "If you prefer somewhere peaceful away from the crowds, follow the path east past the reed beds to the Willow Pond. There's a quiet wooden viewing deck overlooking the lake where visitors often sit with a sketchbook and watch herons and dragonflies."
+     },
+     {
+      "sp": "Martin",
+      "v": "m2",
+      "text": "Finally, tucked behind the apple orchard is the Studio Shed. Just to be clear, nothing is sold there — all books, postcards and prints are over at the welcome desk. The Studio Shed is a working workshop where our resident sculptor runs free drop-in sessions, letting visitors try out wire bending and clay modelling techniques. Enjoy your visit, and feel free to ask me any questions before you head out."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What does Martin say about the history of Maplewood Sculpture Park?",
+        "options": [
+         "It was originally designed as a public garden.",
+         "It occupies land that used to be a dairy farm.",
+         "It opened with more than fifty sculptures."
+        ],
+        "answer": "B",
+        "explain": "'In fact, it was a working dairy farm until the late 1980s.' People only assume it was a public garden, and it opened with twelve sculptures, not fifty."
+       },
+       {
+        "n": 12,
+        "q": "Most of the sculptures in the park are made from",
+        "options": [
+         "polished marble.",
+         "painted plastic.",
+         "recycled materials."
+        ],
+        "answer": "C",
+        "explain": "'most of the sculptures in the park are created from recycled materials'. There are only a few marble pieces and one painted plastic figure."
+       },
+       {
+        "n": 13,
+        "q": "What change has the park introduced this summer?",
+        "options": [
+         "Visitors can borrow audio guides for free.",
+         "Dogs are allowed to walk without a lead.",
+         "The park stays open later on Fridays."
+        ],
+        "answer": "A",
+        "explain": "'What has changed this summer is that visitors can now borrow our new audio guides completely free of charge.' Dogs must stay on leads, and closing time is six every day."
+       },
+       {
+        "n": 14,
+        "q": "Why does Martin remind visitors to be careful about footwear?",
+        "options": [
+         "Some sculptures are meant to be climbed on.",
+         "Parts of the woodland trail are muddy.",
+         "The car park is far from the main entrance."
+        ],
+        "answer": "B",
+        "explain": "'parts of the woodland trail are quite muddy this morning'. The car park is right next to the entrance, and visitors must not climb on the sculptures."
+       },
+       {
+        "n": 15,
+        "q": "How is the park mainly funded?",
+        "options": [
+         "by annual grants from the local council",
+         "by entrance ticket sales",
+         "by private donations and sponsorship"
+        ],
+        "answer": "C",
+        "explain": "'almost all of our funding for new sculptures and community workshops comes from private donations and sponsorship from local businesses.' Admission is free, and the council grant is small."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What can visitors find at each of the following areas of the park? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a children's play area"
+       },
+       {
+        "key": "B",
+        "text": "a café serving hot meals"
+       },
+       {
+        "key": "C",
+        "text": "an indoor art gallery"
+       },
+       {
+        "key": "D",
+        "text": "a workshop to try out techniques"
+       },
+       {
+        "key": "E",
+        "text": "a picnic lawn with shaded seating"
+       },
+       {
+        "key": "F",
+        "text": "a shop selling books and prints"
+       },
+       {
+        "key": "G",
+        "text": "a quiet lakeside viewing deck"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "The Old Barn",
+        "answer": "C",
+        "explain": "'Today, the Old Barn serves as an indoor art gallery, displaying smaller ceramic and paper sculptures'. The bookshop has moved to the welcome desk."
+       },
+       {
+        "n": 17,
+        "q": "The Meadow",
+        "answer": "E",
+        "explain": "'The Meadow itself is a lovely open picnic lawn with shaded seating under the mature oaks'. The children's play area is closed this month."
+       },
+       {
+        "n": 18,
+        "q": "The Courtyard",
+        "answer": "B",
+        "explain": "'it's home to our café serving hot meals, soups and toasted sandwiches until four o'clock.'"
+       },
+       {
+        "n": 19,
+        "q": "The Willow Pond",
+        "answer": "G",
+        "explain": "'There's a quiet wooden viewing deck overlooking the lake where visitors often sit with a sketchbook'."
+       },
+       {
+        "n": 20,
+        "q": "The Studio Shed",
+        "answer": "D",
+        "explain": "'The Studio Shed is a working workshop where our resident sculptor runs free drop-in sessions, letting visitors try out wire bending and clay modelling techniques.' Books and prints are sold at the welcome desk."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Rainwater Harvesting at Home",
+    "context": "Two environmental science students, Hannah and Tom, discuss their research project on home rainwater harvesting.",
+    "script": [
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hi, Tom. Shall we go through our rainwater harvesting project before we see Dr Patel on Thursday?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Yes, definitely. Doing the background reading really opened my eyes, didn't it? I already knew large underground tanks aren't cheap, so the prices didn't surprise me."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Me neither. And I'd assumed loads of countries force builders to put tanks in new homes, though it turns out only a few regions actually require it."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Right. What did shock me was finding out how much rainwater running off city roofs just disappears straight down the drains — billions of litres a year wasted in a single medium-sized city."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Same here. And I had no idea how ancient the technology is! Archaeologists found stone tanks designed to collect roof water from over four thousand years ago."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Amazing, isn't it? And gravity-fed garden systems don't even use electricity, which is nice. By the way, I finally finished testing the water samples yesterday — though I ran into a bit of trouble with the sample from the back-garden barrel."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh no, what happened? Did the test strips give confusing colours?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "No, the kit was super clear, and I wrote the labels carefully on every bottle with a waterproof pen. The problem was I hadn't screwed the lid on tightly, so water leaked out in my bag and picked up dirt. I had to cycle back and take a fresh sample."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Good thing you noticed! Now, looking at the results of our homeowner survey — were you surprised by the main reason people gave for not installing a tank?"
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "A bit, yes. I thought lots of people would complain about mosquitoes breeding in still water, or worry the water isn't clean enough for vegetables."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hardly anyone doubted the water quality for gardens, and only a handful mentioned insects. Most respondents simply said their gardens are too small and they don't have enough space for a bulky storage tank."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "True — especially in terraced houses. What about using rainwater indoors, for washing machines? I wasn't sure if that was even allowed."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Actually, local councils encourage it, so it's completely legal. And because rainwater is soft, it actually reduces mineral build-up rather than damaging the machine. You just need to fit a simple mesh filter first so leaves and bits of moss don't get into the pipes."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Right, I'll add a note about that. So, we've got two days before our tutorial with Dr Patel. Should I redraw the survey questionnaire to make the questions shorter?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "No, we've already collected all the responses we need, so there's no point changing it now. I also tried calling a local plumber to ask about installation times, but he's away on holiday until next month."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Okay, forget the plumber for now. What about pulling the rainfall and water-use figures for Oakley, the neighbouring town, so we can compare them with our findings here?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Brilliant idea. Dr Patel loves it when we include a comparison. Let's do that tomorrow morning."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Before we finish, we should write a brief note evaluating our four main sources — the rubric gives extra marks for pointing out weaknesses."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Okay, first the government leaflet. The language is clear and it does mention annual maintenance costs, which is good. The trouble is it still uses water prices from 2012, so its payback calculations are seriously out of date."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Definitely. Then there's that online blog we found. At first it sounded really balanced, until I checked the 'about' page and realised it was written by a company trying to sell underground tanks — basically an advert disguised as advice."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Good catch! What about the university journal article? I thought the technical graphs might be hard to follow, though actually they were laid out nicely."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Yeah, the data was solid. Its main weakness is that practically every case study looked at commercial buildings — offices and supermarket warehouses — with nothing on ordinary family homes."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "And finally, the resident interview report. It was great hearing real voices, wasn't it? Still, the author only interviewed six households in a single street, so the sample is way too small to represent the whole town."
+     },
+     {
+      "sp": "Tom",
+      "v": "m2",
+      "text": "Spot on. I'll type those points up tonight."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO things surprised the students during their background reading?",
+        "options": [
+         "how cheap large underground tanks are",
+         "how much roof water is wasted in cities",
+         "how many countries require tanks in new homes",
+         "how old the earliest rainwater systems are",
+         "how much electricity garden systems use"
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Tom was shocked by 'how much rainwater running off city roofs just disappears straight down the drains', and Hannah 'had no idea how ancient the technology is' (over 4,000 years old). Tanks are not cheap, few regions require them, and gravity-fed systems use no electricity."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What problem did Tom have when testing the water samples?",
+        "options": [
+         "One container was not properly sealed.",
+         "The test strips gave confusing colours.",
+         "He put the wrong labels on two bottles."
+        ],
+        "answer": "A",
+        "explain": "'I hadn't screwed the lid on tightly, so water leaked out in my bag and picked up dirt.' The test kit was clear and the bottles were labelled carefully."
+       },
+       {
+        "n": 24,
+        "q": "According to the survey, why do most homeowners avoid installing a tank?",
+        "options": [
+         "They worry about insects breeding in the water.",
+         "They doubt the water is clean enough for plants.",
+         "They feel there is not enough space in their garden."
+        ],
+        "answer": "C",
+        "explain": "'Most respondents simply said their gardens are too small and they don't have enough space for a bulky storage tank.' Few mentioned insects or water quality for gardens."
+       },
+       {
+        "n": 25,
+        "q": "What does Hannah say about using rainwater for washing machines?",
+        "options": [
+         "It can damage the machine over time.",
+         "It needs to pass through a simple filter first.",
+         "It is not allowed by local councils."
+        ],
+        "answer": "B",
+        "explain": "'You just need to fit a simple mesh filter first so leaves and bits of moss don't get into the pipes.' Local councils encourage it, and soft rainwater reduces mineral build-up."
+       },
+       {
+        "n": 26,
+        "q": "What do the students decide to do before their tutorial with Dr Patel?",
+        "options": [
+         "compare their results with a neighbouring town",
+         "interview a local plumber about installation",
+         "make their survey questionnaire shorter"
+        ],
+        "answer": "A",
+        "explain": "They agree to pull figures for the neighbouring town of Oakley 'so we can compare them with our findings here'. The plumber is away on holiday, and they decide not to change the questionnaire."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What do the students identify as the main weakness of each source? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "It is out of date."
+       },
+       {
+        "key": "B",
+        "text": "It focuses only on commercial buildings."
+       },
+       {
+        "key": "C",
+        "text": "It uses a very small sample."
+       },
+       {
+        "key": "D",
+        "text": "It ignores maintenance costs."
+       },
+       {
+        "key": "E",
+        "text": "It was written to advertise a product."
+       },
+       {
+        "key": "F",
+        "text": "It has confusing technical graphs."
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "The government leaflet",
+        "answer": "A",
+        "explain": "'it still uses water prices from 2012, so its payback calculations are seriously out of date.' It does mention annual maintenance costs."
+       },
+       {
+        "n": 28,
+        "q": "The online blog",
+        "answer": "E",
+        "explain": "'it was written by a company trying to sell underground tanks — basically an advert disguised as advice.'"
+       },
+       {
+        "n": 29,
+        "q": "The university journal article",
+        "answer": "B",
+        "explain": "'practically every case study looked at commercial buildings — offices and supermarket warehouses — with nothing on ordinary family homes.' The graphs were actually laid out nicely."
+       },
+       {
+        "n": 30,
+        "q": "The resident interview report",
+        "answer": "C",
+        "explain": "'the author only interviewed six households in a single street, so the sample is way too small to represent the whole town.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The Science and Uses of Spider Silk",
+    "context": "A university lecturer gives a talk about the properties, history, and modern applications of spider silk.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning, everyone. Today we're going to explore one of nature's most remarkable materials: spider silk. For centuries people have admired spider webs for their delicate beauty, yet to materials scientists, silk is also a triumph of natural engineering."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Most people imagine that a spider makes just one kind of thread, perhaps two. In fact, a single garden spider can actually produce up to seven different types of silk, each designed for a specific task. One type forms the sticky spiral that traps flying insects, another wraps up eggs, and another binds captured prey."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The strongest variety of all is known as dragline silk. Spiders use it to construct the outer frame of their webs, and also as a safety line if the spider loses its grip and falls from a high branch. Dragline silk has attracted enormous attention from engineers because of its extraordinary strength. By weight, it is stronger than steel of the same thickness, yet it remains astonishingly light. Even more impressively, unlike brittle metal wires, spider silk is flexible: it can stretch by up to thirty per cent before snapping, absorbing the energy of a fast-moving insect without tearing."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "So how does a spider manufacture such a tough fibre at room temperature, using only water and natural proteins? Inside the spider's abdomen, the raw material is stored in special glands as a thick liquid protein. As the spider pulls this mixture out through microscopic nozzles at the back of its body, physical tension aligns the protein chains, rapidly turning them into a solid, silky strand."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Given these wonderful properties, you might wonder why we don't farm spiders the way we have farmed silkworms for thousands of years. The problem is behaviour. Silkworms happily live side by side, munching on mulberry leaves. By contrast, spiders are highly aggressive and will often eat one another when kept together in crowded spaces. Collecting enough natural silk from wild spiders is therefore far too slow and expensive for industry."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "That didn't stop people from trying in the past, however. Back in 1709, a French naturalist named François Xavier Bon collected thousands of spider egg sacs, boiled and washed the threads, and successfully wove a pair of gloves from spider silk. He presented them to the Royal Academy of Sciences in Paris, proving that silk cloth could be made — although later calculations showed it would take over a million spiders to weave a single large shawl."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Today, instead of farming spiders, researchers use modern biotechnology to copy the recipe. By inserting spider genes into yeast or bacteria, scientists can brew large quantities of silk proteins inside laboratory tanks, and then spin the mixture into artificial fibres that closely mimic the real thing."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "So where might you actually see these new materials used over the next decade? One of the most exciting fields is medicine. Because spider silk is naturally strong and rarely triggers an allergic reaction, doctors are testing surgical stitches that slowly dissolve inside the body once a wound has healed, saving patients from having to return for removal."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Beyond hospitals, engineers are developing artificial silk for everyday gear that needs to stay light while absorbing sudden impact. Current prototypes range from breathable sports clothing to lightweight protective helmets for cyclists and climbers. If production costs continue to fall, this ancient material could soon become part of our daily lives."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The science and uses of spider silk",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "A single spider can make up to ________ different types of silk.",
+        "answer": [
+         "seven"
+        ],
+        "explain": "'a single garden spider can actually produce up to seven different types of silk'."
+       },
+       {
+        "n": 32,
+        "q": "Dragline silk forms the web frame and acts as a safety ________.",
+        "answer": [
+         "line"
+        ],
+        "explain": "'and also as a safety line if the spider loses its grip'."
+       },
+       {
+        "n": 33,
+        "q": "By weight, dragline silk is stronger than ________.",
+        "answer": [
+         "steel"
+        ],
+        "explain": "'By weight, it is stronger than steel of the same thickness'."
+       },
+       {
+        "n": 34,
+        "q": "The silk can ________ by up to 30% without breaking.",
+        "answer": [
+         "stretch"
+        ],
+        "explain": "'it can stretch by up to thirty per cent before snapping'."
+       },
+       {
+        "n": 35,
+        "q": "Inside the spider's glands, silk is stored as a thick ________.",
+        "answer": [
+         "liquid"
+        ],
+        "explain": "'stored in special glands as a thick liquid protein'."
+       },
+       {
+        "n": 36,
+        "q": "Spiders cannot be farmed easily because they are very ________.",
+        "answer": [
+         "aggressive"
+        ],
+        "explain": "'spiders are highly aggressive and will often eat one another when kept together'."
+       },
+       {
+        "n": 37,
+        "q": "In 1709, a French naturalist made a pair of ________ from spider silk.",
+        "answer": [
+         "gloves"
+        ],
+        "explain": "'and successfully wove a pair of gloves from spider silk'."
+       },
+       {
+        "n": 38,
+        "q": "Today, silk genes are put into yeast or ________ in labs.",
+        "answer": [
+         "bacteria"
+        ],
+        "explain": "'By inserting spider genes into yeast or bacteria, scientists can brew large quantities of silk proteins'."
+       },
+       {
+        "n": 39,
+        "q": "In medicine, silk could make stitches that slowly ________ in the body.",
+        "answer": [
+         "dissolve"
+        ],
+        "explain": "'surgical stitches that slowly dissolve inside the body once a wound has healed'."
+       },
+       {
+        "n": 40,
+        "q": "Artificial silk is also being tested in sports clothing and protective ________.",
+        "answer": [
+         "helmets"
+        ],
+        "explain": "'from breathable sports clothing to lightweight protective helmets for cyclists and climbers'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Danh mục nội dung. Thêm đề: tạo file trong tests/ rồi khai báo ở đây. status: new (mới, chờ duyệt) | reviewed (đã soát).",
  "tests": [
   {
@@ -2861,6 +2861,54 @@
    "stage": 2,
    "file": "tests/cam-reading-17.json",
    "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-full-23",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 23",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-full-23.json",
+   "added": "2027-01-02",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-writing-17",
+   "exam": "cambridge",
+   "kind": "writing",
+   "title": "C1 Advanced Writing Test 17",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-writing-17.json",
+   "added": "2027-01-02",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-speaking-17",
+   "exam": "cambridge",
+   "kind": "speaking",
+   "title": "C1 Advanced Speaking Test 17",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-speaking-17.json",
+   "added": "2027-01-02",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-listening-18",
+   "exam": "ielts",
+   "kind": "listening",
+   "title": "IELTS Listening Test 18",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-listening-18.json",
+   "added": "2027-01-02",
    "status": "new",
    "source": "gemini"
   }
