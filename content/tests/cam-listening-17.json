@@ -1,0 +1,634 @@
+{
+ "id": "cam-listening-17",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 17",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · A circus-skills workshop (Questions 1–2)",
+    "context": "You hear two friends talking about a circus-skills workshop they attended.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I'm so glad I talked you into coming to that juggling workshop on Saturday. You nearly cancelled at the last minute, didn't you?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I really did. It wasn't the price — it was barely more than a cinema ticket — and the community hall is just down the road from my flat. I honestly thought I'd spend two hours dropping balls all over the floor while complete strangers laughed at me."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Well, everyone dropped things constantly, and nobody cared! What surprised me most was how my mind just went completely quiet. You can't worry about emails when you're trying to catch three scarves at once."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Exactly. It was strangely relaxing — the first time all week I wasn't mentally jumping ahead to Monday's deadlines. The instructor was brilliant, too. He hardly lectured us at all; he just got us moving straight away."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Yes, and there were about fifteen of us, which worked well. Small enough to get individual tips, big enough to feel lively. Shall we sign up for the next one?"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Why did the man initially hesitate to go to the workshop?",
+        "options": [
+         "He thought the venue would be hard to reach.",
+         "He was worried about embarrassing himself in front of strangers.",
+         "He felt the course fee was unreasonably high."
+        ],
+        "answer": "B",
+        "explain": "'I honestly thought I'd spend two hours dropping balls all over the floor while complete strangers laughed at me.' He says the fee was 'barely more than a cinema ticket' and the hall was 'just down the road'."
+       },
+       {
+        "n": 2,
+        "q": "What do both speakers agree about the workshop?",
+        "options": [
+         "The instructor spent too long explaining theory.",
+         "The group should have been smaller.",
+         "It made them concentrate on the present moment."
+        ],
+        "answer": "C",
+        "explain": "The woman says her mind 'went completely quiet' and the man agrees it was 'the first time all week I wasn't mentally jumping ahead to Monday's deadlines'. The instructor 'hardly lectured' and the group size 'worked well'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Flexible shifts at a pharmacy (Questions 3–4)",
+    "context": "You hear two colleagues talking about a new shift system at the pharmacy where they work.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "We've been doing the new overlapping shifts for a month now. How do you think it's going from your side of the counter?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Huge improvement, honestly. Under the old system, we still locked up at seven just like we do now, but by the time the four o'clock rush hit, everyone was flagging and making silly mistakes. Having shorter overlapping shifts means the people on duty are actually fresh when the queue builds up. Customers haven't really noticed much change to waiting times yet, though."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That's true, and everyone on the team seems thrilled with the extra flexibility. What worries me is how sustainable it is for Sam. He spent nearly his whole Sunday afternoon juggling spreadsheets to make the rota work."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Oh, I didn't realise it was that complicated. At least head office actually told us we're free to experiment this quarter, so nobody is forcing us back into a fixed template."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Sure, it's entirely Sam's call. All the same, if it keeps swallowing up his weekends, he's bound to pull the plug on it sooner or later."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What benefit of the new shift system does the woman highlight?",
+        "options": [
+         "Staff are less tired at the busiest times of day.",
+         "Customers wait for a shorter time at the counter.",
+         "The pharmacy can stay open later in the evenings."
+        ],
+        "answer": "A",
+        "explain": "'Having shorter overlapping shifts means the people on duty are actually fresh when the queue builds up.' Closing time is unchanged and waiting times have not noticeably improved yet."
+       },
+       {
+        "n": 4,
+        "q": "Why does the man think the system might be abandoned?",
+        "options": [
+         "Several part-time staff prefer the old routine.",
+         "It takes the manager too long to organise the timetable.",
+         "The head office wants every branch to follow identical hours."
+        ],
+        "answer": "B",
+        "explain": "'Sam spent nearly his whole Sunday afternoon juggling spreadsheets… if it keeps swallowing up his weekends, he's bound to pull the plug on it.' Head office allows experiments and staff are 'thrilled'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Working as a veterinary physiotherapist (Questions 5–6)",
+    "context": "You hear part of a radio interview with a veterinary physiotherapist called Dr Nadia Patel.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "m1",
+      "text": "Nadia, when people hear the phrase 'veterinary physiotherapist', they sometimes look puzzled. What do they usually get wrong about what you do?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Most people picture me travelling around in a gleaming van looking after prize-winning racehorses, and that's actually the tiniest fraction of what I do. Nine times out of ten, I'm on my knees on a kitchen floor working with an elderly labrador whose joints are stiff. Yes, we do help animals recover after serious surgery, too, and people often wonder if the dogs hate it, though in fact most of them fall asleep halfway through the massage."
+     },
+     {
+      "sp": "Presenter",
+      "v": "m1",
+      "text": "So what's the hardest part of your week?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "People sometimes assume the tricky bit is that my patients can't tell me where it hurts, but you learn to read tiny shifts in posture pretty quickly. And typing up notes takes a while, sure, though I've got used to that. No, the real battle is convincing owners to stick with the ten-minute daily stretches between appointments. Everyone means well on day one, then life gets in the way."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "According to Nadia, what is the biggest misconception about her job?",
+        "options": [
+         "that it is only necessary after serious operations",
+         "that animals usually dislike the treatment sessions",
+         "that it mainly involves treating expensive racehorses"
+        ],
+        "answer": "C",
+        "explain": "'Most people picture me… looking after prize-winning racehorses, and that's actually the tiniest fraction of what I do.' Most patients are ordinary dogs."
+       },
+       {
+        "n": 6,
+        "q": "What aspect of her work does Nadia find most challenging?",
+        "options": [
+         "persuading owners to continue exercises at home",
+         "keeping accurate notes during busy clinics",
+         "working with animals that cannot describe their pain"
+        ],
+        "answer": "A",
+        "explain": "'No, the real battle is convincing owners to stick with the ten-minute daily stretches between appointments.' She says reading posture comes quickly and she is used to writing notes."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Making traditional willow baskets (Questions 7–14)",
+    "context": "You hear a craftsperson called Claire Bennett talking about her work making traditional willow baskets.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Hello everyone. I'm Claire Bennett, and for the past nine years I've been making traditional willow baskets from a small barn in Somerset. People often think I grew up in a family of craftspeople, but my parents were both accountants. What really sparked my interest was a rainy afternoon when I wandered into an exhibition at a local museum. Seeing century-old fish traps and laundry baskets still in one piece completely fascinated me."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "The rhythm of the job is dictated entirely by the seasons. We grow several varieties of willow on damp meadowland, and we wait until winter to harvest the rods. Specifically, we only start cutting once the leaves have dropped off the plants. At that point, the wood has stopped growing and is firm enough to store for months without splitting."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Freshly cut rods are too rigid to use once they've dried, so preparation is essential. Before I can weave a single strand, the dried willow has to be completely submerged in a long trough of cold water for several days. Hot water might seem like a clever shortcut to soften it faster, but it actually weakens the fibres and leaves you with a brittle basket."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Whenever I teach beginners, they always worry most about getting the sides to look perfectly straight. Surprisingly, symmetry improves quite naturally with practice. The trickiest skill to master is actually keeping an even tension as you pull each rod around the uprights. Pull too hard and the basket narrows like a bottle; too loosely and it wobbles."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "One thing visitors to my workshop love is the range of colours — everything from pale cream to rich chestnut and even deep purple. We never use synthetic dyes. All those shades come naturally from the variety of willow we plant and from deciding whether to strip off the bark before weaving."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Although I spend most weeks making new shopping baskets and log carriers, a growing side of my business is restoration. People are often amazed that damaged willow can be saved. The jobs I enjoy most are repairing antique picnic hampers that families have discovered in their attics, complete with worn leather straps and faded cotton linings."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Every so often, a completely unexpected request lands in my inbox. Last autumn, I was contacted by a theatre company who needed three enormous woven birds' nests for an outdoor production of a fairy tale. They had to be sturdy enough for actors to climb inside, which pushed my skills in a totally new direction!"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "If you're tempted to try basketry yourself, my best advice is not to rush out and order bundles of expensive materials online. Instead, book a weekend workshop with an experienced maker near you. In just two days you'll learn how to handle the willow properly, make a simple round basket, and find out whether you really enjoy the craft."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Claire's interest in basket making began after she visited an exhibition at a ________.",
+        "answer": [
+         "local museum"
+        ],
+        "explain": "'What really sparked my interest was a rainy afternoon when I wandered into an exhibition at a local museum.'"
+       },
+       {
+        "n": 8,
+        "q": "Willow rods are usually harvested once the ________ have dropped from the plant.",
+        "answer": [
+         "leaves"
+        ],
+        "explain": "'we only start cutting once the leaves have dropped off the plants.'"
+       },
+       {
+        "n": 9,
+        "q": "Before weaving begins, dried willow rods must be soaked in ________ for several days.",
+        "answer": [
+         "cold water"
+        ],
+        "explain": "'the dried willow has to be completely submerged in a long trough of cold water for several days.' Hot water damages the fibres."
+       },
+       {
+        "n": 10,
+        "q": "Claire says the hardest skill for beginners is keeping an even ________ throughout the basket.",
+        "answer": [
+         "tension"
+        ],
+        "explain": "'The trickiest skill to master is actually keeping an even tension as you pull each rod around the uprights.'"
+       },
+       {
+        "n": 11,
+        "q": "Different colours are produced depending on the type of willow and whether the ________ is removed.",
+        "answer": [
+         "bark"
+        ],
+        "explain": "'All those shades come naturally from the variety of willow we plant and from deciding whether to strip off the bark before weaving.'"
+       },
+       {
+        "n": 12,
+        "q": "Claire especially enjoys restoring old ________ brought in by customers.",
+        "answer": [
+         "picnic hampers"
+        ],
+        "explain": "'The jobs I enjoy most are repairing antique picnic hampers that families have discovered in their attics.'"
+       },
+       {
+        "n": 13,
+        "q": "Last autumn, a ________ commissioned Claire to make giant nests for a performance.",
+        "answer": [
+         "theatre company"
+        ],
+        "explain": "'Last autumn, I was contacted by a theatre company who needed three enormous woven birds' nests for an outdoor production.'"
+       },
+       {
+        "n": 14,
+        "q": "Claire advises newcomers to begin by attending a ________ instead of buying lots of materials.",
+        "answer": [
+         "weekend workshop"
+        ],
+        "explain": "'Instead, book a weekend workshop with an experienced maker near you.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Coordinating scientific field expeditions (Questions 15–20)",
+    "context": "You hear an interview with David Morales, who coordinates logistics for scientific field expeditions.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "My guest today is David Morales, who spends his year organising scientific field expeditions to deserts, rainforests and mountain ranges. David, how would you sum up what you actually do?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Well, I'm not the person collecting rock samples or tagging wildlife — usually I'm working from behind the scenes once the camp is running, though I do keep an eye on budgets too. My whole job is basically to remove all the practical headaches — permits, transport, generators, food — so that the researchers can spend their time thinking about science rather than why the boat hasn't turned up."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "And how did you get into this line of work? Was there a formal qualification you took?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Not at all — it happened completely by chance. I was actually working as a marine technician when the team's coordinator broke his leg two weeks before a trip to Patagonia. They asked if I could temporarily handle the shipping lists and hotel bookings, and somehow I never stopped. People often think I must have answered some grand university advert, but really I just stepped into the gap."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "When you're packing equipment for extreme environments, what's your golden rule?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Keep it simple. Teams love bringing the latest gadget with glossy reviews, and of course it's good if they've tested it briefly beforehand. Yet when you're three days from the nearest town, a fancy computerised pump with sealed circuit boards is just an expensive paperweight if a wire snaps. Give me something sturdy and straightforward that I can patch up with basic tools any day."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "What's the most common blunder you see inexperienced expedition leaders make?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Most people pack plenty of warm jackets and sort out insurance properly these days. Where newcomers slip up is over-planning. Inexperienced team leaders often draw up these gorgeous hour-by-hour timetables, assuming every flight will land on time and every river crossing will be calm. The moment a storm rolls in, the whole plan collapses, and morale drops fast."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Speaking of morale, has anything surprised you about living with a small team far from home?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Definitely. I expected people to complain about basic tents or poor internet, and they rarely do. What took me aback was how much structure matters emotionally. I never expected something as small as a decent meal at six o'clock or a Friday evening quiz to matter so much, yet keeping those little rituals alive stops tiny disagreements from turning into major arguments."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Looking ahead, how do you think field expeditions should change?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Well, satellites and drones are useful, sure, though they can't replace boots on the ground completely. What's clear to me is that flying huge crates of gear halfway across the planet makes less and less sense, both financially and environmentally. Partnering with regional universities and sourcing what we can on the ground is definitely the way forward."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What does David say is the main goal of his job?",
+        "options": [
+         "to lower the overall cost of research projects",
+         "to accompany scientists to remote locations",
+         "to collect backup samples if equipment fails",
+         "to prevent practical problems from disrupting the research"
+        ],
+        "answer": "D",
+        "explain": "'My whole job is basically to remove all the practical headaches… so that the researchers can spend their time thinking about science.' He says he is not collecting samples and works behind the scenes."
+       },
+       {
+        "n": 16,
+        "q": "How did David first become involved in expedition logistics?",
+        "options": [
+         "He answered an advertisement from a university department.",
+         "He stepped in to help when a colleague became unwell.",
+         "He completed a specialist degree in project management.",
+         "He volunteered as a driver during a polar survey."
+        ],
+        "answer": "B",
+        "explain": "'the team's coordinator broke his leg two weeks before a trip to Patagonia. They asked if I could temporarily handle the shipping lists…' He explicitly rejects a formal qualification or university advert."
+       },
+       {
+        "n": 17,
+        "q": "What does David stress when choosing equipment for extreme environments?",
+        "options": [
+         "Simpler designs are often easier to repair in the field.",
+         "Older models tend to be too heavy to transport cheaply.",
+         "Scientists should test every item before leaving home.",
+         "The most expensive brands usually prove the most reliable."
+        ],
+        "answer": "A",
+        "explain": "'Give me something sturdy and straightforward that I can patch up with basic tools any day.' He warns that expensive computerised gear can become 'an expensive paperweight'."
+       },
+       {
+        "n": 18,
+        "q": "What mistake do first-time expedition leaders frequently make?",
+        "options": [
+         "bringing insufficient warm clothing for unexpected weather",
+         "forgetting to arrange medical insurance for local guides",
+         "ignoring dietary requirements when ordering supplies",
+         "planning daily schedules that leave no room for delays"
+        ],
+        "answer": "D",
+        "explain": "'Inexperienced team leaders often draw up these gorgeous hour-by-hour timetables, assuming every flight will land on time…' He notes most people already handle warm clothing and insurance well."
+       },
+       {
+        "n": 19,
+        "q": "What does David find most surprising about working in remote teams?",
+        "options": [
+         "how quickly scientists adapt to basic living conditions",
+         "how frequently teams discover new species by accident",
+         "how strongly everyday routines affect group morale",
+         "how little communication is needed with the head office"
+        ],
+        "answer": "C",
+        "explain": "'I never expected something as small as a decent meal at six o'clock or a Friday evening quiz to matter so much, yet keeping those little rituals alive stops tiny disagreements from turning into major arguments.'"
+       },
+       {
+        "n": 20,
+        "q": "David feels that future field expeditions should",
+        "options": [
+         "last much longer in order to justify travel costs.",
+         "rely more heavily on locally based researchers and suppliers.",
+         "use drones instead of sending people into fragile habitats.",
+         "limit the number of publications produced per trip."
+        ],
+        "answer": "B",
+        "explain": "'Partnering with regional universities and sourcing what we can on the ground is definitely the way forward.' He says drones cannot replace fieldwork completely."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Starting a small online business (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about starting a small online business from home.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "m1",
+      "text": "I never actually planned to work for myself. When my employer shut down its regional office, I found myself suddenly out of work after twelve years, so setting up an online stationery store felt like the quickest way forward. My brother later suggested useful ways to expand, which helped. Honestly, choosing sensible prices was straightforward — I just compared rival shops. What's been a real headache is getting people to find my website in the first place. Search engines are crowded, and weeks can pass with hardly a single click."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "f1",
+      "text": "Once our twins started primary school, juggling rigid office hours with pick-ups and school holidays became impossible. I opened an online shop selling children's rainwear simply so I could decide when I sat at the desk. Luckily, an accountant deals with my tax returns, so the paperwork doesn't stress me out at all. The catch I didn't see coming is switching off. When your stock lives in the hallway and customer alerts ping on your phone at midnight, it feels like you're permanently at work."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "m2",
+      "text": "It breaks my heart how much perfectly good stuff gets chucked in the bin. I began repairing old ceramic table lamps and listing them online purely to keep usable things out of landfill. Finding old lamps locally has been easy enough — neighbours practically hand them to me. My biggest battle has been making sure they arrive in one piece. I've tried double boxes, biodegradable peanuts, bubble wrap, you name it, and still the occasional parcel turns up cracked."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "f2",
+      "text": "People assume I launched my shop because I needed to pay off some sudden bill, like a car repair, but that wasn't it at all. I'd been painting mugs in my spare room for years just for fun, and friends kept offering to buy them, so I thought, why not turn it into a proper little earner? Customers have actually been remarkably polite and encouraging. Where I constantly second-guess myself is putting a tag on each piece — I always worry I'm charging too much, then realise I've barely covered my materials."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "m1",
+      "text": "Because I'm in my early sixties, folks often assume this is a retirement project. In reality, I still work mornings elsewhere, and I started selling spare parts for classic sewing machines after discovering how hard they were to track down. Nobody else seemed to be offering them reliably. Ordering stock is what keeps me awake at night, though. Buy too few of a tiny metal gear and customers get frustrated; buy too many and I'm stuck with boxes gathering dust for a year."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for starting their online business.",
+      "options": [
+       {
+        "key": "A",
+        "text": "wanting more flexible working hours"
+       },
+       {
+        "key": "B",
+        "text": "spotting a gap in the market"
+       },
+       {
+        "key": "C",
+        "text": "turning a hobby into a source of income"
+       },
+       {
+        "key": "D",
+        "text": "facing an unexpected personal expense"
+       },
+       {
+        "key": "E",
+        "text": "losing a previous full-time job"
+       },
+       {
+        "key": "F",
+        "text": "following advice from a relative"
+       },
+       {
+        "key": "G",
+        "text": "looking for an interest in retirement"
+       },
+       {
+        "key": "H",
+        "text": "wanting to reduce unnecessary waste"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "E",
+        "explain": "'When my employer shut down its regional office, I found myself suddenly out of work'. His brother only gave advice later."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "A",
+        "explain": "'juggling rigid office hours… became impossible. I opened an online shop… simply so I could decide when I sat at the desk.'"
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "H",
+        "explain": "'I began repairing old ceramic table lamps and listing them online purely to keep usable things out of landfill.'"
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "C",
+        "explain": "'I'd been painting mugs… for years just for fun… why not turn it into a proper little earner?' An unexpected bill is explicitly rejected."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "B",
+        "explain": "'after discovering how hard they were to track down. Nobody else seemed to be offering them reliably.' He says it is not a retirement project."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker says has been the biggest challenge so far. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "dealing with demanding customers"
+       },
+       {
+        "key": "B",
+        "text": "finding reliable local suppliers"
+       },
+       {
+        "key": "C",
+        "text": "keeping up with financial paperwork"
+       },
+       {
+        "key": "D",
+        "text": "judging how much stock to order"
+       },
+       {
+        "key": "E",
+        "text": "separating work from home life"
+       },
+       {
+        "key": "F",
+        "text": "packing fragile goods for delivery"
+       },
+       {
+        "key": "G",
+        "text": "getting the website noticed online"
+       },
+       {
+        "key": "H",
+        "text": "deciding on fair prices"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "G",
+        "explain": "'What's been a real headache is getting people to find my website in the first place.' He says pricing was 'straightforward'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "E",
+        "explain": "'The catch I didn't see coming is switching off… it feels like you're permanently at work.' Her accountant handles the paperwork."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "F",
+        "explain": "'My biggest battle has been making sure they arrive in one piece… still the occasional parcel turns up cracked.' Finding lamps locally is 'easy enough'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "H",
+        "explain": "'Where I constantly second-guess myself is putting a tag on each piece — I always worry I'm charging too much, then realise I've barely covered my materials.' Customers are 'polite and encouraging'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "D",
+        "explain": "'Ordering stock is what keeps me awake at night… Buy too few… buy too many and I'm stuck with boxes gathering dust.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

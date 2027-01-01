@@ -2767,6 +2767,54 @@
    "added": "2027-01-01",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "cam-full-22",
+   "exam": "cambridge",
+   "kind": "full",
+   "title": "C1 Advanced Practice Test 22",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-full-22.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-listening-17",
+   "exam": "ielts",
+   "kind": "listening",
+   "title": "IELTS Listening Test 17",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-listening-17.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-listening-17",
+   "exam": "cambridge",
+   "kind": "listening",
+   "title": "C1 Advanced Listening Test 17",
+   "level": "B2 → B2+",
+   "stage": 1,
+   "file": "tests/cam-listening-17.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-reading-17",
+   "exam": "ielts",
+   "kind": "reading",
+   "title": "IELTS Reading Test 17",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-reading-17.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {

@@ -1,0 +1,545 @@
+{
+ "id": "ielts-reading-17",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 17",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Writing on skin: the craft and survival of medieval parchment",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When people picture medieval manuscripts, they usually think of luminous gold leaf, lapis blue pigments and intricately drawn borders. Yet the remarkable survival of these books across a millennium owes less to the artistry applied to the page than to the page itself. In medieval Europe, documents meant to endure were written not on papyrus, which turned brittle in damp northern climates, nor on paper, which arrived late from the Islamic world and was initially distrusted for permanent records, but on prepared animal skin. Strictly speaking, parchment refers to writing skin made from sheep or goats, whereas vellum denotes the finer, smoother product obtained from calves, though historians frequently use the terms interchangeably when examining older archives."
+     },
+     {
+      "label": "",
+      "text": "Transforming a raw hide into a luminous sheet required patient chemical and mechanical labour, and it differed fundamentally from leather-making. Leather is tanned with plant extracts to produce a supple, water-resistant material; parchment is never tanned. Instead, freshly flayed hides were soaked in baths of limewater for days or weeks to loosen hair, residual fat and outer tissue. The skin was then draped over a curved wooden beam and scraped cleanly with a crescent-shaped blade called a lunellum, shaped specifically to remove debris without slicing through the sheet. After thorough washing, the wet hide was stretched taut inside a wooden frame using cords and pebbles, and left to dry under continuous tension. That tension aligned the skin's microscopic collagen fibres into flat, horizontal layers rather than letting them shrink into a rigid mass. Once dry, the surface was abraded with pumice powder and dusted with chalk so that iron-gall ink would adhere crisply without blotting."
+     },
+     {
+      "label": "",
+      "text": "Because every sheet demanded both livestock and skilled craftsmanship, parchment was extraordinarily costly. Producing a single large lectern Bible could consume the hides of two hundred or more calves, turning major codices into portable wealth comparable to land or silver. Consequently, monastic scriptoria did not simply waste defective skins. When a calf had suffered insect bites or a preparer's blade slipped slightly during scraping, the resulting oval hole was neither discarded nor always patched. Scribes routinely pulled the edges together with fine linen or silk thread, or arranged their neat columns of Latin text gracefully around the gap, turning manufacturing flaws into familiar quirks of the medieval page."
+     },
+     {
+      "label": "",
+      "text": "The cost and durability of skin also fostered a widespread practice of textual recycling. Whenever an earlier text fell out of fashion or was judged obsolete—an unfamiliar mathematical treatise, say, or an outdated liturgical rule—scribes washed or scraped the surface clean with abrasives and copied new words directly across the cleared lines. Such overwritten volumes are known as palimpsests. Their faint underlying ink often remained invisible to the naked eye for centuries, yet occasionally resurfaced as iron-gall residues oxidised inside the fibres. Perhaps the most celebrated example is the Archimedes Palimpsest: tenth-century copies of treatises by the ancient Greek mathematician were scraped down in the thirteenth century to hold a Byzantine prayer book. Only when conservators applied multispectral imaging at the turn of the twenty-first century could scholars reliably read the hidden proofs beneath the prayers."
+     },
+     {
+      "label": "",
+      "text": "Paradoxically, the very biological nature that makes parchment outlast acidic nineteenth-century paper by centuries also leaves it acutely vulnerable. Unlike inert plastic or properly stored stone, prepared skin remains structurally active. Collagen absorbs and releases atmospheric moisture continuously, meaning that sudden fluctuations in humidity cause sheets to expand, cockle and pull forcefully against heavy wooden bindings. In damp libraries, fungi and insect larvae feast on the protein-rich pages; in severe fire or excessive heat, the collagen denatures and shrinks irreversibly into a hard, translucent lump resembling horn. Modern conservation therefore prioritises stable environments rather than aggressive chemical intervention, recognising that a manuscript is perpetually negotiating with the air around it."
+     },
+     {
+      "label": "",
+      "text": "Over the past decade, this biological complexity has unexpectedly opened a new field known as biocodicology. Archivists and molecular biologists realised that every medieval folio is simultaneously a written document and an unintended genetic record of past agriculture. Previously, confirming which animal species had supplied a given manuscript required snipping a tiny corner from the page—an ethical impossibility for unique treasures. Researchers solved this dilemma using an astonishingly simple technique adapted from everyday conservation cleaning: gently rubbing an uninked margin with a standard white PVC eraser. Static electricity lifts microscopic fragments of surface collagen straight into the crumbs of rubber residue, leaving the priceless leaf visibly untouched."
+     },
+     {
+      "label": "",
+      "text": "Mass spectrometry and DNA sequencing performed on those invisible rubbings have overturned several long-standing assumptions. For instance, thirteenth-century pocket Bibles written on wafer-thin leaves were long rumoured to use exotic materials such as rabbit or squirrel skin; protein analysis revealed that they were instead crafted from extraordinarily finely split and scraped hides of ordinary calves, sheep and goats. Even broader insights emerge from English legal deeds dated between the sixteenth and twentieth centuries. Lawyers overwhelmingly preferred sheepskin over calfskin for property contracts because its loosely bonded inner layers separated visibly whenever anyone tried to scrape away words, making forgery exceedingly difficult to conceal. Stored neatly in county archives, thousands of those mundane contracts now furnish scientists with an unprecedented multi-century record of breeding, trade routes and flock health across rural Britain."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Paper was at first regarded as unsuitable for long-term official documents in medieval Europe.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: paper 'was initially distrusted for permanent records'. (Giấy ban đầu không được tin dùng cho các văn bản lưu trữ lâu dài.)"
+       },
+       {
+        "n": 2,
+        "q": "Parchment becomes flexible because its hides are treated with plant-based tanning extracts.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 contrasts leather and parchment: leather is tanned with plant extracts, whereas 'parchment is never tanned'. (Da thuộc dùng chiết xuất thực vật, còn giấy da cừu tuyệt đối không thuộc da.)"
+       },
+       {
+        "n": 3,
+        "q": "Wealthy monasteries bred specialised herds of calves solely to produce vellum for export.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions the high number of calves needed for a Bible and monastic scriptoria, but says nothing about monasteries breeding herds specifically for export."
+       },
+       {
+        "n": 4,
+        "q": "Sheets with small holes caused during scraping were routinely thrown away by scribes.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'monastic scriptoria did not simply waste defective skins… the resulting oval hole was neither discarded nor always patched.'"
+       },
+       {
+        "n": 5,
+        "q": "The Archimedes Palimpsest holds a mathematical work erased to make room for a later religious book.",
+        "answer": "TRUE",
+        "explain": "Paragraph 4: 'tenth-century copies of treatises by the ancient Greek mathematician were scraped down in the thirteenth century to hold a Byzantine prayer book.'"
+       },
+       {
+        "n": 6,
+        "q": "Acidic nineteenth-century paper breaks down rapidly because it attracts fungi more easily than parchment.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 states that parchment outlasts acidic nineteenth-century paper and separately says fungi eat parchment in damp libraries, but it does not explain why acidic paper breaks down."
+       },
+       {
+        "n": 7,
+        "q": "Attempts to erase writing from sheepskin legal deeds left obvious physical damage.",
+        "answer": "TRUE",
+        "explain": "Paragraph 7: sheepskin's 'loosely bonded inner layers separated visibly whenever anyone tried to scrape away words, making forgery exceedingly difficult to conceal.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "To loosen hair and residual fat, raw hides were soaked in baths of ________.",
+        "answer": [
+         "limewater"
+        ],
+        "explain": "Paragraph 2: 'freshly flayed hides were soaked in baths of limewater for days or weeks to loosen hair, residual fat and outer tissue.'"
+       },
+       {
+        "n": 9,
+        "q": "Preparers removed debris using a curved blade known as a ________.",
+        "answer": [
+         "lunellum"
+        ],
+        "explain": "Paragraph 2: 'scraped cleanly with a crescent-shaped blade called a lunellum'."
+       },
+       {
+        "n": 10,
+        "q": "Once dried under tension, the writing surface was smoothed with ________ powder and chalk.",
+        "answer": [
+         "pumice"
+        ],
+        "explain": "Paragraph 2: 'the surface was abraded with pumice powder and dusted with chalk'."
+       },
+       {
+        "n": 11,
+        "q": "Rapid shifts in ________ cause parchment sheets to warp and strain book bindings.",
+        "answer": [
+         "humidity"
+        ],
+        "explain": "Paragraph 5: 'sudden fluctuations in humidity cause sheets to expand, cockle and pull forcefully against heavy wooden bindings.'"
+       },
+       {
+        "n": 12,
+        "q": "Dry PVC erasers lift tiny samples of ________ from the margin without cutting the page.",
+        "answer": [
+         "collagen"
+        ],
+        "explain": "Paragraph 6: 'Static electricity lifts microscopic fragments of surface collagen straight into the crumbs of rubber residue'."
+       },
+       {
+        "n": 13,
+        "q": "English lawyers favoured sheepskin deeds because the layered skin made ________ hard to hide.",
+        "answer": [
+         "forgery"
+        ],
+        "explain": "Paragraph 7: 'separated visibly whenever anyone tried to scrape away words, making forgery exceedingly difficult to conceal.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Sky islands: evolution and isolation on mountain peaks",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Rising sharply above the sun-baked deserts of southern Arizona and northern Mexico stand more than forty forested mountain ranges known collectively as the Madrean Archipelago. Cool oak woodlands and spruce forests cling to their upper slopes, yet the lowlands separating them are dominated by cactus, mesquite and searing summer heat. Ecologists refer to such isolated upland ecosystems as 'sky islands'. Similar formations punctuate East Africa's savannahs, the cloud-shrouded tepuis of South America and parts of Southeast Asia. Much like the oceanic archipelagos studied by Charles Darwin, sky islands consist of habitable refuges surrounded by an inhospitable barrier—only here the separating sea is composed not of salt water, but of incompatible climate and terrain."
+     },
+     {
+      "label": "B",
+      "text": "The architecture of most modern sky islands dates back to the rhythmic climate swings of the Pleistocene epoch. During prolonged glacial periods, cooler and wetter conditions allowed alpine meadows, conifer forests and cold-adapted mammals to expand uninterrupted across broad valley floors. When the ice sheets retreated roughly ten to twelve thousand years ago, warming lowlands grew increasingly hostile to cool-climate organisms. Communities tracked their preferred conditions upslope, contracting into isolated pockets stranded on separate summits. Since that retreat, movement across the intervening arid or tropical plains has remained virtually impossible for flightless insects, small mammals and plants whose seeds travel poorly on the wind."
+     },
+     {
+      "label": "C",
+      "text": "Long periods of isolation exert powerful evolutionary effects. Cut off from genetic exchange with neighbouring peaks, small upland populations diverge rapidly through random genetic drift and adaptation to local soils, exposure and rainfall. Consequently, sky islands display extraordinarily high rates of endemism—species found nowhere else on Earth. On Mount Graham in Arizona, a single isolated population of red squirrels occupies the uppermost spruce-fir forest; across East Africa's towering peaks, unrelated lineages of lobelias and groundsels have independently evolved bizarre giant forms adapted to nocturnal frosts. Evolutionary biologists therefore describe sky islands simultaneously as 'cradles', actively generating distinct new lineages, and as 'museums', preserving ancient relict species that vanished from surrounding lowlands millennia ago."
+     },
+     {
+      "label": "D",
+      "text": "That very isolation, however, leaves upland specialists uniquely exposed to contemporary climate warming. As average temperatures climb, species shift upward to remain within their physiological comfort zone—a phenomenon grimly dubbed the 'escalator to extinction'. Unlike organisms living on broad continental plains, which can theoretically migrate hundreds of kilometres toward the poles, mountain dwellers face unforgiving geometry. Because peaks taper sharply like cones, every hundred metres of vertical ascent dramatically reduces available land area and fragments remaining habitat into thinner bands. Eventually, species adapted to the highest alpine zones encounter an absolute ceiling: once they reach the ridge line, there is simply no cooler ground left above them."
+     },
+     {
+      "label": "E",
+      "text": "Compounding this spatial trap are indirect ecological disruptions arriving from below. Warming does not extinguish mountain populations solely through lethal heat stress. Rather, milder winters and extended growing seasons permit lowland competitors, predators and pathogens to advance into refugia previously shielded by persistent cold. Across western North America, native bark beetles once kept in check by deep winter freezes now complete extra breeding cycles each year at high elevations, decimating ancient pines. In tropical montane streams, shifts in mist height and temperature have coincided with deadly fungal outbreaks among endemic amphibians. Often, these newly arrived biological pressures eliminate isolated upland specialists long before temperatures exceed their direct physical tolerance."
+     },
+     {
+      "label": "F",
+      "text": "Documenting such transformations accurately has proved surprisingly difficult. Steep terrain, unpredictable weather and restricted access make sustained fieldwork expensive and arduous, leaving global monitoring markedly uneven. Temperate ranges in North America and Europe benefit from decades of repeat surveys comparing contemporary distributions with historical records. By contrast, tropical sky islands—particularly along the eastern slopes of the Andes, in Madagascar and across montane Borneo—harbour far greater undiscovered biodiversity among insects, bryophytes and soil microbes, yet possess the thinnest baseline datasets. Without long-term reference points, ecologists struggle to separate natural year-to-year population fluctuations from permanent downward trends driven by global warming."
+     },
+     {
+      "label": "G",
+      "text": "Conventional conservation tools sit uneasily with moving ecosystems. National park boundaries drawn cleanly around a single elevation band cannot migrate upward when the forests inside them begin to shift. Forward-looking agencies now advocate connected altitudinal corridors that preserve continuous undeveloped habitat from valley floors to high ridges, alongside targeted control of invasive grasses and fire regimes. More contentious is 'assisted migration': physically transporting threatened lineages to cooler peaks outside their historical range. Supporters view relocation as a pragmatic last resort against certain extinction; critics caution that introducing outsiders risks disrupting recipient communities or carrying unnoticed disease. As temperatures rise, managers of sky islands face a difficult calculus, weighing the dangers of deliberate interference against the foreseeable losses of standing aside."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "How glacial retreat stranded upland species"
+       },
+       {
+        "key": "ii",
+        "text": "Unforeseen threats brought by newcomers from below"
+       },
+       {
+        "key": "iii",
+        "text": "Defining islands separated by climate rather than water"
+       },
+       {
+        "key": "iv",
+        "text": "Gaps in scientific records across the world's peaks"
+       },
+       {
+        "key": "v",
+        "text": "Balancing intervention against risk in mountain conservation"
+       },
+       {
+        "key": "vi",
+        "text": "The shrinking geometry of upward escape"
+       },
+       {
+        "key": "vii",
+        "text": "Divergence and survival on isolated summits"
+       },
+       {
+        "key": "viii",
+        "text": "How volcanic eruptions enrich alpine soils"
+       },
+       {
+        "key": "ix",
+        "text": "Commercial demand for high-altitude timber"
+       },
+       {
+        "key": "x",
+        "text": "Why desert lowlands receive erratic summer rainfall"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "explain": "Paragraph A introduces sky islands and compares them to oceanic archipelagos where the 'sea' is 'incompatible climate and terrain' rather than salt water."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "explain": "Paragraph B explains how Pleistocene glacial retreat warmed the lowlands and forced cold-adapted communities into isolated pockets on summits."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "explain": "Paragraph C discusses genetic divergence, high endemism, and peaks serving as both 'cradles' (new species) and 'museums' (relict survivors)."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "vi",
+        "explain": "Paragraph D describes the 'escalator to extinction' and the 'unforgiving geometry' of cone-shaped peaks reducing habitat area as elevation increases."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "ii",
+        "explain": "Paragraph E outlines indirect threats as lowland competitors, predators, bark beetles and pathogens advance upslope."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "iv",
+        "explain": "Paragraph F contrasts well-surveyed temperate mountains with tropical sky islands that 'possess the thinnest baseline datasets'."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "v",
+        "explain": "Paragraph G covers conservation strategies and the debate over assisted migration, weighing 'deliberate interference against the foreseeable losses of standing aside'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why does the writer compare sky islands to oceanic archipelagos in paragraph A?",
+        "options": [
+         "Both are formed primarily through sustained volcanic activity.",
+         "Both contain habitable zones cut off from each other by an inhospitable barrier.",
+         "Both shelter identical populations of migratory songbirds.",
+         "Both receive considerably less rainfall than surrounding regions."
+        ],
+        "answer": "B",
+        "explain": "Paragraph A: 'sky islands consist of habitable refuges surrounded by an inhospitable barrier—only here the separating sea is composed not of salt water, but of incompatible climate and terrain.'"
+       },
+       {
+        "n": 22,
+        "q": "What does the writer mean by describing sky islands as 'museums' in paragraph C?",
+        "options": [
+         "They attract growing numbers of scientific tourists every year.",
+         "They preserve rich deposits of Ice Age animal fossils.",
+         "They stop newly evolved species from descending to valley floors.",
+         "They shelter ancient species that have disappeared from the lowlands."
+        ],
+        "answer": "D",
+        "explain": "Paragraph C: peaks act as '\"museums\", preserving ancient relict species that vanished from surrounding lowlands millennia ago.'"
+       },
+       {
+        "n": 23,
+        "q": "According to paragraph D, why does migrating upward create a spatial problem for mountain species?",
+        "options": [
+         "Available habitable area drops sharply as elevation increases.",
+         "High-altitude soils are too acidic to support specialist flora.",
+         "Strong ridge winds prevent seeds from colonising higher slopes.",
+         "Established lowland mammals quickly occupy every open summit."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D: 'Because peaks taper sharply like cones, every hundred metres of vertical ascent dramatically reduces available land area'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "Following the end of the last glacial period, warming lowlands forced cool-climate communities onto separate **(24)**. Today, rising temperatures not only shrink upland space but also allow lowland competitors, predators and **(25)** to move upward into previously cold refuges. However, measuring these losses reliably remains difficult because many tropical mountain ranges lack adequate **(26)** datasets.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "summits"
+        ],
+        "explain": "Paragraph B: 'contracting into isolated pockets stranded on separate summits.'"
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "pathogens"
+        ],
+        "explain": "Paragraph E: 'permit lowland competitors, predators and pathogens to advance into refugia previously shielded by persistent cold.'"
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "baseline"
+        ],
+        "explain": "Paragraph F: 'yet possess the thinnest baseline datasets.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The map is not the jury: why algorithms struggle with moral judgement",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Across courtrooms, emergency departments and corporate recruitment offices, institutions are turning increasingly to predictive algorithms to rank applicants, triage scarce medical resources or estimate the likelihood that a defendant will reoffend. Enthusiasts frame this shift as an overdue triumph of discipline over subjectivity: where exhausted human officials fluctuate with mood, bias and fatigue, mathematical models offer tireless consistency. Yet treating contested social decisions as engineering optimisation problems rests on a doubtful assumption. It implies that complex moral questions—who deserves liberty, which patient should receive the last ventilator, what counts as merit—possess a single discoverable ground truth waiting silently inside the data for an algorithm to extract."
+     },
+     {
+      "label": "",
+      "text": "The promise of neutrality unravels almost immediately once we examine where training data actually comes from. Algorithms do not inspect the social world directly; they infer statistical regularities from records assembled by imperfect historical institutions. A risk-assessment tool designed to guide bail decisions, for example, rarely observes actual offending. It observes arrests, charges and convictions—records shaped heavily by where police patrols were concentrated and which communities drew closer scrutiny. When those skewed patterns are encoded into weighted probabilities, unequal enforcement is quietly transformed into a seemingly objective score. Legal scholars sometimes describe this transformation as 'bias laundering': historical prejudice enters as flawed policy and re-emerges wearing the reassuring mask of arithmetic."
+     },
+     {
+      "label": "",
+      "text": "Even if society could somehow hand engineers flawlessly clean data, a deeper obstacle lies inside mathematics itself. Over the past decade, computer scientists have proved several impossibility theorems concerning algorithmic fairness. Suppose designers want a model to satisfy two intuitively reasonable standards simultaneously: first, that false-positive rates are equal across demographic groups so innocent people are not flagged more frequently in one group than another; and second, that a given risk score represents the exact same probability of reoffending regardless of group identity. Whenever underlying historical base rates differ between populations, it is mathematically impossible for any imperfect model to honour both criteria at once. Deciding which definition to prioritise, and which error to tolerate, is therefore never a neutral coding task. It is a moral value judgement disguised as software architecture."
+     },
+     {
+      "label": "",
+      "text": "Equally significant is what happens to accountability when judgement is delegated to opaque scores. When a human judge denies bail or a doctor prioritises one surgical candidate over another, the reasoning can be articulated, cross-examined and appealed in open view. Many commercial risk tools, however, remain shielded from scrutiny by proprietary trade secrecy or by computational complexity that defeats plain-language explanation. Worse still, psychological studies repeatedly detect 'automation bias' among professionals required to consult machine recommendations: officials frequently treat a crisp numeric score as more trustworthy than their own hard-won domain expertise, rubber-stamping erroneous outputs while remaining formally accountable if public scandal erupts."
+     },
+     {
+      "label": "",
+      "text": "None of this entails rejecting statistical analysis outright. Human intuition operating without structured support is notoriously 'noisy': rigorous empirical reviews show that virtually identical cases reviewed by different officials—or even by the same official at different hours of the day—can generate starkly inconsistent outcomes. Properly audited predictive models can serve as indispensable diagnostic mirrors. They can flag forgotten variables, alert managers when their routine decisions drift unexpectedly, and expose stark disparities hidden within historical practices. Used as instruments of scrutiny rather than verdicts, quantification often sharpens human fairness instead of suppressing it."
+     },
+     {
+      "label": "",
+      "text": "The essential line, then, separates informing judgement from displacing it. When public institutions import black-box tools without publishing the trade-offs baked inside them, democratic oversight erodes quietly behind a facade of administrative efficiency. Legitimate governance requires contestability: individuals whose livelihoods or liberty hang in the balance deserve comprehensible reasons they can challenge, not opaque probabilities handed down by a vendor's model. Societies may legitimately disagree about whether false positives hurt more than false negatives, or how to balance collective safety against individual dignity. Efficiency is an admirable operational goal, whereas legitimacy is fundamentally a moral one. No formula can settle disagreements about justice on our behalf—nor should we allow one to pretend that it has."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Supporters of predictive algorithms promote them mainly because they reduce institutional operating costs.",
+        "answer": "NO",
+        "explain": "Paragraph 1 states enthusiasts promote algorithms as offering 'tireless consistency' free from mood, bias and fatigue—not mainly because of lower operating costs."
+       },
+       {
+        "n": 28,
+        "q": "Arrest records used to train risk tools may reflect unequal policing practices rather than actual offending rates.",
+        "answer": "YES",
+        "explain": "Paragraph 2: arrest records are 'shaped heavily by where police patrols were concentrated and which communities drew closer scrutiny'."
+       },
+       {
+        "n": 29,
+        "q": "Jurisdictions that introduced algorithmic bail assessments have experienced steeper drops in crime than those relying solely on judges.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses bias, fairness metrics and accountability, never comparing crime reduction rates between jurisdictions."
+       },
+       {
+        "n": 30,
+        "q": "Supplying perfectly accurate data would enable engineers to satisfy every intuitive standard of algorithmic fairness simultaneously.",
+        "answer": "NO",
+        "explain": "Paragraph 3: 'Even if society could somehow hand engineers flawlessly clean data', differing base rates still make it 'mathematically impossible' to satisfy both criteria at once."
+       },
+       {
+        "n": 31,
+        "q": "People affected by high-stakes institutional decisions should receive reasons they can understand and contest.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'individuals whose livelihoods or liberty hang in the balance deserve comprehensible reasons they can challenge, not opaque probabilities'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "disguise moral value choices as technical design decisions."
+       },
+       {
+        "key": "B",
+        "text": "use trade secrecy to delete unfavourable historical records."
+       },
+       {
+        "key": "C",
+        "text": "trust machine outputs above their own professional evaluation."
+       },
+       {
+        "key": "D",
+        "text": "produce starkly different decisions on essentially identical cases."
+       },
+       {
+        "key": "E",
+        "text": "uncover stark disparities concealed in past institutional practices."
+       },
+       {
+        "key": "F",
+        "text": "guarantee equal error rates across every demographic group."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Choosing which competing definition of fairness an algorithm should optimise can",
+        "answer": "A",
+        "explain": "Paragraph 3: 'Deciding which definition to prioritise… is never a neutral coding task. It is a moral value judgement disguised as software architecture.'"
+       },
+       {
+        "n": 33,
+        "q": "Professionals displaying automation bias tend to",
+        "answer": "C",
+        "explain": "Paragraph 4: 'officials frequently treat a crisp numeric score as more trustworthy than their own hard-won domain expertise'."
+       },
+       {
+        "n": 34,
+        "q": "Human intuition operating without structured guidance can",
+        "answer": "D",
+        "explain": "Paragraph 5: 'virtually identical cases reviewed by different officials… can generate starkly inconsistent outcomes.'"
+       },
+       {
+        "n": 35,
+        "q": "Carefully audited statistical models can legitimately be used to",
+        "answer": "E",
+        "explain": "Paragraph 5: audited models can 'expose stark disparities hidden within historical practices.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "In the first paragraph, what flaw does the writer identify in treating social decisions as engineering problems?",
+        "options": [
+         "Most public institutions cannot afford skilled software developers.",
+         "Medical emergencies happen too fast for statistical tools to calculate.",
+         "It assumes contested moral questions possess a single objective answer.",
+         "Human fatigue has almost no influence on routine sentencing decisions."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 1: it 'implies that complex moral questions… possess a single discoverable ground truth waiting silently inside the data'."
+       },
+       {
+        "n": 37,
+        "q": "What does the writer mean by the phrase 'bias laundering' in paragraph 2?",
+        "options": [
+         "Converting skewed historical practices into scores that look mathematically objective.",
+         "Concealing flawed recruitment policies by outsourcing interviews abroad.",
+         "Separating criminal databases into independent neighbourhood datasets.",
+         "Removing sensitive demographic labels before publishing court verdicts."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 2: 'historical prejudice enters as flawed policy and re-emerges wearing the reassuring mask of arithmetic.'"
+       },
+       {
+        "n": 38,
+        "q": "Why does the writer cite impossibility theorems in paragraph 3?",
+        "options": [
+         "To claim software engineers deliberately manipulate outcomes against minorities.",
+         "To argue that mathematical risk scores should be outlawed in all sectors.",
+         "To prove that historical base rates are identical across every community.",
+         "To show that algorithmic fairness necessarily entails choosing between competing values."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 3 proves competing fairness metrics conflict when base rates differ, so deciding which metric to prioritise is 'a moral value judgement'."
+       },
+       {
+        "n": 39,
+        "q": "According to paragraph 4, how do proprietary risk tools weaken institutional accountability?",
+        "options": [
+         "They legally transfer criminal liability directly onto software vendors.",
+         "Their opaque design prevents affected individuals from questioning how scores are produced.",
+         "They automatically destroy written records of prior judicial appeals.",
+         "They forbid judges from consulting any colleagues before issuing rulings."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 4: commercial tools are 'shielded from scrutiny by proprietary trade secrecy or by computational complexity that defeats plain-language explanation.'"
+       },
+       {
+        "n": 40,
+        "q": "Which sentence best captures the writer's overall conclusion?",
+        "options": [
+         "Operational efficiency should outweigh public debate in overburdened institutions.",
+         "Advanced algorithms will eventually eliminate human disagreement over justice.",
+         "Statistical tools may inform decisions, yet moral trade-offs must remain visible and contestable.",
+         "Only medical triage should rely on transparent mathematical risk ranking."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 6: 'The essential line, then, separates informing judgement from displacing it… Legitimate governance requires contestability'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

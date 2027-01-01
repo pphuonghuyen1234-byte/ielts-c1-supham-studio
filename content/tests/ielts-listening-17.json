@@ -1,0 +1,855 @@
+{
+ "id": "ielts-listening-17",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 17",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Fernhill Cottage Booking",
+    "context": "A man phones a holiday cottage office to book a family stay.",
+    "script": [
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Good afternoon, Fernhill Holiday Cottages, Claire speaking. How can I help you?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Hello. I'd like to book one of your cottages for a short family break in October."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Certainly. Let me take a few details first so I can set up the enquiry. Could I have your full name, please?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Yes, it's Thomas Harding. That's H, A, R, D, I, N, G."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Thank you, Mr Harding. And what's your home address?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "It's 18 Millbrook Lane, in Oxford. That's M, I, double L, B, R, O, O, K."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Lovely. Now, which cottage were you interested in?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "We saw pictures of Hillside Cottage on your website and really liked the look of the garden."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I'm afraid Hillside is already booked for the middle of October. We do have River Cottage free, though — it has two bedrooms and a slightly bigger kitchen."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "That sounds great, actually. Let's go with River Cottage."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Excellent. And how many nights would you like to stay?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Originally we hoped to book a whole week, seven nights, but my wife can only get five nights off work. So let's make it five."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "No problem. When would you like to arrive?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Could we arrive on Tuesday, 14 October? That gives us until Sunday."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Let me just check the calendar... Yes, River Cottage is completely free from 14 October for five nights."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Wonderful. How much will that cost altogether?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "The normal rate for five nights is £480, but because you're coming outside the school holidays, there's an autumn discount, so the total comes to £420."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Oh, that's a nice surprise. Thank you."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Do you need anything extra for the stay? I noticed you mentioned a family break — we can provide a high chair or a baby cot if you have a young child."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "We're bringing our own high chair in the car, so we won't need that. A cot in the main bedroom would be really helpful, though."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Fine, I'll make a note of that. Are you driving all the way, or will someone be travelling by train?"
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "My sister might join us on the Thursday by train. Which station is closest to the cottage?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "The nearest one is Kempsey — that's K, E, M, P, S, E, Y. It's about ten minutes away by taxi."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Got it. And where do we collect the keys when we arrive?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Normally we leave them at the village shop, but the shop is closed next week for painting. Instead, you can pick them up from the bakery just next door."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "OK, the bakery. When do I need to pay the deposit?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "To hold the booking, we need the deposit by Friday. You pay the remaining balance when you arrive next Tuesday. I'll email you the payment link shortly."
+     },
+     {
+      "sp": "Thomas",
+      "v": "m1",
+      "text": "Perfect. Thanks very much for your help, Claire."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Fernhill Holiday Cottages — Booking Enquiry",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Customer name: Thomas ________",
+        "answer": [
+         "Harding"
+        ],
+        "explain": "Thomas spells his surname: 'H, A, R, D, I, N, G.'"
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Lane, Oxford",
+        "answer": [
+         "Millbrook"
+        ],
+        "explain": "He gives his street name and spells it: 'M, I, double L, B, R, O, O, K.'"
+       },
+       {
+        "n": 3,
+        "q": "Cottage booked: ________ Cottage",
+        "answer": [
+         "River"
+        ],
+        "explain": "Hillside Cottage is already booked, so Thomas chooses River Cottage: 'Let's go with River Cottage.'"
+       },
+       {
+        "n": 4,
+        "q": "Length of stay: ________ nights",
+        "answer": [
+         "five",
+         "5"
+        ],
+        "explain": "Although they first hoped for seven nights, his wife can only get five nights off work."
+       },
+       {
+        "n": 5,
+        "q": "Arrival date: ________ October",
+        "answer": [
+         "14"
+        ],
+        "explain": "Claire confirms: 'River Cottage is completely free from 14 October for five nights.'"
+       },
+       {
+        "n": 6,
+        "q": "Total price: £________",
+        "answer": [
+         "420"
+        ],
+        "explain": "The normal price is £480, but with the autumn discount the total is £420."
+       },
+       {
+        "n": 7,
+        "q": "Extra item requested: a ________",
+        "answer": [
+         "cot"
+        ],
+        "explain": "Thomas is bringing his own high chair, so he asks for a cot in the main bedroom."
+       },
+       {
+        "n": 8,
+        "q": "Nearest train station: ________",
+        "answer": [
+         "Kempsey"
+        ],
+        "explain": "Claire names the station and spells it: 'K, E, M, P, S, E, Y.'"
+       },
+       {
+        "n": 9,
+        "q": "Collect keys from: the ________",
+        "answer": [
+         "bakery"
+        ],
+        "explain": "The village shop is closed for painting, so keys must be collected from the bakery next door."
+       },
+       {
+        "n": 10,
+        "q": "Deposit due by: ________",
+        "answer": [
+         "Friday"
+        ],
+        "explain": "'we need the deposit by Friday.' The remaining balance is paid on arrival next Tuesday."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Harbourside Community Radio Open Day",
+    "context": "A station coordinator welcomes visitors to an open day at Harbourside Community Radio.",
+    "script": [
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Good afternoon, everyone, and welcome to Harbourside Community Radio's annual open day. My name is Owen, and I'm the station coordinator. Before you look around the studios, I'll give you a quick introduction to who we are and what's happening today."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "We're very proud of this modern building here next to the town library, which we moved into three years ago. However, the station actually started back in 2012 in a tiny rented room above a bookshop on Market Street. A few local college students helped us paint the walls and carry the desks up the stairs, and we've been on the air ever since."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "People sometimes recognise my voice because I used to present the morning news programme when we were much smaller. Nowadays, though, I'm rarely behind the microphone. My main job is training new volunteers who want to learn how to plan and host their own shows. If anything breaks down, we're lucky to have a retired electrical engineer who repairs all the studio equipment for us."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "I'm often asked how a small local station manages to pay its bills. Last year we received a one-off government grant to replace some worn-out microphones, and we do collect small donations from listeners at summer events. But most of our regular running costs — things like electricity and licensing fees — are covered by sponsorship from local businesses, such as cafés and garages."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Before we head down the corridor, just one practical request for when you go inside the studios. You're welcome to keep your bags with you, provided they don't block the walkways, and taking quiet photographs is completely fine. What we do ask is that you turn off your mobile phones completely before entering, as even phones left on silent can interfere with the microphones and cause a loud buzzing noise."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Now, a word about this afternoon's schedule. Our founder, Janet Park, was due to give a talk, but she's had to travel away this weekend, so we've rescheduled that for next month. The live local sports report goes out at five o'clock as usual. Earlier, at three o'clock, do tune in or watch through the glass window for our youth music show, which is produced and presented entirely by teenagers from the town."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Right, let me tell you what you can try in each area around the building today. In Studio One, which is our main broadcast room, we used to let open-day guests design short station jingles, but that took too long for the queue. Instead, our producer is running quick five-minute sessions where you can have a go at reading a practice weather forecast in front of a real microphone."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Across the hall is Studio Two. There's a tablet stand right outside the door where you can type in a song request for tonight's evening playlist — the presenter tries to play as many of them as possible after six o'clock."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Further along the corridor, you'll find the Archive Room. Nothing in there is for sale, I'm afraid, but it's well worth a visit if you enjoy music history. We have shelves full of old vinyl records donated by local residents over the last decade, and you're very welcome to browse through them."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Next door is the Control Room, where our technical team prepares recorded programmes for broadcast. Volunteers will be showing visitors how interviews are edited on the computer — cutting out long pauses and background noise so everything sounds smooth."
+     },
+     {
+      "sp": "Owen",
+      "v": "m2",
+      "text": "Finally, back in the Reception Area, we don't serve food or drinks inside — tea, coffee and cake are out in the back garden. However, there is a table in reception where you can buy station merchandise, including tote bags and mugs with the Harbourside logo. All profits go straight back into keeping the station running. Enjoy your afternoon!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Harbourside Community Radio first started broadcasting",
+        "options": [
+         "in a local college building.",
+         "from a room above a shop.",
+         "inside the town library."
+        ],
+        "answer": "B",
+        "explain": "Owen says the station started in 2012 'in a tiny rented room above a bookshop on Market Street'. It is now next to the town library, and college students only helped set up."
+       },
+       {
+        "n": 12,
+        "q": "What is Owen's main responsibility at the station today?",
+        "options": [
+         "presenting the morning news",
+         "repairing studio equipment",
+         "training new volunteers"
+        ],
+        "answer": "C",
+        "explain": "'My main job is training new volunteers'. He used to present the morning news, and a retired electrical engineer repairs the equipment."
+       },
+       {
+        "n": 13,
+        "q": "Most of the station's regular running costs are paid for by",
+        "options": [
+         "local business sponsorship.",
+         "government grants.",
+         "listener donations."
+        ],
+        "answer": "A",
+        "explain": "'most of our regular running costs... are covered by sponsorship from local businesses'. The government grant was one-off and listener donations are small."
+       },
+       {
+        "n": 14,
+        "q": "What does Owen ask visitors to do inside the studios?",
+        "options": [
+         "turn off their mobile phones",
+         "leave their bags in reception",
+         "avoid taking photographs"
+        ],
+        "answer": "A",
+        "explain": "He asks visitors to 'turn off your mobile phones completely' so they do not interfere with the microphones. Bags and quiet photographs are allowed."
+       },
+       {
+        "n": 15,
+        "q": "What will happen at the station at 3.00 p.m.?",
+        "options": [
+         "A founder will give a talk.",
+         "A sports report will be broadcast.",
+         "A youth music show will go on air."
+        ],
+        "answer": "C",
+        "explain": "'at three o'clock... our youth music show, which is produced and presented entirely by teenagers from the town.' The founder is away, and the sports report is at five o'clock."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What can visitors do in each of the following areas of the station? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "design a short jingle"
+       },
+       {
+        "key": "B",
+        "text": "try reading a weather forecast"
+       },
+       {
+        "key": "C",
+        "text": "browse old vinyl records"
+       },
+       {
+        "key": "D",
+        "text": "buy station merchandise"
+       },
+       {
+        "key": "E",
+        "text": "see how interviews are edited"
+       },
+       {
+        "key": "F",
+        "text": "get refreshments"
+       },
+       {
+        "key": "G",
+        "text": "submit a song request"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Studio One",
+        "answer": "B",
+        "explain": "In Studio One, 'you can have a go at reading a practice weather forecast in front of a real microphone'. Designing jingles is no longer offered."
+       },
+       {
+        "n": 17,
+        "q": "Studio Two",
+        "answer": "G",
+        "explain": "Outside Studio Two there is a tablet stand 'where you can type in a song request for tonight's evening playlist'."
+       },
+       {
+        "n": 18,
+        "q": "Archive Room",
+        "answer": "C",
+        "explain": "'We have shelves full of old vinyl records... and you're very welcome to browse through them.' Nothing is for sale there."
+       },
+       {
+        "n": 19,
+        "q": "Control Room",
+        "answer": "E",
+        "explain": "'Volunteers will be showing visitors how interviews are edited on the computer'."
+       },
+       {
+        "n": 20,
+        "q": "Reception Area",
+        "answer": "D",
+        "explain": "In reception 'you can buy station merchandise, including tote bags and mugs'. Refreshments are in the back garden."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Colour in Hospital Interiors",
+    "context": "Two design students, Nadia and Ben, discuss their research project on the use of colour in hospital waiting areas.",
+    "script": [
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Hi Ben, thanks for meeting up. I've just gone through the results of our preliminary survey about colour in the hospital waiting rooms. There were a couple of real surprises."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Oh yeah? Tell me. I bet older patients preferred warm colours like pale yellow."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "They did, yes — but that didn't surprise me at all, because we'd already read about it in three separate articles. And patients gave white walls a slightly higher rating than grey ones, which also matched what our textbook predicted."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Right, what about the staff?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Well, our tutor had warned us beforehand that most doctors wouldn't notice the newly painted corridors, and she was spot on. What really shocked me, though, was the nurses. I thought they'd care most about the wall colours, but nearly all of them said the lighting mattered far more than the paint."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Really? I wouldn't have guessed that either. And look at the comments from visitors — I was amazed at how many people said the colour-coded lines on the floor actually confused them, instead of helping them find the right clinic."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Yes, that completely caught me off guard too. We definitely need to mention both of those points in our presentation."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Definitely. By the way, how did you end up finding enough people to interview? I remember we were worried nobody would reply."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Well, we wanted to post a notice on the hospital's online forum, but the administration took too long to approve it. And our tutor's suggestion of emailing staff directly only brought back two replies. In the end, putting up posters near the main entrance worked brilliantly — we got eighteen volunteers in two days."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Brilliant! I've also been working through the reading list for the background section. How did you get on with the journal articles?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Oh, the statistical charts were actually much easier to follow than you'd warned me, and luckily quite a few papers were published in the last five years. The frustrating thing for me was that so many studies focused only on children's wards, so there's far less evidence about adult waiting areas."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Good point — we should state that clearly as a gap in the research. Now, what should our next step be before we finalise the recommendations?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "I wondered about repeating our survey at the weekend, just to see if visitors feel differently then."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "I don't think we have enough time for another round of surveys, and that new private clinic is too far away to visit. What I think would be really useful is emailing our draft to the architect who gave that guest lecture last term, to see if our ideas make practical sense."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "That's a great idea. I'll send him a message tonight. Now let's divide up the final written report so we don't duplicate work."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Sure. Since I've already taken detailed notes on the journal articles, I'll write the literature review."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Great, and I'd like to prepare the visual charts — I actually enjoy laying out graphs and diagrams. Then let's sit down together on Friday to write the conclusion, rather than doing it separately."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Deal. Now, what about our presentation slides? Are we happy with how they look at the moment?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Mostly, though I think the introduction feels a bit dry. What if we include a direct quote from one of the nurses we interviewed right at the start?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "I like that — it'll grab everyone's attention straight away. For the survey results slide, we currently have a huge table alongside the bar chart, and it's just repeating the same numbers."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Yes, let's remove the table completely so the slide looks cleaner."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "And in the colour theory background section, I noticed a lot of heavy technical terms like 'wavelength saturation' — I think we should simplify the language so non-specialists can follow easily."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f2",
+      "text": "Agreed. Finally, on the recommendations slide, there's just a list of bullet points right now. Adding a photograph of a calm, renovated waiting room would help the audience picture what we mean."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Perfect. I'll find a good licensed photo this evening and send the updated file over."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO findings from their preliminary survey surprised the students?",
+        "options": [
+         "Patients preferred grey walls to white ones.",
+         "Older patients liked warmer colours such as pale yellow.",
+         "Nurses cared more about lighting than wall colour.",
+         "Visitors were confused by colour-coded floor lines.",
+         "Doctors did not notice recent repainting in corridors."
+        ],
+        "answer": [
+         "C",
+         "D"
+        ],
+        "explain": "Nadia was 'genuinely shocked' that nurses cared more about lighting than paint (C), and Ben was 'amazed' that visitors found the colour-coded floor lines confusing (D). B and E were expected, and patients actually preferred white slightly over grey (not A)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "How did the students recruit most of their interview participants?",
+        "options": [
+         "through an online hospital forum",
+         "by putting up posters near the entrance",
+         "by emailing members of staff directly"
+        ],
+        "answer": "B",
+        "explain": "'putting up posters near the main entrance worked brilliantly — we got eighteen volunteers in two days.' Forum approval took too long, and emailing staff yielded only two replies."
+       },
+       {
+        "n": 24,
+        "q": "What problem did Nadia notice with the research articles she read?",
+        "options": [
+         "Many studies focused only on children's wards.",
+         "Most articles were more than five years old.",
+         "The statistical charts were too difficult to follow."
+        ],
+        "answer": "A",
+        "explain": "'The frustrating thing for me was that so many studies focused only on children's wards'. Charts were easy to follow, and quite a few papers came out in the last five years."
+       },
+       {
+        "n": 25,
+        "q": "What does Ben suggest the students do next?",
+        "options": [
+         "repeat the survey at the weekend",
+         "visit a newly built private clinic",
+         "ask an architect to review their draft"
+        ],
+        "answer": "C",
+        "explain": "Ben suggests 'emailing our draft to the architect who gave that guest lecture last term'. He says there is not enough time for another survey, and the private clinic is too far away."
+       },
+       {
+        "n": 26,
+        "q": "How will the students divide the writing of the final report?",
+        "options": [
+         "Ben will write the conclusion.",
+         "Nadia will prepare the visual charts.",
+         "They will draft the literature review together."
+        ],
+        "answer": "B",
+        "explain": "Nadia says 'I'd like to prepare the visual charts'. Ben will write the literature review, and they will write the conclusion together on Friday."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What change do the students decide to make to each section of their presentation? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "add a photograph"
+       },
+       {
+        "key": "B",
+        "text": "simplify the language"
+       },
+       {
+        "key": "C",
+        "text": "remove a table"
+       },
+       {
+        "key": "D",
+        "text": "lengthen the explanation"
+       },
+       {
+        "key": "E",
+        "text": "include a direct quote"
+       },
+       {
+        "key": "F",
+        "text": "change the order of slides"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Introduction",
+        "answer": "E",
+        "explain": "Nadia suggests: 'include a direct quote from one of the nurses we interviewed right at the start'."
+       },
+       {
+        "n": 28,
+        "q": "Survey results",
+        "answer": "C",
+        "explain": "They agree to 'remove the table completely' because it repeats the numbers in the bar chart."
+       },
+       {
+        "n": 29,
+        "q": "Colour theory background",
+        "answer": "B",
+        "explain": "Ben says 'we should simplify the language' to avoid heavy technical terms like 'wavelength saturation'."
+       },
+       {
+        "n": 30,
+        "q": "Recommendations",
+        "answer": "A",
+        "explain": "They decide on 'Adding a photograph of a calm, renovated waiting room'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The History and Design of Banknotes",
+    "context": "A lecture about the history and design of paper banknotes.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning, everyone. Today we're going to explore the history and design of banknotes — from the earliest paper money in Asia to the high-tech security features in your wallet right now."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Most historians agree that the world's first true banknotes appeared in China around a thousand years ago, in the Sichuan region. At the time, local merchants were still using heavy iron coins, which were difficult to carry over long distances and expensive to transport. To solve this problem, wealthy traders began leaving their coins with trusted agents and exchanging paper certificates instead."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "At first, these certificates were issued privately by groups of merchants. However, in the eleventh century, the government took over the system and began printing official paper notes itself. This allowed the state to control the supply and make the notes standard across wider regions."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "In Europe, paper money developed much later, mainly during the seventeenth century. Goldsmiths and early banks began accepting deposits of gold or silver coins for safekeeping. In return, the bank would give the customer a signed receipt promising to return the metal on demand. Eventually, people realised they could simply hand these paper slips to shopkeepers and traders instead of going back to collect the heavy coins."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Of course, as soon as banknotes became common, criminals tried to copy them. That led to centuries of clever design improvements. One surprising fact about traditional banknotes is that they aren't actually made from ordinary wood-pulp paper. Instead, most banknotes are made from cotton fibres, which makes them much stronger and able to survive being folded thousands of times or even accidentally washed."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Beyond the base material, printers add several layers of security so ordinary shoppers can quickly check whether a note is real. If you hold a note up to the light, you will usually see a watermark built directly into the material during manufacturing, rather than printed on the surface."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Other features can be checked without light. On many currencies, special raised ink is used for numbers and portraits, making certain areas feel slightly rough to the touch. This is also useful for people with visual impairments who need to tell one value from another quickly."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "In addition to printed patterns, many countries weave an ultra-thin plastic strip directly into the note itself. Because the strip runs right through the middle of the fibres, it is extremely difficult to imitate with an office scanner or printer."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Looking at more recent changes, in the last few decades a growing number of central banks — starting in Australia in the late 1980s — have switched away from cotton altogether. They now use a flexible material called polymer, which is water-resistant, much harder to tear, and lasts roughly two to four times longer in everyday circulation."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "There is also a hygiene advantage. Because polymer doesn't absorb moisture or dirt easily, laboratory studies suggest its smooth surface collects far fewer bacteria than rough cotton notes that pass through thousands of hands."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Finally, what happens when banknotes become too worn out to use? Instead of sending old notes to landfill, some banks shred them and recycle the waste into compost for local parks and gardens — while worn-out polymer notes can be melted down and turned into everyday plastic items like plant pots or building materials. That brings us nicely to next week's seminar on digital currencies."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Banknotes: history and design",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Early merchants in China replaced heavy ________ coins with paper certificates.",
+        "answer": [
+         "iron"
+        ],
+        "explain": "'local merchants were still using heavy iron coins, which were difficult to carry'."
+       },
+       {
+        "n": 32,
+        "q": "In the eleventh century, the ________ took control of issuing paper money.",
+        "answer": [
+         "government"
+        ],
+        "explain": "'in the eleventh century, the government took over the system and began printing official paper notes itself.'"
+       },
+       {
+        "n": 33,
+        "q": "In Europe, banks gave depositors a signed ________ for their gold or silver.",
+        "answer": [
+         "receipt"
+        ],
+        "explain": "'the bank would give the customer a signed receipt promising to return the metal on demand.'"
+       },
+       {
+        "n": 34,
+        "q": "Traditional banknotes are made from ________ fibres for extra strength.",
+        "answer": [
+         "cotton"
+        ],
+        "explain": "'most banknotes are made from cotton fibres, which makes them much stronger'."
+       },
+       {
+        "n": 35,
+        "q": "A ________ becomes visible when a note is held up to the light.",
+        "answer": [
+         "watermark"
+        ],
+        "explain": "'If you hold a note up to the light, you will usually see a watermark built directly into the material'."
+       },
+       {
+        "n": 36,
+        "q": "Raised ink makes numbers and portraits feel rough to the ________.",
+        "answer": [
+         "touch"
+        ],
+        "explain": "'special raised ink is used for numbers and portraits, making certain areas feel slightly rough to the touch.'"
+       },
+       {
+        "n": 37,
+        "q": "Many notes contain an ultra-thin ________ strip woven into the material.",
+        "answer": [
+         "plastic"
+        ],
+        "explain": "'many countries weave an ultra-thin plastic strip directly into the note itself.'"
+       },
+       {
+        "n": 38,
+        "q": "Some central banks have switched to a flexible material called ________.",
+        "answer": [
+         "polymer"
+        ],
+        "explain": "'They now use a flexible material called polymer, which is water-resistant, much harder to tear'."
+       },
+       {
+        "n": 39,
+        "q": "The smooth surface of newer notes collects fewer ________.",
+        "answer": [
+         "bacteria"
+        ],
+        "explain": "'its smooth surface collects far fewer bacteria than rough cotton notes'."
+       },
+       {
+        "n": 40,
+        "q": "Instead of going to landfill, shredded old notes may be recycled into ________.",
+        "answer": [
+         "compost"
+        ],
+        "explain": "'some banks shred them and recycle the waste into compost for local parks and gardens'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
