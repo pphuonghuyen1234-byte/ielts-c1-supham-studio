@@ -1,0 +1,1459 @@
+{
+ "id": "ielts-full-19",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 19",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Pinehurst Swimming Pool Course Enquiry",
+    "context": "A woman phones a local leisure centre to enrol her daughter in children's swimming lessons.",
+    "script": [
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Good morning, Pinehurst Swimming Pool. How can I help you today?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hello. I'm calling to book a place on your weekend swimming course for my daughter."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Of course, I can take your details now. First, could I have your full name?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes, it's Hannah Corbett. That's C, O, R, B, E, double T. Corbett."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Thank you, Ms Corbett. And how old is your daughter?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "She's seven years old. She turns eight in November."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Right, I'll put her in the junior group. What is your home address?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's 19 Chestnut Lane. That's C, H, E, S, T, N, U, T. Chestnut."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "And your postcode, please?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "PE4 9KL."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Great. Now, which level would suit her best? We have beginners for children who cannot swim yet, and improvers for those who can already swim a short distance."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh, she can swim about ten metres without floats, so improvers would be much better for her."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Fine. Our Sunday improvers group is completely full at the moment, I'm afraid, but we still have two spaces on Saturday."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Saturday works well for us. What time does it start?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "There's a session at 9.15, which is nearly full, and another one that starts at 10.30 in the morning. That one is usually quieter."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Let's go for the 10.30 session, please."
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Certainly. The course runs for eight weeks. The standard fee is £84, though if you already have a family leisure card, it's £72."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Oh, I do have one of those cards. So £72 is lovely. Does she need any special equipment?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "We provide swim caps and kickboards, so you'll need to bring swimming goggles, as we don't lend those out."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "No problem, she already has a pair. Is parking available outside?"
+     },
+     {
+      "sp": "Receptionist",
+      "v": "m1",
+      "text": "Yes, parking is free at weekends. One quick thing: the front entrance is being painted next week, so please use the side entrance near the tennis courts."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "The side entrance. Thank you very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Pinehurst Swimming Pool — Children's Course Booking Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Parent's name: Hannah ________",
+        "answer": [
+         "Corbett"
+        ],
+        "explain": "The surname is spelled out: C-O-R-B-E-double T."
+       },
+       {
+        "n": 2,
+        "q": "Child's age: ________ years old",
+        "answer": [
+         "seven",
+         "7"
+        ],
+        "explain": "Hannah says 'She's seven years old.' Eight is mentioned as her upcoming birthday (distractor)."
+       },
+       {
+        "n": 3,
+        "q": "Address: 19 ________ Lane",
+        "answer": [
+         "Chestnut"
+        ],
+        "explain": "Spelled letter by letter: C-H-E-S-T-N-U-T."
+       },
+       {
+        "n": 4,
+        "q": "Postcode: ________",
+        "answer": [
+         "PE4 9KL",
+         "PE49KL"
+        ],
+        "explain": "Hannah gives the postcode directly as PE4 9KL."
+       },
+       {
+        "n": 5,
+        "q": "Course level: ________",
+        "answer": [
+         "improvers"
+        ],
+        "explain": "Because her daughter can already swim about ten metres, Hannah chooses 'improvers' rather than beginners."
+       },
+       {
+        "n": 6,
+        "q": "Day: ________",
+        "answer": [
+         "Saturday"
+        ],
+        "explain": "Sunday is full; Saturday still has two spaces."
+       },
+       {
+        "n": 7,
+        "q": "Session time: ________ a.m.",
+        "answer": [
+         "10.30",
+         "10:30"
+        ],
+        "explain": "Hannah chooses the quieter 10.30 session instead of 9.15."
+       },
+       {
+        "n": 8,
+        "q": "Fee with family leisure card: £________",
+        "answer": [
+         "72"
+        ],
+        "explain": "£84 is the standard fee; Hannah has a leisure card so she pays £72."
+       },
+       {
+        "n": 9,
+        "q": "Item to bring: swimming ________",
+        "answer": [
+         "goggles"
+        ],
+        "explain": "Swim caps and kickboards are provided; only goggles must be brought."
+       },
+       {
+        "n": 10,
+        "q": "Building access: use the ________ entrance",
+        "answer": [
+         "side"
+        ],
+        "explain": "The front entrance is being painted, so visitors must use the side entrance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Greenhaven Community Farm Open Day",
+    "context": "A farm coordinator welcomes visitors to an annual open day at Greenhaven Community Farm.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Good morning, everyone, and welcome to Greenhaven Community Farm's annual open day. I'm glad to see so many families here despite the cloudy sky."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "For those of you visiting for the first time, the farm was started fifteen years ago on a strip of unused council land. People sometimes assume it was set up as a commercial business to supply supermarkets, or as a fundraising project for the local hospital. Actually, its main purpose has always been to give city children real experience of farming and looking after animals."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "About today's charges: entry to the main site is still £3 for adults, and lunches in the picnic area are paid for separately. However, thanks to a generous local sponsor, the tractor ride around the fields is completely free today, so do make the most of it."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Just a couple of safety reminders before you explore. Photos are very welcome everywhere on the farm. However, please don't feed the goats with your own bread or snacks, as it can make them ill. And because we had heavy rain overnight, the paths near the fields are quite muddy, so I strongly advise you to wear sturdy shoes."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "We're also proud to show off our newest addition. Many of you will remember our butterfly garden, which opened three years ago, and the herb-drying shed from last summer. Just this spring, we finished building a small cheese-making room, where volunteers will be giving short tours every hour."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "Now let me point out what's happening in each part of the farm. Right ahead of you is the Old Barn. Inside, there is a display of old farm tools used in this region a century ago. Beyond that is South Paddock, which is where our goats live. Supervised goat-feeding sessions run there at eleven and two o'clock, using the special pellets we provide."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "In the Courtyard next to the office, you'll find stalls selling homemade jam and honey, all made right here on the farm. Behind the courtyard sits the large Greenhouse. At midday, our head gardener will give a talk on composting there, which is ideal if you want to recycle kitchen waste at home."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f2",
+      "text": "If you walk past the chicken coops, you'll reach the Craft Shed. There's no pottery painting this year, unfortunately, but one of our local makers is doing a demonstration of wool spinning throughout the afternoon. Finally, at the far end by the Duck Pond, we've set up a shaded seating area under the willow trees where you can rest. By the way, if you arrived by bike, bicycle parking is just outside the main entrance gate. Have a wonderful day!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was Greenhaven Community Farm originally created?",
+        "options": [
+         "to raise money for a local hospital",
+         "to give city children experience of farming",
+         "to supply organic vegetables to supermarkets"
+        ],
+        "answer": "B",
+        "explain": "The coordinator states 'its main purpose has always been to give city children real experience of farming'."
+       },
+       {
+        "n": 12,
+        "q": "What is free for visitors during today's open day?",
+        "options": [
+         "the tractor ride around the fields",
+         "entry to the main site for adults",
+         "lunches in the picnic area"
+        ],
+        "answer": "A",
+        "explain": "Entry for adults is £3 and lunches cost extra, while 'the tractor ride around the fields is completely free today'."
+       },
+       {
+        "n": 13,
+        "q": "What does the coordinator advise visitors to do?",
+        "options": [
+         "avoid taking photographs of the animals",
+         "bring bread from home to feed the goats",
+         "wear sturdy shoes because of muddy paths"
+        ],
+        "answer": "C",
+        "explain": "Because of heavy rain overnight, the paths are muddy and visitors are advised to 'wear sturdy shoes'."
+       },
+       {
+        "n": 14,
+        "q": "What is the newest project on the farm?",
+        "options": [
+         "a flower garden for butterflies",
+         "a small cheese-making room",
+         "a herb-drying shed"
+        ],
+        "answer": "B",
+        "explain": "The butterfly garden opened three years ago and the herb-drying shed last summer; the cheese-making room was finished 'just this spring'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which activity or facility can be found at each area of the farm? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "pottery painting for children"
+       },
+       {
+        "key": "B",
+        "text": "a display of old farm tools"
+       },
+       {
+        "key": "C",
+        "text": "homemade jam and honey sales"
+       },
+       {
+        "key": "D",
+        "text": "a shaded seating area"
+       },
+       {
+        "key": "E",
+        "text": "a talk on composting"
+       },
+       {
+        "key": "F",
+        "text": "goat-feeding sessions"
+       },
+       {
+        "key": "G",
+        "text": "bicycle parking"
+       },
+       {
+        "key": "H",
+        "text": "a demonstration of wool spinning"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Old Barn",
+        "answer": "B",
+        "explain": "Inside the Old Barn 'there is a display of old farm tools'."
+       },
+       {
+        "n": 16,
+        "q": "South Paddock",
+        "answer": "F",
+        "explain": "'Supervised goat-feeding sessions run there at eleven and two o'clock.'"
+       },
+       {
+        "n": 17,
+        "q": "Courtyard",
+        "answer": "C",
+        "explain": "Stalls in the Courtyard are 'selling homemade jam and honey'."
+       },
+       {
+        "n": 18,
+        "q": "Greenhouse",
+        "answer": "E",
+        "explain": "The head gardener gives 'a talk on composting' in the Greenhouse at midday."
+       },
+       {
+        "n": 19,
+        "q": "Craft Shed",
+        "answer": "H",
+        "explain": "There is 'a demonstration of wool spinning' in the Craft Shed. Pottery painting is cancelled (distractor A)."
+       },
+       {
+        "n": 20,
+        "q": "Duck Pond",
+        "answer": "D",
+        "explain": "By the Duck Pond there is 'a shaded seating area under the willow trees'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Student Project: Campus Bicycle Repair Station",
+    "context": "Two engineering students, Nadia and Ben, discuss their proposal for a campus bicycle repair station with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Nadia and Ben. I've read the draft proposal for your campus bicycle repair station. How did you decide on this topic?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Well, neither of us actually cycles to campus, so it wasn't personal experience, and the university hadn't asked us to look into transport either."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "What started it was reading the student forum. Several students complained about getting flat tyres on campus with nowhere to pump them up. And when we chatted to cyclists, we realised many of them struggle to afford repairs at commercial bike shops."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good motivation. Did you learn anything unexpected from your questionnaire?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "We already knew lots of students owned bikes, and cycling in winter didn't look especially high. What really surprised me was how often students needed minor repairs — things like loose brakes or slipping chains, almost every other month."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "That certainly justifies the station. Now, what about choosing a site?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "We had a bit of trouble there. The student union was really supportive and gave us permission straight away. The spot near the main library is actually quite central, but the absolute best site, right outside the engineering building, is reserved for delivery vans, so we couldn't use it."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Yes, access for deliveries is always tight. Before you present your final plan next Friday, there's one essential step I'd recommend. You don't need to survey first-year students again, and talking to local bike shops can wait until after grading. What you really should do is check the maintenance costs with the estates office, because they will have to fund replacement tools."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "We'll email them this afternoon. In terms of finishing the report, Ben is much quicker with spreadsheets than I am, so he's going to produce the cost breakdown by himself, and I'll handle the slides."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Sensible division of labour. Let me give you brief feedback on each section of your draft. First, your background section goes on far too long about the history of cycling in the city — you should reduce that considerably and focus on the campus."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Fair point. What about the design plan?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "It's clearly written, though it would be much easier for managers to picture if you included more visual examples, such as sketches or photos of similar tool stands. In your budget table, look closely at row four — I spotted a calculation error in the total for replacement pumps."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Oh, thanks for catching that! And the maintenance schedule?"
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "It mentions monthly checks, which is fine, but you haven't clarified who will actually carry them out — student volunteers or campus staff. Fix that, and you'll have a very strong proposal."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO reasons do the students give for choosing a bicycle repair station as their project topic?",
+        "options": [
+         "The university asked them to investigate transport.",
+         "Many students struggle to afford shop repairs.",
+         "A nearby city recently built a similar station.",
+         "Several students complained about flat tyres on campus.",
+         "They are both keen cyclists themselves."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "They saw complaints about flat tyres on the student forum (D) and learned that many students struggle to afford commercial shop repairs (B)."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Nadia most in the survey results?",
+        "options": [
+         "how few students owned bicycles",
+         "how many students cycled during winter",
+         "how often students needed minor repairs"
+        ],
+        "answer": "C",
+        "explain": "Nadia says 'What really surprised me was how often students needed minor repairs'."
+       },
+       {
+        "n": 24,
+        "q": "What problem did the students face when choosing a location?",
+        "options": [
+         "The area near the main library was too small.",
+         "The best site was reserved for delivery vans.",
+         "The student union refused to give permission."
+        ],
+        "answer": "B",
+        "explain": "Ben explains that the best site outside the engineering building 'is reserved for delivery vans'."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel suggest the students do before their presentation?",
+        "options": [
+         "check the maintenance costs with the estates office",
+         "interview staff from local bike shops",
+         "survey first-year students again"
+        ],
+        "answer": "A",
+        "explain": "Dr Patel recommends that they 'check the maintenance costs with the estates office'. The other two options are rejected."
+       },
+       {
+        "n": 26,
+        "q": "Who will produce the cost breakdown?",
+        "options": [
+         "Nadia alone",
+         "Ben alone",
+         "Nadia and Ben together"
+        ],
+        "answer": "B",
+        "explain": "Nadia says Ben 'is going to produce the cost breakdown by himself'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What comment does Dr Patel make about each section of the proposal? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "include more visual examples"
+       },
+       {
+        "key": "B",
+        "text": "reduce the amount of background history"
+       },
+       {
+        "key": "C",
+        "text": "clarify who will carry out regular checks"
+       },
+       {
+        "key": "D",
+        "text": "add a comparison with another campus"
+       },
+       {
+        "key": "E",
+        "text": "keep it exactly as it is"
+       },
+       {
+        "key": "F",
+        "text": "correct a calculation error"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Background section",
+        "answer": "B",
+        "explain": "Dr Patel says it 'goes on far too long about the history of cycling in the city'."
+       },
+       {
+        "n": 28,
+        "q": "Design plan",
+        "answer": "A",
+        "explain": "He suggests including 'more visual examples, such as sketches or photos'."
+       },
+       {
+        "n": 29,
+        "q": "Budget table",
+        "answer": "F",
+        "explain": "He spotted 'a calculation error in the total for replacement pumps'."
+       },
+       {
+        "n": 30,
+        "q": "Maintenance schedule",
+        "answer": "C",
+        "explain": "They need to clarify whether student volunteers or campus staff will carry out the monthly checks."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · The Discovery and Uses of Natural Rubber",
+    "context": "A university lecturer gives a talk on the history, chemistry and modern production of natural rubber.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good morning. Today we're going to look at a material we encounter every single day, yet rarely think about: natural rubber. Long before Europeans ever saw rubber, indigenous peoples in Mesoamerica were already harvesting it from native trees."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "They collected a milky liquid called latex by making careful cuts in the bark of the tree. Once dried and shaped, this material was remarkably flexible and waterproof. Historical records show they used it to make waterproof boots as well as heavy bouncing balls for ceremonial games."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "When rubber reached Europe in the eighteenth century, manufacturers were fascinated, but the raw material had a serious drawback. In hot summer weather it softened and turned sticky, while in winter it became stiff and brittle, cracking easily. For decades, that limited how useful it could be."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The breakthrough came in 1839. An American inventor named Charles Goodyear accidentally dropped a mixture of rubber and sulphur onto a hot stove. Instead of melting, the material transformed into a stable, elastic substance that stayed flexible in both heat and cold. This process, known as vulcanisation, transformed rubber into a major industrial material."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Demand soared in the late nineteenth century, especially after the invention of the inflatable tyre for bicycles and later for motor cars. At that time, almost all natural rubber came from wild trees in the Amazon basin, making Brazil extremely wealthy."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "However, Brazil's monopoly did not last. In 1876, a British explorer called Henry Wickham collected around seventy thousand rubber tree seeds and transported them out of Brazil to Kew Gardens in London. From there, young plants were shipped to tropical colonies, and large plantations expanded rapidly in Southeast Asia, particularly in Malaysia and Indonesia."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The next major shift occurred during the Second World War. When supplies from Southeast Asia were cut off, governments poured money into researching synthetic rubber made from petroleum. Synthetic alternatives now account for more than half of all rubber used globally."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Even so, natural rubber remains irreplaceable in certain demanding applications. Most notably, it is still preferred for aircraft tyres because it resists heat far better than most synthetic types during heavy landings. Today, scientists and growers face the twin challenges of protecting remaining tropical forests from clearing and improving working conditions for the small farmers who still produce most of the world's supply."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Natural Rubber: History and Modern Uses",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Early use in Mesoamerica: latex was collected by cutting the ________ of the tree.",
+        "answer": [
+         "bark"
+        ],
+        "explain": "The lecturer says they collected latex 'by making careful cuts in the bark of the tree'."
+       },
+       {
+        "n": 32,
+        "q": "It was used to make playing balls and waterproof ________.",
+        "answer": [
+         "boots"
+        ],
+        "explain": "They used it 'to make waterproof boots as well as heavy bouncing balls'."
+       },
+       {
+        "n": 33,
+        "q": "Drawback of raw rubber: sticky in summer and ________ in winter.",
+        "answer": [
+         "brittle"
+        ],
+        "explain": "'in winter it became stiff and brittle, cracking easily'."
+       },
+       {
+        "n": 34,
+        "q": "1839: Charles Goodyear discovered vulcanisation using heat and ________.",
+        "answer": [
+         "sulphur"
+        ],
+        "explain": "He dropped 'a mixture of rubber and sulphur onto a hot stove'."
+       },
+       {
+        "n": 35,
+        "q": "Industrial demand rose sharply after the invention of the inflatable ________.",
+        "answer": [
+         "tyre"
+        ],
+        "explain": "'after the invention of the inflatable tyre for bicycles and later for motor cars'."
+       },
+       {
+        "n": 36,
+        "q": "1876: Henry Wickham took thousands of rubber tree ________ out of Brazil.",
+        "answer": [
+         "seeds"
+        ],
+        "explain": "He 'collected around seventy thousand rubber tree seeds'."
+       },
+       {
+        "n": 37,
+        "q": "New plantations grew quickly in Southeast ________.",
+        "answer": [
+         "Asia"
+        ],
+        "explain": "'large plantations expanded rapidly in Southeast Asia'."
+       },
+       {
+        "n": 38,
+        "q": "World War II supply cuts sped up research into ________ rubber.",
+        "answer": [
+         "synthetic"
+        ],
+        "explain": "'governments poured money into researching synthetic rubber'."
+       },
+       {
+        "n": 39,
+        "q": "Natural rubber is still used in aircraft tyres because it resists ________ well.",
+        "answer": [
+         "heat"
+        ],
+        "explain": "'because it resists heat far better than most synthetic types'."
+       },
+       {
+        "n": 40,
+        "q": "Current goals include forest protection and better working ________ for small farmers.",
+        "answer": [
+         "conditions"
+        ],
+        "explain": "'improving working conditions for the small farmers'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · The Surprising History of the Umbrella",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Today, most people think of the umbrella as a simple, throwaway tool for keeping off the rain. Yet for most of its four-thousand-year history, it was neither cheap nor designed for wet weather. Archaeological carvings from ancient Egypt, Mesopotamia and China show attendants holding wide canopies over rulers to protect them from the fierce sun. The very word 'umbrella' comes from the Latin *umbra*, meaning shade. In these early societies, a parasol was a clear symbol of power and social status: only emperors, priests and wealthy nobles were permitted to walk beneath one."
+     },
+     {
+      "label": "",
+      "text": "China is generally credited with turning the sunshade into a practical rain shield. More than two thousand years ago, Chinese craftspeople began coating paper parasols with wax and lacquer so that water would roll off instead of soaking through. As trade routes linked East and West, the idea eventually travelled to Europe during the sixteenth century. Early European umbrellas, however, were bulky and awkward. They were built from heavy wood or whalebone frames covered with thick oiled cloth, making them so heavy that carrying one in a strong breeze required two hands."
+     },
+     {
+      "label": "",
+      "text": "Even more surprising was the hostility umbrellas initially faced in Britain. Until the mid-eighteenth century, carrying one in public was widely viewed as unmanly — a habit fit only for women or wealthy foreigners. That attitude began to shift largely thanks to a persistent philanthropist named Jonas Hanway. After travelling widely in Persia and Europe, Hanway started carrying an umbrella everywhere he went in London, ignoring mocking shouts from street crowds and angry coach drivers, who feared losing passengers whenever it rained. Hanway kept walking with his umbrella for nearly thirty years, and by the time of his death in 1786, umbrellas had become an ordinary sight in British cities."
+     },
+     {
+      "label": "",
+      "text": "Engineering advances transformed the object during the nineteenth and twentieth centuries. In 1852, an English manufacturer named Samuel Fox replaced bulky whalebone ribs with thin, U-shaped pieces of steel. Fox's frame was far stronger and much lighter, setting the standard design that is still familiar today. The next major change arrived in 1928, when the German inventor Hans Haupt developed a compact, folding umbrella that could fit comfortably inside a coat pocket or handbag. Later in the century, waterproof synthetic fabrics such as nylon replaced heavy cotton and silk, making umbrellas easier to carry and much quicker to dry."
+     },
+     {
+      "label": "",
+      "text": "Convenience, however, has brought an environmental drawback. Because modern umbrellas are inexpensive to mass-produce, people often abandon them the moment a rib bends in the wind. Globally, hundreds of millions of broken umbrellas are discarded every year, and most end up in landfill sites because their mixture of metal rods, plastic handles and synthetic cloth is difficult to take apart and recycle. A handful of designers and repair workshops are now trying to reverse this throwaway habit by building stronger, wind-resistant frames with replaceable parts — reminding us that even an everyday object deserves to last."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The earliest umbrellas were mainly intended to protect rulers from the sun.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1 says carvings show canopies used 'to protect them from the fierce sun' and the word comes from the Latin for shade."
+       },
+       {
+        "n": 2,
+        "q": "Ancient Chinese craftspeople used animal skins to make umbrellas waterproof.",
+        "answer": "FALSE",
+        "explain": "Paragraph 2 says they began 'coating paper parasols with wax and lacquer'."
+       },
+       {
+        "n": 3,
+        "q": "Umbrellas first arrived in Europe during the sixteenth century.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 states 'the idea eventually travelled to Europe during the sixteenth century'."
+       },
+       {
+        "n": 4,
+        "q": "Jonas Hanway invented the first folding umbrella in Britain.",
+        "answer": "FALSE",
+        "explain": "Hanway popularised carrying an umbrella in London (paragraph 3); Hans Haupt invented the folding umbrella in 1928 (paragraph 4)."
+       },
+       {
+        "n": 5,
+        "q": "London coach drivers welcomed Hanway because umbrellas kept their customers dry.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3 says coach drivers were angry because they 'feared losing passengers whenever it rained'."
+       },
+       {
+        "n": 6,
+        "q": "Samuel Fox became extremely wealthy after selling his steel umbrella frame.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 4 describes Fox's invention and its lasting influence, but does not mention his wealth."
+       },
+       {
+        "n": 7,
+        "q": "Some modern designers are creating umbrellas with parts that can be replaced.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5 mentions 'building stronger, wind-resistant frames with replaceable parts'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Early European umbrellas were covered in heavy ________ cloth.",
+        "answer": [
+         "oiled"
+        ],
+        "explain": "Paragraph 2: 'covered with thick oiled cloth'."
+       },
+       {
+        "n": 9,
+        "q": "Jonas Hanway was mocked for carrying an umbrella throughout ________.",
+        "answer": [
+         "London"
+        ],
+        "explain": "Paragraph 3: 'carrying an umbrella everywhere he went in London'."
+       },
+       {
+        "n": 10,
+        "q": "In 1852, Samuel Fox made lighter umbrella ribs using thin pieces of ________.",
+        "answer": [
+         "steel"
+        ],
+        "explain": "Paragraph 4: 'replaced bulky whalebone ribs with thin, U-shaped pieces of steel'."
+       },
+       {
+        "n": 11,
+        "q": "Hans Haupt created a compact folding umbrella in ________.",
+        "answer": [
+         "1928"
+        ],
+        "explain": "Paragraph 4: 'The next major change arrived in 1928'."
+       },
+       {
+        "n": 12,
+        "q": "Synthetic materials like ________ allow modern umbrellas to dry rapidly.",
+        "answer": [
+         "nylon"
+        ],
+        "explain": "Paragraph 4: 'waterproof synthetic fabrics such as nylon'."
+       },
+       {
+        "n": 13,
+        "q": "Most discarded umbrellas finish up in ________ because recycling them is difficult.",
+        "answer": [
+         "landfill sites"
+        ],
+        "explain": "Paragraph 5: 'most end up in landfill sites'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Biochar: Turning Farm Waste into Carbon-Rich Soil",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Deep in the Amazon rainforest, patches of remarkably dark, fertile soil exist beside thin, poor earth that struggles to support crops. Known locally as *terra preta* — literally 'dark earth' — these plots were created by indigenous farming communities hundreds of years ago. Archaeologists discovered that they are filled with tiny fragments of charcoal mixed with food scraps, bones and pottery. Remarkably, these soils remain rich in nutrients centuries later. Today, soil scientists are studying a modern version of that ancient material, called biochar, as a tool for improving agriculture and tackling climate change."
+     },
+     {
+      "label": "B",
+      "text": "Biochar looks much like ordinary barbecue charcoal, but it is produced specifically for use in soil. It is made through a process called pyrolysis: plant waste such as rice husks, straw, wood chips or nut shells is heated to high temperatures inside a sealed container with very little oxygen. Because there is hardly any oxygen present, the material does not burn away into ash. Instead, it turns into a lightweight, carbon-rich black solid filled with microscopic pores, almost like a tiny hard sponge."
+     },
+     {
+      "label": "C",
+      "text": "That porous structure explains why biochar can make such a difference to struggling soils. Like a sponge, its countless tiny spaces soak up rainwater and hold it near plant roots during dry spells. It also attracts and traps key nutrients such as nitrogen and phosphorus, stopping them from washing away during heavy rain. In addition, the pores offer safe shelter for helpful soil microbes and fungi. Field trials in tropical regions with sandy or acidic ground have often recorded higher crop yields after farmers added modest amounts of biochar, though results are usually less dramatic in soils that are already naturally fertile."
+     },
+     {
+      "label": "D",
+      "text": "What excites climate researchers is what happens to the carbon itself. As plants grow, they pull carbon dioxide from the atmosphere. When leftover stalks or leaves rot naturally on the ground, most of that carbon returns to the air within a few years. Turning the same waste into biochar locks roughly half of that carbon into a stubborn chemical form that resists decay for centuries, sometimes over a thousand years. Burying biochar in farmland therefore acts as a long-term carbon store, gently removing carbon dioxide from the active atmosphere."
+     },
+     {
+      "label": "E",
+      "text": "Despite this promise, biochar is far from an instant fix. Producing clean, high-quality biochar requires carefully controlled kilns; cheap, open burning produces heavy smoke and releases harmful gases. Transporting bulky farm waste to processing centres is also expensive, and applying large volumes per hectare can be costly for small-scale growers. Furthermore, if biochar is applied before being mixed with compost or fertiliser, it can temporarily absorb soil nutrients itself, leaving young crops short of food during their first season."
+     },
+     {
+      "label": "F",
+      "text": "Most agronomists therefore argue for a realistic approach. Rather than treating biochar as a miracle replacement for good farming habits, it works best as part of a wider system alongside composting, crop rotation and careful water management. Small, local kilns that process waste right on the farm appear to cut transport costs and give growers extra value from leftovers they once burned in the open air. Used thoughtfully, an idea first perfected in the Amazon may help modern farmers grow more reliable harvests while keeping carbon safely underground."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "An ancient soil technique rediscovered"
+       },
+       {
+        "key": "ii",
+        "text": "How biochar is made without burning to ash"
+       },
+       {
+        "key": "iii",
+        "text": "Benefits for dry and nutrient-poor soils"
+       },
+       {
+        "key": "iv",
+        "text": "Locking carbon away for the long term"
+       },
+       {
+        "key": "v",
+        "text": "Practical barriers to widespread adoption"
+       },
+       {
+        "key": "vi",
+        "text": "A balanced way forward for farming"
+       },
+       {
+        "key": "vii",
+        "text": "Why chemical fertilisers are being banned"
+       },
+       {
+        "key": "viii",
+        "text": "The rise of commercial barbecue charcoal"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A introduces *terra preta*, created centuries ago in the Amazon, and its modern counterpart biochar."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B explains pyrolysis: heating plant waste with little oxygen so it does not turn to ash."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C describes how pores hold water and nutrients, boosting yields in poor, dry, sandy or acidic soils."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D explains how biochar locks carbon in a stable form underground for centuries."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E outlines challenges: expensive kilns, transport costs, and nutrient absorption if poorly used."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F recommends using biochar realistically alongside other good farming practices."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What did archaeologists find inside patches of terra preta?",
+        "options": [
+         "Volcanic ash deposited by ancient eruptions",
+         "Charcoal fragments mixed with household waste",
+         "Thick layers of imported river sand",
+         "Modern plastic packaging left by loggers"
+        ],
+        "answer": "B",
+        "explain": "Paragraph A: 'filled with tiny fragments of charcoal mixed with food scraps, bones and pottery'."
+       },
+       {
+        "n": 21,
+        "q": "During pyrolysis, plant waste does not turn into ash because",
+        "options": [
+         "it is soaked in water beforehand.",
+         "it is heated at very low temperatures.",
+         "it contains no natural carbon.",
+         "very little oxygen is allowed into the container."
+        ],
+        "answer": "D",
+        "explain": "Paragraph B: 'Because there is hardly any oxygen present, the material does not burn away into ash.'"
+       },
+       {
+        "n": 22,
+        "q": "Where has biochar generally shown the clearest improvement in crop yields?",
+        "options": [
+         "In poor, sandy or acidic soils",
+         "In naturally fertile farmland",
+         "In indoor hydroponic greenhouses",
+         "In areas with year-round freezing temperatures"
+        ],
+        "answer": "A",
+        "explain": "Paragraph C says higher yields occurred in 'tropical regions with sandy or acidic ground', while naturally fertile soils saw less dramatic effects."
+       },
+       {
+        "n": 23,
+        "q": "What mistake can cause problems when applying fresh biochar?",
+        "options": [
+         "Mixing it with too much rainwater",
+         "Using it only on rice crops",
+         "Applying it without first combining it with compost or fertiliser",
+         "Spreading it on top of plastic sheeting"
+        ],
+        "answer": "C",
+        "explain": "Paragraph E warns that if applied unmixed, 'it can temporarily absorb soil nutrients itself, leaving young crops short of food'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Biochar's microscopic pores act like a sponge, helping dry soil hold **(24)** and preventing valuable nutrients from washing away. Because producing it cleanly requires specialised equipment, high **(25)** can limit its use among small farmers. Still, combining biochar with composting offers a promising way to support crops while addressing **(26)** change.",
+      "options": [
+       {
+        "key": "A",
+        "text": "moisture"
+       },
+       {
+        "key": "B",
+        "text": "oxygen"
+       },
+       {
+        "key": "C",
+        "text": "costs"
+       },
+       {
+        "key": "D",
+        "text": "ash"
+       },
+       {
+        "key": "E",
+        "text": "pests"
+       },
+       {
+        "key": "F",
+        "text": "climate"
+       },
+       {
+        "key": "G",
+        "text": "smoke"
+       },
+       {
+        "key": "H",
+        "text": "roots"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph C: its tiny spaces 'soak up rainwater and hold it near plant roots during dry spells'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "C",
+        "explain": "Paragraph E: kilns, transport and application 'can be costly for small-scale growers'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "F",
+        "explain": "Paragraphs A and D explain biochar's role in 'tackling climate change' by storing carbon."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Counting on Our Fingers: Why the Body Shapes Early Maths",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Walk into many primary classrooms and you will notice a quiet rule: sooner or later, pupils are encouraged to stop counting on their fingers and put their hands under the desk. Adults tend to view finger counting as a sign that a child has failed to memorise basic facts properly. Yet over the past three decades, research in neuroscience and educational psychology has steadily challenged that assumption. Far from being a lazy crutch, our fingers appear to play a surprisingly deep role in how the human brain learns to understand numbers."
+     },
+     {
+      "label": "",
+      "text": "To see why, it helps to start with the foundations of numerical thought. Cognitive neuroscientist Stanislas Dehaene has shown that humans — like many other animals — possess an innate 'number sense' that allows us to tell rough quantities apart without any schooling, such as noticing which plate holds more biscuits. Exact arithmetic, however, requires symbols and structured counting. Here the human body provides our first natural tool: ten fingers that are always present, easy to see and simple to match one-to-one with objects in the world."
+     },
+     {
+      "label": "",
+      "text": "The connection runs deeper than convenience. Neuroscientist Brian Butterworth investigated how the brain stores knowledge of both numbers and fingers, finding that the regions responsible for controlling and recognising our fingers overlap closely with those active during calculation. When young children have difficulty telling which finger has been touched while their eyes are closed, studies show they often struggle with early arithmetic as well. In my view, this evidence makes it hard to dismiss finger use as merely a passing childhood habit."
+     },
+     {
+      "label": "",
+      "text": "Developmental psychologist Karen Fuson documented how children naturally grow through stages when using their hands. Beginners typically count every single finger from one upwards to add two small numbers. With practice, they discover more efficient strategies, such as holding the larger number in their head and 'counting on' using their fingers for the smaller amount. Gradually, the physical movements shrink into mental images, allowing faster calculation without losing understanding. Suppressing finger counting too early may actually force pupils to skip a vital bridge between physical objects and abstract symbols."
+     },
+     {
+      "label": "",
+      "text": "Bodily involvement does not disappear in adulthood either. Cognitive scientist Rafael Núñez has explored how gestures and physical metaphors support even advanced mathematical ideas, from imagining numbers along a left-to-right line to describing functions as 'rising' or 'approaching' a limit. Based on this growing body of work, education researcher Jo Boaler argues strongly against banning fingers in primary schools. In her view, students who are allowed to visualise numbers through their hands develop stronger brain connections and greater mathematical confidence, rather than becoming trapped in slow habits."
+     },
+     {
+      "label": "",
+      "text": "Of course, nobody suggests that teenagers should still be counting individual fingers to solve six plus three during exams. Fluency with basic facts remains genuinely useful because it frees working memory for more complex problem-solving. The real lesson is about timing and attitude. Teachers should feel comfortable treating finger counting as a smart early strategy to be guided towards efficiency, not a mistake to be punished. When adults stop hiding children's hands beneath the desk, maths stops feeling like an arbitrary list of rules to memorise and starts making physical sense."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Counting on fingers is usually a sign that a child is lazy.",
+        "answer": "NO",
+        "explain": "Paragraph 1 says 'Far from being a lazy crutch, our fingers appear to play a surprisingly deep role'."
+       },
+       {
+        "n": 28,
+        "q": "Evidence linking finger recognition and calculation makes it difficult to dismiss finger use as unimportant.",
+        "answer": "YES",
+        "explain": "Paragraph 3 states: 'In my view, this evidence makes it hard to dismiss finger use as merely a passing childhood habit.'"
+       },
+       {
+        "n": 29,
+        "q": "Primary school teachers in most countries now receive special training in finger-based maths.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage discusses research and recommendations for teachers, but makes no claim about training in most countries."
+       },
+       {
+        "n": 30,
+        "q": "Teachers should guide students from finger counting towards faster strategies rather than punishing them.",
+        "answer": "YES",
+        "explain": "Paragraph 6 says 'treating finger counting as a smart early strategy to be guided towards efficiency, not a mistake to be punished'."
+       },
+       {
+        "n": 31,
+        "q": "Memorising basic number facts serves no useful purpose in modern education.",
+        "answer": "NO",
+        "explain": "Paragraph 6 notes that 'Fluency with basic facts remains genuinely useful because it frees working memory'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Stanislas Dehaene"
+       },
+       {
+        "key": "B",
+        "text": "Brian Butterworth"
+       },
+       {
+        "key": "C",
+        "text": "Karen Fuson"
+       },
+       {
+        "key": "D",
+        "text": "Rafael Núñez"
+       },
+       {
+        "key": "E",
+        "text": "Jo Boaler"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "studied how the brain regions for fingers and calculation overlap",
+        "answer": "B",
+        "explain": "Paragraph 3: Brian Butterworth found those brain regions 'overlap closely'."
+       },
+       {
+        "n": 33,
+        "q": "described an innate ability to compare rough quantities without schooling",
+        "answer": "A",
+        "explain": "Paragraph 2: Stanislas Dehaene researched our innate 'number sense'."
+       },
+       {
+        "n": 34,
+        "q": "advocates allowing children to use their fingers in primary school",
+        "answer": "E",
+        "explain": "Paragraph 5: Jo Boaler 'argues strongly against banning fingers in primary schools'."
+       },
+       {
+        "n": 35,
+        "q": "examined how gestures support even advanced mathematical ideas",
+        "answer": "D",
+        "explain": "Paragraph 5: Rafael Núñez explored how 'gestures and physical metaphors support even advanced mathematical ideas'."
+       },
+       {
+        "n": 36,
+        "q": "documented how pupils shift from counting every finger to counting on",
+        "answer": "C",
+        "explain": "Paragraph 4: Karen Fuson described those developmental stages."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why are fingers described as a useful first tool for exact arithmetic?",
+        "options": [
+         "They can replace all forms of written symbols.",
+         "They stop children from making any mistakes in exams.",
+         "They are always available and easy to match with objects.",
+         "They teach multiplication faster than calculators."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 2 calls fingers 'always present, easy to see and simple to match one-to-one with objects'."
+       },
+       {
+        "n": 38,
+        "q": "What might happen if adults stop children from counting on their fingers too early?",
+        "options": [
+         "Children may skip a vital link between physical objects and symbols.",
+         "Children will automatically memorise number facts faster.",
+         "Children will lose their innate ability to notice rough quantities.",
+         "Children will start counting on their toes instead."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 4 warns that suppressing it too early 'may actually force pupils to skip a vital bridge between physical objects and abstract symbols'."
+       },
+       {
+        "n": 39,
+        "q": "Why does the writer say fluency with basic number facts still matters?",
+        "options": [
+         "It proves that fingers are unhelpful after age six.",
+         "It eliminates the need for any visual metaphors.",
+         "It replaces problem-solving skills in secondary school.",
+         "It frees working memory for harder problems."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 6 explains that fluency 'frees working memory for more complex problem-solving'."
+       },
+       {
+        "n": 40,
+        "q": "Which is the best title for this passage?",
+        "options": [
+         "Why schools should ban mental arithmetic",
+         "How our hands help the brain learn maths",
+         "The history of ten-based counting systems",
+         "Inside the minds of adult mathematicians"
+        ],
+        "answer": "B",
+        "explain": "The passage explains why finger counting and physical gestures support numerical understanding."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below compares the percentage of secondary school students participating in four types of after-school clubs across three countries in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Secondary school students in after-school clubs (%), 2023",
+     "unit": "%",
+     "labels": [
+      "Sports clubs",
+      "Music & drama",
+      "Science & coding",
+      "Art & craft"
+     ],
+     "series": [
+      {
+       "name": "Country X",
+       "values": [
+        58,
+        24,
+        19,
+        15
+       ]
+      },
+      {
+       "name": "Country Y",
+       "values": [
+        46,
+        35,
+        28,
+        22
+       ]
+      },
+      {
+       "name": "Country Z",
+       "values": [
+        39,
+        18,
+        34,
+        27
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart prompt (clubs, three countries, 2023).",
+      "vi": "Mở bài: diễn đạt lại yêu cầu đề bài (bốn loại câu lạc bộ, ba quốc gia, năm 2023)."
+     },
+     {
+      "en": "Overview: sports clubs were the most popular everywhere; Country X led in sports but trailed in science and art, while Country Y had strong participation across the board.",
+      "vi": "Tổng quan: câu lạc bộ thể thao phổ biến nhất ở cả ba nước; nước X cao nhất về thể thao nhưng thấp nhất ở khoa học và mỹ thuật, còn nước Y tham gia khá đồng đều."
+     },
+     {
+      "en": "Body 1: compare Sports clubs and Music & drama across X, Y and Z with exact figures.",
+      "vi": "Thân bài 1: so sánh số liệu cụ thể của câu lạc bộ Thể thao và Âm nhạc & kịch nghệ giữa ba nước X, Y, Z."
+     },
+     {
+      "en": "Body 2: compare Science & coding and Art & craft, noting Country Z's stronger figures.",
+      "vi": "Thân bài 2: so sánh câu lạc bộ Khoa học & lập trình và Mỹ thuật & thủ công, nhấn mạnh tỷ lệ cao hơn của nước Z."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of secondary school students who took part in four different after-school clubs in three countries (X, Y and Z) in 2023.\n\nOverall, sports clubs attracted the largest share of students in all three nations, whereas the other activities showed much greater variation. While Country X led in sports, it recorded the lowest participation in both science and coding and art and craft. In contrast, Country Z had the highest figures in those two categories.\n\nSports clubs accounted for 58% of students in Country X, noticeably higher than the 46% in Country Y and 39% in Country Z. A different pattern appeared in music and drama, where Country Y topped the list at 35%. This was eleven percentage points higher than Country X (24%) and nearly double the figure for Country Z, which stood at just 18%.\n\nFor the remaining two clubs, Country Z outperformed the others. In science and coding, 34% of students in Country Z participated, compared with 28% in Country Y and 19% in Country X. Similarly, art and craft attracted 27% of pupils in Country Z, followed by 22% in Country Y and only 15% in Country X.",
+    "notes": {
+     "en": "Accurate paraphrased introduction; clear overview highlighting main leaders and contrasts without dumping numbers; logical grouping into two body paragraphs; precise comparisons (*nearly double, eleven percentage points higher, outperformed*); about 200 words.",
+     "vi": "Mở bài diễn đạt lại chính xác; tổng quan rõ ràng nêu bật xu hướng dẫn đầu và sự tương phản mà không nhồi số liệu; chia hai đoạn thân bài hợp lý; so sánh chính xác (*nearly double, eleven percentage points higher, outperformed*); khoảng 200 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that governments should invest more money in building public parks and green spaces in cities, while others argue that this funding should be spent on improving housing and public transport.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both sides of the urban budget debate + state your opinion (housing and transport are the urgent priority, though green spaces still deserve steady investment).",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm về ngân sách đô thị + nêu lập trường (nhà ở và giao thông công cộng là ưu tiên cấp bách, nhưng không gian xanh vẫn cần đầu tư hợp lý)."
+     },
+     {
+      "en": "Body 1: arguments for investing in parks and green spaces — mental and physical health, cooling cities, community meeting places.",
+      "vi": "Thân bài 1: lý lẽ ủng hộ công viên và không gian xanh — sức khỏe thể chất và tinh thần, làm mát đô thị, nơi gặp gỡ cộng đồng."
+     },
+     {
+      "en": "Body 2: arguments for housing and public transport — basic need for affordable homes, cutting traffic congestion and pollution, supporting workers and low-income families.",
+      "vi": "Thân bài 2: lý lẽ ủng hộ nhà ở và giao thông công cộng — nhu cầu cơ bản về nhà ở vừa túi tiền, giảm ùn tắc và ô nhiễm, hỗ trợ người lao động và gia đình thu nhập thấp."
+     },
+     {
+      "en": "Conclusion: summarise both sides and propose integrating small green spaces into housing and transport developments.",
+      "vi": "Kết bài: tóm tắt hai quan điểm và đề xuất kết hợp mảng xanh nhỏ trong các dự án nhà ở và giao thông."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "As urban populations continue to grow, city governments face difficult decisions about how to spend limited budgets. Some people argue that greater investment should go into public parks and green spaces, while others believe that housing and public transport deserve priority. In my view, affordable housing and efficient transport must come first, although green spaces should not be ignored.\n\nSupporters of expanding parks point to clear benefits for both health and the environment. Living near trees and open lawns encourages residents to walk, exercise and relax outdoors, which can reduce stress and lower the risk of long-term illnesses. Green spaces also help cities cope with rising temperatures by providing shade and absorbing heat during summer. Furthermore, public parks serve as free meeting places where neighbours of different ages and incomes can spend time together, strengthening a sense of community.\n\nOn the other hand, those who prioritise housing and transport focus on people's daily necessities. In many large cities, rising rents force low-income workers to live far from their workplaces, creating long and exhausting commutes. Spending public money on affordable flats allows families to live safely and securely. Likewise, reliable buses and underground trains reduce traffic congestion, cut air pollution and make it easier for everyone to reach jobs and schools. A beautiful park offers little comfort to a family struggling to pay rent or stuck in traffic for two hours each day.\n\nIn conclusion, both sides address genuine urban needs. However, because secure shelter and dependable transport are essential foundations of city life, governments should direct the majority of their funds to those areas while still including smaller pocket parks and tree-lined streets within new housing projects.",
+    "notes": {
+     "en": "Balanced discussion of both views with a clear, nuanced position; well-structured topic sentences; natural linkers (*On the other hand, Likewise, However*); precise topic vocabulary (*affordable flats, traffic congestion, pocket parks*); accurate complex grammar; about 290 words.",
+     "vi": "Bàn luận cân bằng hai quan điểm kèm lập trường rõ ràng, có sắc thái; câu chủ đề mạch lạc; từ nối tự nhiên (*On the other hand, Likewise, However*); từ vựng chủ đề chính xác (*affordable flats, traffic congestion, pocket parks*); ngữ pháp câu phức chính xác; khoảng 290 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Can you tell me a little about the neighbourhood where you live?",
+      "model": "I live in a fairly quiet residential area about twenty minutes from the city centre. It's very convenient because there's a small park, a local market and several cafés within walking distance."
+     },
+     {
+      "q": "What do you like most about your neighbourhood?",
+      "model": "Probably the friendly atmosphere. Most of the shopkeepers know regular customers by name, so running everyday errands feels much more relaxed than going to a huge shopping mall."
+     },
+     {
+      "q": "What kind of weather do you prefer?",
+      "model": "I definitely prefer cool, dry weather, like late autumn. I find it much easier to concentrate on studying and spend time outdoors when it isn't too hot or humid."
+     },
+     {
+      "q": "Does the weather often affect your weekend plans?",
+      "model": "Sometimes, yes. During the rainy season my friends and I usually meet at a coffee shop or watch a film instead of going cycling or having a picnic."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a small local shop or market stall you enjoy visiting.",
+     "points": [
+      "where it is located",
+      "what it sells",
+      "how often you go there"
+     ],
+     "final": "and explain why you enjoy visiting it.",
+     "model": "I'd like to talk about a small family-run bakery just around the corner from my apartment. It's tucked into a narrow side street next to a pharmacy, so if you don't live nearby you might easily walk straight past it.\n\nIt doesn't sell a huge range of things — mainly crusty bread, sweet buns and simple iced coffee in the mornings. My favourite is their sesame loaf, which they take out of the oven around seven o'clock while it's still warm. I normally stop by two or three times a week, usually on my way to class.\n\nThe main reason I enjoy going there is the warmth of the atmosphere. The owner and her daughter run the counter together, and they always greet people with a genuine smile. Unlike a busy supermarket where everyone rushes through a self-checkout, they sometimes recommend something fresh or ask how my exams are going. It's only a five-minute visit, yet it always puts me in a good mood for the rest of the morning."
+    },
+    "questions": [
+     {
+      "q": "Do you think small shops like that will stay popular in the future?",
+      "model": "I hope so. People enjoy the convenience of big supermarkets, but small shops offer personal service and fresh local products that are hard to replace."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do many shoppers today prefer large supermarkets over small local shops?",
+      "model": "The biggest reasons are price and convenience. Supermarkets buy in bulk, so they can usually offer lower prices, and you can buy everything from fruit to laundry soap under one roof. That saves a lot of time for busy families, even if small shops often have fresher produce."
+     },
+     {
+      "q": "How do local shops and markets help build a sense of community?",
+      "model": "They give neighbours a reason to see each other regularly and have brief conversations. When people shop exclusively online or drive to out-of-town retail parks, they miss those everyday social connections. Over time, friendly street-level shops make an area feel safer and more welcoming."
+     },
+     {
+      "q": "Should local governments do more to support small independent businesses?",
+      "model": "Yes, I think they should, within reason. Small businesses often struggle with rising rents and online competition, so policies like lower business taxes or clean, walkable streets can really help. At the same time, shop owners also need to adapt, for example by accepting digital payments or offering home delivery."
+     }
+    ]
+   }
+  ]
+ }
+}

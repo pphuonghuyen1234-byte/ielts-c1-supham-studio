@@ -2815,6 +2815,54 @@
    "added": "2027-01-01",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "ielts-full-19",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 19",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-full-19.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-writing-17",
+   "exam": "ielts",
+   "kind": "writing",
+   "title": "IELTS Writing Test 17",
+   "level": "Band 6.5–7.0",
+   "stage": 2,
+   "file": "tests/ielts-writing-17.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-speaking-17",
+   "exam": "ielts",
+   "kind": "speaking",
+   "title": "IELTS Speaking Test 17",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-speaking-17.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-reading-17",
+   "exam": "cambridge",
+   "kind": "reading",
+   "title": "C1 Advanced Reading Test 17",
+   "level": "B2+ → C1",
+   "stage": 2,
+   "file": "tests/cam-reading-17.json",
+   "added": "2027-01-01",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {

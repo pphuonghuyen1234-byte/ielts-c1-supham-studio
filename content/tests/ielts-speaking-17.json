@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-17",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 17",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What kind of work or study are you doing at the moment?",
+      "model": "I'm currently in my final year of an undergraduate degree in economics, and I'm also doing a part-time internship with a market research firm. Balancing the two keeps my weekdays fairly packed, though it's been great for seeing how classroom theory applies to real client projects."
+     },
+     {
+      "q": "Do you prefer working or studying in complete silence, or with some background noise?",
+      "model": "It really depends on what I'm trying to get done. If I'm reading dense academic papers or writing an analytical report, I need total quiet so I don't lose my train of thought. For routine tasks like formatting spreadsheets, though, a bit of ambient café noise or instrumental music actually helps me stay focused."
+     },
+     {
+      "q": "At what time of day do you usually feel most productive?",
+      "model": "Definitely mid-morning, roughly between nine and noon. Once I've had a proper breakfast and a cup of tea, my head feels clearest, so I try to tackle my hardest tasks before lunch. By late afternoon, my concentration tends to dip noticeably."
+     },
+     {
+      "q": "Is being punctual important to you?",
+      "model": "Yes, very much so, because I feel that arriving late sends the message that you don't value the other person's time. Whenever I'm meeting someone for the first time or attending a formal appointment, I usually build in a fifteen-minute buffer just in case traffic slows me down."
+     },
+     {
+      "q": "How do you normally keep track of your appointments and deadlines?",
+      "model": "I rely on a digital calendar synced across my phone and laptop, with automatic reminders set for the night before and an hour ahead. On top of that, I still jot down my top three priorities on a small sticky note each morning, since crossing things off by hand feels oddly satisfying."
+     },
+     {
+      "q": "Do people in your country generally take punctuality seriously?",
+      "model": "In professional and academic settings, people certainly do, and turning up late to a job interview or a business meeting would be frowned upon. Among close friends meeting casually for dinner, however, there's usually a bit more flexibility, and arriving ten minutes past the hour rarely raises an eyebrow."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a documentary or public talk that changed the way you thought about a subject.",
+     "points": [
+      "what it was about",
+      "when and where you watched or listened to it",
+      "what surprised you most about it"
+     ],
+     "final": "and explain how it changed the way you think about that topic.",
+     "model": "I'd like to talk about a short documentary I watched on the craft of Foley artistry—the people who create everyday sound effects for films and television series. Before seeing it, I'd honestly never given much thought to where those background noises come from.\n\nI stumbled across it online about six months ago on a rainy Sunday evening when I was looking for something light to watch over dinner. It was only around thirty minutes long, and it followed two veteran sound artists inside a cluttered studio filled with strange props, trays of gravel, and old metal doors.\n\nWhat surprised me most was discovering that almost none of the subtle sounds you hear in a film are actually captured while the cameras are rolling on set. Dialogue has to be recorded cleanly, so things like footsteps on wet pavement, the rustle of a wool coat, or even the clink of a coffee cup are recreated afterwards in a studio, completely in sync with the picture. Watching a grown adult snap bundles of celery in front of a microphone to imitate the sound of breaking twigs—or flapping leather gloves to mimic a flock of birds taking off—was both hilarious and astonishing.\n\nIt completely changed the way I watch films and think about storytelling. Previously, I'd assumed that cinema was mainly a visual medium supported by a musical score, and I took realistic sound for granted. Now, whenever I watch a scene, I pay far closer attention to how carefully layered audio builds tension or makes a fictional world feel physically real. It also reminded me how much invisible craftsmanship goes into creative work that audiences rarely notice when it's done well."
+    },
+    "questions": [
+     {
+      "q": "Have you recommended this documentary to anyone else since watching it?",
+      "model": "Yes, I actually sent the link to two of my friends who are keen filmgoers. Neither of them knew much about Foley work either, and they both said they couldn't stop listening for studio-made footsteps the next time they went to the cinema."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do you think documentaries and long-form talks have become so popular in recent years?",
+      "model": "I think a lot of it comes down to sheer accessibility combined with information overload. With streaming platforms and podcasts available on every phone, people can explore complex subjects while commuting or cooking, rather than having to set aside hours to read a thick non-fiction book. At the same time, when short social media clips often oversimplify issues, many viewers seem genuinely hungry for deeper stories that take the time to explain context and human detail."
+     },
+     {
+      "q": "How reliable are documentaries as a source of information compared with academic books or news reports?",
+      "model": "They can be a fantastic starting point, especially for bringing dry statistics to life, but they definitely shouldn't be treated as completely objective truth. Because a documentary has to hold an audience's attention for an hour or two, filmmakers inevitably rely on editorial framing—choosing which interviews to include and which dramatic angle to emphasise. Academic books usually offer more rigorous evidence and counterarguments, whereas a good documentary excels at sparking curiosity so you go away and check the facts for yourself."
+     },
+     {
+      "q": "What usually makes people change their minds about an issue they previously felt certain about?",
+      "model": "In my experience, raw facts alone rarely shift someone's perspective if they already feel emotionally invested in a particular view. What tends to make a real difference is encountering a credible personal story or seeing the unintended consequences of a belief in a concrete, relatable way. Hearing from someone they already respect—or discovering an inconsistency without feeling attacked—also lowers people's defences enough for them to reconsider."
+     },
+     {
+      "q": "Should schools and universities make greater use of audio-visual media rather than relying mainly on textbooks?",
+      "model": "Used thoughtfully, audio-visual material can transform how students grasp abstract ideas, whether that's a historical event, a scientific process, or an unfamiliar culture. That said, I'd be cautious about letting videos replace sustained reading altogether, because passive watching doesn't always train students to analyse dense arguments or evaluate evidence closely. The healthiest approach is a blend of both: using documentaries or recorded lectures to ignite interest and provide visual context, then turning to written texts for deeper critical discussion."
+     }
+    ]
+   }
+  ]
+ }
+}

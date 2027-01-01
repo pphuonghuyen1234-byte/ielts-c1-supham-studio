@@ -1,0 +1,110 @@
+{
+ "id": "ielts-writing-17",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 17",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below compares the percentage of small, medium-sized, and large businesses in one country that adopted four digital technologies in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Adoption of four digital technologies by business size (%), 2024",
+     "unit": "%",
+     "labels": [
+      "Cloud storage",
+      "Accounting software",
+      "Online customer chat",
+      "Cybersecurity training"
+     ],
+     "series": [
+      {
+       "name": "Small (1–49 staff)",
+       "values": [
+        58,
+        72,
+        34,
+        41
+       ]
+      },
+      {
+       "name": "Medium (50–249 staff)",
+       "values": [
+        79,
+        86,
+        52,
+        68
+       ]
+      },
+      {
+       "name": "Large (250+ staff)",
+       "values": [
+        93,
+        95,
+        76,
+        88
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt by specifying the three business sizes, the four digital technologies, and the year (2024).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ ba quy mô doanh nghiệp, bốn công nghệ số và năm khảo sát (2024)."
+     },
+     {
+      "en": "Overview: adoption rose steadily with business size across all four tools; accounting software was the most widely adopted, while online customer chat was the least common.",
+      "vi": "Tổng quan: tỷ lệ áp dụng tăng đều theo quy mô doanh nghiệp ở cả bốn công nghệ; phần mềm kế toán được sử dụng phổ biến nhất, trong khi trò chuyện trực tuyến với khách hàng ít phổ biến nhất."
+     },
+     {
+      "en": "Body 1: report figures and comparisons for the two highest-adoption tools — accounting software and cloud storage.",
+      "vi": "Thân bài 1: trình bày số liệu và so sánh cho hai công nghệ có tỷ lệ áp dụng cao nhất là phần mềm kế toán và lưu trữ đám mây."
+     },
+     {
+      "en": "Body 2: report figures and wider gaps between small and large firms for cybersecurity training and online customer chat.",
+      "vi": "Thân bài 2: trình bày số liệu và khoảng cách chênh lệch lớn hơn giữa doanh nghiệp nhỏ và lớn đối với đào tạo an ninh mạng và trò chuyện trực tuyến với khách hàng."
+     }
+    ],
+    "modelBand": "Band 6.5–7.0",
+    "model": "The bar chart compares the proportion of small, medium-sized, and large enterprises in one country that had adopted four digital technologies in 2024.\n\nOverall, technology adoption rose consistently with company size across all four categories, with large firms recording the highest figures throughout. In addition, accounting software was the most widely used tool for every business size, whereas online customer chat remained the least common.\n\nLooking at the two most popular technologies, automated accounting software was used by almost all large companies, at 95%, compared with 86% of medium-sized firms and 72% of small businesses. A similar pattern appeared for cloud storage, although the gap between company sizes was slightly wider. While 93% of large enterprises relied on cloud storage, the figure fell to 79% among medium-sized firms and just 58% among small businesses.\n\nIn contrast, differences by company size were much more pronounced for cybersecurity training and online customer chat. Nearly nine in ten large companies (88%) provided cybersecurity training, more than double the rate among small firms (41%), while medium-sized businesses stood in between at 68%. Similarly, just over three-quarters of large enterprises (76%) offered online customer chat, compared with roughly half of medium-sized companies (52%) and only around a third of small businesses (34%).",
+    "notes": {
+     "en": "Clear overview highlighting both the overall size trend and the highest/lowest categories without listing exact figures; logical grouping of technologies by adoption level; varied numerical phrasing (*almost all, nearly nine in ten, more than double, just over three-quarters, roughly half*); accurate comparisons at Band 6.5–7.0; around 203 words.",
+     "vi": "Đoạn tổng quan rõ ràng, nêu bật xu hướng chung theo quy mô doanh nghiệp và hạng mục cao nhất/thấp nhất mà không đưa số liệu chi tiết; cách nhóm các công nghệ theo mức độ phổ biến rất hợp lý; diễn đạt số liệu linh hoạt (*almost all, nearly nine in ten, more than double, just over three-quarters, roughly half*); so sánh chính xác ở mức Band 6.5–7.0; khoảng 203 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Nowadays, many people change jobs and even careers several times during their working lives, rather than staying with a single employer for most of their adulthood.\n\nIs this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: contrast traditional lifelong employment with modern career mobility + state your stance (largely positive overall despite financial and organisational drawbacks).",
+      "vi": "Mở bài: đối chiếu việc làm gắn bó suốt đời trước đây với xu hướng chuyển việc ngày nay + nêu rõ quan điểm (nhìn chung là tích cực dù vẫn có một số hạn chế về tài chính và tổ chức)."
+     },
+     {
+      "en": "Body 1: advantages — broader skills, higher pay and motivation, better job fit (with a concrete career-switch example), and a more adaptable labour market.",
+      "vi": "Thân bài 1: lợi ích — mở rộng kỹ năng, tăng thu nhập và động lực, tìm được công việc phù hợp hơn (kèm ví dụ chuyển nghề cụ thể) và giúp thị trường lao động linh hoạt hơn."
+     },
+     {
+      "en": "Body 2: disadvantages — income instability, stress from constant retraining, and loss of experienced staff and institutional knowledge for businesses.",
+      "vi": "Thân bài 2: bất lợi — thu nhập thiếu ổn định, áp lực phải học lại liên tục và doanh nghiệp bị mất nhân sự giàu kinh nghiệm cũng như tri thức nội bộ."
+     },
+     {
+      "en": "Conclusion: summarise both sides and confirm that career mobility is mainly beneficial when supported by planning and lifelong learning.",
+      "vi": "Kết bài: tóm tắt hai mặt của vấn đề và khẳng định sự linh hoạt nghề nghiệp chủ yếu mang lại lợi ích nếu có sự chuẩn bị và học tập suốt đời."
+     }
+    ],
+    "modelBand": "Band 6.5–7.0",
+    "model": "In the past, it was common for workers to remain with a single company until retirement, whereas today many employees switch jobs or even enter entirely new fields several times during their careers. In my view, this trend is largely a positive development, as it encourages continuous learning and personal fulfilment, even though it can create certain challenges for financial stability and employers.\n\nThe primary advantage of frequent career mobility is that it enables individuals to broaden their skills and improve their earning potential. Staying in one role for decades can limit professional growth, while moving between organisations exposes workers to different management styles, technologies, and industry practices. Moreover, switching jobs allows people to leave unrewarding positions and find work that better matches their evolving interests and values. For instance, an employee who starts in customer service may later retrain in project management or digital marketing, gaining both higher pay and stronger motivation. From an economic perspective, a mobile workforce also helps companies fill emerging roles more quickly rather than leaving talent trapped in declining sectors.\n\nNevertheless, this shift carries clear drawbacks that should not be overlooked. Changing roles frequently can lead to periods of unemployment or unstable income, making it harder for workers to secure bank loans or plan long-term family finances. In addition, the pressure to constantly update qualifications can cause stress and burnout, particularly for older employees who may have caring responsibilities. Employers also suffer when experienced staff leave regularly, as businesses lose valuable institutional knowledge and must spend considerable time and money recruiting and training replacements.\n\nIn conclusion, although regular job and career changes can bring financial uncertainty and higher training costs for companies, the overall impact is beneficial. Provided that workers prepare thoughtfully for transitions and governments support accessible lifelong learning, greater career flexibility allows people to build more adaptable and satisfying working lives.",
+    "notes": {
+     "en": "Consistent position maintained from introduction to conclusion; clear paragraph progression with focused topic sentences; relevant, realistic career-change example in Body 1; balanced acknowledgement of drawbacks in Body 2; natural Band 6.5–7.0 collocations (*earning potential, institutional knowledge, lifelong learning*) and cohesive devices (*whereas, moreover, nevertheless, provided that*); around 308 words.",
+     "vi": "Lập trường nhất quán từ mở bài đến kết bài; các đoạn văn phát triển mạch lạc với câu chủ đề rõ ràng; ví dụ chuyển đổi nghề nghiệp thực tế, gần gũi ở thân bài 1; ghi nhận cân đối các mặt trái ở thân bài 2; sử dụng tự nhiên các cụm từ học thuật mức Band 6.5–7.0 (*earning potential, institutional knowledge, lifelong learning*) và từ nối chính xác (*whereas, moreover, nevertheless, provided that*); khoảng 308 từ."
+    }
+   }
+  ]
+ }
+}
