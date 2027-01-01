@@ -1,0 +1,649 @@
+{
+ "id": "cam-listening-18",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 18",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Using dictation software for work (Questions 1–2)",
+    "context": "You hear two friends talking about using dictation software to write emails and reports.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Are you still using that dictation app you downloaded last month? You seemed quite determined to give up typing altogether."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Yes, though I very nearly gave up on it in week one. It kept mangling specialist terms and clients' names, so fixing the mistakes took almost as long as typing the whole report from scratch."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "That sounds maddening. What changed your mind?"
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "I stopped expecting finished paragraphs straight out of my mouth. Now I just dictate rough bullet points while walking the dog, and tidy them up at my desk afterwards. Actually, the biggest win has been my wrists — the aching I used to get every afternoon has practically vanished."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I tried doing emails by voice on the train in, thinking it'd save me half an hour. I lasted two days. I just felt unbearably self-conscious muttering into my phone with strangers staring over their coffee cups."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Oh, I'd never dream of using it on a busy train either. If people can overhear you, it's completely impractical — you end up whispering, and the app misses half of what you say anyway."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Why did the man almost stop using the dictation software at first?",
+        "options": [
+         "He felt awkward speaking aloud in public places.",
+         "It struggled to transcribe technical vocabulary.",
+         "He expected it to format documents automatically."
+        ],
+        "answer": "B",
+        "explain": "The man says: 'It kept mangling specialist terms and clients' names, so fixing the mistakes took almost as long as typing'. Feeling awkward in public was the woman's issue, and he later mentions stopping expecting 'finished paragraphs', not automatic formatting."
+       },
+       {
+        "n": 2,
+        "q": "What do the two speakers agree about?",
+        "options": [
+         "The software is unsuitable for crowded environments.",
+         "The software saves significant time on long reports.",
+         "Dictating helps reduce physical strain from typing."
+        ],
+        "answer": "A",
+        "explain": "The woman stopped using it on the train because she felt self-conscious around strangers, and the man agrees: 'I'd never dream of using it on a busy train either. If people can overhear you, it's completely impractical'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Revamping a staff induction week (Questions 3–4)",
+    "context": "You hear two colleagues talking about a new induction programme they are designing for new staff.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "I've just read through the feedback from our last batch of new starters, and it's pretty clear we need to rethink the whole induction week."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "I'm not surprised. People assume it's because five days feels too long, and it was fairly intense, I grant you. The real problem, though, was forcing newcomers through back-to-back presentations on company policies they couldn't possibly remember without seeing how we actually work."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "So what would you put in place instead?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "I'd pair each recruit with someone from another department for informal coffee chats and a bit of job shadowing. That way, everything they read makes sense in context."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "In theory that's great, but pulling existing staff away from their daily targets is going to cause resentment unless senior managers explicitly ring-fence time for it in their schedules."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "Fair point. I thought we could trim an hour off the regular Monday team meetings during induction weeks, so nobody's simply having extra work piled on top."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "That might win them round — assuming the finance director doesn't still insist on squeezing in that mandatory compliance talk on day one."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "According to the woman, what was the main flaw in the previous induction week?",
+        "options": [
+         "It went on for too many consecutive days.",
+         "It failed to involve colleagues from other teams.",
+         "It presented too much disconnected information at once."
+        ],
+        "answer": "C",
+        "explain": "She dismisses the length issue ('People assume it's because five days feels too long') and identifies 'the real problem' as 'back-to-back presentations on company policies they couldn't possibly remember without seeing how we actually work'."
+       },
+       {
+        "n": 4,
+        "q": "What concern does the man raise about the woman's proposal?",
+        "options": [
+         "Existing employees may resist taking on extra duties.",
+         "New recruits might prefer formal lectures to shadowing.",
+         "The finance director will reject the cost of the changes."
+        ],
+        "answer": "A",
+        "explain": "He warns that 'pulling existing staff away from their daily targets is going to cause resentment unless senior managers explicitly ring-fence time'. The finance director is mentioned only regarding a compliance talk, not costs."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Video-review technology in tennis (Questions 5–6)",
+    "context": "You hear part of a radio interview with a professional tennis umpire called Damian Brooks about video-review technology.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Damian, since automated line-calling took over at major tournaments, players rarely argue from the baseline anymore. Do you miss the human side of the job?"
+     },
+     {
+      "sp": "Damian",
+      "v": "m1",
+      "text": "Some purists miss the drama of a heated exchange, and I won't pretend I never feel slightly less central to the match. On balance, though, getting the call right matters far more than preserving old theatrical moments. What genuinely worries me is a quieter shift in how junior umpires are trained. When a machine handles every razor-thin call, newcomers stop trusting their own eye under pressure."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And what about the players themselves? Have they adjusted easily?"
+     },
+     {
+      "sp": "Damian",
+      "v": "m1",
+      "text": "Better than I'd ever predicted. I fully expected the more outspoken ones to complain endlessly about losing a handy tactical trick — challenging a call used to be a great way to disrupt an opponent's rhythm. Surprisingly, even they seem relieved. Because the system is completely impartial, they shake off close calls far more quickly and get straight back into the rally instead of brooding about an error for the next two games."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "What reservation does Damian express about automated line-calling?",
+        "options": [
+         "It reduces the entertainment value of major tournaments.",
+         "It may weaken junior umpires' confidence in their judgement.",
+         "It makes players challenge decisions too frequently."
+        ],
+        "answer": "B",
+        "explain": "Damian says: 'What genuinely worries me is a quieter shift in how junior umpires are trained. When a machine handles every razor-thin call, newcomers stop trusting their own eye under pressure.' It is 'some purists' who miss the drama."
+       },
+       {
+        "n": 6,
+        "q": "What has surprised Damian about the players' reaction?",
+        "options": [
+         "They still try to interrupt matches to break concentration.",
+         "They ask for human umpires to overrule the technology.",
+         "They move on more quickly after disputed points."
+        ],
+        "answer": "C",
+        "explain": "He says 'Surprisingly, even they seem relieved... they shake off close calls far more quickly and get straight back into the rally instead of brooding about an error'. He only predicted they would complain about losing a tactical trick."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Creating Braille sheet music (Questions 7–14)",
+    "context": "You hear a specialist called Tessa Ward talking about her work transcribing music into Braille.",
+    "script": [
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Good evening, everyone. My name is Tessa Ward, and for the past eleven years I've worked as a specialist transcriber, turning printed scores into Braille sheet music. People who hear what I do usually assume I began my musical life as a pianist, simply because keyboard scores are among the hardest to adapt. In fact, I originally trained as a violinist, before losing most of my sight in my mid-twenties."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "It helps to understand one fundamental difference between reading music visually and reading it by touch. A sighted player can glance at the page while both hands stay on the instrument. For most Braille musicians, that simply isn't possible — at least not on instruments needing two hands. Instead, they read a short section with their fingertips, fix it carefully in their memory, and only then pick up the instrument to play it."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "The Braille music code itself is brilliantly clever, though it looks nothing like standard printed notation. Rather than drawing horizontal lines and tiny dots rising up and down, every musical symbol comes from the same cell of six raised dots. And to keep a piece from turning into an unmanageably thick pile of paper, transcribers don't always restate a note's exact pitch — often the code shows the distance between consecutive notes using symbols for intervals."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Even with those shortcuts, physical volumes are enormous. A single classical sonata can easily stretch across three heavy books. We emboss the dots onto thick card so they won't flatten after dozens of readings. Just as crucial as the paper, however, is how the book opens. If a page tries to spring shut, the reader loses their place instantly, so our studio binds almost everything with metal coils to guarantee every spread stays completely flat."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "A huge amount of my job involves editorial judgement — deciding which visual details from a printed score actually matter in performance. For solo instrumentalists, fingerings can make or break a tricky passage. With choirs, though, the picture is very different. Dynamics are welcome, naturally, yet the detail vocalists ask for most urgently is breath marks, because missing a planned intake of air throws off the phrasing of the entire group."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "People often wonder whether modern scanning technology has put transcribers out of work. It certainly speeds up the opening draft: a good scanner can photograph a clean printed page and convert simple rhythms into Braille in minutes. Where software still stumbles badly is handwritten composer cues, slurs, and overlapping voices. Because of that, every single file has to be proofread — ideally by a blind musician — before it ever reaches a print run."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "Digital devices are improving fast, too. Refreshable electronic displays push tiny plastic pins up and down electronically, meaning scores don't take up whole shelves at home. Most affordable units still show only one line at a time, which isn't ideal for sight-reading, yet they've completely changed how performers travel. Instead of lugging a suitcase of books to a festival, a player can pack an entire concert repertoire into a small backpack."
+     },
+     {
+      "sp": "Tessa",
+      "v": "f2",
+      "text": "If you're tempted to learn Braille music yourself, don't dive straight into a dense orchestral score — you'll just overwhelm yourself with symbols. My standard advice to beginners is to start with familiar folk tunes written for a single instrument. When you already know the melody in your ear, it's immediately obvious the moment you accidentally punch a single dot in the wrong place."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Before moving into transcription, Tessa originally trained as a ________.",
+        "answer": [
+         "violinist"
+        ],
+        "explain": "Tessa says: 'In fact, I originally trained as a violinist'. People wrongly assume she began as a pianist."
+       },
+       {
+        "n": 8,
+        "q": "Because they cannot read and play simultaneously, Braille musicians usually store short passages in their ________.",
+        "answer": [
+         "memory"
+        ],
+        "explain": "She explains that 'they read a short section with their fingertips, fix it carefully in their memory, and only then pick up the instrument to play it'."
+       },
+       {
+        "n": 9,
+        "q": "To prevent scores from becoming too bulky, Braille music often relies on symbols showing ________.",
+        "answer": [
+         "intervals"
+        ],
+        "explain": "To avoid an 'unmanageably thick pile of paper', the code often 'shows the distance between consecutive notes using symbols for intervals'."
+       },
+       {
+        "n": 10,
+        "q": "To ensure every page stays open flat during reading, Tessa's studio usually binds scores with ________.",
+        "answer": [
+         "metal coils"
+        ],
+        "explain": "She says: 'our studio binds almost everything with metal coils to guarantee every spread stays completely flat'."
+       },
+       {
+        "n": 11,
+        "q": "According to Tessa, the detail that choir singers ask for most urgently is ________.",
+        "answer": [
+         "breath marks"
+        ],
+        "explain": "Tessa says: 'With choirs... the detail vocalists ask for most urgently is breath marks, because missing a planned intake of air throws off the phrasing'."
+       },
+       {
+        "n": 12,
+        "q": "Before a transcribed score is printed, Tessa recommends having it proofread by a ________.",
+        "answer": [
+         "blind musician"
+        ],
+        "explain": "Because scanning software misreads subtle details, 'every single file has to be proofread — ideally by a blind musician — before it ever reaches a print run'."
+       },
+       {
+        "n": 13,
+        "q": "Thanks to electronic displays, musicians can now carry a full repertoire to a ________ in a backpack.",
+        "answer": [
+         "festival"
+        ],
+        "explain": "She says: 'Instead of lugging a suitcase of books to a festival, a player can pack an entire concert repertoire into a small backpack'."
+       },
+       {
+        "n": 14,
+        "q": "Tessa advises beginners to practise by transcribing well-known ________ for one instrument.",
+        "answer": [
+         "folk tunes"
+        ],
+        "explain": "Her advice is: 'start with familiar folk tunes written for a single instrument'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Working as a music therapist (Questions 15–20)",
+    "context": "You hear an interview with Nadia Patel, who works as a music therapist in hospitals and care homes.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "My guest today is Nadia Patel, who works as a qualified music therapist across two hospitals and a network of care homes. Nadia, when you tell people what you do, do they generally grasp what a session involves?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Rarely, to be honest! Families quite often picture me strolling onto a ward with a guitar, putting on a cheerful mini-concert to lift everyone's spirits for half an hour. I sometimes have to gently explain that I'm not there to put on a show, nor am I giving free music lessons. The music is purely a vehicle for communication and emotional support. Honestly, a patient tapping a single rhythmic pulse on a drum can tell me far more than playing a polished tune ever would."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "And you originally set out to be a classical performer, didn't you? What steered you in a completely different direction?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Yes, I finished music college assuming I'd spend my twenties as a freelance flautist — and work was actually ticking along nicely. What stopped me in my tracks was a casual weekend visit to my uncle on a stroke rehabilitation unit. He'd lost almost all his spoken language, yet when my aunt hummed an old folk song he knew, he matched the entire melody without missing a note. Watching that happen affected me far more than any textbook I later read."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "How easy is it to fit into busy hospital wards? Presumably some clinicians are sceptical at first."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "I used to brace myself for that, yes, worrying nurses would think I was getting under their feet. In practice, inviting a sceptical nurse to sit in for just ten minutes usually flips their view overnight — once they watch an agitated patient settle enough to rest or take medication, they become my strongest advocates. What actually trips us up day to day is logistics: squeezing a forty-minute session between physiotherapy, doctor's rounds and mealtimes without exhausting the patient."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "One question listeners often ask is whether you stick exclusively to upbeat songs in hospital settings."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Quite the opposite, actually, though relatives are often surprised when I choose something slow or melancholy. People naturally assume sad music will drag a patient's mood down. Yet when someone is adjusting to a frightening diagnosis or grieving their lost independence, forcing relentless cheerfulness can feel dismissive and lonely. Playing or improvising something sombre often gives them permission to acknowledge what they're really going through."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "Working alongside people in distress must take a toll on you personally. How do you avoid burning out?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Early in my career I was terrible at switching off. I'd drive home replaying quiet sessions where a patient barely moved, convinced I'd let them down. Cutting my hours wasn't realistic, and chasing dramatic breakthroughs only made it worse. What genuinely keeps me steady is fortnightly clinical supervision — structured meetings where therapists unpack tough cases with peers. Talking things through reminds you that a moment of calm breathing or brief eye contact really does count as progress."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "m2",
+      "text": "Looking ahead, what change would you most like to see in how hospitals approach music therapy?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "There's a lot of buzz around bespoke playlists streamed through headphones, and recorded music certainly has a comforting role. What worries me is cash-strapped managers treating an app as a cheap substitute for a live therapist who adapts to a patient's breathing in real time. My real hope is that we stop relying on fragile, year-by-year charity grants and become permanently funded members of standard hospital care teams."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What does Nadia say people often misunderstand about her role?",
+        "options": [
+         "They think she only works with elderly patients.",
+         "They believe patients need prior musical training.",
+         "They expect her to work alongside doctors constantly.",
+         "They view her sessions as a form of entertainment."
+        ],
+        "answer": "D",
+        "explain": "Nadia says families often picture her 'putting on a cheerful mini-concert to lift everyone's spirits', and she explains 'I'm not there to put on a show'."
+       },
+       {
+        "n": 16,
+        "q": "What persuaded Nadia to train as a music therapist?",
+        "options": [
+         "a research article about memory recovery",
+         "witnessing a relative respond to music during recovery",
+         "advice from a tutor at her music college",
+         "finding limited opportunities as a freelance performer"
+        ],
+        "answer": "B",
+        "explain": "Her freelance work 'was actually ticking along nicely'; what changed her path was visiting her uncle in a stroke unit and hearing him sing back a melody despite having lost most spoken language."
+       },
+       {
+        "n": 17,
+        "q": "What challenge does Nadia mention when working on hospital wards?",
+        "options": [
+         "convincing nurses that music can help patients",
+         "persuading patients to participate in group singing",
+         "coordinating sessions around existing ward routines",
+         "finding quiet rooms with suitable acoustics"
+        ],
+        "answer": "C",
+        "explain": "She says sceptical nurses quickly become advocates; 'What actually trips us up day to day is logistics: squeezing a forty-minute session between physiotherapy, doctor's rounds and mealtimes'."
+       },
+       {
+        "n": 18,
+        "q": "Why does Nadia sometimes deliberately play sad music?",
+        "options": [
+         "It allows patients to process difficult emotions honestly.",
+         "It is easier for confused patients to recognise.",
+         "It tends to shorten the duration of restless episodes.",
+         "It reflects the personal tastes of older generations."
+        ],
+        "answer": "A",
+        "explain": "She explains that forced cheerfulness can feel 'dismissive and lonely', whereas sombre music 'gives them permission to acknowledge what they're really going through'."
+       },
+       {
+        "n": 19,
+        "q": "How does Nadia manage the emotional demands of her job?",
+        "options": [
+         "by taking extended breaks between hospital placements",
+         "by focusing strictly on measurable physical results",
+         "by restricting her caseload to younger patients",
+         "by reflecting on challenging cases with fellow professionals"
+        ],
+        "answer": "D",
+        "explain": "She credits 'fortnightly clinical supervision — structured meetings where therapists unpack tough cases with peers' as what genuinely keeps her steady."
+       },
+       {
+        "n": 20,
+        "q": "What does Nadia hope will change about music therapy in the future?",
+        "options": [
+         "Hospitals will replace group work with personalised playlists.",
+         "It will receive stable funding as part of standard healthcare.",
+         "Training courses will become shorter to attract more applicants.",
+         "Therapists will spend more time conducting clinical trials."
+        ],
+        "answer": "B",
+        "explain": "She hopes therapists 'stop relying on fragile, year-by-year charity grants and become permanently funded members of standard hospital care teams'. She is cautious about playlists replacing live therapists."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Joining a local town council (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about becoming a volunteer member of their local town council.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "My dad sat on the town council decades ago, so people naturally assume I just followed in his footsteps. Actually, I couldn't have cared less about local committees until rumours went round that the neighbourhood youth club was shutting down to save money. That club kept my own kids busy for years, so I stood for election purely to fight for it. I figured we'd hold two debates, approve a grant, and sort out the leaky roof. Instead, every tiny decision dragged through three sub-committees, legal checks, and a public consultation — it took fourteen months just to repaint the hall!"
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "When I relocated here from London, I worked remotely and barely knew a soul on my street. Someone suggested volunteering on the parish council, and although I'm an accountant by trade, I really didn't join to pore over spreadsheets — I just wanted to meet neighbours and feel part of the place. What completely floored me was the sheer pile of homework. I pictured an informal chat over a mug of tea where you raised your hand now and then. In reality, a hundred-page agenda pack lands in my inbox every Friday, full of dense planning maps I have to master before Monday evening."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "I walked past the noticeboard outside the library one day and saw photographs of all twelve councillors — every single one was retired. No wonder nobody was raising the lack of evening buses or starter flats for young families. My uncle warned me to wait until I had more free time, yet I felt strongly that my generation needed a voice in the room. I marched in bracing myself for fierce rows with the older members. Strangely, once we were round a table without cameras or social media, even sharp rivals almost always met halfway."
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "A friend who was stepping down did nudge me to put my name forward, I admit, though I wouldn't have bothered if I hadn't witnessed three near-misses at the blind bend outside my daughter's primary school. Emailing polite complaints got me nowhere, so I stood specifically to push for a safer crossing and a lower speed limit. My biggest shock came after I got elected. I'd pictured myself deciding where town taxes went, only to discover that almost all major road and school budgets sit at regional level — leaving us arguing over tiny grants and bench repairs."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "After thirty years running urban-planning projects for a regional firm, cutting back to part-time left me with spare mental energy. I'd lived here half my life, so I wasn't hunting for a new social circle — I simply winced whenever I saw the council spending a fortune on outside consultants for site assessments I could handle blindfolded. I stepped in to offer those skills for free. What's genuinely taken me aback is how closely people pay attention. I assumed nobody read our dry minutes on drainage and bin routes, yet strangers routinely stop me in the bakery quoting paragraphs from my online updates."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for joining the town council.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to protect a specific local facility from closing"
+       },
+       {
+        "key": "B",
+        "text": "to learn more about how local decisions are made"
+       },
+       {
+        "key": "C",
+        "text": "to carry on a family tradition of public service"
+       },
+       {
+        "key": "D",
+        "text": "to represent the views of younger residents"
+       },
+       {
+        "key": "E",
+        "text": "to make better use of their professional expertise"
+       },
+       {
+        "key": "F",
+        "text": "to replace a colleague who had stepped down"
+       },
+       {
+        "key": "G",
+        "text": "to meet more people after moving to the area"
+       },
+       {
+        "key": "H",
+        "text": "to improve safety on a particular stretch of road"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "A",
+        "explain": "She dismisses family tradition ('people naturally assume I just followed in his footsteps') and explains she stood 'purely to fight for' the neighbourhood youth club threatened with closure."
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "G",
+        "explain": "After relocating and knowing nobody, he joined not to do accounting, but because 'I just wanted to meet neighbours and feel part of the place'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "Seeing all twelve councillors were retired, she 'felt strongly that my generation needed a voice in the room' on issues affecting young families."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "H",
+        "explain": "Although a departing friend encouraged him, he says he 'wouldn't have bothered' without witnessing near-misses at a blind bend and wanting 'a safer crossing and a lower speed limit'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "E",
+        "explain": "With thirty years in urban-planning projects, she joined to avoid wasting money on consultants and 'to offer those skills for free'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what surprised each speaker most about serving on the council. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how quickly minor disagreements can escalate"
+       },
+       {
+        "key": "B",
+        "text": "how slow the approval process turned out to be"
+       },
+       {
+        "key": "C",
+        "text": "how supportive local business owners were"
+       },
+       {
+        "key": "D",
+        "text": "how many residents actually read council updates"
+       },
+       {
+        "key": "E",
+        "text": "how exhausting the evening meetings were"
+       },
+       {
+        "key": "F",
+        "text": "how much detailed preparation each vote required"
+       },
+       {
+        "key": "G",
+        "text": "how little influence the council holds over larger budgets"
+       },
+       {
+        "key": "H",
+        "text": "how willing opponents were to find a compromise"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "She thought it would take two debates, but 'every tiny decision dragged through three sub-committees, legal checks, and a public consultation — it took fourteen months just to repaint the hall'."
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "F",
+        "explain": "What 'completely floored' him was 'a hundred-page agenda pack' arriving every Friday that he had to master before Monday evening."
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "H",
+        "explain": "Expecting fierce arguments, she was surprised that without cameras or social media, 'even sharp rivals almost always met halfway'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "G",
+        "explain": "His 'biggest shock' was discovering 'that almost all major road and school budgets sit at regional level — leaving us arguing over tiny grants and bench repairs'."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "D",
+        "explain": "What has 'genuinely taken me aback' is 'how closely people pay attention', with strangers in the bakery 'quoting paragraphs from my online updates'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

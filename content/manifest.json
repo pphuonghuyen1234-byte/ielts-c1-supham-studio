@@ -2911,6 +2911,54 @@
    "added": "2027-01-02",
    "status": "new",
    "source": "gemini"
+  },
+  {
+   "id": "ielts-full-20",
+   "exam": "ielts",
+   "kind": "full",
+   "title": "IELTS Practice Test 20",
+   "level": "Band 6.5–7.0",
+   "stage": 2,
+   "file": "tests/ielts-full-20.json",
+   "added": "2027-01-02",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "cam-listening-18",
+   "exam": "cambridge",
+   "kind": "listening",
+   "title": "C1 Advanced Listening Test 18",
+   "level": "C1",
+   "stage": 3,
+   "file": "tests/cam-listening-18.json",
+   "added": "2027-01-02",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-reading-18",
+   "exam": "ielts",
+   "kind": "reading",
+   "title": "IELTS Reading Test 18",
+   "level": "Band 7.0–8.0",
+   "stage": 3,
+   "file": "tests/ielts-reading-18.json",
+   "added": "2027-01-02",
+   "status": "new",
+   "source": "gemini"
+  },
+  {
+   "id": "ielts-writing-18",
+   "exam": "ielts",
+   "kind": "writing",
+   "title": "IELTS Writing Test 18",
+   "level": "Band 5.5–6.5",
+   "stage": 1,
+   "file": "tests/ielts-writing-18.json",
+   "added": "2027-01-02",
+   "status": "new",
+   "source": "gemini"
   }
  ],
  "targets": {

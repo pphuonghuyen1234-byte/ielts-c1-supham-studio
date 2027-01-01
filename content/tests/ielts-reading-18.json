@@ -1,0 +1,549 @@
+{
+ "id": "ielts-reading-18",
+ "exam": "ielts",
+ "title": "IELTS Reading Test 18",
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Cochineal: the crimson insect that coloured the world",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "When Spanish expeditions entered the markets of Tenochtitlan in 1519, they were struck by the intensity of the crimson textiles offered for sale. European dyers had long struggled to produce a reliable, brilliant red: madder root yielded a brick-like orange-red that dulled with washing, while kermes, a Mediterranean scale insect, was scarce and expensive. The Mesoamerican pigment, known to the Aztecs as nocheztli and to the Spaniards as grana cochinilla, produced a scarlet of unmatched clarity and permanence. What puzzled the newcomers for decades was its origin. Merchants sold the dye as dried, wrinkled pellets resembling small dark grains, and rumours circulated in Europe that it was harvested from a berry or a seed. In truth, the dye came from the dried bodies of female cochineal insects (Dactylopius coccus), which spend their lives feeding on the sap of prickly pear cacti."
+     },
+     {
+      "label": "",
+      "text": "The vivid colour derives from carminic acid, a chemical compound the insect produces in high concentrations to deter ants and other predators. Because female cochineals are wingless and immobile once anchored to a cactus pad, they rely heavily on this biochemical shield, along with a waxy white coating that disguises them as harmless fluff and slows water loss in arid climates. Long before the conquest, Zapotec and Mixtec farmers in Oaxaca had domesticated the insect through patient selective breeding, favouring larger females with richer pigment yields than their wild cousins. Growers cultivated extensive gardens of prickly pear, known as nopal, brushing the tiny insects onto the pads in small woven nests and protecting them from heavy rain, frost and predatory beetles until the harvest. Roughly seventy thousand dried insects were needed to produce a single pound of dye, making the finished commodity remarkably compact, lightweight and valuable."
+     },
+     {
+      "label": "",
+      "text": "Once Spain recognised the commercial potential of grana, it established a strict monopoly over its export. For nearly two and a half centuries, almost the entire world supply originated from Oaxaca, moving through the port of Veracruz to Seville and thence across Europe and Asia. By value, cochineal soon ranked second only to silver among the exports shipped from New Spain. Its scarcity turned it into a marker of extreme status: cardinal robes in Rome, the ceremonial uniforms of British infantry officers, and the velvets depicted in Dutch and Italian portraits all owed their glow to the Mexican insect. Foreign rivals were forbidden from travelling inland to inspect the plantations, and merchants were strictly warned against divulging how the dye was prepared."
+     },
+     {
+      "label": "",
+      "text": "Such secrecy inevitably invited espionage. In 1777, a French botanist named Nicolas-Joseph Thiéry de Menonville posed as a physician seeking rare medicinal herbs in order to slip into Oaxaca. After weeks of covert observation, he packed living cactus pads infested with cochineal into false-bottomed crates and smuggled them aboard a vessel bound for the French colony of Saint-Domingue. Although he reached the island safely and published a detailed account of the trade upon his return, his transplanted colony never rivalled the output of Mexico. Only in the early nineteenth century, as independence movements dismantled Spanish colonial control, did living insects and cultivation techniques spread reliably to Guatemala, Peru and the Canary Islands."
+     },
+     {
+      "label": "",
+      "text": "The volcanic slopes of the Canary Islands proved remarkably hospitable to nopal, and by the 1860s cochineal accounted for more than half of the archipelago's export revenue. Farmers tore up vineyards plagued by disease to plant rows of cactus instead. Yet this prosperity proved strikingly fragile. Starting in the late 1850s, European chemists began deriving brilliant, inexpensive dyes from coal tar, a cheap by-product of industrial gas lighting. Within two decades, synthetic aniline and azo reds flooded the textile market at a fraction of cochineal's cost. Prices collapsed across the Canary Islands and Central America, plunging rural communities into severe hardship and turning thriving cactus terraces into abandoned hillsides."
+     },
+     {
+      "label": "",
+      "text": "For much of the twentieth century, cochineal survived mainly in traditional workshops and specialised uses, such as biological stains for microscopy and certain classic liqueurs. Peru emerged as the world's leading producer, cultivating the insect primarily in the dry highland valleys around Ayacucho. Then, in the final decades of the century, a shift in consumer sentiment reversed its fortunes. Regulatory authorities in several countries began restricting specific synthetic red dyes after laboratory studies linked them to allergic reactions or possible health risks. Food and beverage manufacturers, cosmetics companies and pharmaceutical firms turned back to natural colourants, rediscovering cochineal extract—often listed on labels as carmine or E120—for yoghurts, jams, lipsticks and coated tablets."
+     },
+     {
+      "label": "",
+      "text": "Even this revival has not been free of controversy. Because the pigment is derived from crushed insects, it is unsuitable for strict vegetarians and vegans, and it does not comply with certain religious dietary standards. In rare instances, trace proteins remaining in the extract have triggered severe allergic reactions, prompting regulators in North America and Europe to require explicit ingredient labelling. At the same time, supporters point out that cochineal farming requires minimal irrigation, avoids synthetic pesticides and provides vital income for smallholder farmers in arid regions where few other crops can thrive. Today, the same tiny creature that confounded Renaissance merchants sits at the intersection of heritage agriculture, modern chemistry and ethical consumerism."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "European dyers already possessed a cheap and reliable method for producing bright red fabric before 1519.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1: 'European dyers had long struggled to produce a reliable, brilliant red'; madder dulled with washing and kermes was 'scarce and expensive'. (Thợ nhuộm châu Âu gặp khó khăn khi tạo màu đỏ tươi bền màu và rẻ tiền.)"
+       },
+       {
+        "n": 2,
+        "q": "Many Europeans initially believed that cochineal dye came from a plant rather than an insect.",
+        "answer": "TRUE",
+        "explain": "Paragraph 1: 'rumours circulated in Europe that it was harvested from a berry or a seed.' (Nhiều người châu Âu từng tin rằng phẩm nhuộm được thu hoạch từ quả mọng hoặc hạt.)"
+       },
+       {
+        "n": 3,
+        "q": "The waxy coating on female cochineals helps them blend in with their surroundings and retain moisture.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: the waxy white coating 'disguises them as harmless fluff and slows water loss in arid climates'."
+       },
+       {
+        "n": 4,
+        "q": "Mixtec farmers traded dried cochineal directly with settlements along the Caribbean coast before the Spanish arrived.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 2 states that Zapotec and Mixtec farmers domesticated and cultivated the insect long before the conquest, but it says nothing about pre-conquest trade routes to the Caribbean coast."
+       },
+       {
+        "n": 5,
+        "q": "Spanish authorities allowed foreign visitors to travel inland to observe cochineal plantations.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3: 'Foreign rivals were forbidden from travelling inland to inspect the plantations'. (Người nước ngoài bị cấm đi vào nội địa để quan sát đồn điền.)"
+       },
+       {
+        "n": 6,
+        "q": "During the 1860s, cochineal exports generated more income for Guatemala than for the Canary Islands.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 5 notes that cochineal accounted for over half of the Canary Islands' export revenue in the 1860s, but it does not compare total export income with Guatemala."
+       },
+       {
+        "n": 7,
+        "q": "Some consumers avoid modern products coloured with cochineal for ethical or religious reasons.",
+        "answer": "TRUE",
+        "explain": "Paragraph 7: 'it is unsuitable for strict vegetarians and vegans, and it does not comply with certain religious dietary standards'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "note-completion",
+      "instruction": "Questions 8–13. Complete the notes below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Chemistry and cultivation: female cochineals produce carminic acid to deter ________ such as ants.",
+        "answer": [
+         "predators"
+        ],
+        "explain": "Paragraph 2: 'to deter ants and other predators.' (Ngăn chặn kiến và các loài săn mồi khác.)"
+       },
+       {
+        "n": 9,
+        "q": "Farmers placed the insects onto cactus pads inside small woven ________.",
+        "answer": [
+         "nests"
+        ],
+        "explain": "Paragraph 2: 'brushing the tiny insects onto the pads in small woven nests'."
+       },
+       {
+        "n": 10,
+        "q": "Spanish trade: cochineal ranked second only to ________ by value among New Spain's exports.",
+        "answer": [
+         "silver"
+        ],
+        "explain": "Paragraph 3: 'cochineal soon ranked second only to silver among the exports shipped from New Spain.'"
+       },
+       {
+        "n": 11,
+        "q": "Espionage: Thiéry de Menonville disguised himself as a ________ in order to enter Oaxaca.",
+        "answer": [
+         "physician"
+        ],
+        "explain": "Paragraph 4: 'posed as a physician seeking rare medicinal herbs in order to slip into Oaxaca.'"
+       },
+       {
+        "n": 12,
+        "q": "Decline: cheap synthetic reds made from coal ________ led to a collapse in cochineal prices.",
+        "answer": [
+         "tar"
+        ],
+        "explain": "Paragraph 5: 'deriving brilliant, inexpensive dyes from coal tar, a cheap by-product of industrial gas lighting.'"
+       },
+       {
+        "n": 13,
+        "q": "Modern revival: rare severe allergic reactions led regulators to demand explicit ingredient ________.",
+        "answer": [
+         "labelling"
+        ],
+        "explain": "Paragraph 7: 'prompting regulators in North America and Europe to require explicit ingredient labelling.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Thermal storage: keeping tomorrow's power warm",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "As electricity grids absorb ever larger shares of wind and solar power, engineers confront an uncomfortable asymmetry: sunlight peaks at midday and wind arrives in unpredictable gusts, whereas demand for electricity and industrial heat follows human schedules that refuse to wait for the weather. For over a decade, public debate has centred on lithium-ion batteries as the remedy for this mismatch. Chemical batteries excel at balancing grids over seconds, minutes or a handful of hours, yet scaling them up to bridge several cloudy, windless days quickly becomes prohibitively expensive and depends on tightly constrained mineral supply chains. Increasingly, researchers and utilities are revisiting an older, far more elementary alternative: storing surplus electricity not as chemical energy, but simply as heat."
+     },
+     {
+      "label": "B",
+      "text": "The appeal of thermal energy storage rests on the abundance and simplicity of the materials involved. Whereas a grid-scale battery pack relies on refined lithium, cobalt, nickel and precision electronics, a thermal store can be built from crushed volcanic rock, graphite blocks, insulated concrete, molten nitrate salts or ordinary silica grains. When wholesale electricity is abundant—and at times priced near or even below zero—it is routed through simple resistive coils similar to those inside a domestic toaster. These heating elements can push the storage medium above 500°C, and in some commercial systems well beyond 1,000°C. Surrounded by thick layers of mineral insulation and housed inside steel vessels, such reservoirs lose as little as one or two per cent of their heat per day, retaining usable energy across weeks rather than hours."
+     },
+     {
+      "label": "C",
+      "text": "This capability addresses a blind spot in the broader transition away from fossil fuels. Popular discussions of decarbonisation tend to fixate on cars and household electricity, yet a vast proportion of global energy demand takes the form of process heat used in industry: boiling liquids in breweries, drying timber and paper, curing bricks, sterilising medical equipment, and generating steam for chemical plants. Electrifying these processes directly is awkward when a factory requires continuous high-temperature heat twenty-four hours a day. By feeding intermittent renewable power into an on-site thermal battery, a plant can soak up cheap midday electricity and release a steady, controllable stream of steam or hot air around the clock, displacing gas boilers without forcing a redesign of the factory floor."
+     },
+     {
+      "label": "D",
+      "text": "Beyond industrial steam, thermal stores are also being tested for a more demanding task: turning stored heat back into electricity when the grid runs short. This approach, often called power-to-heat-to-power, uses conventional steam turbines or closed-cycle gas turbines to convert thermal energy back into alternating current during evening peaks or prolonged calm spells. Engineers are particularly interested in pairing thermal reservoirs with decommissioned coal-fired power stations. Because the turbines, generators, cooling towers and high-voltage grid connections are already standing on site, replacing the coal boiler with an insulated thermal block promises to cut both capital costs and permitting delays, potentially breathing new life into industrial towns facing plant closures."
+     },
+     {
+      "label": "E",
+      "text": "Yet thermodynamics imposes a stubborn penalty on any attempt to convert heat back into electricity. While delivering stored heat directly as industrial steam can achieve round-trip efficiencies above ninety per cent—very little energy escapes the insulated tank—reconverting that heat into mechanical work and then electricity obeys the fundamental ceilings identified by nineteenth-century physicists. Even at high operating temperatures, practical thermal-to-electricity systems typically return between forty and sixty per cent of the electricity originally put in, compared with eighty-five per cent or more for lithium-ion batteries. Advocates counter that efficiency alone tells only half the story: when surplus wind or solar power would otherwise be curtailed and wasted, and when the storage material costs a fraction as much per unit of capacity as chemical cells, a lower efficiency ratio can still yield cheaper delivered electricity during multi-day lulls."
+     },
+     {
+      "label": "F",
+      "text": "A second family of designs operates across much narrower temperature bands by exploiting phase changes rather than sheer heat capacity. Just as ice absorbs substantial energy while melting without rising above zero degrees, engineered phase-change materials—including paraffin waxes, hydrated salts and metallic alloys—soak up or release large quantities of latent heat at precisely tuned temperatures. Because they hold their temperature steady during the transition, these compact units are well suited to regulating indoor climates in commercial offices, safeguarding temperature-sensitive vaccines in transit and smoothing peaks in municipal district heating networks. Their main drawback is poor thermal conductivity, meaning heat can move sluggishly through the material unless manufacturers embed costly metal fins or graphite matrices to speed up charging and discharging."
+     },
+     {
+      "label": "G",
+      "text": "No single storage technology is poised to monopolise the future grid. Analysts increasingly envision a layered ecosystem in which each mechanism serves the timescale and purpose it fits best: flywheels and chemical batteries for instantaneous frequency control and daily cycling; thermal reservoirs for continuous industrial heat and multi-day backup; and hydrogen or pumped hydroelectricity for seasonal imbalances stretching across months. Whether thermal storage graduates from promising pilot projects to mainstream infrastructure will depend less on dramatic laboratory breakthroughs than on boring regulatory choices—especially electricity tariffs and capacity markets that reward reliability over days rather than merely megawatts delivered at peak moments."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–20. Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Using thermal storage to supply continuous industrial heat"
+       },
+       {
+        "key": "ii",
+        "text": "Converting old fossil-fuel plants for a new role"
+       },
+       {
+        "key": "iii",
+        "text": "The role of low-cost, abundant materials in storing heat"
+       },
+       {
+        "key": "iv",
+        "text": "Why chemical batteries cannot solve every grid problem"
+       },
+       {
+        "key": "v",
+        "text": "Matching different storage technologies to different timescales"
+       },
+       {
+        "key": "vi",
+        "text": "Storing and releasing heat at a constant temperature"
+       },
+       {
+        "key": "vii",
+        "text": "The thermodynamic limits of generating power from stored heat"
+       },
+       {
+        "key": "viii",
+        "text": "Environmental hazards of mining volcanic rock for energy"
+       },
+       {
+        "key": "ix",
+        "text": "Why domestic heating systems will soon replace gas grids"
+       },
+       {
+        "key": "x",
+        "text": "Financial losses caused by failed pilot projects in Europe"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iv",
+        "explain": "Paragraph A contrasts lithium-ion batteries' short-term strength with their high cost and supply constraints over several cloudy, windless days, introducing thermal storage as an alternative."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "iii",
+        "explain": "Paragraph B highlights abundant, simple materials—crushed volcanic rock, graphite, concrete, salts and silica—and explains how they store high-temperature heat cheaply."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "i",
+        "explain": "Paragraph C focuses on industrial process heat (breweries, paper, bricks, chemical plants) and delivering continuous steam or hot air around the clock."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "explain": "Paragraph D explains pairing thermal reservoirs with decommissioned coal-fired power stations to reuse existing turbines, generators and grid links."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vii",
+        "explain": "Paragraph E discusses the thermodynamic ceiling on converting stored heat back into electricity, explaining the lower 40–60% round-trip efficiency. (Nói về giới hạn nhiệt động lực học khi chuyển nhiệt ngược lại thành điện.)"
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F describes phase-change materials that soak up or release latent heat while holding their temperature steady during the transition."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "v",
+        "explain": "Paragraph G outlines a layered ecosystem assigning flywheels, batteries, thermal reservoirs, hydrogen and pumped hydro to different timescales."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 21–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 21,
+        "q": "According to Paragraph B, why can insulated thermal reservoirs keep usable energy for weeks?",
+        "options": [
+         "They rely on rare minerals such as cobalt and nickel.",
+         "Thick insulation keeps daily heat losses down to roughly one or two per cent.",
+         "Resistive coils continue to draw electricity from the grid all night.",
+         "They convert heat into chemical compounds that cannot evaporate."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B: 'Surrounded by thick layers of mineral insulation and housed inside steel vessels, such reservoirs lose as little as one or two per cent of their heat per day, retaining usable energy across weeks rather than hours.'"
+       },
+       {
+        "n": 22,
+        "q": "Why do advocates of thermal-to-electricity systems remain optimistic despite lower round-trip efficiency?",
+        "options": [
+         "Nineteenth-century physics ceilings no longer apply above 1,000°C.",
+         "Chemical batteries lose most of their charge within a single afternoon.",
+         "Utilities receive higher payments for energy wasted during midday peaks.",
+         "The input power might otherwise be wasted, and the storage materials are far cheaper."
+        ],
+        "answer": "D",
+        "explain": "Paragraph E: 'when surplus wind or solar power would otherwise be curtailed and wasted, and when the storage material costs a fraction as much per unit of capacity as chemical cells, a lower efficiency ratio can still yield cheaper delivered electricity'."
+       },
+       {
+        "n": 23,
+        "q": "What problem do manufacturers face when using phase-change materials?",
+        "options": [
+         "Heat moves slowly through them, requiring added structures to improve transfer.",
+         "They can only operate below zero degrees Celsius.",
+         "They release dangerous fumes when melted inside commercial offices.",
+         "They fail to maintain a stable temperature while changing phase."
+        ],
+        "answer": "A",
+        "explain": "Paragraph F: 'Their main drawback is poor thermal conductivity, meaning heat can move sluggishly through the material unless manufacturers embed costly metal fins or graphite matrices to speed up charging and discharging.'"
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "summary-completion",
+      "instruction": "Questions 24–26. Complete the summary below. Choose",
+      "wordLimit": "ONE WORD ONLY from the passage for each answer.",
+      "stem": "By reusing the existing **(24)**, generators and cooling towers at closed power stations, engineers hope to lower construction expenses and approval delays. Looking ahead, analysts envision a layered energy ecosystem in which thermal reservoirs provide multi-day backup while hydrogen or pumped hydroelectricity handles **(25)** imbalances. Ultimately, widespread adoption may depend on electricity **(26)** and market structures that reward long-term reliability.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": [
+         "turbines"
+        ],
+        "explain": "Paragraph D: 'Because the turbines, generators, cooling towers and high-voltage grid connections are already standing on site'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": [
+         "seasonal"
+        ],
+        "explain": "Paragraph G: 'and hydrogen or pumped hydroelectricity for seasonal imbalances stretching across months.'"
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": [
+         "tariffs"
+        ],
+        "explain": "Paragraph G: 'especially electricity tariffs and capacity markets that reward reliability over days'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The tyranny of hindsight: why history feels inevitable once it happens",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few habits of the human mind are as quietly persuasive as the conviction that whatever happened had to happen. Read a polished account of a financial crash, a diplomatic breakdown or a stunning technological upset, and the warning signs leap off every page. Clumsy miscalculations look inexplicably reckless; hesitant leaders appear wilfully blind; rival paths that seemed plausible at the time dissolve into faint footnotes. In the 1970s, the psychologist Baruch Fischhoff gave this illusion a sober name—'creeping determinism'—before the wider field adopted the phrase 'hindsight bias'. His experiments demonstrated that once people learn the outcome of an uncertain event, they do not merely claim to have expected it; they genuinely reconstruct their earlier memories so that they believe they had thought it far more likely all along."
+     },
+     {
+      "label": "",
+      "text": "What makes this distortion so difficult to dislodge is that it does not feel like arrogance or dishonesty. Rather, it is a by-product of how ordinary memory operates. The human brain excels at updating its model of the world when new information arrives, quietly overwriting superseded beliefs in the service of efficiency. Holding simultaneously in mind both what actually occurred and the tangled web of probabilities that existed before the fact imposes a steep cognitive burden. To reduce that strain, the mind stitches a smooth causal line backwards from outcome to antecedent, pruning away the dead ends, coincidences and near-misses that were integral to the moment as it was actually lived."
+     },
+     {
+      "label": "",
+      "text": "Nowhere is this retrofitting more alluring—or more hazardous—than in the writing of history and the analysis of public affairs. A historian knows how the empire fell; a commentator knows which candidate won; a business journalist knows which start-up eclipsed its rivals. Armed with that knowledge, narrative structure exerts a subtle tyranny. Good stories demand coherence, clear turning points and recognisable villains or visionaries. Contingencies—an untimely fever, a garbled telegraph message, a capricious gust of wind—rarely satisfy readers who hunger for deep structural explanations. Consequently, historical accounts often flatter our craving for order while obscuring how fragile and reversible major outcomes truly were. It is worth noting, however, that rigorous historians are acutely aware of this trap; the finest works reconstruct what contemporaries could plausibly know rather than scolding them for failing to read the future."
+     },
+     {
+      "label": "",
+      "text": "The bias carries steeper costs outside the seminar room, particularly wherever societies assign blame or reward judgement. In courtrooms and regulatory enquiries, evaluators tasked with judging whether a doctor, engineer or corporate board acted negligently are themselves fully aware that a disaster transpired. Even when instructed to ignore the outcome and consider only what a prudent professional could have foreseen, juries and panels consistently rate preventable risks as far more obvious after a tragedy than comparable evaluators rate those very same risks before one. The danger is symmetrical: in organisations that punish bad outcomes regardless of decision quality, managers grow timid and defensive, whereas fortunate risk-takers who merely enjoyed good luck are praised as strategic geniuses and promoted into positions where their luck eventually runs out."
+     },
+     {
+      "label": "",
+      "text": "Experts are no more immune to creeping determinism than laypeople, and in some respects their fluency can make the trap deeper. Specialists possess vast stores of theoretical frameworks, allowing them to weave plausible post-hoc explanations for almost any surprise within minutes. Once an unexpected market collapse or geopolitical shock is fitted neatly into an existing model, the expert experiences a reassuring sense of mastery—yet that fluency is rarely subjected to systematic bookkeeping. In long-running studies tracking political and economic forecasts, researchers found that pundits who held confident, sweeping worldviews were not only poorer at predicting the future than more cautious observers, they were also remarkably adept at reinterpreting their failed predictions as narrow misses that had somehow been validated by events."
+     },
+     {
+      "label": "",
+      "text": "Can institutions counteract a tendency so deeply braided into cognition? Exhorting people to 'keep an open mind' or simply warning them about hindsight bias rarely helps, because the distortion operates beneath conscious awareness. More effective defences rely on changing the process before the outcome is known. One widely studied technique is the 'premortem', developed by the psychologist Gary Klein, in which a team imagines that a proposed project has already failed catastrophically a year in the future and works backwards to list plausible causes. By granting participants licence to articulate doubts while success is still uncertain, the exercise exploits the brain's narrative power in reverse. Equally valuable—if far less glamorous—is the disciplined habit of keeping timestamped decision journals that record explicit probability estimates and key assumptions in advance. Once words sit stubbornly in ink, it becomes markedly harder for memory to rewrite yesterday's uncertainty as today's certainty."
+     },
+     {
+      "label": "",
+      "text": "None of this implies that history is pure chaos or that human foresight is futile. Genuine patterns exist, preparation matters, and some catastrophes genuinely stem from ignored warnings rather than sheer bad fortune. What humility demands is simply a sharper boundary between understanding an event in retrospect and assuming that it was obvious in prospect. When we learn to separate the logic of the outcome from the fog of the moment, we judge our predecessors more fairly, learn from failures without scapegoating, and confront our own looming decisions with a clearer sense of what remains genuinely unknowable."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Baruch Fischhoff found that people pretend to remember predicting outcomes even when they secretly know they were wrong.",
+        "answer": "NO",
+        "explain": "Paragraph 1: 'they do not merely claim to have expected it; they genuinely reconstruct their earlier memories', and Paragraph 2 confirms it 'does not feel like arrogance or dishonesty'. (Họ không giả vờ mà thực sự tái tạo ký ức.)"
+       },
+       {
+        "n": 28,
+        "q": "The human brain prefers to update memories efficiently rather than preserve every past uncertainty.",
+        "answer": "YES",
+        "explain": "Paragraph 2: 'The human brain excels at updating its model of the world when new information arrives, quietly overwriting superseded beliefs in the service of efficiency.'"
+       },
+       {
+        "n": 29,
+        "q": "Historians are less likely to suffer from hindsight bias than business journalists are.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions historians, commentators and business journalists as all working with knowledge of outcomes, and notes that rigorous historians are aware of the trap, but it never compares their susceptibility rates."
+       },
+       {
+        "n": 30,
+        "q": "Instructing juries to disregard an outcome is usually enough to prevent hindsight bias in courtrooms.",
+        "answer": "NO",
+        "explain": "Paragraph 4: 'Even when instructed to ignore the outcome... juries and panels consistently rate preventable risks as far more obvious after a tragedy'."
+       },
+       {
+        "n": 31,
+        "q": "Merely reminding people about hindsight bias does little to eliminate its effects.",
+        "answer": "YES",
+        "explain": "Paragraph 6: 'Exhorting people to \"keep an open mind\" or simply warning them about hindsight bias rarely helps'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "sentence-endings",
+      "instruction": "Questions 32–35. Complete each sentence with the correct ending, A–F, below.",
+      "options": [
+       {
+        "key": "A",
+        "text": "recast their inaccurate forecasts as near successes."
+       },
+       {
+        "key": "B",
+        "text": "discourage managers from taking reasonable risks."
+       },
+       {
+        "key": "C",
+        "text": "prevent people from altering their recollection of past uncertainty."
+       },
+       {
+        "key": "D",
+        "text": "reveal the structural forces that caused every historical crisis."
+       },
+       {
+        "key": "E",
+        "text": "make it harder for readers to appreciate how fragile outcomes were."
+       },
+       {
+        "key": "F",
+        "text": "eliminate the need for any written records during planning."
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "Narrative accounts that smooth out chance events tend to",
+        "answer": "E",
+        "explain": "Paragraph 3: such accounts 'flatter our craving for order while obscuring how fragile and reversible major outcomes truly were'."
+       },
+       {
+        "n": 33,
+        "q": "Organisations that penalise bad results irrespective of sound reasoning often",
+        "answer": "B",
+        "explain": "Paragraph 4: 'in organisations that punish bad outcomes regardless of decision quality, managers grow timid and defensive'."
+       },
+       {
+        "n": 34,
+        "q": "In forecast-tracking studies, overly confident pundits tended to",
+        "answer": "A",
+        "explain": "Paragraph 5: they were 'remarkably adept at reinterpreting their failed predictions as narrow misses that had somehow been validated by events'."
+       },
+       {
+        "n": 35,
+        "q": "Written decision journals that record probability estimates in advance help to",
+        "answer": "C",
+        "explain": "Paragraph 6: 'Once words sit stubbornly in ink, it becomes markedly harder for memory to rewrite yesterday's uncertainty as today's certainty.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 36–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 36,
+        "q": "What is the writer's main purpose in Paragraph 2?",
+        "options": [
+         "To criticise psychologists for failing to define memory disorders accurately.",
+         "To argue that forgetting past beliefs is a sign of declining intelligence.",
+         "To explain why hindsight bias arises naturally from ordinary cognitive processes.",
+         "To demonstrate that people deliberately exaggerate their predictive skills."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 2 explains that the distortion is 'a by-product of how ordinary memory operates'—overwriting old beliefs to reduce cognitive burden."
+       },
+       {
+        "n": 37,
+        "q": "What does the writer say about 'rigorous historians' in Paragraph 3?",
+        "options": [
+         "They try to view events through the limited knowledge available at the time.",
+         "They ignore small contingencies in favour of economic data.",
+         "They rely on journalists to identify decisive turning points.",
+         "They avoid writing narratives that contain clear characters."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3: 'the finest works reconstruct what contemporaries could plausibly know rather than scolding them for failing to read the future.'"
+       },
+       {
+        "n": 38,
+        "q": "Why does the writer mention 'fortunate risk-takers' in Paragraph 4?",
+        "options": [
+         "To show that luck is more important than technical skill in medicine.",
+         "To illustrate how regulators calculate the cost of corporate failure.",
+         "To argue that cautious managers should be removed from senior boards.",
+         "To demonstrate how judging purely by outcomes can reward luck rather than judgement."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 4: fortunate risk-takers 'who merely enjoyed good luck are praised as strategic geniuses and promoted into positions where their luck eventually runs out'."
+       },
+       {
+        "n": 39,
+        "q": "According to Paragraph 6, how does a 'premortem' exercise work?",
+        "options": [
+         "It compares a project's budget against historical averages after completion.",
+         "It asks a team to imagine future failure and trace possible causes beforehand.",
+         "It prevents sceptical team members from voicing concerns until launch day.",
+         "It assigns anonymous scores to past predictions made by company executives."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6: 'a team imagines that a proposed project has already failed catastrophically a year in the future and works backwards to list plausible causes.'"
+       },
+       {
+        "n": 40,
+        "q": "Which of the following best summarises the writer's conclusion in Paragraph 7?",
+        "options": [
+         "Historical study should be abandoned because outcomes cannot be predicted.",
+         "Almost all major disasters are caused by unavoidable random luck.",
+         "Understanding an outcome afterwards should not be confused with knowing it beforehand.",
+         "Future uncertainty can be fully eliminated by keeping detailed written journals."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 7: 'What humility demands is simply a sharper boundary between understanding an event in retrospect and assuming that it was obvious in prospect.' (Tách bạch giữa việc hiểu sự kiện sau khi xảy ra và việc cho rằng nó hiển nhiên từ trước.)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

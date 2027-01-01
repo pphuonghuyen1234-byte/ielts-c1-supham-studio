@@ -1,0 +1,118 @@
+{
+ "id": "ielts-writing-18",
+ "exam": "ielts",
+ "title": "IELTS Writing Test 18",
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of total sales accounted for by three types of coffee at a café chain between 2014 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Percentage of total sales by coffee type at a café chain, 2014–2024",
+     "unit": "%",
+     "labels": [
+      "2014",
+      "2016",
+      "2018",
+      "2020",
+      "2022",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Hot coffee",
+       "values": [
+        58,
+        54,
+        48,
+        42,
+        37,
+        34
+       ]
+      },
+      {
+       "name": "Iced coffee",
+       "values": [
+        18,
+        22,
+        29,
+        36,
+        43,
+        48
+       ]
+      },
+      {
+       "name": "Bottled coffee",
+       "values": [
+        24,
+        24,
+        23,
+        22,
+        20,
+        18
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the prompt and name the three coffee types and the period (2014–2024).",
+      "vi": "Mở bài: diễn đạt lại đề bài, nêu rõ ba loại cà phê và giai đoạn thời gian (2014–2024)."
+     },
+     {
+      "en": "Overview: iced coffee grew sharply while hot coffee declined steadily; bottled coffee fell slightly; note the change in the top seller.",
+      "vi": "Tổng quan: cà phê đá tăng mạnh trong khi cà phê nóng giảm đều; cà phê đóng chai giảm nhẹ; nêu sự thay đổi ở loại bán chạy nhất."
+     },
+     {
+      "en": "Body 1: hot coffee and iced coffee — contrast starting and ending figures, and highlight when iced coffee overtook bottled and hot coffee.",
+      "vi": "Thân bài 1: cà phê nóng và cà phê đá — đối chiếu số liệu đầu và cuối kỳ, làm nổi bật thời điểm cà phê đá vượt cà phê đóng chai và cà phê nóng."
+     },
+     {
+      "en": "Body 2: bottled coffee — describe its relative stability, exact figures, and modest overall decline of 6 percentage points.",
+      "vi": "Thân bài 2: cà phê đóng chai — mô tả tính tương đối ổn định, số liệu cụ thể và mức giảm nhẹ 6 điểm phần trăm trên toàn giai đoạn."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "The line graph compares the share of total sales, measured as a percentage, for three kinds of coffee (hot coffee, iced coffee, and bottled coffee) at a café chain from 2014 to 2024.\n\nOverall, sales of iced coffee increased significantly over the ten-year period, while hot coffee experienced a steady decline. Bottled coffee also dropped slightly, though it changed far less than the other two categories. By the end of the period, iced coffee had replaced hot coffee as the most popular product.\n\nIn 2014, hot coffee accounted for the largest share of sales at 58%, whereas iced coffee was the smallest category at just 18%. Over the following years, hot coffee fell continuously, dropping to 48% in 2018 and 42% in 2020, before finishing at 34% in 2024. In contrast, iced coffee rose sharply from 22% in 2016 to 29% in 2018, overtaking bottled coffee. It then climbed to 36% in 2020 and surpassed hot coffee between 2020 and 2022, reaching 43% in 2022 and 48% in 2024.\n\nMeanwhile, bottled coffee remained relatively stable compared with the other drinks. It held steady at 24% in both 2014 and 2016, then decreased gradually to 22% in 2020 and 18% in 2024, a total fall of just 6 percentage points.",
+    "notes": {
+     "en": "Clear overview without numbers showing both overall trends and the ranking change; logical grouping comparing the two changing lines in Body 1 and the stable line in Body 2; accurate use of *percentage points* and overtaking points (*between 2020 and 2022*); natural Band 6–6.5 vocabulary (*accounted for, fell continuously, held steady, decreased gradually*); 214 words.",
+     "vi": "Có đoạn tổng quan rõ ràng, không đưa số liệu, thể hiện được cả xu hướng chung lẫn sự thay đổi thứ hạng; nhóm ý hợp lý khi so sánh hai đường biến động mạnh ở thân bài 1 và đường ổn định ở thân bài 2; dùng chính xác cụm *percentage points* và các mốc vượt mặt (*between 2020 and 2022*); từ vựng tự nhiên ở mức Band 6–6.5 (*accounted for, fell continuously, held steady, decreased gradually*); 214 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people believe that primary school children should not be given any homework at all, while others argue that homework is an important part of their education.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both sides of the debate and state your opinion clearly (too much homework is harmful, but a small amount is beneficial).",
+      "vi": "Mở bài: diễn đạt lại hai quan điểm của cuộc tranh luận và nêu rõ ý kiến cá nhân (quá nhiều bài tập có hại, nhưng một lượng nhỏ lại có ích)."
+     },
+     {
+      "en": "Body 1: arguments against homework — need for rest, exercise, and play after school; risk of stress and losing interest in learning.",
+      "vi": "Thân bài 1: lý lẽ phản đối bài tập về nhà — trẻ cần thời gian nghỉ ngơi, vận động và vui chơi sau giờ học; nguy cơ căng thẳng và mất hứng thú học tập."
+     },
+     {
+      "en": "Body 2: arguments for homework — reviewing basic skills, building time management and responsibility, and involving parents (with a storybook example).",
+      "vi": "Thân bài 2: lý lẽ ủng hộ bài tập về nhà — ôn tập kỹ năng cơ bản, rèn thói quen quản lý thời gian và tinh thần trách nhiệm, giúp phụ huynh đồng hành (kèm ví dụ đọc truyện)."
+     },
+     {
+      "en": "Conclusion: summarise both viewpoints and suggest assigning short, enjoyable tasks instead of banning homework completely.",
+      "vi": "Kết bài: tóm tắt cả hai góc nhìn và đề xuất giao các nhiệm vụ ngắn, thú vị thay vì cấm hoàn toàn bài tập về nhà."
+     }
+    ],
+    "modelBand": "Band 6.5",
+    "model": "Opinions differ on whether primary school students should be given homework. Some people think young children should have no homework at all, while others believe it plays a key role in their learning. Although too much homework can be harmful, I believe that a small amount of well-designed homework is beneficial.\n\nOn the one hand, there are strong reasons to remove homework for young learners. Primary school children already spend several hours a day studying at school, and they need free time afterwards to rest, exercise, and play with friends or family. These activities are important for their physical health and social development. Furthermore, if children are given long or difficult assignments every evening, they may feel stressed and lose interest in school. In my view, forcing a seven-year-old to sit at a desk for an hour after class is not a productive way to encourage a love of learning.\n\nOn the other hand, supporters of homework point out that it helps children remember what they have learned during the day. Short practice activities allow students to review basic skills such as reading, spelling, and simple maths before the next lesson. In addition, doing a little work at home teaches young children useful habits, including managing their time and taking responsibility for their tasks. For example, reading a storybook for fifteen minutes each evening is an enjoyable routine that builds vocabulary and also lets parents become involved in their child's education.\n\nIn conclusion, while heavy homework can put unnecessary pressure on primary school pupils, banning it completely may mean losing its educational benefits. The best approach is for schools to assign brief, enjoyable tasks that support classroom learning without taking away children's valuable free time.",
+    "notes": {
+     "en": "Fully addresses both views and gives a clear, consistent opinion from introduction to conclusion; well-structured four-paragraph essay with clear topic sentences; everyday, relevant examples (a seven-year-old studying for an hour; reading a storybook for fifteen minutes); accurate linking devices (*on the one hand, furthermore, on the other hand, in addition, for example, while*); clear Band 6–6.5 grammar and lexis; 285 words.",
+     "vi": "Giải quyết đầy đủ cả hai quan điểm và nêu ý kiến cá nhân rõ ràng, nhất quán từ mở bài đến kết bài; bố cục bốn đoạn mạch lạc với câu chủ đề rõ nét; ví dụ gần gũi, sát thực tế (trẻ bảy tuổi ngồi học một giờ; đọc truyện mười lăm phút mỗi tối); từ nối chính xác (*on the one hand, furthermore, on the other hand, in addition, for example, while*); ngữ pháp và từ vựng rõ ràng ở mức Band 6–6.5; 285 từ."
+    }
+   }
+  ]
+ }
+}

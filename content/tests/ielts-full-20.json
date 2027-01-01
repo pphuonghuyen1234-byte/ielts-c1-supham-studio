@@ -1,0 +1,1490 @@
+{
+ "id": "ielts-full-20",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 20",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A man phones a historic theatre to book a guided backstage tour for his visiting family.",
+    "script": [
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Good morning, Elmwood Theatre Box Office and Tours. How can I help you?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Hello. I'd like to book a guided backstage tour for a small family group next month, if there's still availability."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Certainly. I can take your booking right now. Could I start with your full name?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Yes, it's Daniel Aldridge."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Could you spell your surname for me, please?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Of course. A, L, D, R, I, D, G, E. Aldridge."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Thank you, Mr Aldridge. And what's the best phone number in case there's a change to the schedule?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "That's 07942 618305."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Let me read that back: 07942 618305. Now, which date were you hoping for?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "We looked at the 11th of May, but my sister doesn't arrive until the following week, so could we do the 18th of May instead?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Let me check. Yes, the 18th of May is free. We run two tours that day: one at 10.30 in the morning and another at 2.15 in the afternoon."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "The afternoon clashes with our lunch reservation, so 10.30 suits us best."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Great, 10.30 it is. And how many people are in your group?"
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Eight altogether: 6 adults and 2 students."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Lovely. Because you have eight or more visitors, you qualify for our group discount. At standard prices that would come to £96, but with the group rate your total is £72."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "That's very reasonable, thank you. Are all backstage areas open during the tour?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Almost all of them. The lighting booth is closed for electrical repairs this spring, so we can't go up there, but you will get extra time in the costumes workshop instead."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Oh, my niece will love that! One practical note: my father uses a wheelchair, so we'll need step-free access."
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "That's no problem at all — I'll mark that on your booking so the guide uses the lift between floors."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Brilliant. Where should we meet our guide? At the main entrance?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Actually, the main foyer gets very busy during morning rehearsals, so please gather outside the Stage Door on Mill Lane about ten minutes early."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Outside the Stage Door — got it. And is there a café break included?"
+     },
+     {
+      "sp": "Coordinator",
+      "v": "f1",
+      "text": "Yes, at the end of the tour we serve tea or coffee and biscuits in the Green Room, all included in the price."
+     },
+     {
+      "sp": "Daniel",
+      "v": "m1",
+      "text": "Sounds wonderful. Thanks for your help!"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Elmwood Theatre — Backstage Tour Booking Form",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Daniel ________",
+        "answer": [
+         "Aldridge"
+        ],
+        "explain": "The surname is spelled out letter by letter: A-L-D-R-I-D-G-E."
+       },
+       {
+        "n": 2,
+        "q": "Contact number: ________",
+        "answer": [
+         "07942 618305"
+        ],
+        "explain": "Both Daniel and the coordinator confirm the phone number as 07942 618305."
+       },
+       {
+        "n": 3,
+        "q": "Tour date: 18th ________",
+        "answer": [
+         "May"
+        ],
+        "explain": "The 11th is mentioned first as a distractor; he confirms the 18th of May."
+       },
+       {
+        "n": 4,
+        "q": "Start time: ________ a.m.",
+        "answer": [
+         "10.30"
+        ],
+        "explain": "He rejects 2.15 p.m. because of lunch and chooses 10.30."
+       },
+       {
+        "n": 5,
+        "q": "Group size: ________ adults (and 2 students)",
+        "answer": [
+         "6"
+        ],
+        "explain": "He specifies 'Eight altogether: 6 adults and 2 students.'"
+       },
+       {
+        "n": 6,
+        "q": "Discounted total cost: £________",
+        "answer": [
+         "72"
+        ],
+        "explain": "£96 is the standard rate; the group discount brings the total to £72."
+       },
+       {
+        "n": 7,
+        "q": "Special area included: ________ workshop",
+        "answer": [
+         "costumes"
+        ],
+        "explain": "The lighting booth is closed, so groups spend extra time in the costumes workshop."
+       },
+       {
+        "n": 8,
+        "q": "Access requirement: one guest uses a ________",
+        "answer": [
+         "wheelchair"
+        ],
+        "explain": "Daniel notes that his father uses a wheelchair and needs step-free access."
+       },
+       {
+        "n": 9,
+        "q": "Meeting point: outside the ________",
+        "answer": [
+         "Stage Door"
+        ],
+        "explain": "Visitors should gather outside the Stage Door on Mill Lane, not the main entrance."
+       },
+       {
+        "n": 10,
+        "q": "Included refreshments: tea or ________ and biscuits",
+        "answer": [
+         "coffee"
+        ],
+        "explain": "At the end of the tour, tea or coffee and biscuits are served in the Green Room."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A guide introduces a group of visitors to the Dunmore Marine Fossil Centre on the coast.",
+    "script": [
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Good morning, everyone, and welcome to the Dunmore Marine Fossil Centre. Before you explore the galleries, I'd like to share a little about our history, our beach guidelines, and where everything is located."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "People often assume we've always occupied this modern harbour building, or that we took over the former primary school up on the hill. Actually, when the centre first opened in 1998, our entire collection was squeezed inside a converted boathouse down by the jetty. We only moved here twelve years ago as visitor numbers grew."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "If you're planning to walk down onto the beach below the cliffs later, please note our safety and conservation rules. Walking along the beach at low tide is completely fine and is actually the best time to spot loose specimens washed up by the sea. Photography of rock formations is encouraged too. However, using hammers directly on the cliffs is strictly forbidden, both because it damages scientifically important layers and because it can trigger rockfalls."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "During July and August we also run daily family dig sessions on the foreshore. You'll need to book places ahead of time at the desk, as they fill up quickly. Any age from five upwards is welcome — not just older children — and all trowels and brushes can be borrowed free of charge, so there's no need to bring your own."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "We also have exciting plans for next spring. Some people have asked whether we're adding a gift shop selling local fossils, though we already have one near the exit, and our school lecture theatre opened last autumn. What's scheduled to open next spring is a coastal café with outdoor seating overlooking the bay."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Now, let me point out a few key spots around the building. Right here in the Entrance Lobby, you'll find lockable storage where you can leave muddy boots and heavy bags before entering the galleries."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Straight ahead is the Jurassic Hall, our biggest gallery. Be sure to look up when you walk in, because suspended from the ceiling is a life-sized model of a prehistoric marine reptile found just three miles from here in the 1960s."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Off to the left is the Archivist's Gallery. It's a smaller, dimmer room holding a fascinating display of nineteenth-century field notebooks, complete with pencil sketches and handwritten notes from the earliest local fossil hunters."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Beyond that, on the far side of the ground floor, is the Discovery Studio. That's where we run our microscope lab, allowing visitors to examine tiny fossilised shells and micro-organisms up close. There's no interactive tide screen in there anymore — that was removed during refurbishment."
+     },
+     {
+      "sp": "Guide",
+      "v": "m2",
+      "text": "Back near the centre of the main floor is the Information Counter. As well as handing out site maps and audio guides, it houses our fossil identification desk, staffed by volunteer specialists who can tell you what you've found on the beach. Finally, if you'd like a break from the crowds, head up the stairs to the Upper Mezzanine, where we've set up a quiet reading corner stocked with geology atlases and reference books."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "When the centre first opened in 1998, it was located in",
+        "options": [
+         "the current harbour building.",
+         "a former primary school.",
+         "a converted boathouse."
+        ],
+        "answer": "C",
+        "explain": "The guide says the original collection was housed 'inside a converted boathouse down by the jetty'."
+       },
+       {
+        "n": 12,
+        "q": "What is strictly forbidden on the beach below the cliffs?",
+        "options": [
+         "walking along the beach at low tide.",
+         "using hammers directly on the cliffs.",
+         "taking photographs of rock formations."
+        ],
+        "answer": "B",
+        "explain": "'using hammers directly on the cliffs is strictly forbidden' because of damage and rockfalls."
+       },
+       {
+        "n": 13,
+        "q": "What does the guide say about the summer family dig sessions?",
+        "options": [
+         "Tools can be borrowed free of charge.",
+         "Only children over twelve may attend.",
+         "Places do not need to be booked ahead."
+        ],
+        "answer": "A",
+        "explain": "'all trowels and brushes can be borrowed free of charge'. Advance booking is required and ages five upwards may join."
+       },
+       {
+        "n": 14,
+        "q": "What new facility is scheduled to open next spring?",
+        "options": [
+         "a gift shop selling local fossils.",
+         "a lecture theatre for school groups.",
+         "a coastal café with outdoor seating."
+        ],
+        "answer": "C",
+        "explain": "The gift shop and lecture theatre already exist; the coastal café with outdoor seating opens next spring."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Which feature is found in each of the following areas? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a microscope lab for examining small shells"
+       },
+       {
+        "key": "B",
+        "text": "audio guides in several languages"
+       },
+       {
+        "key": "C",
+        "text": "a model of a prehistoric marine reptile"
+       },
+       {
+        "key": "D",
+        "text": "lockable storage for muddy boots and bags"
+       },
+       {
+        "key": "E",
+        "text": "an interactive tide-prediction screen"
+       },
+       {
+        "key": "F",
+        "text": "a display of nineteenth-century field notebooks"
+       },
+       {
+        "key": "G",
+        "text": "a quiet reading corner with geology atlases"
+       },
+       {
+        "key": "H",
+        "text": "a fossil identification desk staffed by specialists"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Entrance Lobby",
+        "answer": "D",
+        "explain": "'in the Entrance Lobby, you'll find lockable storage where you can leave muddy boots and heavy bags'."
+       },
+       {
+        "n": 16,
+        "q": "Jurassic Hall",
+        "answer": "C",
+        "explain": "'suspended from the ceiling is a life-sized model of a prehistoric marine reptile'."
+       },
+       {
+        "n": 17,
+        "q": "Archivist's Gallery",
+        "answer": "F",
+        "explain": "It displays 'nineteenth-century field notebooks, complete with pencil sketches'."
+       },
+       {
+        "n": 18,
+        "q": "Discovery Studio",
+        "answer": "A",
+        "explain": "The Discovery Studio runs the 'microscope lab, allowing visitors to examine tiny fossilised shells'. The tide screen was removed."
+       },
+       {
+        "n": 19,
+        "q": "Information Counter",
+        "answer": "H",
+        "explain": "It houses 'our fossil identification desk, staffed by volunteer specialists'."
+       },
+       {
+        "n": 20,
+        "q": "Upper Mezzanine",
+        "answer": "G",
+        "explain": "The Upper Mezzanine has 'a quiet reading corner stocked with geology atlases'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two environmental science students, Chloe and Ben, discuss their research project on microplastics in laundry wastewater with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good to see you both, Chloe and Ben. How is the laundry microplastics study progressing?"
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Pretty well now, though sample collection took much longer than we expected. Our flatmates and neighbours were actually very keen to volunteer their laundry, so getting participants wasn't an issue, and the laundry room stays open all day."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "What slowed us down was the filtration itself. Our fine filters kept blocking with sticky detergent residue halfway through each wash cycle, which meant rinsing and replacing them constantly."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "That's right. And the other headache was that two of the older machines in the block didn't have a clear temperature display — the dial markings had worn off completely, so we had to test the water manually. At least the lab kept all our sample bottles safely stored."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good to hear you solved those issues. Remind me why you narrowed your focus to comparing polyester and cotton loads?"
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Well, we both wear cotton and synthetics equally, and price wasn't a factor. We really chose the comparison because we wanted to test a claim made in a recent journal article — it argued that cotton sheds almost as many fibres as polyester under identical wash conditions."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "And did anything in your preliminary results surprise you?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Definitely. We expected hot washes to release more fibres, and they did, and we'd already guessed spin speed wouldn't alter the numbers much. What really surprised me was the sheer amount of fibre shed during cold washes — far higher than I'd assumed. We didn't measure dye chemistry this time."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Interesting finding. Before you run your next batch, you might be tempted to boost your sample size to fifty washes or switch detergent brands, but honestly neither is essential right now and you're short on time. What you really must do is include a blank control sample using only tap water, so you can prove the fibres aren't already coming from the pipes."
+     },
+     {
+      "sp": "Chloe",
+      "v": "f1",
+      "text": "Oh, that's a crucial point — we hadn't thought of that."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Have you decided how to divide up the final conference poster?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "Yes. Chloe's much stronger with statistical software, so she'll create the graphs and charts. We'll draft the summary text together after the next tests, and we decided not to outsource formatting to a design student."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Sensible plan. Now, let me give you quick feedback on the four sections of your written draft. First, your background literature contains good sources, but you've grouped them by country rather than by date, which makes the timeline hard to follow. You'll need to reorganise the order of those points."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Second, your sampling procedure explains how loads were weighed, which is great, but you haven't specified the washing-machine models or approximate ages. Please add those details so someone else could replicate the study."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Third, in the filtration process, you mention terms like 'mesh rating' and 'backflush pressure' without explanation. Define those technical terms clearly for non-specialist readers."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Finally, the section on data limits is actually very thorough already — you've honestly acknowledged possible sources of error, such as residual lint inside the drum. I wouldn't change anything in that section."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO challenges did Chloe and Ben encounter when collecting water samples?",
+        "options": [
+         "Students were reluctant to participate.",
+         "Filters kept blocking with detergent residue.",
+         "The washing machines were only available late at night.",
+         "Some machines lacked a clear temperature display.",
+         "The laboratory lost two of their initial bottles."
+        ],
+        "answer": [
+         "B",
+         "D"
+        ],
+        "explain": "Ben says 'filters kept blocking with sticky detergent residue', and Chloe notes that two older machines 'didn't have a clear temperature display'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did the students decide to compare polyester and cotton loads?",
+        "options": [
+         "Cotton garments are more expensive to wash.",
+         "They wanted to test a claim made in a recent article.",
+         "Their flatmates mostly wore polyester clothing."
+        ],
+        "answer": "B",
+        "explain": "Chloe explains they 'wanted to test a claim made in a recent journal article' about cotton and polyester shedding."
+       },
+       {
+        "n": 24,
+        "q": "What surprised Ben most about their preliminary results?",
+        "options": [
+         "the amount of fibre shed during cold washes",
+         "how little difference spin speed made",
+         "the high proportion of natural dyes found"
+        ],
+        "answer": "A",
+        "explain": "Ben says: 'What really surprised me was the sheer amount of fibre shed during cold washes'."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel advise them to do before running the next batch?",
+        "options": [
+         "increase the sample size to fifty washes",
+         "switch to a different brand of detergent",
+         "include a blank control sample using only tap water"
+        ],
+        "answer": "C",
+        "explain": "Dr Patel says they 'must do is include a blank control sample using only tap water' to check for fibres already in the pipes."
+       },
+       {
+        "n": 26,
+        "q": "How do the students plan to handle the final poster design?",
+        "options": [
+         "Chloe will create the graphs and charts.",
+         "Ben will write the summary text on his own.",
+         "They will ask a design student to format it."
+        ],
+        "answer": "A",
+        "explain": "Ben confirms 'Chloe's much stronger with statistical software, so she'll create the graphs and charts.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Patel recommend for each section of their draft report? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "shorten the numerical explanations"
+       },
+       {
+        "key": "B",
+        "text": "define technical terms clearly"
+       },
+       {
+        "key": "C",
+        "text": "add details about washing-machine models"
+       },
+       {
+        "key": "D",
+        "text": "reorganise the order of the points"
+       },
+       {
+        "key": "E",
+        "text": "leave this section unchanged"
+       },
+       {
+        "key": "F",
+        "text": "acknowledge possible sources of error"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Background literature",
+        "answer": "D",
+        "explain": "Dr Patel advises them to 'reorganise the order of those points' by date rather than by country."
+       },
+       {
+        "n": 28,
+        "q": "Sampling procedure",
+        "answer": "C",
+        "explain": "They 'haven't specified the washing-machine models or approximate ages' and need to add those details."
+       },
+       {
+        "n": 29,
+        "q": "Filtration process",
+        "answer": "B",
+        "explain": "He tells them to 'define those technical terms clearly for non-specialist readers'."
+       },
+       {
+        "n": 30,
+        "q": "Data limits",
+        "answer": "E",
+        "explain": "He says 'I wouldn't change anything in that section.' Sources of error (F) are already included."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecturer gives a talk on the history, engineering and modern uses of pneumatic tube systems.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Today we're looking at a surprisingly enduring technology: pneumatic tube systems. Before email and instant messaging existed, large cities and busy buildings moved written messages and small objects at high speed through networks of pipes powered by compressed or vacuum-driven air."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The basic design is wonderfully simple. Documents or items are packed inside small hollow cylinders called carriers, which fit snugly inside smooth metal or plastic pipes. When a pump alters the pressure inside the pipe, the carrier shoots rapidly from sender to receiver."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Early commercial pioneers saw huge potential for urban telegrams. The first public network opened in London in 1853, connecting the city's central telegraph office with the nearby stock exchange. Within a few decades, similar subterranean systems were operating beneath Berlin, Vienna, New York and Chicago."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Pneumatic tubes also transformed indoor retail. Inside grand nineteenth-century department stores, networks were often constructed from polished brass tubing that curved visibly across high ceilings. Shop assistants used these tubes to send cash and receipts directly to a central accounting office, where clerks processed the payment and shot back the customer's change."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Of all the city-wide networks, the French system became the most famous. Paris maintained an extensive underground network for express post until 1984 — long after most other capitals had shut theirs down. At its peak, the Parisian network stretched more than four hundred kilometres beneath the streets."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Eventually, though, public networks faced serious engineering and economic limits. On long urban routes, heat and friction gradually slowed the carriers down, requiring expensive booster stations every kilometre or two. Maintenance was another constant headache: even minor leaks in underground joints could cause a sudden drop in pressure and stop an entire line."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Yet pneumatic tubes never truly vanished. In fact, they remain widely used today inside modern hospitals, where automated systems quietly transport blood samples, laboratory swabs and urgent medicines between wards far faster than a courier using lifts and corridors."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Looking ahead, several engineering teams are revisiting pneumatic transport for freight and waste collection. These newer underground cargo systems aim to reduce urban traffic and cut delivery emissions by moving small parcels below ground rather than on crowded city roads."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Pneumatic tube systems",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Systems move items using compressed or vacuum-driven ________.",
+        "answer": [
+         "air"
+        ],
+        "explain": "The lecturer says the pipes are 'powered by compressed or vacuum-driven air'."
+       },
+       {
+        "n": 32,
+        "q": "Items travel inside small hollow ________.",
+        "answer": [
+         "cylinders"
+        ],
+        "explain": "'Documents or items are packed inside small hollow cylinders called carriers.'"
+       },
+       {
+        "n": 33,
+        "q": "The first public network began operating in ________ in 1853.",
+        "answer": [
+         "London"
+        ],
+        "explain": "'The first public network opened in London in 1853.'"
+       },
+       {
+        "n": 34,
+        "q": "Inside department stores, tubes were often made of polished ________.",
+        "answer": [
+         "brass"
+        ],
+        "explain": "'networks were often constructed from polished brass tubing'."
+       },
+       {
+        "n": 35,
+        "q": "Assistants used the tubes to send ________ and receipts to a central office.",
+        "answer": [
+         "cash"
+        ],
+        "explain": "'used these tubes to send cash and receipts directly to a central accounting office'."
+       },
+       {
+        "n": 36,
+        "q": "Paris kept its underground system for express ________ open until 1984.",
+        "answer": [
+         "post"
+        ],
+        "explain": "'Paris maintained an extensive underground network for express post until 1984'."
+       },
+       {
+        "n": 37,
+        "q": "On long routes, heat and ________ reduced the speed of carriers.",
+        "answer": [
+         "friction"
+        ],
+        "explain": "'heat and friction gradually slowed the carriers down'."
+       },
+       {
+        "n": 38,
+        "q": "Even minor ________ in the pipes could halt an entire line.",
+        "answer": [
+         "leaks"
+        ],
+        "explain": "'even minor leaks in underground joints could cause a sudden drop in pressure and stop an entire line'."
+       },
+       {
+        "n": 39,
+        "q": "Today, automated systems are common inside modern ________.",
+        "answer": [
+         "hospitals"
+        ],
+        "explain": "'they remain widely used today inside modern hospitals, where automated systems quietly transport blood samples'."
+       },
+       {
+        "n": 40,
+        "q": "Proposed cargo systems could help cut urban ________ and emissions.",
+        "answer": [
+         "traffic"
+        ],
+        "explain": "'These newer underground cargo systems aim to reduce urban traffic and cut delivery emissions'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Thatching the Roof: Britain's Enduring Craft of Reed and Straw",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Travel through rural southern England and it is still common to see cottages crowned with thick, sculpted blankets of golden-brown reed or straw. Thatching is one of the oldest roofing methods in Britain, used historically across ordinary cottages, barns and modest village homes as well as grander manor houses. Before fired clay tiles and slate became affordable through improved transport in the nineteenth century, thatch was simply the most practical way to shelter a building using materials harvested nearby."
+     },
+     {
+      "label": "",
+      "text": "Not all thatch is the same. Three main natural materials dominate British thatching today: water reed, combed wheat reed and long straw. Water reed, harvested from wetlands and estuaries, produces a crisp, tightly packed roof that can last forty to sixty years in favourable conditions. Combed wheat reed — a specially prepared cereal straw laid with all stalks pointing in one direction — generally lasts between twenty-five and forty years. Long straw, the traditional choice in parts of East Anglia and the Midlands, has a softer, rounded appearance and typically needs replacing after fifteen to twenty-five years."
+     },
+     {
+      "label": "",
+      "text": "Whatever material is used, the durability of a thatched roof depends heavily on how well it sheds water. Thatchers build roofs at a steep pitch — usually at least 45 degrees — so that rainwater runs straight down the outer surface rather than soaking through to the timber beneath. Inside, thousands of tightly compressed stems trap pockets of still air, giving thatch exceptional thermal insulation that keeps interiors cool in summer and warm in winter. Layers are lashed tightly onto the wooden rafters using split willow or hazel spars and secured with heavy iron hooks or wooden pegs."
+     },
+     {
+      "label": "",
+      "text": "Certain parts of a thatched roof wear out much faster than others. The ridge — the decorative crest running along the very top of the roof — takes the full force of wind, sun and frost and usually has to be stripped and renewed every ten to fifteen years, even when the main slopes remain sound. On shaded north-facing slopes where sunlight rarely reaches, lingering moisture can also encourage the growth of moss, which traps water and gradually speeds up decay. To prevent birds from pulling out stalks for nesting material, most thatchers finish a roof with a fine coat of galvanised wire netting."
+     },
+     {
+      "label": "",
+      "text": "In the twentieth century, modern agriculture transformed the availability of suitable straw. High-yielding wheat varieties were bred with much shorter stems so they would not flatten in heavy rain, and mechanical combine harvesters crushed and shattered stalks that had previously been cut cleanly by hand. As a result, British thatchers now rely on a small number of specialist growers who cultivate heritage long-stemmed wheat specifically for roofing, while a large proportion of commercial water reed is imported from marshes in eastern Europe and Turkey."
+     },
+     {
+      "label": "",
+      "text": "Fire safety remains the primary concern for modern owners of thatched properties. Although well-maintained thatch is slow to ignite from above, sparks from faulty chimneys can cause devastating fires that spread unseen beneath the dry outer crust. Consequently, modern building regulations often require a certified fire barrier — such as a fire-resistant board or mineral wool lining — to be installed directly beneath the thatch on newly built or completely stripped roofs. Despite these challenges and the high cost of skilled labour, conservation bodies strongly insist on authentic natural thatch for historically listed buildings rather than artificial plastic substitutes. Master thatchers continue to pass the craft to new generations through hands-on apprenticeships lasting several years on working roofs across the countryside."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "In the past, thatched roofs in Britain were used only by wealthy landowners.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states thatch was 'used historically across ordinary cottages, barns and modest village homes as well as grander manor houses'."
+       },
+       {
+        "n": 2,
+        "q": "Water reed generally lasts longer on a roof than combed wheat reed.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2: water reed lasts 40–60 years, whereas combed wheat reed 'generally lasts between twenty-five and forty years'."
+       },
+       {
+        "n": 3,
+        "q": "The ridge of a thatched roof usually lasts longer than the main slopes.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4: the ridge wears out faster and 'has to be stripped and renewed every ten to fifteen years, even when the main slopes remain sound'."
+       },
+       {
+        "n": 4,
+        "q": "Modern farming methods have reduced the supply of traditional wheat suitable for thatching.",
+        "answer": "TRUE",
+        "explain": "Paragraph 5 explains that short-stemmed wheat varieties and combine harvesters reduced traditional straw, leaving only a small number of specialist growers."
+       },
+       {
+        "n": 5,
+        "q": "All water reed used by British thatchers today is grown inside Britain.",
+        "answer": "FALSE",
+        "explain": "Paragraph 5: 'a large proportion of commercial water reed is imported from marshes in eastern Europe and Turkey'."
+       },
+       {
+        "n": 6,
+        "q": "Most modern insurance companies refuse to insure houses with thatched roofs.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 6 mentions fire safety, building regulations and high labour costs, but says nothing about insurance companies refusing cover."
+       },
+       {
+        "n": 7,
+        "q": "Conservation bodies strongly prefer natural thatch over artificial alternatives for listed buildings.",
+        "answer": "TRUE",
+        "explain": "Paragraph 6: 'conservation bodies strongly insist on authentic natural thatch for historically listed buildings rather than artificial plastic substitutes'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "A steep roof ________ helps rainwater run off rather than soaking into the timber.",
+        "answer": [
+         "pitch"
+        ],
+        "explain": "Paragraph 3: 'Thatchers build roofs at a steep pitch — usually at least 45 degrees — so that rainwater runs straight down'."
+       },
+       {
+        "n": 9,
+        "q": "Air trapped inside tightly packed stems gives thatch excellent thermal ________.",
+        "answer": [
+         "insulation"
+        ],
+        "explain": "Paragraph 3: 'trap pockets of still air, giving thatch exceptional thermal insulation'."
+       },
+       {
+        "n": 10,
+        "q": "Layers of thatch are fastened down with iron hooks or ________.",
+        "answer": [
+         "wooden pegs"
+        ],
+        "explain": "Paragraph 3: 'secured with heavy iron hooks or wooden pegs'."
+       },
+       {
+        "n": 11,
+        "q": "Lingering moisture on shaded slopes can encourage the growth of ________.",
+        "answer": [
+         "moss"
+        ],
+        "explain": "Paragraph 4: 'lingering moisture can also encourage the growth of moss'."
+       },
+       {
+        "n": 12,
+        "q": "Galvanised wire netting stops ________ from pulling stalks out of the roof.",
+        "answer": [
+         "birds"
+        ],
+        "explain": "Paragraph 4: 'To prevent birds from pulling out stalks for nesting material, most thatchers finish a roof with a fine coat of galvanised wire netting.'"
+       },
+       {
+        "n": 13,
+        "q": "Building regulations often require a ________ to be fitted beneath new thatch.",
+        "answer": [
+         "fire barrier"
+        ],
+        "explain": "Paragraph 6: 'modern building regulations often require a certified fire barrier... directly beneath the thatch'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Seagrass Meadows: The Ocean's Overlooked Carbon Vaults",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When people picture ecosystems that absorb large amounts of carbon, tropical rainforests and ancient peatlands usually come to mind first. Far fewer think of the swaying green ribbons lying just beneath the surface of shallow coastal waters. Seagrasses are not seaweeds or algae; they are true flowering plants whose ancestors returned from land to the sea millions of years ago. Growing across sunlit sandy seabeds from the Arctic to the tropics, they form dense underwater meadows that rarely draw public attention, yet scientists now regard them as among the most valuable habitats on Earth."
+     },
+     {
+      "label": "B",
+      "text": "Their efficiency as carbon stores — often described as 'blue carbon' — lies less in their leaves than in the mud below them. As seagrass blades photosynthesise, they pull dissolved carbon dioxide from surrounding seawater. Just as importantly, their dense carpet slows down passing currents, causing drifting organic particles to settle onto the seabed. Because the sediment beneath these meadows contains very little oxygen, dead leaves and roots decompose extraordinarily slowly. While a fallen forest tree returns much of its carbon to the atmosphere within decades, carbon locked into seagrass sediment can remain buried for centuries or even millennia."
+     },
+     {
+      "label": "C",
+      "text": "Carbon storage is only one part of their ecological contribution. Seagrass meadows act as underwater nurseries for juvenile fish, crustaceans and scallops, providing both food and shelter from larger predators. Their interlocking root systems bind loose sand firmly together, stabilising the seabed and reducing the energy of waves reaching the shoreline during storms. In addition, the plants absorb excess nutrients from water entering the sea and release significant volumes of oxygen, improving water clarity for neighbouring coral reefs and coastal fisheries."
+     },
+     {
+      "label": "D",
+      "text": "Despite these services, global seagrass cover has been shrinking steadily for decades, with roughly a third of known meadow area estimated to have disappeared since the late nineteenth century. Because seagrasses depend on bright sunlight to photosynthesise, their greatest threat is murky coastal water caused by agricultural runoff, untreated sewage and coastal dredging. Direct physical damage also takes a heavy toll: heavy boat anchors dragged across the seabed tear up long-lived root mats, leaving bare scars that can take years to heal, while warming oceans push heat-sensitive species beyond their tolerance limits."
+     },
+     {
+      "label": "E",
+      "text": "Encouragingly, marine conservationists have begun restoring lost meadows at scale. In the coastal bays of Virginia in the United States, researchers and volunteers have gathered millions of tiny seagrass seeds from healthy beds, scattered them over barren muddy lagoons, and successfully re-established more than 3,600 hectares of thriving meadow. Where restoration succeeds, biodiversity bounces back remarkably quickly: small fish and crabs return within seasons, and sediment begins accumulating carbon once again. To improve survival rates, some teams now anchor seeds inside small biodegradable hessian bags so tidal currents do not wash them away before they sprout."
+     },
+     {
+      "label": "F",
+      "text": "Nevertheless, scientists caution against treating restoration as a quick fix for climate change or habitat loss. Planting seagrass is slow, labour-intensive and notoriously unpredictable; storms, unusually warm summers or grazing crabs can wipe out newly planted beds overnight. Moreover, restored meadows take years to rebuild the deep carbon-rich sediment layers found in mature sites. For this reason, ecologists emphasise that replanting should accompany — never replace — strict protection of the intact meadows that still remain, alongside cleaner water policies and no-anchor zones in vulnerable bays."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "An underwater ecosystem hidden in plain sight"
+       },
+       {
+        "key": "ii",
+        "text": "How coastal plants lock carbon away"
+       },
+       {
+        "key": "iii",
+        "text": "Physical and ecological benefits beyond carbon storage"
+       },
+       {
+        "key": "iv",
+        "text": "Why meadows are disappearing around the world"
+       },
+       {
+        "key": "v",
+        "text": "Growing seagrass back from seed"
+       },
+       {
+        "key": "vi",
+        "text": "The difficulty of policing international fishing"
+       },
+       {
+        "key": "vii",
+        "text": "Calculating the financial price of marine tourism"
+       },
+       {
+        "key": "viii",
+        "text": "A promising tool with practical limits"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A introduces seagrass meadows as flowering plants that 'rarely draw public attention' despite their great value."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B explains how seagrasses pull CO2 from seawater and trap carbon long-term in low-oxygen sediment."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C covers nurseries for fish, shoreline wave protection, sediment stabilisation and water clarity."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D outlines the loss of roughly a third of meadows and causes such as runoff, dredging, anchors and warming."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E describes collecting seagrass seeds in Virginia and planting them in biodegradable bags to restore meadows."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "viii",
+        "explain": "Paragraph F warns that restoration is slow, risky and unpredictable, so it cannot replace protecting intact meadows."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "What distinguishes seagrasses from seaweeds, according to paragraph A?",
+        "options": [
+         "They can grow only in tropical waters.",
+         "They are true flowering plants that returned to the sea.",
+         "They do not require sandy seabeds to survive.",
+         "They absorb less carbon than coastal algae."
+        ],
+        "answer": "B",
+        "explain": "Paragraph A: 'Seagrasses are not seaweeds or algae; they are true flowering plants whose ancestors returned from land to the sea'."
+       },
+       {
+        "n": 21,
+        "q": "Why does carbon stay stored in seagrass beds longer than in fallen forest trees?",
+        "options": [
+         "Seagrass leaves are eaten by fish before they decay.",
+         "Seagrasses grow much faster than land-based trees.",
+         "Seagrass meadows exist only in freezing Arctic waters.",
+         "The underlying sediment contains very little oxygen, slowing decay."
+        ],
+        "answer": "D",
+        "explain": "Paragraph B: 'Because the sediment beneath these meadows contains very little oxygen, dead leaves and roots decompose extraordinarily slowly.'"
+       },
+       {
+        "n": 22,
+        "q": "According to paragraph D, why does agricultural runoff harm seagrass meadows?",
+        "options": [
+         "It makes water murky and blocks sunlight needed for photosynthesis.",
+         "It raises ocean salinity to dangerous levels.",
+         "It attracts large numbers of grazing crabs.",
+         "It causes seeds to sprout too quickly before winter."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D: 'their greatest threat is murky coastal water caused by agricultural runoff, untreated sewage and coastal dredging'."
+       },
+       {
+        "n": 23,
+        "q": "What is the main warning given in paragraph F?",
+        "options": [
+         "Seagrass restoration projects should be completely abandoned.",
+         "Restored meadows never attract small fish or crabs.",
+         "Replanting cannot replace the protection of existing healthy meadows.",
+         "Biodegradable bags cause more pollution than anchors."
+        ],
+        "answer": "C",
+        "explain": "Paragraph F: 'ecologists emphasise that replanting should accompany — never replace — strict protection of the intact meadows that still remain'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Seagrass meadows capture carbon long-term because organic material becomes trapped in low-oxygen **(24)** beneath the plants. However, healthy beds are frequently scarred when boat **(25)** drag across the seabed. Although seed-based restoration projects have had impressive success in Virginia, scientists warn that replanting demands **(26)** and cannot substitute for protecting intact habitats.",
+      "options": [
+       {
+        "key": "A",
+        "text": "sediment"
+       },
+       {
+        "key": "B",
+        "text": "storms"
+       },
+       {
+        "key": "C",
+        "text": "sunlight"
+       },
+       {
+        "key": "D",
+        "text": "patience"
+       },
+       {
+        "key": "E",
+        "text": "algae"
+       },
+       {
+        "key": "F",
+        "text": "anchors"
+       },
+       {
+        "key": "G",
+        "text": "currents"
+       },
+       {
+        "key": "H",
+        "text": "tourism"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph B: 'the sediment beneath these meadows contains very little oxygen', locking carbon away."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "F",
+        "explain": "Paragraph D: 'heavy boat anchors dragged across the seabed tear up long-lived root mats'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "D",
+        "explain": "Paragraph F: 'Planting seagrass is slow, labour-intensive' and restored meadows 'take years to rebuild'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · Learning to Estimate: The Surprising Science of Back-of-the-Envelope Thinking",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "The physicist Enrico Fermi had a habit of unsettling his students with seemingly impossible questions: how many piano tuners work in Chicago? How much does the air inside this lecture theatre weigh? He did not expect learners to recall obscure statistics or reach for a reference book before guessing. Instead, Fermi believed that sensible order-of-magnitude answers could be constructed quickly from everyday knowledge by breaking a baffling problem into smaller, manageable parts. To estimate Chicago's piano tuners, one estimates the city's population, the fraction of households owning a piano, how often a piano needs tuning each year, and how many pianos a single tuner can service annually. The charm of these 'Fermi problems' is not pinpoint accuracy, but independence from helplessness: rough reasoning beats blind paralysis."
+     },
+     {
+      "label": "",
+      "text": "Interestingly, decomposing a big question into separate estimates often works better mathematically than intuition predicts. Suppose you underestimate the number of pianos in Chicago slightly, yet also slightly underestimate how many instruments a tuner can handle. Because independent errors tend to run in opposite directions, some mistakes cancel each other out. Psychologists studying judgement have confirmed that structured estimation frequently produces closer results than a single snap guess, even when the estimator possesses no specialised data."
+     },
+     {
+      "label": "",
+      "text": "Yet human brains struggle with numerical uncertainty in predictable ways. In famous experiments conducted during the 1970s, Amos Tversky and Daniel Kahneman demonstrated the 'anchoring effect': when volunteers spun a rigged wheel of fortune before estimating the percentage of African countries in the United Nations, their guesses drifted heavily towards whatever random number the wheel had landed on. Equally stubborn is overprecision. Ask well-educated adults to supply upper and lower bounds that they are 90 per cent certain contain the true answer to an unfamiliar quantity — such as the length of the Nile — and they routinely miss the mark nearly half the time, drawing confidence intervals far narrower than their actual knowledge justifies."
+     },
+     {
+      "label": "",
+      "text": "Why do people cling to false exactness? Decision researcher Ellen Peters has explored 'numeracy' — the ability to understand and work comfortably with numbers — and found that low-numeracy individuals are especially swayed by surface impressions and emotional framing rather than underlying ratios. Yet even highly trained specialists can confuse crisp decimals with sound reasoning. In his work on fast-and-frugal heuristics, Gerd Gigerenzer argues that simple rules of thumb often outperform intricate statistical models in messy, unpredictable environments, precisely because complex formulas can mistake past noise for meaningful patterns."
+     },
+     {
+      "label": "",
+      "text": "In my view, the strongest defence of rough estimation comes from long-term studies of political and economic forecasting. Over more than two decades, Philip Tetlock tracked tens of thousands of predictions made by specialists and ordinary citizens alike. His celebrated 'superforecasters' were not geniuses wielding secret databases. Instead, they approached every forecast as a provisional estimate — starting from broad historical base rates, revising their numbers in small steps as fresh evidence arrived, and treating certainty with healthy suspicion. Updating an approximate figure carefully turns out to be far more reliable than defending a bold, dramatic prediction."
+     },
+     {
+      "label": "",
+      "text": "Today, spreadsheets and automated models calculate figures to six decimal places in milliseconds, tempting some to assume that back-of-the-envelope thinking has become obsolete. I believe the opposite is true. Precisely because computers output flawless-looking numbers without understanding whether the assumptions behind them are absurd, human estimation matters more than ever as a sanity check. Whether judging a contractor's quote, interpreting a newspaper headline, or checking whether a software projection makes physical sense, the habit of asking 'is that roughly right?' remains one of the sharpest defences against being misled."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Enrico Fermi believed students should wait for exact statistics before attempting an estimate.",
+        "answer": "NO",
+        "explain": "Paragraph 1 says he 'did not expect learners to recall obscure statistics or reach for a reference book before guessing'."
+       },
+       {
+        "n": 28,
+        "q": "Confidence intervals that are too narrow are a common sign of overprecision.",
+        "answer": "YES",
+        "explain": "Paragraph 3 notes that people routinely miss the true answer nearly half the time, 'drawing confidence intervals far narrower than their actual knowledge justifies'."
+       },
+       {
+        "n": 29,
+        "q": "Most secondary school maths curricula now devote half their teaching time to estimation.",
+        "answer": "NOT GIVEN",
+        "explain": "The passage never discusses how much classroom time school curricula devote to estimation."
+       },
+       {
+        "n": 30,
+        "q": "Splitting a large estimation problem into smaller parts can allow some errors to cancel out.",
+        "answer": "YES",
+        "explain": "Paragraph 2: 'Because independent errors tend to run in opposite directions, some mistakes cancel each other out.'"
+       },
+       {
+        "n": 31,
+        "q": "Fast spreadsheets and computers have made human estimation unnecessary.",
+        "answer": "NO",
+        "explain": "Paragraph 6: the writer believes 'the opposite is true' and that 'human estimation matters more than ever as a sanity check'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct researcher, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Enrico Fermi"
+       },
+       {
+        "key": "B",
+        "text": "Philip Tetlock"
+       },
+       {
+        "key": "C",
+        "text": "Amos Tversky and Daniel Kahneman"
+       },
+       {
+        "key": "D",
+        "text": "Gerd Gigerenzer"
+       },
+       {
+        "key": "E",
+        "text": "Ellen Peters"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "showed that irrelevant random numbers can pull estimates off course",
+        "answer": "C",
+        "explain": "Tversky and Kahneman demonstrated the 'anchoring effect' using a rigged wheel of fortune."
+       },
+       {
+        "n": 33,
+        "q": "tracked tens of thousands of predictions to see how accurate forecasters think",
+        "answer": "B",
+        "explain": "Philip Tetlock tracked tens of thousands of predictions over more than two decades."
+       },
+       {
+        "n": 34,
+        "q": "argued that simple rules of thumb can outperform complex models in uncertain settings",
+        "answer": "D",
+        "explain": "Gerd Gigerenzer argued that simple heuristics often outperform intricate statistical models."
+       },
+       {
+        "n": 35,
+        "q": "used everyday questions to teach quick order-of-magnitude reasoning",
+        "answer": "A",
+        "explain": "Enrico Fermi posed questions like how many piano tuners work in Chicago."
+       },
+       {
+        "n": 36,
+        "q": "examined how comfort with numbers influences vulnerability to surface impressions",
+        "answer": "E",
+        "explain": "Ellen Peters studied numeracy and found low-numeracy individuals are swayed by surface impressions and emotional framing."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "What is the main purpose of Fermi's question about piano tuners in Chicago?",
+        "options": [
+         "To test students' memory of urban census data",
+         "To prove that piano tuning is an unprofitable career",
+         "To discourage students from using physics in daily life",
+         "To show how unfamiliar questions can be broken into rough manageable steps"
+        ],
+        "answer": "D",
+        "explain": "Paragraph 1 explains that sensible estimates can be constructed quickly 'by breaking a baffling problem into smaller, manageable parts'."
+       },
+       {
+        "n": 38,
+        "q": "In the 1970s wheel-of-fortune experiment, volunteers' estimates were influenced by",
+        "options": [
+         "a random number presented just before guessing.",
+         "a photograph of the United Nations building.",
+         "the opinions of other participants in the room.",
+         "whether they had studied geography at university."
+        ],
+        "answer": "A",
+        "explain": "Their guesses 'drifted heavily towards whatever random number the wheel had landed on'."
+       },
+       {
+        "n": 39,
+        "q": "According to paragraph 5, what set 'superforecasters' apart from other predictors?",
+        "options": [
+         "They refused to read historical data.",
+         "They made bold, unchanging predictions.",
+         "They updated rough estimates gradually as new evidence appeared.",
+         "They relied on private corporate databases."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 5: they started from base rates and revised 'their numbers in small steps as fresh evidence arrived'."
+       },
+       {
+        "n": 40,
+        "q": "Which of the following is the best title for the passage?",
+        "options": [
+         "Why spreadsheets replaced scientific judgement",
+         "The value of educated guessing in an uncertain world",
+         "A brief history of physics exams in America",
+         "How memory tests measure mathematical talent"
+        ],
+        "answer": "B",
+        "explain": "The passage argues that rough, structured estimation protects against cognitive bias and flawed software outputs."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The bar chart below compares the percentage of domestic flights departing on time at four international airports in 2016, 2020 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "bar",
+     "title": "Domestic flights departing on time (%), 2016–2024",
+     "unit": "%",
+     "labels": [
+      "Airport A",
+      "Airport B",
+      "Airport C",
+      "Airport D"
+     ],
+     "series": [
+      {
+       "name": "2016",
+       "values": [
+        78,
+        64,
+        82,
+        71
+       ]
+      },
+      {
+       "name": "2020",
+       "values": [
+        85,
+        70,
+        74,
+        68
+       ]
+      },
+      {
+       "name": "2024",
+       "values": [
+        81,
+        79,
+        86,
+        62
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the task prompt clearly.",
+      "vi": "Mở bài: diễn đạt lại yêu cầu đề bài một cách rõ ràng."
+     },
+     {
+      "en": "Overview: punctuality improved overall at Airports A, B and C, while Airport D declined continuously; Airport C finished highest and Airport D lowest.",
+      "vi": "Tổng quan: tỷ lệ đúng giờ nhìn chung cải thiện ở sân bay A, B và C, trong khi sân bay D giảm liên tục; cuối kỳ C cao nhất và D thấp nhất."
+     },
+     {
+      "en": "Body 1: Airports B and C — steady growth at B; dip and strong rebound at C.",
+      "vi": "Thân bài 1: sân bay B và C — B tăng ổn định; C giảm giữa kỳ rồi bật tăng mạnh."
+     },
+     {
+      "en": "Body 2: Airports A and D — modest peak then slight fall at A; steady downward trend at D.",
+      "vi": "Thân bài 2: sân bay A và D — A đạt đỉnh năm 2020 rồi giảm nhẹ; D giảm đều qua cả ba mốc năm."
+     }
+    ],
+    "modelBand": "Band 7–7.5",
+    "model": "The bar chart compares the proportion of domestic flights departing on schedule at four international airports in 2016, 2020 and 2024.\n\nOverall, punctuality improved over the eight-year period at Airports A, B and C, whereas Airport D experienced a steady decline. By 2024, Airport C recorded the highest on-time departure rate, while Airport D had fallen to the lowest position.\n\nAirport B achieved the most consistent progress. Starting from the lowest figure in 2016 at 64%, it climbed to 70% in 2020 and rose further to 79% in 2024, an overall increase of 15 percentage points. Airport C began the period in first place at 82%, then dipped to 74% in 2020 before rebounding strongly to reach 86% in 2024, reclaiming the top ranking.\n\nIn contrast, trends at the other two airports were less positive in the second half of the period. Airport A rose from 78% in 2016 to a peak of 85% in 2020 — the highest figure recorded that year — before easing back slightly to 81% in 2024. Meanwhile, Airport D dropped continuously from 71% in 2016 to 68% in 2020 and ended at just 62%, nine percentage points below its starting rate.",
+    "notes": {
+     "en": "Clear, number-free overview; logical grouping comparing positive overall trajectories with weaker performance; precise comparisons (*percentage points, reclaiming the top ranking, easing back slightly*); accurate figures throughout; about 200 words.",
+     "vi": "Đoạn tổng quan rõ ràng, không đưa số liệu; nhóm dữ liệu hợp lý giữa các sân bay tăng trưởng và giảm sút; so sánh chính xác (*percentage points, reclaiming the top ranking, easing back slightly*); số liệu khớp hoàn toàn với biểu đồ; khoảng 200 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "In many countries, universities are placing greater emphasis on group projects and continuous assessment rather than final written examinations.\n\nDo the advantages of this trend outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: introduce the shift from final exams to group work/continuous assessment + clear opinion (advantages outweigh disadvantages if well designed).",
+      "vi": "Mở bài: giới thiệu xu hướng chuyển từ thi cuối kỳ sang dự án nhóm và đánh giá quá trình + nêu quan điểm rõ ràng (lợi ích lớn hơn nếu thiết kế hợp lý)."
+     },
+     {
+      "en": "Body 1: advantages — authentic workplace skills (teamwork, communication), reduced exam anxiety, fairer reflection of sustained effort.",
+      "vi": "Thân bài 1: lợi ích — rèn kỹ năng làm việc thực tế (hợp tác, giao tiếp), giảm áp lực thi cử, phản ánh công bằng hơn nỗ lực cả học kỳ."
+     },
+     {
+      "en": "Body 2: disadvantages — unequal contribution ('free-riding'), harder to verify individual originality/AI use, grading subjectivity; briefly explain how peer evaluation/individual components mitigate them.",
+      "vi": "Thân bài 2: hạn chế — đóng góp không đồng đều (ỷ lại), khó kiểm chứng tính cá nhân hoặc lạm dụng công cụ hỗ trợ, tính chủ quan khi chấm; nêu ngắn gọn cách khắc phục bằng đánh giá chéo và phần chấm cá nhân."
+     },
+     {
+      "en": "Conclusion: restate that benefits outweigh drawbacks when continuous assessment is carefully structured.",
+      "vi": "Kết bài: khẳng định lại lợi ích vượt trội hơn bất lợi khi phương thức đánh giá quá trình được tổ chức chặt chẽ."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "Across higher education, traditional final examinations are increasingly being replaced or supplemented by coursework, continuous assessment and collaborative group projects. Although this shift introduces genuine challenges around fairness and individual accountability, I believe its advantages outweigh its disadvantages when courses are thoughtfully designed.\n\nThe strongest argument in favour of continuous assessment and group work is that they prepare graduates far more effectively for modern workplaces. Few professions require employees to memorise information in silence for three hours without consulting colleagues or reference material. By contrast, managing shared deadlines, resolving disagreements and presenting joint findings mirror the tasks students will encounter after graduation. Moreover, spreading marks across an entire semester provides a fairer picture of consistent effort and reduces the unfairness of judging a student's whole term by one stressful afternoon. Learners who suffer from severe exam anxiety can finally demonstrate their genuine understanding.\n\nAdmittedly, this approach carries real drawbacks. In group assignments, unequal participation is a frequent frustration: diligent students often end up completing the majority of the work while less committed peers still receive the same grade. Furthermore, lecturers may struggle to verify whether written coursework truly reflects a student's own thinking, whereas invigilated exams strictly limit outside assistance. Yet these flaws are largely problems of design rather than inherent defects. Universities can minimise them by requiring individual reflection logs, grading separate personal components within each project, and introducing anonymous peer evaluation so that contribution is transparently tracked.\n\nIn conclusion, while final exams still have a role to play in verifying core knowledge under controlled conditions, shifting greater weight towards group projects and continuous assessment better reflects real-world demands and steady academic growth. Provided lecturers combine collaborative tasks with clear individual safeguards, the benefits clearly outweigh the drawbacks.",
+    "notes": {
+     "en": "Directly answers 'outweigh' question with a clear, nuanced position; well-developed paragraphs with concrete reasoning (*free-riding/unequal participation, invigilated exams, individual safeguards*); natural cohesive progression and precise academic vocabulary; about 305 words.",
+     "vi": "Trả lời trực tiếp dạng bài 'outweigh' với lập trường rõ ràng và thuyết phục; các đoạn triển khai chặt chẽ bằng lập luận thực tế (*unequal participation, invigilated exams, individual safeguards*); liên kết mạch lạc, từ vựng học thuật chính xác; khoảng 305 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What kind of neighbourhood do you live in?",
+      "model": "I live in a lively residential neighbourhood on the edge of the city centre. It has a nice mix of small cafés, local bakeries and a quiet park where people go jogging in the evening, so it feels convenient without being too noisy."
+     },
+     {
+      "q": "How do you usually travel around your city?",
+      "model": "For short trips to campus or the shops I usually walk or cycle, because traffic can be pretty unpredictable at rush hour. If I need to go further across town, I normally take the bus since there's a stop right outside my street."
+     },
+     {
+      "q": "What kind of weather do you like best?",
+      "model": "I much prefer cool, breezy autumn weather. It's comfortable for being outdoors all day without needing a heavy coat, and the sky stays really clear compared with the rainy summer months."
+     },
+     {
+      "q": "Does the weather affect how you plan your weekends?",
+      "model": "Definitely. When it's dry and sunny, my friends and I like going out to a lake or sitting outdoors for coffee. If there's a heavy downpour forecast, we usually stay in and watch films or cook something together instead."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a practical skill you learned from a family member or friend.",
+     "points": [
+      "what the skill was",
+      "who taught you how to do it",
+      "how you learned it"
+     ],
+     "final": "and explain why this skill has been useful to you.",
+     "model": "A practical skill I'm really glad I learned is how to repair simple clothing tears and sew on a missing button properly. I picked it up from my older sister, Linh, about three years ago right before I moved out for university.\n\nAt first, I assumed sewing was fiddly and old-fashioned, and I just threw away shirts whenever a seam came loose. One weekend Linh sat me down at the dining table with a tiny wooden sewing box, some spare buttons and an old denim jacket that needed patching. She was surprisingly patient — she showed me how to thread a needle cleanly, tie a strong knot, and use a basic running stitch so the mend wouldn't come undone in the washing machine. She actually made me practise on a scrap of cloth several times before letting me touch a real shirt.\n\nThat single afternoon has turned out to be hugely useful. As a student on a tight budget, being able to fix a loose hem or replace a jacket button in ten minutes saves me both money and trips to a tailor. Even more than that, it's made me more careful about looking after the things I already own instead of rushing to replace them straight away."
+    },
+    "questions": [
+     {
+      "q": "Would you like to teach this skill to someone else in the future?",
+      "model": "Yes, definitely. It only takes half an hour to pass on the basics, and I think almost everyone benefits from being able to handle small repairs themselves."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why do you think younger generations today often know fewer practical household skills than their parents?",
+      "model": "A large part of it is convenience. Replacement clothes and household items are relatively cheap nowadays, and online tutorials or delivery services make it easy to outsource small jobs. On top of that, school timetables focus heavily on academic exams, leaving less room for hands-on skills like basic carpentry, cooking or budgeting."
+     },
+     {
+      "q": "Is it better to learn a practical skill from another person or by watching videos online?",
+      "model": "It depends on how complicated the skill is. Video tutorials are fantastic for quick demonstrations because you can pause and replay tricky steps as often as you like. However, learning alongside another person is usually better for beginners, since they can spot small mistakes immediately and give encouraging feedback before bad habits form."
+     },
+     {
+      "q": "Do you think traditional manual crafts will survive as technology continues to advance?",
+      "model": "I believe they will survive, though probably in a smaller, more specialised role. Machines will obviously produce everyday items faster and more cheaply, but people still value objects made by hand because of their durability, character and connection to local heritage. If crafts are supported through workshops and modern design, they can definitely remain relevant."
+     }
+    ]
+   }
+  ]
+ }
+}
