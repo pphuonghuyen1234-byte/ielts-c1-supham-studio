@@ -1,0 +1,82 @@
+{
+ "id": "ielts-speaking-18",
+ "exam": "ielts",
+ "title": "IELTS Speaking Test 18",
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "What kind of weather do you prefer?",
+      "model": "I definitely prefer mild, dry weather — ideally around twenty-two to twenty-five degrees with a light breeze. Extreme heat makes it hard to concentrate or feel like going outside, whereas cool, sunny days instantly lift my energy and make everyday errands much more pleasant."
+     },
+     {
+      "q": "Does the weather affect your mood or daily plans?",
+      "model": "Quite a lot, to be honest. If it's pouring with rain for several days in a row, I tend to feel a bit sluggish and would much rather stay indoors with a book or a film. On the other hand, a bright morning usually motivates me to get up earlier, walk to campus or a café, and stay productive."
+     },
+     {
+      "q": "How do the seasons vary in the part of the country where you live?",
+      "model": "Where I'm based, we don't really get four distinct seasons — it's mostly divided into a hot, wet season and a slightly cooler, drier one. During the rainy months, sudden afternoon downpours are almost a daily routine, while the dry season brings plenty of sunshine and much more comfortable evenings."
+     },
+     {
+      "q": "What do you usually do on a typical weekend?",
+      "model": "I try to keep my weekends fairly relaxed so I can recharge after a busy week. Saturday mornings are usually for catching up on sleep and doing basic chores like laundry or grocery shopping, and then I'll meet friends for coffee or a meal in the evening. Sundays are quieter — I normally spend time with family or do a bit of light preparation for Monday."
+     },
+     {
+      "q": "Do you prefer to plan your weekends in advance or keep them flexible?",
+      "model": "A mix of both works best for me. I like having one main plan to look forward to, such as a dinner out or a short trip, because otherwise the whole weekend can slip by without much happening. At the same time, leaving half a day completely unscheduled stops it from feeling like another checklist."
+     },
+     {
+      "q": "Have your weekend habits changed compared with when you were younger?",
+      "model": "Yes, noticeably. When I was in secondary school, weekends revolved mostly around extra classes, homework, and occasionally playing sport with classmates in the afternoon. Nowadays I have more freedom over my time, so I tend to use weekends to unwind properly and catch up on personal hobbies."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a family celebration or gathering that you particularly enjoyed.",
+     "points": [
+      "when and where it took place",
+      "who was there",
+      "what happened during the event"
+     ],
+     "final": "and explain why this occasion was so memorable for you.",
+     "model": "I'd like to talk about my grandmother's seventieth birthday celebration, which took place about two years ago at my parents' house in my hometown. Because it was a milestone birthday, we spent several weeks planning it in advance and cleared out the main living room so everyone could sit together around two long folding tables.\n\nIt was actually the largest gathering we'd had in years. Around twenty-five relatives turned up, including my aunts, uncles, and cousins — a few of whom had taken overnight trains or coaches from other cities just to be there for the weekend. My grandmother's younger sister also came, and seeing the two of them sitting side by side laughing was lovely.\n\nWe started preparing the food early in the morning, with almost everyone pitching in to chop vegetables, grill meat, or set the table. Once everyone arrived, we had a long, noisy lunch filled with traditional family dishes that we rarely get to cook on ordinary days. After the meal, one of my cousins put together a short slideshow of old family photographs on the television. We ended up spending over an hour joking about the awkward haircuts and swapping stories about how things used to be when my parents were young, before cutting the birthday cake and taking a big group photo in the courtyard.\n\nWhat made the occasion so memorable for me wasn't just the food or the cake, but the rare feeling of having the whole family under one roof. As people get older and move away for study or work, it's easy to drift apart and only keep up through short messages. That afternoon reminded me how much everyone genuinely values those shared roots, and it's definitely a memory I'll hold on to for a long time."
+    },
+    "questions": [
+     {
+      "q": "Do you often have big gatherings like this with your extended family?",
+      "model": "Not as often as we used to, unfortunately. Most of my cousins live and work in different cities now, so usually the only time almost everyone manages to travel back together is for major public holidays like the Lunar New Year."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why are family celebrations and festivals important in modern society?",
+      "model": "I think they act as a kind of social anchor in what can otherwise be a very fast-paced world. When people are caught up in work deadlines and digital routines, dedicated occasions force everyone to pause and actually spend meaningful face-to-face time together. On a broader level, festivals also give younger generations a tangible link to their heritage — through food, customs, and stories — which helps build a stronger sense of identity and belonging."
+     },
+     {
+      "q": "How have traditional celebrations changed compared with those of your grandparents' generation?",
+      "model": "The biggest change is probably that celebrations have become shorter, simpler, and more convenient. My grandparents' generation might have spent days cooking every dish from scratch and visiting dozens of neighbours in person, whereas families today often order catering, book a restaurant, or send quick greetings online. Some people worry that we're losing authenticity, and I can see their point, yet at the same time these adaptations make it more realistic for busy working families to keep the traditions alive at all."
+     },
+     {
+      "q": "Do you think young people today spend less time with older relatives than in the past? Why might that be?",
+      "model": "Yes, in many places that definitely seems to be the trend. One major reason is mobility — young adults frequently relocate to big cities for university or better job prospects, leaving older family members behind in smaller towns. Beyond geography, there's also a lifestyle gap: younger people tend to socialise through apps and fast-moving trends, while grandparents may prefer slower conversations at home. Without a conscious effort from both sides, it's easy for those interactions to become limited to brief holiday visits."
+     },
+     {
+      "q": "In some countries, public holidays are becoming increasingly commercialised. Do you think that is a positive or negative development?",
+      "model": "It's a bit of a double-edged sword, really. From an economic perspective, heavy promotion and seasonal shopping give a useful boost to local businesses, hospitality, and tourism, and sometimes eye-catching displays or events add to the festive atmosphere in cities. However, when the focus shifts entirely to discounts, expensive gifts, and social media appearances, the original meaning of a holiday can easily get watered down. It can also put unfair financial pressure on families who feel obliged to spend more than they can afford."
+     }
+    ]
+   }
+  ]
+ }
+}
