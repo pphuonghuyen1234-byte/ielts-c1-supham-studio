@@ -1,0 +1,1460 @@
+{
+ "id": "ielts-full-21",
+ "exam": "ielts",
+ "title": "IELTS Practice Test 21",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. Write your answers as you listen.",
+  "parts": [
+   {
+    "title": "Part 1 · Harberton Canoe Repair Workshop Booking",
+    "context": "A woman telephones a boat repair workshop to book a repair for her canoe.",
+    "script": [
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Good morning, Harberton Canoe Repair Workshop. Dan speaking. How can I help you?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Hello, Dan. I'm calling to book my canoe in for some repairs before the summer season starts."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Sure, I can set up a job sheet for you now. Could I take your full name first?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Yes, it's Hannah Bramwell."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Sorry, could you spell the surname for me?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Of course. B, R, A, M, W, E, L, L. Bramwell."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Great, thanks. And your home address?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's 18 Millgate Lane. That's M, I, double L, G, A, T, E."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "And the postcode?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "EX4 7NP."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Lovely. Now, what sort of boat are you bringing in? We handle fibreglass kayaks as well as open canoes."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "It's an old wooden canoe. My father built it in the nineties, so I'd really like to keep it in good shape."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Always nice to work on those. What seems to be wrong with it?"
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Well, I already fixed a loose seat myself last month, so that's fine. The main problem is a cracked keel — it took a knock on some rocks on the Dart."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Right, I'll note down cracked keel. When would you like to drop it off? Our Tuesday slot is already full, I'm afraid, but we have space on Thursday morning."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Thursday works well for me. When do you think it'll be ready? I'm hoping to take it away in early May."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Oh, you'll have it well before then. We're shut for maintenance at the end of March, which won't affect your job, so you can collect it on the twenty-second of April."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "The twenty-second of April — brilliant. And roughly how much will that cost?"
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Normally a repair like that is £190. However, since you're a member of the local paddling club, you qualify for our reduced rate, which brings it down to £165."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "That's very fair. Oh, while I'm here, could I also buy a small pack of brass rivets from your shop? I'm repairing the carry handles myself."
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Yes, we keep brass rivets in stock. I'll put a pack aside with your job sheet."
+     },
+     {
+      "sp": "Hannah",
+      "v": "f1",
+      "text": "Thanks. Where should I leave the trailer when I arrive?"
+     },
+     {
+      "sp": "Technician",
+      "v": "m1",
+      "text": "Our main yard is being repaved this week, so please park the trailer beside the boathouse, just past the red gate. Someone will come out to help you unload."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Harberton Canoe Repair Workshop — Job sheet",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Customer name: Hannah ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "The surname is spelled out: B-R-A-M-W-E-L-L."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Lane",
+        "answer": [
+         "Millgate"
+        ],
+        "explain": "The street name is spelled out: 'M, I, double L, G, A, T, E'."
+       },
+       {
+        "n": 3,
+        "q": "Postcode: ________",
+        "answer": [
+         "EX4 7NP",
+         "EX47NP"
+        ],
+        "explain": "Hannah clearly states the postcode EX4 7NP."
+       },
+       {
+        "n": 4,
+        "q": "Boat type: ________ canoe",
+        "answer": [
+         "wooden"
+        ],
+        "explain": "Fibreglass kayaks are mentioned by the technician, but Hannah is bringing an 'old wooden canoe'."
+       },
+       {
+        "n": 5,
+        "q": "Main problem: cracked ________",
+        "answer": [
+         "keel"
+        ],
+        "explain": "Hannah already fixed the loose seat; the main problem is a 'cracked keel'."
+       },
+       {
+        "n": 6,
+        "q": "Drop-off day: ________ morning",
+        "answer": [
+         "Thursday"
+        ],
+        "explain": "Tuesday is full; Thursday morning has space."
+       },
+       {
+        "n": 7,
+        "q": "Collection date: 22nd ________",
+        "answer": [
+         "April"
+        ],
+        "explain": "Late March is when the workshop is closed for maintenance (distractor); collection is 22nd April."
+       },
+       {
+        "n": 8,
+        "q": "Estimated cost (club member rate): £________",
+        "answer": [
+         "165"
+        ],
+        "explain": "£190 is the normal price; the club member rate is £165."
+       },
+       {
+        "n": 9,
+        "q": "Additional item requested: ________",
+        "answer": [
+         "brass rivets"
+        ],
+        "explain": "Hannah asks to buy a pack of 'brass rivets' for the carry handles."
+       },
+       {
+        "n": 10,
+        "q": "Trailer parking: beside the ________",
+        "answer": [
+         "boathouse"
+        ],
+        "explain": "The main yard is being repaved; customers should park beside the boathouse."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Dunmore Glassworks Visitor Centre",
+    "context": "A guide gives an introductory talk to visitors arriving at Dunmore Glassworks Visitor Centre.",
+    "script": [
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Good morning, everyone, and welcome to Dunmore Glassworks. Before you begin exploring the buildings, I'd like to share a brief history and explain where everything is located."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "The glassworks operated continuously for over a century before shutting down in 1962. People sometimes assume a severe flood put it out of business, or that it couldn't recruit enough skilled workers after the war. Actually, the workforce stayed loyal right to the end; the closure came down to rising fuel costs, which made firing the huge coal furnaces completely uneconomical."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Today, one small furnace is still lit for our afternoon blowing demonstrations. They run every day including Fridays, and each session lasts around forty minutes. Because space around the bench is limited, they do require a separate ticket, which you can pick up from the reception desk before lunch."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Just a couple of safety guidelines for the Furnace Hall. You're welcome to take photographs, provided you switch your flash off. Feel free to use the lower walkway to watch the glassblowers closely — that's open all day. What we cannot permit inside the hall is bringing large backpacks, since the aisles are narrow and glassware is stored at waist height."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "If you're wondering where to start your visit, the rooftop terrace is best saved for later when the haze clears, and you can browse guidebooks at any time. I strongly suggest watching the introductory film first — it lasts twelve minutes and makes the rest of the exhibits far easier to follow."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Now let me point out a few key spaces on your map. In the West Gallery you'll find a remarkable display of stained-glass windows rescued from demolished Victorian churches. Across the lane, the Engine Annex houses a restored steam-driven mixer that once prepared sand and limestone for the melting pots."
+     },
+     {
+      "sp": "Guide",
+      "v": "f2",
+      "text": "Upstairs in the Loft Studio, trained craftspeople lead a hands-on engraving workshop where you can decorate a small tumbler to take home. Outside, the Courtyard Shed now serves as a gift shop selling seconds — slightly imperfect pieces at a big discount. Down in the cool East Vault we keep an archive of original pattern books dating back to 1854; visitors can request to inspect pages with a curator. Finally, if you need somewhere to store heavy bags or coats, head to the North Porch, where you'll find free lockers for visitors' bags."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What was the main reason the glassworks closed in 1962?",
+        "options": [
+         "a shortage of skilled workers",
+         "rising fuel costs",
+         "damage caused by a flood"
+        ],
+        "answer": "B",
+        "explain": "The guide explicitly rejects flooding and worker shortages: 'the closure came down to rising fuel costs'."
+       },
+       {
+        "n": 12,
+        "q": "What does the guide say about the afternoon blowing demonstrations?",
+        "options": [
+         "They are cancelled on Fridays.",
+         "They last about twenty minutes.",
+         "They require a separate ticket."
+        ],
+        "answer": "C",
+        "explain": "They run daily including Fridays and last forty minutes; visitors need a 'separate ticket' from reception."
+       },
+       {
+        "n": 13,
+        "q": "What is currently forbidden inside the Furnace Hall?",
+        "options": [
+         "bringing large backpacks",
+         "taking photographs without flash",
+         "standing on the lower walkway"
+        ],
+        "answer": "A",
+        "explain": "No-flash photography is allowed and the lower walkway is open; 'bringing large backpacks' is prohibited."
+       },
+       {
+        "n": 14,
+        "q": "What does the guide recommend doing first?",
+        "options": [
+         "buying a guidebook at the desk",
+         "watching the introductory film",
+         "visiting the rooftop terrace"
+        ],
+        "answer": "B",
+        "explain": "She advises 'watching the introductory film first' to understand the remaining exhibits."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What can visitors find in each of the following areas? Choose SIX answers from the box and write the correct letter, A–H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a hands-on engraving workshop"
+       },
+       {
+        "key": "B",
+        "text": "a café serving local pastries"
+       },
+       {
+        "key": "C",
+        "text": "an archive of original pattern books"
+       },
+       {
+        "key": "D",
+        "text": "a restored steam-driven mixer"
+       },
+       {
+        "key": "E",
+        "text": "lockers for visitors' bags"
+       },
+       {
+        "key": "F",
+        "text": "a display of stained-glass windows"
+       },
+       {
+        "key": "G",
+        "text": "a gift shop selling seconds"
+       },
+       {
+        "key": "H",
+        "text": "a quiet reading room"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "West Gallery",
+        "answer": "F",
+        "explain": "The West Gallery contains 'a remarkable display of stained-glass windows'."
+       },
+       {
+        "n": 16,
+        "q": "Engine Annex",
+        "answer": "D",
+        "explain": "The Engine Annex houses 'a restored steam-driven mixer'."
+       },
+       {
+        "n": 17,
+        "q": "Loft Studio",
+        "answer": "A",
+        "explain": "The Loft Studio hosts 'a hands-on engraving workshop'."
+       },
+       {
+        "n": 18,
+        "q": "Courtyard Shed",
+        "answer": "G",
+        "explain": "The Courtyard Shed is 'a gift shop selling seconds'."
+       },
+       {
+        "n": 19,
+        "q": "East Vault",
+        "answer": "C",
+        "explain": "The East Vault stores 'an archive of original pattern books'."
+       },
+       {
+        "n": 20,
+        "q": "North Porch",
+        "answer": "E",
+        "explain": "The North Porch holds 'free lockers for visitors' bags'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Research Project: Pedestrian Wayfinding Signage",
+    "context": "Two urban design students, Nadia and Ben, discuss their field research on city street signs with their tutor, Dr Patel.",
+    "script": [
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Come in, Nadia, Ben. How did your audit of pedestrian wayfinding signs go?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "Pretty thoroughly, actually. We mapped sixty-five signs around the station quarter. Interestingly, very few had been vandalised, and the translations into other languages were surprisingly accurate — we only spotted one minor typo."
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "What really stood out were the design flaws. At four major junctions, arrows pointed in misleading directions because the signposts had been rotated or sited on the wrong corner."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "And the text size was completely inconsistent across neighbouring districts, which makes it much harder for older pedestrians to scan quickly. At least the reflective coating meant everything was legible during daylight hours, even without backlighting."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Good observations. Remind me why you chose the station quarter rather than the riverfront or the shopping district?"
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "We considered the riverfront because of the new cycle lanes, and someone mentioned a redevelopment block near the market, though that's not being demolished until next year. The decisive factor was visitor traffic: the station quarter receives by far the highest proportion of first-time visitors arriving in the city."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Logical choice. And what did the shadowing trials reveal when you walked alongside volunteers?"
+     },
+     {
+      "sp": "Ben",
+      "v": "m1",
+      "text": "We noticed a few people walking in pairs, and traffic noise made recording notes slightly awkward, though neither was shocking. What genuinely caught me off guard was how quickly participants gave up on digital maps on their phones when the signal bounced between tall buildings — within two minutes, most switched back to looking at physical signs."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "That's a strong finding for your presentation. Before you present, though, I wouldn't bother recruiting thirty more volunteers, and expanding to neighbouring towns would dilute your focus. Instead, go back through your error log and categorise the errors by user group — commuters, tourists, people with visual impairments — so the council sees who is affected most."
+     },
+     {
+      "sp": "Nadia",
+      "v": "f1",
+      "text": "That's really helpful. As for dividing the slide deck, Ben is still deciding whether to record a short voiceover for the intro video, and we're definitely keeping the literature review, just tightening it. What we've agreed is that I'll design the maps and charts, since GIS software is my strength."
+     },
+     {
+      "sp": "Dr Patel",
+      "v": "m2",
+      "text": "Excellent. Finally, a quick glance at your written draft proposal. The survey instrument needs work — it includes too many technical terms like 'axial legibility' that members of the public won't understand. On the sampling schedule, you've spread fieldwork over twelve weeks; I'd narrow its timeframe to six so you leave time for analysis. Your risk assessment covers equipment failure nicely, though it's missing a contingency plan for heavy rain or rail strikes. As for the budget breakdown, it's realistic and well justified — you can leave that unchanged."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO weaknesses did the students identify in the city's existing street signs?",
+        "options": [
+         "Many signs had been vandalised.",
+         "Arrows pointed in misleading directions at junctions.",
+         "Text size was inconsistent across districts.",
+         "Foreign-language translations contained errors.",
+         "Lighting made signs invisible during the day."
+        ],
+        "answer": [
+         "B",
+         "C"
+        ],
+        "explain": "Ben reported arrows pointing in misleading directions at four junctions, and Nadia noted inconsistent text sizes. Vandalism, translation errors and daytime legibility were not significant problems."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "Why did Nadia and Ben focus on the station quarter?",
+        "options": [
+         "It receives the highest proportion of first-time visitors.",
+         "It has the newest cycle lanes.",
+         "It is scheduled for complete demolition."
+        ],
+        "answer": "A",
+        "explain": "Nadia explains that the decisive factor was that 'the station quarter receives by far the highest proportion of first-time visitors'."
+       },
+       {
+        "n": 24,
+        "q": "What surprised Ben most during the shadowing trials?",
+        "options": [
+         "how often participants walked in pairs",
+         "how loudly traffic affected interviews",
+         "how quickly participants gave up on digital maps"
+        ],
+        "answer": "C",
+        "explain": "Ben says he was caught off guard by 'how quickly participants gave up on digital maps' when GPS signals bounced between buildings."
+       },
+       {
+        "n": 25,
+        "q": "What does Dr Patel advise them to do before presenting their findings?",
+        "options": [
+         "recruit thirty more volunteers",
+         "categorise the errors by user group",
+         "expand the study to two neighbouring towns"
+        ],
+        "answer": "B",
+        "explain": "Dr Patel rejects recruiting more volunteers and expanding to other towns; he tells them to 'categorise the errors by user group'."
+       },
+       {
+        "n": 26,
+        "q": "How will they handle the final slide deck?",
+        "options": [
+         "Nadia will design the maps and charts.",
+         "Ben will record the voiceover.",
+         "They will cut the literature review entirely."
+        ],
+        "answer": "A",
+        "explain": "The voiceover is undecided and they are keeping a tighter literature review; 'I'll design the maps and charts', Nadia confirms."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "What does Dr Patel say about each element of the draft proposal? Choose FOUR answers from the box and write the correct letter, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "needs clearer ethical justification"
+       },
+       {
+        "key": "B",
+        "text": "includes too many technical terms"
+       },
+       {
+        "key": "C",
+        "text": "can remain unchanged"
+       },
+       {
+        "key": "D",
+        "text": "relies on outdated statistics"
+       },
+       {
+        "key": "E",
+        "text": "is missing a contingency plan"
+       },
+       {
+        "key": "F",
+        "text": "should narrow its timeframe"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Survey instrument",
+        "answer": "B",
+        "explain": "Dr Patel says it 'includes too many technical terms' that the public will not understand."
+       },
+       {
+        "n": 28,
+        "q": "Sampling schedule",
+        "answer": "F",
+        "explain": "He advises them to 'narrow its timeframe' from twelve weeks to six."
+       },
+       {
+        "n": 29,
+        "q": "Risk assessment",
+        "answer": "E",
+        "explain": "It is 'missing a contingency plan' for heavy rain or rail strikes."
+       },
+       {
+        "n": 30,
+        "q": "Budget breakdown",
+        "answer": "C",
+        "explain": "It is realistic and well justified, so it 'can leave that unchanged'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Peatlands: Carbon Storage, Archaeology and Restoration",
+    "context": "An environmental science lecturer gives a talk on the ecology, historical value and restoration of peatlands.",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Good afternoon. Today we're examining peatlands — landscapes such as bogs and fens that cover only about three per cent of the Earth's land surface, yet store roughly twice as much carbon as all the world's forests combined."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "How does such a modest area lock away so much carbon? The secret lies in water. Because peatlands are permanently waterlogged, microbes cannot easily break down dead plants; the standing water effectively keeps out oxygen, halting ordinary decomposition. Healthy peatlands do emit a modest amount of methane, which is a potent greenhouse gas, yet over centuries their net effect is still to cool the planet by locking carbon underground."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Instead of rotting away, plant remains accumulate very slowly — often less than a millimetre per year — gradually building up into dense, compressed layers that can reach several metres in depth. That extraordinary archive makes peatlands priceless to scientists and historians alike."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "By taking narrow core samples and examining microscopic grains of pollen preserved at different depths, palaeoecologists can reconstruct how regional forests and farmland shifted thousands of years ago. Archaeologists also rely on the acidic, airless chemistry of bogs, which prevents bacteria from consuming organic materials such as leather and wood — artefacts that almost always disappear in ordinary soil."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Unfortunately, humanity has damaged a huge proportion of these ecosystems. Across Europe and Southeast Asia, artificial drainage for agriculture, commercial forestry and fuel extraction lowers the water table. Once exposed to air, the peat rapidly oxidises, releasing huge quantities of carbon dioxide back into the atmosphere. This drying process also causes severe shrinkage of the ground surface, leaving coastal farmland vulnerable to flooding."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "The encouraging news is that restoration is surprisingly straightforward in principle, because the primary goal is simply to raise the water table again. Conservation teams frequently block old drainage ditches with simple peat or wooden dams to slow the outflow of water. As the surface becomes saturated once more, the re-establishment of sphagnum moss plays a critical role, acting like a living sponge that retains moisture and begins forming new peat."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "f2",
+      "text": "Beyond carbon storage and biodiversity, rewetted peatlands offer another major benefit during hotter summers: whereas dry peat can smoulder underground for months, healthy wet peatlands act as a natural buffer against severe wildfires, protecting neighbouring communities and infrastructure."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "Peatlands: carbon, archives and restoration",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Waterlogged conditions keep out ________, preventing plant decay.",
+        "answer": [
+         "oxygen"
+        ],
+        "explain": "'the standing water effectively keeps out oxygen, halting ordinary decomposition'."
+       },
+       {
+        "n": 32,
+        "q": "Although intact peatlands release some ________, they cool the climate long term.",
+        "answer": [
+         "methane"
+        ],
+        "explain": "'Healthy peatlands do emit a modest amount of methane'."
+       },
+       {
+        "n": 33,
+        "q": "Dead vegetation accumulates slowly in deep, compressed ________.",
+        "answer": [
+         "layers"
+        ],
+        "explain": "'gradually building up into dense, compressed layers'."
+       },
+       {
+        "n": 34,
+        "q": "Microscopic ________ in core samples helps reconstruct ancient plant life.",
+        "answer": [
+         "pollen"
+        ],
+        "explain": "'examining microscopic grains of pollen preserved at different depths'."
+       },
+       {
+        "n": 35,
+        "q": "Acidic bogs preserve fragile materials such as wood and ________.",
+        "answer": [
+         "leather"
+        ],
+        "explain": "'prevents bacteria from consuming organic materials such as leather and wood'."
+       },
+       {
+        "n": 36,
+        "q": "Artificial ________ for farming or fuel lowers the water table.",
+        "answer": [
+         "drainage"
+        ],
+        "explain": "'artificial drainage for agriculture, commercial forestry and fuel extraction'."
+       },
+       {
+        "n": 37,
+        "q": "Oxidisation of dry peat causes ground ________.",
+        "answer": [
+         "shrinkage"
+        ],
+        "explain": "'This drying process also causes severe shrinkage of the ground surface'."
+       },
+       {
+        "n": 38,
+        "q": "Restoration teams block ditches using simple wooden or peat ________.",
+        "answer": [
+         "dams"
+        ],
+        "explain": "'block old drainage ditches with simple peat or wooden dams'."
+       },
+       {
+        "n": 39,
+        "q": "Regrowth of sphagnum ________ helps keep the surface moist.",
+        "answer": [
+         "moss"
+        ],
+        "explain": "'the re-establishment of sphagnum moss plays a critical role'."
+       },
+       {
+        "n": 40,
+        "q": "Rewetted peatlands provide a natural buffer against ________.",
+        "answer": [
+         "wildfires"
+        ],
+        "explain": "'healthy wet peatlands act as a natural buffer against severe wildfires'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "minutes": 60,
+  "instructions": "Answer all 40 questions. You should spend about 20 minutes on each passage.",
+  "passages": [
+   {
+    "title": "Passage 1 · Red gold of the highlands: the cultivation and grading of saffron",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Saffron, harvested from the purple autumn-blooming crocus Crocus sativus, has long commanded a higher price per gram than almost any other culinary ingredient. Unlike most cultivated crops, the plant is a sterile triploid: it cannot produce viable seeds and depends entirely on human intervention to survive. Each summer, growers dig up, divide and replant its underground bulbs, known as corms, spacing them carefully in well-drained, chalky soil where dry summers alternate with crisp autumn rains. Today, Iran accounts for nearly ninety per cent of global output, though smaller, prized harvests are also gathered in Kashmir, Spain's La Mancha plateau and northern Greece."
+     },
+     {
+      "label": "",
+      "text": "The astronomical cost of saffron reflects the sheer intensity of its harvest. Crocus sativus blooms for only two to three weeks in late autumn, and every flower opens at dawn only to wilt swiftly under strong midday heat. Pickers therefore work urgently in the early morning, gathering blossoms before full sunlight degrades the volatile oils inside. Back at the sorting shed, workers carefully open each flower by hand to pluck out just three stigmas — the slender crimson threads that form the spice. Producing a single kilogram of dried saffron requires roughly 150,000 flowers and several hundred hours of labour."
+     },
+     {
+      "label": "",
+      "text": "Freshly plucked threads possess almost no aroma; their value emerges only during drying. Gentle, carefully controlled heat drives off moisture and triggers chemical transformations involving three key compounds. Crocin provides saffron's unmistakable golden-yellow pigment, picrocrocin supplies its slightly metallic bitterness, and safranal develops the sweet, honeyed fragrance prized by cooks and perfumers alike. If threads are dried too slowly, mould sets in; if exposed to excessive temperatures, the delicate aromatic oils evaporate, leaving behind dull colour with little scent."
+     },
+     {
+      "label": "",
+      "text": "Because genuine saffron is so valuable, it has been a target for fraud since antiquity. Unscrupulous traders routinely bulk out batches with cheaper plant substitutes such as marigold petals, dyed corn silk or dried safflower, which mimics the red appearance of real threads while offering none of the aroma. In powdered form, adulteration becomes even easier to disguise with brick dust or synthetic dyes. Although the International Organization for Standardization classifies the highest-grade spice as Category I based on laboratory readings of colour, bitterness and aroma, even high-priced tins occasionally fail independent inspections, since printed certificates can be copied or forged."
+     },
+     {
+      "label": "",
+      "text": "Modern food laboratories now fight counterfeiting with increasingly sophisticated tools. High-performance liquid chromatography separates and measures crocin and picrocrocin precisely, while infrared spectroscopy can scan intact samples in seconds to reveal foreign starches or artificial pigments without destroying the spice. Even so, enforcement varies sharply across borders, meaning buyers seeking authentic saffron often rely on direct supply chains rather than supermarket labels alone."
+     },
+     {
+      "label": "",
+      "text": "Climate change and shifting rural economies are now adding fresh pressures to traditional saffron regions. Erratic autumn rainfall and unseasonably warm winters in Kashmir and parts of Iran have repeatedly disrupted flowering cycles, while younger workers increasingly leave rural farming towns for better-paid jobs in urban centres. In response, several producer groups have organised themselves into a certified cooperative model, pooling equipment for rapid drying, sharing laboratory testing costs and selling directly to international chefs and tea blenders. Whether these efforts can safeguard a crop shaped by millennia of meticulous handwork remains an open question, but few agricultural products illustrate so vividly how human labour turns a fleeting blossom into enduring value."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "tag": "tfng",
+      "instruction": "Questions 1–7. Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Crocus sativus is usually grown commercially from collected seeds.",
+        "answer": "FALSE",
+        "explain": "Paragraph 1 states that the plant is 'a sterile triploid: it cannot produce viable seeds' and is propagated via corms."
+       },
+       {
+        "n": 2,
+        "q": "Flowers are picked early in the day to protect their delicate oils from sunlight.",
+        "answer": "TRUE",
+        "explain": "Paragraph 2 notes that pickers work in the early morning 'before full sunlight degrades the volatile oils inside'."
+       },
+       {
+        "n": 3,
+        "q": "Saffron grown in Kashmir has a stronger bitterness than saffron from Spain.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 1 lists Kashmir and Spain as prized growing regions, but never compares the bitterness of their harvests."
+       },
+       {
+        "n": 4,
+        "q": "Three distinct chemical compounds are responsible for saffron's colour, taste and smell.",
+        "answer": "TRUE",
+        "explain": "Paragraph 3 names crocin (pigment), picrocrocin (bitterness) and safranal (fragrance)."
+       },
+       {
+        "n": 5,
+        "q": "A printed ISO Category I label guarantees that a tin of saffron is free from adulteration.",
+        "answer": "FALSE",
+        "explain": "Paragraph 4 notes that 'even high-priced tins occasionally fail independent inspections, since printed certificates can be copied or forged'."
+       },
+       {
+        "n": 6,
+        "q": "Drying saffron at very high temperatures helps lock in its honeyed aroma.",
+        "answer": "FALSE",
+        "explain": "Paragraph 3 states that 'if exposed to excessive temperatures, the delicate aromatic oils evaporate, leaving behind dull colour with little scent'."
+       },
+       {
+        "n": 7,
+        "q": "Most young saffron workers are migrating specifically to European cities.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 6 says younger workers leave for 'urban centres' generally; Europe is not mentioned."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "tag": "sentence-completion",
+      "instruction": "Questions 8–13. Complete the sentences below. Choose",
+      "wordLimit": "NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Every summer, growers divide and replant underground bulbs called ________.",
+        "answer": [
+         "corms"
+        ],
+        "explain": "Paragraph 1: 'its underground bulbs, known as corms'."
+       },
+       {
+        "n": 9,
+        "q": "Workers remove exactly ________ from each crocus flower by hand.",
+        "answer": [
+         "three stigmas"
+        ],
+        "explain": "Paragraph 2: 'to pluck out just three stigmas'."
+       },
+       {
+        "n": 10,
+        "q": "The compound responsible for saffron's sweet scent is ________.",
+        "answer": [
+         "safranal"
+        ],
+        "explain": "Paragraph 3: 'safranal develops the sweet, honeyed fragrance'."
+       },
+       {
+        "n": 11,
+        "q": "Dishonest sellers sometimes substitute cheaper dried ________ because it looks red.",
+        "answer": [
+         "safflower"
+        ],
+        "explain": "Paragraph 4 mentions 'dried safflower, which mimics the red appearance of real threads'."
+       },
+       {
+        "n": 12,
+        "q": "Laboratories use ________ to detect hidden starches or artificial pigments without harming the sample.",
+        "answer": [
+         "infrared spectroscopy"
+        ],
+        "explain": "Paragraph 5: 'infrared spectroscopy can scan intact samples in seconds to reveal foreign starches or artificial pigments without destroying the spice'."
+       },
+       {
+        "n": 13,
+        "q": "Some growers have pooled drying and testing costs through a certified ________ model.",
+        "answer": [
+         "cooperative"
+        ],
+        "explain": "Paragraph 6: 'organised themselves into a certified cooperative model'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 2 · Ghost forests: how rising seas are redrawing coastal woodlands",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Along the low-lying Atlantic coast of North America, eerie stands of pale, barkless tree trunks rise straight out of saltwater marshes. Known to ecologists as 'ghost forests', these skeletal woodlands are not the aftermath of sudden wildfire or industrial logging. They mark the slow inland advance of the ocean — the most unmistakable visual indicator that sea levels are creeping across ground that once belonged safely to freshwater forests."
+     },
+     {
+      "label": "B",
+      "text": "The death of a coastal woodland rarely happens overnight, but its physiology is stark. When exceptionally high tides or storm surges push saline water into forest soils, tree roots encounter a double threat. First, high salt concentration disrupts osmosis, making it far harder for roots to draw in moisture even while standing in wet ground — a condition botanists call physiological drought. Second, sodium and chloride ions accumulate inside leaves and woody tissue, poisoning vital enzymes. Mature pines and cedars can sometimes tolerate brief flooding, yet their seedlings fail to sprout in salty earth, ensuring that once old trees weaken and die, no new canopy replaces them."
+     },
+     {
+      "label": "C",
+      "text": "While global sea-level rise caused by warming oceans and melting ice sheets drives the broader trend, regional forces dramatically accelerate ghost forest formation in specific places. In the Chesapeake Bay and North Carolina, for instance, land is actively sinking — a process termed subsidence. Heavy groundwater pumping for cities and agriculture compresses underground aquifers, while upstream dams trap river silt that would otherwise replenish coastal deltas. Combined with increasingly intense storms that drive seawater kilometres inland through drainage canals, these local pressures can turn thriving woodland into grey skeletons within a single decade."
+     },
+     {
+      "label": "D",
+      "text": "To casual observers, ghost forests look solely like ecological devastation, and in some respects the loss is profound. Mature coastal forests shelter woodland birds and lock up substantial carbon inside living trunks and dense soil layers. Yet from a broader ecological standpoint, the story is more nuanced. As trees die back, salt-tolerant grasses such as cordgrass move into the sunlit gaps, expanding tidal salt marshes inland. Those newly formed marshes store carbon rapidly in waterlogged sediments, filter agricultural runoff, serve as crucial nurseries for commercially valuable fish and absorb wave energy that would otherwise batter coastal homes."
+     },
+     {
+      "label": "E",
+      "text": "For over a century, engineers tried to freeze the coastline in place by erecting earthen dykes, concrete seawalls and one-way tide gates. Ironically, many of those defensive structures have undermined the resilience of the very landscapes they were meant to guard. By cutting wetlands off from tidal creeks, dykes stop incoming tides from depositing natural sediment that helps marsh surfaces rise vertically alongside the sea. Behind barriers, land gradually dries, compacts and sinks even further below high-tide level, raising the risk of catastrophic flooding whenever an ageing wall eventually breaches."
+     },
+     {
+      "label": "F",
+      "text": "Confronted by rising maintenance costs and accelerating retreat of the shoreline, a growing number of conservationists and coastal planners are advocating 'managed retreat'. Rather than defending every hectare of low-lying farmland or woodland at any expense, this approach buys or protects undeveloped inland corridors so that salt marshes have open ground to migrate upslope as waters climb. Where roads, housing estates or seawalls block that inland shift, habitats become trapped in what scientists call 'coastal squeeze' and eventually vanish beneath open water. Allowing ghost forests to complete their transition into living marshes, planners argue, may be the surest way to keep vulnerable coastlines protected over the coming century."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "headings",
+      "instruction": "Questions 14–19. The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "The visible remnants of a shifting boundary"
+       },
+       {
+        "key": "ii",
+        "text": "Why freshwater trees succumb to salt"
+       },
+       {
+        "key": "iii",
+        "text": "Local forces speeding up the transformation"
+       },
+       {
+        "key": "iv",
+        "text": "Ecological losses alongside emerging habitats"
+       },
+       {
+        "key": "v",
+        "text": "The unexpected drawbacks of defensive barriers"
+       },
+       {
+        "key": "vi",
+        "text": "Making room for ecosystems to move inland"
+       },
+       {
+        "key": "vii",
+        "text": "New timber industries built on salvaged trunks"
+       },
+       {
+        "key": "viii",
+        "text": "Genetically modified seedlings for coastal reforestation"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "explain": "Paragraph A introduces ghost forests as skeletal trees marking 'the slow inland advance of the ocean'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "explain": "Paragraph B explains osmosis disruption and toxic ion accumulation in freshwater trees."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "explain": "Paragraph C details subsidence, groundwater pumping, upstream dams and storms accelerating the process locally."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "explain": "Paragraph D balances the loss of woodland habitat and carbon against the benefits of expanding salt marshes."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "v",
+        "explain": "Paragraph E explains how dykes and tide gates trap sinking land and worsen eventual flood risk."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "explain": "Paragraph F explains 'managed retreat' and protecting inland corridors for marshes to migrate."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 20–23. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "According to paragraph B, how does salty soil primarily harm coastal trees?",
+        "options": [
+         "It encourages fungal diseases to attack tree bark.",
+         "It restricts water absorption and exposes tissues to toxic ions.",
+         "It prevents mature trees from receiving enough sunlight.",
+         "It washes essential chalky minerals out of deep roots."
+        ],
+        "answer": "B",
+        "explain": "Paragraph B describes 'physiological drought' (harder to draw in moisture) and toxic sodium and chloride ions accumulating in leaves and tissue."
+       },
+       {
+        "n": 21,
+        "q": "Which factor does paragraph C identify as causing coastal land to sink?",
+        "options": [
+         "the expansion of upstream pine plantations",
+         "unusually cold winter storms",
+         "the digging of deeper shipping channels",
+         "heavy extraction of underground water"
+        ],
+        "answer": "D",
+        "explain": "Paragraph C notes that 'heavy groundwater pumping for cities and agriculture compresses underground aquifers'."
+       },
+       {
+        "n": 22,
+        "q": "What contrast is highlighted in paragraph D?",
+        "options": [
+         "Woodland carbon is lost, but expanding marshes shelter young fish and buffer waves.",
+         "Coastal forests grow faster in salty air, whereas marshes shrink rapidly.",
+         "Marshes require less sunlight than trees, but harbour far fewer bird species.",
+         "Agricultural runoff destroys salt marshes, whereas it enriches pine woodlands."
+        ],
+        "answer": "A",
+        "explain": "Paragraph D contrasts the loss of woodland birds and forest carbon with newly formed marshes acting as fish nurseries and absorbing wave energy."
+       },
+       {
+        "n": 23,
+        "q": "According to paragraph F, what problem occurs when seawalls block inland corridors?",
+        "options": [
+         "Salt marshes grow too thickly and block nearby roads.",
+         "Freshwater trees invade marshland before tides can rise.",
+         "Habitats suffer coastal squeeze and disappear under open water.",
+         "Coastal landowners receive excessive maintenance subsidies."
+        ],
+        "answer": "C",
+        "explain": "Paragraph F states that where seawalls block the inland shift, 'habitats become trapped in what scientists call coastal squeeze and eventually vanish beneath open water'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "summary",
+      "instruction": "Questions 24–26. Complete the summary using the list of words, A–H, below.",
+      "stem": "Attempts to hold back the ocean with **(24)** can backfire because they prevent incoming tides from carrying fresh **(25)** onto marsh surfaces, leaving low-lying land lower than high tide. Consequently, many planners now favour **(26)**, preserving open inland routes so marshes can migrate upslope.",
+      "options": [
+       {
+        "key": "A",
+        "text": "dykes"
+       },
+       {
+        "key": "B",
+        "text": "sediment"
+       },
+       {
+        "key": "C",
+        "text": "managed retreat"
+       },
+       {
+        "key": "D",
+        "text": "irrigation"
+       },
+       {
+        "key": "E",
+        "text": "timber"
+       },
+       {
+        "key": "F",
+        "text": "coastal squeeze"
+       },
+       {
+        "key": "G",
+        "text": "runoff"
+       },
+       {
+        "key": "H",
+        "text": "erosion"
+       }
+      ],
+      "items": [
+       {
+        "n": 24,
+        "q": "Gap 24",
+        "answer": "A",
+        "explain": "Paragraph E states that 'dykes stop incoming tides from depositing natural sediment'."
+       },
+       {
+        "n": 25,
+        "q": "Gap 25",
+        "answer": "B",
+        "explain": "Paragraph E: 'depositing natural sediment that helps marsh surfaces rise vertically alongside the sea'."
+       },
+       {
+        "n": 26,
+        "q": "Gap 26",
+        "answer": "C",
+        "explain": "Paragraph F: planners are advocating 'managed retreat'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Passage 3 · The paradox of transparency: when making everything visible backfires",
+    "paragraphs": [
+     {
+      "label": "",
+      "text": "Few ideals enjoy broader unquestioned approval in contemporary public life than transparency. Repeating the famous 1913 remark by the American jurist Louis Brandeis that 'sunlight is said to be the best of disinfectants', reformers across government, business and technology have pushed to open meeting rooms, publish salary databases and stream institutional deliberations online. Behind this movement lies a straightforward assumption: when actions are visible to everyone, misconduct retreats and better decisions follow. Yet a growing body of empirical research suggests that radical openness is not a universal remedy — and that under certain conditions, making everything visible actively undermines the outcomes it is meant to improve."
+     },
+     {
+      "label": "",
+      "text": "One of the clearest demonstrations came from a 2012 field experiment conducted by Harvard researcher Ethan Bernstein inside a major Chinese electronics factory. Management wanted to maximise visibility across the assembly line, monitoring workers closely from raised walkways. Bernstein negotiated permission to hang ordinary curtains around several experimental lines, concealing workers from direct managerial sightlines. Contrary to fears that productivity would slump, output on the curtained lines jumped by between ten and fifteen per cent. Freed from the pressure to appear compliant with rigid official rules, workers stopped hiding clever informal shortcuts, experimented more boldly and shared practical improvements with colleagues. Bernstein coined the term 'transparency paradox' to describe how constant observation can drive experimentation underground while actually reducing collective learning."
+     },
+     {
+      "label": "",
+      "text": "Similar distortions appear in public governance whenever deliberation is turned into public spectacle. Studies of central bank committees, university senates and municipal councils reveal a recurring pattern: when policy debates are broadcast live or transcribed verbatim, participants become acutely aware of external audiences. Instead of testing tentative hypotheses, acknowledging uncertainty or conceding ground during compromise, officials adopt defensive postures and repeat rehearsed talking points to impress voters or donors. Real bargaining does not vanish; it simply migrates into unrecorded corridors, private messaging apps and informal dinners, leaving the formal public record cleaner on paper yet thinner in substance. Public administration scholar David Heald has usefully distinguished between transparency of ongoing procedures and transparency of final events or outcomes, arguing that while citizens clearly need full disclosure of completed decisions and expenditures, exposing every tentative step of deliberation can paralyse candid negotiation."
+     },
+     {
+      "label": "",
+      "text": "Consumer protection offers a third cautionary tale. In their influential critique of mandated disclosure, legal scholars Omri Ben-Shahar and Carl Schneider document how governments increasingly substitute endless fine-print warnings, cookie consent banners and nutrition labels for direct regulation. The intention is admirable — empowering individuals to choose rationally — yet human cognitive bandwidth is finite. Faced with dozens of dense legal documents every week, ordinary people suffer decision fatigue, scroll mechanically to the bottom and tick 'accept' without reading a word. Paradoxically, dumping ever larger volumes of technical text onto the public can relieve companies of real accountability while leaving consumers no better informed than before."
+     },
+     {
+      "label": "",
+      "text": "The underlying flaw is confusing visibility with intelligibility. Placing ten thousand unindexed spreadsheet rows on a municipal website satisfies the letter of open-data policy, yet without structure, context and independent checking, raw disclosure communicates almost nothing. As the British philosopher Onora O'Neill has argued, genuine public trust is rarely built simply by unloading mountains of information onto citizens. What matters is whether statements are accessible, verifiable and honest — enabling ordinary people to assess institutions without needing a team of forensic accountants."
+     },
+     {
+      "label": "",
+      "text": "None of this implies a return to secrecy, which remains a fertile breeding ground for corruption and abuse of power. In my view, transparency is indispensable, but it behaves like a powerful tool rather than an unconditional virtue. Effective institutions resist the temptation to equate maximum exposure with integrity. Instead, they protect modest zones of privacy where creative teams and decision-makers can think aloud, admit mistakes and bargain honestly — while insisting on rigorous, comprehensible disclosure of final outcomes, budgets and conflicts of interest. Openness achieves its promise only when guided by judgement about what to reveal, how to present it and when to step back."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "tag": "ynng",
+      "instruction": "Questions 27–31. Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The writer agrees that radical openness reliably produces better institutional decisions.",
+        "answer": "NO",
+        "explain": "Paragraph 1 states that 'radical openness is not a universal remedy — and that under certain conditions, making everything visible actively undermines the outcomes it is meant to improve'."
+       },
+       {
+        "n": 28,
+        "q": "Bernstein's factory study suggests that easing constant visual monitoring can encourage workers to share improvements.",
+        "answer": "YES",
+        "explain": "Paragraph 2 notes that behind curtains workers 'experimented more boldly and shared practical improvements with colleagues'."
+       },
+       {
+        "n": 29,
+        "q": "Most central banks around the world now stream their policy meetings live on the internet.",
+        "answer": "NOT GIVEN",
+        "explain": "Paragraph 3 mentions studies of central bank committees when debates are broadcast, without saying how many central banks do this."
+       },
+       {
+        "n": 30,
+        "q": "Mandating longer written disclosures usually helps ordinary consumers make better-informed choices.",
+        "answer": "NO",
+        "explain": "Paragraph 4 argues that dense mandated disclosures lead to decision fatigue and leave 'consumers no better informed than before'."
+       },
+       {
+        "n": 31,
+        "q": "The writer believes institutions should keep their final budgets and outcomes private as well as their deliberations.",
+        "answer": "NO",
+        "explain": "Paragraph 6 explicitly advocates 'rigorous, comprehensible disclosure of final outcomes, budgets and conflicts of interest'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching-features",
+      "instruction": "Questions 32–36. Match each statement with the correct person or people, A–E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Louis Brandeis"
+       },
+       {
+        "key": "B",
+        "text": "Ethan Bernstein"
+       },
+       {
+        "key": "C",
+        "text": "Omri Ben-Shahar and Carl Schneider"
+       },
+       {
+        "key": "D",
+        "text": "Onora O'Neill"
+       },
+       {
+        "key": "E",
+        "text": "David Heald"
+       }
+      ],
+      "items": [
+       {
+        "n": 32,
+        "q": "used a well-known image comparing openness to sanitation",
+        "answer": "A",
+        "explain": "Paragraph 1 cites Louis Brandeis's 1913 remark that 'sunlight is said to be the best of disinfectants'."
+       },
+       {
+        "n": 33,
+        "q": "found that screening workers from direct supervision increased factory output",
+        "answer": "B",
+        "explain": "Paragraph 2 describes Ethan Bernstein's experiment with curtains in a Chinese electronics factory."
+       },
+       {
+        "n": 34,
+        "q": "argued that trust requires verifiable, assessable information rather than raw data dumps",
+        "answer": "D",
+        "explain": "Paragraph 5 attributes this argument to British philosopher Onora O'Neill."
+       },
+       {
+        "n": 35,
+        "q": "showed how mandatory fine-print warnings overwhelm consumers' limited attention",
+        "answer": "C",
+        "explain": "Paragraph 4 describes the critique of mandated disclosure by Omri Ben-Shahar and Carl Schneider."
+       },
+       {
+        "n": 36,
+        "q": "separated openness during decision-making processes from openness about completed results",
+        "answer": "E",
+        "explain": "Paragraph 3 explains David Heald's distinction between transparency of ongoing procedures and final outcomes."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 37–40. Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why did production rise on the curtained assembly lines in Bernstein's study?",
+        "options": [
+         "Managers offered higher financial bonuses to those lines.",
+         "The curtains blocked distracting factory noise.",
+         "Workers felt freer to test and share practical shortcuts.",
+         "Newer machinery was installed exclusively behind the curtains."
+        ],
+        "answer": "C",
+        "explain": "Paragraph 2 says workers 'stopped hiding clever informal shortcuts, experimented more boldly and shared practical improvements'."
+       },
+       {
+        "n": 38,
+        "q": "What happens to official committee debates when they are broadcast live?",
+        "options": [
+         "Participants often speak defensively to impress outside audiences.",
+         "Junior members dominate the discussion more than usual.",
+         "Meetings take half the time because agendas are simplified.",
+         "Secret lobbying disappears completely from public life."
+        ],
+        "answer": "A",
+        "explain": "Paragraph 3 states officials 'adopt defensive postures and repeat rehearsed talking points to impress voters or donors'."
+       },
+       {
+        "n": 39,
+        "q": "What point does the writer make by contrasting visibility with intelligibility?",
+        "options": [
+         "Open-data websites should charge small fees to cover hosting.",
+         "Only forensic accountants should be allowed to view budgets.",
+         "Spreadsheets are less reliable than printed committee minutes.",
+         "Releasing large volumes of raw data does not guarantee understanding."
+        ],
+        "answer": "D",
+        "explain": "Paragraph 5 states that 'without structure, context and independent checking, raw disclosure communicates almost nothing'."
+       },
+       {
+        "n": 40,
+        "q": "Which sentence best summarises the writer's conclusion?",
+        "options": [
+         "Secrecy is usually preferable to transparency in large organisations.",
+         "Openness works best when paired with careful judgement about what and when to reveal.",
+         "Digital technology will eventually make all forms of privacy obsolete.",
+         "Governments should replace financial disclosure with public referendums."
+        ],
+        "answer": "B",
+        "explain": "Paragraph 6 concludes: 'Openness achieves its promise only when guided by judgement about what to reveal, how to present it and when to step back.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "minutes": 60,
+  "tasks": [
+   {
+    "title": "Writing Task 1",
+    "minWords": 150,
+    "minutes": 20,
+    "prompt": "The line graph below shows the percentage of total freight tonnage transported by four modes of inland transport in a European country between 1995 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. *(Illustrative data.)*",
+    "chart": {
+     "type": "line",
+     "title": "Inland freight transport share by mode (%), 1995–2020",
+     "unit": "%",
+     "labels": [
+      "1995",
+      "2000",
+      "2005",
+      "2010",
+      "2015",
+      "2020"
+     ],
+     "series": [
+      {
+       "name": "Road",
+       "values": [
+        60,
+        63,
+        66,
+        65,
+        67,
+        68
+       ]
+      },
+      {
+       "name": "Rail",
+       "values": [
+        24,
+        21,
+        18,
+        17,
+        15,
+        16
+       ]
+      },
+      {
+       "name": "Inland waterways",
+       "values": [
+        11,
+        11,
+        10,
+        11,
+        11,
+        9
+       ]
+      },
+      {
+       "name": "Pipeline",
+       "values": [
+        5,
+        5,
+        6,
+        7,
+        7,
+        7
+       ]
+      }
+     ]
+    },
+    "outline": [
+     {
+      "en": "Introduction: paraphrase the chart title and timeframe.",
+      "vi": "Mở bài: diễn đạt lại tiêu đề biểu đồ và giai đoạn 1995–2020."
+     },
+     {
+      "en": "Overview: road dominated throughout and expanded its share; rail declined noticeably; waterways dipped slightly; pipeline stayed smallest despite modest growth.",
+      "vi": "Tổng quan: đường bộ luôn chiếm ưu thế và tiếp tục tăng thị phần; đường sắt giảm rõ rệt; đường thủy nội địa giảm nhẹ; đường ống vẫn thấp nhất dù tăng khiêm tốn."
+     },
+     {
+      "en": "Body 1: road and rail — main contrasting trends, exact figures and gap widening.",
+      "vi": "Thân bài 1: đường bộ và đường sắt — hai xu hướng đối lập chính, số liệu cụ thể và sự nới rộng khoảng cách."
+     },
+     {
+      "en": "Body 2: inland waterways and pipeline — smaller shares, relative stability and convergence near the end.",
+      "vi": "Thân bài 2: đường thủy nội địa và đường ống — tỷ trọng nhỏ, tương đối ổn định và xích lại gần nhau vào cuối kỳ."
+     }
+    ],
+    "modelBand": "Band 7.5",
+    "model": "The line graph compares the share of total inland freight tonnage carried by road, rail, inland waterways and pipeline in a European country between 1995 and 2020.\n\nOverall, road haulage dominated the freight sector throughout the period and strengthened its lead further. By contrast, rail lost a substantial portion of its market share, while inland waterways declined slightly. Although pipelines remained the least used mode, they experienced modest growth.\n\nIn 1995, road transport already accounted for 60% of all inland freight. Apart from a tiny dip from 66% in 2005 to 65% in 2010, this figure climbed steadily, finishing at a peak of 68% in 2020. Rail moved in the opposite direction: starting at 24%, it dropped continuously to a low of 15% in 2015 before recovering marginally to 16% at the end of the period. As a result, the gap between road and rail widened dramatically, from 36 percentage points to 52.\n\nThe two remaining modes carried far smaller volumes. Inland waterways held steady at 11% for most of the timeframe, with a brief fall to 10% in 2005, before declining to 9% in 2020. Conversely, pipelines rose gently from 5% in 1995 and 2000 to 7% in 2010, maintaining that level through 2020 and narrowing the gap with waterways to just two percentage points.",
+    "notes": {
+     "en": "Accurate overview without raw numbers; clear paragraph grouping comparing major vs minor modes; exact percentage-point comparisons; strong academic cohesion and varied verbs (*strengthened, widened, recovering marginally*); 224 words.",
+     "vi": "Đoạn tổng quan chính xác không nhồi số liệu; chia đoạn rõ ràng theo hai nhóm phương thức chính và phụ; so sánh chính xác khoảng cách điểm phần trăm; liên kết học thuật chặt chẽ và động từ xu hướng đa dạng (*strengthened, widened, recovering marginally*); 224 từ."
+    }
+   },
+   {
+    "title": "Writing Task 2",
+    "minWords": 250,
+    "minutes": 40,
+    "prompt": "Some people argue that major cultural festivals and public sporting events hosted by cities bring lasting economic and social benefits. Others believe they divert too much public money from essential services.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "outline": [
+     {
+      "en": "Introduction: paraphrase both perspectives + thesis (benefits can be real, yet only justify public funding when tightly budgeted and tied to reusable infrastructure).",
+      "vi": "Mở bài: diễn đạt lại hai góc nhìn + luận điểm (lợi ích có thể thực tế, nhưng chỉ xứng đáng chi ngân sách khi kiểm soát chi phí chặt chẽ và gắn với hạ tầng tái sử dụng lâu dài)."
+     },
+     {
+      "en": "Body 1: case for hosting — tourism revenue, global visibility, urban renewal, civic pride and participation.",
+      "vi": "Thân bài 1: lý lẽ ủng hộ tổ chức — doanh thu du lịch, quảng bá hình ảnh, chỉnh trang đô thị, niềm tự hào cộng đồng và khuyến khích thể thao."
+     },
+     {
+      "en": "Body 2: case against — chronic cost overruns, white-elephant venues, opportunity cost against healthcare, schools and housing.",
+      "vi": "Thân bài 2: lý lẽ phản đối — đội vốn kéo dài, công trình bỏ hoang sau sự kiện, chi phí cơ hội so với y tế, trường học và nhà ở."
+     },
+     {
+      "en": "Conclusion: conditional endorsement — scale events realistically, cap taxpayer exposure, prioritise lasting community use.",
+      "vi": "Kết bài: ủng hộ có điều kiện — chọn quy mô phù hợp, giới hạn rủi ro ngân sách, ưu tiên giá trị phục vụ cộng đồng lâu dài."
+     }
+    ],
+    "modelBand": "Band 7.5–8.0",
+    "model": "Cities around the world frequently compete for the right to host international sporting tournaments and flagship cultural festivals. Advocates insist that these spectacles generate enduring economic vitality and social cohesion, whereas critics contend that they siphon scarce public funds away from vital everyday services. While both arguments carry weight, I believe such events are worth hosting only when budgets are strictly capped and investments serve long-term public needs.\n\nSupporters point out that major events can act as powerful catalysts for urban regeneration and international visibility. A well-known festival or championship attracts hundreds of thousands of visitors, boosting hotels, restaurants and local transport operators while creating short-term employment. More importantly, hosting deadlines often accelerate upgrades to metro lines, airports and public spaces that cities might otherwise postpone for decades. Beyond economics, shared cultural celebrations foster civic pride and can inspire young people to engage with athletics, music or the arts.\n\nNevertheless, scepticism among taxpayers is often justified. History is littered with large-scale projects that suffered dramatic cost overruns, leaving municipal governments burdened with debt long after the closing ceremony. Specialised stadiums and temporary exhibition halls frequently sit underused once the spotlight moves on, requiring expensive maintenance with little return. From the perspective of ordinary residents, spending billions on prestige venues appears indefensible when hospitals face staffing shortages, schools lack modern laboratories and affordable housing remains scarce.\n\nIn conclusion, the real question is not whether cities should host major events, but how responsibly they manage them. Smaller cultural festivals and tournaments that rely primarily on existing venues offer many of the social and commercial rewards with far lower financial risk. Only when city leaders place strict limits on public subsidies and design every new facility for everyday community use do these celebrations genuinely earn their price tag.",
+    "notes": {
+     "en": "Fully addresses both views with a clear, nuanced position throughout; well-developed topic sentences and concrete reasoning (*white-elephant venues / underused specialised stadiums, opportunity cost*); natural lexical precision (*catalysts, civic pride, cost overruns, public subsidies*); varied complex grammar; 311 words.",
+     "vi": "Giải quyết đầy đủ hai quan điểm với lập trường rõ ràng, tinh tế và nhất quán; câu chủ đề và lập luận cụ thể (sân vận động bỏ hoang, chi phí cơ hội); từ vựng học thuật chính xác, tự nhiên (*catalysts, civic pride, cost overruns, public subsidies*); ngữ pháp phức đa dạng; 311 từ."
+    }
+   }
+  ]
+ },
+ "speaking": {
+  "minutes": 14,
+  "parts": [
+   {
+    "title": "Part 1 · Introduction and interview (4–5 minutes)",
+    "intro": "The examiner asks about familiar topics. Answer in 2–3 sentences.",
+    "questions": [
+     {
+      "q": "Do you live in a busy area or a quiet neighbourhood?",
+      "model": "I live in a fairly lively part of town, close to a market and a couple of main bus routes. It can get noisy during the morning rush hour, especially when scooters weave past, but I appreciate having cafés and bookshops just a short walk away."
+     },
+     {
+      "q": "What do you like most about where you live?",
+      "model": "Definitely the sense of community. Most of my neighbours have been on the same street for years, so people still greet each other outside and keep an eye on parcels when someone is away."
+     },
+     {
+      "q": "Do you prefer spending your evenings indoors or going out?",
+      "model": "On weekdays I usually stay in because I'm tired after work or classes, so I like reading or cooking something simple. At the weekend, though, I enjoy meeting friends for a walk along the river or trying out a small local restaurant."
+     },
+     {
+      "q": "Are there any hobbies you'd like to take up in the future?",
+      "model": "I'd really like to learn woodworking or basic carpentry. I spend most of my day looking at screens, so making something tangible with my hands appeals to me a great deal."
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Long turn (3–4 minutes)",
+    "intro": "You have 1 minute to prepare. Then speak for 1–2 minutes.",
+    "cue": {
+     "topic": "Describe a practical skill you learned from someone older than you.",
+     "points": [
+      "who this person was",
+      "what the skill was",
+      "how you learned it from them"
+     ],
+     "final": "and explain how this skill has been useful to you.",
+     "model": "I'd like to talk about how I learned to mend clothes neatly by hand from my maternal grandmother. She worked as a tailor when she was younger, so even in her seventies her stitches were astonishingly straight and strong.\n\nA few years ago, I tore the lining of my favourite winter jacket and was about to throw it away because I assumed repairing it would cost almost as much as buying a new one. My grandmother laughed at that and sat me down at her kitchen table with a small tin of needles, matching thread and a thimble. She didn't just fix the jacket for me; she insisted I do most of the sewing myself while she guided my hands. She taught me how to knot thread properly so it wouldn't slip, how to match stitch tension to different fabrics, and even how to replace a shirt button so it actually stays tight.\n\nSince then, that simple skill has been remarkably useful. I save money by repairing jeans, straps and coats rather than replacing them constantly, and I feel a genuine sense of satisfaction wearing something I rescued myself. More than that, the afternoons we spent sewing taught me patience — and whenever I open my small sewing kit now, I still think of her calm voice reminding me not to rush."
+    },
+    "questions": [
+     {
+      "q": "Do you think young people today learn fewer practical skills than earlier generations?",
+      "model": "In many cases, yes, largely because it's so cheap and convenient to replace broken items or order ready-made food online. That said, I've noticed a growing interest in mending, cooking and DIY tutorials on social media, so people may simply be learning those skills from different sources."
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Discussion (4–5 minutes)",
+    "intro": "Give an opinion, explain it, and consider other points of view.",
+    "questions": [
+     {
+      "q": "Why are traditional crafts and manual skills still valuable in a highly automated economy?",
+      "model": "Even when machines can mass-produce goods cheaply, manual skills preserve cultural memory and repair knowledge that factories rarely care about. A craftsperson can adapt an object to an individual body or restore a historic building where standardised parts simply don't fit. There's also a psychological dimension: working carefully with materials encourages patience and attention to detail."
+     },
+     {
+      "q": "Should secondary schools spend more time teaching practical life skills alongside academic subjects?",
+      "model": "I think a sensible balance is essential. Academic subjects develop analytical thinking and open doors to university, so schools shouldn't dilute them. Still, basic financial literacy, cooking nutritious meals and simple household repairs prepare every student for independent adult life regardless of their eventual career."
+     },
+     {
+      "q": "How can communities encourage better knowledge-sharing between older and younger generations?",
+      "model": "Shared spaces make a huge difference. When libraries, community centres or local colleges run intergenerational workshops — say, older residents teaching carpentry or gardening while younger participants help with digital devices — both sides feel valued rather than isolated. Once people have a common project to focus on, conversation happens much more naturally."
+     }
+    ]
+   }
+  ]
+ }
+}

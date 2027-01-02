@@ -1,0 +1,639 @@
+{
+ "id": "cam-listening-19",
+ "exam": "cambridge",
+ "title": "C1 Advanced Listening Test 19",
+ "listening": {
+  "minutes": 40,
+  "instructions": "C1 Advanced Listening: four parts, 30 questions, about 40 minutes. You hear each recording twice.",
+  "parts": [
+   {
+    "title": "Part 1 · Extract One · Hiring a brass band for a street party (Questions 1–2)",
+    "context": "You hear two neighbours talking about hiring a brass band for a street party.",
+    "script": [
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Well, that brass band certainly made an impression on Saturday. Everyone on the committee was thrilled, though I seem to remember you weren't entirely convinced when I first proposed them."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "I'll admit I had my reservations. Given they offered us a local charity rate, the fee was never the sticking point, and the junction at the end of the road gave them plenty of room. What panicked me was the volume. I assumed a twelve-piece brass section echoing off terraced houses would have half the elderly residents shutting their windows."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "And in the end, Mrs Turner from number forty-two was right at the front clapping along! Mind you, I was impressed they kept playing through that heavy drizzle before lunch. Most groups would have packed up their cases straight away."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "True, though shifting under the bakery awning helped. And I noticed they politely turned down a few audience requests because they hadn't brought the sheet music with them."
+     },
+     {
+      "sp": "Man",
+      "v": "m1",
+      "text": "Fair enough. Still, switching from an old military march straight into a modern pop tune and then a film theme had everyone from toddlers to grandparents dancing. That range is what makes them so good."
+     },
+     {
+      "sp": "Woman",
+      "v": "f1",
+      "text": "Absolutely. You never quite knew what was coming next, and it kept the whole street hooked from start to finish."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Why did the woman initially doubt the idea of booking the brass band?",
+        "options": [
+         "She thought the band would be too expensive for the budget.",
+         "She worried the music might be too loud for some residents.",
+         "She doubted there would be enough space in the street."
+        ],
+        "answer": "B",
+        "explain": "She says 'What panicked me was the volume. I assumed a twelve-piece brass section echoing off terraced houses would have half the elderly residents shutting their windows.' She rules out cost ('the fee was never the sticking point') and space ('plenty of room')."
+       },
+       {
+        "n": 2,
+        "q": "What do both speakers agree is the band's greatest strength?",
+        "options": [
+         "their willingness to play requests from the crowd",
+         "their ability to keep going in poor weather",
+         "the varied mix of music they perform"
+        ],
+        "answer": "C",
+        "explain": "The man says switching between a march, a pop tune and a film theme is 'what makes them so good', and the woman agrees ('Absolutely. You never quite knew what was coming next'). They note that the band turned down requests and moved under an awning during the drizzle."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Two · Building a garden wildlife pond (Questions 3–4)",
+    "context": "You hear two friends talking about building a wildlife pond in a garden.",
+    "script": [
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "So how's the new pond looking, Sam? You were covered in mud the last time I saw you."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "It's finally finished! Everyone warned me about digging through heavy clay, so I'd braced myself for three days of backache, and that part was every bit as tough as expected. I'd also read up on underwater plants keeping the water clear naturally, without needing an electric pump, which worked straight away. What genuinely floored me, though, was waking up the morning after I filled it to find two frogs and a bright blue dragonfly already inspecting the place, before I'd even finished tidying the stones around the edge."
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "That really is fast! You must be looking forward to watching it develop over the year."
+     },
+     {
+      "sp": "Man",
+      "v": "m2",
+      "text": "Definitely, though I'm a bit unsure about maintenance. Should I worry about the level dropping in a dry August, or cutting back the reeds in late autumn?"
+     },
+     {
+      "sp": "Woman",
+      "v": "f2",
+      "text": "If it gets low in summer, just top it up from a water butt, and leaving tall stems standing through winter actually shelters insects. The main trap people fall into is being too fussy in October. Don't be tempted to scoop out every last autumn leaf — a thin layer on the bottom gives creatures like newts somewhere to shelter, even if it looks a bit untidy."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 3,
+        "q": "What surprised the man most while constructing the pond?",
+        "options": [
+         "how quickly local wildlife discovered the water",
+         "how much physical effort the digging required",
+         "how clear the water stayed without a pump"
+        ],
+        "answer": "A",
+        "explain": "He says 'What genuinely floored me, though, was waking up the morning after I filled it to find two frogs and a bright blue dragonfly already inspecting the place.' He expected the hard digging ('every bit as tough as expected') and had already read about clear water."
+       },
+       {
+        "n": 4,
+        "q": "What advice does the woman give the man about maintaining the pond?",
+        "options": [
+         "Trim back the surrounding plants before winter.",
+         "Avoid removing all the fallen leaves in autumn.",
+         "Check the water depth regularly during dry spells."
+        ],
+        "answer": "B",
+        "explain": "She warns against being too fussy in October: 'Don't be tempted to scoop out every last autumn leaf — a thin layer on the bottom gives creatures like newts somewhere to shelter.' She advises leaving tall stems standing rather than trimming them before winter."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 1 · Extract Three · Restoring old cinema newsreels (Questions 5–6)",
+    "context": "You hear part of a radio interview with an archivist who restores old cinema newsreels.",
+    "script": [
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "Toby, when people hear you work on newsreels from the nineteen-twenties and thirties, they often assume the film must be crumbling to dust simply because it's a century old."
+     },
+     {
+      "sp": "Toby",
+      "v": "m1",
+      "text": "It's a common misconception. In fact, age on its own isn't the real culprit. A reel from 1928 that's been kept in a cool, dry vault can come onto my bench looking remarkably crisp. By contrast, a reel from the fifties left sitting in a damp garden shed for twenty years will often decay beyond recovery. Early optical soundtracks certainly have their technical quirks compared with the picture, and amateur footage varies wildly in quality, of course, but it's temperature and humidity that decide a film's fate."
+     },
+     {
+      "sp": "Presenter",
+      "v": "f1",
+      "text": "And after all the painstaking cleaning and repair, what gives you the biggest reward?"
+     },
+     {
+      "sp": "Toby",
+      "v": "m1",
+      "text": "People imagine it's tracking down a lost reel in somebody's attic, or sitting in a packed cinema hearing audiences gasp at a newly restored clip. Both of those are wonderful, don't get me wrong. Yet what actually keeps me glued to the editing desk for ten hours a day is spotting something completely incidental in the corner of a frame — a hand-painted shopfront price, a street sign, or the way a passer-by adjusts their coat. Those unscripted glimpses of ordinary routines tell you more than the main news story ever does."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l1",
+      "instruction": "Choose the answer (A, B or C) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 5,
+        "q": "When discussing the condition of old film reels, Toby points out that",
+        "options": [
+         "soundtracks are usually harder to save than the images.",
+         "amateur films often survive better than professional ones.",
+         "poor storage conditions cause more damage than age itself."
+        ],
+        "answer": "C",
+        "explain": "He says 'age on its own isn't the real culprit… it's temperature and humidity that decide a film's fate,' contrasting a well-stored 1928 reel with a 1950s reel ruined in a damp shed."
+       },
+       {
+        "n": 6,
+        "q": "What does Toby find most satisfying about his work?",
+        "options": [
+         "spotting unexpected background details of everyday life",
+         "watching audiences react to restored clips in cinemas",
+         "tracking down missing reels from private collections"
+        ],
+        "answer": "A",
+        "explain": "He acknowledges finding lost reels and cinema screenings are 'wonderful', 'Yet what actually keeps me glued to the editing desk… is spotting something completely incidental in the corner of a frame… Those unscripted glimpses of ordinary routines'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Studying woodland moths (Questions 7–14)",
+    "context": "You hear a biologist called Priya Nair talking about her research on woodland moths.",
+    "script": [
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Hello everyone. I'm Priya Nair, and for the past eight years I've been researching moth populations in ancient woodlands. People assume I've been chasing insects with a net since childhood, yet my original training was actually in botanical drawing. While working as an illustrator, I happened to sketch a lime hawk-moth resting on a window frame, and it was the incredible camouflage on its wings that hooked me. I couldn't get over how closely the markings resembled tree bark, and I went back to university to study entomology soon afterwards."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "The biggest myth I encounter in public talks is that moths are just dull, nocturnal cousins of butterflies. In reality, plenty of species are vividly patterned, and a surprising number are active during the daytime, sipping nectar alongside bees and hoverflies in sunny woodland clearings."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "When we run surveys in remote woods, people sometimes picture us lugging noisy petrol generators through the undergrowth. Instead, we use lightweight traps designed to attract insects safely without harming them. Each trap relies on a portable battery to power a single ultraviolet bulb, which draws the moths down into a sheltered box lined with cardboard egg cartons."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Back in the nineteenth century, naturalists routinely pinned specimens into glass-topped wooden cases. Today, our approach is strictly non-lethal. Before releasing every single insect unharmed into the shade at dawn, we gently inspect its wing condition and record the species and count in a notebook so we can track year-on-year changes."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Why should anyone care about moths? For one thing, they're major pollinators of night-blooming wildflowers and crops. Equally important, their caterpillars provide essential food for young birds each spring. A single brood of blue tits, for example, consumes thousands of caterpillars before the chicks are ready to leave the nest."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "Long-term counts show that overall moth numbers have dropped dramatically since the 1970s. While milder, wetter winters certainly play a part, the primary driver behind this decline is modern farming practices, particularly the removal of wild hedgerows and rough, flower-rich field margins that caterpillars depend on."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "In woodlands close to towns, artificial glare is another growing threat. In my latest project, we're placing tiny sensors under the canopy to measure how street lighting along public footpaths affects moth feeding and navigation. Early results suggest even low-level lamps can distract them from pollinating."
+     },
+     {
+      "sp": "Priya",
+      "v": "f2",
+      "text": "People often ask what they can do at home without turning their whole garden into a wild meadow. The most effective step is to plant native shrubs rather than exotic bedding flowers, because local caterpillars have evolved to digest local foliage and will simply starve on unfamiliar leaves. Thanks for listening."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "c-l2",
+      "instruction": "For questions 7–14, complete the sentences with a word or short phrase.",
+      "wordLimit": "Write NO MORE THAN THREE WORDS.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Priya first became interested in moths after noticing their ________ while working as an illustrator.",
+        "answer": [
+         "camouflage"
+        ],
+        "explain": "She says 'While working as an illustrator, I happened to sketch a lime hawk-moth… and it was the incredible camouflage on its wings that hooked me.' Botanical drawing was her previous job, not what hooked her."
+       },
+       {
+        "n": 8,
+        "q": "Unlike most people, Priya points out that many moth species are active during the ________.",
+        "answer": [
+         "daytime"
+        ],
+        "explain": "She contrasts the myth that all moths are nocturnal by noting 'a surprising number are active during the daytime'."
+       },
+       {
+        "n": 9,
+        "q": "To attract moths safely for her surveys, Priya uses a trap powered by a ________.",
+        "answer": [
+         "battery"
+        ],
+        "explain": "She rules out generators and explains 'Each trap relies on a portable battery to power a single ultraviolet bulb'."
+       },
+       {
+        "n": 10,
+        "q": "Before releasing the moths, Priya records their details in a ________ rather than taking specimens.",
+        "answer": [
+         "notebook"
+        ],
+        "explain": "She says 'we gently inspect its wing condition and record the species and count in a notebook'."
+       },
+       {
+        "n": 11,
+        "q": "Priya explains that moths play a vital role in woodlands by serving as ________ for young birds.",
+        "answer": [
+         "food"
+        ],
+        "explain": "She states 'their caterpillars provide essential food for young birds each spring'."
+       },
+       {
+        "n": 12,
+        "q": "According to Priya, the rapid decline in moth numbers is mainly linked to modern ________ practices.",
+        "answer": [
+         "farming"
+        ],
+        "explain": "She explains that while milder winters play a part, 'the primary driver behind this decline is modern farming practices'."
+       },
+       {
+        "n": 13,
+        "q": "In her latest project, Priya is testing how ________ along footpaths affects moth behaviour.",
+        "answer": [
+         "street lighting"
+        ],
+        "explain": "She says 'we're placing tiny sensors under the canopy to measure how street lighting along public footpaths affects moth feeding and navigation'."
+       },
+       {
+        "n": 14,
+        "q": "Priya advises homeowners to plant ________ in their gardens to support moth populations.",
+        "answer": [
+         "native shrubs"
+        ],
+        "explain": "She recommends 'The most effective step is to plant native shrubs rather than exotic bedding flowers'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Running a community symphony orchestra (Questions 15–20)",
+    "context": "You hear an interview with David Brooks, who conducts and manages a large community symphony orchestra.",
+    "script": [
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "My guest today is David Brooks, who for the past ten years has conducted and managed the Oakfield Community Symphony Orchestra. David, what made you take on the role in the first place? Was it the lure of conducting big Romantic symphonies?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Hardly! I'd actually been sitting happily in the back row of the second violins for years. Our former director moved abroad unexpectedly, leaving no real handover, and player numbers had already been slipping. Within weeks it became obvious the whole organisation was going to fold unless someone stepped in to sort out the schedules, recruit new members and handle the accounts. So it was really an emergency rescue operation rather than a personal ambition, though I soon grew to love the conducting side."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "When new players come along to audition, what are you actually looking for? I imagine you test their sight-reading fairly rigorously."
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "People always brace themselves for terrifying sight-reading exams, or assume I only want people with impressive orchestral CVs. Obviously, once someone joins, turning up reliably on Tuesdays matters hugely. In the audition room itself, though, what I'm really watching is how a player listens and adjusts to those around them — easing back when the oboe has a solo, or catching a slight change of pace without needing me to wave my arms dramatically. A brilliant soloist who won't blend can actually throw an amateur section off balance."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "How do you decide what music the orchestra plays each season? Do the members get a vote?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "I welcome suggestions, though putting every piece to a straight vote would leave us playing nothing but film soundtracks! At the other extreme, if I programmed only unfamiliar twentieth-century works, half our audience would stay at home, and I can't just pick pieces that show off our strongest brass players either. The secret is balance: pairing a well-loved symphony people know by heart with a lesser-known overture or concerto in the first half. Ticket buyers feel comfortable, and the players get a fresh musical challenge."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "With around ninety amateur musicians on the books, what's the biggest practical headache you face week to week?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Finding rare instruments like bassoons used to be tricky, though online music forums largely solved that, and storing our huge timpani drums in my spare room is more of a running joke than a crisis. People's holiday plans clash occasionally, yet most members book around concert dates. No, what genuinely causes me sleepless nights is securing a rehearsal room. Ninety musicians plus music stands require a massive hall with tolerable acoustics, and local schools and churches have either hiked their charges steeply or begun letting evenings to lucrative fitness classes instead."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Recently you've been sending smaller ensembles out to perform in local care homes. How has that gone?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "Organising a quartet is certainly simpler than moving a full orchestra, and the care home staff have been wonderfully appreciative. Naturally, we assumed residents would mainly want nostalgic waltzes they knew from their youth, and they did enjoy those. What truly took me by surprise, however, was when our strings played a fairly demanding modern work nobody in the lounge could possibly have heard before. Residents who'd barely said a word all afternoon sat spellbound and bombarded the players with questions afterwards. We'd completely underestimated their appetite for something new."
+     },
+     {
+      "sp": "Interviewer",
+      "v": "f1",
+      "text": "Given how high your standards have become, have you ever considered turning semi-professional and paying key section leaders?"
+     },
+     {
+      "sp": "David",
+      "v": "m2",
+      "text": "People bring that up now and then, and I've no doubt local sponsors could be found to cover modest fees, which might nudge technical standards up another notch. Yet I'm dead against it. The moment half the stage is being paid and the rest aren't, the dynamic shifts from shared enthusiasm to hierarchy and contractual obligation. Our nurses, teachers and engineers rush here after exhausting shifts precisely because it feels like a community, not a second job."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "c-l3",
+      "instruction": "For questions 15–20, choose the answer (A, B, C or D) which fits best according to what you hear.",
+      "items": [
+       {
+        "n": 15,
+        "q": "What initially motivated David to take over the running of the orchestra?",
+        "options": [
+         "He wanted more opportunities to conduct demanding symphonies.",
+         "He was asked to step in temporarily when the former conductor retired.",
+         "He feared the ensemble would fold if nobody reorganised it.",
+         "He hoped to raise money for local music education."
+        ],
+        "answer": "C",
+        "explain": "He says 'the whole organisation was going to fold unless someone stepped in… So it was really an emergency rescue operation'. The previous director moved abroad (not retired), and conducting big symphonies was not his initial motive."
+       },
+       {
+        "n": 16,
+        "q": "When auditioning new players, what does David say he prioritises?",
+        "options": [
+         "a willingness to listen and adapt to others",
+         "previous experience of playing in large groups",
+         "the ability to sight-read complex music accurately",
+         "regular attendance at weekly rehearsals"
+        ],
+        "answer": "A",
+        "explain": "He says 'In the audition room itself… what I'm really watching is how a player listens and adjusts to those around them'. Sight-reading and CVs are what candidates wrongly assume he prioritises, and attendance applies after joining."
+       },
+       {
+        "n": 17,
+        "q": "How does David handle choosing the orchestra's concert repertoire?",
+        "options": [
+         "He lets the musicians vote on every piece each season.",
+         "He focuses on unfamiliar works to challenge the audience.",
+         "He selects pieces that highlight the strongest sections.",
+         "He balances crowd-pleasers with less predictable choices."
+        ],
+        "answer": "D",
+        "explain": "He says 'The secret is balance: pairing a well-loved symphony people know by heart with a lesser-known overture or concerto'. He rejects straight voting, all-unfamiliar programmes, and only highlighting strong sections."
+       },
+       {
+        "n": 18,
+        "q": "What does David identify as the orchestra's biggest ongoing practical headache?",
+        "options": [
+         "storing large percussion instruments safely",
+         "finding affordable spaces that are large enough to rehearse in",
+         "coordinating holiday schedules among ninety amateurs",
+         "recruiting enough players for certain wind instruments"
+        ],
+        "answer": "B",
+        "explain": "He explicitly states 'what genuinely causes me sleepless nights is securing a rehearsal room', explaining that large halls with decent acoustics have become too expensive or booked by fitness classes."
+       },
+       {
+        "n": 19,
+        "q": "What surprised David most about the orchestra's outreach concerts in care homes?",
+        "options": [
+         "how many residents asked to try playing the instruments",
+         "how much the staff enjoyed the performances",
+         "how smoothly the logistics went with a smaller group",
+         "how strongly residents responded to unfamiliar classical pieces"
+        ],
+        "answer": "D",
+        "explain": "He says 'What truly took me by surprise, however, was when our strings played a fairly demanding modern work nobody in the lounge could possibly have heard before. Residents… sat spellbound'."
+       },
+       {
+        "n": 20,
+        "q": "What is David's attitude towards turning the orchestra into a semi-professional group?",
+        "options": [
+         "He plans to introduce small fees for principal players soon.",
+         "He believes local audiences would welcome higher standards.",
+         "He thinks paying players would spoil the group's atmosphere.",
+         "He doubts the town has enough funding to support it."
+        ],
+        "answer": "C",
+        "explain": "He says 'I'm dead against it. The moment half the stage is being paid and the rest aren't, the dynamic shifts from shared enthusiasm to hierarchy and obligation.' He thinks sponsors could probably be found, so funding is not the barrier."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Joining an adult amateur sports team (Questions 21–30)",
+    "context": "You hear five short extracts in which people talk about joining an adult amateur sports team.",
+    "script": [
+     {
+      "sp": "Speaker 1",
+      "v": "f1",
+      "text": "When my firm transferred me to Bristol, I didn't know a soul outside the office. I tried going to exercise classes to get out of the flat, yet everyone rushed straight out the door afterwards without making eye contact. Joining the neighbourhood netball club was purely my way of building a local circle of friends. Because I'm in my twenties and work in finance, I'd assumed the squad would be full of people just like me. What knocked me sideways was the sheer range of lives on that court — a retired carpenter, a paediatrician, a baker who gets up at four every morning, and two architecture students. I'd never have crossed paths with any of them otherwise."
+     },
+     {
+      "sp": "Speaker 2",
+      "v": "m1",
+      "text": "For years my passion was half-marathon running, until a stubborn knee problem meant my doctor told me to hang up my trainers permanently. I felt completely lost without an outlet, so when my physio suggested low-impact court sports, I signed up for an indoor volleyball league simply to fill that gap. I hadn't played since school and assumed it was basically jumping and hitting a ball over a net. What caught me off guard was the sheer mental concentration required. You're constantly reading angles, calling positions and predicting the next move in split seconds. After a ninety-minute match, my brain feels far more drained than my legs."
+     },
+     {
+      "sp": "Speaker 3",
+      "v": "f2",
+      "text": "Honestly, I had zero desire to play football — I'd hated it at school and wasn't remotely bothered about getting fitter. The only reason I turned up at the pitch on a freezing Tuesday night was because my colleague Nadia had been wanting to join for months, yet felt far too self-conscious to walk up to a group of strangers on her own. So I went along purely to hold her hand, planning to quit after two weeks. Instead, I stayed, though I was astounded by how fiercely competitive those supposedly friendly Sunday matches get. The moment the whistle blows, everyone treats it like a cup final — even Nadia, who'd been so timid, was diving in for tackles!"
+     },
+     {
+      "sp": "Speaker 4",
+      "v": "m2",
+      "text": "I'd tried jogging round the park on my own at least five times, and every single time I gave up within three weeks because nobody noticed if I stayed on the sofa. Eventually I realised the only way I'd ever stick to regular exercise was to join an actual hockey club with fixed training nights and teammates relying on me to show up. Buying the stick and shin pads wasn't cheap, and I dreaded looking foolish as an absolute novice alongside people who'd played for decades. What amazed me most was how generous the senior players were. They stayed behind after drills to pass to me and cheered every clumsy clearance I managed."
+     },
+     {
+      "sp": "Speaker 5",
+      "v": "f1",
+      "text": "I used to be obsessed with basketball as a young teenager, spending every evening at the local court until exam pressure forced me to drop it at fourteen. Nearly twenty years later, walking past some kids shooting hoops in the park brought back such a rush of nostalgia that I hunted down an over-thirties league that same evening. I figured it would just mean two hours on a Wednesday night and perhaps a drink afterwards, which I worried might tire me out. How wrong I was! Half the season happens on the team messaging group — endless video clips of defensive plays, tactical diagrams and lively post-match analysis all week long."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task One · For questions 21–25, choose from the list (A–H) each speaker's main reason for joining the team.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to overcome a fear of failure"
+       },
+       {
+        "key": "B",
+        "text": "to get to know people after moving area"
+       },
+       {
+        "key": "C",
+        "text": "to replace a sport they could no longer play"
+       },
+       {
+        "key": "D",
+        "text": "to support a friend who felt nervous"
+       },
+       {
+        "key": "E",
+        "text": "to prepare for a charity tournament"
+       },
+       {
+        "key": "F",
+        "text": "to find a structured way to keep fit"
+       },
+       {
+        "key": "G",
+        "text": "to reconnect with a childhood interest"
+       },
+       {
+        "key": "H",
+        "text": "to improve their performance at work"
+       }
+      ],
+      "items": [
+       {
+        "n": 21,
+        "q": "Speaker 1",
+        "answer": "B",
+        "explain": "After relocating to Bristol where she 'didn't know a soul', she says 'Joining the neighbourhood netball club was purely my way of building a local circle of friends.'"
+       },
+       {
+        "n": 22,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "A knee problem forced him to stop half-marathon running, so he joined an indoor volleyball league 'simply to fill that gap'."
+       },
+       {
+        "n": 23,
+        "q": "Speaker 3",
+        "answer": "D",
+        "explain": "She says 'The only reason I turned up… was because my colleague Nadia had been wanting to join… yet felt far too self-conscious to walk up to a group of strangers on her own.' She rejects fitness and childhood interest."
+       },
+       {
+        "n": 24,
+        "q": "Speaker 4",
+        "answer": "F",
+        "explain": "He kept quitting solo jogging and realised 'the only way I'd ever stick to regular exercise was to join an actual hockey club with fixed training nights and teammates relying on me'."
+       },
+       {
+        "n": 25,
+        "q": "Speaker 5",
+        "answer": "G",
+        "explain": "She was obsessed with basketball as a teenager and walking past kids playing 'brought back such a rush of nostalgia that I hunted down an over-thirties league'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "c-l4",
+      "instruction": "Task Two · For questions 26–30, choose from the list (A–H) what each speaker found most unexpected about being in the team. While you listen, you must complete both tasks.",
+      "options": [
+       {
+        "key": "A",
+        "text": "how competitive the matches felt"
+       },
+       {
+        "key": "B",
+        "text": "how welcoming the experienced players were"
+       },
+       {
+        "key": "C",
+        "text": "how much mental focus the game demanded"
+       },
+       {
+        "key": "D",
+        "text": "how quickly they noticed an improvement in their sleep"
+       },
+       {
+        "key": "E",
+        "text": "how much time they spent discussing tactics online"
+       },
+       {
+        "key": "F",
+        "text": "how varied the teammates' backgrounds were"
+       },
+       {
+        "key": "G",
+        "text": "how little equipment they actually needed"
+       },
+       {
+        "key": "H",
+        "text": "how exhausting the social events were"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Speaker 1",
+        "answer": "F",
+        "explain": "'What knocked me sideways was the sheer range of lives on that court — a retired carpenter, a paediatrician, a baker… and two architecture students.'"
+       },
+       {
+        "n": 27,
+        "q": "Speaker 2",
+        "answer": "C",
+        "explain": "'What caught me off guard was the sheer mental concentration required… After a ninety-minute match, my brain feels far more drained than my legs.'"
+       },
+       {
+        "n": 28,
+        "q": "Speaker 3",
+        "answer": "A",
+        "explain": "'I was astounded by how fiercely competitive those supposedly friendly Sunday matches get. The moment the whistle blows, everyone treats it like a cup final'."
+       },
+       {
+        "n": 29,
+        "q": "Speaker 4",
+        "answer": "B",
+        "explain": "'What amazed me most was how generous the senior players were. They stayed behind after drills to pass to me and cheered every clumsy clearance'. He also notes the equipment was not cheap."
+       },
+       {
+        "n": 30,
+        "q": "Speaker 5",
+        "answer": "E",
+        "explain": "'Half the season happens on the team messaging group — endless video clips of defensive plays, tactical diagrams and lively post-match analysis all week long.' She had only expected social drinks to tire her out."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

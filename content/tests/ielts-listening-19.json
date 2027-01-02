@@ -1,0 +1,805 @@
+{
+ "id": "ielts-listening-19",
+ "exam": "ielts",
+ "title": "IELTS Listening Test 19",
+ "listening": {
+  "minutes": 30,
+  "instructions": "Answer all 40 questions. You will hear each recording ONCE. Write your answers as you listen (10 minutes' transfer time in the paper test, 2 minutes on computer).",
+  "parts": [
+   {
+    "title": "Part 1 · Questions 1–10",
+    "context": "A woman phones a community tool library to apply for membership and reserve an item.",
+    "script": [
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Good morning, Southbrook Tool Library, Martin speaking. How can I help?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Hi, I'd like to join the tool library and hopefully book something for this week."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Of course. Let me take a few details to set up your membership. Could I have your full name, please?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Yes, it's Claire Bramwell. That's B, R, A, M, W, E, L, L."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Thanks, Claire. And what's your street address?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "18 Hawthorn Avenue. That's H, A, W, T, H, O, R, N."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Got it. And a phone number we can reach you on?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "It's 07700 900418."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "07700 900418. Great. Now we have three membership plans. There's an occasional plan, which is £18 a year and lets you borrow one item at a time. Then there's the standard plan at £28 a year for up to three items, or the family plan at £40."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Just the one-item plan wouldn't be enough when we're decorating, and I don't think we need the family one, so I'll go for the standard plan, please."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Standard it is — that's £28, which you pay when you pick up your card. You'll also need to bring one document with you on your first visit. People often bring a passport, but photo ID alone isn't enough — we need proof of address, such as a recent electricity bill or bank statement."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Right, I'll bring a gas bill."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Perfect. Now, did you say you wanted to reserve something today?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Yes. I originally wanted a pressure washer for the patio, but I checked your website and saw it's out on loan."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "I'm afraid it is until next Monday. What about a hedge trimmer or a sander?"
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Actually, my neighbour lent me a trimmer yesterday. What I really need now is a ladder to clean the upstairs windows."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "We've got two extending ones available, so I'll put one aside for you. Power tools have a three-day loan limit, while hand tools and non-powered equipment like a ladder can be kept for up to seven days."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Seven days is plenty. Can I collect it tomorrow? That's Wednesday."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "Sorry, we're closed all day on Wednesday. We open on Thursday morning at nine, and we're also open on Saturday."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I'm busy on Saturday, so Thursday works best for me."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "I'll book it for Thursday, then. One last thing — how would you like us to send return reminders? We can email you, send a letter by post, or send a text message."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "I don't check my email very often, so a text would be much better."
+     },
+     {
+      "sp": "Martin",
+      "v": "m1",
+      "text": "No problem, I've ticked that. See you on Thursday, Claire."
+     },
+     {
+      "sp": "Claire",
+      "v": "f1",
+      "text": "Thanks very much. Bye."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "form",
+      "title": "Southbrook Tool Library — Membership Application",
+      "instruction": "Complete the form below. Write",
+      "wordLimit": "ONE WORD AND/OR A NUMBER for each answer.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Name: Claire ________",
+        "answer": [
+         "Bramwell"
+        ],
+        "explain": "Claire spells out her surname: B-R-A-M-W-E-L-L."
+       },
+       {
+        "n": 2,
+        "q": "Address: 18 ________ Avenue",
+        "answer": [
+         "Hawthorn"
+        ],
+        "explain": "She gives her address as '18 Hawthorn Avenue' and spells H-A-W-T-H-O-R-N."
+       },
+       {
+        "n": 3,
+        "q": "Phone number: 07700 ________",
+        "answer": [
+         "900418"
+        ],
+        "explain": "Claire states her phone number as '07700 900418', and Martin repeats it to confirm."
+       },
+       {
+        "n": 4,
+        "q": "Membership plan chosen: ________",
+        "answer": [
+         "standard"
+        ],
+        "explain": "She rejects the occasional and family plans and says 'I'll go for the standard plan, please.'"
+       },
+       {
+        "n": 5,
+        "q": "Annual fee: £________",
+        "answer": [
+         "28"
+        ],
+        "explain": "Martin confirms the standard plan costs £28 a year. £18 is for the occasional plan and £40 is for the family plan."
+       },
+       {
+        "n": 6,
+        "q": "Document needed on first visit: proof of ________",
+        "answer": [
+         "address"
+        ],
+        "explain": "'photo ID alone isn't enough — we need proof of address, such as a recent electricity bill or bank statement.'"
+       },
+       {
+        "n": 7,
+        "q": "Item reserved: a ________",
+        "answer": [
+         "ladder"
+        ],
+        "explain": "The pressure washer is out on loan and she already borrowed a hedge trimmer, so she asks for 'a ladder to clean the upstairs windows'."
+       },
+       {
+        "n": 8,
+        "q": "Maximum loan period: ________ days",
+        "answer": [
+         "7",
+         "seven"
+        ],
+        "explain": "Non-powered equipment like a ladder 'can be kept for up to seven days'. Three days is the limit for power tools."
+       },
+       {
+        "n": 9,
+        "q": "Collection day: ________",
+        "answer": [
+         "Thursday"
+        ],
+        "explain": "The library is closed on Wednesday and Claire is busy on Saturday, so she chooses Thursday."
+       },
+       {
+        "n": 10,
+        "q": "Preferred method for reminders: ________",
+        "answer": [
+         "text"
+        ],
+        "explain": "She does not check email often, so she asks for 'a text' rather than an email or letter."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2 · Questions 11–20",
+    "context": "A coordinator gives an introductory talk to new volunteers at the Bramley Woodland Project.",
+    "script": [
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "Welcome, everyone, to the Bramley Woodland Project. I'm Laura, the volunteer coordinator. Before we walk into the woods, let me tell you a little about what we do here. Some people think we're mainly a timber business, or that we're creating a sports park because of the running club that uses the outer track. In fact, our main aim is to protect native plants and wildlife by restoring the natural habitat. The woodland had been neglected for decades, so there's plenty to do."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "Now, about Saturday mornings. When you arrive at nine o'clock, please don't head straight into the shed to grab tools. Instead, sign in at the wooden hut by the gate so we have an accurate list of everyone on site. Once you've done that, you can help yourself to tea and coffee before we split into groups."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "A quick word about safety gear. We ask everyone to wear sturdy boots of your own, as trainers get ruined in the mud. As for work gloves and safety glasses, you don't need to buy them — the project provides all of those free of charge. Just check that your gloves fit properly before you start."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "You may have seen a notice on our website saying the southern path was closed last month. That wasn't because of flooding, as some visitors guessed, and we weren't resurfacing it either. A large oak tree came down during a storm, and we had to wait for tree surgeons to make the area safe. It's completely open again now."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "Finally, if you enjoy today and come back regularly, anyone who completes six volunteer sessions gets a free place on one of our weekend courses, such as woodworking or wildlife photography. We don't offer travel expenses, I'm afraid, and you only get a certificate if you take the first-aid training."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "Right, let's look at the five areas where teams will be working today. Notice that we aren't clearing any fallen branches today — the council forestry crew took care of those last week. And if you're keen on birdwatching, our bird survey is actually done by a small specialist group on Wednesdays, not on weekends."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "First, the team at North Meadow will be tackling rhododendron and other invasive plants that are crowding out the wildflowers. You'll be digging out the young shoots so the meadow grasses can recover."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "Second, down by the Duck Pond, the old wooden fences along the bank have started to rot, so that group will be replacing broken posts and rails to keep dogs out of the nesting area."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "Third, over in the Old Quarry, it's warm and sheltered, which makes it ideal for solitary bees and beetles. Volunteers there will be stacking logs and drilled blocks of wood to build insect shelters."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "Fourth, up on Pine Ridge, the soil gets very slippery after rain, so we've had a huge pile of woodchip delivered. Your job there is to wheel it along and spread it evenly over the muddy paths."
+     },
+     {
+      "sp": "Laura",
+      "v": "f2",
+      "text": "And fifth, along Willow Stream, we have two hundred young alder and willow saplings waiting in buckets. That group will be planting them along the riverbank to stop the soil washing away."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 11–15. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What is the main aim of the Bramley Woodland Project?",
+        "options": [
+         "to produce timber for local builders",
+         "to restore the natural wildlife habitat",
+         "to build new tracks for runners"
+        ],
+        "answer": "B",
+        "explain": "Laura explains that 'our main aim is to protect native plants and wildlife by restoring the natural habitat'. Timber and running tracks are mentioned only as misconceptions."
+       },
+       {
+        "n": 12,
+        "q": "When volunteers arrive on Saturday morning, they should first",
+        "options": [
+         "sign in at the gate hut.",
+         "collect tools from the shed.",
+         "have a hot drink with the group."
+        ],
+        "answer": "A",
+        "explain": "'please don't head straight into the shed to grab tools. Instead, sign in at the wooden hut by the gate… Once you've done that, you can help yourself to tea and coffee'."
+       },
+       {
+        "n": 13,
+        "q": "What does Laura say about protective equipment?",
+        "options": [
+         "Volunteers must bring their own work gloves.",
+         "Sturdy boots can be borrowed from the hut.",
+         "Gloves and safety glasses are supplied free."
+        ],
+        "answer": "C",
+        "explain": "'As for work gloves and safety glasses, you don't need to buy them — the project provides all of those free of charge.' Volunteers must bring their own boots."
+       },
+       {
+        "n": 14,
+        "q": "Why was the southern path closed last month?",
+        "options": [
+         "The ground was flooded after heavy rain.",
+         "A fallen tree blocked the route.",
+         "Workers were laying a new surface."
+        ],
+        "answer": "B",
+        "explain": "'A large oak tree came down during a storm, and we had to wait for tree surgeons to make the area safe.' Flooding and resurfacing are ruled out."
+       },
+       {
+        "n": 15,
+        "q": "Volunteers who complete six sessions are offered",
+        "options": [
+         "a free place on a weekend course.",
+         "a refund on their travel costs.",
+         "a printed certificate of attendance."
+        ],
+        "answer": "A",
+        "explain": "'anyone who completes six volunteer sessions gets a free place on one of our weekend courses'. Travel expenses are not offered, and certificates are only for first-aid training."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 16–20. What task will volunteers do at each area of the woodland? Choose FIVE answers from the box, A–G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "clear fallen branches"
+       },
+       {
+        "key": "B",
+        "text": "plant young trees"
+       },
+       {
+        "key": "C",
+        "text": "repair wooden fences"
+       },
+       {
+        "key": "D",
+        "text": "record bird sightings"
+       },
+       {
+        "key": "E",
+        "text": "remove invasive plants"
+       },
+       {
+        "key": "F",
+        "text": "spread woodchip on paths"
+       },
+       {
+        "key": "G",
+        "text": "build insect shelters"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "North Meadow",
+        "answer": "E",
+        "explain": "At North Meadow, volunteers 'will be tackling rhododendron and other invasive plants… digging out the young shoots'."
+       },
+       {
+        "n": 17,
+        "q": "Duck Pond",
+        "answer": "C",
+        "explain": "At the Duck Pond, 'the old wooden fences along the bank have started to rot, so that group will be replacing broken posts and rails'."
+       },
+       {
+        "n": 18,
+        "q": "Old Quarry",
+        "answer": "G",
+        "explain": "In the Old Quarry, volunteers 'will be stacking logs and drilled blocks of wood to build insect shelters'."
+       },
+       {
+        "n": 19,
+        "q": "Pine Ridge",
+        "answer": "F",
+        "explain": "On Pine Ridge, volunteers must wheel woodchip along and 'spread it evenly over the muddy paths'."
+       },
+       {
+        "n": 20,
+        "q": "Willow Stream",
+        "answer": "B",
+        "explain": "Along Willow Stream, there are 'two hundred young alder and willow saplings… That group will be planting them along the riverbank'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 3 · Questions 21–30",
+    "context": "Two psychology students, Maya and Leo, discuss their research project on how screen font design affects reading comprehension.",
+    "script": [
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Well, we got our thirty-six participants in the end, though it wasn't easy. I thought nobody would answer our posters on the noticeboards, yet half our volunteers came from those."
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "True. What held us up was that so many people who signed up didn't turn up at the lab when they were supposed to — we had to keep emailing replacements."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "And remember how we wanted an equal mix of age groups? Almost everyone who volunteered was an undergraduate under twenty-two, so we couldn't get enough older adults."
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Yes, we'll have to mention that in our limitations. At least the psychology department gave us permission straight away, and the online sign-up form worked without any glitches."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "What did you make of the first test, comparing the traditional serif font with the plain sans-serif one?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Well, I expected people to read faster in the plain font, and they did, slightly. What really surprised me was that they said they preferred reading the serif font, even though it took them a little longer."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Me too! Everyone assumes faster means people like it better."
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "And why did you take six participants out of the final data set?"
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Not because of poor test scores — we had to keep low scores in to be fair. And none of them had trouble seeing the screen. When I checked the timestamps, though, those six had clicked through the reading passage in under ten seconds, so they clearly hadn't read it."
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Looking at the comprehension scores, almost everyone got nine or ten out of ten, whichever font they read."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Right. That means our questions were probably too straightforward to show small differences between the fonts."
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Agreed. We shouldn't have made the answers so obvious. There were plenty of questions — twenty wasn't too short — and the instructions were clear enough."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Did Dr Patel give any feedback on our draft report?"
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Yes. She said we don't need to add more background history about printing, because that's already fine, and she's happy with our graphs. What she did ask us to include is a short explanation of why we chose that particular screen brightness for the lab computers."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "Easy enough to add. Now let's check our conference poster before we print it. First, the background section on the left. At the moment there are some quite technical terms from typography that people outside our course won't follow. Let's rewrite it using simpler wording."
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Good idea. What about the method summary? The diagram of the three font conditions looks a bit plain, so readers can't tell them apart at a glance. Let's add a colour key underneath it so each condition has its own colour."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "And for the results display, we've got a big table of numbers right in the middle. Nobody reads huge tables on a poster. Let's replace the table with a bar chart."
+     },
+     {
+      "sp": "Leo",
+      "v": "m2",
+      "text": "Definitely. Finally, our conclusion box is tucked right down in the bottom corner, and people might miss it. Let's move it to the top right, where visitors look first."
+     },
+     {
+      "sp": "Maya",
+      "v": "f1",
+      "text": "I wondered about enlarging the heading or deleting the photo of the lab, but Dr Patel said the heading size is good and the photo breaks up the text nicely, so let's leave both as they are."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "tag": "multi",
+      "instruction": "Questions 21–22. Choose TWO letters, A–E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO problems did the students have when recruiting participants for their reading study?",
+        "options": [
+         "The department took a long time to approve the study.",
+         "Many volunteers failed to attend their scheduled sessions.",
+         "The online registration form kept crashing.",
+         "Very few people noticed the campus posters.",
+         "Almost no older adults signed up to take part."
+        ],
+        "answer": [
+         "B",
+         "E"
+        ],
+        "explain": "Leo says many people 'didn't turn up at the lab when they were supposed to' (B), and Maya says 'we couldn't get enough older adults' (E). Department approval was quick, the form had no glitches, and half the volunteers came from the posters."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "tag": "mcq",
+      "instruction": "Questions 23–26. Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What surprised Leo about the results from the first test?",
+        "options": [
+         "Readers finished the plain font slightly faster.",
+         "Most people failed to notice any difference.",
+         "Participants preferred the slower font."
+        ],
+        "answer": "C",
+        "explain": "Leo expected people to read faster in the plain font, 'What really surprised me was that they said they preferred reading the serif font, even though it took them a little longer.'"
+       },
+       {
+        "n": 24,
+        "q": "Why did Maya decide to exclude data from six participants?",
+        "options": [
+         "They finished the reading far too quickly.",
+         "They had difficulty reading the screen clearly.",
+         "Their comprehension scores were too low."
+        ],
+        "answer": "A",
+        "explain": "'those six had clicked through the reading passage in under ten seconds, so they clearly hadn't read it.' Poor scores and vision were explicitly not the reasons."
+       },
+       {
+        "n": 25,
+        "q": "What do the students agree about the comprehension questions?",
+        "options": [
+         "There were too few questions in the test.",
+         "The wording of the instructions was confusing.",
+         "The questions were too easy to show differences."
+        ],
+        "answer": "C",
+        "explain": "Maya says 'our questions were probably too straightforward to show small differences', and Leo agrees: 'We shouldn't have made the answers so obvious.'"
+       },
+       {
+        "n": 26,
+        "q": "What does Dr Patel advise them to include in their report?",
+        "options": [
+         "more history about early printing",
+         "reasons for choosing the screen brightness",
+         "extra graphs comparing the two groups"
+        ],
+        "answer": "B",
+        "explain": "'What she did ask us to include is a short explanation of why we chose that particular screen brightness for the lab computers.' Printing history and graphs were already fine."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "tag": "matching",
+      "instruction": "Questions 27–30. What change do the students agree to make to each part of their poster? Choose FOUR answers from the box, A–F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "simplify the wording"
+       },
+       {
+        "key": "B",
+        "text": "enlarge the heading"
+       },
+       {
+        "key": "C",
+        "text": "replace a table with a chart"
+       },
+       {
+        "key": "D",
+        "text": "add a colour key"
+       },
+       {
+        "key": "E",
+        "text": "delete a photograph"
+       },
+       {
+        "key": "F",
+        "text": "move it to the top"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Background section",
+        "answer": "A",
+        "explain": "Maya suggests removing technical typography terms and says 'Let's rewrite it using simpler wording.'"
+       },
+       {
+        "n": 28,
+        "q": "Method summary",
+        "answer": "D",
+        "explain": "Leo says 'Let's add a colour key underneath it so each condition has its own colour.'"
+       },
+       {
+        "n": 29,
+        "q": "Results display",
+        "answer": "C",
+        "explain": "Maya says 'Let's replace the table with a bar chart.'"
+       },
+       {
+        "n": 30,
+        "q": "Conclusion box",
+        "answer": "F",
+        "explain": "Leo suggests moving it from the bottom corner: 'Let's move it to the top right, where visitors look first.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 4 · Questions 31–40",
+    "context": "A lecture on the history and science of spectacles (eyeglasses).",
+    "script": [
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Good morning. Today we're going to trace the history and science of spectacles — one of the simplest yet most transformative inventions in human history."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Long before modern lenses existed, people experimented with transparent stones and glass to help their sight. One famous story from ancient Rome claims that the Emperor Nero watched gladiator games through a polished green emerald, perhaps to reduce bright sunlight or to improve his distant sight."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "The scientific basis for lenses developed much later. Around the year 1000, the Arab scholar Ibn al-Haytham wrote a major work on optics, explaining how curved glass bends light — a process known as refraction. His book was later translated into Latin and inspired European thinkers."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "However, the first wearable spectacles did not appear until around 1286, in northern Italy, probably made by glassmakers near Pisa or Venice. Those earliest frames had no side arms; they simply pinched onto the bridge of the nose and were made from wood, animal horn, or leather."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "For over a century, spectacles remained rare and expensive, used mostly by monks and scholars. That changed dramatically after the invention of the printing press in the fifteenth century. Suddenly books became cheaper, more ordinary people learned to read, and demand for reading glasses grew rapidly across Europe."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Even then, keeping glasses on your face was awkward, so people held them by hand or tied them with ribbons. It wasn't until the 1720s that a London optician named Edward Scarlett designed rigid side arms that rested securely behind the ears."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Another major step came in the 1780s from the American statesman and inventor Benjamin Franklin. Tired of constantly swapping between two pairs of glasses, he cut two lenses in half and joined them in one frame, creating bifocals to correct both near and distant vision at the same time."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "In the twentieth century, materials changed completely. For centuries, lenses were always ground from heavy mineral glass, which shattered easily if dropped. Since the mid-twentieth century, however, the majority of spectacle lenses have been made from lightweight plastic, which is both safer and easier to shape."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "Modern manufacturing also allows thin chemical coatings to be applied to the surface of lenses — for instance, to protect against scratches or to cut down glare from computer screens and car headlights."
+     },
+     {
+      "sp": "Lecturer",
+      "v": "m2",
+      "text": "And looking to the future, researchers are now developing flexible lenses filled with a clear liquid; by changing the pressure inside the frame, the wearer can adjust the focus automatically without needing a new prescription. Next week, we'll look at how contact lenses were developed."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "tag": "notes",
+      "title": "The history and science of spectacles",
+      "instruction": "Complete the notes below. Write",
+      "wordLimit": "ONE WORD ONLY for each answer.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Ancient Rome: Emperor Nero reportedly looked through a polished green ________.",
+        "answer": [
+         "emerald"
+        ],
+        "explain": "'Emperor Nero watched gladiator games through a polished green emerald'."
+       },
+       {
+        "n": 32,
+        "q": "Around 1000 CE: Ibn al-Haytham studied how curved glass bends light (called ________).",
+        "answer": [
+         "refraction"
+        ],
+        "explain": "'explaining how curved glass bends light — a process known as refraction'."
+       },
+       {
+        "n": 33,
+        "q": "c. 1286: First wearable spectacles were made in northern ________.",
+        "answer": [
+         "Italy"
+        ],
+        "explain": "'the first wearable spectacles did not appear until around 1286, in northern Italy'."
+       },
+       {
+        "n": 34,
+        "q": "Early frames were made from wood, horn, or ________.",
+        "answer": [
+         "leather"
+        ],
+        "explain": "'made from wood, animal horn, or leather'."
+       },
+       {
+        "n": 35,
+        "q": "15th century: The printing press increased demand as more people learned to ________.",
+        "answer": [
+         "read"
+        ],
+        "explain": "'more ordinary people learned to read, and demand for reading glasses grew rapidly'."
+       },
+       {
+        "n": 36,
+        "q": "1720s: A London optician added rigid arms resting behind the ________.",
+        "answer": [
+         "ears"
+        ],
+        "explain": "'designed rigid side arms that rested securely behind the ears'."
+       },
+       {
+        "n": 37,
+        "q": "1780s: Benjamin Franklin invented bifocals for both near and distant ________.",
+        "answer": [
+         "vision"
+        ],
+        "explain": "'creating bifocals to correct both near and distant vision at the same time'."
+       },
+       {
+        "n": 38,
+        "q": "Since mid-20th century: Most lenses are made from lightweight ________.",
+        "answer": [
+         "plastic"
+        ],
+        "explain": "'the majority of spectacle lenses have been made from lightweight plastic'."
+       },
+       {
+        "n": 39,
+        "q": "Special ________ are added to protect lenses and reduce glare from screens.",
+        "answer": [
+         "coatings"
+        ],
+        "explain": "'thin chemical coatings to be applied to the surface of lenses… to cut down glare from computer screens'."
+       },
+       {
+        "n": 40,
+        "q": "Future technology: Flexible lenses filled with ________ can adjust focus automatically.",
+        "answer": [
+         "liquid"
+        ],
+        "explain": "'flexible lenses filled with a clear liquid; by changing the pressure… the wearer can adjust the focus automatically'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
